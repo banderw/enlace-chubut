@@ -166,7 +166,8 @@
     "El personal de los servicios que usarán los respiradores ya recibió la capacitación correspondiente, coordinada por especialistas de la empresa proveedora."
    ],
    "arte": "escuela",
-   "tema": "Salud pública"
+   "tema": "Salud pública",
+   "lugar": "lado"
   },
   {
    "id": "atreverse-tandem-esquel-madryn",
@@ -230,22 +231,6 @@
    ],
    "arte": "cancha",
    "tema": "Plan Galina"
-  },
-  {
-   "id": "hockey-regional-sub-14-jornada-final",
-   "fecha": "2026-11-29T07:06:24-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Hockey: este domingo se definen las campeonas del Regional Sub 14 en Trelew y Gaiman",
-   "bajada": "Veintidós equipos de la Patagonia llegan a la última jornada del torneo, con finales de las categorías A, B y C.",
-   "cuerpo": [
-    "El Campeonato Regional de Clubes Sub 14 Damas entra este domingo en su tramo final en las canchas de Trelew y Gaiman, con la participación de 22 equipos de distintos puntos de la Patagonia.",
-    "El torneo lo organizan la Confederación Argentina de Hockey y la Asociación de Hockey Valle del Chubut. Se jugarán las finales de las categorías A, B y C, además de cuadrangulares. La actividad comienza a las 8.30 y la Cancha 1 será el escenario principal.",
-    "En la categoría A, el campeón logrará el ascenso al Campeonato Argentino B y también se definirá el descenso al Regional B. Los partidos de la jornada final podrán seguirse en vivo por YouTube."
-   ],
-   "arte": "cancha",
-   "tema": "Hockey",
-   "sinFoto": true
   },
   {
    "id": "trelew-choque-moto-auto-25-de-mayo",
@@ -425,7 +410,8 @@
     "Luque calificó la reunión como «muy linda» y sostuvo que son instancias que deben darse dentro del espacio antes de conformar el frente electoral. Planteó que el peronismo debe definir qué propuesta llevará a los chubutenses, con foco en recuperar el empleo y salir de la pobreza, y que quienes creen en un proyecto integrador «tienen que ir unidos»."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027"
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
   },
   {
    "id": "pae-cerro-dragon-caida-produccion-cuencas-maduras",
@@ -1078,8 +1064,7 @@
     "Entre el 16 y el 20 de noviembre la atención siguió en Trevelin, Trelew y Rawson, y la última semana el operativo cerró en el Centro Cultural de Epuyén y en la Escuela de Pesca de Puerto Madryn."
    ],
    "arte": "escuela",
-   "tema": "Salud visual",
-   "lugar": "lead"
+   "tema": "Salud visual"
   },
   {
    "id": "deportivo-madryn-gimnasia-jujuy-reducido",
@@ -1157,8 +1142,7 @@
     "Como el equipo municipal estará abocado al operativo, las castraciones quedan suspendidas desde el sábado 28 de noviembre hasta el martes 2 de diciembre inclusive."
    ],
    "arte": "ciudad",
-   "tema": "Rabia en Madryn",
-   "lugar": "lado"
+   "tema": "Rabia en Madryn"
   },
   {
    "id": "madryn-preparativos-temporada-verano",
