@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "canotaje-provincial-cierre-gaiman",
+   "fecha": "2026-11-29T08:07:00-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Camwy Kayak de Gaiman se quedó con el Campeonato Provincial de Canotaje",
+   "bajada": "La cuarta y última fecha se corrió en el Río Chubut, en Gaiman, con una gran cantidad de participantes en todas las categorías.",
+   "cuerpo": [
+    "Con la cuarta fecha disputada en aguas del Río Chubut, en Gaiman, terminó el Campeonato Provincial de Canotaje, organizado en conjunto por los clubes Regatas de Rawson, Náutico de Puerto Madryn, Bigornia de Rawson y Camwy Kayak de Gaiman.",
+    "También participó otra vez el SUP, una disciplina que viene sumando cada vez más deportistas, con una presencia de hombres y mujeres casi pareja.",
+    "Al terminar las pruebas se entregaron los premios, y la institución ganadora del campeonato fue Camwy Kayak, de Gaiman. Los organizadores destacaron el trabajo en conjunto de los clubes y anticiparon que el torneo tendrá continuidad en la temporada 2027."
+   ],
+   "arte": "valle",
+   "tema": "Canotaje"
+  },
+  {
+   "id": "talleres-juniors-obras-sum-vestuarios",
+   "fecha": "2026-11-29T08:06:59-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Chubut Deportes supervisó las obras del SUM y los vestuarios de Talleres Juniors en Comodoro",
+   "bajada": "Funcionarios de Chubut Deportes recorrieron el club y se reunieron con su presidente para seguir los trabajos financiados por el Plan Galina.",
+   "cuerpo": [
+    "El gerente general de Chubut Deportes, Mariano Ferro, y el gerente de Legales, Federico Landau, recorrieron instituciones de Comodoro Rivadavia para controlar el avance de las obras que los clubes ejecutan con aportes del Plan Integral de Infraestructura Deportiva, incluido en el Plan Galina.",
+    "En el Club Atlético Talleres Juniors se reunieron con su presidente, Julio Martín Naduan, para seguir los trabajos de refacción del SUM y de puesta en valor de las instalaciones.",
+    "El proyecto incluye pintura interior del salón y sus dependencias, pintura exterior en el sector de vestuarios e impermeabilización de los techos de los vestuarios del equipo local, el visitante y los árbitros.",
+    "También prevé nuevos equipos de calefacción con la abertura para su casilla y la renovación de la fachada con placas de fibrocemento en los colores del club, para evitar deterioros y ofrecer espacios más seguros y confortables."
+   ],
+   "arte": "cancha",
+   "tema": "Plan Galina"
+  },
+  {
    "id": "hockey-regional-sub-14-jornada-final",
    "fecha": "2026-11-29T07:06:24-03:00",
    "sec": "deportes",
@@ -1342,36 +1373,6 @@
    ],
    "arte": "escenario",
    "tema": "Teatro"
-  },
-  {
-   "id": "yoel-hernandez-republica-folklore",
-   "fecha": "2026-11-27T23:07:35-03:00",
-   "sec": "ultimas",
-   "ciudad": "El Maitén",
-   "titulo": "El maitenense Yoel Hernández tocó en el República Folklore ante unas 70.000 personas",
-   "bajada": "El artista participó del festival que encabeza Soledad Pastorutti, el 21 y 22 de noviembre en el Parque de la Ciudad, en Buenos Aires.",
-   "cuerpo": [
-    "El músico de El Maitén Yoel Hernández se presentó en el República Folklore, realizado el 21 y 22 de noviembre en el Parque de la Ciudad, en Villa Soldati. El encuentro reunió a unas 70.000 personas, 35.000 por jornada.",
-    "El sábado 21 actuó en La Pulpeña, un sector con formato de peña y guitarreada, donde compartió bloque con los payadores Gaboto-Tokar e invitó a escena a Miguelito Ibáñez. Al día siguiente integró la programación central, en una grilla con Soledad Pastorutti, Abel Pintos y Cazzu.",
-    "Llegó al festival luego de estrenar su chamamé \"La lluvia en el fuego\" y de cerrar en Chubut su gira \"Uniendo Pueblos\", que lo llevó a lugares adonde no suelen ir artistas reconocidos."
-   ],
-   "arte": "escenario",
-   "tema": "Música"
-  },
-  {
-   "id": "musica-al-paso-costanera-madryn",
-   "fecha": "2026-11-27T23:07:34-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "\"Música al paso\" llenó de música la costanera de Puerto Madryn",
-   "bajada": "La propuesta gratuita armó nueve estaciones musicales en un recorrido de 3,5 kilómetros, del Playón Recreativo al Parador de la Bajada 9.",
-   "cuerpo": [
-    "Puerto Madryn vivió el lunes 23 de noviembre una nueva edición de \"Música al paso\", dentro de la Semana de la Música. Entre las 17.30 y las 23.30, distintos puntos de la costanera funcionaron como escenarios al aire libre con artistas de la ciudad.",
-    "El público pudo recorrer caminando, trotando o en bicicleta las nueve estaciones, con estilos que fueron de la percusión y los ritmos brasileños al folklore, la música coral, el groove y la electrónica.",
-    "Participaron Volcán Activo, Matías Rodríguez, el Coro Estable Municipal dirigido por Diego Lacunza, la Orquesta Yayau, Groovefela y Samba Na Praia, junto a los DJ Pich, Doble Aa, Brian Kuhn y Nolbert."
-   ],
-   "arte": "escenario",
-   "tema": "Semana de la Música"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

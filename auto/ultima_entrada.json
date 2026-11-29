@@ -1,60 +1,45 @@
 {
  "notas": [
   {
-   "id": "esquel-curso-sanitarias-barrio-estacion",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Formación en oficios",
-   "titulo": "Esquel: alumnos del curso de instalaciones sanitarias practicaron en una casa del Barrio Estación",
-   "bajada": "La capacitación de la UNPSJB, la Cooperativa 16 de Octubre y el Municipio combina formación técnica con arreglos en viviendas de vecinos.",
+   "id": "talleres-juniors-obras-sum-vestuarios",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Plan Galina",
+   "titulo": "Chubut Deportes supervisó las obras del SUM y los vestuarios de Talleres Juniors en Comodoro",
+   "bajada": "Funcionarios de Chubut Deportes recorrieron el club y se reunieron con su presidente para seguir los trabajos financiados por el Plan Galina.",
    "cuerpo": [
-    "Los estudiantes del curso de Auxiliar de Instalaciones Sanitarias Domiciliarias realizaron tareas prácticas en una vivienda del Barrio Estación de Esquel, acompañados por sus instructores.",
-    "Trabajaron en el mantenimiento, la reparación y la adecuación de redes de agua y desagües. La capacitación la impulsan la Universidad Nacional de la Patagonia San Juan Bosco, la Cooperativa 16 de Octubre y la Municipalidad de Esquel.",
-    "La propuesta se desarrolla en distintos puntos de la ciudad y busca que los cursantes ganen experiencia en situaciones reales antes de terminar la formación, a la vez que mejora las condiciones sanitarias de los hogares asistidos."
+    "El gerente general de Chubut Deportes, Mariano Ferro, y el gerente de Legales, Federico Landau, recorrieron instituciones de Comodoro Rivadavia para controlar el avance de las obras que los clubes ejecutan con aportes del Plan Integral de Infraestructura Deportiva, incluido en el Plan Galina.",
+    "En el Club Atlético Talleres Juniors se reunieron con su presidente, Julio Martín Naduan, para seguir los trabajos de refacción del SUM y de puesta en valor de las instalaciones.",
+    "El proyecto incluye pintura interior del salón y sus dependencias, pintura exterior en el sector de vestuarios e impermeabilización de los techos de los vestuarios del equipo local, el visitante y los árbitros.",
+    "También prevé nuevos equipos de calefacción con la abertura para su casilla y la renovación de la fachada con placas de fibrocemento en los colores del club, para evitar deterioros y ofrecer espacios más seguros y confortables."
    ],
-   "foto": "agua",
+   "foto": "futbol",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-11-28-21-59-0-avanza-la-instancia-practica-del-curso-de-instalaciones-sanitarias-domiciliarias"
-  },
-  {
-   "id": "trelew-choque-moto-auto-25-de-mayo",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Siniestros viales",
-   "titulo": "Trelew: un motociclista de 24 años fue al hospital tras chocar con un auto",
-   "bajada": "El choque ocurrió el sábado a la mañana en 25 de Mayo y Burmeister; la Policía informó que las lesiones no eran graves.",
-   "cuerpo": [
-    "Un joven de 24 años que conducía una moto Motomel de 150 cc fue trasladado al hospital con dolores en la cadera, una rodilla y el codo izquierdo, luego de chocar con un Chevrolet Corsa en una esquina de la zona sudoeste de Trelew.",
-    "El hecho fue el sábado, alrededor de las 10.30, en 25 de Mayo y Burmeister, en el límite entre los barrios Malvinas y Abel Amaya. El auto era conducido por un jubilado de 66 años.",
-    "Según la comisaría interviniente, a ambos conductores se les hizo la prueba de alcoholemia y dio negativo. La Policía indicó después que las lesiones del motociclista no eran de gravedad."
-   ],
-   "foto": "accidente",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-11-28-21-57-0-motociclista-lesionado-en-choque-en-esquina"
-  },
-  {
-   "id": "hockey-regional-sub-14-jornada-final",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Hockey",
-   "titulo": "Hockey: este domingo se definen las campeonas del Regional Sub 14 en Trelew y Gaiman",
-   "bajada": "Veintidós equipos de la Patagonia llegan a la última jornada del torneo, con finales de las categorías A, B y C.",
-   "cuerpo": [
-    "El Campeonato Regional de Clubes Sub 14 Damas entra este domingo en su tramo final en las canchas de Trelew y Gaiman, con la participación de 22 equipos de distintos puntos de la Patagonia.",
-    "El torneo lo organizan la Confederación Argentina de Hockey y la Asociación de Hockey Valle del Chubut. Se jugarán las finales de las categorías A, B y C, además de cuadrangulares. La actividad comienza a las 8.30 y la Cancha 1 será el escenario principal.",
-    "En la categoría A, el campeón logrará el ascenso al Campeonato Argentino B y también se definirá el descenso al Regional B. Los partidos de la jornada final podrán seguirse en vivo por YouTube."
-   ],
-   "foto": null,
    "arte": "cancha",
-   "origen": "https://canal12web.com/el-regional-sub-14-de-hockey-llega-a-su-jornada-final-este-domingo-se-definen-las-campeonas/"
+   "origen": "https://www.elchubut.com.ar/deportes/2026-11-28-20-56-0-el-club-talleres-juniors-de-comodoro-en-pleno-crecimiento"
+  },
+  {
+   "id": "canotaje-provincial-cierre-gaiman",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "tema": "Canotaje",
+   "titulo": "Camwy Kayak de Gaiman se quedó con el Campeonato Provincial de Canotaje",
+   "bajada": "La cuarta y última fecha se corrió en el Río Chubut, en Gaiman, con una gran cantidad de participantes en todas las categorías.",
+   "cuerpo": [
+    "Con la cuarta fecha disputada en aguas del Río Chubut, en Gaiman, terminó el Campeonato Provincial de Canotaje, organizado en conjunto por los clubes Regatas de Rawson, Náutico de Puerto Madryn, Bigornia de Rawson y Camwy Kayak de Gaiman.",
+    "También participó otra vez el SUP, una disciplina que viene sumando cada vez más deportistas, con una presencia de hombres y mujeres casi pareja.",
+    "Al terminar las pruebas se entregaron los premios, y la institución ganadora del campeonato fue Camwy Kayak, de Gaiman. Los organizadores destacaron el trabajo en conjunto de los clubes y anticiparon que el torneo tendrá continuidad en la temporada 2027."
+   ],
+   "foto": "canotaje",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-11-28-20-45-0-culmino-el-campeonato-provincial-de-canotaje"
   }
  ],
  "descartadas": [
-  "https://www.opisantacruz.com.ar/2026/11/29/corte-total-de-luz-en-rio-gallegos-este-domingo-de-6-a-13-horas/",
-  "https://www.elchubut.com.ar/policiales/2026-11-28-21-56-0-auto-sin-control-tras-un-choque-fue-a-derribar-paredon-de-una-vivienda-y-hubo-una-lesionada",
-  "https://www.elchubut.com.ar/deportes/2026-11-28-21-5-0-germinal-se-consagro-campeon-del-torneo-clausura",
-  "https://canal12web.com/river-e-independiente-se-metieron-en-semifinales-y-habra-un-clasico-por-un-lugar-en-la-final/"
+  "https://www.elchubut.com.ar/deportes/2026-11-28-21-2-0-futaleufu-impulsa-la-vida-y-la-prevencion-con-su-corrida",
+  "https://www.elchubut.com.ar/deportes/2026-11-28-20-42-0-quique-davies-enfrenta-el-mayor-desafio-deportivo",
+  "https://canal12web.com/los-pumas-cierran-el-ano-ante-escocia-en-londres/",
+  "https://canal12web.com/mes-azul-la-prevencion-del-cancer-de-prostata-comienza-con-un-control-a-tiempo/"
  ]
 }
