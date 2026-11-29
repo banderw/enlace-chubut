@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "hockey-regional-sub-14-jornada-final",
+   "fecha": "2026-11-29T07:06:24-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Hockey: este domingo se definen las campeonas del Regional Sub 14 en Trelew y Gaiman",
+   "bajada": "Veintidós equipos de la Patagonia llegan a la última jornada del torneo, con finales de las categorías A, B y C.",
+   "cuerpo": [
+    "El Campeonato Regional de Clubes Sub 14 Damas entra este domingo en su tramo final en las canchas de Trelew y Gaiman, con la participación de 22 equipos de distintos puntos de la Patagonia.",
+    "El torneo lo organizan la Confederación Argentina de Hockey y la Asociación de Hockey Valle del Chubut. Se jugarán las finales de las categorías A, B y C, además de cuadrangulares. La actividad comienza a las 8.30 y la Cancha 1 será el escenario principal.",
+    "En la categoría A, el campeón logrará el ascenso al Campeonato Argentino B y también se definirá el descenso al Regional B. Los partidos de la jornada final podrán seguirse en vivo por YouTube."
+   ],
+   "arte": "cancha",
+   "tema": "Hockey",
+   "sinFoto": true
+  },
+  {
+   "id": "trelew-choque-moto-auto-25-de-mayo",
+   "fecha": "2026-11-29T07:06:23-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un motociclista de 24 años fue al hospital tras chocar con un auto",
+   "bajada": "El choque ocurrió el sábado a la mañana en 25 de Mayo y Burmeister; la Policía informó que las lesiones no eran graves.",
+   "cuerpo": [
+    "Un joven de 24 años que conducía una moto Motomel de 150 cc fue trasladado al hospital con dolores en la cadera, una rodilla y el codo izquierdo, luego de chocar con un Chevrolet Corsa en una esquina de la zona sudoeste de Trelew.",
+    "El hecho fue el sábado, alrededor de las 10.30, en 25 de Mayo y Burmeister, en el límite entre los barrios Malvinas y Abel Amaya. El auto era conducido por un jubilado de 66 años.",
+    "Según la comisaría interviniente, a ambos conductores se les hizo la prueba de alcoholemia y dio negativo. La Policía indicó después que las lesiones del motociclista no eran de gravedad."
+   ],
+   "arte": "ciudad",
+   "tema": "Siniestros viales"
+  },
+  {
+   "id": "esquel-curso-sanitarias-barrio-estacion",
+   "fecha": "2026-11-29T07:06:22-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: alumnos del curso de instalaciones sanitarias practicaron en una casa del Barrio Estación",
+   "bajada": "La capacitación de la UNPSJB, la Cooperativa 16 de Octubre y el Municipio combina formación técnica con arreglos en viviendas de vecinos.",
+   "cuerpo": [
+    "Los estudiantes del curso de Auxiliar de Instalaciones Sanitarias Domiciliarias realizaron tareas prácticas en una vivienda del Barrio Estación de Esquel, acompañados por sus instructores.",
+    "Trabajaron en el mantenimiento, la reparación y la adecuación de redes de agua y desagües. La capacitación la impulsan la Universidad Nacional de la Patagonia San Juan Bosco, la Cooperativa 16 de Octubre y la Municipalidad de Esquel.",
+    "La propuesta se desarrolla en distintos puntos de la ciudad y busca que los cursantes ganen experiencia en situaciones reales antes de terminar la formación, a la vez que mejora las condiciones sanitarias de los hogares asistidos."
+   ],
+   "arte": "escuela",
+   "tema": "Formación en oficios"
+  },
+  {
    "id": "esquel-neonatologia-cierre-semana-prematurez",
    "fecha": "2026-11-29T04:07:04-03:00",
    "sec": "ultimas",
@@ -1326,51 +1372,6 @@
    ],
    "arte": "escenario",
    "tema": "Semana de la Música"
-  },
-  {
-   "id": "coros-municipales-madryn-concierto-fin-de-anio",
-   "fecha": "2026-11-27T23:07:33-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Los Coros Municipales de Puerto Madryn cierran el año con un concierto solidario",
-   "bajada": "Será el domingo 29 de noviembre a las 21.30 en la parroquia Sagrado Corazón de Jesús, con entrada libre.",
-   "cuerpo": [
-    "La Subsecretaría de Cultura de Puerto Madryn invita al Concierto de Fin de Año de los Coros Municipales, que reunirá a las tres agrupaciones en una noche de música, encuentro y solidaridad.",
-    "Se presentarán el Coro Infantil, dirigido por la licenciada Emilia Robles; el Coro de Jóvenes, a cargo de la licenciada Fabiana Solana, y el Coro Estable, con el profesor Diego Lacunza. El encuentro será en la parroquia Sagrado Corazón de Jesús, en Belgrano 292.",
-    "La entrada es libre y gratuita, aunque se pide a quienes asistan colaborar con elementos de higiene personal, que se destinarán a Hogares de Cristo."
-   ],
-   "arte": "escenario",
-   "tema": "Coros Municipales"
-  },
-  {
-   "id": "seros-nueva-sede-comodoro-torres",
-   "fecha": "2026-11-27T23:07:32-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Torres inauguró en Comodoro la nueva sede de Seros y un albergue para pacientes derivados",
-   "bajada": "El complejo, de unos 4.000 metros cubiertos, tiene 25 consultorios, quirófano para cirugías ambulatorias y una residencia para pacientes y acompañantes.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres, junto al presidente del ISSyS, Miguel Arnaudo, inauguró en Comodoro Rivadavia la nueva sede de Seros y el Albergue de Derivados, en el marco del Plan Galina. La obra se hizo con recursos provinciales y demandó una inversión superior a los 20 millones de dólares.",
-    "El edificio reúne en un mismo predio la atención administrativa, los servicios médicos ambulatorios y el alojamiento transitorio para pacientes derivados y sus acompañantes, una respuesta pensada para quienes deben viajar a Comodoro por tratamientos prolongados o de mayor complejidad.",
-    "La estructura tiene siete niveles. La planta baja y los dos primeros pisos concentran recepción, atención al público y oficinas administrativas; del tercero al quinto funcionan los 25 consultorios médicos y odontológicos, un vacunatorio y el sector de cirugía ambulatoria.",
-    "Torres afirmó que los afiliados \"se merecían\" una sede como esta, con consultorios, quirófano y más de once habitaciones en la residencia para que los familiares puedan acompañar a los pacientes."
-   ],
-   "arte": "ciudad",
-   "tema": "Seros"
-  },
-  {
-   "id": "trelew-encuentro-municipios-turisticos-bariloche",
-   "fecha": "2026-11-27T22:07:23-03:00",
-   "sec": "turismo",
-   "ciudad": "Trelew",
-   "titulo": "Trelew participó del Encuentro Nacional de Municipios Turísticos en Bariloche",
-   "bajada": "La secretaria de Producción, Comercio y Turismo, Andrea Rapetti, representó a la ciudad en el 33° encuentro.",
-   "cuerpo": [
-    "La Municipalidad de Trelew participó del 33° Encuentro de Municipios Turísticos y del 2° Encuentro de Legislación Turística, realizados el 26 y 27 de noviembre en San Carlos de Bariloche. La ciudad estuvo representada por la secretaria de Producción, Comercio y Turismo, Andrea Rapetti.",
-    "El encuentro reunió a autoridades, equipos técnicos y referentes del sector de distintos puntos del país para compartir experiencias de gestión, analizar problemáticas comunes y debatir herramientas para fortalecer los destinos. La primera jornada tuvo como eje la gobernanza, la inteligencia turística y la legislación."
-   ],
-   "arte": "ciudad",
-   "tema": "Turismo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

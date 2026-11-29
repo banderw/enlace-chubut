@@ -1,5 +1,60 @@
-{"notas":[
-{"id":"unpsjb-esquel-relevamiento-infraestructura","sec":"ultimas","ciudad":"Esquel","tema":"Universidad","titulo":"La UNPSJB relevó la infraestructura de su sede Esquel para planificar futuras obras","bajada":"Autoridades universitarias recorrieron las instalaciones para conocer el estado de los edificios y las necesidades de la sede.","cuerpo":["La sede Esquel de la Universidad Nacional de la Patagonia San Juan Bosco realizó una jornada de trabajo para relevar de manera integral su infraestructura edilicia. La delegada zonal, María de las Nieves González, y el jefe del Área de Mantenimiento y Servicios Generales, José María Canales, recibieron al secretario de Infraestructura, Carlos Margagliotti, y a los arquitectos José Velasco y Ricardo Cárdenas, este último director del Área de Seguridad e Higiene.","Con el acompañamiento de referentes del CEMPAT, el CONICET y el INBIES, el grupo recorrió áreas, dependencias e instalaciones para conocer de primera mano el estado de los espacios y sus principales necesidades.","Durante el encuentro se expusieron las necesidades actuales y las proyecciones para la ejecución de obras en los próximos años. Desde la Delegación Zonal valoraron la instancia como un aporte a la planificación institucional y agradecieron el compromiso de quienes participaron."],"foto":"universidad","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"escuela","origen":"https://www.elchubut.com.ar/esquel/2026-11-28-22-6-0-la-unpsjb-realizo-relevamiento-y-planificacion-de-infraestructura"},
-{"id":"esquel-biblioteca-municipal-sistema-koha","sec":"ultimas","ciudad":"Esquel","tema":"Educación","titulo":"Estudiantes de la Escuela 713 instalaron un sistema de gestión en la Biblioteca Municipal de Esquel","bajada":"Alumnos de 7º año dejaron funcionando el sistema Koha, que permitirá consultar el catálogo en línea desde cualquier lugar.","cuerpo":["Estudiantes de 7º año de la Escuela Provincial Nº 713 «Juan Abdala Chayep» terminaron sus Prácticas Profesionalizantes en la Biblioteca Pública Municipal, donde dejaron instalado y configurado el sistema de gestión bibliotecaria Koha, junto con la base de datos migrada desde Aguapey.","Con este avance, la biblioteca cuenta con un catálogo en línea que permite consultar y explorar la colección desde cualquier lugar. Desde el municipio lo definieron como «un paso muy importante hacia la modernización de nuestros servicios y la ampliación del acceso a la información».","Además, agradecieron a los estudiantes, docentes y autoridades de la escuela, y al bibliotecario y docente Andrés Chaloupka, de la Biblioteca Pedagógica Nº 3 Paulo Freire, por sus aportes técnicos durante el proceso de migración."],"foto":"escuela","arte":"escuela","origen":"https://www.elchubut.com.ar/esquel/2026-11-28-22-2-0-alumnos-de-la-escuela-713-instalaron-sistema-de-gestion-koha-en-la-biblioteca-municipal"},
-{"id":"esquel-neonatologia-cierre-semana-prematurez","sec":"ultimas","ciudad":"Esquel","tema":"Salud","titulo":"El Hospital Zonal Esquel cerró la Semana de la Prematurez con una jornada sobre el cuidado de los equipos de salud","bajada":"Neonatología y la Unidad de Alivio y Cuidados Paliativos compartieron experiencias sobre el acompañamiento emocional de los profesionales.","cuerpo":["El Servicio de Neonatología del Hospital Zonal Esquel cerró las actividades por la Semana de la Prematurez 2026 con una jornada de reflexión e intercambio junto a la Unidad de Alivio y Cuidados Paliativos de la institución.","El encuentro se centró en el abordaje integral de los recién nacidos y en el acompañamiento emocional de quienes trabajan en áreas críticas. Los integrantes de ambos servicios compartieron experiencias vinculadas a la complejidad del cuidado neonatal y abrieron un espacio de escucha y contención mutua.","Desde Neonatología destacaron la importancia de articular esfuerzos entre las áreas del hospital y agradecieron a Celeste Avalos, Carla Ojeda y José María Isla por facilitar el diálogo. «Generaron un espacio genuino que nos permitió poner en palabras lo que sentimos en nuestra labor cotidiana», señalaron."],"foto":"hospital","foto_archivo":"auto/fotos_candidatas/cand-6.jpg","arte":"ciudad","origen":"https://www.elchubut.com.ar/esquel/2026-11-28-22-1-0-servicio-de-neonatologia-del-hospital-cerro-la-semana-de-la-prematurez-con-positivo-encuentro"}
-],"descartadas":["https://www.elchubut.com.ar/rawson/2026-11-28-22-8-0-playa-union-llega-a-la-pantalla-nacional"]}
+{
+ "notas": [
+  {
+   "id": "esquel-curso-sanitarias-barrio-estacion",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Formación en oficios",
+   "titulo": "Esquel: alumnos del curso de instalaciones sanitarias practicaron en una casa del Barrio Estación",
+   "bajada": "La capacitación de la UNPSJB, la Cooperativa 16 de Octubre y el Municipio combina formación técnica con arreglos en viviendas de vecinos.",
+   "cuerpo": [
+    "Los estudiantes del curso de Auxiliar de Instalaciones Sanitarias Domiciliarias realizaron tareas prácticas en una vivienda del Barrio Estación de Esquel, acompañados por sus instructores.",
+    "Trabajaron en el mantenimiento, la reparación y la adecuación de redes de agua y desagües. La capacitación la impulsan la Universidad Nacional de la Patagonia San Juan Bosco, la Cooperativa 16 de Octubre y la Municipalidad de Esquel.",
+    "La propuesta se desarrolla en distintos puntos de la ciudad y busca que los cursantes ganen experiencia en situaciones reales antes de terminar la formación, a la vez que mejora las condiciones sanitarias de los hogares asistidos."
+   ],
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-11-28-21-59-0-avanza-la-instancia-practica-del-curso-de-instalaciones-sanitarias-domiciliarias"
+  },
+  {
+   "id": "trelew-choque-moto-auto-25-de-mayo",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Siniestros viales",
+   "titulo": "Trelew: un motociclista de 24 años fue al hospital tras chocar con un auto",
+   "bajada": "El choque ocurrió el sábado a la mañana en 25 de Mayo y Burmeister; la Policía informó que las lesiones no eran graves.",
+   "cuerpo": [
+    "Un joven de 24 años que conducía una moto Motomel de 150 cc fue trasladado al hospital con dolores en la cadera, una rodilla y el codo izquierdo, luego de chocar con un Chevrolet Corsa en una esquina de la zona sudoeste de Trelew.",
+    "El hecho fue el sábado, alrededor de las 10.30, en 25 de Mayo y Burmeister, en el límite entre los barrios Malvinas y Abel Amaya. El auto era conducido por un jubilado de 66 años.",
+    "Según la comisaría interviniente, a ambos conductores se les hizo la prueba de alcoholemia y dio negativo. La Policía indicó después que las lesiones del motociclista no eran de gravedad."
+   ],
+   "foto": "accidente",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-11-28-21-57-0-motociclista-lesionado-en-choque-en-esquina"
+  },
+  {
+   "id": "hockey-regional-sub-14-jornada-final",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Hockey",
+   "titulo": "Hockey: este domingo se definen las campeonas del Regional Sub 14 en Trelew y Gaiman",
+   "bajada": "Veintidós equipos de la Patagonia llegan a la última jornada del torneo, con finales de las categorías A, B y C.",
+   "cuerpo": [
+    "El Campeonato Regional de Clubes Sub 14 Damas entra este domingo en su tramo final en las canchas de Trelew y Gaiman, con la participación de 22 equipos de distintos puntos de la Patagonia.",
+    "El torneo lo organizan la Confederación Argentina de Hockey y la Asociación de Hockey Valle del Chubut. Se jugarán las finales de las categorías A, B y C, además de cuadrangulares. La actividad comienza a las 8.30 y la Cancha 1 será el escenario principal.",
+    "En la categoría A, el campeón logrará el ascenso al Campeonato Argentino B y también se definirá el descenso al Regional B. Los partidos de la jornada final podrán seguirse en vivo por YouTube."
+   ],
+   "foto": null,
+   "arte": "cancha",
+   "origen": "https://canal12web.com/el-regional-sub-14-de-hockey-llega-a-su-jornada-final-este-domingo-se-definen-las-campeonas/"
+  }
+ ],
+ "descartadas": [
+  "https://www.opisantacruz.com.ar/2026/11/29/corte-total-de-luz-en-rio-gallegos-este-domingo-de-6-a-13-horas/",
+  "https://www.elchubut.com.ar/policiales/2026-11-28-21-56-0-auto-sin-control-tras-un-choque-fue-a-derribar-paredon-de-una-vivienda-y-hubo-una-lesionada",
+  "https://www.elchubut.com.ar/deportes/2026-11-28-21-5-0-germinal-se-consagro-campeon-del-torneo-clausura",
+  "https://canal12web.com/river-e-independiente-se-metieron-en-semifinales-y-habra-un-clasico-por-un-lugar-en-la-final/"
+ ]
+}
