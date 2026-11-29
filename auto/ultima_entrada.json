@@ -1,35 +1,85 @@
 {
  "notas": [
   {
-   "id": "empanadas-picuru-trelew-cuatro-decadas",
-   "sec": "ultimas",
+   "id": "charlas-eclipse-anular-2027-trelew",
+   "sec": "turismo",
    "ciudad": "Trelew",
-   "tema": "Gastronomía",
-   "titulo": "Las Empanadas del Picurú cumplen cuatro décadas como un clásico de Trelew",
-   "bajada": "El emprendimiento familiar nació en 1986 en un garage y hoy está en manos de la segunda generación de la familia Bertucci.",
+   "tema": "Eclipse 2027",
+   "titulo": "Chubut inicia un ciclo de charlas rumbo al eclipse solar anular de febrero de 2027",
+   "bajada": "La primera se hará el jueves 3 de diciembre en Trelew, con la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo.",
    "cuerpo": [
-    "Las Empanadas del Picurú nacieron en 1986, cuando Oscar Bertucci y su esposa llegaron desde Buenos Aires a la Patagonia con la intención de empezar de nuevo. Amigos de la familia que los recibieron en Trelew les recomendaron elaborar empanadas en un garage, sin recursos y sin tener definido a qué dedicarse.",
-    "«Mis viejos huyeron de Buenos Aires, vinieron para la Patagonia. No tenían un solo peso y les recomendaron hacer empanadas en un garage», recordó Homero Bertucci, actual titular del negocio. Con el tiempo alquilaron una casa y un departamento, y en 1990 instalaron su propio local en la calle Lezama. Más tarde pasaron por Soberanía Nacional, un patio de comidas y la esquina de Mitre y Centenario, donde estuvieron 11 años. Desde 2013 funcionan en su ubicación actual.",
-    "Los cuatro gustos más pedidos son carne picante, carne suave, pollo y jamón y queso, y la humita aparece como una alternativa que suelen elegir los más chicos. Bertucci también repasó la canción con la que la banda Falsa Cubana le rindió homenaje al negocio."
+    "El Gobierno del Chubut, a través de la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo y Áreas Protegidas, realizará un ciclo de encuentros para acercar a la comunidad el conocimiento astronómico y difundir la oferta turística vinculada al eclipse solar anular del 6 de febrero de 2027.",
+    "La charla inaugural, \"Sol y Luna se encuentran en Patagonia\", será el jueves 3 de diciembre a las 18 en GOAT (Pasaje Tucumán 228, Trelew), junto a la Fundación Amigos de la Astronomía y Acrux Astroturismo. Se explicarán las características del fenómeno, las condiciones de la provincia para verlo y cómo observarlo de manera segura.",
+    "El eclipse anular ocurre cuando la Luna se interpone entre la Tierra y el Sol sin cubrirlo por completo y deja a la vista un \"anillo de fuego\". Fue declarado de Interés Turístico Provincial por el Gobierno y de Interés Legislativo por la Legislatura.",
+    "Las propuestas de astroturismo, que combinan observación con naturaleza, gastronomía, producción vitivinícola y patrimonio cultural, pueden consultarse en chubutpatagonia.gob.ar."
+   ],
+   "foto": "cielo",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://cholilaonline.ar/2026/11/chubut-inicia-ciclo-de-charlas-de-divulgacion-cientifica-rumbo-al-eclipse-solar-anular-de-2027.html"
+  },
+  {
+   "id": "torneo-verano-juegos-comunitarios-comodoro",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Juegos Comunitarios",
+   "titulo": "Comodoro abre la inscripción al torneo de fútbol de verano de los Juegos Comunitarios",
+   "bajada": "Se jugará en enero y hasta mediados de febrero en el Club Deportivo Portugués, para chicos y jóvenes desde los 8 años.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, a través de Comodoro Deportes, abrió la inscripción al torneo de verano de fútbol de los Juegos Comunitarios. Está destinado a niños, niñas y jóvenes desde los 8 años, sin límite de cupo, y se jugará desde los primeros días de enero hasta mediados de febrero en las instalaciones del Club Deportivo Portugués.",
+    "El titular de Comodoro Deportes, Hernán Martínez, explicó que la inscripción comienza el lunes 7, después del feriado, y que esperan superar los 40 equipos en distintas categorías. Los partidos serán los sábados de 9 a 14.",
+    "La inscripción es presencial: los delegados deben ir al Gimnasio Municipal N° 1, de lunes a viernes de 9 a 18, para retirar la planilla, completar los datos de cada jugador y presentar la documentación. Así se arma el fixture y se garantiza el seguro deportivo del programa."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-9.webp",
+   "origen": "https://cholilaonline.ar/2026/11/torneo-de-futbol-de-verano-comodoro-rivadavia.html"
+  },
+  {
+   "id": "dia-del-orgullo-comodoro-cierre-semana",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Día del Orgullo",
+   "titulo": "Comodoro cerró la Semana del Orgullo con feria, marcha y festival en el Centro Cultural",
+   "bajada": "La jornada final reunió a vecinos en una feria de emprendedores, la movilización por el centro y un festival artístico.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de la Mujer, Género y Diversidad, acompañó el cierre de la Semana del Orgullo con una jornada abierta a la comunidad. Hubo una feria de emprendedores, la tradicional movilización por las calles céntricas y un festival artístico en el Centro Cultural.",
+    "La secretaria del área, María Cativa, destacó la participación de toda la sociedad y definió la jornada como \"un día afectivo y de alegría\". Agradeció además el trabajo del equipo de Diversidad y el respaldo del Municipio a las políticas con perspectiva de género.",
+    "Durante la semana también hubo encuentros deportivos de newcom, pintada de banderas y espacios de contención y asesoramiento para familias diversas."
    ],
    "foto": null,
    "arte": "ciudad",
-   "origen": "https://canal12web.com/picuru-el-secreto-de-un-clasico-de-trelew-que-lleva-cuatro-decadas-conquistando-paladares/"
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/11/comodoro-rivadavia-conmemoro-el-dia-del-orgullo-con-una-gran-convocatoria-y-actividades-abiertas-a-la-comunidad.html"
+  },
+  {
+   "id": "chubut-preside-consejo-consultivo-dnrua",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Adopciones",
+   "titulo": "Chubut asumió la presidencia del Consejo Consultivo del Registro Único de Aspirantes a Guarda Adoptiva",
+   "bajada": "La directora general de Adopciones, Sandra Papania, conducirá el órgano federal; la vicepresidencia quedó en manos de Chaco.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través del Ministerio de Desarrollo Humano, participó de la 32° sesión del Consejo Consultivo de la Dirección Nacional del Registro Único de Aspirantes a Guarda con Fines Adoptivos (DNRUA). En la renovación de autoridades, la provincia fue elegida para presidir el organismo, a cargo de la directora general de Adopciones, Sandra Papania. La vicepresidencia será de Chaco, representada por Carolina María Estela Michielin.",
+    "El encuentro tuvo como eje la corresponsabilidad en el intercambio de información para garantizar el derecho a vivir en familia, con estrategias conjuntas entre las jurisdicciones para agilizar los procesos de vinculación y guarda adoptiva.",
+    "El director nacional de la DNRUA, Juan Menéndez Lambert, pidió que la Red Federal sea \"mucho más que un mecanismo de intercambio de información\" y se convierta en una comunidad de trabajo y cooperación."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.diariojornada.com.ar/427923/magazine/chubut_preside_el_consejo_consultivo_de_la_dnrua"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427916/politica/peronismo_bianco_cuestiono_la_suspension_de_las_paso",
-  "https://www.diariojornada.com.ar/427919/economia/ingresos_brutos_concentra_el_77_de_los_ingresos_del_pais",
-  "https://www.diariojornada.com.ar/427917/economia/ypf_eni_y_xrg_firmaran_para_el_proyecto_argentina_lng",
-  "https://www.eldiarioweb.com/2026/11/santa-cruz-un-nene-agredido-por-su-madre-fue-rescatado-por-la-policia/",
-  "https://www.eldiarioweb.com/2026/11/cumbre-del-pj-chubut-con-mensaje-de-unidad-pero-sin-definiciones/",
-  "https://www.eldiarioweb.com/2026/11/elecciones-en-espana-record-historico-de-participacion-en-las-primeras-horas-de-votacion/",
-  "https://www.eldiarioweb.com/2026/11/los-pumas-le-ganaron-a-escocia-por-el-nations-championship/",
-  "https://canal12web.com/el-lagomoto-de-1960-en-bariloche-la-ola-gigante-que-arraso-el-puerto-san-carlos-tras-el-terremoto-de-chile/",
-  "https://canal12web.com/argentina-va-por-la-clasificacion-al-mundial-2027-frente-a-canada-en-zarate/",
-  "https://cholilaonline.ar/2026/11/bautista-soria-el-nadador-de-comodoro-que-crecio-en-los-natatorios-municipales-y-llego-a-la-seleccion.html",
-  "https://cholilaonline.ar/2026/11/dura-denuncia-por-las-paso-bianco-apunto-al-gobierno-y-avalo-a-axel.html",
-  "https://cholilaonline.ar/2026/11/hasta-20-anos-de-carcel-por-malvinas-lla-apura-la-ley-y-el-quorum.html",
-  "https://cholilaonline.ar/2026/11/revelacion-vaticana-leon-xiv-sigue-a-francisco-con-otro-tono.html"
+  "https://www.diariojornada.com.ar/427918/deportes/madryn_y_brown_disputan_esta_noche_el_tercer_capitulo_de_la_final",
+  "https://www.diariojornada.com.ar/427922/politica/cottolengo_don_orione_evalua_volver_a_la_justicia_contra_el_gobierno",
+  "https://www.diariojornada.com.ar/427920/deportes/los_pumas_cerraron_el_ano_con_triunfo_sobre_escocia",
+  "https://www.elchubut.com.ar/regionales/2026-11-29-15-23-0-provincia-invirtio-mas-de-500-millones-de-pesos-en-respiradores-de-ultima-tecnologia-para-el-hospital-maria-humphreys",
+  "https://www.elchubut.com.ar/nota/2026-11-29-15-34-0-franco-colapinto-termino-decimotercero-en-el-gran-premio-de-qatar",
+  "https://www.elchubut.com.ar/nota/2026-11-29-16-2-0-los-pumas-7-s-se-quedaron-con-la-plata-en-el-seven-de-dubai",
+  "https://canal12web.com/silvio-rodriguez-cumple-80-anos-la-voz-de-la-trova-cubana-que-hizo-de-la-argentina-su-segunda-patria-artistica/",
+  "https://canal12web.com/juan-alberto-badia-a-80-anos-del-nacimiento-de-una-voz-inolvidable-que-tambien-hizo-historia-en-chubut/",
+  "https://canal12web.com/boca-y-palmeiras-se-enfrentaran-por-la-recopa-sudamericana-fechas-y-sedes-confirmadas/",
+  "https://cholilaonline.ar/2026/11/provincia-invirtio-mas-de-500-millones-de-pesos-en-respiradores-de-ultima-tecnologia-para-el-hospital-maria-humphreys.html"
  ]
 }
