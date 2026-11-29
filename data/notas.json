@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "el-maiten-vuelco-camion-chileno-leleque",
+   "fecha": "2026-11-29T18:07:46-03:00",
+   "sec": "policiales",
+   "ciudad": "El Maitén",
+   "titulo": "Un camión chileno volcó en Santa Rosa, cerca de Puente Leleque, y su conductor fue rescatado",
+   "bajada": "El chofer, único ocupante, sufrió lesiones de consideración y recibió atención médica; también se trabajó por un derrame de combustible.",
+   "cuerpo": [
+    "Cerca de las 8.47 de este domingo, la comisaría de El Maitén recibió el aviso del vuelco de un camión a la altura de Santa Rosa, en la zona de Puente Leleque.",
+    "Policías y bomberos de El Maitén encontraron un camión con acoplado, de nacionalidad chilena, volcado al costado de la ruta. Los bomberos rescataron al único ocupante, que fue atendido por personal de salud por lesiones de consideración.",
+    "En paralelo, se realizaron tareas para controlar el derrame de combustible."
+   ],
+   "arte": "ruta",
+   "tema": "Accidentes viales"
+  },
+  {
+   "id": "rawson-bonificacion-30-impuestos-vence-lunes",
+   "fecha": "2026-11-29T18:07:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: el lunes 30 vence el plazo para el 30% de descuento por pago anticipado de impuestos",
+   "bajada": "El régimen 2027 seguirá en diciembre y enero con descuentos del 20% y del 15%, respectivamente.",
+   "cuerpo": [
+    "La bonificación del 30% para contribuyentes al día estará disponible hasta este lunes 30 de noviembre inclusive. El régimen del ejercicio 2027 continuará durante diciembre, con un 20% de descuento, y en enero, con un 15%, para quienes adelanten el pago de sus tributos.",
+    "El beneficio alcanza al Impuesto Inmobiliario, al Automotor y a los demás tributos que habitualmente integran esta modalidad.",
+    "El trámite puede hacerse en las dependencias de la Secretaría de Hacienda de Rawson y Playa Unión, de lunes a viernes de 8 a 16, o desde la página web municipal, donde se generan las boletas y se consultan los importes.",
+    "Se podrá pagar en hasta seis cuotas sin interés con tarjetas 365. Para las demás tarjetas se gestionará ofrecer hasta tres cuotas sin interés; si se eligen más cuotas, los intereses los fijará el banco."
+   ],
+   "arte": "banco",
+   "tema": "Impuestos"
+  },
+  {
+   "id": "trelew-jornada-vih-plaza-independencia",
+   "fecha": "2026-11-29T18:07:44-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Jornada de prevención del VIH en la Plaza Independencia de Trelew: se hicieron 50 testeos",
+   "bajada": "La actividad \"VIHsibles Fest\" combinó testeos gratuitos de VIH y sífilis con música, charlas y feria de emprendedores.",
+   "cuerpo": [
+    "Con buena convocatoria, el Gobierno del Chubut, a través de la Secretaría de Salud, junto con el municipio de Trelew y el Hospital Zonal \"Dr. Adolfo Margara\", realizó este sábado en la Plaza Independencia una jornada preventiva por el Día Mundial de la Respuesta al VIH.",
+    "Durante el evento, llamado \"VIHsibles Fest\", los equipos de salud hicieron 50 test de VIH y sífilis, gratuitos y confidenciales, con resultados en el momento. También hubo stands de salud, charlas y asesoramiento sobre promoción y prevención de infecciones de transmisión sexual.",
+    "La propuesta fue cultural, artística y comunitaria, abierta a toda la comunidad: se presentaron grupos musicales y espectáculos, y funcionó una feria de emprendedores."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "rawson-bomberos-rescate-gato-reja",
+   "fecha": "2026-11-29T18:07:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Bomberos de Rawson liberaron a un gato que quedó atrapado en una reja",
+   "bajada": "El animal había quedado incrustado en un hierro del cerco de una vivienda del Área 16 y fue trasladado a Trelew para recibir atención veterinaria.",
+   "cuerpo": [
+    "Durante la mañana de este domingo, una dotación de Bomberos de Rawson acudió a una vivienda de calle Tomás Thomas, en el Área 16, tras el llamado de la propietaria, que encontró a un gato atrapado en la reja perimetral.",
+    "Los bomberos realizaron maniobras de corte para liberar al animal, pero uno de los hierros quedó clavado en su cuerpo, por lo que necesitó asistencia veterinaria.",
+    "Con ayuda de la Policía se ubicó a la dueña del gato y se dio intervención a la Unidad Fiscal Especializada en Ambiente y Delitos contra Animales. La veterinaria Nadia Celi examinó al felino en el lugar y luego acompañó a la fiscal Florencia Gómez en el traslado a Trelew, donde recibiría atención."
+   ],
+   "arte": "ciudad",
+   "tema": "Bomberos Rawson"
+  },
+  {
    "id": "esquel-segundo-desfile-de-carretas-jardines",
    "fecha": "2026-11-29T17:07:30-03:00",
    "sec": "ultimas",
@@ -1309,71 +1370,6 @@
    ],
    "arte": "ciudad",
    "tema": "Educación de adultos"
-  },
-  {
-   "id": "madryn-limpieza-presidente-peron-colonos-galeses",
-   "fecha": "2026-11-28T10:07:04-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: la campaña de limpieza llega a Presidente Perón y Colonos Galeses",
-   "bajada": "El lunes será el turno del barrio Presidente Perón y el martes el de Colonos Galeses, con contenedores para residuos de gran tamaño.",
-   "cuerpo": [
-    "Los vecinos de Presidente Perón y Colonos Galeses tendrán una jornada en cada barrio para descartar residuos voluminosos. La Municipalidad recibirá chatarra, maderas, escombros, neumáticos y aparatos eléctricos o electrónicos en desuso.",
-    "Los contenedores se instalarán entre las 8 y las 10 de la mañana y se retirarán a medida que se llenen, por lo que el tiempo que permanezcan en cada cuadra dependerá de cuánto tarden en completarse."
-   ],
-   "arte": "ciudad",
-   "tema": "Limpieza barrial"
-  },
-  {
-   "id": "ver-para-ser-libres-anteojos-chubut",
-   "fecha": "2026-11-28T10:07:03-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Casi 3 mil chicos y adolescentes de Chubut recibieron anteojos con el programa “Ver para Ser Libres”",
-   "bajada": "El operativo cerró este viernes con 3.324 controles oftalmológicos y 2.943 anteojos entregados a estudiantes de entre 6 y 17 años en ocho localidades de la provincia.",
-   "cuerpo": [
-    "Con 3.324 controles oftalmológicos y 2.943 anteojos entregados, terminó este viernes en Chubut el operativo del programa federal “Ver para Ser Libres”, pensado para garantizar el acceso a la salud visual de chicos y adolescentes de 6 a 17 años, mejorar sus condiciones de aprendizaje y achicar las desigualdades en la atención oftalmológica.",
-    "Durante cuatro semanas, entre el 3 y el 27 de noviembre, dos unidades móviles equipadas con tecnología oftalmológica y laboratorio óptico recorrieron ocho localidades chubutenses, atendieron a los estudiantes y les entregaron anteojos a quienes los necesitaban.",
-    "El operativo se hizo de forma conjunta entre el Gobierno del Chubut, a través del Ministerio de Desarrollo Humano, el Ministerio de Educación y la Secretaría de Salud; el Ministerio de Capital Humano de la Nación, por medio de la Secretaría Nacional de Niñez, Adolescencia y Familia; y los municipios participantes.",
-    "Una de las claves del programa es que la atención se completa en el mismo lugar: la evaluación oftalmológica, la graduación, la fabricación y la entrega de los anteojos se hacen durante la misma jornada. Así se detectan a tiempo problemas de visión que pueden afectar el rendimiento escolar, sin que la distancia o la falta de especialistas sean una barrera.",
-    "El despliegue también llegó a chicos de pequeñas localidades y parajes cercanos a los centros donde se instalaron los móviles.",
-    "La primera semana, uno de los móviles atendió en el Gimnasio Municipal de Río Senguer, del 3 al 6 de noviembre, mientras el otro trabajó del 4 al 7 en el Hospital Diadema de Comodoro Rivadavia. Después los equipos pasaron por los gimnasios municipales de Gobernador Costa y Trelew.",
-    "Entre el 16 y el 20 de noviembre la atención siguió en Trevelin, Trelew y Rawson, y la última semana el operativo cerró en el Centro Cultural de Epuyén y en la Escuela de Pesca de Puerto Madryn."
-   ],
-   "arte": "escuela",
-   "tema": "Salud visual"
-  },
-  {
-   "id": "deportivo-madryn-gimnasia-jujuy-reducido",
-   "fecha": "2026-11-28T09:07:23-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn recibe a Gimnasia de Jujuy y busca revertir la serie del Reducido",
-   "bajada": "Juega este sábado a las 20 en el Abel Sastre, tras perder 1-0 en la ida, por un lugar en las semifinales de la Primera Nacional.",
-   "cuerpo": [
-    "Deportivo Madryn enfrenta este sábado, desde las 20 en el estadio Abel Sastre, a Gimnasia y Esgrima de Jujuy por la vuelta de los cuartos de final del Reducido de la Primera Nacional. El equipo chubutense viene de perder 1-0 en la ida.",
-    "El árbitro será Joaquín Gil, con Cristian Navarro y Diego Martín como asistentes y Lucas Cavallero como cuarto árbitro.",
-    "Si Madryn gana por un gol, la clasificación se definirá según el criterio de ventaja deportiva establecido para la instancia; si gana por dos o más, avanza directo. Si hay igualdad en puntos y diferencia de gol, pasará el mejor ubicado en la tabla general.",
-    "El ganador esperará en semifinales a Atlanta, mientras que Tristán Suárez y Colón ya definieron el otro cruce."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "catalan-baja-candidatura-apoya-luque",
-   "fecha": "2026-11-28T09:07:22-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Luis Catalán se baja de la candidatura a gobernador y respaldará a Juan Pablo Luque",
-   "bajada": "El dirigente justicialista dijo que da un paso al costado en favor de la unidad del peronismo provincial.",
-   "cuerpo": [
-    "Luis Catalán anunció que no competirá por la gobernación de Chubut dentro del Partido Justicialista y que acompañará a Juan Pablo Luque, con el objetivo de contribuir a la unidad del peronismo.",
-    "Explicó que el adelantamiento del calendario electoral cambió los tiempos previstos y abre una etapa de acuerdos. «Cuando se define el calendario electoral comienza una nueva etapa: el tiempo de la tregua, de la generosidad y de la unidad», afirmó.",
-    "Catalán contó que conversó con Luque y que hablaron de construir un espacio que contemple las distintas realidades territoriales, políticas y sociales de la provincia.",
-    "Entre sus planteos, pidió que Puerto Madryn tenga una representación efectiva en la futura Legislatura, junto con Trelew, Rawson, la Cordillera y el resto de las regiones."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
