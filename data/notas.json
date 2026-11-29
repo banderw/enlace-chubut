@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "28-de-julio-escuela-139-feria-nacional-ciencias",
+   "fecha": "2026-11-29T03:06:49-03:00",
+   "sec": "ultimas",
+   "ciudad": "28 de Julio",
+   "titulo": "Alumnos de la Escuela 139 de 28 de Julio participaron de la Feria Nacional de Ciencias en Córdoba",
+   "bajada": "Dos estudiantes de 5º grado presentaron en Villa Giardino un proyecto de bolsas biodegradables bajo el nombre «Guardianes del Valle».",
+   "cuerpo": [
+    "Estudiantes de 5º grado de la Escuela 139 de 28 de Julio representaron a su localidad en la instancia nacional de la Feria de Educación, Artes, Ciencias y Tecnología, realizada en Villa Giardino, Córdoba.",
+    "Con el nombre «Guardianes del Valle», presentaron el proyecto «Celebrando conciencia ambiental: bolsas biodegradables», una propuesta que promueve el cuidado del ambiente y la sustentabilidad.",
+    "Desde el Municipio de 28 de Julio los felicitaron «por representar a su escuela y a toda nuestra comunidad en esta importante experiencia» y lo definieron como «un orgullo para 28 de Julio y un ejemplo de compromiso, creatividad y conciencia ambiental»."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "trelew-plaza-independencia-egresados-incidentes",
+   "fecha": "2026-11-29T03:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Incidentes con espuma en aerosol obligaron a intervenir a la Policía en la Plaza Independencia de Trelew",
+   "bajada": "La celebración de egresados secundarios del viernes se desordenó cuando algunos jóvenes comenzaron a arrojar espuma y los elementos alcanzaron a personas que estaban cerca.",
+   "cuerpo": [
+    "La concentración de egresados de distintos colegios en la Plaza Independencia de Trelew, que se hizo para festejar el fin del ciclo escolar, tuvo momentos de tensión durante la noche del viernes.",
+    "En medio de la multitud, el uso de aerosoles de espuma se intensificó y algunos de los elementos lanzados llegaron a vecinos que se encontraban en las inmediaciones, que debieron apartarse para evitar golpes.",
+    "Ante los incidentes, efectivos policiales intervinieron para frenar los disturbios y controlar la situación, con el objetivo de que no se agravara y de que los jóvenes pudieran continuar con el festejo."
+   ],
+   "arte": "ciudad",
+   "tema": "Egresados"
+  },
+  {
    "id": "blotta-clasifico-9no-viedma",
    "fecha": "2026-11-29T02:06:50-03:00",
    "sec": "deportes",
@@ -1341,35 +1371,6 @@
    ],
    "arte": "ciudad",
    "tema": "ADER Rawson"
-  },
-  {
-   "id": "lorenzo-march-campeon-nacional-tenis-sub16",
-   "fecha": "2026-11-27T21:07:24-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El trelewense Lorenzo March ganó el Nacional de tenis Sub16 en Neuquén",
-   "bajada": "El jugador del Trelew Tennis Club se impuso en singles y también ganó el dobles junto a Juan Paolini.",
-   "cuerpo": [
-    "Lorenzo March, del Trelew Tennis Club, ganó el 6º Nacional del año en la categoría Sub16, disputado en el Neuquén Tennis Club. En la final venció a Santino Aranda, de La Pampa, por 6/3, 4/6 y 6/4. Además, se quedó con el dobles junto a Juan Paolini, de Río Negro, por 7/6 y 6/3.",
-    "En Sub14 damas, Agustina Viglione, de Trelew, y Delfina Marshall, de San Félix, fueron finalistas del dobles, que ganaron Delfina Koch e Inés Mardonez por 6/4, 4/6 y 10/5. Lucio Vulcano jugó en Sub14 varones y llegó hasta la segunda ronda.",
-    "Este sábado a las 13 comenzará en el Trelew Tennis Club el torneo de fin de año por equipos, abierto a tenistas de todas las edades. Cada equipo debe tener seis integrantes, tres damas y tres varones, y habrá premios, sorteos y pizza libre al final."
-   ],
-   "arte": "cancha",
-   "tema": "Tenis"
-  },
-  {
-   "id": "corte-luz-playa-union-3-de-abril-sabado",
-   "fecha": "2026-11-27T21:07:23-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Corte programado de luz el sábado en el norte de Playa Unión y el barrio 3 de Abril",
-   "bajada": "La interrupción será de 8 a 12 por tareas de mantenimiento en la Subestación Ramón Lista.",
-   "cuerpo": [
-    "El Servicio Eléctrico informó que este sábado 28 de noviembre, de 8:00 a 12:00, habrá un corte programado de energía para realizar tareas de mantenimiento en la Subestación Ramón Lista.",
-    "La interrupción afectará a la zona norte de Playa Unión y al barrio 3 de Abril."
-   ],
-   "arte": "noche",
-   "tema": "Corte de luz"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
