@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "trelew-auto-contra-vivienda-pecoraro",
+   "fecha": "2026-11-28T21:06:26-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un auto terminó contra una vivienda tras chocar con una camioneta",
+   "bajada": "El choque ocurrió este sábado por la tarde en la calle Pecoraro; la conductora sufrió lesiones leves.",
+   "cuerpo": [
+    "Un accidente de tránsito se registró durante la tarde de este sábado en la calle Pecoraro, entre Colombia y Costa Rica, en Trelew. Una mujer que conducía un Renault Clio chocó a una Ford Ranger que circulaba en el mismo sentido.",
+    "Tras el impacto, la conductora perdió el control del auto y terminó contra el frente de una vivienda ubicada a pocos metros. Fue asistida en el lugar y, en principio, sufrió lesiones leves.",
+    "Personal de la Seccional Segunda de Policía realizó las actuaciones correspondientes."
+   ],
+   "arte": "ciudad",
+   "tema": "Accidentes"
+  },
+  {
+   "id": "bomberos-trelew-capacitacion-equipos",
+   "fecha": "2026-11-28T21:06:25-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Bomberos Voluntarios de Trelew se capacitaron con los nuevos equipos incorporados",
+   "bajada": "El Cuerpo Activo participó de una jornada para aprender el manejo de la nueva herramienta de rescate y de otros dispositivos adquiridos por la institución.",
+   "cuerpo": [
+    "Integrantes del Cuerpo Activo de Bomberos Voluntarios de Trelew realizaron durante la tarde de este sábado una capacitación sobre el uso de los equipos que la institución incorporó recientemente.",
+    "El objetivo fue reforzar la preparación del personal y asegurar un uso correcto y seguro del nuevo equipamiento durante las intervenciones de emergencia.",
+    "La formación se centró en la herramienta T1 de la marca Holmatro, además de los equipos de inmovilización, los dispositivos de medición de presión arterial y saturación de oxígeno, y un repaso del uso del resucitador manual AMBU."
+   ],
+   "arte": "humo",
+   "tema": "Bomberos"
+  },
+  {
    "id": "liga-del-valle-clausura-ultima-fecha-resultados",
    "fecha": "2026-11-28T20:07:17-03:00",
    "sec": "deportes",
@@ -1338,38 +1368,6 @@
    ],
    "arte": "mar",
    "tema": "Lobos marinos"
-  },
-  {
-   "id": "noche-magica-deporte-comodoro-2026",
-   "fecha": "2026-11-27T20:07:43-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "La Noche Mágica del Deporte de Comodoro será el 7 de diciembre en el Club Huergo",
-   "bajada": "APreDe presentó la edición 2026, que suma nuevas distinciones y mantiene la Mara Dorada y el Choique Patagónico.",
-   "cuerpo": [
-    "La Noche Mágica del Deporte 2026 se hará el 7 de diciembre a las 21 en el Club Huergo de Comodoro Rivadavia. La presentó la Asociación de Periodistas Deportivos (APreDe) en una conferencia en el Hotel Deportivo de Kilómetro 3, con su presidente, Osvaldo Bonino, el titular de Comodoro Deportes, Hernán Martínez, y el concejal Marcos Panquilto. El evento fue declarado de interés municipal.",
-    "Este año se suman dos premios: al mejor dirigente deportivo de la ciudad y al mejor club en la atención a la prensa. Se mantienen la Mara Dorada al deportista del año y el Choique Patagónico al embajador deportivo.",
-    "Los candidatos a embajador, elegido por voto secreto de los periodistas, son el Club Gimnasia de Esgrima, campeón de la Liga Nacional de Básquetbol, Anthony Guzmán (kickboxing), Ignacio Montenegro (motociclismo), Agustina Todoroff (waterpolo), Emma Díaz París (fútbol femenino), Moira Miranda (triatlón) y Valentina Ramos Mercegué (gimnasia aeróbica).",
-    "Habrá además reconocimientos a trayectorias, entre ellos a Carlos Portas, Manuel Álvarez, Mario Amado, José Avilés, Alejandro Rementería, el periodista Alberto Dias y el plantel de Huracán del '76, a 50 años de aquel equipo."
-   ],
-   "arte": "cancha",
-   "tema": "Noche Mágica"
-  },
-  {
-   "id": "gualjaina-gano-juicio-camioneta-municipal",
-   "fecha": "2026-11-27T20:07:42-03:00",
-   "sec": "politica",
-   "ciudad": "Gualjaina",
-   "titulo": "Gualjaina ganó un juicio por $40 millones tras el choque de una camioneta municipal",
-   "bajada": "La Justicia hizo lugar a la demanda del municipio por los daños de un accidente ocurrido en 2022 sobre la Ruta A12.",
-   "cuerpo": [
-    "La Municipalidad de Gualjaina obtendrá 40 millones de pesos como reparación por los daños de un accidente de tránsito ocurrido el 15 de febrero de 2022. Ese día la secretaria de Gobierno, Claudia Taux, viajaba a Esquel por gestiones oficiales en una camioneta Ford Ranger del municipio.",
-    "El choque fue frontal, a unos 20 kilómetros de la localidad, en un tramo recto de la Ruta A12, de ripio y sin demarcación de carriles. Un Renault Clío que circulaba en sentido contrario invadió el sector por el que iba la camioneta, que quedó destruida.",
-    "No hubo testigos y ambos conductores viajaban solos, por lo que el desafío fue reconstruir la mecánica del accidente. Los abogados de Esquel Fabián Pasquini y Juan Martín Muñoz Rodríguez, contratados por el municipio, lograron acreditar que el conductor del Clío había invadido la calzada contraria.",
-    "El intendente Marcelo Limarieri sostuvo que “defender el patrimonio municipal es defender el patrimonio de todos los vecinos de Gualjaina”."
-   ],
-   "arte": "ruta",
-   "tema": "Gualjaina"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
