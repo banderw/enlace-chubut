@@ -1,47 +1,118 @@
 {
  "notas": [
   {
-   "id": "sastre-futuro-politico-madryn",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Elecciones 2027",
-   "titulo": "Sastre evitó confirmar candidatos en Madryn y reafirmó su pertenencia al peronismo",
-   "bajada": "El intendente habló de la incertidumbre del justicialismo de cara a las elecciones del 21 de marzo y mencionó a posibles figuras con continuidad política.",
+   "id": "hospital-humphreys-14-respiradores",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Salud pública",
+   "titulo": "El Hospital Humphreys de Trelew incorporó 14 respiradores nuevos para terapia intensiva",
+   "bajada": "El Gobierno provincial invirtió más de 500 millones de pesos en ventiladores mecánicos para las unidades de adultos y pediátrica del hospital.",
    "cuerpo": [
-    "El intendente de Puerto Madryn, Gustavo Sastre, se refirió al escenario político local en un momento en que el peronismo todavía no tiene candidatos confirmados para las elecciones del 21 de marzo. \"Necesitamos gente honesta, con compromiso y con ganas de trabajar por todos los madrynenses\", expresó.",
-    "Sastre nombró a Martín Ebene, Leila Zanette y Hernán Tórtola como dirigentes que podrían tener continuidad en la política de la ciudad, aunque evitó dar definiciones sobre quiénes serán los postulantes.",
-    "Al hablar de sus diferencias con otros dirigentes del peronismo, señaló que no comparte determinadas formas de conducción. \"Soy justicialista, soy afiliado al Partido Justicialista, tengo las convicciones de justicialista\", remarcó.",
-    "Para cerrar, dijo que los funcionarios deben ponerse a trabajar: \"El pueblo nos dio una responsabilidad y eligió lo que eligió\"."
+    "El Hospital de Alta Complejidad “María Humphreys” de Trelew sumó 14 respiradores de última tecnología, destinados a la Unidad de Terapia Intensiva y a la Unidad de Cuidados Intensivos Pediátricos. La inversión del Gobierno provincial superó los 500 millones de pesos.",
+    "Se trata de ventiladores mecánicos de la línea Brina, de la empresa TECME, que permiten ventilación invasiva, con un tubo colocado en la vía aérea, y no invasiva, mediante una máscara u otra interfaz. Tienen configuraciones para pacientes adultos, pediátricos y neonatales.",
+    "Los equipos cuentan con monitoreo continuo de parámetros respiratorios y una pantalla con datos y gráficos en tiempo real. Una de sus herramientas, llamada “Pulmón Activo”, muestra cómo se expanden los pulmones, la resistencia al paso del aire y el esfuerzo inspiratorio del paciente, información que ayuda al equipo de salud a evaluar la respuesta al tratamiento.",
+    "El personal de los servicios que usarán los respiradores ya recibió la capacitación correspondiente, coordinada por especialistas de la empresa proveedora."
    ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-20-6-0-sastre-hablo-del-futuro-politico-de-madryn-y-evito-confirmar-posibles-candidatos"
+   "foto": "hospital",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/427908/magazine/el_hospital_maria_humphreys_ya_tiene_14_nuevos_respiradores_de_ultima_tecnologia"
   },
   {
-   "id": "atreverse-tandem-esquel-madryn",
+   "id": "seros-eleccion-vocales-lunes-30",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "SEROS",
+   "titulo": "Este lunes se eligen vocales de SEROS con boleta única en 138 mesas",
+   "bajada": "Votan los afiliados activos y pasivos de la obra social, de 9 a 16, con siete candidatos por el sector activo y cuatro por el pasivo.",
+   "cuerpo": [
+    "Este lunes 30 de noviembre los afiliados a la obra social SEROS elegirán a sus vocales, tanto por el sector activo como por el pasivo. Podrán votar empleados públicos y jubilados estatales, de 9 a 16.",
+    "Se utilizará boleta única de papel: una para los activos, con siete candidatos, y otra para los pasivos, con cuatro. Para la elección se habilitarán 138 mesas.",
+    "Entre las listas que compiten por el sector activo figuran, como candidatos a vocal titular, María Alejandra Soto (Fucsia), Pedro Alberto Perdomo (Blanco y Magenta), Edgardo Alberto Hompanera (Verde y Blanco), Roxana Gabriela Jara (Naranja e Índigo), Félix Guillermo Quiroga (Verde), Claudia Paola Etcheverry (Azul) y Daniel Oscar Terraza (Verde y Azul)."
+   ],
+   "foto": "edificio",
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.diariojornada.com.ar/427900/politica/todo_listo_para_la_eleccion_de_vocales_en_seros"
+  },
+  {
+   "id": "esquel-barrio-ceferino-eleccion-boleta-unica",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Boleta única",
+   "titulo": "El barrio Ceferino de Esquel eligió autoridades vecinales con boleta única por primera vez",
+   "bajada": "Tres listas compitieron en una elección barrial que se extendió hasta las 18 y que reactiva una Junta Vecinal que llevaba años sin actividad.",
+   "cuerpo": [
+    "El barrio Ceferino de Esquel renovó este domingo 29 a su conducción vecinal, con tres listas habilitadas y, por primera vez en unas elecciones barriales, el sistema de boleta única. La votación se desarrolló hasta las 18.",
+    "Las listas fueron la N° 33 (azul y verde), encabezada por Federico Avendaño; la N° 22 (roja y verde), con Walter Colinecul como candidato a presidente, y la N° 17 (celeste y blanca), con Graciela Nahuelquir a la cabeza.",
+    "Gastón Escobar, director de Juntas Vecinales de la Municipalidad, destacó el proceso de regularización de la Junta, que llevaba varios años sin actividad. No hay padrón: los vecinos de 16 años o más debían presentar DNI y un comprobante de domicilio, con al menos seis meses de residencia en el barrio. Escobar estimó una participación de entre 600 y 700 personas.",
+    "Entre los desafíos de la nueva conducción aparecen recuperar y poner en funcionamiento la sede vecinal, mejorar el control del predio, pedir más presencia policial y abordar las problemáticas de adicciones."
+   ],
+   "foto": "elecciones",
+   "arte": "cordillera",
+   "origen": "https://www.diariojornada.com.ar/427906/magazine/en_un_barrio_de_esquel_eligen_a_su_nueva_conduccion_con_boleta_unica"
+  },
+  {
+   "id": "aduana-madryn-capacitacion-k9-pseudo-fentanilo",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Discapacidad",
-   "titulo": "De Esquel a Madryn en bicicletas tándem: la travesía de Atreverse por la inclusión",
-   "bajada": "Trece personas, entre ellas ciclistas ciegos o con baja visión, completaron la séptima travesía de la iniciativa de ciclismo adaptado.",
+   "tema": "Aduana",
+   "titulo": "Puerto Madryn fue sede de una capacitación de equipos K9 de Aduana para detectar pseudo-fentanilo",
+   "bajada": "Durante cinco días, binomios de guías y perros de la Región Austral se entrenaron en puertos y espacios de alto tránsito.",
    "cuerpo": [
-    "La séptima travesía de Atreverse unió Esquel con Puerto Madryn en bicicletas tándem. El grupo, de 13 integrantes de distintos puntos del país, partió el 18 de noviembre y pasó por Tecka, Paso de Indios, Las Plumas, Los Altares, Dolavon y Trelew antes de llegar a destino.",
-    "Participaron siete guías y seis personas ciegas o con baja visión. En el tándem, quien va adelante conduce y comunica las condiciones del camino, y quien va atrás pedalea junto a él.",
-    "El cierre fue en la Escuela 524, que trabaja con estudiantes con discapacidad visual: los viajeros compartieron su experiencia con alumnos y docentes, que además se subieron a las bicicletas.",
-    "Sofía Nadal, llegada desde Tucumán, contó que el objetivo de Atreverse es recorrer todas las rutas argentinas. \"Nosotros convivimos arriba del tándem y abajo del tándem, terminamos siendo una gran familia\", resumió."
+    "Puerto Madryn fue sede de una capacitación de la Dirección General de Aduanas para los equipos K9 de la Región Austral. El objetivo fue incorporar la detección de pseudo-fentanilo al repertorio de los perros entrenados para identificar sustancias.",
+    "La formación se extendió por cinco días e incluyó prácticas en escenarios complejos, con circulación de personas y mercaderías, especialmente en puertos y espacios de alto tránsito. También se hicieron ejercicios para mejorar la precisión de las alertas y fortalecer el trabajo conjunto entre guías y canes.",
+    "Desde el organismo señalaron que la capacitación amplía las capacidades de detección y mejora la respuesta frente a la circulación de nuevas sustancias, en el marco de las acciones para combatir el contrabando de opioides en el país."
    ],
-   "foto": "ciclismo",
-   "arte": "ruta",
-   "origen": "https://canal12web.com/de-esquel-a-madryn-en-bicicletas-tandem-la-travesia-que-convirtio-la-inclusion-en-una-experiencia-compartida/"
+   "foto": "perro",
+   "arte": "puerto",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-58-0-la-aduana-capacito-en-madryn-a-equipos-k9-para-detectar-pseudo-fentanilo"
+  },
+  {
+   "id": "chubut-ventas-supermercados-septiembre-2026",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Consumo",
+   "titulo": "Las ventas en supermercados de Chubut cayeron 1,5% en septiembre y acumulan una baja de 4,7% en el año",
+   "bajada": "La caída fue menor que el promedio nacional del mes, que fue de 3%, aunque en los nueve meses el retroceso provincial supera al del país.",
+   "cuerpo": [
+    "Las ventas en supermercados de Chubut registraron en septiembre de 2026 una caída real interanual del 1,5%, mientras que en los primeros nueve meses del año el retroceso fue del 4,7% frente al mismo período de 2025. Surge de un relevamiento de la consultora Politikon Chaco, basado en la Encuesta de Supermercados del INDEC.",
+    "En septiembre, las cadenas de la provincia facturaron $74.881 millones. El resultado quedó por encima del promedio nacional, que tuvo una baja del 3%, y ubicó a Chubut entre las jurisdicciones con menores retrocesos, detrás de Tierra del Fuego (-0,2%), San Luis (-0,6%), Santa Cruz (-0,7%), Córdoba (-0,9%) y Jujuy (-1,2%). Solo cuatro distritos cerraron el mes con variaciones positivas.",
+    "Entre enero y septiembre, en cambio, la caída chubutense del 4,7% fue mayor que la del total del país, que fue del 2,9%. En ese período las ventas de las cadenas de la provincia sumaron $647.391 millones."
+   ],
+   "foto": "comercio",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/chubut-ventas-en-supermercados-cayeron-15-en-septiembre-y-acumulan-un-retroceso-del-47-en-el-ano/"
+  },
+  {
+   "id": "madryn-detenido-obra-construccion-maza",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Policiales",
+   "titulo": "Puerto Madryn: detuvieron a un joven que ingresó a una obra en construcción y rompía una puerta con una maza",
+   "bajada": "Un policía que estaba de guardia lo vio saltar el paredón, en la calle Marcos A. Zar, junto al edificio del PAMI.",
+   "cuerpo": [
+    "Un joven de 26 años fue detenido en flagrancia este sábado 28 de noviembre, alrededor de las 16.50, en Puerto Madryn, luego de saltar el muro de una obra en construcción sobre la calle Marcos A. Zar al 447, junto al PAMI.",
+    "Un efectivo de la Policía del Chubut que cumplía servicio de guardia en la zona vio cómo trepaba el paredón y, al acercarse, escuchó golpes desde el interior. Los uniformados ingresaron y lo encontraron con una maza en la mano; ya había dañado el marco de una puerta interna.",
+    "Fue trasladado a la Comisaría Primera. El encargado de la obra se presentó allí y radicó la denuncia por los daños en la carpintería del edificio. El detenido quedó a disposición de la Justicia."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-salto-un-paredon-entro-a-una-obra-en-construccion-y-fue-atrapado-con-una-maza-en-la-mano/"
   }
  ],
  "descartadas": [
-  "https://www.opisantacruz.com.ar/2026/11/29/chubut-pagara-los-sueldos-de-noviembre-entre-el-1-y-el-3-de-diciembre/",
-  "https://www.elchubut.com.ar/deportes/2026-11-28-20-39-0-no-pudo-ser-para-estudiantes-palmeiras-gano-por-la-minima-y-es-el-campeon-de-la-copa-libertadores-2026",
-  "https://www.elchubut.com.ar/deportes/2026-11-28-20-37-0-boca-recibe-a-gimnasia-en-la-bombonera",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-20-1-0-choque-triple-contra-un-poste-de-baja-tension",
-  "https://canal12web.com/golpear-burlarse-o-exponer-a-otro-cuando-una-conducta-entre-chicos-deja-de-ser-un-juego/",
-  "https://canal12web.com/boca-recibe-a-gimnasia-en-la-bombonera-con-un-lugar-en-semifinales-en-juego/",
-  "https://canal12web.com/rosario-central-recibe-a-barracas-en-busca-de-las-semifinales-del-clausura/"
+  "https://www.diariojornada.com.ar/427907/policiales/una_causa_por_drogas_se_cayo_porque_se_pudrio_la_prueba_principal",
+  "https://www.adnsur.com.ar/nam/para-la-mesa-de-fin-de-ano--cerdo-asado-a-la-naranja-con-salsa-de-caramelo_a6b0948001af8333314b9313f",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-53-0-la-universidad-nacional-de-la-patagonia-realizo-una-nueva-colacion-de-grado",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-45-0-se-realizo-una-jornada-de-concientizacion-y-prevencion-del-suicidio-en-el-aeropuerto-el-tehuelche",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-32-0-se-ponen-en-marcha-las-semifinales-del-clausura-femenino-de-la-abech",
+  "https://www.madrynahora.com/chubut/trelew-cuatro-demorados-tras-tres-peleas-callejeras-a-la-salida-de-los-boliches-durante-la-madrugada/",
+  "https://canal12web.com/torres-anuncio-becas-universitarias-viviendas-y-la-primera-estacion-de-servicio-para-lagunita-salada/",
+  "https://canal12web.com/malvinas-son-mas-de-65-las-empresas-alcanzadas-por-sanciones-por-operar-sin-autorizacion-argentina/",
+  "https://cholilaonline.ar/2026/11/base-aeronaval-almirante-zar-trelew-puertas-abiertas.html",
+  "https://cholilaonline.ar/2026/11/elecciones-2027-en-argentina-lideres-politica.html",
+  "https://cholilaonline.ar/2026/11/iglesias-evangelicas-en-argentina-crecimiento-claves.html",
+  "https://cholilaonline.ar/2026/11/river-semifinales-torneo-clausura-instituto-independiente.html"
  ]
 }
