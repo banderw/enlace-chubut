@@ -217,16 +217,19 @@
    "fecha": "2026-11-29T17:07:25-03:00",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "titulo": "Torres recorrió las obras del conducto pluvial de descarga al mar en Comodoro",
-   "bajada": "El gobernador visitó junto a funcionarios y concejales los avances de una obra provincial de más de $16.700 millones que busca reducir el riesgo de anegamientos en el sector sur.",
+   "titulo": "Plan Galina: Torres recorrió la obra del conducto pluvial de descarga al mar en Comodoro",
+   "bajada": "La obra, con fondos provinciales por más de 16.700 millones de pesos, abarcará una cuenca de más de 6.500 hectáreas y busca evitar anegamientos en el sector sur ante lluvias intensas.",
    "cuerpo": [
-    "El gobernador Ignacio Torres recorrió, acompañado por integrantes del Gabinete y concejales de Comodoro Rivadavia, los avances del nuevo Conducto Pluvial de Descarga al Mar, una obra del Plan Galina que apunta a dar una solución estructural a la evacuación de excedentes hídricos en el sector sur de la ciudad.",
-    "La licitación pública N° 06/25 está a cargo de la empresa CPC S.A., con una inversión provincial de $16.761.611.215,54 y un plazo de ejecución de 540 días corridos. Durante la visita, Torres recordó el temporal de 2017: \"fue un año para el olvido, cuando cientos de familias comodorenses perdieron absolutamente todo\". Y aseguró que \"la obra del nuevo conducto pluvial comenzó y va a finalizar, como corresponde\".",
-    "El proyecto prevé un conducto principal de hormigón armado que arranca en la intersección de las avenidas Chile, Roca y La Nación, sigue por avenida La Nación y las calles Francisco Behr y Casimiro Pella, y desemboca en el mar. Beneficiará a una cuenca de 6.595,70 hectáreas, que incluye los sistemas del Colector Roca, el Colector Chile y la nueva Descarga al Mar.",
-    "La infraestructura fue proyectada con un horizonte de 50 años e incluye cámaras de empalme, sumideros, cámaras de inspección, cañerías de enlace y la adecuación de interferencias con las redes de agua potable y cloacas."
+    "El gobernador Ignacio Torres recorrió junto a funcionarios de su Gabinete y concejales de Comodoro Rivadavia el avance de la obra del nuevo Conducto Pluvial de Descarga al Mar, que se ejecuta dentro del Plan Galina.",
+    "Se trata de una obra clave para reforzar el sistema de desagües de la ciudad, reducir el riesgo de anegamientos y dar una solución de fondo a un problema histórico: la evacuación del agua de lluvia en el sector sur. El conducto alcanzará una cuenca de más de 6.500 hectáreas.",
+    "Fue licitada mediante la Licitación Pública N° 06/25 y la ejecuta la empresa CPC S.A., con una inversión provincial de $16.761.611.215,54 y un plazo de 540 días corridos.",
+    "Durante la recorrida, Torres recordó que «2017 fue un año para el olvido, cuando cientos de familias comodorenses perdieron absolutamente todo», y sostuvo que aquella situación fue consecuencia de «una implicancia climática, pero también de la desidia y la corrupción».",
+    "«Después de tanto sufrimiento, hoy priorizamos y hacemos las obras que otros decidieron abandonar, y eso es un acto de justicia», afirmó el mandatario, y cerró: «La obra del nuevo conducto pluvial comenzó y va a finalizar, como corresponde. Van a ser los propios vecinos quienes auditen cada avance»."
    ],
    "arte": "ciudad",
-   "tema": "Plan Galina"
+   "tema": "Plan Galina",
+   "lugar": "lead",
+   "gacetilla": true
   },
   {
    "id": "chubut-preside-consejo-consultivo-dnrua",
@@ -748,8 +751,7 @@
     "Luque calificó la reunión como «muy linda» y sostuvo que son instancias que deben darse dentro del espacio antes de conformar el frente electoral. Planteó que el peronismo debe definir qué propuesta llevará a los chubutenses, con foco en recuperar el empleo y salir de la pobreza, y que quienes creen en un proyecto integrador «tienen que ir unidos»."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lead"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "pae-cerro-dragon-caida-produccion-cuencas-maduras",
