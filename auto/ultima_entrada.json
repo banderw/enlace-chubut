@@ -1,88 +1,70 @@
 {
  "notas": [
   {
-   "id": "madryn-taller-cyberbullying-escuela-42",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Educación",
-   "titulo": "Puerto Madryn: talleres sobre entornos digitales y cyberbullying llegaron a la Escuela 42",
-   "bajada": "El equipo técnico de la Subsecretaría de Niñez trabajó con alumnos de 6° grado sobre convivencia digital y prevención del hostigamiento en redes.",
+   "id": "avila-apoyo-reeleccion-torres",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Elecciones 2027",
+   "titulo": "Jorge \"Loma\" Ávila anunció que apoyará la reelección de Ignacio Torres en 2027",
+   "bajada": "El titular del sindicato petrolero y diputado nacional lo dijo ante trabajadores de la Cuenca del Golfo San Jorge y marcó distancia del peronismo.",
    "cuerpo": [
-    "El equipo técnico interdisciplinario de la Subsecretaría de Niñez, Adolescencia y Familia de la Municipalidad de Puerto Madryn realizó un taller sobre entornos digitales y cyberbullying en la Escuela N° 42. Participaron los estudiantes de 6° grado de los turnos mañana y tarde.",
-    "La jornada forma parte de un proyecto preventivo que el Municipio sostiene en instituciones de nivel inicial, primario y secundario de la ciudad, en articulación con los equipos directivos y docentes de cada establecimiento.",
-    "El encuentro fue participativo: incluyó la dinámica de los «cuadrados de papel», un debate grupal sobre casos cotidianos en redes y mensajería —con foco en la diferencia entre broma y hostigamiento, el rol de los espectadores y el pedido de ayuda a los adultos— y el armado de un afiche colectivo con palabras y dibujos de los chicos, que quedó en la escuela.",
-    "La subsecretaria María Ayelén Diogo señaló que \"el mundo digital es hoy uno de los principales espacios de socialización para nuestros chicos y chicas\" y que abordar estas temáticas permite \"desnaturalizar violencias que muchas veces se esconden detrás de una supuesta broma o un sticker\"."
+    "Jorge \"Loma\" Ávila confirmó que respaldará la reelección del gobernador Ignacio Torres en 2027. El secretario general del Sindicato del Petróleo y Gas Privado del Chubut hizo el anuncio durante un acto con trabajadores petroleros en la Cuenca del Golfo San Jorge.",
+    "\"Este secretario general ya tiene un candidato a gobernador, y ese candidato es el compañero Nacho Torres, al que vamos a reelegir\", afirmó. Explicó que su apoyo se vincula con el acompañamiento que, según señaló, recibió el sector en \"la crisis más dura que le tocó a esta industria\", que el gremio y el Gobierno provincial atravesaron juntos.",
+    "Sobre su relación con el peronismo, Ávila dijo que siempre se identificó con ese espacio, pero que fue desplazado: \"Cuando el peronismo no me quiso, me echó. Y acepto que me hayan echado\". También cuestionó a quienes, a su entender, abandonaron a los trabajadores durante la crisis.",
+    "Además defendió la actividad hidrocarburífera y valoró a las empresas que sostienen inversiones en la provincia, entre ellas Tecpetrol, Pan American Energy, ENAP y CAPSA. \"No toda la producción puede ser del Estado\", planteó, y aseguró que el sindicato seguirá peleando por la Cuenca y el empleo petrolero."
    ],
-   "foto": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-29-0-se-realizo-un-taller-sobre-entornos-digitales-y-prevencion-del-cyberbullying"
+   "foto": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "petroleo",
+   "origen": "https://www.eldiarioweb.com/2026/11/avila-confirmo-que-acompanara-a-torres-en-2027/"
   },
   {
-   "id": "madryn-muma-intervencion-25n-corpotextual",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "25N",
-   "titulo": "El MuMA de Puerto Madryn invita a una intervención colectiva en la muestra \"Corpotextual III\"",
-   "bajada": "En el marco del 25N, los visitantes podrán dejar sus escritos alrededor de las piezas de la exposición.",
-   "cuerpo": [
-    "En el marco del Día Internacional de la Eliminación de la Violencia contra la Mujer, la Subsecretaría de Cultura de Puerto Madryn invita a participar de una propuesta especial en el Museo Municipal de Arte (MuMA), a partir de la muestra \"Corpotextual III\".",
-    "La iniciativa busca generar un espacio de expresión e intercambio que incorpore las voces de quienes recorran la exposición. En la sala habrá papeles y fibrones disponibles para escribir.",
-    "Los textos se dispondrán alrededor de las piezas y formarán una trama que dialogará con las imágenes y cambiará a medida que se sumen nuevas participaciones. Así, los visitantes dejarán de ocupar un lugar solo contemplativo para ser parte activa de la experiencia.",
-    "La intención es que cada persona encuentre su propia palabra y aporte a una construcción colectiva de sentidos, con nuevas formas de diálogo a partir del arte."
-   ],
-   "foto": "museo",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-28-0-el-muma-propone-una-activacion-participativa-en-el-marco-del-25n"
-  },
-  {
-   "id": "madryn-cierre-talleres-deportes-accesibles",
+   "id": "final-abech-madryn-brown-tercer-partido",
    "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Deporte inclusivo",
-   "titulo": "Puerto Madryn cerró los talleres de Deportes Accesibles con una jornada en la playa",
-   "bajada": "Participaron chicos desde 6 años hasta adultos mayores, junto a sus familias, con postas distribuidas a lo largo de la costa céntrica.",
+   "tema": "Básquet ABECh",
+   "titulo": "Madryn y Brown juegan esta noche el tercer partido de la final de la ABECh",
+   "bajada": "La serie está 1-1 y se traslada al Luján Barrientos, con Deportivo Madryn como local desde las 21.",
    "cuerpo": [
-    "Se realizó el cierre de los talleres de Deportes Accesibles en toda la costa céntrica de Puerto Madryn. Las postas se distribuyeron a lo largo de la playa por la gran participación de personas de todas las edades.",
-    "El secretario de Deportes, Diego González, explicó: \"Celebramos el cierre de todos los talleres que tenemos en los distintos barrios. Tenemos un desarrollo territorial muy grande y a veces se hace difícil recorrer todos los lugares\". Destacó que el cierre permitió reunir a todos los profesores y a todos los chicos.",
-    "Los deportistas llegaron acompañados por sus familias y aprovecharon el buen clima y la marea alta, que también fue protagonista. González felicitó a coordinadores y profesores y dijo que hubo mucha convocatoria, con participantes de entre 6 años y adultos mayores."
+    "La final del Torneo Clausura de la ABECh tendrá esta noche su tercer capítulo, desde las 21, en el gimnasio Luján Barrientos con Deportivo Madryn de local. La serie está igualada 1-1.",
+    "En el primer partido, jugado en el Benito García, Deportivo Madryn ganó 91 a 84 y le quitó la ventaja de localía a Guillermo Brown. En el segundo, Brown se impuso 101 a 91 tras un encuentro que terminó 80-80 en el tiempo reglamentario y 90-90 en el primer suplementario; Joaquín Otiar fue una de sus figuras, con 23 puntos.",
+    "El cuarto partido será el miércoles 2 de diciembre, también a las 21 y en cancha de Madryn, y podría dar campeón si alguno llega al 3-1. Si las victorias se reparten, el quinto y decisivo se jugará el sábado 5 en el Benito García, donde Brown conserva la localía por haber terminado mejor ubicado en la fase regular."
    ],
-   "foto": "playa",
-   "arte": "playa",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-22-0-gran-cierre-de-talleres-de-deportes-accesibles-en-la-playa"
+   "foto": "basquet",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "cancha",
+   "origen": "https://canal12web.com/madryn-y-brown-vuelven-a-encontrarse-la-final-de-la-abech-se-traslada-al-lujan-barrientos/"
   },
   {
-   "id": "informe-uba-72-trabajadores-canasta-basica",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "tema": "Salarios",
-   "titulo": "Un informe de la UBA indica que el 72% de los trabajadores no alcanza a cubrir la canasta básica",
-   "bajada": "Según el Instituto Gino Germani, en el segundo trimestre de 2026 ese porcentaje ganó menos de $1.500.000, el valor de la Canasta Básica Total para una familia tipo.",
+   "id": "comodoro-jornada-salud-hombres-isidro-quiroga",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Salud",
+   "titulo": "Comodoro: jornada de atención integral para hombres en el barrio Isidro Quiroga",
+   "bajada": "La Municipalidad la organizó en el CAPS del barrio, dentro de la campaña \"Hoy me elijo\", con turnos protegidos para unas 30 personas.",
    "cuerpo": [
-    "El informe \"Precarización laboral, endeudamiento de los hogares y pobreza: hacia una desalarización pauperizada\", del Instituto Gino Germani de la UBA, reveló que en el segundo trimestre de 2026 el 72% de los trabajadores del país percibió un ingreso laboral inferior a $1.500.000, valor de la Canasta Básica Total que el Indec fija para una familia de dos adultos y dos niños.",
-    "Entre los asalariados informales, el 89% no llega a cubrirla; los sueldos promedio rondan los $762.000 en la construcción, $729.000 en el comercio y $682.000 en alojamiento y comidas. Entre los cuentapropistas de baja calificación, el 85% queda por debajo del umbral. También ganan menos que la canasta el 59% de los asalariados formales y el 63% de los cuentapropistas de alta calificación.",
-    "El estudio señala que las ramas más dinámicas —intermediación financiera, agro, minería y energía— crecieron 6,4% entre 2025 y 2026, pero emplean solo al 3,5% de los ocupados. En cambio, las actividades intensivas en empleo, que concentran al 43,5% de la fuerza laboral, muestran los mayores niveles de vulnerabilidad: servicio doméstico (98% por debajo de la canasta), alojamiento y comidas (86%), construcción (86%), comercio (80%) e industria (73%).",
-    "Con datos de la Encuesta Permanente de Hogares, el informe calcula que 3,1 millones de personas entraron a la pobreza en los aglomerados urbanos entre el segundo trimestre de 2025 y el de 2026, mientras que 2,3 millones salieron, con un saldo neto de 867.000 nuevos pobres."
+    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Salud, realizó este sábado una Jornada de Atención Integral a Hombres en el Centro de Atención Primaria de la Salud del barrio Isidro Quiroga. La propuesta se enmarcó en la campaña preventiva \"Hoy me elijo\", que promueve el autocuidado y la detección temprana.",
+    "El secretario de Salud, Jorge Espíndola, explicó que los hombres suelen postergar los controles \"por miedo a que nos digan que tenemos algo\" o por creer que no les va a pasar nada. Los pacientes pasaron primero por control de signos vitales con enfermería y luego por un médico clínico, que indicó los estudios necesarios; hubo test de infecciones de transmisión sexual y electrocardiogramas.",
+    "Cuando se requirieron estudios complementarios, se gestionaron derivaciones a la sede de calle Sarmiento o a instituciones habilitadas. Se dieron turnos protegidos para unas 30 personas, que se ocuparon todos, y quien se acercó de manera espontánea también fue atendido."
    ],
-   "foto": "trabajadores",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": "salud",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/427909/economia/el_72_de_los_trabajadores_no_cubre_la_canasta_basica"
+   "origen": "https://cholilaonline.ar/2026/11/el-municipio-realizo-una-jornada-de-salud-integral-para-hombres-en-isidro-quiroga.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427910/deportes/arbe_impuso_condiciones_en_los_10k_de_puerto_madero",
-  "https://www.diariojornada.com.ar/427912/policiales/las_consecuencias_de_una_falla_del_estado_no_pueden_cargarse_a_un_imputado",
-  "https://www.diariojornada.com.ar/427913/politica/funcionarias_de_adorni_usaron_tarjetas_del_estado_para_sus_compras",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-19-31-0-el-stj-confirmo-la-prision-perpetua-para-braian-chazarreta-por-el-femicidio-transversal-de-su-suegra",
-  "https://canal12web.com/madryn-salto-un-paredon-entro-a-una-obra-y-lo-atraparon-con-una-maza-en-la-mano/",
-  "https://canal12web.com/espana-define-su-futuro-politico-en-las-urnas-sanchez-busca-la-reeleccion-frente-al-avance-de-la-derecha/",
-  "https://canal12web.com/merino-la-base-es-parte-de-trelew-y-de-su-proyecto-de-desarrollo-logistico/",
-  "https://canal12web.com/el-72-de-los-trabajadores-gana-menos-de-lo-necesario-para-cubrir-la-canasta-basica/",
-  "https://cholilaonline.ar/2026/11/cronograma-pago-chubut-cuando-cobran-haberes-noviembre-jubilados-activos.html",
-  "https://cholilaonline.ar/2026/11/chubut-entregaron-anteojos-gratuitos-ninos-adolescentes-programa-ver-para-ser-libres.html",
-  "https://cholilaonline.ar/2026/11/boca-gimnasia-lp-en-vivo-horario-canal-probables-formaciones-torneo-clausura-2026.html",
-  "https://cholilaonline.ar/2026/11/ciclismo-adaptado-en-chubut-esquel-puerto-madryn.html"
+  "https://www.diariojornada.com.ar/427911/internacional/elecciones_en_espana_sanchez_y_feijoo_ya_votaron_en_una_jornada_clave",
+  "https://www.diariojornada.com.ar/427915/internacional/un_cardenal_destaco_que_leon_xiv_sigue_el_legado_de_francisco",
+  "https://www.diariojornada.com.ar/427914/economia/oro_del_bcra_la_justicia_ordeno_medidas_y_crece_el_escandalo",
+  "https://www.eldiarioweb.com/2026/11/advierten-que-el-72-de-los-empleados-argentinos-no-llega-a-cubrir-la-canasta-basica/",
+  "https://www.eldiarioweb.com/2026/11/ypf-eni-y-xrg-firmaran-la-inversion-final-de-us50-750-millones-para-el-proyecto-argentina-lng/",
+  "https://www.eldiarioweb.com/2026/11/detenido-in-fraganti/",
+  "https://canal12web.com/chubut-invirtio-mas-de-500-millones-en-14-respiradores-de-ultima-tecnologia-para-el-hospital-de-trelew/",
+  "https://canal12web.com/franco-colapinto-partira-desde-la-14a-posicion-en-el-gran-premio-de-qatar-de-formula-1/",
+  "https://canal12web.com/los-pumas-7s-derrotaron-a-francia-y-definiran-el-titulo-del-seven-de-dubai-ante-fiji/",
+  "https://cholilaonline.ar/2026/11/trelew-con-gran-convocatoria-el-municipio-y-la-base-almirante-zar-abrieron-sus-puertas-a-la-comunidad.html",
+  "https://cholilaonline.ar/2026/11/miradas-que-conectan-provincia-y-nicadpi-llevaran-la-muestra-artistica-a-la-casa-del-chubut-en-buenos-aires.html",
+  "https://cholilaonline.ar/2026/11/la-cooperadora-del-hospital-santa-teresita-presento-el-vacunatorio-movil.html"
  ]
 }
