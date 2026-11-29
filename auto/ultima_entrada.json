@@ -1,45 +1,47 @@
 {
  "notas": [
   {
-   "id": "talleres-juniors-obras-sum-vestuarios",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Plan Galina",
-   "titulo": "Chubut Deportes supervisó las obras del SUM y los vestuarios de Talleres Juniors en Comodoro",
-   "bajada": "Funcionarios de Chubut Deportes recorrieron el club y se reunieron con su presidente para seguir los trabajos financiados por el Plan Galina.",
+   "id": "sastre-futuro-politico-madryn",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Elecciones 2027",
+   "titulo": "Sastre evitó confirmar candidatos en Madryn y reafirmó su pertenencia al peronismo",
+   "bajada": "El intendente habló de la incertidumbre del justicialismo de cara a las elecciones del 21 de marzo y mencionó a posibles figuras con continuidad política.",
    "cuerpo": [
-    "El gerente general de Chubut Deportes, Mariano Ferro, y el gerente de Legales, Federico Landau, recorrieron instituciones de Comodoro Rivadavia para controlar el avance de las obras que los clubes ejecutan con aportes del Plan Integral de Infraestructura Deportiva, incluido en el Plan Galina.",
-    "En el Club Atlético Talleres Juniors se reunieron con su presidente, Julio Martín Naduan, para seguir los trabajos de refacción del SUM y de puesta en valor de las instalaciones.",
-    "El proyecto incluye pintura interior del salón y sus dependencias, pintura exterior en el sector de vestuarios e impermeabilización de los techos de los vestuarios del equipo local, el visitante y los árbitros.",
-    "También prevé nuevos equipos de calefacción con la abertura para su casilla y la renovación de la fachada con placas de fibrocemento en los colores del club, para evitar deterioros y ofrecer espacios más seguros y confortables."
+    "El intendente de Puerto Madryn, Gustavo Sastre, se refirió al escenario político local en un momento en que el peronismo todavía no tiene candidatos confirmados para las elecciones del 21 de marzo. \"Necesitamos gente honesta, con compromiso y con ganas de trabajar por todos los madrynenses\", expresó.",
+    "Sastre nombró a Martín Ebene, Leila Zanette y Hernán Tórtola como dirigentes que podrían tener continuidad en la política de la ciudad, aunque evitó dar definiciones sobre quiénes serán los postulantes.",
+    "Al hablar de sus diferencias con otros dirigentes del peronismo, señaló que no comparte determinadas formas de conducción. \"Soy justicialista, soy afiliado al Partido Justicialista, tengo las convicciones de justicialista\", remarcó.",
+    "Para cerrar, dijo que los funcionarios deben ponerse a trabajar: \"El pueblo nos dio una responsabilidad y eligió lo que eligió\"."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-11-28-20-56-0-el-club-talleres-juniors-de-comodoro-en-pleno-crecimiento"
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-20-6-0-sastre-hablo-del-futuro-politico-de-madryn-y-evito-confirmar-posibles-candidatos"
   },
   {
-   "id": "canotaje-provincial-cierre-gaiman",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "tema": "Canotaje",
-   "titulo": "Camwy Kayak de Gaiman se quedó con el Campeonato Provincial de Canotaje",
-   "bajada": "La cuarta y última fecha se corrió en el Río Chubut, en Gaiman, con una gran cantidad de participantes en todas las categorías.",
+   "id": "atreverse-tandem-esquel-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Discapacidad",
+   "titulo": "De Esquel a Madryn en bicicletas tándem: la travesía de Atreverse por la inclusión",
+   "bajada": "Trece personas, entre ellas ciclistas ciegos o con baja visión, completaron la séptima travesía de la iniciativa de ciclismo adaptado.",
    "cuerpo": [
-    "Con la cuarta fecha disputada en aguas del Río Chubut, en Gaiman, terminó el Campeonato Provincial de Canotaje, organizado en conjunto por los clubes Regatas de Rawson, Náutico de Puerto Madryn, Bigornia de Rawson y Camwy Kayak de Gaiman.",
-    "También participó otra vez el SUP, una disciplina que viene sumando cada vez más deportistas, con una presencia de hombres y mujeres casi pareja.",
-    "Al terminar las pruebas se entregaron los premios, y la institución ganadora del campeonato fue Camwy Kayak, de Gaiman. Los organizadores destacaron el trabajo en conjunto de los clubes y anticiparon que el torneo tendrá continuidad en la temporada 2027."
+    "La séptima travesía de Atreverse unió Esquel con Puerto Madryn en bicicletas tándem. El grupo, de 13 integrantes de distintos puntos del país, partió el 18 de noviembre y pasó por Tecka, Paso de Indios, Las Plumas, Los Altares, Dolavon y Trelew antes de llegar a destino.",
+    "Participaron siete guías y seis personas ciegas o con baja visión. En el tándem, quien va adelante conduce y comunica las condiciones del camino, y quien va atrás pedalea junto a él.",
+    "El cierre fue en la Escuela 524, que trabaja con estudiantes con discapacidad visual: los viajeros compartieron su experiencia con alumnos y docentes, que además se subieron a las bicicletas.",
+    "Sofía Nadal, llegada desde Tucumán, contó que el objetivo de Atreverse es recorrer todas las rutas argentinas. \"Nosotros convivimos arriba del tándem y abajo del tándem, terminamos siendo una gran familia\", resumió."
    ],
-   "foto": "canotaje",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-11-28-20-45-0-culmino-el-campeonato-provincial-de-canotaje"
+   "foto": "ciclismo",
+   "arte": "ruta",
+   "origen": "https://canal12web.com/de-esquel-a-madryn-en-bicicletas-tandem-la-travesia-que-convirtio-la-inclusion-en-una-experiencia-compartida/"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-11-28-21-2-0-futaleufu-impulsa-la-vida-y-la-prevencion-con-su-corrida",
-  "https://www.elchubut.com.ar/deportes/2026-11-28-20-42-0-quique-davies-enfrenta-el-mayor-desafio-deportivo",
-  "https://canal12web.com/los-pumas-cierran-el-ano-ante-escocia-en-londres/",
-  "https://canal12web.com/mes-azul-la-prevencion-del-cancer-de-prostata-comienza-con-un-control-a-tiempo/"
+  "https://www.opisantacruz.com.ar/2026/11/29/chubut-pagara-los-sueldos-de-noviembre-entre-el-1-y-el-3-de-diciembre/",
+  "https://www.elchubut.com.ar/deportes/2026-11-28-20-39-0-no-pudo-ser-para-estudiantes-palmeiras-gano-por-la-minima-y-es-el-campeon-de-la-copa-libertadores-2026",
+  "https://www.elchubut.com.ar/deportes/2026-11-28-20-37-0-boca-recibe-a-gimnasia-en-la-bombonera",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-11-28-20-1-0-choque-triple-contra-un-poste-de-baja-tension",
+  "https://canal12web.com/golpear-burlarse-o-exponer-a-otro-cuando-una-conducta-entre-chicos-deja-de-ser-un-juego/",
+  "https://canal12web.com/boca-recibe-a-gimnasia-en-la-bombonera-con-un-lugar-en-semifinales-en-juego/",
+  "https://canal12web.com/rosario-central-recibe-a-barracas-en-busca-de-las-semifinales-del-clausura/"
  ]
 }
