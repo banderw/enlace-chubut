@@ -1,1 +1,29 @@
-{"notas": [{"id": "bomberos-trelew-capacitacion-equipos", "sec": "ultimas", "ciudad": "Trelew", "tema": "Bomberos", "titulo": "Bomberos Voluntarios de Trelew se capacitaron con los nuevos equipos incorporados", "bajada": "El Cuerpo Activo participó de una jornada para aprender el manejo de la nueva herramienta de rescate y de otros dispositivos adquiridos por la institución.", "cuerpo": ["Integrantes del Cuerpo Activo de Bomberos Voluntarios de Trelew realizaron durante la tarde de este sábado una capacitación sobre el uso de los equipos que la institución incorporó recientemente.", "El objetivo fue reforzar la preparación del personal y asegurar un uso correcto y seguro del nuevo equipamiento durante las intervenciones de emergencia.", "La formación se centró en la herramienta T1 de la marca Holmatro, además de los equipos de inmovilización, los dispositivos de medición de presión arterial y saturación de oxígeno, y un repaso del uso del resucitador manual AMBU."], "foto": "bomberos", "foto_archivo": "auto/fotos_candidatas/cand-1.jpg", "arte": "humo", "origen": "https://www.elchubut.com.ar/trelew/2026-11-28-20-45-0-bomberos-voluntarios-de-trelew-se-capacitaron-en-el-uso-de-los-nuevos-equipos-adquiridos"}, {"id": "trelew-auto-contra-vivienda-pecoraro", "sec": "policiales", "ciudad": "Trelew", "tema": "Accidentes", "titulo": "Trelew: un auto terminó contra una vivienda tras chocar con una camioneta", "bajada": "El choque ocurrió este sábado por la tarde en la calle Pecoraro; la conductora sufrió lesiones leves.", "cuerpo": ["Un accidente de tránsito se registró durante la tarde de este sábado en la calle Pecoraro, entre Colombia y Costa Rica, en Trelew. Una mujer que conducía un Renault Clio chocó a una Ford Ranger que circulaba en el mismo sentido.", "Tras el impacto, la conductora perdió el control del auto y terminó contra el frente de una vivienda ubicada a pocos metros. Fue asistida en el lugar y, en principio, sufrió lesiones leves.", "Personal de la Seccional Segunda de Policía realizó las actuaciones correspondientes."], "foto": "policia", "arte": "ciudad", "origen": "https://www.elchubut.com.ar/policiales/2026-11-28-19-3-0-un-accidente-de-transito-termino-con-un-auto-contra-una-vivienda-en-trelew"}], "descartadas": ["https://www.diariojornada.com.ar/427893/deportes/madryn_y_gimnasia_de_jujuy_definen_el_pase_a_semis_en_el_abel_sastre", "https://www.diariojornada.com.ar/427898/deportes/manchester_united_volvio_a_ser_goleado_y_se_hunde_en_la_zona_de_descenso", "https://www.diariojornada.com.ar/427897/deportes/los_pumas_enfrentan_a_escocia_en_londres", "https://www.diariojornada.com.ar/427894/deportes/boca_recibe_a_gimnasia_en_la_bombonera_por_un_lugar_en_las_semifinales", "https://cholilaonline.ar/2026/11/reaccion-oposicion-reves-tribunal-mar-criticas-malvinas-salida-pablo-quirno.html"]}
+{
+ "notas": [
+  {
+   "id": "madryn-gimnasia-jujuy-semifinales-reducido",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Deportivo Madryn venció 2-1 a Gimnasia de Jujuy y está en semifinales del Reducido",
+   "bajada": "El Aurinegro ganó en el Abel Sastre con goles de Luis Silba y Julián Cosi y, por ventaja deportiva, avanzó a la próxima ronda de la Primera Nacional. Ahora se mide con Atlanta.",
+   "cuerpo": [
+    "Deportivo Madryn ganó 2 a 1 como local ante Gimnasia y Esgrima de Jujuy y se clasificó para las semifinales del Torneo Reducido de la Primera Nacional. La serie se resolvió a su favor por ventaja deportiva, ya que la ida había terminado 0-1.",
+    "El equipo que dirige Luis García abrió el marcador en el primer tiempo con un gol de Luis Silba, tras una asistencia de Peinipil al punto penal. En el complemento, Julián Cosi definió con tranquilidad para ampliar la diferencia y encaminar la clasificación.",
+    "Gimnasia salió con otra actitud en el segundo tiempo, adelantó sus líneas y generó algunos momentos de preocupación, pero no logró revertir la serie.",
+    "El próximo rival del Aurinegro será Atlanta. El primer partido está previsto para el miércoles a las 19, nuevamente en Puerto Madryn."
+   ],
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/427903/deportes/madryn_le_gana_a_gimnasia_y_pasa_de_ronda"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/427875/politica/editorial__no_fingir_demencia",
+  "https://www.diariojornada.com.ar/427902/magazine/el_municipio_y_la_base_almirante_zar_abrieron_sus_puertas_a_la_comunidad",
+  "https://www.diariojornada.com.ar/427890/magazine/la_cooperadora_del_hospital_santa_teresita_presento_el_vacunatorio_movil",
+  "https://canal12web.com/deportivo-madryn-vencio-a-gimnasia-de-jujuy-y-se-metio-en-semifinales-ahora-va-por-atlanta/",
+  "https://cholilaonline.ar/2026/11/discurso-botadura-buque-pesquero-fe-en-dios-i.html"
+ ]
+}
