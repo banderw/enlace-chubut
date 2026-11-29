@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "pae-cerro-dragon-caida-produccion-cuencas-maduras",
+   "fecha": "2026-11-28T22:43:40-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "PAE advirtió por la caída de la producción en Cerro Dragón y pidió nuevas estrategias para los yacimientos maduros",
+   "bajada": "Juan Martín Bulgheroni planteó que la actividad convencional en la Cuenca del Golfo San Jorge necesita más tecnología, mejor recuperación de los reservorios y una revisión de los costos.",
+   "cuerpo": [
+    "El jefe de Gabinete de Pan American Energy, Juan Martín Bulgheroni, sostuvo que el futuro del petróleo convencional en la Cuenca del Golfo San Jorge depende de nuevas estrategias de producción, más incorporación de tecnología y una revisión de los costos operativos.",
+    "Lo dijo el jueves en el encuentro «Repensar las Cuencas Maduras», en Ushuaia, donde contó la experiencia de la compañía en Cerro Dragón, uno de los principales bloques productivos del país, con una superficie cercana a los 3.500 kilómetros cuadrados.",
+    "Bulgheroni explicó que los campos convencionales enfrentan pozos cada vez menos productivos, menos posibilidades de nuevos descubrimientos y costos de extracción en aumento, y advirtió que el declino natural de los yacimientos obliga a buscar alternativas para que los costos no condicionen la continuidad de las operaciones.",
+    "Como ejemplo, detalló que la empresa tiene una flota de 20 drones que recorren unos 2.000 pozos, 50 instalaciones y 450 inyectores en Cerro Dragón. Las imágenes se analizan con inteligencia artificial y el sistema genera automáticamente órdenes de trabajo cuando detecta un problema. Otro de los ejes es aumentar el porcentaje de hidrocarburos que se puede recuperar de los reservorios."
+   ],
+   "arte": "petroleo",
+   "tema": "Petróleo"
+  },
+  {
    "id": "madryn-gimnasia-jujuy-semifinales-reducido",
    "fecha": "2026-11-28T22:06:23-03:00",
    "sec": "deportes",
@@ -90,7 +106,8 @@
     "El próximo rival del Aurinegro será Atlanta. El primer partido está previsto para el miércoles a las 19, nuevamente en Puerto Madryn."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn"
+   "tema": "Deportivo Madryn",
+   "lugar": "lado"
   },
   {
    "id": "trelew-auto-contra-vivienda-pecoraro",
@@ -727,8 +744,7 @@
     "El ganador esperará en semifinales a Atlanta, mientras que Tristán Suárez y Colón ya definieron el otro cruce."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "catalan-baja-candidatura-apoya-luque",
@@ -1354,21 +1370,6 @@
    ],
    "arte": "ciudad",
    "tema": "Hospital Margara"
-  },
-  {
-   "id": "canotaje-provincial-cuarta-fecha-gaiman",
-   "fecha": "2026-11-27T20:07:45-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "Gaiman recibe la última fecha del Campeonato Provincial de canotaje",
-   "bajada": "La competencia, organizada por el Club Camwy Kayak, comienza a las 11 de este sábado.",
-   "cuerpo": [
-    "Este sábado desde las 11 se disputa en Gaiman la cuarta y última fecha del Campeonato Provincial de canotaje, a cargo del Club Camwy Kayak. El certamen lo organizan hace meses Regatas y Bigornia de Rawson, Náutico de Puerto Madryn y Camwy Kayak, con una fecha en cada entidad.",
-    "Tras la tercera fecha, Camwy Kayak lidera con 1.204 puntos, seguido por Regatas con 956, Náutico de Puerto Madryn con 489 y Bigornia con 128.",
-    "Un referente del Club Camwy anticipó una gran concurrencia: “En todas las fechas hemos tenido una buena concurrencia de participantes, de allí que en el cierre estimamos que nadie querrá perderse participar”."
-   ],
-   "arte": "valle",
-   "tema": "Canotaje"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
