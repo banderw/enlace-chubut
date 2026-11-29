@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "empanadas-picuru-trelew-cuatro-decadas",
+   "fecha": "2026-11-29T14:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Las Empanadas del Picurú cumplen cuatro décadas como un clásico de Trelew",
+   "bajada": "El emprendimiento familiar nació en 1986 en un garage y hoy está en manos de la segunda generación de la familia Bertucci.",
+   "cuerpo": [
+    "Las Empanadas del Picurú nacieron en 1986, cuando Oscar Bertucci y su esposa llegaron desde Buenos Aires a la Patagonia con la intención de empezar de nuevo. Amigos de la familia que los recibieron en Trelew les recomendaron elaborar empanadas en un garage, sin recursos y sin tener definido a qué dedicarse.",
+    "«Mis viejos huyeron de Buenos Aires, vinieron para la Patagonia. No tenían un solo peso y les recomendaron hacer empanadas en un garage», recordó Homero Bertucci, actual titular del negocio. Con el tiempo alquilaron una casa y un departamento, y en 1990 instalaron su propio local en la calle Lezama. Más tarde pasaron por Soberanía Nacional, un patio de comidas y la esquina de Mitre y Centenario, donde estuvieron 11 años. Desde 2013 funcionan en su ubicación actual.",
+    "Los cuatro gustos más pedidos son carne picante, carne suave, pollo y jamón y queso, y la humita aparece como una alternativa que suelen elegir los más chicos. Bertucci también repasó la canción con la que la banda Falsa Cubana le rindió homenaje al negocio."
+   ],
+   "arte": "ciudad",
+   "tema": "Gastronomía",
+   "sinFoto": true
+  },
+  {
    "id": "comodoro-jornada-salud-hombres-isidro-quiroga",
    "fecha": "2026-11-29T13:09:27-03:00",
    "sec": "cuenca",
@@ -1362,22 +1378,6 @@
    ],
    "arte": "escenario",
    "tema": "Danza"
-  },
-  {
-   "id": "san-pablo-de-valdes-paneles-solares",
-   "fecha": "2026-11-28T04:08:20-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La reserva San Pablo de Valdés ya funciona con energía solar",
-   "bajada": "Fundación Vida Silvestre Argentina instaló un sistema fotovoltaico en su reserva de Península Valdés para sostener las tareas de conservación, investigación y monitoreo.",
-   "cuerpo": [
-    "La Fundación Vida Silvestre Argentina anunció que su Reserva San Pablo de Valdés, en Península Valdés, cuenta desde ahora con un sistema de energía solar que garantiza un suministro eléctrico confiable para el trabajo que se hace en el área protegida.",
-    "La reserva abarca 7.360 hectáreas y desarrolla acciones de restauración ambiental, monitoreo científico y formación de guardaparques. La nueva instalación mejorará las condiciones de trabajo de guardaparques, investigadores y equipos técnicos.",
-    "«Contar con energía solar confiable nos permite fortalecer las tareas de conservación y monitoreo», señaló Sebastián Fermani, director de Conservación de la Fundación. La obra se hizo con el apoyo de WWF-Países Bajos, que acompaña la reserva desde sus inicios.",
-    "El proyecto se enmarca en una estrategia más amplia de incorporar energías renovables en los espacios de trabajo de la organización, que ya tiene paneles en sus oficinas de Buenos Aires."
-   ],
-   "arte": "mar",
-   "tema": "Península Valdés"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

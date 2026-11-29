@@ -1,70 +1,35 @@
 {
  "notas": [
   {
-   "id": "avila-apoyo-reeleccion-torres",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Elecciones 2027",
-   "titulo": "Jorge \"Loma\" Ávila anunció que apoyará la reelección de Ignacio Torres en 2027",
-   "bajada": "El titular del sindicato petrolero y diputado nacional lo dijo ante trabajadores de la Cuenca del Golfo San Jorge y marcó distancia del peronismo.",
+   "id": "empanadas-picuru-trelew-cuatro-decadas",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Gastronomía",
+   "titulo": "Las Empanadas del Picurú cumplen cuatro décadas como un clásico de Trelew",
+   "bajada": "El emprendimiento familiar nació en 1986 en un garage y hoy está en manos de la segunda generación de la familia Bertucci.",
    "cuerpo": [
-    "Jorge \"Loma\" Ávila confirmó que respaldará la reelección del gobernador Ignacio Torres en 2027. El secretario general del Sindicato del Petróleo y Gas Privado del Chubut hizo el anuncio durante un acto con trabajadores petroleros en la Cuenca del Golfo San Jorge.",
-    "\"Este secretario general ya tiene un candidato a gobernador, y ese candidato es el compañero Nacho Torres, al que vamos a reelegir\", afirmó. Explicó que su apoyo se vincula con el acompañamiento que, según señaló, recibió el sector en \"la crisis más dura que le tocó a esta industria\", que el gremio y el Gobierno provincial atravesaron juntos.",
-    "Sobre su relación con el peronismo, Ávila dijo que siempre se identificó con ese espacio, pero que fue desplazado: \"Cuando el peronismo no me quiso, me echó. Y acepto que me hayan echado\". También cuestionó a quienes, a su entender, abandonaron a los trabajadores durante la crisis.",
-    "Además defendió la actividad hidrocarburífera y valoró a las empresas que sostienen inversiones en la provincia, entre ellas Tecpetrol, Pan American Energy, ENAP y CAPSA. \"No toda la producción puede ser del Estado\", planteó, y aseguró que el sindicato seguirá peleando por la Cuenca y el empleo petrolero."
+    "Las Empanadas del Picurú nacieron en 1986, cuando Oscar Bertucci y su esposa llegaron desde Buenos Aires a la Patagonia con la intención de empezar de nuevo. Amigos de la familia que los recibieron en Trelew les recomendaron elaborar empanadas en un garage, sin recursos y sin tener definido a qué dedicarse.",
+    "«Mis viejos huyeron de Buenos Aires, vinieron para la Patagonia. No tenían un solo peso y les recomendaron hacer empanadas en un garage», recordó Homero Bertucci, actual titular del negocio. Con el tiempo alquilaron una casa y un departamento, y en 1990 instalaron su propio local en la calle Lezama. Más tarde pasaron por Soberanía Nacional, un patio de comidas y la esquina de Mitre y Centenario, donde estuvieron 11 años. Desde 2013 funcionan en su ubicación actual.",
+    "Los cuatro gustos más pedidos son carne picante, carne suave, pollo y jamón y queso, y la humita aparece como una alternativa que suelen elegir los más chicos. Bertucci también repasó la canción con la que la banda Falsa Cubana le rindió homenaje al negocio."
    ],
-   "foto": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "petroleo",
-   "origen": "https://www.eldiarioweb.com/2026/11/avila-confirmo-que-acompanara-a-torres-en-2027/"
-  },
-  {
-   "id": "final-abech-madryn-brown-tercer-partido",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Básquet ABECh",
-   "titulo": "Madryn y Brown juegan esta noche el tercer partido de la final de la ABECh",
-   "bajada": "La serie está 1-1 y se traslada al Luján Barrientos, con Deportivo Madryn como local desde las 21.",
-   "cuerpo": [
-    "La final del Torneo Clausura de la ABECh tendrá esta noche su tercer capítulo, desde las 21, en el gimnasio Luján Barrientos con Deportivo Madryn de local. La serie está igualada 1-1.",
-    "En el primer partido, jugado en el Benito García, Deportivo Madryn ganó 91 a 84 y le quitó la ventaja de localía a Guillermo Brown. En el segundo, Brown se impuso 101 a 91 tras un encuentro que terminó 80-80 en el tiempo reglamentario y 90-90 en el primer suplementario; Joaquín Otiar fue una de sus figuras, con 23 puntos.",
-    "El cuarto partido será el miércoles 2 de diciembre, también a las 21 y en cancha de Madryn, y podría dar campeón si alguno llega al 3-1. Si las victorias se reparten, el quinto y decisivo se jugará el sábado 5 en el Benito García, donde Brown conserva la localía por haber terminado mejor ubicado en la fase regular."
-   ],
-   "foto": "basquet",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "cancha",
-   "origen": "https://canal12web.com/madryn-y-brown-vuelven-a-encontrarse-la-final-de-la-abech-se-traslada-al-lujan-barrientos/"
-  },
-  {
-   "id": "comodoro-jornada-salud-hombres-isidro-quiroga",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Salud",
-   "titulo": "Comodoro: jornada de atención integral para hombres en el barrio Isidro Quiroga",
-   "bajada": "La Municipalidad la organizó en el CAPS del barrio, dentro de la campaña \"Hoy me elijo\", con turnos protegidos para unas 30 personas.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Salud, realizó este sábado una Jornada de Atención Integral a Hombres en el Centro de Atención Primaria de la Salud del barrio Isidro Quiroga. La propuesta se enmarcó en la campaña preventiva \"Hoy me elijo\", que promueve el autocuidado y la detección temprana.",
-    "El secretario de Salud, Jorge Espíndola, explicó que los hombres suelen postergar los controles \"por miedo a que nos digan que tenemos algo\" o por creer que no les va a pasar nada. Los pacientes pasaron primero por control de signos vitales con enfermería y luego por un médico clínico, que indicó los estudios necesarios; hubo test de infecciones de transmisión sexual y electrocardiogramas.",
-    "Cuando se requirieron estudios complementarios, se gestionaron derivaciones a la sede de calle Sarmiento o a instituciones habilitadas. Se dieron turnos protegidos para unas 30 personas, que se ocuparon todos, y quien se acercó de manera espontánea también fue atendido."
-   ],
-   "foto": "salud",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "foto": null,
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/11/el-municipio-realizo-una-jornada-de-salud-integral-para-hombres-en-isidro-quiroga.html"
+   "origen": "https://canal12web.com/picuru-el-secreto-de-un-clasico-de-trelew-que-lleva-cuatro-decadas-conquistando-paladares/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427911/internacional/elecciones_en_espana_sanchez_y_feijoo_ya_votaron_en_una_jornada_clave",
-  "https://www.diariojornada.com.ar/427915/internacional/un_cardenal_destaco_que_leon_xiv_sigue_el_legado_de_francisco",
-  "https://www.diariojornada.com.ar/427914/economia/oro_del_bcra_la_justicia_ordeno_medidas_y_crece_el_escandalo",
-  "https://www.eldiarioweb.com/2026/11/advierten-que-el-72-de-los-empleados-argentinos-no-llega-a-cubrir-la-canasta-basica/",
-  "https://www.eldiarioweb.com/2026/11/ypf-eni-y-xrg-firmaran-la-inversion-final-de-us50-750-millones-para-el-proyecto-argentina-lng/",
-  "https://www.eldiarioweb.com/2026/11/detenido-in-fraganti/",
-  "https://canal12web.com/chubut-invirtio-mas-de-500-millones-en-14-respiradores-de-ultima-tecnologia-para-el-hospital-de-trelew/",
-  "https://canal12web.com/franco-colapinto-partira-desde-la-14a-posicion-en-el-gran-premio-de-qatar-de-formula-1/",
-  "https://canal12web.com/los-pumas-7s-derrotaron-a-francia-y-definiran-el-titulo-del-seven-de-dubai-ante-fiji/",
-  "https://cholilaonline.ar/2026/11/trelew-con-gran-convocatoria-el-municipio-y-la-base-almirante-zar-abrieron-sus-puertas-a-la-comunidad.html",
-  "https://cholilaonline.ar/2026/11/miradas-que-conectan-provincia-y-nicadpi-llevaran-la-muestra-artistica-a-la-casa-del-chubut-en-buenos-aires.html",
-  "https://cholilaonline.ar/2026/11/la-cooperadora-del-hospital-santa-teresita-presento-el-vacunatorio-movil.html"
+  "https://www.diariojornada.com.ar/427916/politica/peronismo_bianco_cuestiono_la_suspension_de_las_paso",
+  "https://www.diariojornada.com.ar/427919/economia/ingresos_brutos_concentra_el_77_de_los_ingresos_del_pais",
+  "https://www.diariojornada.com.ar/427917/economia/ypf_eni_y_xrg_firmaran_para_el_proyecto_argentina_lng",
+  "https://www.eldiarioweb.com/2026/11/santa-cruz-un-nene-agredido-por-su-madre-fue-rescatado-por-la-policia/",
+  "https://www.eldiarioweb.com/2026/11/cumbre-del-pj-chubut-con-mensaje-de-unidad-pero-sin-definiciones/",
+  "https://www.eldiarioweb.com/2026/11/elecciones-en-espana-record-historico-de-participacion-en-las-primeras-horas-de-votacion/",
+  "https://www.eldiarioweb.com/2026/11/los-pumas-le-ganaron-a-escocia-por-el-nations-championship/",
+  "https://canal12web.com/el-lagomoto-de-1960-en-bariloche-la-ola-gigante-que-arraso-el-puerto-san-carlos-tras-el-terremoto-de-chile/",
+  "https://canal12web.com/argentina-va-por-la-clasificacion-al-mundial-2027-frente-a-canada-en-zarate/",
+  "https://cholilaonline.ar/2026/11/bautista-soria-el-nadador-de-comodoro-que-crecio-en-los-natatorios-municipales-y-llego-a-la-seleccion.html",
+  "https://cholilaonline.ar/2026/11/dura-denuncia-por-las-paso-bianco-apunto-al-gobierno-y-avalo-a-axel.html",
+  "https://cholilaonline.ar/2026/11/hasta-20-anos-de-carcel-por-malvinas-lla-apura-la-ley-y-el-quorum.html",
+  "https://cholilaonline.ar/2026/11/revelacion-vaticana-leon-xiv-sigue-a-francisco-con-otro-tono.html"
  ]
 }
