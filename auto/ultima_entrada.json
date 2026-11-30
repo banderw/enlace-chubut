@@ -1,100 +1,68 @@
 {
  "notas": [
   {
-   "id": "night-run-trelew-galvan-cherey",
-   "sec": "deportes",
+   "id": "satsanga-altos-san-david-trelew",
+   "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Atletismo",
-   "titulo": "Luciano Galván y Tatiana Cherey ganaron la Night Run en el centro de Trelew",
-   "bajada": "La prueba de 5 kilómetros se corrió el sábado por la noche y reunió a 174 atletas clasificados.",
+   "tema": "Música en vivo",
+   "titulo": "Satsanga se presenta el 5 de diciembre en los Altos del San David de Trelew",
+   "bajada": "La banda de Puerto Madryn tocará a las 20 en la planta alta del edificio de la Asociación San David, en San Martín 88.",
    "cuerpo": [
-    "El neuquino Luciano Galván se impuso en caballeros con un tiempo de 15 minutos y 10 segundos. Lo escoltaron el rawsense Fabricio Ligoule (15:42) y el rionegrino de Sierra Grande Juan Paz (15:53).",
-    "En damas ganó Tatiana Cherey, de Trelew, con 19:20, apenas seis segundos por delante de Vanesa Calfú (19:26). El podio lo completó la juvenil Ciria Berwyn, de Las Plumas, con 20:19.",
-    "La competencia, organizada por Eventos Deportivos Trelew, registró 174 atletas clasificados, además de quienes participaron de la marcha aeróbica de 2,5 kilómetros."
+    "Satsanga ofrecerá un concierto el sábado 5 de diciembre, a las 20, en los Altos del San David, en San Martín 88 de Trelew. Las entradas anticipadas cuestan $10.000 y en puerta, $15.000.",
+    "El grupo, cuyo nombre significa “buena compañía” en sánscrito, es una banda del Este chubutense que fusiona canciones poético-filosóficas y socioambientales con música instrumental. Su propuesta se inspira en la naturaleza y la espiritualidad y combina músicas americanas con reminiscencias de distintas culturas del mundo.",
+    "La formación está integrada por Diego Corso (voz, batería, percusión y ronroco), Ariel “Grock” Gómez (voz, bajo y guitarra), Susana Quilaqueo (violín, bandoneón y cello) y Pablo Ceriotti (guitarra, flauta y clarinete).",
+    "Con más de quince años de trayectoria, en 2018 lanzó su primer disco, “Otoño”, grabado en los estudios ION de Buenos Aires y Enroque de Puerto Madryn."
    ],
-   "foto": "corredores",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/427961/deportes/luciano_galvan_y_taty_cherey_ganaron_la_night_run"
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "arte": "escenario",
+   "origen": "https://www.diariojornada.com.ar/427950/espectaculos/satsanga_se_presentara_en_los_altos_del_san_david"
   },
   {
-   "id": "trelew-ex-distrito-militar-recuperar",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Ex Distrito Militar",
-   "titulo": "Trelew avanza para recuperar el histórico edificio del ex Distrito Militar",
-   "bajada": "El inmueble había sido incluido entre los bienes nacionales previstos para la venta; el Municipio busca que quede definitivamente en manos de la ciudad.",
+   "id": "playa-union-bandera-azul",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "tema": "Bandera Azul",
+   "titulo": "Playa Unión va por la certificación internacional Bandera Azul",
+   "bajada": "Si supera las auditorías de la temporada 2026-2027, podría izar la bandera en octubre de 2027, algo inédito en la Patagonia.",
    "cuerpo": [
-    "La Municipalidad de Trelew dio un nuevo paso para incorporar al patrimonio de la ciudad el edificio del ex Distrito Militar. Desde el inicio de la gestión del intendente Gerardo Merino se impulsan las actuaciones para preservarlo y garantizar su uso público.",
-    "El tema cobró relevancia cuando el predio fue incluido entre los bienes nacionales previstos para la venta. El Municipio sostuvo el reclamo ante los organismos nacionales y, en paralelo, la senadora nacional Edith Terenzi presentó en el Senado un proyecto de transferencia gratuita a Trelew, que obtuvo dictamen favorable. Con las gestiones ante el Ejército Argentino se habilitó una instancia para acordar las condiciones.",
-    "El secretario de Gobierno, Mario Romeo, explicó que la posición municipal se apoya en el valor histórico del edificio, su uso comunitario y las inversiones hechas para conservarlo. «Lo importante es que hoy se abrió un camino para consensuar un valor», señaló.",
-    "En el edificio funcionan hoy el Museo Municipal de Artes Visuales, dependencias de la Dirección de Turismo y otras áreas municipales."
+    "Playa Unión trabaja formalmente para aspirar a la certificación Bandera Azul, uno de los sellos ambientales más reconocidos del mundo para playas y espacios costeros. Si supera las auditorías previstas durante la temporada 2026-2027, podría izar la bandera en octubre de 2027, un caso inédito para toda la Patagonia.",
+    "La iniciativa surge del trabajo conjunto entre la fundación Sin Azul No Hay Verde, autoridades municipales, organizaciones locales y organismos vinculados a la educación ambiental y la gestión costera.",
+    "El proyecto se apoya en años de trabajo de la fundación en la costa chubutense. Sus impulsores explicaron que el vínculo con el municipio de Rawson se fortaleció con talleres sobre contaminación marina y microplásticos y jornadas de limpieza costera con estudiantes y vecinos."
    ],
-   "foto": "edificio",
-   "arte": "ciudad",
+   "foto": "playa",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-29-21-2-0-trelew-da-un-paso-clave-para-recuperar-el-historico-ex-distrito-militar-y-preservarlo-para-la-ciudad"
+   "arte": "playa",
+   "origen": "https://www.diariojornada.com.ar/427953/sapiens/playa_union_busca_la_certificacion_internacional_bandera_azul"
   },
   {
-   "id": "regalias-petroleras-chubut-suben-produccion-cae",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Petróleo",
-   "titulo": "Chubut cobró 19,1% más en regalías petroleras pese a que cayó la producción",
-   "bajada": "Entre febrero y septiembre la Provincia percibió 273,67 millones de dólares, mientras su peso en el reparto nacional bajó 5,2 puntos.",
+   "id": "camarones-festival-ballena-jorobada",
+   "sec": "turismo",
+   "ciudad": "Camarones",
+   "tema": "Ballena jorobada",
+   "titulo": "Camarones cerró el Festival de la Ballena Jorobada con arte y educación ambiental",
+   "bajada": "Durante tres días, del 27 al 29 de noviembre, la comunidad compartió talleres, charlas y música en vivo.",
    "cuerpo": [
-    "Según los registros de la Secretaría de Energía de la Nación, entre febrero y septiembre de 2026 las regalías petroleras de Chubut crecieron 19,1% interanual en dólares: 273,67 millones contra 229,76 millones del mismo período de 2025, una diferencia de 43,91 millones.",
-    "La evolución mensual fue muy irregular. Tras arrancar febrero con una caída de 25,1%, los ingresos tocaron un pico de 43,15 millones en mayo (60,1% más que un año antes) y bajaron a 31,72 millones en julio, con una leve recuperación en agosto y septiembre.",
-    "En septiembre la provincia produjo 521.275 metros cúbicos de petróleo, contra 570.667 un año antes: una baja de 8,7%, unos 49.400 metros cúbicos menos, aunque las regalías de ese mes subieron 29,4%.",
-    "La participación de Chubut en el total nacional pasó de 18,1% en septiembre de 2025 a 12,9% en septiembre de 2026, en un contexto de avance de Vaca Muerta y declinación natural de los yacimientos convencionales maduros de la Cuenca del Golfo San Jorge."
+    "La Municipalidad de Camarones realizó del 27 al 29 de noviembre el Festival de la Ballena Jorobada, una propuesta que reunió a la comunidad en torno al arte, la cultura, la educación ambiental y la identidad marítima de la localidad.",
+    "Hubo talleres artísticos inspirados en la ballena, actividades del Club del Mar para niños y mujeres, charlas sobre fotoidentificación de ballenas, juegos, sorteos y música en vivo.",
+    "La intendenta Claudia Loyola destacó el valor de estos espacios de encuentro para la comunidad y para conocer más sobre la especie y la importancia de proteger los ecosistemas marinos."
    ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/11/30/cae-la-produccion-petrolera-en-chubut-pero-suben-los-ingresos-por-regalias/"
-  },
-  {
-   "id": "diputados-ley-malvinas-sesion-miercoles",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Malvinas",
-   "titulo": "Diputados: el oficialismo negocia el quórum para tratar la ley de Malvinas el miércoles",
-   "bajada": "La Libertad Avanza busca el respaldo de aliados y bloques dialoguistas para sesionar y debatir el proyecto de defensa de la soberanía.",
-   "cuerpo": [
-    "La Libertad Avanza negocia con la UCR, el PRO, Argentina Federal y Provincias Unidas para reunir quórum este miércoles en Diputados y debatir la ley de Defensa de la Soberanía Nacional sobre Malvinas, reclamada por el presidente Javier Milei. El proyecto endurece las sanciones contra empresas que operan en la zona sin autorización del Estado argentino, con penas de hasta 20 años de prisión.",
-    "La jornada incluirá además la sesión preparatoria para ratificar a Martín Menem como titular de la Cámara hasta el 9 de diciembre de 2027, reelegir a Cecilia Moreau como vicepresidenta primera y designar a Luis Petri como vicepresidente segundo.",
-    "El oficialismo quiere acelerar el debate tras el fallo del Tribunal Internacional del Derecho del Mar, que rechazó por 18 votos contra 3 el pedido argentino de medidas provisionales contra la explotación petrolera del proyecto Sea Lion.",
-    "Con 94 bancas propias, LLA necesita 35 diputados más para alcanzar los 129 del quórum. Cuenta con 24 aliados confirmados y espera sumar entre 14 y 16 de bloques dialoguistas. El peronismo y la izquierda anticiparon que no bajarán al recinto."
-   ],
-   "foto": "legislatura",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/11/la-libertad-avanza-acuerdos-aliados-tratar-ley-malvinas-diputados.html"
-  },
-  {
-   "id": "causa-andis-drogueria-genesis-contratos",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Causa ANDIS",
-   "titulo": "Causa ANDIS: investigan contratos por más de $34.000 millones con Droguería Génesis",
-   "bajada": "La Justicia federal analiza sobreprecios de hasta 4.106% en la compra de medicamentos y postergó la indagatoria de Miguel Ángel Calvete.",
-   "cuerpo": [
-    "La Justicia federal investiga si Droguería Génesis fue usada como firma pantalla en compras de medicamentos para la Agencia Nacional de Discapacidad. Según la hipótesis de los investigadores, Suizo Argentina vendía los fármacos a Génesis para que los revendiera al organismo con fuertes aumentos. Antes de la llegada de Diego Spagnuolo a la conducción de la ANDIS, Génesis no había facturado al Estado.",
-    "La empresa pasó de una actividad casi nula en 2023 a figurar entre las diez que más cobraron del Estado nacional en 2024 y 2025, con más de $34.000 millones. El caso más grave es el de la cladribina, un medicamento para la esclerosis múltiple: un producto adquirido a $92.000 terminó facturado a un promedio de $3.967.000 por unidad, un sobreprecio de 4.106%.",
-    "En otro tramo de la causa, la indagatoria por videoconferencia de Miguel Ángel Calvete, señalado por los fiscales Franco Picardi y Sergio Rodríguez como intermediario entre directivos de Suizo Argentina y funcionarios de la ANDIS, fue postergada para el 10 de diciembre."
-   ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/11/causa-andis-contratos-drogueria-genesis-pantalla-suizo-argentina.html"
+   "foto": "ballenas",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "mar",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-11-29-20-54-0-camarones-cerro-un-fin-de-semana-de-encuentro-arte-y-conciencia-ambiental-con-el-festival-de-la-ballena-jorobada"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427957/deportes/madryn_se_quedo_con_el_tercer_partido_y_quedo_a_un_paso_del_titulo",
-  "https://www.diariojornada.com.ar/427960/deportes/barcelona_goleo_a_la_coruna_para_mantenerse_en_la_punta",
-  "https://www.diariojornada.com.ar/427959/deportes/cipolletti_y_olimpo_jugaran_la_final_por_el_ascenso",
-  "https://www.elchubut.com.ar/regionales/2026-11-29-21-1-0-salud-adquirio-14-respiradores-por-mas-de-500-millones-de-pesos-para-el-hospital-maria-humphreys",
-  "https://www.elchubut.com.ar/regionales/2026-11-29-21-0-0-jornada-de-prevencion-de-vih",
-  "https://www.elchubut.com.ar/regionales/2026-11-29-20-57-0-es-de-rawson-y-se-recibio-de-medica-en-buenos-aires",
-  "https://cholilaonline.ar/2026/11/alivio-financiero-chubut-nacho-torres-banco-nacion-jubilados-pymes.html",
-  "https://cholilaonline.ar/2026/11/sergio-unac-propuesta-candidato-presidencial-peronismo-sin-paso.html"
+  "https://www.diariojornada.com.ar/427938/economia/este_lunes_30_finaliza_el_plazo_para_el_pago_de_impuestos_con_30_de_bonificacion",
+  "https://www.diariojornada.com.ar/427955/espectaculos/u2_anuncio_una_cuarta_fecha_en_river",
+  "https://www.elchubut.com.ar/regionales/2026-11-29-20-55-0-nueva-tecnica-en-turismo",
+  "https://www.elchubut.com.ar/regionales/2026-11-29-20-53-0-nicolas-trajo-tapitas-para-el-garrahan",
+  "https://www.elchubut.com.ar/regionales/2026-11-29-20-52-0-mas-de-200-personas-participaron-en-esquel-de-la-segunda-edicion-del-desfile-de-carretas",
+  "https://canal12web.com/escorpion-y-alianza-de-cutral-co-definiran-al-campeon-de-la-patagonia-en-el-regional-amateur/",
+  "https://cholilaonline.ar/2026/11/anses-quienes-cobran-30-noviembre-jubilaciones-pago-unico-pnc-desempleo.html",
+  "https://cholilaonline.ar/2026/11/alivio-financiero-en-chubut-refinanciaran-tarjetas-y-prestamos.html",
+  "https://cholilaonline.ar/2026/11/anses-diciembre-jubilados-pensionados-aumento-aguinaldo-bono.html",
+  "https://cholilaonline.ar/2026/11/proyecciones-fmi-2026-argentina-puesto-127-crecimiento-pbi.html"
  ]
 }

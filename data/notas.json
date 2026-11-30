@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "camarones-festival-ballena-jorobada",
+   "fecha": "2026-11-30T02:07:42-03:00",
+   "sec": "turismo",
+   "ciudad": "Camarones",
+   "titulo": "Camarones cerró el Festival de la Ballena Jorobada con arte y educación ambiental",
+   "bajada": "Durante tres días, del 27 al 29 de noviembre, la comunidad compartió talleres, charlas y música en vivo.",
+   "cuerpo": [
+    "La Municipalidad de Camarones realizó del 27 al 29 de noviembre el Festival de la Ballena Jorobada, una propuesta que reunió a la comunidad en torno al arte, la cultura, la educación ambiental y la identidad marítima de la localidad.",
+    "Hubo talleres artísticos inspirados en la ballena, actividades del Club del Mar para niños y mujeres, charlas sobre fotoidentificación de ballenas, juegos, sorteos y música en vivo.",
+    "La intendenta Claudia Loyola destacó el valor de estos espacios de encuentro para la comunidad y para conocer más sobre la especie y la importancia de proteger los ecosistemas marinos."
+   ],
+   "arte": "mar",
+   "tema": "Ballena jorobada"
+  },
+  {
+   "id": "playa-union-bandera-azul",
+   "fecha": "2026-11-30T02:07:41-03:00",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "titulo": "Playa Unión va por la certificación internacional Bandera Azul",
+   "bajada": "Si supera las auditorías de la temporada 2026-2027, podría izar la bandera en octubre de 2027, algo inédito en la Patagonia.",
+   "cuerpo": [
+    "Playa Unión trabaja formalmente para aspirar a la certificación Bandera Azul, uno de los sellos ambientales más reconocidos del mundo para playas y espacios costeros. Si supera las auditorías previstas durante la temporada 2026-2027, podría izar la bandera en octubre de 2027, un caso inédito para toda la Patagonia.",
+    "La iniciativa surge del trabajo conjunto entre la fundación Sin Azul No Hay Verde, autoridades municipales, organizaciones locales y organismos vinculados a la educación ambiental y la gestión costera.",
+    "El proyecto se apoya en años de trabajo de la fundación en la costa chubutense. Sus impulsores explicaron que el vínculo con el municipio de Rawson se fortaleció con talleres sobre contaminación marina y microplásticos y jornadas de limpieza costera con estudiantes y vecinos."
+   ],
+   "arte": "playa",
+   "tema": "Bandera Azul"
+  },
+  {
+   "id": "satsanga-altos-san-david-trelew",
+   "fecha": "2026-11-30T02:07:40-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Satsanga se presenta el 5 de diciembre en los Altos del San David de Trelew",
+   "bajada": "La banda de Puerto Madryn tocará a las 20 en la planta alta del edificio de la Asociación San David, en San Martín 88.",
+   "cuerpo": [
+    "Satsanga ofrecerá un concierto el sábado 5 de diciembre, a las 20, en los Altos del San David, en San Martín 88 de Trelew. Las entradas anticipadas cuestan $10.000 y en puerta, $15.000.",
+    "El grupo, cuyo nombre significa “buena compañía” en sánscrito, es una banda del Este chubutense que fusiona canciones poético-filosóficas y socioambientales con música instrumental. Su propuesta se inspira en la naturaleza y la espiritualidad y combina músicas americanas con reminiscencias de distintas culturas del mundo.",
+    "La formación está integrada por Diego Corso (voz, batería, percusión y ronroco), Ariel “Grock” Gómez (voz, bajo y guitarra), Susana Quilaqueo (violín, bandoneón y cello) y Pablo Ceriotti (guitarra, flauta y clarinete).",
+    "Con más de quince años de trayectoria, en 2018 lanzó su primer disco, “Otoño”, grabado en los estudios ION de Buenos Aires y Enroque de Puerto Madryn."
+   ],
+   "arte": "escenario",
+   "tema": "Música en vivo"
+  },
+  {
    "id": "causa-andis-drogueria-genesis-contratos",
    "fecha": "2026-11-30T01:07:41-03:00",
    "sec": "nacionales",
@@ -1319,51 +1365,6 @@
    ],
    "arte": "mar",
    "tema": "Canotaje"
-  },
-  {
-   "id": "rawson-vacunatorio-movil-cooperadora",
-   "fecha": "2026-11-28T18:07:29-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson presentó el primer vacunatorio móvil de la provincia",
-   "bajada": "La Cooperadora del Hospital Santa Teresita lo presentó oficialmente en la plaza central Guillermo Rawson.",
-   "cuerpo": [
-    "La Asociación Cooperadora del Hospital Santa Teresita presentó este sábado el Vacunatorio Móvil en la plaza central Guillermo Rawson. Estuvieron el intendente Damián Biss, funcionarios municipales, concejales y la directora del hospital, Nora Fuentes.",
-    "La unidad mejorará las condiciones de atención y facilitará el acceso a la vacunación en distintos sectores de la ciudad. Es un logro de la Cooperadora, cuya presidenta es Teresa Morán.",
-    "Biss destacó que Rawson es \"la primera ciudad de la provincia que tiene un vacunatorio móvil\" y explicó que el ejido es muy extenso, con grandes distancias entre barrios, por lo que el móvil reforzará el trabajo territorial."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "lagunita-salada-87-aniversario-torres",
-   "fecha": "2026-11-28T18:07:28-03:00",
-   "sec": "politica",
-   "ciudad": "Lagunita Salada",
-   "titulo": "Lagunita Salada cumplió 87 años con convenios de obras y una estación de servicio de Petrominera",
-   "bajada": "El gobernador Ignacio Torres encabezó el acto y firmó acuerdos para viviendas, un corralón, una cancha sintética y la planta de efluentes, además de anunciar becas universitarias.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres encabezó este sábado el acto por el 87° aniversario de Lagunita Salada y de la Escuela N° 117, en el Salón de Usos Múltiples del establecimiento. Lo acompañaron el presidente de la comuna rural, Pedro Goyeneche, jefes comunales vecinos, legisladores y funcionarios del Gabinete.",
-    "Durante la jornada se firmaron convenios para construir viviendas y un corralón municipal, instalar una cancha de césped sintético y mejorar la planta de efluentes. Torres confirmó además que la localidad tendrá, por primera vez, un módulo de abastecimiento de combustible a cargo de Petrominera Chubut S.E.",
-    "El mandatario anunció becas para que los jóvenes estudien en la Universidad del Chubut y la Universidad Siglo XXI, mediante un convenio con la Fundación Banco del Chubut. \"Lo más importante es que los jóvenes van a poder estudiar sin irse del pueblo\", afirmó. También destacó el plan de conectividad satelital para los pueblos del interior."
-   ],
-   "arte": "meseta",
-   "gacetilla": true,
-   "tema": "Gobierno del Chubut"
-  },
-  {
-   "id": "germinal-campeon-clausura-2026",
-   "fecha": "2026-11-28T18:07:27-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Germinal goleó 6 a 0 a Brown y se consagró campeón del Clausura 2026",
-   "bajada": "El Verdiblanco ganó en su cancha y volvió a quedarse con el título de la Liga del Valle después de cinco años.",
-   "cuerpo": [
-    "Germinal se quedó con el Clausura 2026 de la Liga del Valle tras vencer por 6 a 0 a Brown en el Fortín. El equipo rawsense recuperó así un título que no conseguía desde hacía cinco años.",
-    "En el primer tiempo anotaron Guido Morón, Ignacio Terán y Thomas Oliveri. En el complemento sumaron Rodrigo Taborda y Valentín Neculhueque, y el capitán Morón cerró la goleada con su segundo gol de la tarde."
-   ],
-   "arte": "cancha",
-   "tema": "Liga del Valle"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
