@@ -1,117 +1,99 @@
 {
  "notas": [
   {
-   "id": "credito-producir-invertir-banco-nacion-cfi",
+   "id": "bancaria-paro-santander-1-2-diciembre",
    "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Alivio financiero",
-   "gacetilla": true,
-   "titulo": "Torres presentó más de 20 líneas de crédito con el Banco Nación y el CFI para la producción",
-   "bajada": "Incluyen un cupo de $30.000 millones para pymes y un Fondo de Garantía del Chubut que estará disponible desde febrero.",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Paro bancario",
+   "titulo": "La Asociación Bancaria para en todas las sucursales de Santander el 1 y 2 de diciembre",
+   "bajada": "La medida de fuerza será durante las últimas tres horas de atención al público y rechaza la reducción de personal que denuncia el gremio.",
    "cuerpo": [
-    "El gobernador Ignacio Torres encabezó en el Salón de los Constituyentes de Casa de Gobierno la jornada \"Crédito para Producir e Invertir en Chubut\", junto al presidente del Banco Nación, Darío Wasserman, y al secretario general del Consejo Federal de Inversiones (CFI), Ignacio Lamothe. Participaron intendentes, cámaras empresarias, productores y autoridades provinciales.",
-    "Se presentaron más de 20 herramientas de financiamiento para renovar maquinaria y vehículos, cubrir capital de trabajo, invertir y exportar, orientadas a la pesca, el agro, el turismo, la industria, el comercio, la construcción y los servicios.",
-    "Entre los anuncios figura un convenio entre la Provincia y el Banco Nación con un cupo de $30.000 millones para pymes, economías regionales y actividades estratégicas. El CFI confirmó además líneas por hasta $5.000 millones para micro, pequeñas y medianas empresas.",
-    "También se creará el Fondo de Garantía del Chubut, que capitalizarán la Provincia y el CFI para facilitar el crédito a emprendedores y pymes. Según Lamothe, comenzará a estar disponible en febrero.",
-    "Torres sostuvo que el acceso al crédito es una condición para dinamizar la economía y puso como ejemplo la línea para renovar embarcaciones: \"Queremos que en Chubut se construyan los barcos de nuestra Flota Amarilla y los pesqueros colorados\"."
+    "La Asociación Bancaria dispuso un paro parcial para el martes 1 y el miércoles 2 de diciembre en todas las sucursales del Banco Santander. La interrupción de actividades será durante las últimas tres horas de atención al público de ambas jornadas y, en principio, no alcanzará a otras entidades.",
+    "Jorge Uliarte, referente del gremio en Comodoro Rivadavia, explicó que se decidió unificar los reclamos que venían surgiendo en distintas sucursales del país por las desvinculaciones, las crecientes exigencias laborales y el cierre de sucursales. Según estimó, entre 60 y 70 trabajadores se vieron afectados en los últimos dos años.",
+    "El dirigente cuestionó lo que describió como \"despidos encubiertos por goteo\", con presiones sobre los presupuestos y ofrecimientos económicos para que las personas dejen de trabajar. La continuidad del plan de lucha dependerá de la respuesta del banco y de que se abra una instancia de negociación para preservar los puestos."
    ],
    "foto": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
    "arte": "banco",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-16-50-0-torres-articulo-con-el-banco-nacion-y-el-cfi-mas-de-20-lineas-de-financiamiento-para-impulsar-la-produccion-chubutense"
+   "origen": "https://www.diariojornada.com.ar/427996/politica/la_asociacion_bancaria_anuncio_medidas_de_fuerza_en_banco_santander"
   },
   {
-   "id": "radar-vigia-ruta-7-rawson-instalacion",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Seguridad vial",
-   "titulo": "Rawson: empezó la instalación de los sensores del radar Vigía en la Ruta 7",
-   "bajada": "El dispositivo todavía no controlará la velocidad: no entrará en funcionamiento hasta 2027.",
+   "id": "eclipse-2027-charlas-trelew",
+   "sec": "turismo",
+   "ciudad": "Trelew",
+   "tema": "Eclipse 2027",
+   "titulo": "Arranca en Trelew el ciclo de charlas por el eclipse solar anular de 2027",
+   "bajada": "El primer encuentro será el jueves 3 de diciembre a las 18 en Pasaje Tucumán 228 y explicará cómo observar el fenómeno de manera segura.",
    "cuerpo": [
-    "Los trabajos de instalación de los sensores del radar Vigía sobre la Ruta Provincial 7, en Rawson, comenzaron este lunes por la mañana. El avance llega semanas después de que se colocaran los carteles preventivos que advierten a los conductores sobre el dispositivo.",
-    "Pese al inicio de las tareas, el sistema no estará operativo hasta 2027. Por ahora se limitan a la colocación de los componentes y no se harán controles de velocidad con el equipo.",
-    "El radar quedará en uno de los corredores que se usan para entrar y salir de la capital provincial."
+    "El Gobierno del Chubut, a través de la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo y Áreas Protegidas, pondrá en marcha un ciclo de encuentros presenciales para difundir conocimientos astronómicos y presentar la oferta provincial vinculada al eclipse solar anular del 6 de febrero de 2027.",
+    "La jornada inaugural se titula \"Sol y Luna se encuentran en Patagonia\" y se hará en el espacio GOAT, en Pasaje Tucumán 228. Se organiza junto con la Fundación Amigos de la Astronomía y Acrux Astroturismo. Los equipos técnicos detallarán las características del eclipse, cómo se forma y las condiciones de visibilidad en la provincia, además de las pautas para mirarlo sin riesgos.",
+    "Turismo, por su parte, presentará el cronograma de propuestas de astroturismo previstas en distintos puntos de Chubut, que quedará dentro de la franja desde donde se podrá ver el llamado \"anillo de fuego\". El evento cuenta con declaraciones de Interés Turístico Provincial y de Interés Legislativo."
    ],
-   "foto": "ruta",
-   "arte": "ruta",
-   "origen": "https://canal12web.com/comenzo-la-instalacion-de-los-radares-de-velocidad-sobre-la-ruta-7-en-rawson/"
-  },
-  {
-   "id": "madryn-choque-tres-autos-alcoholemia-171",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Alcoholemia",
-   "titulo": "Puerto Madryn: chocó tres autos estacionados con 1,71 g/l de alcohol en sangre",
-   "bajada": "No hubo heridos, pero el impacto dañó tres vehículos y un poste de alumbrado público.",
-   "cuerpo": [
-    "Un conductor que manejaba un Nissan Tida chocó contra tres vehículos estacionados, sin ocupantes, en la madrugada del sábado en Puerto Madryn. El hecho ocurrió en Necochea y Manuel de Castro. El test de alcoholemia dio 1,71 gramos de alcohol por litro de sangre.",
-    "Los autos dañados fueron un Peugeot 208, una Renault Oroch y una Volkswagen Suran. También quedó dañado un poste de alumbrado público, por lo que debió intervenir personal de servicios.",
-    "El comisario Diego Williams, jefe de la Unidad Regional, contó que fue uno de varios casos del fin de semana con conductores bajo los efectos del alcohol. En otro, una moto chocó a un móvil policial que se había detenido con sirenas y balizas encendidas: el motociclista dio 0,47 g/l."
-   ],
-   "foto": "accidente",
+   "foto": "eclipse",
    "arte": "noche",
-   "origen": "https://canal12web.com/madryn-choco-tres-autos-estacionados-y-tenia-mas-de-tres-veces-el-limite-de-alcohol-permitido/"
+   "origen": "https://www.opisantacruz.com.ar/2026/11/30/chubut-inicia-en-trelew-el-ciclo-de-charlas-por-el-eclipse-solar-de-2027/"
   },
   {
-   "id": "clima-primera-semana-diciembre-chubut",
+   "id": "chubut-preside-consejo-adopciones",
    "sec": "ultimas",
    "ciudad": "Provincia",
-   "tema": "Clima",
-   "titulo": "Del calor al viento y otra vez al calor: el pronóstico para la primera semana de diciembre en Chubut",
-   "bajada": "El martes entrará viento del sur con ráfagas intensas en la costa y desde el jueves volverían a subir las temperaturas.",
+   "tema": "Adopciones",
+   "titulo": "Chubut fue elegida para presidir el Consejo Consultivo del registro nacional de adopciones",
+   "bajada": "La directora general de Adopciones de la Provincia, Sandra Papania, conducirá el órgano federal; la vicepresidencia quedó en manos de Chaco.",
    "cuerpo": [
-    "Chubut tendrá una semana de cambios marcados. Tras un lunes soleado y caluroso, con alerta amarilla por temperaturas extremas en sectores de la cordillera y la meseta, el martes 1 de diciembre llegará viento del sector sur, con ráfagas que se sentirían sobre todo en Trelew, Rawson y otras localidades de la costa, y un descenso temporario de la temperatura.",
-    "Este lunes, Trelew alcanzó 24 °C, Puerto Madryn 25 °C y Esquel 25 °C, mientras que Comodoro Rivadavia se ubicó en torno a los 19 °C con cielo parcialmente nublado.",
-    "A partir del jueves se espera un nuevo ascenso térmico que podría llevar las máximas por encima de los 30 grados en algunas localidades."
+    "El Ministerio de Desarrollo Humano participó de la 32.ª sesión del Consejo Consultivo de la Dirección Nacional del Registro Único de Aspirantes a Guarda con Fines Adoptivos (DNRUA), un espacio federal de articulación de políticas vinculadas al derecho a la identidad y a la familia.",
+    "Durante el encuentro se renovaron las autoridades: Chubut asumirá la presidencia, a cargo de Sandra Papania, directora general de Adopciones, mientras que la vicepresidencia será ejercida por Carolina Michielin, en representación de Chaco.",
+    "La reunión tuvo como eje la corresponsabilidad en el intercambio de información para garantizar el derecho a vivir en familia, con estrategias conjuntas entre las jurisdicciones para agilizar los procesos de vinculación y guarda adoptiva. El director nacional del registro, Juan Menéndez Lambert, pidió que la Red Federal sea \"mucho más que un mecanismo de intercambio de información\"."
    ],
-   "foto": "costa",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-16-27-0-del-calor-al-viento-y-otra-vez-al-calor-asi-estara-el-tiempo-en-chubut-durante-la-primera-semana-de-diciembre"
+   "foto": "reunion",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-11-29-21-0-0-chubut-preside-consejo-consultivo-de-organismo-nacional-de-adopciones"
   },
   {
-   "id": "madryn-pago-anual-25-descuento-8-cuotas",
-   "sec": "ultimas",
+   "id": "madryn-hoteles-40-reservas-fin-de-semana-largo",
+   "sec": "turismo",
    "ciudad": "Puerto Madryn",
-   "tema": "Tasas municipales",
-   "titulo": "Puerto Madryn: pago anual de tasas con 25% de descuento y hasta 8 cuotas sin interés",
-   "bajada": "El beneficio rige desde el 24 de noviembre e incorpora la tasa de cementerio y la ocupación de espacio público.",
+   "tema": "Fin de semana largo",
+   "titulo": "Puerto Madryn: la hotelería tiene cerca del 40% de reservas para el fin de semana largo",
+   "bajada": "Referentes del sector marcaron diferencias entre zonas de la ciudad, pero el promedio general supera al de la temporada anterior.",
    "cuerpo": [
-    "La Municipalidad de Puerto Madryn lanzó el pago anual anticipado, vigente desde el 24 de noviembre, tras la aprobación del nuevo Código Tributario unificado y la Ordenanza Tarifaria. Además del Impuesto Automotor, el Inmobiliario y la Tasa de Habilitación Comercial, este año se sumaron la tasa de cementerio y la ocupación de espacio público, el canon de mesas y sillas de bares y locales.",
-    "La directora general de Rentas, Paola Gómez, explicó que el descuento es del 25%. Hay 4, 5, 6 y 8 cuotas sin interés con Tarjeta Naranja, 6 cuotas con Patagonia 365 y hasta 3 con Visa y Mastercard de cualquier banco. Anticipó además que el Automotor bajará sus montos en lugar de actualizarse.",
-    "El trámite se puede hacer en el hall central, online con CUIL o clave fiscal de ARCA, y el sábado 5 de diciembre de 9 a 12 en los Municerca, salvo el de Ampal."
+    "Los establecimientos de mayor envergadura de Puerto Madryn registran un nivel de reservas cercano al 40% para el fin de semana largo de diciembre. Referentes del rubro explicaron que el comportamiento no es parejo entre los alojamientos y que hay marcadas diferencias según la zona de la ciudad, aunque el promedio general es mejor que el de la temporada previa.",
+    "El lunes 7 de diciembre será día no laborable con fines turísticos y el martes 8 es feriado nacional por la Inmaculada Concepción. Junto con el sábado 5 y el domingo 6, se arma un fin de semana de hasta cuatro días consecutivos que, según el sector, impulsará la llegada de visitantes a la costa chubutense."
    ],
-   "foto": "edificio",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/11/25-off-y-8-cuotas-sin-interes-madryn-lanzo-el-pago-anual-de-impuestos.html"
+   "foto": "turistas",
+   "arte": "playa",
+   "origen": "https://canal12web.com/el-sector-hotelero-de-puerto-madryn-registra-un-40-de-reservas-para-el-fin-de-semana-largo/"
   },
   {
-   "id": "sastre-frente-provincial-elecciones-madryn",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Elecciones 2027",
-   "titulo": "Sastre dijo que su espacio integrará un Frente provincial y que no hay nombres definidos en Madryn",
-   "bajada": "El intendente aseguró que la candidatura local no saldrá de \"tres o cuatro nombres\" y que no sabe si integrará una lista el 21 de marzo.",
+   "id": "isla-tova-pinguinos-camaras-patagonia-azul",
+   "sec": "turismo",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Patagonia Azul",
+   "titulo": "Las cámaras de Isla Tova muestran el relevo de una pareja de pingüinos de Magallanes con sus pichones",
+   "bajada": "La transmisión continua del Parque Patagonia Azul permite seguir la crianza sin molestar a la colonia.",
    "cuerpo": [
-    "El intendente de Puerto Madryn, Gustavo Sastre, afirmó que su espacio político tiene \"una variedad importante\" de dirigentes y que la definición no saldrá de \"tres o cuatro nombres\". A nivel provincial, sostuvo que integrará un Frente. Reconoció que hay uno que \"corre con mucha más fuerza\", sin dar su identidad.",
-    "Entre las opciones se mencionan Ricardo Sastre, el viceintendente Martín Ebene y la secretaria de Gobierno, Leila Zanette. \"No tenemos la necesidad ni la desesperación de tener que salir a buscarlos\", dijo: el desafío, agregó, es ordenar la participación de las figuras que quieren sumarse.",
-    "En lo personal, no sabe si estará en una lista el 21 de marzo: \"Si soy útil o necesario para ocupar una lista y en un lugar que yo crea que pueda aportar, será\". Si no, cumplirá su mandato y luego volverá al sector privado."
+    "Las cámaras de transmisión continua de la Fundación Rewilding Argentina registraron una escena clave de la vida de los pingüinos de Magallanes en la Isla Tova, dentro del Parque Patagonia Azul: el relevo de la pareja en el nido. La hembra pasó la noche y la madrugada resguardando a los pichones y, minutos antes del mediodía, llegó el macho desde el mar. Tras un intercambio de llamadas dentro de la madriguera, ella salió a las 12 a buscar alimento y él quedó a cargo.",
+    "La crianza de esta especie es biparental y se extiende entre septiembre y febrero. El parque, ubicado a unos 140 kilómetros al norte de Comodoro Rivadavia, reúne una de las áreas marítimo-costeras de mayor biodiversidad del país. Investigadores del CONICET, junto con Rewilding Argentina y el apoyo del Gobierno del Chubut, instalaron conectividad y cámaras HD en las islas Tova, Tovita y Gran Robredo para estudiar a pingüinos, cormoranes y petreles las 24 horas sin alterar su comportamiento."
    ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/427992/politica/sastre_apuesta_a_un_frente_provincial"
+   "foto": "pinguino",
+   "arte": "mar",
+   "origen": "https://canal12web.com/en-vivo-desde-isla-tova-la-intimidad-y-el-relevo-en-la-crianza-del-pinguino-de-magallanes/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427994/policiales/enveneno_a_un_hombre_para_simular_un_suicidio_y_culparlo_de_un_crimen",
-  "https://www.diariojornada.com.ar/427993/politica/chubut_somos_todos_aun_no_decidio_adhesion_a_elecciones_de_marzo",
-  "https://www.elchubut.com.ar/regionales/2026-11-30-16-6-0-provincia-amplia-el-acceso-al-alivio-financiero-jubilados-y-trabajadores-con-cuenta-en-banco-nacion-podran-refinanciar-sus-deudas",
-  "https://www.elchubut.com.ar/trelew/2026-11-30-16-54-0-cooperativa-electrica-informa-la-normalizacion-del-servicio-de-agua-potable-en-barrios-los-aromos",
-  "https://canal12web.com/femicidio-de-micaela-garcia-condenaron-a-prision-perpetua-a-nestor-pavon-como-coautor/",
-  "https://cholilaonline.ar/2026/11/planta-residuos-esquel-trevelin-audiencia-stj-costos-inversion-modulo-2.html",
-  "https://cholilaonline.ar/2026/11/destacaron-a-chubut-clave-en-politicas-federales-de-acv-isquemico.html",
-  "https://cholilaonline.ar/2026/11/horacio-marin-sobre-argentina.html",
-  "https://canal12web.com/chubut-presentan-mas-de-20-lineas-de-credito-para-impulsar-inversiones-y-la-produccion/",
-  "https://noticias.chubut.gob.ar/gacetilla/5915"
+  "https://www.diariojornada.com.ar/427995/deportes/dolavon_cerro_un_campanon_y_tuvo_su_premio",
+  "https://www.diariojornada.com.ar/427998/deportes/lili_mendez_de_las_pistas_a_los_microfonos",
+  "https://www.diariojornada.com.ar/428000/magazine/arte_y_solidaridad_se_unen_en_la_presentacion_de_solo_ana",
+  "https://www.elchubut.com.ar/regionales/2026-11-30-18-1-0-un-sismo-de-intensidad-media-se-produjo-este-mediodia-en-el-bolson",
+  "https://www.elchubut.com.ar/regionales/2026-11-30-16-56-0-stia-chubut-homenajeo-a-sus-trabajadores-jubilados",
+  "https://www.elchubut.com.ar/nacionales/2026-11-30-15-54-0-anses-cuanto-cobraran-los-titulares-de-auh-en-diciembre-2026-y-quienes-pueden-recibir-hasta-356-787-extra-por-hijo",
+  "https://www.madrynahora.com/puerto-madryn/choque-multiple-de-madrugada-en-puerto-madryn-embistio-tres-autos-estacionados-y-marco-1-71-de-alcohol-en-sangre/",
+  "https://canal12web.com/anses-confirmo-el-calendario-de-pagos-de-diciembre-2026-cuando-cobran-jubilados-y-pensionados/",
+  "https://canal12web.com/como-es-el-testeo-rapido-de-vih-en-chubut-el-resguardo-de-datos-y-donde-hacerselo/",
+  "https://cholilaonline.ar/2026/11/carpetas-bonificadas-y-cuotas-en-2027-autocredito-volvio-a-la-radio.html",
+  "https://cholilaonline.ar/2026/11/no-cubren-la-canasta-basica-familiar.html",
+  "https://cholilaonline.ar/2026/11/35-000-millones-y-20-lineas-chubut-impulsa-el-credito-productivo.html",
+  "https://cholilaonline.ar/2026/11/chubut-banco-nacion-refinanciacion-de-deudas.html"
  ]
 }
