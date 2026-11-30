@@ -1,50 +1,83 @@
 {
  "notas": [
   {
-   "id": "deportivo-madryn-atlanta-semis-reducido-ida",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn recibirá a Atlanta el miércoles 2 en la ida de las semis del Reducido",
-   "bajada": "El Aurinegro jugará a las 19 en el Abel Sastre y, por su peor ubicación en la fase regular, la ventaja deportiva quedó para el Bohemio.",
+   "id": "alerta-amarilla-viento-1-diciembre",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Alerta por viento",
+   "titulo": "Alerta amarilla por vientos fuertes en Chubut para este martes 1 de diciembre",
+   "bajada": "El Servicio Meteorológico Nacional prevé vientos del sur de 40 a 60 km/h, con ráfagas que podrían llegar a 90 km/h en el este y centro de la provincia.",
    "cuerpo": [
-    "Tras dejar en el camino a Gimnasia y Esgrima de Jujuy, Deportivo Madryn ya piensa en las semifinales del Reducido de la Primera Nacional, que definen el segundo y último ascenso a la máxima categoría. El primer cruce con Atlanta será el miércoles 2 de diciembre a las 19 en el estadio Abel Sastre.",
-    "A diferencia de las rondas anteriores, esta vez la ventaja deportiva la tendrá el rival: Atlanta terminó segundo en la Zona B y el equipo que dirige Luis García fue cuarto en la Zona A. En caso de igualdad global, avanzará el Bohemio.",
-    "La revancha se jugará el domingo 6 de diciembre en Villa Crespo. La otra semifinal enfrenta a Colón de Santa Fe con Tristán Suárez, que perdió la final por el primer ascenso ante Godoy Cruz; el Sabalero, con mejor posición, tiene la ventaja.",
-    "La final por el ascenso también será a doble partido y sin ventaja deportiva: si hay empate se jugará alargue y, de persistir, se definirá por penales."
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por vientos fuertes que regirá durante la mañana y la tarde de este martes 1 de diciembre en distintos sectores de Chubut.",
+    "Se esperan vientos del sector sur con velocidades de entre 40 y 60 kilómetros por hora y ráfagas que podrían alcanzar los 90 km/h, e incluso superarlos de manera puntual.",
+    "El aviso alcanza al este de Telsen, el este de Mártires, Biedma, Gaiman, Rawson, y la meseta y la costa de Florentino Ameghino.",
+    "Protección Ciudadana recomienda mantenerse informado sobre la evolución del tiempo y seguir las actualizaciones oficiales. Para pedir asistencia está disponible la línea 0800-666-2447."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-11-29-17-16-0-deportivo-madryn-tiene-dia-y-horario-para-el-duelo-de-ida-con-atlanta"
+   "foto": "eolico",
+   "arte": "mar",
+   "origen": "https://www.diariojornada.com.ar/427965/magazine/alerta_amarilla_por_fuertes_vientos_para_este_martes"
   },
   {
-   "id": "aluar-madryn-intento-robo-cables-detenido",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Seguridad",
-   "titulo": "Puerto Madryn: detuvieron a un hombre que intentó robar rollos de cable en la planta de Aluar",
-   "bajada": "El sospechoso, de 41 años, saltó el cerco perimetral y fue detectado por las cámaras de seguridad; no llegó a llevarse nada.",
+   "id": "brete-movil-parque-nacional-los-alerces",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Los Alerces",
+   "titulo": "Los Alerces suma un brete móvil comunitario para el manejo de ganado bovino",
+   "bajada": "El equipo fue adquirido con fondos del Proyecto Paisajes y estará a disposición de las poblaciones del Parque Nacional.",
    "cuerpo": [
-    "Un hombre de 41 años fue detenido en la madrugada de este lunes tras ser sorprendido dentro del predio de Aluar, en Puerto Madryn, cuando intentaba llevarse rollos de cable de cobre.",
-    "Alrededor de las 5:25, el Centro de Monitoreo alertó a la Policía sobre movimientos sospechosos en el interior de las instalaciones. Según informó la Comisaría Seccional Segunda, el hombre había saltado el cerco perimetral y la maniobra quedó registrada por las cámaras.",
-    "Al verse descubierto, dejó los elementos y escapó a pie, pero personal de seguridad de la empresa lo buscó y lo interceptó frente a las instalaciones de CIMA Patagónica. Luego dio aviso a la Policía, que intervino en el procedimiento.",
-    "Los rollos de cable quedaron en el predio y no fueron sustraídos. El detenido quedó alojado en una dependencia policial a la espera de la audiencia de control de detención."
+    "La Intendencia del Parque Nacional Los Alerces incorporó un brete móvil para el manejo de bovinos, una herramienta pensada para facilitar las tareas ganaderas de las poblaciones del área protegida.",
+    "El equipamiento fue adquirido en el marco del Proyecto Paisajes, SDC 247 – Zona Centro, y tendrá carácter comunitario: podrá ser compartido entre los pobladores para distintas prácticas de manejo y trabajos con ganado.",
+    "Quienes necesiten usarlo deberán comunicarse con el referente ganadero del Parque, el médico veterinario Ariel Cárdenas, para coordinar la disponibilidad del equipo y su traslado."
    ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/427962/policiales/intento_robar_cables_en_aluar_y_termino_detenido"
+   "foto": "campo",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "cordillera",
+   "origen": "https://www.diariojornada.com.ar/427964/magazine/incorporan_un_brete_movil_en_los_alerces"
+  },
+  {
+   "id": "despierta-chubut-alianza-elecciones-2027",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "El oficialismo trabaja en la alianza para las elecciones provinciales del 21 de marzo",
+   "bajada": "PRO, UCR, Despierta Chubut y otras fuerzas preparan la presentación del frente ante la Justicia Electoral, que vence el 21 de diciembre.",
+   "cuerpo": [
+    "A menos de un mes del cierre del plazo para inscribir alianzas, los partidos del oficialismo provincial avanzan en la formalización del frente que competirá en las elecciones del 21 de marzo de 2027. El presidente del PRO Chubut y concejal de Comodoro Rivadavia, Martín Gómez, confirmó que el PRO, la UCR, Despierta Chubut y otras fuerzas trabajan en el documento. «Tenemos tiempo hasta el 21 de diciembre para inscribir las alianzas», dijo.",
+    "Gómez sostuvo que el espacio gobierna la provincia desde 2023 y que \"trasciende lo meramente electoral\". Recordó que Despierta Chubut ya tiene reconocimiento formal y debutará en las urnas el 13 de diciembre, en la elección extraordinaria de Gaiman.",
+    "Sobre Comodoro Rivadavia, explicó que el oficialismo no cambia su estrategia, aunque el intendente Othar Macharashvili mantiene su postura de votar en octubre. Los municipios con Carta Orgánica tienen hasta el 20 de diciembre para definir si adhieren o no al calendario provincial.",
+    "Respecto de las listas de diputados provinciales, indicó que se definirán, como en otras ocasiones, mediante el diálogo entre las fuerzas de la alianza."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/despierta-chubut-trabaja-en-la-conformacion-de-la-alianza-para-las-elecciones-provinciales/"
+  },
+  {
+   "id": "ver-para-ser-libres-chubut-3000-anteojos",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Salud visual",
+   "titulo": "Más de 3.000 chicos de Chubut recibieron controles visuales y anteojos gratuitos",
+   "bajada": "El programa Ver para Ser Libres recorrió la provincia durante noviembre con dos unidades móviles que fabricaban los lentes en el lugar.",
+   "cuerpo": [
+    "Más de 3.000 niños y adolescentes de Chubut accedieron a controles oftalmológicos y, en muchos casos, a anteojos gratuitos en una nueva edición del programa «Ver para Ser Libres», impulsado por Nación junto al Gobierno provincial. Lo explicó la secretaria General de Gobierno, Macarena Acuipil.",
+    "Dos móviles con consultorio y laboratorio recorrieron la provincia: uno la cordillera y la Ruta 40, y el otro la costa y la Ruta 3, con paso por Comodoro Rivadavia, Trelew, Rawson y Puerto Madryn. Cada unidad podía fabricar hasta 180 pares por día, y la mayoría de los alumnos recibió sus anteojos a las pocas horas.",
+    "Antes, equipos de salud hicieron controles en las escuelas para detectar quiénes necesitaban corrección. Solo algunos casos con lentes especiales se derivaron a un laboratorio de Bahía Blanca.",
+    "Es la segunda edición en Chubut: en abril se entregaron unos 4.000 anteojos. Acuipil señaló que los oftalmólogos advierten más problemas visuales en chicos cada vez más pequeños y que el uso excesivo de pantallas es uno de los factores principales."
+   ],
+   "foto": "medico",
+   "arte": "escuela",
+   "origen": "https://canal12web.com/mas-de-3-000-chicos-accedieron-a-controles-visuales-y-anteojos-gratuitos-en-chubut/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427963/policiales/quiso_asaltar_con_un_cuchillo_a_un_chofer_de_aplicacion_y_chocaron_contra_un_arbol",
-  "https://www.elchubut.com.ar/internacionales/2026-11-29-16-12-0-ucrania-lanzo-mas-de-1-000-drones-contra-rusia",
-  "https://www.elchubut.com.ar/internacionales/2026-11-29-16-9-0-elecciones-en-espana-record-historico-de-participacion-en-las-primeras-cinco-horas-de-votacion",
-  "https://www.elchubut.com.ar/policiales/2026-11-29-20-28-0-bomberos-rescataron-a-un-gato-herido-por-el-hierro-de-una-reja-en-rawson",
-  "https://canal12web.com/torres-primero-cerro-el-tablero-y-despues-apuro-el-reloj/",
-  "https://canal12web.com/chubut-un-pasajero-amenazo-con-un-cuchillo-a-un-chofer-de-didi-y-termino-detenido-tras-un-choque/",
-  "https://canal12web.com/como-estara-el-clima-en-chubut-este-lunes-30-de-noviembre/",
-  "https://canal12web.com/subsidios-energeticos-habra-un-descuento-en-el-gas-y-una-bonificacion-en-la-electricidad/"
+  "https://www.elchubut.com.ar/regionales/2026-11-30-8-43-0-martes-ventoso-advierten-por-fuertes-rafagas-que-podrian-superar-los-90-km-h",
+  "https://www.elchubut.com.ar/policiales/2026-11-30-8-49-0-comodoro-tenia-pedido-de-captura-y-lo-encontraron-en-una-plaza",
+  "https://www.elchubut.com.ar/policiales/2026-11-30-8-18-0-intento-robarle-a-un-chofer-de-didi-con-un-cuchillo-y-terminaron-chocando-contra-un-arbol",
+  "https://www.elchubut.com.ar/policiales/2026-11-29-20-27-0-asalto-a-conductor-de-didi-y-termino-detenido-tras-chocar-contra-un-arbol",
+  "https://www.madrynahora.com/chubut/un-pasajero-amenazo-con-un-cuchillo-a-un-chofer-y-termino-detenido-tras-un-choque/",
+  "https://www.madrynahora.com/puerto-madryn/intento-robar-cables-de-cobre-en-aluar-y-termino-detenido/",
+  "https://canal12web.com/todos-los-aumentos-de-diciembre-2026-y-como-impactaran-en-el-bolsillo/",
+  "https://canal12web.com/madryn-quiso-robar-cables-en-el-predio-de-aluar-y-lo-atraparon-tras-intentar-escapar/",
+  "https://cholilaonline.ar/2026/11/lunes-templado-ventoso-comodoro-maxima-22-chaparrones-martes.html"
  ]
 }
