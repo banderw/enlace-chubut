@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "comodoro-testeos-vih-sifilis-martes",
+   "fecha": "2026-11-30T13:09:02-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: jornada de testeos gratuitos de VIH y sífilis por el Día Mundial de la Respuesta al VIH",
+   "bajada": "Será este martes, con resultados en unos 15 minutos y de forma voluntaria, gratuita y confidencial.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Salud, realizará este martes una jornada de sensibilización y prevención por el Día Mundial de la Respuesta al VIH/Sida. Los vecinos podrán acceder a testeos rápidos de VIH y sífilis de manera voluntaria, gratuita y confidencial, con resultados en aproximadamente 15 minutos.",
+    "Si un resultado es reactivo, se activa el protocolo para la confirmación diagnóstica y el acompañamiento sanitario y social.",
+    "El Municipio recordó que en 2024 fue el primero de la Patagonia en adherir a la Declaración de París y que viene reforzando la prevención con campañas, testeos en territorio, el Dispositivo Municipal de Prevención Combinada y MARA, el primer chatbot municipal sobre VIH e infecciones de transmisión sexual."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "mef-trelew-50-mejores-museos-mundo",
+   "fecha": "2026-11-30T13:09:01-03:00",
+   "sec": "turismo",
+   "ciudad": "Trelew",
+   "titulo": "El museo MEF de Trelew, entre los 50 mejores del mundo: quedó en el puesto 43",
+   "bajada": "El Museo Paleontológico Egidio Feruglio ingresó al ranking The World's 100 Best Museums 2026 y es el cuarto mejor de América Latina.",
+   "cuerpo": [
+    "El Museo Paleontológico Egidio Feruglio (MEF), de Trelew, ingresó al ranking The World's 100 Best Museums 2026, elaborado por la guía Worth a Journey, y ocupa el puesto 43 entre 100 museos de 37 países. Es además el cuarto más destacado de América Latina.",
+    "Por delante de la institución chubutense aparecen el Instituto Ricardo Brennand, de Brasil (puesto 18); el Museo Tumbas Reales de Sipán, de Perú (23), e Inhotim, también de Brasil (27). El otro representante argentino en la lista es el Museo de Ciencias Naturales de La Plata, en el puesto 54.",
+    "La distinción pone el patrimonio paleontológico de la Patagonia y el trabajo científico y de divulgación del museo en el mapa cultural internacional."
+   ],
+   "arte": "ciudad",
+   "tema": "MEF Trelew"
+  },
+  {
+   "id": "beliz-fuerza-del-trabajo-despierta-chubut",
+   "fecha": "2026-11-30T13:09:00-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Béliz confirmó que Fuerza del Trabajo se suma al frente Despierta Chubut de Torres",
+   "bajada": "El dirigente sindical anunció que su espacio acompañará al frente impulsado por el gobernador para las elecciones provinciales del 21 de marzo de 2027.",
+   "cuerpo": [
+    "Alfredo Béliz confirmó este lunes que Fuerza del Trabajo, el espacio político y sindical que encabeza, se integrará al frente electoral Despierta Chubut, impulsado por el gobernador Ignacio Torres. El anuncio se hizo ante militantes, dirigentes locales, funcionarios provinciales, integrantes de la conducción del Sindicato de Empleados de Comercio y representantes de la UOCRA.",
+    "\"Venimos a decirle al gobernador que vamos a trabajar en un frente electoral, que lo vamos a acompañar\", expresó Béliz, y afirmó que \"la columna vertebral del movimiento obrero de la provincia del Chubut está en este frente\". Explicó que la decisión busca dar respuesta a problemas que, según sostuvo, el Gobierno nacional no resolvió, como el estado de las rutas, la salud, las universidades y las pymes.",
+    "Consultado por una posible candidatura a diputado, evitó anticipar nombres: \"Candidato todavía no vamos a sacar nada\", respondió. Dijo que primero quiere terminar de elaborar las propuestas y recorrer los barrios, y que tendrá participación activa en la campaña."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "rawson-pescaron-proa-barco-hundido-2006",
    "fecha": "2026-11-30T12:10:56-03:00",
    "sec": "ultimas",
@@ -1291,21 +1336,6 @@
    "tema": "Boleta única"
   },
   {
-   "id": "seros-eleccion-vocales-lunes-30",
-   "fecha": "2026-11-29T11:07:32-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Este lunes se eligen vocales de SEROS con boleta única en 138 mesas",
-   "bajada": "Votan los afiliados activos y pasivos de la obra social, de 9 a 16, con siete candidatos por el sector activo y cuatro por el pasivo.",
-   "cuerpo": [
-    "Este lunes 30 de noviembre los afiliados a la obra social SEROS elegirán a sus vocales, tanto por el sector activo como por el pasivo. Podrán votar empleados públicos y jubilados estatales, de 9 a 16.",
-    "Se utilizará boleta única de papel: una para los activos, con siete candidatos, y otra para los pasivos, con cuatro. Para la elección se habilitarán 138 mesas.",
-    "Entre las listas que compiten por el sector activo figuran, como candidatos a vocal titular, María Alejandra Soto (Fucsia), Pedro Alberto Perdomo (Blanco y Magenta), Edgardo Alberto Hompanera (Verde y Blanco), Roxana Gabriela Jara (Naranja e Índigo), Félix Guillermo Quiroga (Verde), Claudia Paola Etcheverry (Azul) y Daniel Oscar Terraza (Verde y Azul)."
-   ],
-   "arte": "banco",
-   "tema": "SEROS"
-  },
-  {
    "id": "hospital-humphreys-14-respiradores",
    "fecha": "2026-11-29T11:07:31-03:00",
    "sec": "ultimas",
@@ -1321,38 +1351,6 @@
    "arte": "escuela",
    "tema": "Salud pública",
    "lugar": "lado"
-  },
-  {
-   "id": "atreverse-tandem-esquel-madryn",
-   "fecha": "2026-11-29T09:09:30-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "De Esquel a Madryn en bicicletas tándem: la travesía de Atreverse por la inclusión",
-   "bajada": "Trece personas, entre ellas ciclistas ciegos o con baja visión, completaron la séptima travesía de la iniciativa de ciclismo adaptado.",
-   "cuerpo": [
-    "La séptima travesía de Atreverse unió Esquel con Puerto Madryn en bicicletas tándem. El grupo, de 13 integrantes de distintos puntos del país, partió el 18 de noviembre y pasó por Tecka, Paso de Indios, Las Plumas, Los Altares, Dolavon y Trelew antes de llegar a destino.",
-    "Participaron siete guías y seis personas ciegas o con baja visión. En el tándem, quien va adelante conduce y comunica las condiciones del camino, y quien va atrás pedalea junto a él.",
-    "El cierre fue en la Escuela 524, que trabaja con estudiantes con discapacidad visual: los viajeros compartieron su experiencia con alumnos y docentes, que además se subieron a las bicicletas.",
-    "Sofía Nadal, llegada desde Tucumán, contó que el objetivo de Atreverse es recorrer todas las rutas argentinas. \"Nosotros convivimos arriba del tándem y abajo del tándem, terminamos siendo una gran familia\", resumió."
-   ],
-   "arte": "ruta",
-   "tema": "Discapacidad"
-  },
-  {
-   "id": "sastre-futuro-politico-madryn",
-   "fecha": "2026-11-29T09:09:29-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Sastre evitó confirmar candidatos en Madryn y reafirmó su pertenencia al peronismo",
-   "bajada": "El intendente habló de la incertidumbre del justicialismo de cara a las elecciones del 21 de marzo y mencionó a posibles figuras con continuidad política.",
-   "cuerpo": [
-    "El intendente de Puerto Madryn, Gustavo Sastre, se refirió al escenario político local en un momento en que el peronismo todavía no tiene candidatos confirmados para las elecciones del 21 de marzo. \"Necesitamos gente honesta, con compromiso y con ganas de trabajar por todos los madrynenses\", expresó.",
-    "Sastre nombró a Martín Ebene, Leila Zanette y Hernán Tórtola como dirigentes que podrían tener continuidad en la política de la ciudad, aunque evitó dar definiciones sobre quiénes serán los postulantes.",
-    "Al hablar de sus diferencias con otros dirigentes del peronismo, señaló que no comparte determinadas formas de conducción. \"Soy justicialista, soy afiliado al Partido Justicialista, tengo las convicciones de justicialista\", remarcó.",
-    "Para cerrar, dijo que los funcionarios deben ponerse a trabajar: \"El pueblo nos dio una responsabilidad y eligió lo que eligió\"."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "madryn-gimnasia-jujuy-semifinales-reducido",
