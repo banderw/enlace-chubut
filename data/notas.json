@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "comodoro-buceo-lobos-marinos-escolleras",
+   "fecha": "2026-11-29T22:06:56-03:00",
+   "sec": "turismo",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro sumará buceo y snorkel con lobos marinos en las escolleras del puerto",
+   "bajada": "La propuesta ya cuenta con decreto provincial y con la aprobación ambiental; resta la reglamentación y la habilitación del Ministerio de Turismo para empezar a operar en el verano.",
+   "cuerpo": [
+    "Comodoro Rivadavia prepara una nueva experiencia de turismo de naturaleza: buceo, apnea y snorkel con lobos marinos. La actividad se hará en el sector exterior de las escolleras del puerto, en un espacio habilitado por la administración portuaria.",
+    "Eduardo Carrasco, gerente de Comodoro Turismo, explicó que ya se aprobó la Descripción Ambiental del Proyecto ante la Secretaría de Medio Ambiente y que salió el decreto. Lo que sigue es la reglamentación y la definición de los protocolos para la zona. También falta que el Ministerio de Turismo provincial complete las instancias necesarias para habilitar el servicio.",
+    "Las excursiones partirán desde la costanera, cerca de la Zona Franca, y tras una navegación de unos diez minutos se llegará a la colonia de lobos marinos. «Es una actividad muy buscada en la provincia del Chubut y que a partir de ahora se va a poder hacer en Comodoro», remarcó Carrasco.",
+    "A diferencia de otras excursiones náuticas, cuya temporada suele ir de octubre a junio, el buceo y el snorkel con lobos marinos podrían ofrecerse casi todo el año, según el clima y la demanda. Además, se sumarán nuevos servicios, entre ellos un paseo gastronómico en Caleta Córdova."
+   ],
+   "arte": "mar",
+   "tema": "Turismo en Comodoro"
+  },
+  {
    "id": "bowen-internas-abiertas-pj",
    "fecha": "2026-11-29T21:07:10-03:00",
    "sec": "politica",
@@ -1349,22 +1365,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "pot-2027-inscripcion-secundaria-chubut",
-   "fecha": "2026-11-28T15:07:05-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Abre la inscripción POT 2027 para docentes del Nivel Secundario",
-   "bajada": "Será del 1 al 23 de diciembre, solo para quienes ya tengan legajo en la Junta de Clasificación Docente de Secundaria.",
-   "cuerpo": [
-    "El Ministerio de Educación del Chubut convocó a docentes a inscribirse en el listado de interinatos y suplencias para el cargo de Profesor de Orientación y Tutorías (POT) del Nivel Secundario, ciclo lectivo 2027. La inscripción será del 1 al 23 de diciembre, según la Resolución ME Nº 740/26.",
-    "Se trata de una convocatoria excepcional y complementaria del proceso ordinario, que habitualmente se abre desde junio. Pueden participar únicamente quienes ya cuentan con legajo en la Junta de Clasificación Docente de Educación Secundaria (JCDES).",
-    "Están habilitados quienes tengan título docente para el nivel o alcance D, además de profesionales con licenciaturas en Psicología, Psicopedagogía, Historia, Trabajo Social, Comunicación Social, Filosofía, Sociología, Ciencias de la Educación y otras carreras afines.",
-    "El trámite se hace solo a través de la plataforma de inscripción de la Junta. Las consultas pueden hacerse en su sede o por correo electrónico a inscripciones.jcdes@educaciónvirtual.chubut.edu.ar."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,67 +1,41 @@
 {
  "notas": [
   {
-   "id": "los-aromos-trelew-rotura-canerias-tanque",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Servicios",
-   "titulo": "Trelew: una rotura de cañería puede dejar sin agua fría a vecinos del barrio Los Aromos",
-   "bajada": "La Cooperativa Eléctrica informó que sacó de servicio el tanque elevado del sector y que la reparación se hará durante la mañana del lunes.",
+   "id": "comodoro-buceo-lobos-marinos-escolleras",
+   "sec": "turismo",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Turismo en Comodoro",
+   "titulo": "Comodoro sumará buceo y snorkel con lobos marinos en las escolleras del puerto",
+   "bajada": "La propuesta ya cuenta con decreto provincial y con la aprobación ambiental; resta la reglamentación y la habilitación del Ministerio de Turismo para empezar a operar en el verano.",
    "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew, a través de su Área de Agua y Cloacas, detectó la rotura de un caño que alimenta el tanque elevado del barrio Los Aromos. Por eso se interrumpió de forma preventiva el bombeo y el tanque quedó transitoriamente fuera de servicio.",
-    "Como consecuencia, durante la noche podría faltar agua fría en las viviendas cuyo suministro depende directamente del tanque. La Cooperativa pidió a los vecinos hacer un uso cuidadoso del agua.",
-    "Este lunes se trabajará en el terreno para ubicar con precisión el punto de la rotura y repararlo. Según las previsiones del área técnica, el servicio se normalizará durante la mañana, cuando terminen los trabajos y vuelva a funcionar el tanque."
+    "Comodoro Rivadavia prepara una nueva experiencia de turismo de naturaleza: buceo, apnea y snorkel con lobos marinos. La actividad se hará en el sector exterior de las escolleras del puerto, en un espacio habilitado por la administración portuaria.",
+    "Eduardo Carrasco, gerente de Comodoro Turismo, explicó que ya se aprobó la Descripción Ambiental del Proyecto ante la Secretaría de Medio Ambiente y que salió el decreto. Lo que sigue es la reglamentación y la definición de los protocolos para la zona. También falta que el Ministerio de Turismo provincial complete las instancias necesarias para habilitar el servicio.",
+    "Las excursiones partirán desde la costanera, cerca de la Zona Franca, y tras una navegación de unos diez minutos se llegará a la colonia de lobos marinos. «Es una actividad muy buscada en la provincia del Chubut y que a partir de ahora se va a poder hacer en Comodoro», remarcó Carrasco.",
+    "A diferencia de otras excursiones náuticas, cuya temporada suele ir de octubre a junio, el buceo y el snorkel con lobos marinos podrían ofrecerse casi todo el año, según el clima y la demanda. Además, se sumarán nuevos servicios, entre ellos un paseo gastronómico en Caleta Córdova."
    ],
-   "foto": "agua",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/427951/magazine/rotura_de_caneria_en_el_tanque_elevado_del_barrio_los_aromos"
-  },
-  {
-   "id": "canotaje-provincial-cuarta-fecha-gaiman",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "tema": "Canotaje",
-   "titulo": "Canotaje: Camwy Kayak se quedó con la Copa Challenger tras la última fecha del Provincial en Gaiman",
-   "bajada": "La cuarta fecha cerró el campeonato con Camwy en lo más alto, seguido por Regatas Rawson y Náutico.",
-   "cuerpo": [
-    "Gaiman fue sede de la cuarta y última fecha del Campeonato Provincial de Canotaje, organizada en conjunto por Regatas Rawson, Bigornia, Camwy Kayak y Náutico de Madryn.",
-    "En la Copa Challenger por clubes ganó Camwy Kayak con 1.769 puntos, seguido por Regatas Rawson con 1.255 y Náutico con 636.",
-    "Entre los resultados de la fecha, en K1 masculino A ganó Alejandro Russo, por delante de Lisandro Granieri y Lucio Broccolato; en K1 femenino se impuso Laila Hughes, y en 520 masculino A, Matías Wawryniuk."
-   ],
-   "foto": "agua",
+   "foto": null,
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/nota/2026-11-29-20-57-0-lo-que-dejo-la-ultima-fecha-del-provincial-en-gaiman"
-  },
-  {
-   "id": "bowen-internas-abiertas-pj",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Bowen reclamó internas abiertas en el PJ rumbo a las elecciones del 21 de marzo de 2027",
-   "bajada": "El precandidato pidió que los afiliados participen y advirtió que el nuevo calendario electoral aceleró los tiempos del partido.",
-   "cuerpo": [
-    "En la previa de la reunión del PJ en Rawson, Dante Bowen reclamó internas abiertas y la participación de los afiliados de cara a los comicios del 21 de marzo de 2027.",
-    "Para el dirigente, el peronismo necesita un mecanismo democrático frente al nuevo calendario. \"Se aceleraron los tiempos electorales con el llamado del gobernador, que es para intentar inclinar la cancha a su favor. La unidad tiene varias formas de construirse\", dijo.",
-    "Bowen aclaró que su planteo no va contra la unidad: \"No hay que confundir unidad con lista única e impuesta\". Y agregó que harán esfuerzos y buscarán el diálogo para ver si se puede llegar a esa lista."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2026/11/bowen-exige-internas-abiertas/"
+   "arte": "mar",
+   "origen": "https://www.diariojornada.com.ar/427935/magazine/comodoro_suma_el_buceo_con_lobos_marinos"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427929/deportes/los_pumas_7s_cayeron_con_fiji_y_se_quedaron_con_la_plata_en_dubai",
-  "https://www.diariojornada.com.ar/427926/deportes/vitar_y_canapino_se_consagraron_campeones_en_viedma",
-  "https://www.diariojornada.com.ar/427937/magazine/jornada_de_prevencion_por_el_dia_mundial_de_la_respuesta_al_vih",
-  "https://www.elchubut.com.ar/nota/2026-11-29-20-47-0-argentina-derroto-a-canada-y-se-clasifico-al-mundial-2027",
-  "https://www.elchubut.com.ar/trelew/2026-11-29-20-26-0-rotura-de-caneria-en-el-tanque-elevado-del-barrio-los-aromos",
-  "https://www.elchubut.com.ar/nota/2026-11-29-20-17-0-los-cuervitos-de-planta-de-gas-festejaron-en-el-chubut",
-  "https://www.eldiarioweb.com/2026/11/cuentame-abuelo-que-quiero-comprender/",
-  "https://cholilaonline.ar/2026/11/testeos-gratuitos-de-vih-en-trelew-prevencion-2.html",
-  "https://cholilaonline.ar/2026/11/diez-anos-de-colmena-en-madryn-fiesta-cultural-y-feria-en-la-calle.html",
-  "https://cholilaonline.ar/2026/11/la-banda-de-chichon-en-comodoro-rivadavia-allanamientos.html",
-  "https://cholilaonline.ar/2026/11/el-municipio-cerro-las-actividades-por-el-25n-con-una-caminata-en-la-costanera.html"
+  "https://www.diariojornada.com.ar/427952/deportes/boca_empata_con_gimnasia_en_la_bombonera",
+  "https://www.diariojornada.com.ar/427885/politica/de_boca_en_boca_y_satirita",
+  "https://www.diariojornada.com.ar/427927/genero/la_gestacion_subrogada_es_un_sistema_de_violencia_explotacion_y_abuso",
+  "https://www.elchubut.com.ar/espectaculos/2026-11-29-20-9-0-nahuel-pennisi-y-mayra-deleo-se-casaron-despues-de-10-anos-juntos",
+  "https://www.elchubut.com.ar/nota/2026-11-29-20-5-0-central-supero-a-barracas-por-penales-y-se-metio-en-semifinales",
+  "https://www.elchubut.com.ar/nota/2026-11-29-19-30-0-cipolletti-goleo-a-sarmiento-lb-y-es-finalista-de-la-revalida",
+  "https://www.elchubut.com.ar/internacionales/2026-11-29-19-7-0-riunfo-de-la-derecha-en-espana-el-pp-saco-una-amplia-ventaja-y-lograria-la-mayoria-con-vox",
+  "https://www.eldiarioweb.com/2026/11/las-huellas-de-adorni/",
+  "https://www.eldiarioweb.com/2026/11/espana-feijoo-gano-las-elecciones-con-mayoria-absoluta/",
+  "https://www.eldiarioweb.com/2026/11/colapinto-termino-decimotercero-en-el-gp-de-qatar/",
+  "https://canal12web.com/rosario-central-elimino-a-barracas-por-penales-y-se-metio-en-las-semifinales-del-clausura/",
+  "https://canal12web.com/argentina-vencio-a-canada-clasifico-al-mundial-de-qatar-2027-y-aseguro-su-presencia-entre-los-mejores/",
+  "https://canal12web.com/marabunta-a-calafate-rc-a-y-cec-se-consagraron-campeones-del-regional-sub-14-de-hockey/",
+  "https://cholilaonline.ar/2026/11/nuevo-conducto-pluvial-en-comodoro-rivadavia.html",
+  "https://cholilaonline.ar/2026/11/elecciones-espana-pedro-sanchez-reconocio-derrota-pp-feijoo-vox.html",
+  "https://cholilaonline.ar/2026/11/boca-vs-gimnasia-en-vivo-cuartos-torneo-clausura.html",
+  "https://cholilaonline.ar/2026/11/santa-cruz-claudio-vidal-estancias-lazaro-baez-polo-productivo-educativo.html"
  ]
 }
