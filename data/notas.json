@@ -77,6 +77,35 @@
  ],
  "notas": [
   {
+   "id": "correcaminata-educacion-adultos-trelew",
+   "fecha": "2026-11-30T07:11:15-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Se realizó la segunda correcaminata por el Día de la Educación de Adultos en Trelew",
+   "bajada": "La prueba se disputó el sábado a las 9 en el Parque Recreativo Laguna Cacique Chiquichano, con buena cantidad de participantes.",
+   "cuerpo": [
+    "El sábado temprano se corrió la segunda edición de la Correcaminata «Día de la Educación de Adultos» en el Parque Recreativo Laguna Cacique Chiquichano, que volvió a ser sede del evento deportivo.",
+    "En caballeros ganó Gabriel Griffiths, seguido por Victorio Sánchez y Ariel Zanatha. En damas, el primer puesto fue para Romina Hidalgo, con María Tromén segunda y Micaela Soria tercera."
+   ],
+   "arte": "ciudad",
+   "tema": "Atletismo"
+  },
+  {
+   "id": "dolavon-regional-2027-liga-valle",
+   "fecha": "2026-11-30T07:11:14-03:00",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon goleó 8 a 1 a Alianza y aseguró su lugar en el Regional 2027",
+   "bajada": "En el cierre del Clausura de la Liga de Fútbol Valle del Chubut, el conjunto verde logró la mayor goleada del torneo y clasificó. J.J. Moreno jugará el Clasificatorio Patagónico.",
+   "cuerpo": [
+    "Se jugaron los dos partidos que faltaban de la 17ª fecha del Clausura, con Germinal ya consagrado campeón. En Las Norias, Dolavon derrotó 8 a 1 a Alianza Fontana Oeste, la mayor goleada del campeonato, y aseguró su participación en el Torneo Regional 2027.",
+    "En Puerto Madryn, en la cancha de La Carbonera, Alumni venció 2 a 1 a Juan Manuel de Rosas. Con los resultados de la fecha, J.J. Moreno se ganó el derecho de disputar el Torneo Clasificatorio Patagónico.",
+    "El resto de los resultados fueron: Germinal 6 - Brown 0, Gaiman FC 4 - Independiente 1, La Ribera 3 - Deportivo Roca 2 y CEC 2 - Racing Club 1. Germinal cerró primero con 36 puntos, seguido por CEC con 33 y Madryn con 32."
+   ],
+   "arte": "cancha",
+   "tema": "Liga del Valle"
+  },
+  {
    "id": "fiestas-populares-diciembre-chubut",
    "fecha": "2026-11-30T06:07:39-03:00",
    "sec": "turismo",
@@ -1337,36 +1366,6 @@
    ],
    "arte": "cancha",
    "tema": "Juegos Comunitarios"
-  },
-  {
-   "id": "semillero-del-sur-20-clubes-dolavon",
-   "fecha": "2026-11-28T19:07:33-03:00",
-   "sec": "deportes",
-   "ciudad": "Dolavon",
-   "titulo": "El Semillero del Sur cerró una edición con 20 clubes en Dolavon",
-   "bajada": "El torneo de fútbol formativo se consolida y proyecta mantener su formato en 2027.",
-   "cuerpo": [
-    "El Torneo Semillero del Sur completó una nueva edición en las instalaciones del Club Deportivo Dolavon, con la participación de 20 clubes de distintas localidades. Hubo entrega de premios como cierre de la jornada.",
-    "Leandro Moreno, uno de los organizadores, valoró el compromiso de las instituciones, los profesores y las familias. Adelantó que se jugarán las finales de la otra zona y luego llegará el Mundialito de fin de año.",
-    "Para la próxima temporada la idea es mantener los torneos Apertura y Clausura divididos en dos zonas, y se evalúa sumar nuevas instituciones."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol infantil"
-  },
-  {
-   "id": "parque-recreativo-rawson-verano",
-   "fecha": "2026-11-28T19:07:32-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "El Parque Recreativo Municipal de Rawson suma juegos y fogones para el verano",
-   "bajada": "El espacio de tres hectáreas recibe cada fin de semana a familias de Rawson y de localidades vecinas.",
-   "cuerpo": [
-    "El Parque Recreativo Municipal de Rawson incorporó nuevos juegos infantiles, fogones y sectores comunitarios para la temporada de verano. El predio, de tres hectáreas, tiene cancha de tejo, fútbol-tenis y newcom, mesas lúdicas para jugar al truco y a las cartas, baños y un escenario abierto para actividades artísticas.",
-    "Entre sus visitantes hay vecinos de Puerto Madryn y Trelew, y también se realizan visitas educativas e institucionales. Durante el año se hicieron trabajos de acondicionamiento y se sumaron juegos de mesa hechos con neumáticos y mosaiquismo.",
-    "El parque abre de jueves a domingos, feriados incluidos, de 9 a 19. La entrada cuesta $3.500 para mayores de 12 años y $2.000 para chicos de 4 a 11 y jubilados; el uso de fogones, $7.000. Personas con discapacidad y veteranos de Malvinas ingresan gratis, y se puede pagar con tarjeta, Mercado Pago o QR."
-   ],
-   "arte": "valle",
-   "tema": "Parque Recreativo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
