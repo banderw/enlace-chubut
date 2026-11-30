@@ -1,104 +1,67 @@
 {
  "notas": [
   {
-   "id": "banda-chichon-comodoro-allanamientos",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Narcomenudeo",
-   "titulo": "Comodoro: cinco allanamientos con 80 policías desarticularon una banda de narcomenudeo",
-   "bajada": "Hay dos detenidos y se secuestraron armas, drogas y casi 3 millones de pesos en los barrios Jorge Newbery y Balcón del Paraíso.",
-   "cuerpo": [
-    "La Policía del Chubut realizó cinco allanamientos simultáneos en los barrios Balcón del Paraíso y Jorge Newbery de Comodoro Rivadavia, con más de 80 efectivos. El operativo estuvo a cargo de la División Drogas Peligrosas y Leyes Especiales, bajo la dirección de la Unidad Fiscal Federal de Delitos Complejos.",
-    "La investigación comenzó por varios hechos de violencia armada en la zona alta del barrio Jorge Newbery, que preocupaban a los vecinos. Así se identificó a una presunta organización conocida como \"La Banda de Chichón\", que vendía drogas desde distintos domicilios y usaba un kiosco como fachada.",
-    "En los procedimientos se secuestraron armas de fuego, municiones de varios calibres, cargadores extendidos, casi 3 millones de pesos, dólares, y cocaína y marihuana fraccionadas para la venta. Dos hombres mayores de edad fueron detenidos tras ofrecer resistencia y quedaron a disposición de la Justicia."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/427946/policiales/la_policia_del_chubut_desarticulo_a_la_banda_de_chichon"
-  },
-  {
-   "id": "hockey-regional-sub14-trelew-campeones",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Hockey",
-   "titulo": "Trelew fue sede del Regional Sub 14 de hockey: CEC y Calafate ascendieron",
-   "bajada": "Veintidós equipos de la Patagonia jugaron entre el 26 y el 29 de noviembre; CEC ganó el C, Calafate el B y Marabunta, de Cipolletti, el A.",
-   "cuerpo": [
-    "Trelew recibió durante cuatro jornadas el Campeonato Regional de Clubes Sub 14 Damas, organizado por la Confederación Argentina de Hockey a través de la Asociación Valle del Chubut. Participaron 22 equipos en las categorías A, B y C, con partidos en las canchas de Trelew Rugby Club, Patoruzú y Draig Goch.",
-    "En el Regional C, CEC de Puerto Madryn superó 2 a 0 a San Jorge de Centenario (Neuquén) y ascendió al B del próximo año. En el B, Calafate RC de Comodoro Rivadavia ganó 3 a 2 a Santa Rosa Rugby de La Pampa y subió al Regional A 2027.",
-    "En el A, Marabunta \"A\" de Cipolletti venció 1 a 0 a Sportivo Independiente de General Pico. Patoruzú fue cuarto tras caer 4 a 3 ante San Martín de Río Negro en la definición por el tercer puesto.",
-    "El intendente Gerardo Merino estuvo en el cierre y destacó la importancia de recibir este tipo de encuentros. La Municipalidad dio apoyo económico y técnico al torneo."
-   ],
-   "foto": null,
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/427942/deportes/cec_calafate_y_marabunta_campeones_de_los_regionales_en_trelew"
-  },
-  {
-   "id": "cai-eliminado-escorpion-regional-amateur",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Regional Amateur",
-   "titulo": "La CAI quedó afuera del Regional Amateur: perdió por penales ante Escorpión",
-   "bajada": "El equipo comodorense ganó 1 a 0 en Río Gallegos, igualó la serie 2-2 y cayó 3 a 2 en la definición desde los doce pasos.",
-   "cuerpo": [
-    "La Comisión de Actividades Infantiles (CAI) fue eliminada de las semifinales del Torneo Regional Amateur por Escorpión de Río Gallegos. Tras perder 2 a 1 la ida en Comodoro, ganó 1 a 0 de visitante y llevó la serie a los penales, donde Escorpión se impuso 3 a 2.",
-    "El equipo de Río Gallegos accedió así a la final de la Región Patagonia. Para Comodoro, el sueño de volver a tener un equipo en la tercera categoría del fútbol argentino deberá esperar, al menos, un año más."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/427945/deportes/la_cai_quedo_eliminado_por_penales_ante_escorpion"
-  },
-  {
-   "id": "luque-gaiman-dique-ameghino-recorrida",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "tema": "Política",
-   "titulo": "Luque recorrió Gaiman y el Dique Florentino Ameghino y criticó a la gestión provincial",
-   "bajada": "El diputado nacional dialogó con vecinos y visitó un emprendimiento productivo; cuestionó la convocatoria a dos elecciones municipales en tres meses.",
-   "cuerpo": [
-    "El diputado nacional Juan Pablo Luque visitó Gaiman y el Dique Florentino Ameghino, donde se reunió con vecinos y recorrió un emprendimiento productivo. Entre los problemas planteados aparecieron el empleo, los servicios, la atención sanitaria y la falta de políticas para impulsar el turismo y la producción locales.",
-    "Luque se refirió al malestar de los gaimenses por la convocatoria a dos elecciones municipales en tres meses: \"Es lamentable que haya capacidad de organizar dos elecciones en poco tiempo, pero para reforzar el sistema público de salud y atender las necesidades básicas, el presupuesto y las ideas escasean\".",
-    "También advirtió sobre la falta de oportunidades para los jóvenes: \"Este gobierno está condenando a la gente al exilio de sus tierras\". Se abordaron además las dificultades de familias con personas con discapacidad para acceder a atención sanitaria y medicamentos."
-   ],
-   "foto": "reunion",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-29-19-15-0-luque-recorrio-gaiman-y-el-dique-florentino-ameghino-son-lugares-que-tienen-todo-para-crecer-solo-hace-falta-que-el-estado-actue",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg"
-  },
-  {
-   "id": "ader-huerta-comunitaria-discapacidad-rawson",
+   "id": "los-aromos-trelew-rotura-canerias-tanque",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Producción",
-   "titulo": "Rawson: jornada de huerta comunitaria con personas con discapacidad en el invernadero de ADER",
-   "bajada": "Hubo teoría, riego, siembra e hidroponía, y los participantes se llevaron plantines de tomate; habrá otra edición en diciembre.",
+   "ciudad": "Trelew",
+   "tema": "Servicios",
+   "titulo": "Trelew: una rotura de cañería puede dejar sin agua fría a vecinos del barrio Los Aromos",
+   "bajada": "La Cooperativa Eléctrica informó que sacó de servicio el tanque elevado del sector y que la reparación se hará durante la mañana del lunes.",
    "cuerpo": [
-    "La Agencia de Desarrollo Económico de Rawson (ADER) y la Dirección General de Atención Integral a la Persona con Discapacidad hicieron una jornada de huerta comunitaria. Empezó con una charla sobre técnicas para producir en macetas, jardines y chacras, y siguió con una recorrida por el invernadero de ADER.",
-    "En la parte práctica se conocieron sistemas de riego, plantación, siembra e hidroponía, y los participantes se fueron con plantines de tomate para seguir produciendo en sus casas. El técnico Lucas Cabrera explicó las alternativas y el funcionamiento del invernadero.",
-    "El taller surgió del área de Proyectos Productivos de ADER y tendrá una nueva edición en diciembre, abierta al público, con cupo estimado de 30 personas."
+    "La Cooperativa Eléctrica de Trelew, a través de su Área de Agua y Cloacas, detectó la rotura de un caño que alimenta el tanque elevado del barrio Los Aromos. Por eso se interrumpió de forma preventiva el bombeo y el tanque quedó transitoriamente fuera de servicio.",
+    "Como consecuencia, durante la noche podría faltar agua fría en las viviendas cuyo suministro depende directamente del tanque. La Cooperativa pidió a los vecinos hacer un uso cuidadoso del agua.",
+    "Este lunes se trabajará en el terreno para ubicar con precisión el punto de la rotura y repararlo. Según las previsiones del área técnica, el servicio se normalizará durante la mañana, cuando terminen los trabajos y vuelva a funcionar el tanque."
    ],
-   "foto": "chacra",
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/427951/magazine/rotura_de_caneria_en_el_tanque_elevado_del_barrio_los_aromos"
+  },
+  {
+   "id": "canotaje-provincial-cuarta-fecha-gaiman",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "tema": "Canotaje",
+   "titulo": "Canotaje: Camwy Kayak se quedó con la Copa Challenger tras la última fecha del Provincial en Gaiman",
+   "bajada": "La cuarta fecha cerró el campeonato con Camwy en lo más alto, seguido por Regatas Rawson y Náutico.",
+   "cuerpo": [
+    "Gaiman fue sede de la cuarta y última fecha del Campeonato Provincial de Canotaje, organizada en conjunto por Regatas Rawson, Bigornia, Camwy Kayak y Náutico de Madryn.",
+    "En la Copa Challenger por clubes ganó Camwy Kayak con 1.769 puntos, seguido por Regatas Rawson con 1.255 y Náutico con 636.",
+    "Entre los resultados de la fecha, en K1 masculino A ganó Alejandro Russo, por delante de Lisandro Granieri y Lucio Broccolato; en K1 femenino se impuso Laila Hughes, y en 520 masculino A, Matías Wawryniuk."
+   ],
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/11/ader-y-el-area-de-discapacidad-realizaron-una-jornada-de-huerta-comunitaria.html"
+   "origen": "https://www.elchubut.com.ar/nota/2026-11-29-20-57-0-lo-que-dejo-la-ultima-fecha-del-provincial-en-gaiman"
+  },
+  {
+   "id": "bowen-internas-abiertas-pj",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "Bowen reclamó internas abiertas en el PJ rumbo a las elecciones del 21 de marzo de 2027",
+   "bajada": "El precandidato pidió que los afiliados participen y advirtió que el nuevo calendario electoral aceleró los tiempos del partido.",
+   "cuerpo": [
+    "En la previa de la reunión del PJ en Rawson, Dante Bowen reclamó internas abiertas y la participación de los afiliados de cara a los comicios del 21 de marzo de 2027.",
+    "Para el dirigente, el peronismo necesita un mecanismo democrático frente al nuevo calendario. \"Se aceleraron los tiempos electorales con el llamado del gobernador, que es para intentar inclinar la cancha a su favor. La unidad tiene varias formas de construirse\", dijo.",
+    "Bowen aclaró que su planteo no va contra la unidad: \"No hay que confundir unidad con lista única e impuesta\". Y agregó que harán esfuerzos y buscarán el diálogo para ver si se puede llegar a esa lista."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.eldiarioweb.com/2026/11/bowen-exige-internas-abiertas/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427895/deportes/central_sufrio_pero_elimino_a_barracas_por_penales",
-  "https://www.elchubut.com.ar/policiales/2026-11-29-19-43-0-policia-desarticulo-a-la-la-banda-de-chichon-y-detuvo-a-dos-personas-tras-una-investigacion-por-narcomenudeo",
-  "https://www.elchubut.com.ar/regionales/2026-11-29-19-4-0-alivio-financiero-torres-y-el-presidente-del-banco-nacion-anunciaran-medidas-para-jubilados-nacionales-trabajadores-y-pymes-de-chubut",
-  "https://www.elchubut.com.ar/trelew/2026-11-29-19-55-0-trelew-recibio-a-22-equipos-de-la-patagonia-en-el-campeonato-regional-de-clubes-de-hockey",
-  "https://www.eldiarioweb.com/2026/11/brigadistas-y-bomberos-controlan-un-foco-igneo-registrado-en-cerro-taza-de-te/",
-  "https://www.eldiarioweb.com/2026/11/la-policia-del-chubut-desarticulo-una-banda-dedicada-al-narcomenudeo/",
-  "https://www.eldiarioweb.com/2026/11/torres-y-el-presidente-del-banco-nacion-anunciaran-medidas-de-alivio-financiero/",
-  "https://www.eldiarioweb.com/2026/11/la-libertad-avanza-reunio-a-jovenes-de-rio-negro-y-neuquen/",
-  "https://www.madrynahora.com/chubut/luque-recorrio-gaiman-y-el-dique-florentino-ameghino-son-lugares-que-tienen-todo-para-crecer-solo-hace-falta-que-el-estado-actue/",
-  "https://www.madrynahora.com/chubut/tras-la-intervencion-de-las-brigadas-y-dos-medios-aereos-se-encuentra-controlado-el-foco-igneo-registrado-en-cerro-taza-de-te/",
-  "https://www.madrynahora.com/chubut/con-gran-convocatoria-se-realizo-una-jornada-de-prevencion-en-trelew-por-el-dia-mundial-de-la-respuesta-al-vih/",
-  "https://canal12web.com/los-pumas-cerraron-el-ano-con-una-gran-victoria-ante-escocia-y-terminaron-septimos-en-el-nations-championship/",
-  "https://cholilaonline.ar/2026/11/testeos-gratuitos-de-vih-en-trelew-prevencion.html",
-  "https://cholilaonline.ar/2026/11/jornada-plogging-rawson-limpiar-curva-el-elsa.html",
-  "https://cholilaonline.ar/2026/11/pago-anticipado-de-impuestos-rawson-descuento.html",
-  "https://noticias.chubut.gob.ar/gacetilla/5909"
+  "https://www.diariojornada.com.ar/427929/deportes/los_pumas_7s_cayeron_con_fiji_y_se_quedaron_con_la_plata_en_dubai",
+  "https://www.diariojornada.com.ar/427926/deportes/vitar_y_canapino_se_consagraron_campeones_en_viedma",
+  "https://www.diariojornada.com.ar/427937/magazine/jornada_de_prevencion_por_el_dia_mundial_de_la_respuesta_al_vih",
+  "https://www.elchubut.com.ar/nota/2026-11-29-20-47-0-argentina-derroto-a-canada-y-se-clasifico-al-mundial-2027",
+  "https://www.elchubut.com.ar/trelew/2026-11-29-20-26-0-rotura-de-caneria-en-el-tanque-elevado-del-barrio-los-aromos",
+  "https://www.elchubut.com.ar/nota/2026-11-29-20-17-0-los-cuervitos-de-planta-de-gas-festejaron-en-el-chubut",
+  "https://www.eldiarioweb.com/2026/11/cuentame-abuelo-que-quiero-comprender/",
+  "https://cholilaonline.ar/2026/11/testeos-gratuitos-de-vih-en-trelew-prevencion-2.html",
+  "https://cholilaonline.ar/2026/11/diez-anos-de-colmena-en-madryn-fiesta-cultural-y-feria-en-la-calle.html",
+  "https://cholilaonline.ar/2026/11/la-banda-de-chichon-en-comodoro-rivadavia-allanamientos.html",
+  "https://cholilaonline.ar/2026/11/el-municipio-cerro-las-actividades-por-el-25n-con-una-caminata-en-la-costanera.html"
  ]
 }
