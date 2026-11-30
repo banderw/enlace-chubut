@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "pesca-infantil-playa-union-segunda-fecha",
+   "fecha": "2026-11-29T23:07:24-03:00",
+   "sec": "deportes",
+   "ciudad": "Playa Unión",
+   "titulo": "Casi un centenar de chicos participó del segundo Encuentro Infantil de Pesca en Playa Unión",
+   "bajada": "La jornada se hizo en el sector de Los Palos, con mar calmo, y reunió a niños de 6 a 15 años junto a sus familias.",
+   "cuerpo": [
+    "Cerca de cien chicos y chicas participaron de la segunda fecha del Encuentro Infantil de Pesca que organiza el Club de Pesca Náutica y Caza Submarina de Trelew en el sector de Los Palos, en Playa Unión. Se dividieron en dos categorías, de 6 a 9 años y de 10 a 15 años.",
+    "La actividad comenzó a las 11 y se extendió hasta las 14, con una mañana soleada y el mar en calma. Al terminar hubo sorteos y entrega de premios.",
+    "El encuentro tiene más de aprendizaje que de competencia: pescadores con experiencia recorrieron la playa para explicar a los más chicos cómo encarnar y cómo hacer el lanzamiento según la distancia. También acompañaron padres, hermanos y abuelos.",
+    "La tercera y última fecha será el 7 de febrero y, según anticiparon los organizadores, tendrá un carácter más competitivo."
+   ],
+   "arte": "playa",
+   "tema": "Pesca infantil"
+  },
+  {
    "id": "comodoro-buceo-lobos-marinos-escolleras",
    "fecha": "2026-11-29T22:06:56-03:00",
    "sec": "turismo",
@@ -1350,21 +1366,6 @@
    ],
    "arte": "mar",
    "tema": "Toninas"
-  },
-  {
-   "id": "madryn-cierre-talleres-culturales-2026",
-   "fecha": "2026-11-28T15:07:06-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn cierra los Talleres Culturales 2026 con una jornada abierta",
-   "bajada": "Será este sábado de 14 a 18 en el Gimnasio Municipal Nº 1, con entrada libre y gratuita.",
-   "cuerpo": [
-    "La Subsecretaría de Cultura de Puerto Madryn invita a la comunidad al cierre anual de los Talleres Culturales 2026. Será este sábado 28 de noviembre, de 14 a 18 horas, en el Gimnasio Municipal Nº 1, con entrada libre y gratuita.",
-    "La programación incluirá música en vivo, presentaciones de danza, muestras de artes plásticas y propuestas de los distintos espacios formativos. Antes hubo cierres parciales en los centros culturales de los barrios San Miguel y Quemú.",
-    "Funcionan casi dos centenares de talleres a cargo de más de 150 profesores, con entre 2.500 y 3.000 participantes de todas las edades, en disciplinas como danzas, tango, cerámica, literatura, teatro, pintura, guitarra, canto, fotografía y desarrollo audiovisual."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
