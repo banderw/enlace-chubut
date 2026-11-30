@@ -1,75 +1,120 @@
 {
  "notas": [
   {
-   "id": "beliz-fuerza-del-trabajo-despierta-chubut",
+   "id": "hospital-isola-primer-nivel-atencion-remodelacion",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Salud pública",
+   "titulo": "Inauguraron las oficinas remodeladas del Primer Nivel de Atención del Hospital Isola",
+   "bajada": "El Hospital Zonal Andrés Isola de Puerto Madryn terminó la ampliación y renovación del departamento que gestiona 11 centros de atención primaria de la salud.",
+   "cuerpo": [
+    "Con un acto de corte de cinta, el Hospital Isola habilitó las oficinas renovadas del Departamento de Primer Nivel de Atención (PNA), el equipo que coordina los 11 Centros de Atención Primaria de la Salud de la ciudad. Participaron el intendente Gustavo Sastre, autoridades del hospital y del Municipio y trabajadores de salud.",
+    "La obra incluyó un baño nuevo, la renovación completa de la cocina con cambio de mobiliario y nuevos artefactos, el recambio de aberturas y puertas, pintura interior y exterior y una reestructuración de la instalación eléctrica.",
+    "Desde el hospital agradecieron a los proveedores y comercios que acompañaron los trabajos, a Grupo Mediterráneo por la donación de una bacha y al vivero municipal, que ornamentó el espacio. La dirección remarcó que mejorar los lugares de trabajo también es fortalecer la salud pública."
+   ],
+   "foto": "hospital",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/427983/magazine/habilitaron_las_obras_de_remodelacion_del_departamento_de_primer_nivel_de_atencion"
+  },
+  {
+   "id": "esquel-foresto-industria-congreso-inversiones",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Foresto-industria",
+   "titulo": "Esquel busca inversiones para la foresto-industria en un congreso en Buenos Aires",
+   "bajada": "El intendente Matías Taccetta y la subsecretaria Paula Botto participan del encuentro sobre cooperación entre Argentina y la Unión Europea.",
+   "cuerpo": [
+    "El intendente de Esquel, Matías Taccetta, y la subsecretaria de Desarrollo Productivo, Paula Botto, participan este lunes 30 de noviembre del Congreso Foresto-Industrial sobre comercio y cooperación entre Argentina y la Unión Europea en el marco del acuerdo UE-Mercosur, que se realiza en un hotel de la Ciudad de Buenos Aires.",
+    "El encuentro reúne a representantes de Argentina, Alemania y la Unión Europea para analizar oportunidades de negocios, cooperación tecnológica, inversiones y alternativas de financiamiento. La agenda incluye paneles sobre los desafíos del acuerdo, proyectos de innovación y modernización industrial y condiciones para invertir.",
+    "Taccetta y Botto buscarán generar vínculos y oportunidades para el desarrollo productivo de Esquel, con foco en el potencial forestal, el valor agregado y el empleo local. Además, el intendente adelantó que volverá a presentar ante el Concejo Deliberante la ordenanza para impulsar la foresto-industria en la ciudad."
+   ],
+   "foto": "bosque",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-11-30-13-56-0-esquel-busca-inversiones-para-impulsar-la-foresto-industria"
+  },
+  {
+   "id": "rawson-incendio-barrio-la-isla-taller",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Incendios",
+   "titulo": "Un incendio en el barrio La Isla de Rawson afectó un auto, un arenero y cubiertas",
+   "bajada": "El fuego se desató el domingo por la noche en el exterior de un taller mecánico; los bomberos trabajaron cerca de una hora y no hubo heridos.",
+   "cuerpo": [
+    "Un incendio se registró el domingo por la noche en el barrio La Isla de Rawson, sobre calle Productores. El fuego alcanzó elementos que estaban en el exterior de un taller mecánico: un vehículo en reparación, un arenero y cubiertas.",
+    "La alerta llegó al cuartel de Bomberos Voluntarios a las 22:25. Acudieron dos dotaciones con ocho bomberos en los móviles 7 y 4, al mando del oficial principal Ricardo Sepúlveda, que trabajaron alrededor de una hora para extinguir las llamas y evitar que se propagaran.",
+    "No hubo víctimas ni personas lesionadas."
+   ],
+   "foto": "bomberos",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-11-30-13-53-0-un-incendio-en-el-barrio-la-isla-afecto-un-vehiculo-un-arenero-y-cubiertas"
+  },
+  {
+   "id": "glinski-pj-internas-unidad-elecciones-marzo",
    "sec": "politica",
    "ciudad": "Provincia",
    "tema": "Elecciones 2027",
-   "titulo": "Béliz confirmó que Fuerza del Trabajo se suma al frente Despierta Chubut de Torres",
-   "bajada": "El dirigente sindical anunció que su espacio acompañará al frente impulsado por el gobernador para las elecciones provinciales del 21 de marzo de 2027.",
+   "titulo": "Glinski pidió que el PJ garantice las internas y busque una lista de unidad para el 21 de marzo",
+   "bajada": "El diputado nacional consideró que esta semana debería definirse el cronograma de internas y propuso el 10 de enero como fecha posible.",
    "cuerpo": [
-    "Alfredo Béliz confirmó este lunes que Fuerza del Trabajo, el espacio político y sindical que encabeza, se integrará al frente electoral Despierta Chubut, impulsado por el gobernador Ignacio Torres. El anuncio se hizo ante militantes, dirigentes locales, funcionarios provinciales, integrantes de la conducción del Sindicato de Empleados de Comercio y representantes de la UOCRA.",
-    "\"Venimos a decirle al gobernador que vamos a trabajar en un frente electoral, que lo vamos a acompañar\", expresó Béliz, y afirmó que \"la columna vertebral del movimiento obrero de la provincia del Chubut está en este frente\". Explicó que la decisión busca dar respuesta a problemas que, según sostuvo, el Gobierno nacional no resolvió, como el estado de las rutas, la salud, las universidades y las pymes.",
-    "Consultado por una posible candidatura a diputado, evitó anticipar nombres: \"Candidato todavía no vamos a sacar nada\", respondió. Dijo que primero quiere terminar de elaborar las propuestas y recorrer los barrios, y que tendrá participación activa en la campaña."
+    "El diputado nacional José Glinski valoró la reunión convocada por la conducción del PJ de Chubut y dijo que esta semana debería quedar definido el cronograma de internas, sin abandonar las conversaciones para armar una lista de unidad de cara a las elecciones provinciales del 21 de marzo. \"Fue un paso hacia adelante\", expresó, y destacó el rol de Gustavo Fita y de los órganos partidarios.",
+    "Sostuvo que el partido tiene que garantizar un proceso de selección de candidatos por interna y que las negociaciones pueden continuar incluso después de presentadas las listas. Como fecha posible mencionó el 10 de enero, tomando como antecedente el proceso partidario de 2025.",
+    "Glinski diferenció una lista de unidad de una lista única y advirtió sobre condiciones reglamentarias que excluyan alternativas y fragmenten al peronismo. Si no hay consenso, propuso limitar la interna a la categoría de gobernador y acordar el resto de las candidaturas.",
+    "También interpretó el adelantamiento electoral como una muestra de debilidad del gobierno provincial: \"Nosotros no podemos bailar al ritmo que nos propone el gobernador\", afirmó."
    ],
-   "foto": "politica",
-   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
+   "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-12-46-0-beliz-confirmo-que-fuerza-del-trabajo-se-suma-al-frente-electoral-despierta-chubut"
-  },
-  {
-   "id": "mef-trelew-50-mejores-museos-mundo",
-   "sec": "turismo",
-   "ciudad": "Trelew",
-   "tema": "MEF Trelew",
-   "titulo": "El museo MEF de Trelew, entre los 50 mejores del mundo: quedó en el puesto 43",
-   "bajada": "El Museo Paleontológico Egidio Feruglio ingresó al ranking The World's 100 Best Museums 2026 y es el cuarto mejor de América Latina.",
-   "cuerpo": [
-    "El Museo Paleontológico Egidio Feruglio (MEF), de Trelew, ingresó al ranking The World's 100 Best Museums 2026, elaborado por la guía Worth a Journey, y ocupa el puesto 43 entre 100 museos de 37 países. Es además el cuarto más destacado de América Latina.",
-    "Por delante de la institución chubutense aparecen el Instituto Ricardo Brennand, de Brasil (puesto 18); el Museo Tumbas Reales de Sipán, de Perú (23), e Inhotim, también de Brasil (27). El otro representante argentino en la lista es el Museo de Ciencias Naturales de La Plata, en el puesto 54.",
-    "La distinción pone el patrimonio paleontológico de la Patagonia y el trabajo científico y de divulgación del museo en el mapa cultural internacional."
-   ],
-   "foto": null,
    "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/el-mef-de-trelew-quedo-entre-los-50-mejores-museos-del-mundo-y-alcanzo-el-puesto-43-del-ranking-internacional/"
+   "origen": "https://www.eldiarioweb.com/2026/11/glinski-el-pj-debe-garantizar-las-internas-y-los-dirigentes-trabajar-para-alcanzar-la-unidad/"
   },
   {
-   "id": "comodoro-testeos-vih-sifilis-martes",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
+   "id": "puerto-madryn-ultima-colecta-sangre-2026",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
    "tema": "Salud",
-   "titulo": "Comodoro: jornada de testeos gratuitos de VIH y sífilis por el Día Mundial de la Respuesta al VIH",
-   "bajada": "Será este martes, con resultados en unos 15 minutos y de forma voluntaria, gratuita y confidencial.",
+   "titulo": "Puerto Madryn hará la última colecta de sangre del año el viernes 4 de diciembre",
+   "bajada": "La donación voluntaria será de 8:30 a 13:30 en la sede local de la Universidad Nacional de la Patagonia San Juan Bosco.",
    "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Salud, realizará este martes una jornada de sensibilización y prevención por el Día Mundial de la Respuesta al VIH/Sida. Los vecinos podrán acceder a testeos rápidos de VIH y sífilis de manera voluntaria, gratuita y confidencial, con resultados en aproximadamente 15 minutos.",
-    "Si un resultado es reactivo, se activa el protocolo para la confirmación diagnóstica y el acompañamiento sanitario y social.",
-    "El Municipio recordó que en 2024 fue el primero de la Patagonia en adherir a la Declaración de París y que viene reforzando la prevención con campañas, testeos en territorio, el Dispositivo Municipal de Prevención Combinada y MARA, el primer chatbot municipal sobre VIH e infecciones de transmisión sexual."
+    "Puerto Madryn realizará el viernes 4 de diciembre, de 8:30 a 13:30, la última colecta de sangre del año. Será en la sede local de la UNPSJB, en Bv. Brown 3051, con el objetivo de reforzar las reservas del sistema público de salud.",
+    "La sangre no puede fabricarse ni reemplazarse, por lo que depende de la solidaridad de los donantes y es clave ante accidentes, cirugías y tratamientos.",
+    "Para donar hay que tener entre 18 y 65 años, pesar más de 50 kilos, presentar el DNI, desayunar sin lácteos y tomar abundante agua."
    ],
-   "foto": "salud",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "foto": "hospital",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/11/el-municipio-realizara-una-jornada-de-testeos-en-el-marco-del-dia-mundial-de-la-respuesta-al-vih.html"
+   "foto_archivo": "auto/fotos_candidatas/cand-6.png",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-realizara-la-ultima-colecta-de-sangre-del-ano-este-viernes/"
+  },
+  {
+   "id": "trelew-juicio-jurados-farmacia-gutierrez",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Juicio por jurados",
+   "titulo": "Comienza en Trelew el juicio por jurados por el robo a la Farmacia Gutiérrez",
+   "bajada": "Dos acusados serán juzgados por hechos de febrero de 2024; las audiencias se harán en la sede de la asociación de magistrados.",
+   "cuerpo": [
+    "Comienza este martes en Trelew el juicio por jurados por varios robos agravados, entre ellos el de la Farmacia Gutiérrez. Las jornadas se desarrollarán desde las 8:30 en la sede de la asociación de magistrados y funcionarios judiciales, en calle Pellegrini, con el juez Ariel Francisco Quiroga, de Sarmiento. La acusación estará a cargo de la fiscal general Julieta Gamarra.",
+    "El 4 de febrero de 2024, alrededor de las 14, varias personas armadas y con una maza ingresaron a la farmacia de calle 28 de Julio, ataron a dos empleadas y se llevaron 26.000 dólares, 4.000.000 de pesos y la recaudación diaria; afuera los esperaba un vehículo para la fuga.",
+    "Mauro Alejandro Cornejo y Alexander Adan Segura están acusados de ese robo y de otro hecho, en grado de tentativa, ocurrido el 20 de febrero de 2024 en un domicilio de la ciudad. Se les atribuye robo doblemente agravado por haberse cometido en poblado y en banda, con arma de fuego."
+   ],
+   "foto": "justicia",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/despues-de-casi-dos-anos-comienza-el-juicio-por-jurados-por-el-violento-robo-a-farmacia-gutierrez/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427981/policiales/conmocion_en_el_hospital_regional_tras_hallar_sin_vida_a_un_medico",
-  "https://www.diariojornada.com.ar/427978/magazine/fallo_inedito_la_validacion_biometrica_no_prueba_que_alguien_quiso_sacar_un_prestamo",
-  "https://www.diariojornada.com.ar/427948/deportes/marcelo_meli_hay_que_valorar_lo_que_viene_haciendo_la_institucion",
-  "https://www.diariojornada.com.ar/427958/deportes/argentina_clasifico_al_mundial_de_qatar_2027",
-  "https://www.adnsur.com.ar/sociedad/-se-puede-almorzar-por--5-000-en-comodoro--la-recorrida-por-el-super-termino-con-una-mision-fallida_a6b0d8dd8da0a0ff86597e487",
-  "https://www.adnsur.com.ar/sociedad/caravanas-de-egresados-en-comodoro--que-opinan-los-vecinos-sobre-los-festejos-en-las-calles_a6b0d8c6bda0a0ff86597bd85",
-  "https://www.adnsur.com.ar/policiales---judiciales/la-recaptura-de-brian-huenchullan--el-hombre-que-admitio-el-brutal-crimen-de-rodrigo-colihuinca_a6b0d84c1da0a0ff86596e05c",
-  "https://www.elchubut.com.ar/rawson/2026-11-30-12-7-0-pescadores-atraparon-con-sus-redes-la-proa-de-un-barco-que-se-hundio-hace-20-anos",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-11-30-12-11-0-iba-en-moto-con-una-botella-de-cerveza-en-la-mano",
-  "https://www.elchubut.com.ar/trelew/2026-11-30-9-38-0-trelew-sera-sede-del-xlvii-simposio-internacional-de-literatura",
-  "https://www.madrynahora.com/chubut/hallaron-sin-vida-a-un-medico-que-estaba-de-guardia-en-el-hospital-regional-de-comodoro/",
-  "https://www.madrynahora.com/argentina/el-gobierno-postergo-hasta-enero-de-2027-la-actualizacion-de-los-impuestos-a-los-combustibles/",
-  "https://www.madrynahora.com/chubut/un-pesquero-saco-con-sus-redes-parte-de-un-barco-que-naufrago-en-2006/",
-  "https://canal12web.com/cinco-allanamientos-en-chubut-secuestraron-drogas-armas-y-casi-2-millones/",
-  "https://canal12web.com/alerta-por-un-caso-de-sarampion-en-la-patagonia-activaron-protocolos-sanitarios-para-evitar-mas-contagios/",
-  "https://cholilaonline.ar/2026/11/barco-hundido-en-rawson-hallan-proa-triunfador.html",
-  "https://cholilaonline.ar/2026/11/robo-de-cobre-en-aluar-puerto-madryn-detenido.html",
-  "https://cholilaonline.ar/2026/11/multa-por-demora-en-entrega-de-0-km-en-comodoro.html"
+  "https://www.diariojornada.com.ar/427982/magazine/controlaron_mas_de_8_mil_vehiculos_y_se_retiro_de_la_via_publica_a_36_conductores",
+  "https://www.adnsur.com.ar/autofy/stellantis-lanza-una-planta-en-cordoba-exclusiva-para-la-fabricacion-de-motores_a6b0da7690dd0dde669dbf839",
+  "https://www.elchubut.com.ar/regionales/2026-11-30-13-46-0-comodoro-encontraron-muerto-a-un-medico-que-estaba-de-guardia-en-el-hospital-regional",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-11-30-13-31-0-se-realizaron-cuatro-allanamientos-por-un-robo-a-punta-de-pistola",
+  "https://www.eldiarioweb.com/2026/11/milei-sobre-argentina-lng-marcara-un-antes-y-un-despues-en-nuestra-matriz-productiva/",
+  "https://www.eldiarioweb.com/2026/11/beliz-blanquea-su-acuerdo-con-torres/",
+  "https://www.madrynahora.com/argentina/el-argentino-detenido-por-su-vinculo-con-isis-recibio-tres-anos-de-prision-condicional/",
+  "https://canal12web.com/beliz-confirmo-que-la-fuerza-del-trabajo-se-suma-al-frente-de-torres-y-pone-al-movimiento-obrero-en-la-campana/",
+  "https://canal12web.com/un-pesquero-de-rawson-saco-del-fondo-del-mar-los-restos-de-un-barco-que-se-hundio-hace-casi-20-anos/",
+  "https://cholilaonline.ar/2026/11/comodoro-proteccionistas-reclaman-castraciones-superpoblacion-animal-pirotecnia-cero.html",
+  "https://cholilaonline.ar/2026/11/compras-fin-de-ano-comodoro-precio-kilo-cordero-borrego-fiestas-2026.html",
+  "https://cholilaonline.ar/2026/11/vaca-muerta-javier-milei-acuerdo-ypf-eni-xrg-1400-pozos-neuquen.html"
  ]
 }
