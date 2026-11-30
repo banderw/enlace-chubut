@@ -1,120 +1,76 @@
 {
  "notas": [
   {
-   "id": "hospital-isola-primer-nivel-atencion-remodelacion",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Salud pública",
-   "titulo": "Inauguraron las oficinas remodeladas del Primer Nivel de Atención del Hospital Isola",
-   "bajada": "El Hospital Zonal Andrés Isola de Puerto Madryn terminó la ampliación y renovación del departamento que gestiona 11 centros de atención primaria de la salud.",
-   "cuerpo": [
-    "Con un acto de corte de cinta, el Hospital Isola habilitó las oficinas renovadas del Departamento de Primer Nivel de Atención (PNA), el equipo que coordina los 11 Centros de Atención Primaria de la Salud de la ciudad. Participaron el intendente Gustavo Sastre, autoridades del hospital y del Municipio y trabajadores de salud.",
-    "La obra incluyó un baño nuevo, la renovación completa de la cocina con cambio de mobiliario y nuevos artefactos, el recambio de aberturas y puertas, pintura interior y exterior y una reestructuración de la instalación eléctrica.",
-    "Desde el hospital agradecieron a los proveedores y comercios que acompañaron los trabajos, a Grupo Mediterráneo por la donación de una bacha y al vivero municipal, que ornamentó el espacio. La dirección remarcó que mejorar los lugares de trabajo también es fortalecer la salud pública."
-   ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/427983/magazine/habilitaron_las_obras_de_remodelacion_del_departamento_de_primer_nivel_de_atencion"
-  },
-  {
-   "id": "esquel-foresto-industria-congreso-inversiones",
+   "id": "banco-nacion-refinanciacion-deudas-chubut",
    "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Foresto-industria",
-   "titulo": "Esquel busca inversiones para la foresto-industria en un congreso en Buenos Aires",
-   "bajada": "El intendente Matías Taccetta y la subsecretaria Paula Botto participan del encuentro sobre cooperación entre Argentina y la Unión Europea.",
-   "cuerpo": [
-    "El intendente de Esquel, Matías Taccetta, y la subsecretaria de Desarrollo Productivo, Paula Botto, participan este lunes 30 de noviembre del Congreso Foresto-Industrial sobre comercio y cooperación entre Argentina y la Unión Europea en el marco del acuerdo UE-Mercosur, que se realiza en un hotel de la Ciudad de Buenos Aires.",
-    "El encuentro reúne a representantes de Argentina, Alemania y la Unión Europea para analizar oportunidades de negocios, cooperación tecnológica, inversiones y alternativas de financiamiento. La agenda incluye paneles sobre los desafíos del acuerdo, proyectos de innovación y modernización industrial y condiciones para invertir.",
-    "Taccetta y Botto buscarán generar vínculos y oportunidades para el desarrollo productivo de Esquel, con foco en el potencial forestal, el valor agregado y el empleo local. Además, el intendente adelantó que volverá a presentar ante el Concejo Deliberante la ordenanza para impulsar la foresto-industria en la ciudad."
-   ],
-   "foto": "bosque",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-11-30-13-56-0-esquel-busca-inversiones-para-impulsar-la-foresto-industria"
-  },
-  {
-   "id": "rawson-incendio-barrio-la-isla-taller",
-   "sec": "policiales",
    "ciudad": "Rawson",
-   "tema": "Incendios",
-   "titulo": "Un incendio en el barrio La Isla de Rawson afectó un auto, un arenero y cubiertas",
-   "bajada": "El fuego se desató el domingo por la noche en el exterior de un taller mecánico; los bomberos trabajaron cerca de una hora y no hubo heridos.",
+   "tema": "Alivio financiero",
+   "gacetilla": true,
+   "titulo": "Banco Nación se suma al plan de refinanciación de deudas de Chubut: más de 35.000 familias podrán acceder",
+   "bajada": "El gobernador Ignacio Torres y el presidente de Banco Nación, Darío Wasserman, anunciaron la adhesión de la entidad al programa provincial. Desde este martes podrán sumarse jubilados, trabajadores y pymes.",
    "cuerpo": [
-    "Un incendio se registró el domingo por la noche en el barrio La Isla de Rawson, sobre calle Productores. El fuego alcanzó elementos que estaban en el exterior de un taller mecánico: un vehículo en reparación, un arenero y cubiertas.",
-    "La alerta llegó al cuartel de Bomberos Voluntarios a las 22:25. Acudieron dos dotaciones con ocho bomberos en los móviles 7 y 4, al mando del oficial principal Ricardo Sepúlveda, que trabajaron alrededor de una hora para extinguir las llamas y evitar que se propagaran.",
-    "No hubo víctimas ni personas lesionadas."
+    "El acuerdo se firmó este lunes en la Casa de Gobierno, en Rawson, y se presentó en una conferencia de prensa en el Salón de los Constituyentes. Participaron también el presidente del Banco del Chubut, Paulino Caballero, y el secretario general del Consejo Federal de Inversiones, Ignacio Lamothe.",
+    "Con la adhesión, jubilados de ANSES, trabajadores del sector público y privado, pymes y emprendedores con cuenta en Banco Nación podrán refinanciar tarjetas de crédito y préstamos personales, con plazos de entre 24 y 96 meses. El Gobierno estima que más de 35.000 beneficiarios podrán acceder.",
+    "Torres recordó que el programa, instrumentado a través del Banco del Chubut, ya permitió refinanciar deudas por más de $22.000 millones a unas 7.500 familias. \"Muchos quedaban afuera porque no tenían cuenta en el Banco del Chubut\", explicó, y señaló que los jubilados nacionales eran de los más afectados.",
+    "La tasa prevista es del 30% anual, con una bonificación de cinco puntos para quienes paguen las cuotas al día, lo que la deja en 25%. \"Estamos logrando que nadie tenga que salir a la clandestinidad financiera y que no se beneficien los usureros de siempre\", afirmó el gobernador."
    ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-11-30-13-53-0-un-incendio-en-el-barrio-la-isla-afecto-un-vehiculo-un-arenero-y-cubiertas"
+   "foto": "banco",
+   "foto_url": "https://noticias.chubut.gob.ar/uploads/1796059151WhatsApp%20Image%202026-11-30%20at%2014.14.26.jpeg",
+   "arte": "banco",
+   "lugar": "lead",
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/5914"
   },
   {
-   "id": "glinski-pj-internas-unidad-elecciones-marzo",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Glinski pidió que el PJ garantice las internas y busque una lista de unidad para el 21 de marzo",
-   "bajada": "El diputado nacional consideró que esta semana debería definirse el cronograma de internas y propuso el 10 de enero como fecha posible.",
+   "id": "guardavidas-playa-union-1-diciembre",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "tema": "Temporada 2026-27",
+   "titulo": "Playa Unión suma desde el 1° de diciembre a 85 guardavidas en 25 puestos",
+   "bajada": "El servicio comienza este martes desde las 10 de la mañana. Este año habrá un sector sur con acceso condicionado por la obra de reparación de la costa.",
    "cuerpo": [
-    "El diputado nacional José Glinski valoró la reunión convocada por la conducción del PJ de Chubut y dijo que esta semana debería quedar definido el cronograma de internas, sin abandonar las conversaciones para armar una lista de unidad de cara a las elecciones provinciales del 21 de marzo. \"Fue un paso hacia adelante\", expresó, y destacó el rol de Gustavo Fita y de los órganos partidarios.",
-    "Sostuvo que el partido tiene que garantizar un proceso de selección de candidatos por interna y que las negociaciones pueden continuar incluso después de presentadas las listas. Como fecha posible mencionó el 10 de enero, tomando como antecedente el proceso partidario de 2025.",
-    "Glinski diferenció una lista de unidad de una lista única y advirtió sobre condiciones reglamentarias que excluyan alternativas y fragmenten al peronismo. Si no hay consenso, propuso limitar la interna a la categoría de gobernador y acordar el resto de las candidaturas.",
-    "También interpretó el adelantamiento electoral como una muestra de debilidad del gobierno provincial: \"Nosotros no podemos bailar al ritmo que nos propone el gobernador\", afirmó."
+    "El servicio de guardavidas en Playa Unión comienza este martes 1° de diciembre. Desde las 10 estarán distribuidos en 25 puestos, en cinco sectores, y el plantel total es de 85 integrantes, bajo el mando de Luis \"Dungui\" Torres.",
+    "Trabajarán de lunes a lunes de 10 a 19, y los fines de semana y feriados la permanencia en la costa se extiende hasta las 20.",
+    "La particularidad de esta temporada es la obra de reparación de la costa en la zona sur. Allí se operará según las condiciones del mar y la playa: con marea alta no se podrá ingresar al sector, y con bajamar, cuando el mar se haya retirado lo suficiente, se podrá acceder siempre bajo la supervisión de guardavidas. También se colocarán banderas de advertencia."
    ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.eldiarioweb.com/2026/11/glinski-el-pj-debe-garantizar-las-internas-y-los-dirigentes-trabajar-para-alcanzar-la-unidad/"
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "playa",
+   "origen": "https://www.diariojornada.com.ar/427988/magazine/arrancan_los_guardavidas_en_playa_union"
   },
   {
-   "id": "puerto-madryn-ultima-colecta-sangre-2026",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Salud",
-   "titulo": "Puerto Madryn hará la última colecta de sangre del año el viernes 4 de diciembre",
-   "bajada": "La donación voluntaria será de 8:30 a 13:30 en la sede local de la Universidad Nacional de la Patagonia San Juan Bosco.",
+   "id": "arbe-gano-10k-hyper-night-viaja-valencia",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "tema": "Joaquín Arbe",
+   "titulo": "Joaquín Arbe ganó los 10K de la Hyper Night y viaja a Valencia por el récord de maratón",
+   "bajada": "El atleta esquelense se impuso en Puerto Madero con 30:08 y este martes parte a España, donde buscará mejorar su marca argentina.",
    "cuerpo": [
-    "Puerto Madryn realizará el viernes 4 de diciembre, de 8:30 a 13:30, la última colecta de sangre del año. Será en la sede local de la UNPSJB, en Bv. Brown 3051, con el objetivo de reforzar las reservas del sistema público de salud.",
-    "La sangre no puede fabricarse ni reemplazarse, por lo que depende de la solidaridad de los donantes y es clave ante accidentes, cirugías y tratamientos.",
-    "Para donar hay que tener entre 18 y 65 años, pesar más de 50 kilos, presentar el DNI, desayunar sin lácteos y tomar abundante agua."
+    "Joaquín Arbe, representante de Esquel, ganó el sábado 28 de noviembre los 10 kilómetros de la Adidas Hyper Night, una prueba nocturna disputada en Puerto Madero, Buenos Aires. Cruzó la meta con 30:08, en una definición muy ajustada: Juan Dutari fue segundo con 30:10 y Nahuel Di Leva tercero con 30:22.",
+    "El triunfo llegó después de un bloque intensivo de entrenamiento en la altura de Cachi, Salta. Arbe había retomado la preparación tras superar un cuadro de Covid-19 que lo dejó afuera del Maratón de Buenos Aires.",
+    "Este martes 1 de diciembre viajará a Valencia, donde intentará mejorar su propio récord argentino de maratón, de 2 horas, 9 minutos y 36 segundos."
    ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.png",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-realizara-la-ultima-colecta-de-sangre-del-ano-este-viernes/"
-  },
-  {
-   "id": "trelew-juicio-jurados-farmacia-gutierrez",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Juicio por jurados",
-   "titulo": "Comienza en Trelew el juicio por jurados por el robo a la Farmacia Gutiérrez",
-   "bajada": "Dos acusados serán juzgados por hechos de febrero de 2024; las audiencias se harán en la sede de la asociación de magistrados.",
-   "cuerpo": [
-    "Comienza este martes en Trelew el juicio por jurados por varios robos agravados, entre ellos el de la Farmacia Gutiérrez. Las jornadas se desarrollarán desde las 8:30 en la sede de la asociación de magistrados y funcionarios judiciales, en calle Pellegrini, con el juez Ariel Francisco Quiroga, de Sarmiento. La acusación estará a cargo de la fiscal general Julieta Gamarra.",
-    "El 4 de febrero de 2024, alrededor de las 14, varias personas armadas y con una maza ingresaron a la farmacia de calle 28 de Julio, ataron a dos empleadas y se llevaron 26.000 dólares, 4.000.000 de pesos y la recaudación diaria; afuera los esperaba un vehículo para la fuga.",
-    "Mauro Alejandro Cornejo y Alexander Adan Segura están acusados de ese robo y de otro hecho, en grado de tentativa, ocurrido el 20 de febrero de 2024 en un domicilio de la ciudad. Se les atribuye robo doblemente agravado por haberse cometido en poblado y en banda, con arma de fuego."
-   ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/despues-de-casi-dos-anos-comienza-el-juicio-por-jurados-por-el-violento-robo-a-farmacia-gutierrez/"
+   "foto": "corredores",
+   "arte": "ruta",
+   "origen": "https://canal12web.com/joaquin-arbe-volvio-a-ganar-se-impuso-en-los-10k-de-adidas-hyper-night-antes-de-viajar-a-valencia/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427982/magazine/controlaron_mas_de_8_mil_vehiculos_y_se_retiro_de_la_via_publica_a_36_conductores",
-  "https://www.adnsur.com.ar/autofy/stellantis-lanza-una-planta-en-cordoba-exclusiva-para-la-fabricacion-de-motores_a6b0da7690dd0dde669dbf839",
-  "https://www.elchubut.com.ar/regionales/2026-11-30-13-46-0-comodoro-encontraron-muerto-a-un-medico-que-estaba-de-guardia-en-el-hospital-regional",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-11-30-13-31-0-se-realizaron-cuatro-allanamientos-por-un-robo-a-punta-de-pistola",
-  "https://www.eldiarioweb.com/2026/11/milei-sobre-argentina-lng-marcara-un-antes-y-un-despues-en-nuestra-matriz-productiva/",
-  "https://www.eldiarioweb.com/2026/11/beliz-blanquea-su-acuerdo-con-torres/",
-  "https://www.madrynahora.com/argentina/el-argentino-detenido-por-su-vinculo-con-isis-recibio-tres-anos-de-prision-condicional/",
-  "https://canal12web.com/beliz-confirmo-que-la-fuerza-del-trabajo-se-suma-al-frente-de-torres-y-pone-al-movimiento-obrero-en-la-campana/",
-  "https://canal12web.com/un-pesquero-de-rawson-saco-del-fondo-del-mar-los-restos-de-un-barco-que-se-hundio-hace-casi-20-anos/",
-  "https://cholilaonline.ar/2026/11/comodoro-proteccionistas-reclaman-castraciones-superpoblacion-animal-pirotecnia-cero.html",
-  "https://cholilaonline.ar/2026/11/compras-fin-de-ano-comodoro-precio-kilo-cordero-borrego-fiestas-2026.html",
-  "https://cholilaonline.ar/2026/11/vaca-muerta-javier-milei-acuerdo-ypf-eni-xrg-1400-pozos-neuquen.html"
+  "https://www.diariojornada.com.ar/427986/genero/femicidio_de_micaela_garcia_nestor_pavon_fue_condenado_a_prision_perpetua",
+  "https://www.diariojornada.com.ar/427987/politica/esquel_busca_nuevas_oportunidades_para_la_forestoindustria",
+  "https://www.diariojornada.com.ar/427985/policiales/un_fin_de_semana_con_11_alcoholemias_y_un_choque_multiple",
+  "https://www.elchubut.com.ar/meseta-y-comarca/2026-11-30-14-33-0-almacen-cris-mar-sorteara-un-lavarropas-de-8-kilos-entre-sus-clientes",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-11-30-14-7-0-el-hospital-isola-inauguro-nuevas-oficinas-del-departamento-de-primer-nivel-de-atencion",
+  "https://www.elchubut.com.ar/regionales/2026-11-30-13-18-0-chubut-participo-de-encuentro-federal-sobre-atencion-del-acv-isquemico",
+  "https://www.elchubut.com.ar/regionales/2026-11-30-13-15-0-operativo-vial-en-chubut-retiraron-a-36-conductores-y-retuvieron-32-vehiculos",
+  "https://www.eldiarioweb.com/2026/11/merino-busca-acuerdos/",
+  "https://www.eldiarioweb.com/2026/11/weretilneck-celebra-la-inversion-de-argentina-lng-para-el-futuro-de-rio-negro/",
+  "https://www.madrynahora.com/chubut/provincia-amplia-el-acceso-al-alivio-financiero-jubilados-y-trabajadores-con-cuenta-en-banco-nacion-podran-refinanciar-sus-deudas/",
+  "https://canal12web.com/banco-nacion-se-suma-al-plan-de-alivio-financiero-de-chubut-y-mas-de-35-mil-familias-podran-refinanciar-sus-deudas/",
+  "https://canal12web.com/alerta-amarilla-por-fuertes-vientos-en-chubut-las-rafagas-podrian-alcanzar-los-90-km-h-este-martes/",
+  "https://canal12web.com/glinski-sostuvo-que-el-pj-debe-garantizar-las-internas-y-los-dirigentes-trabajar-por-la-unidad/",
+  "https://cholilaonline.ar/2026/11/rawson-pescadores-hallaron-redes-proa-barco-triunfador-hundido-20-anos.html",
+  "https://cholilaonline.ar/2026/11/puerto-madryn-inscripciones-curso-manipulacion-alimentos-50-cupos.html",
+  "https://cholilaonline.ar/2026/11/esquel-el-municipio-busca-nuevas-oportunidades-de-inversion-y-desarrollo-para-la-foresto-industria.html",
+  "https://cholilaonline.ar/2026/11/duro-cruce-por-malvinas-bianco-liquido-a-quirno-tras-el-fallo.html"
  ]
 }

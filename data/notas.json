@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "arbe-gano-10k-hyper-night-viaja-valencia",
+   "fecha": "2026-11-30T15:07:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Joaquín Arbe ganó los 10K de la Hyper Night y viaja a Valencia por el récord de maratón",
+   "bajada": "El atleta esquelense se impuso en Puerto Madero con 30:08 y este martes parte a España, donde buscará mejorar su marca argentina.",
+   "cuerpo": [
+    "Joaquín Arbe, representante de Esquel, ganó el sábado 28 de noviembre los 10 kilómetros de la Adidas Hyper Night, una prueba nocturna disputada en Puerto Madero, Buenos Aires. Cruzó la meta con 30:08, en una definición muy ajustada: Juan Dutari fue segundo con 30:10 y Nahuel Di Leva tercero con 30:22.",
+    "El triunfo llegó después de un bloque intensivo de entrenamiento en la altura de Cachi, Salta. Arbe había retomado la preparación tras superar un cuadro de Covid-19 que lo dejó afuera del Maratón de Buenos Aires.",
+    "Este martes 1 de diciembre viajará a Valencia, donde intentará mejorar su propio récord argentino de maratón, de 2 horas, 9 minutos y 36 segundos."
+   ],
+   "arte": "ruta",
+   "tema": "Joaquín Arbe"
+  },
+  {
+   "id": "guardavidas-playa-union-1-diciembre",
+   "fecha": "2026-11-30T15:07:50-03:00",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "titulo": "Playa Unión suma desde el 1° de diciembre a 85 guardavidas en 25 puestos",
+   "bajada": "El servicio comienza este martes desde las 10 de la mañana. Este año habrá un sector sur con acceso condicionado por la obra de reparación de la costa.",
+   "cuerpo": [
+    "El servicio de guardavidas en Playa Unión comienza este martes 1° de diciembre. Desde las 10 estarán distribuidos en 25 puestos, en cinco sectores, y el plantel total es de 85 integrantes, bajo el mando de Luis \"Dungui\" Torres.",
+    "Trabajarán de lunes a lunes de 10 a 19, y los fines de semana y feriados la permanencia en la costa se extiende hasta las 20.",
+    "La particularidad de esta temporada es la obra de reparación de la costa en la zona sur. Allí se operará según las condiciones del mar y la playa: con marea alta no se podrá ingresar al sector, y con bajamar, cuando el mar se haya retirado lo suficiente, se podrá acceder siempre bajo la supervisión de guardavidas. También se colocarán banderas de advertencia."
+   ],
+   "arte": "playa",
+   "tema": "Temporada 2026-27"
+  },
+  {
+   "id": "banco-nacion-refinanciacion-deudas-chubut",
+   "fecha": "2026-11-30T15:07:49-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Banco Nación se suma al plan de refinanciación de deudas de Chubut: más de 35.000 familias podrán acceder",
+   "bajada": "El gobernador Ignacio Torres y el presidente de Banco Nación, Darío Wasserman, anunciaron la adhesión de la entidad al programa provincial. Desde este martes podrán sumarse jubilados, trabajadores y pymes.",
+   "cuerpo": [
+    "El acuerdo se firmó este lunes en la Casa de Gobierno, en Rawson, y se presentó en una conferencia de prensa en el Salón de los Constituyentes. Participaron también el presidente del Banco del Chubut, Paulino Caballero, y el secretario general del Consejo Federal de Inversiones, Ignacio Lamothe.",
+    "Con la adhesión, jubilados de ANSES, trabajadores del sector público y privado, pymes y emprendedores con cuenta en Banco Nación podrán refinanciar tarjetas de crédito y préstamos personales, con plazos de entre 24 y 96 meses. El Gobierno estima que más de 35.000 beneficiarios podrán acceder.",
+    "Torres recordó que el programa, instrumentado a través del Banco del Chubut, ya permitió refinanciar deudas por más de $22.000 millones a unas 7.500 familias. \"Muchos quedaban afuera porque no tenían cuenta en el Banco del Chubut\", explicó, y señaló que los jubilados nacionales eran de los más afectados.",
+    "La tasa prevista es del 30% anual, con una bonificación de cinco puntos para quienes paguen las cuotas al día, lo que la deja en 25%. \"Estamos logrando que nadie tenga que salir a la clandestinidad financiera y que no se beneficien los usureros de siempre\", afirmó el gobernador."
+   ],
+   "arte": "banco",
+   "gacetilla": true,
+   "tema": "Alivio financiero",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-juicio-jurados-farmacia-gutierrez",
    "fecha": "2026-11-30T14:07:58-03:00",
    "sec": "policiales",
@@ -733,8 +781,7 @@
     "La participación de Chubut en el total nacional pasó de 18,1% en septiembre de 2025 a 12,9% en septiembre de 2026, en un contexto de avance de Vaca Muerta y declinación natural de los yacimientos convencionales maduros de la Cuenca del Golfo San Jorge."
    ],
    "arte": "petroleo",
-   "tema": "Petróleo",
-   "lugar": "lead"
+   "tema": "Petróleo"
   },
   {
    "id": "trelew-ex-distrito-militar-recuperar",
@@ -1285,53 +1332,6 @@
    ],
    "arte": "cancha",
    "tema": "Básquet ABECh"
-  },
-  {
-   "id": "avila-apoyo-reeleccion-torres",
-   "fecha": "2026-11-29T13:09:25-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Jorge \"Loma\" Ávila anunció que apoyará la reelección de Ignacio Torres en 2027",
-   "bajada": "El titular del sindicato petrolero y diputado nacional lo dijo ante trabajadores de la Cuenca del Golfo San Jorge y marcó distancia del peronismo.",
-   "cuerpo": [
-    "Jorge \"Loma\" Ávila confirmó que respaldará la reelección del gobernador Ignacio Torres en 2027. El secretario general del Sindicato del Petróleo y Gas Privado del Chubut hizo el anuncio durante un acto con trabajadores petroleros en la Cuenca del Golfo San Jorge.",
-    "\"Este secretario general ya tiene un candidato a gobernador, y ese candidato es el compañero Nacho Torres, al que vamos a reelegir\", afirmó. Explicó que su apoyo se vincula con el acompañamiento que, según señaló, recibió el sector en \"la crisis más dura que le tocó a esta industria\", que el gremio y el Gobierno provincial atravesaron juntos.",
-    "Sobre su relación con el peronismo, Ávila dijo que siempre se identificó con ese espacio, pero que fue desplazado: \"Cuando el peronismo no me quiso, me echó. Y acepto que me hayan echado\". También cuestionó a quienes, a su entender, abandonaron a los trabajadores durante la crisis.",
-    "Además defendió la actividad hidrocarburífera y valoró a las empresas que sostienen inversiones en la provincia, entre ellas Tecpetrol, Pan American Energy, ENAP y CAPSA. \"No toda la producción puede ser del Estado\", planteó, y aseguró que el sindicato seguirá peleando por la Cuenca y el empleo petrolero."
-   ],
-   "arte": "petroleo",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "informe-uba-72-trabajadores-canasta-basica",
-   "fecha": "2026-11-29T12:07:19-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "Un informe de la UBA indica que el 72% de los trabajadores no alcanza a cubrir la canasta básica",
-   "bajada": "Según el Instituto Gino Germani, en el segundo trimestre de 2026 ese porcentaje ganó menos de $1.500.000, el valor de la Canasta Básica Total para una familia tipo.",
-   "cuerpo": [
-    "El informe \"Precarización laboral, endeudamiento de los hogares y pobreza: hacia una desalarización pauperizada\", del Instituto Gino Germani de la UBA, reveló que en el segundo trimestre de 2026 el 72% de los trabajadores del país percibió un ingreso laboral inferior a $1.500.000, valor de la Canasta Básica Total que el Indec fija para una familia de dos adultos y dos niños.",
-    "Entre los asalariados informales, el 89% no llega a cubrirla; los sueldos promedio rondan los $762.000 en la construcción, $729.000 en el comercio y $682.000 en alojamiento y comidas. Entre los cuentapropistas de baja calificación, el 85% queda por debajo del umbral. También ganan menos que la canasta el 59% de los asalariados formales y el 63% de los cuentapropistas de alta calificación.",
-    "El estudio señala que las ramas más dinámicas —intermediación financiera, agro, minería y energía— crecieron 6,4% entre 2025 y 2026, pero emplean solo al 3,5% de los ocupados. En cambio, las actividades intensivas en empleo, que concentran al 43,5% de la fuerza laboral, muestran los mayores niveles de vulnerabilidad: servicio doméstico (98% por debajo de la canasta), alojamiento y comidas (86%), construcción (86%), comercio (80%) e industria (73%).",
-    "Con datos de la Encuesta Permanente de Hogares, el informe calcula que 3,1 millones de personas entraron a la pobreza en los aglomerados urbanos entre el segundo trimestre de 2025 y el de 2026, mientras que 2,3 millones salieron, con un saldo neto de 867.000 nuevos pobres."
-   ],
-   "arte": "ciudad",
-   "tema": "Salarios"
-  },
-  {
-   "id": "madryn-cierre-talleres-deportes-accesibles",
-   "fecha": "2026-11-29T12:07:18-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn cerró los talleres de Deportes Accesibles con una jornada en la playa",
-   "bajada": "Participaron chicos desde 6 años hasta adultos mayores, junto a sus familias, con postas distribuidas a lo largo de la costa céntrica.",
-   "cuerpo": [
-    "Se realizó el cierre de los talleres de Deportes Accesibles en toda la costa céntrica de Puerto Madryn. Las postas se distribuyeron a lo largo de la playa por la gran participación de personas de todas las edades.",
-    "El secretario de Deportes, Diego González, explicó: \"Celebramos el cierre de todos los talleres que tenemos en los distintos barrios. Tenemos un desarrollo territorial muy grande y a veces se hace difícil recorrer todos los lugares\". Destacó que el cierre permitió reunir a todos los profesores y a todos los chicos.",
-    "Los deportistas llegaron acompañados por sus familias y aprovecharon el buen clima y la marea alta, que también fue protagonista. González felicitó a coordinadores y profesores y dijo que hubo mucha convocatoria, con participantes de entre 6 años y adultos mayores."
-   ],
-   "arte": "playa",
-   "tema": "Deporte inclusivo"
   },
   {
    "id": "hospital-humphreys-14-respiradores",
