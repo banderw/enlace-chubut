@@ -1,123 +1,105 @@
 {
  "notas": [
   {
-   "id": "silvana-evans-jefa-unidad-regional-trelew",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policía del Chubut",
-   "titulo": "Silvana Evans asumió como jefa de la Unidad Regional Trelew y anticipó cambios en comisarías",
-   "bajada": "La comisario mayor reemplaza a Walter Ibarra y dijo que su gestión pondrá el foco en la prevención del delito.",
+   "id": "esquel-sede-fiscal-descentralizada",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Justicia en Esquel",
+   "titulo": "Taccetta gestiona en Buenos Aires una sede fiscal nacional para Esquel",
+   "bajada": "El intendente se reunió con el procurador general de la Nación y ofreció un terreno municipal para construir la Sede Fiscal Descentralizada.",
    "cuerpo": [
-    "La comisario mayor Silvana Evans asumió este martes 1 de diciembre al frente de la Unidad Regional Trelew, en reemplazo de Walter Ibarra. Tiene más de 20 años de trayectoria en la zona de Trelew y Rawson: egresó de la Policía en 2000, empezó en Comodoro Rivadavia y pasó por las comisarías Primera y Cuarta de Trelew, el área de Comisarías de la Mujer y la Brigada de Investigaciones. En los últimos meses se desempeñaba en la Secretaría General de la Jefatura de Policía.",
-    "Evans explicó que continuará con lo que ya se venía haciendo, con especial atención en la prevención. \"Vamos a seguir trabajando sobre lo que ya se venía trabajando, puntualizando la prevención, que es netamente lo que se necesita en Trelew\", afirmó. Destacó además la importancia de los nuevos efectivos que egresarán próximamente, que permitirán destinar más personal a esa tarea.",
-    "La nueva jefa confirmó que habrá cambios en algunas jefaturas de comisarías, aunque no serán profundos: \"No va a haber modificaciones muy bruscas, pero sí van a haber algunos enroques\". Estimó que los traslados se definirían la semana próxima y podrían concretarse después del 7 de diciembre, Día de la Policía.",
-    "Sobre la seguridad en Trelew, planteó que requiere un trabajo conjunto con el municipio y las vecinales, que consideró muy importantes."
+    "El intendente de Esquel, Matías Taccetta, realiza gestiones en la Ciudad de Buenos Aires ante el procurador general de la Nación, Eduardo Casal, para avanzar con la construcción de un edificio destinado a la Sede Fiscal Descentralizada del Ministerio Público Fiscal de la Nación en la ciudad.",
+    "El Municipio pondrá a disposición un terreno identificado catastralmente como Circunscripción 2, Sector 2, Parcela 46b. Según se explicó, la iniciativa busca dotar a Esquel de infraestructura adecuada para los organismos judiciales y fortalecer el servicio de justicia en la ciudad y la región.",
+    "Taccetta afirmó que el edificio \"permitirá contar con un sistema moderno, desformalizado, oral y ágil\", con impacto positivo en la calidad institucional. El proyecto se suma a otra obra del Poder Judicial de la Nación en Esquel que, según se indicó, ya muestra un gran avance."
    ],
-   "foto": "policia",
+   "foto": "esquel",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-1-12-6-0-silvia-evans-asumio-como-jefa-de-la-unidad-regional-trelew-y-anticipo-cambios-en-las-comisarias"
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-1-14-0-0-taccetta-gestiona-en-buenos-aires-la-construccion-de-un-nuevo-edificio-publico"
   },
   {
-   "id": "radares-velocidad-ruta-7-rawson",
+   "id": "bibliotecas-populares-chubut-nuevas-autoridades",
+   "sec": "ultimas",
+   "ciudad": "Sarmiento",
+   "tema": "Bibliotecas populares",
+   "titulo": "La Federación de Bibliotecas Populares de Chubut renovó su Comisión Directiva",
+   "bajada": "La asamblea anual se realizó en Sarmiento, con participación presencial y virtual, y aprobó por unanimidad la nueva lista de autoridades.",
+   "cuerpo": [
+    "La Federación de Bibliotecas Populares de Chubut realizó el 28 de noviembre su Asamblea Anual Ordinaria en la Biblioteca Popular Mariano Moreno de Sarmiento, con representantes de bibliotecas de distintos puntos de la provincia, tanto en forma presencial como a distancia.",
+    "Se aprobaron por unanimidad las memorias, balances e informes de la Comisión Revisora de Cuentas de los ejercicios 2023/2024 y 2024/2025, y se resolvió actualizar la cuota anual de afiliación para el próximo período.",
+    "La Comisión Directiva quedó presidida por Soledad Palacio, con Gloria Martínez como secretaria y Gladys Ayala como tesorera. La Comisión Revisora de Cuentas fue integrada por Juan Carlos Bertolini y Vivian Block como titulares, y Cristina Pardo como suplente."
+   ],
+   "foto": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-13-54-0-la-federacion-de-bibliotecas-populares-de-chubut-renovo-sus-autoridades"
+  },
+  {
+   "id": "rawson-viento-plaza-restriccion-paso",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Seguridad vial",
-   "titulo": "Instalan radares de velocidad en la Ruta Provincial 7, en los accesos a Rawson",
-   "bajada": "Los equipos controlarán la velocidad en ambos sentidos, pero comenzarán a funcionar recién en 2027.",
+   "tema": "Clima",
+   "titulo": "Fuerte viento en Rawson: restringen el paso peatonal por la plaza central",
+   "bajada": "La Municipalidad pidió evitar la Plaza Guillermo Rawson por el riesgo de caída de árboles y ramas, mientras rige una alerta amarilla en el este de la provincia.",
    "cuerpo": [
-    "Avanza la instalación de radares de velocidad sobre la Ruta Provincial 7, uno de los principales accesos a Rawson y de conexión con la zona costera. Los trabajos empezaron el lunes y continuaron este martes.",
-    "Los dispositivos permitirán fiscalizar la velocidad de los vehículos que circulen por ambas manos, aunque su puesta en funcionamiento está prevista para 2027.",
-    "La instalación se suma a la colocación de cartelería preventiva que se hizo semanas atrás en distintos sectores del corredor, con el objetivo de advertir a los conductores sobre la futura presencia de los radares y recordar la importancia de respetar los límites de velocidad."
+    "El viento afecta este martes a distintas localidades de Chubut. Ante el peligro de caída de árboles y ramas, la Municipalidad de Rawson restringió la circulación peatonal por la Plaza Guillermo Rawson y pidió a vecinos y visitantes evitar el sector mientras persistan las condiciones adversas.",
+    "El Servicio Meteorológico Nacional mantiene una alerta amarilla por vientos de entre 40 y 60 km/h, con ráfagas que podrían superar los 90 km/h, para los departamentos Biedma, Rawson, Gaiman, Mártires, Telsen y Florentino Ameghino.",
+    "Desde el municipio recomendaron respetar las indicaciones del personal que trabaja en la plaza y extremar las precauciones al circular."
    ],
-   "foto": "ruta",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-12-27-0-instalan-radares-de-velocidad-en-la-ruta-7"
-  },
-  {
-   "id": "fiesta-italianidad-puerto-madryn-2026",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Fiesta de la Italianidad",
-   "titulo": "La Fiesta de la Italianidad vuelve a Puerto Madryn el 7 de diciembre frente al Auditorium",
-   "bajada": "La sexta edición será de 18 a 23 horas, con comidas típicas de distintas regiones de Italia, espectáculos y propuestas para toda la familia.",
-   "cuerpo": [
-    "Puerto Madryn celebrará el lunes 7 de diciembre, de 18 a 23 horas, la sexta Fiesta de la Italianidad, frente al Cine Teatro Auditorium, con la calle cortada, carpas y mesas. Este año cambia el horario para aprovechar las últimas horas de la tarde. La organizan la Sociedad Italiana y la Asociación Dante Alighieri de la ciudad, cuyas representantes, María Eugenia Fernández y María Elisa Moroni, invitaron a la comunidad. El año pasado asistieron más de 1.000 personas y esperan una concurrencia aún mayor.",
-    "La gastronomía será el gran atractivo, con especialidades del norte, centro y sur de Italia: pizzas y focaccias rellenas (una con mortadela y pesto de pistachos, otra con jamón crudo, rúcula y tomate), y en la mesa dulce cannoli sicilianos, tiramisú y struffoli. Prevén elaborar alrededor de 300 cannoli rellenos con ricota, crema y sabores como limón y pistacho.",
-    "También habrá bebidas y tragos, entre ellos Aperol, con promociones especiales, además de espectáculos y luces. La fiesta busca mantener vivas las raíces y costumbres de la comunidad italiana y el legado de las familias que llegaron al país."
-   ],
-   "foto": "fiesta",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/la-fiesta-de-la-italianidad-vuelve-a-puerto-madryn-con-gastronomia-tipica-musica-y-sabores-de-todas-las-regiones-de-italia/"
-  },
-  {
-   "id": "othar-fecha-propia-votar-comodoro-2027",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Elecciones 2027",
-   "titulo": "Othar Macharashvili evalúa una fecha propia para votar en Comodoro en 2027",
-   "bajada": "El intendente dijo que no hay hoy ninguna variable que lo lleve a marzo y que analizará los tiempos; además respaldó las internas en el PJ.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, dejó abierta la posibilidad de que la ciudad vote en una fecha distinta de marzo y de octubre de 2027. Lo dijo durante una recorrida por el CERET, al ser consultado por el llamado a urnas dispuesto por el gobernador Ignacio Torres. \"Hoy no hay ninguna variable que nos haga ir a marzo, así que todavía falta y nosotros nos vamos a tomar los tiempos para analizarlo\", señaló.",
-    "Hasta ahora se había inclinado por unificar la votación municipal con el calendario nacional. Esta vez planteó que \"estamos para ir más a la fecha nacional o en otra fecha\", aunque evitó adelantar jornadas y aclaró que definirá antes de oficializar.",
-    "Sobre la discusión interna del PJ del Chubut para definir la candidatura a gobernador, tras el encuentro del viernes en Rawson con los cinco precandidatos (José Glinski, Juan Pablo Luque, Dante Bowen, Nicanor Arbeletche y Omar Burgoa), confirmó que participó de conversaciones pero respeta los tiempos del partido. Dijo que la unidad \"no es juntarse, sino ver cómo se logra el mejor armado\" y que, si no hay acuerdo, \"no hay que tener miedo a las internas\". Consultado sobre quién está mejor posicionado, evitó pronunciarse."
-   ],
-   "foto": "elecciones",
+   "foto": "plaza",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/elecciones-2027-othar-macharashvili-fecha-propia-comodoro-internas-pj-chubut.html"
+   "origen": "https://canal12web.com/fuerte-viento-en-rawson-restringen-el-paso-por-la-plaza-ante-el-riesgo-de-caida-de-arboles/"
   },
   {
-   "id": "registro-civil-movil-los-cipreses",
-   "sec": "ultimas",
-   "ciudad": "Los Cipreses",
-   "tema": "Registro Civil móvil",
-   "titulo": "El Registro Civil móvil atenderá en Los Cipreses el 9 de diciembre",
-   "bajada": "Los vecinos podrán tramitar DNI y pasaporte en la Escuela N° 98, de 9 a 13 horas.",
+   "id": "policia-chubut-egreso-madryn-balance-zabala",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Policía del Chubut",
+   "titulo": "Egresaron nuevos agentes en Madryn y Zabala hizo un balance positivo del año policial",
+   "bajada": "El subjefe de la Policía dijo que se suman unos 400 agentes y 30 oficiales en la provincia y destacó los procedimientos contra el narcotráfico.",
    "cuerpo": [
-    "El Gobierno del Chubut llevará la Unidad Móvil del Registro Civil al paraje Los Cipreses el miércoles 9 de diciembre, para acercar los servicios de documentación a los vecinos de la zona.",
-    "La atención será en la Escuela N° 98, de 9 a 13 horas, y se podrán hacer trámites de DNI y pasaporte. La jornada está impulsada por el Ministerio de Gobierno.",
-    "El operativo forma parte del trabajo territorial del Registro Civil provincial, que busca facilitar los trámites y evitar que los vecinos tengan que trasladarse a otras localidades."
+    "Puerto Madryn fue escenario de un acto de egreso de nuevos agentes, presidido por el subjefe de la Policía del Chubut, comisario general Mauricio Zabala. Según explicó, en toda la provincia se incorporan unos 400 agentes y 30 oficiales, aunque advirtió que \"siempre se necesita más, porque todos los años hay personal que se retira\".",
+    "Los egresos y las ceremonias institucionales continuarán hasta el 7 de diciembre, Día de la Policía. La fuerza también atraviesa cambios en su plana mayor: dos directores pasaron a retiro en las áreas de Recursos Humanos y otra dependencia, y asumieron nuevas autoridades en dos Unidades Regionales.",
+    "Al hacer un balance del año, Zabala habló de procedimientos que calificó de históricos contra el narcotráfico y el crimen organizado. Indicó además que casi 4.000 efectivos recibieron capacitaciones, sobre una estructura operativa de alrededor de 6.200 integrantes."
    ],
-   "foto": "gobierno",
-   "arte": "valle",
-   "origen": "https://cholilaonline.ar/2026/12/registro-civil-movil-los-cipreses-dni-pasaporte.html"
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-10.jpg",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/madryn-sumara-nuevos-efectivos-policiales-egresaron-agentes-que-se-incorporaran-a-la-fuerza-en-la-ciudad/"
   },
   {
-   "id": "olivos-cerro-chenque-propuesta",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Cerro Chenque",
-   "titulo": "Proponen plantar olivos en el faldeo del cerro Chenque de Comodoro",
-   "bajada": "La iniciativa de Víctor Tomaselli, presentada ante la Agencia Comodoro Conocimiento, plantea un jardín olivícola con especies nativas, senderos y miradores.",
+   "id": "condena-robos-lago-puelo-el-hoyo",
+   "sec": "policiales",
+   "ciudad": "Lago Puelo",
+   "tema": "Juicio por jurados",
+   "titulo": "Condenaron a seis años y ocho meses de prisión por dos asaltos en El Hoyo y Lago Puelo",
+   "bajada": "El juez impuso el mínimo legal tras el veredicto unánime de un jurado popular, porque la Fiscalía no precisó cuántos años de pena pedía.",
    "cuerpo": [
-    "Una propuesta para plantar olivos en el faldeo del cerro Chenque, combinarlos con vegetación nativa y convertir parte de la ladera en un jardín olivícola con senderos y miradores fue presentada ante la Agencia Comodoro Conocimiento. La impulsa Víctor Tomaselli, especialista en olivicultura y agroecología, que propone empezar con un diagnóstico técnico de la ladera y una parcela piloto sujeta a evaluación geológica.",
-    "El esquema prevé plantar olivos sobre los escalones existentes, siguiendo las curvas de nivel, con franjas de especies autóctonas entre las plantas, como jarillas, molle, quilembai y coirones, cuya selección debería validar la Universidad Nacional de la Patagonia San Juan Bosco. Los olivos aportarían estructura vegetal permanente y las nativas, cobertura del suelo, floración y refugio para la fauna.",
-    "El proyecto suma senderos, escaleras, miradores y cartelería explicativa, y la cosecha podría ser una experiencia comunitaria y educativa con escuelas y visitantes. Comodoro impulsa hace años la olivicultura con productores locales, elaboración de aceite de oliva virgen extra y una almazara propia."
+    "El juez técnico Martín O’Connor dictó la condena luego de que, el 14 de noviembre, un jurado popular declarara culpable por unanimidad al imputado de dos robos domiciliarios ocurridos con menos de una semana de diferencia en 2024.",
+    "El primero fue el 29 de febrero en El Hoyo: tres hombres encapuchados entraron a una vivienda, ataron a sus ocupantes y se llevaron cinco millones de pesos, celulares y joyas. El segundo fue el 5 de marzo en el paraje Las Golondrinas, en Lago Puelo, donde el condenado participó junto a otros tres hombres armados y las víctimas sufrieron violencia física; se llevaron cuatro millones de pesos y dispositivos móviles.",
+    "La escala penal iba de seis años y ocho meses a treinta años. La Fiscalía enumeró agravantes, pero no indicó un monto concreto de pena, por lo que el juez aplicó el mínimo: sostuvo que fijar una condena mayor sin un pedido expreso implicaría asumir funciones propias del Ministerio Público Fiscal y comprometer la imparcialidad del tribunal."
    ],
-   "foto": "campo",
-   "arte": "meseta",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.png",
-   "origen": "https://www.diariojornada.com.ar/428014/magazine/proponen_plantar_olivos_en_el_faldeo_del_cerro_chenque"
+   "foto": "justicia",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/comarca-andina-jurado-popular-condenaron-seis-anos-prision-robos-agravados.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428029/magazine/guardavidas_comenzo_la_temporada_con_bandera_roja_y_negra",
-  "https://www.diariojornada.com.ar/428030/magazine/una_bacteria_y_la_marea_roja_las_causas_de_la_mortandad_de_ballenas",
-  "https://www.diariojornada.com.ar/428018/magazine/cruceros_a_brasil_20262027_desde_buenos_aires_la_guia_definitiva_para_planificar_tus_vacaciones",
-  "https://www.elchubut.com.ar/esquel/2026-12-1-13-1-0-esquel-sera-sede-de-un-congreso-binacional-de-paisajismo",
-  "https://www.elchubut.com.ar/regionales/2026-12-1-12-58-0-chubut-incorpora-la-comunicacion-asertiva-a-la-formacion-de-los-agentes-de-la-administracion-publica-provincial",
-  "https://www.eldiarioweb.com/2026/12/el-riesgo-pais-vuelve-a-superar-los-1-000-puntos/",
-  "https://www.eldiarioweb.com/2026/12/secuestraron-armas-en-un-domicilio-tras-una-denuncia-por-violencia-de-genero/",
-  "https://www.madrynahora.com/chubut/denunciaron-amenazas-con-un-arma-en-un-caso-de-violencia-de-genero-y-realizaron-un-allanamiento/",
-  "https://www.madrynahora.com/chubut/chubut-incorpora-la-comunicacion-asertiva-a-la-formacion-de-empleados-publicos/",
-  "https://canal12web.com/el-riesgo-pais-volvio-a-superar-los-1-000-puntos-tras-una-nueva-caida-de-los-bonos-argentinos/",
-  "https://canal12web.com/entro-en-vigencia-el-fondo-de-asistencia-laboral-cuanto-deberan-aportar-las-empresas/",
-  "https://canal12web.com/wisky-revelo-cual-es-la-principal-hipotesis-sobre-la-muerte-del-medico-en-el-hospital-regional/",
-  "https://cholilaonline.ar/2026/12/chubut-incorpora-la-comunicacion-asertiva-a-la-formacion-de-los-agentes-de-la-administracion-publica-provincial.html",
-  "https://cholilaonline.ar/2026/12/adoquinado-en-esquel-licitacion-18-cuadras.html",
-  "https://noticias.chubut.gob.ar/gacetilla/5919",
-  "https://noticias.chubut.gob.ar/gacetilla/5917"
+  "https://www.diariojornada.com.ar/428032/policiales/fuerte_accidente_en_rawson_y_edison",
+  "https://www.diariojornada.com.ar/428029/magazine/guardavidas_comenzaron_la_temporada_con_temporal_de_viento",
+  "https://www.diariojornada.com.ar/428015/economia/el_gobierno_definio_la_tarifa_de_diciembre_de_luz_y_gas",
+  "https://www.elchubut.com.ar/trelew/2026-12-1-13-43-0-corte-de-agua-en-barrio-los-aromos-por-una-falla-en-la-red",
+  "https://www.elchubut.com.ar/rawson/2026-12-1-12-40-0-allanaron-una-vivienda-por-una-denuncia-de-amenazas-con-un-arma-en-un-caso-de-violencia-de-genero",
+  "https://www.eldiarioweb.com/2026/12/argentina-presento-una-denuncia-penal-por-un-vuelo-no-autorizado-entre-punta-arenas-y-malvinas/",
+  "https://www.eldiarioweb.com/2026/12/glinski-tras-reunirse-con-quiroga-ocho-de-cada-diez-empleados-publicos-votaron-contra-torres/",
+  "https://www.eldiarioweb.com/2026/12/mensaje-para-mauricio-3/",
+  "https://www.eldiarioweb.com/2026/12/boca-se-enfrenta-con-platense-en-la-gran-final-de-la-copa-argentina/",
+  "https://www.madrynahora.com/chubut/fuerte-choque-entre-dos-vehiculos-en-trelew-los-ocupantes-resultaron-ilesos/",
+  "https://www.madrynahora.com/argentina/un-excombatiente-de-malvinas-y-su-esposa-murieron-en-un-choque-fatal-en-ruta-9/",
+  "https://canal12web.com/confirman-la-presencia-de-una-bacteria-letal-en-los-ballenatos-muertos-en-el-golfo-nuevo/",
+  "https://cholilaonline.ar/2026/12/juarez-el-municipio-no-es-garante-de-los-incumplimientos-de-los-privados.html",
+  "https://cholilaonline.ar/2026/12/juicio-jurados-esquel-acusada-matar-desviar-causa-copponi.html",
+  "https://cholilaonline.ar/2026/12/fuerte-caida-del-iva-arca-publica-la-recaudacion-de-noviembre.html"
  ]
 }
