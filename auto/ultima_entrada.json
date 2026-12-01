@@ -1,87 +1,120 @@
 {
  "notas": [
   {
-   "id": "torres-68-viviendas-salud-160-mas-trelew",
+   "id": "inta-chubut-pierde-15-por-ciento-planta",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "INTA",
+   "titulo": "El INTA perdió cerca del 15% de su planta en Chubut por los retiros voluntarios",
+   "bajada": "El director de la Estación Experimental Trelew advirtió que se perdieron capacidades técnicas en fruticultura, vitivinicultura y sanidad vegetal.",
+   "cuerpo": [
+    "Alejandro Vozzi, director de la Estación Experimental del INTA Trelew, explicó que durante el último año el organismo perdió cerca del 15% de su planta de trabajadores en la provincia a través del programa de retiros voluntarios. Entre Esquel y Trelew, el instituto contaba con 97 agentes.",
+    "Según detalló, entre quienes se fueron había profesionales muy calificados y con años de experiencia. \"Formar un investigador o un técnico lleva muchos años de trabajo y de inversión del propio Estado. Eso se pierde\", sostuvo, y advirtió que las consecuencias se sentirán a mediano y largo plazo.",
+    "En Trelew se resintieron áreas estratégicas como la fruticultura (por ejemplo, el desarrollo de la cadena de la cereza), la vitivinicultura y la sanidad vegetal, además del trabajo con drones aplicados a la agricultura.",
+    "Vozzi aseguró que buscan sostener la institucionalidad y los vínculos con productores y otras organizaciones. En el marco de los 70 años del INTA a nivel nacional, la Estación Experimental organizó encuentros abiertos a vecinos y productores; el organismo tiene casi 68 años de presencia en Chubut."
+   ],
+   "foto": "campo",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "valle",
+   "origen": "https://www.diariojornada.com.ar/428026/magazine/chubut_inta_perdio_el_15_de_su_planta_por_los_recortes_nacionales"
+  },
+  {
+   "id": "trelew-corte-emergencia-barracas",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Servicios",
+   "titulo": "Trelew: corte de emergencia en el distribuidor Barracas afecta al Parque Industrial Pesado y a Primera Junta",
+   "bajada": "La Cooperativa Eléctrica trabaja sobre la línea de media tensión y no informó a qué hora se normalizará el servicio.",
+   "cuerpo": [
+    "La Cooperativa Eléctrica de Trelew informó este martes que realiza un corte de emergencia en el distribuidor Barracas, para poder trabajar sobre la línea de media tensión.",
+    "La interrupción afecta al Parque Industrial Pesado y al barrio Primera Junta. Por el momento no se informó el horario en que quedará restablecido el servicio."
+   ],
+   "foto": "electricidad",
+   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/trelew/2026-12-1-11-44-0-corte-de-luz-de-emergencia-en-trelew-que-sectores-se-veran-afectados"
+  },
+  {
+   "id": "torres-160-viviendas-trabajadores-esenciales-trelew",
    "sec": "politica",
    "ciudad": "Trelew",
    "tema": "Viviendas",
-   "titulo": "Torres confirmó la entrega de 68 viviendas a trabajadores de la Salud el 10 de diciembre en Trelew",
-   "bajada": "El gobernador anunció además la construcción de otras 160 casas en Trelew para agentes de Salud, Educación y Seguridad.",
+   "titulo": "Torres anunció la construcción de 160 viviendas en Trelew para policías, docentes y trabajadores de la Salud",
+   "bajada": "Será después de entregar las primeras 68 casas, el 10 de diciembre. Las cuotas rondarán entre $450.000 y $550.000.",
    "cuerpo": [
-    "El gobernador Ignacio Torres encabezó un encuentro con más de un centenar de trabajadores de la Salud en el Salón de los Constituyentes de Casa de Gobierno, donde confirmó que el jueves 10 de diciembre se entregarán 68 viviendas en Trelew. Participaron los secretarios de Salud, Sergio Wisky, y de Infraestructura, Energía y Planificación, Hernán Tórtola, además del titular del Sindicato de la Salud Pública, Carlos Sepúlveda.",
-    "Torres recordó que el convenio de compensación de deudas con el Gobierno nacional permitió reactivar y terminar con fondos provinciales el desarrollo urbanístico Pro.Cre.Ar. de Trelew. Explicó que las cuotas mensuales estarán entre 450 mil y 550 mil pesos, por debajo del costo actual de un alquiler, y que las familias tendrán seis meses de gracia para mudarse sin afrontar un doble gasto.",
-    "Después de la entrega comenzará la construcción de otras 160 viviendas en Trelew: un tercio para policías, otro para trabajadores de la educación y el resto para el sistema de salud. «Este es un programa que va a tener continuidad en el tiempo», aseguró el gobernador.",
-    "Tras el acto del 10 de diciembre se habilitará una segunda inscripción para que los trabajadores conozcan la ubicación de los lotes, que tendrán cordón cuneta y todos los servicios. Las cuotas irán a un fideicomiso destinado exclusivamente a construir más viviendas."
+    "El gobernador Ignacio Torres confirmó que el jueves 10 de diciembre se entregarán 68 viviendas en Trelew a trabajadores de la Salud y anunció que luego se construirán otras 160 unidades, repartidas en partes iguales entre policías, trabajadores de la educación y agentes del sistema de salud provincial. Lo dijo en un encuentro con más de un centenar de trabajadores de la Salud en el Salón de los Constituyentes de Casa de Gobierno.",
+    "Las primeras 68 casas forman parte del desarrollo Pro.Cre.Ar. de Trelew, reactivado y terminado con recursos provinciales a partir de un convenio de compensación de deuda con la Nación. Las cuotas mensuales serán de entre $450.000 y $550.000, un monto que según el mandatario está por debajo de un alquiler actual, y las familias tendrán seis meses de gracia para mudarse sin pagar doble.",
+    "Torres explicó que las cuotas irán a un fideicomiso destinado exclusivamente a construir nuevas viviendas, y que tras la entrega se habilitará una segunda inscripción para que los trabajadores conozcan la ubicación de los lotes, que tendrán cordón cuneta y todos los servicios.",
+    "Participaron el secretario de Salud, Sergio Wisky; el de Infraestructura, Hernán Tórtola, y el titular del SiSaP, Carlos Sepúlveda, quien destacó la iniciativa."
    ],
-   "foto": "gobierno",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "foto": "barrio",
    "arte": "ciudad",
-   "lugar": "lado",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-10-31-0-torres-confirmo-68-viviendas-para-trabajadores-de-la-salud-y-anuncio-otras-160-para-sectores-esenciales-en-trelew"
+   "origen": "https://www.madrynahora.com/chubut/torres-anuncio-160-nuevas-viviendas-para-trabajadores-esenciales-en-trelew/"
   },
   {
-   "id": "esquel-licitacion-18-cuadras-adoquinado",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Obras municipales",
-   "titulo": "Esquel licita 18 cuadras de cordón cuneta y adoquinado en tres barrios",
-   "bajada": "La obra tiene un presupuesto oficial de $530,6 millones y las ofertas se abrirán el 22 de diciembre.",
-   "cuerpo": [
-    "La Municipalidad de Esquel lanzó la Licitación Pública N° 09/2026 para ejecutar 18 cuadras de cordón cuneta y adoquinado, con una inversión oficial prevista de $530.630.866,78. Las propuestas se recibirán y abrirán el 22 de diciembre de 2026 en la Oficina de Intendencia.",
-    "Los trabajos se repartirán en tres barrios: seis cuadras en Malvinas Argentinas, ocho en Jorge Newbery y cuatro en Belgrano. El proyecto incluye cordones cuneta de hormigón, badenes y otras estructuras complementarias, además del acondicionamiento del suelo con bases de material granular.",
-    "El intendente Matías Taccetta destacó la continuidad del plan de infraestructura vial: «Tenemos una decisión clara: seguir invirtiendo en infraestructura y llegar con obras a los barrios que durante muchos años esperaron estas mejoras»."
-   ],
-   "foto": "obra",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-1-10-58-0-esquel-reprogramo-la-apertura-de-sobres-para-una-obra-de-cordon-cuneta-y-adoquinado"
-  },
-  {
-   "id": "alerta-amarilla-viento-este-chubut",
-   "sec": "ultimas",
+   "id": "autoridades-de-mesa-inscripcion-elecciones-2027",
+   "sec": "politica",
    "ciudad": "Provincia",
-   "tema": "Clima",
-   "titulo": "Alerta amarilla por vientos fuertes en el este de Chubut, con ráfagas de más de 90 km/h",
-   "bajada": "El Servicio Meteorológico Nacional prevé que lo más intenso se sienta desde el mediodía y durante la tarde.",
+   "tema": "Elecciones 2027",
+   "titulo": "Abrió la inscripción para ser autoridad de mesa en las elecciones del 21 de marzo",
+   "bajada": "La Secretaría Electoral Permanente necesita alrededor de 3.000 voluntarios; el formulario está en su sitio web.",
    "cuerpo": [
-    "El Servicio Meteorológico Nacional emitió una alerta amarilla por vientos para el este de Chubut. Se esperan vientos del sector sur de entre 40 y 60 km/h, con ráfagas que podrían superar los 90 km/h.",
-    "Las ráfagas más fuertes se darían después del mediodía y se intensificarían durante la tarde, para luego disminuir hacia el final de la jornada. Entre las recomendaciones figuran cerrar y alejarse de puertas y ventanas, y no refugiarse bajo marquesinas, carteles publicitarios, árboles o postes."
+    "La Secretaría Electoral Permanente de Chubut habilitó este martes 1° de diciembre el formulario de inscripción para quienes quieran ser autoridades de mesa en las elecciones provinciales del 21 de marzo de 2027. El registro está disponible en el sitio web oficial del organismo.",
+    "Para los comicios se necesitarán alrededor de 3.000 autoridades de mesa en toda la provincia. El secretario Electoral Permanente, Alejandro Tullio, había anunciado que la inscripción de voluntarios estaría abierta durante diciembre y enero."
    ],
-   "foto": "lluvia",
-   "arte": "meseta",
-   "origen": "https://www.diariojornada.com.ar/428022/magazine/alerta_amarilla_por_fuertes_rafagas_de_viento"
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/chubut-abrio-la-inscripcion-para-ser-autoridad-de-mesa-en-las-elecciones-de-2027-como-anotarse/"
   },
   {
-   "id": "chubut-testeos-vih-gratuitos-hospitales-caps",
+   "id": "ex-distrito-militar-trelew-patrimonio-municipal",
    "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Salud",
-   "titulo": "Chubut ofrece testeos gratuitos y confidenciales de VIH en hospitales y centros de salud",
-   "bajada": "Durante toda la semana habrá actividades de prevención, información y testeos rápidos de VIH y sífilis.",
+   "ciudad": "Trelew",
+   "tema": "Ex Distrito Militar",
+   "titulo": "El ex Distrito Militar de Trelew, más cerca de pasar al patrimonio municipal",
+   "bajada": "El Estado Mayor del Ejército reconoció el valor histórico del edificio y propuso abrir el diálogo con el Municipio para definir la transferencia.",
    "cuerpo": [
-    "Hospitales y Centros de Atención Primaria de la Salud de la provincia garantizarán testeos gratuitos y confidenciales por el Día Mundial de la Respuesta al VIH, con actividades preventivas y de concientización durante toda la semana. Las acciones las impulsa la Secretaría de Salud, a través del Programa de VIH, ITS y Hepatitis Virales.",
-    "Las jornadas incluyen información, asesoramiento y testeos rápidos de VIH y sífilis mediante una pequeña punción en el dedo, con resultados en unos 15 minutos. La infectóloga Julieta Sabatino, referente del programa, explicó que este año se reforzó el trabajo territorial con recorridas por barrios y equipos de salud en espacios públicos.",
-    "Bajo el lema «Decidir, cuidar y vincular», se busca promover la prevención y el diagnóstico temprano. El test puede hacerse desde los 13 años, de manera autónoma y confidencial."
+    "Las gestiones para que el ex Distrito Militar sea patrimonio de Trelew avanzaron: el Estado Mayor del Ejército reconoció el valor histórico del edificio y propuso una instancia de diálogo con el Municipio para definir las condiciones del traspaso.",
+    "El secretario de Gobierno municipal, Mario Romeo, explicó que la Comisión de Asuntos Municipales emitió un dictamen favorable y pidió opinión al Ejército, dueño del inmueble. La respuesta, firmada por el teniente general Santiago Suric, valoró la importancia histórica del lugar y planteó resguardar el patrimonio de la institución. El Ejército planteó que el traspaso podría ser mediante un acuerdo económico o a título gratuito.",
+    "Romeo destacó que el edificio dejó de ser un bien sujeto a subasta del Estado nacional, lo que \"da un poco de libertad\". Recordó antecedentes de 1993 y ordenanzas que contemplan su expropiación y su categoría de interés cultural y patrimonial.",
+    "El inmueble funciona hoy con oficinas públicas, integra el circuito turístico de Trelew y alberga el Archivo Histórico Municipal, inaugurado recientemente."
    ],
-   "foto": "hospital",
+   "foto": "edificio",
    "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/chubut/chubut-garantiza-testeos-gratuitos-y-confidenciales-de-vih-en-hospitales-y-caps/"
+   "origen": "https://canal12web.com/el-ex-distrito-militar-esta-cada-vez-mas-cerca-de-ser-patrimonio-de-trelew/"
+  },
+  {
+   "id": "servicoop-luminarias-led-troperos-patagonicos",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Alumbrado",
+   "titulo": "Servicoop instaló nuevas luminarias LED en el barrio Troperos Patagónicos de Puerto Madryn",
+   "bajada": "Los trabajos se hicieron sobre la calle Pichalao, dentro del Plan de Modernización de Alumbrado.",
+   "cuerpo": [
+    "El equipo de Servicoop instaló nuevas luminarias LED en el barrio Troperos Patagónicos, en el marco del Plan de Modernización de Alumbrado que se lleva adelante en todos los barrios de la ciudad.",
+    "Las obras se ejecutaron ayer sobre la calle Pichalao, entre Tello y Obreros Unidos."
+   ],
+   "foto": "electricidad",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-1-11-42-0-servicoop-instalo-luminarias-led-en-el-barrio-troperos-patagonicos"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428024/sapiens/realizaran_una_charla_abierta_sobre_el_eclipse_anular_de_sol_en_chubut",
-  "https://www.diariojornada.com.ar/428023/magazine/estos_son_los_fines_de_semana_largo_de_2027",
-  "https://www.diariojornada.com.ar/428013/politica/larreta_no_tendria_problemas_en_hablar_con_cristina",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-1-10-44-0-se-confirmo-que-causo-la-muerte-de-cientos-de-ballenas",
-  "https://www.elchubut.com.ar/regionales/2026-12-1-9-51-0-elecciones-del-issys-guillermo-quiroga-gano-entre-los-activos-y-el-sector-pasivo-se-define-voto-a-voto",
-  "https://www.madrynahora.com/puerto-madryn/tita-y-tula-se-presentara-en-el-teatro-del-muelle/",
-  "https://canal12web.com/torres-confirmo-la-entrega-de-68-viviendas-para-trabajadores-de-la-salud-y-anuncio-otras-160-para-sectores-esenciales-en-trelew/",
-  "https://canal12web.com/playa-union-secuestraron-tres-replicas-de-armas-tras-una-denuncia-por-violencia-de-genero/",
-  "https://canal12web.com/anses-confirmo-un-nuevo-aumento-en-jubilaciones-y-asignaciones-familiares-cuanto-se-cobra-en-diciembre-2026/",
-  "https://canal12web.com/silvana-evans-asumio-al-frente-de-la-unidad-regional-trelew/",
-  "https://cholilaonline.ar/2026/12/trelew-nacho-torres-entregara-68-viviendas-salud-anuncio-160-educacion-seguridad.html",
-  "https://cholilaonline.ar/2026/12/trelew-corte-luz-imprevisto-barrio-sarmiento-cooperativa-restitucion.html",
-  "https://cholilaonline.ar/2026/12/bomberos-voluntarios-rawson-tres-incendios.html",
-  "https://cholilaonline.ar/2026/12/esquel-mas-de-200-personas-participaron-de-la-capacitacion-municipal-en-manipulacion-de-alimentos.html"
+  "https://www.diariojornada.com.ar/428025/policiales/secuestraron_armas_tras_una_denuncia_de_violencia_de_genero",
+  "https://www.diariojornada.com.ar/428027/policiales/por_deudas_un_padre_le_disparo_a_su_hijo_con_un_aire_comprimido",
+  "https://www.opisantacruz.com.ar/2026/12/01/el-agro-liquido-us-1-976-millones-en-noviembre/",
+  "https://www.opisantacruz.com.ar/2026/12/01/arranca-el-fondo-de-asistencia-laboral/",
+  "https://www.opisantacruz.com.ar/2026/12/01/el-banco-central-del-paraguay-frena-el-traspaso-de-carteras-del-ueno-bank/",
+  "https://www.elchubut.com.ar/nacionales/2026-12-1-11-27-0-el-riesgo-pais-supero-nuevamente-los-1-000-puntos-por-la-caida-de-los-bonos",
+  "https://www.elchubut.com.ar/regionales/2026-12-1-11-8-0-dia-mundial-de-la-respuesta-al-vih-donde-hacerse-el-test-gratuito-en-chubut",
+  "https://www.madrynahora.com/chubut/antonella-meza-esta-fuera-de-peligro-y-evoluciona-favorablemente/",
+  "https://canal12web.com/vih-chubut-tiene-alrededor-de-100-nuevos-casos-por-ano-y-preocupa-la-persistencia-de-diagnosticos-tardios/",
+  "https://canal12web.com/polemica-en-el-america-un-futbolista-habria-dado-positivo-en-un-control-antidopaje-antes-del-mundial-2026/",
+  "https://cholilaonline.ar/2026/12/luminarias-led-playa-magagna-cooperativa-rawson.html",
+  "https://cholilaonline.ar/2026/12/muerte-de-ballenas-en-peninsula-valdes-causas.html",
+  "https://cholilaonline.ar/2026/12/tita-y-tula-se-presentara-en-el-teatro-del-muelle.html",
+  "https://cholilaonline.ar/2026/12/el-municipio-avanza-en-respuesta-a-demandas-vecinales-en-el-barrio-30-de-octubre.html",
+  "https://www.diariojornada.com.ar/428019/magazine/corte_de_energia_se_restablecio_el_servicio"
  ]
 }
