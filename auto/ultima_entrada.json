@@ -1,124 +1,121 @@
 {
  "notas": [
   {
-   "id": "madryn-encuentro-empresas-aerocomerciales",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Conectividad aérea",
-   "titulo": "Puerto Madryn recibe a aerolíneas para sumar nuevas rutas aéreas",
-   "bajada": "Se inauguró en la ciudad el VI Encuentro Conjunto de Empresas Aerocomerciales, con representantes de compañías del país, autoridades y el sector turístico.",
-   "cuerpo": [
-    "Con el objetivo de consolidar la conectividad aérea de la región y abrir nuevas rutas comerciales, este martes se realizó en Puerto Madryn la apertura oficial del VI Encuentro Conjunto de Empresas Aerocomerciales. Participaron representantes de las principales aerolíneas del país, autoridades locales y referentes del sector turístico e industrial.",
-    "El acto fue encabezado por el intendente Gustavo Sastre y por Hernán Espíndola, director ejecutivo de la consultora APUAS y coorganizador del evento, junto al ministro de Turismo, Diego Lapenna, y representantes del sector turístico de la comarca VIRCh-Valdés.",
-    "Espíndola destacó el potencial de la zona: \"Tener dos aeropuertos internacionales en 60 kilómetros es una de las mejores ventajas que tienen a nivel ubicación y disposición de aeropuertos en Argentina\". Explicó que el encuentro funciona como un nexo entre la oferta local y quienes toman decisiones en las compañías, que pueden conocer el lugar para evaluar la factibilidad de desarrollar un destino nuevo.",
-    "Sastre, por su parte, calificó la jornada como un hito para la gestión local y valoró la modernización de la aerostación El Tehuelche, que según dijo \"hoy cuenta con una de las mejores pistas de la República Argentina\". También remarcó la complementariedad histórica con el aeropuerto de Trelew."
-   ],
-   "foto": "avion",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428046/politica/chubut_apuesta_a_sumar_nuevas_rutas_aereas"
-  },
-  {
-   "id": "rawson-colonia-verano-2027-playa-union",
-   "sec": "ultimas",
+   "id": "banco-nacion-refinanciacion-deudas-chubut",
+   "sec": "politica",
    "ciudad": "Rawson",
-   "tema": "Colonia de verano",
-   "titulo": "Rawson abrió la inscripción a la Colonia Municipal de Verano 2027 en Playa Unión",
-   "bajada": "La propuesta es para chicos de 6 a 12 años y se desarrollará del 4 al 29 de enero en el gimnasio Héroes de Malvinas.",
+   "tema": "Refinanciación de deudas",
+   "gacetilla": true,
+   "titulo": "Jubilados y trabajadores con cuenta en Banco Nación podrán refinanciar sus deudas con el plan provincial",
+   "bajada": "El gobernador Ignacio Torres y el presidente del Banco Nación, Darío Wasserman, anunciaron la adhesión de la entidad al Programa de Refinanciación de Deuda de Chubut.",
    "cuerpo": [
-    "La Dirección General de Deportes de la Municipalidad de Rawson presentó la Colonia Municipal de Verano 2027, que funcionará del 4 al 29 de enero, de lunes a viernes, de 8 a 12:30, en el gimnasio municipal Héroes de Malvinas de Playa Unión. Está destinada a niños y niñas de 6 a 12 años.",
-    "Las familias deben retirar las planillas con anticipación y completar los datos durante diciembre, además de realizar los controles médicos. Los formularios están disponibles en la Dirección de Deportes, en las oficinas de Turismo y en las asociaciones vecinales de cada barrio.",
-    "El director general de Deportes, Andrés Maidana, contó que en la edición anterior participaron más de 300 chicos y que la meta para 2027 es sumar más, para lo cual se reforzará la difusión y se convocará a instituciones deportivas.",
-    "El transporte del Ente Mixto Rawson Turístico (EMRaTur) pasará por los barrios alrededor de las 7:30 con un esquema rotativo semanal; la primera semana recorrerá 490 Viviendas, San Pablo y Área 16. Las familias con movilidad propia también pueden llevar a los chicos. Habrá actividades recreativas, propuestas de salud, intervenciones de Policía Comunitaria y prácticas deportivas."
+    "Desde este martes, jubilados de ANSES y trabajadores de los sectores público y privado con cuenta en el Banco Nación, además de pymes y emprendedores, pueden acceder al plan de regularización que ya funcionaba para clientes del Banco del Chubut. El acuerdo se firmó el lunes en Casa de Gobierno.",
+    "El programa permitirá que más de 35.000 beneficiarios refinancien tarjetas de crédito y préstamos personales. La tasa prevista es del 30%, con una bonificación de cinco puntos para quienes paguen las cuotas en término, lo que la reduce al 25% anual.",
+    "Torres informó que, a través del Banco del Chubut, más de 7.500 familias ya refinanciaron deudas por más de $22.000 millones. \"Estamos logrando que nadie tenga que salir a la clandestinidad financiera y que no se beneficien los usureros de siempre\", afirmó, y anticipó que en una segunda etapa se invitará a otras entidades privadas a sumarse."
    ],
-   "foto": "futbolinfantil",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-1-15-56-0-ya-estan-abiertas-las-inscripciones-para-la-colonia-municipal-de-verano-2027-en-playa-union"
+   "foto": "banco",
+   "foto_url": "https://noticias.chubut.gob.ar/uploads/1796059151WhatsApp%20Image%202026-11-30%20at%2014.14.26.jpeg",
+   "arte": "banco",
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/5914"
   },
   {
-   "id": "rawson-emal-muestra-proyectos",
-   "sec": "ultimas",
+   "id": "torres-bna-cfi-lineas-financiamiento",
+   "sec": "politica",
    "ciudad": "Rawson",
-   "tema": "Educación",
-   "titulo": "La EMAL de Rawson cerró el cuatrimestre con una muestra de proyectos educativos",
-   "bajada": "Estudiantes de las orientaciones de Ciencias Sociales y Naturales expusieron sus trabajos ante familias y vecinos; muchos de ellos egresan en esta instancia.",
+   "tema": "Refinanciación de deudas",
+   "gacetilla": true,
+   "titulo": "Torres presentó más de 20 líneas de financiamiento con Banco Nación y el CFI para la producción",
+   "bajada": "El gobernador encabezó en Casa de Gobierno un encuentro con cámaras empresarias, productores e intendentes bajo el lema \"Crédito para Producir e Invertir en Chubut\".",
    "cuerpo": [
-    "La Escuela Municipal de Aprendizaje Laboral N° 2702 (EMAL) realizó la Muestra de Proyectos Educativos, en la que se expusieron los trabajos de los distintos módulos y de las orientaciones de Ciencias Sociales y Ciencias Naturales, como cierre del cuatrimestre. La apertura estuvo a cargo del director, Luis Walker, junto al cuerpo docente, familias y vecinos.",
-    "Desde Naturales se presentaron alimentos y conservas elaborados por los estudiantes; desde Sociales, producciones teóricas y de investigación. Walker destacó que el proceso incluye \"el estudio del producto, su comercialización, el diseño del envase y cada una de las etapas de producción\".",
-    "Ciencias Sociales organizó además un espacio de prevención de enfermedades de transmisión sexual con enfermeras del Hospital Santa Teresita, con toma de presión arterial y testeos de VIH. La muestra incluyó stands de gastronomía, actividades de inglés y juegos de mesa para los más chicos, y los alumnos hicieron una transmisión en vivo.",
-    "Al cierre, la directora de Acción Educativa Formal y No Formal de la Municipalidad de Rawson, Gabriela Locaso, felicitó a los estudiantes y reconoció a quienes integraron el Centro de Estudiantes."
+    "Junto al presidente del Banco Nación, Darío Wasserman, y al secretario general del Consejo Federal de Inversiones, Ignacio Lamothe, Ignacio Torres presentó más de 20 líneas de crédito para promover inversiones, renovar maquinaria y vehículos, financiar capital de trabajo e impulsar exportaciones.",
+    "Participaron el vicegobernador Gustavo Menna, los intendentes de Rawson, Trelew, Gaiman y 28 de Julio, y el presidente del Banco del Chubut, Paulino Caballero, además de representantes de entidades empresarias.",
+    "\"Algo fundamental para poder dinamizar la economía es el acceso al crédito\", sostuvo Torres, que destacó la línea para renovar flota y la Ley de Fomento a la Industria Naval: \"Hoy Chubut tiene el astillero más importante de toda la Patagonia\"."
    ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-1-16-52-0-estudiantes-de-la-emal-compartieron-sus-proyectos-en-una-muestra-educativa-en-rawson"
+   "foto": "banco",
+   "foto_url": "https://noticias.chubut.gob.ar/uploads/1796067870WhatsApp%20Image%202026-11-30%20at%2016.40.16.jpeg",
+   "arte": "banco",
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/5915"
   },
   {
-   "id": "madryn-entrega-proyectiles-artilleria-naval",
+   "id": "abigeato-madryn-el-doradillo-detenido",
    "sec": "policiales",
    "ciudad": "Puerto Madryn",
-   "tema": "Policiales Madryn",
-   "titulo": "Puerto Madryn: un vecino entregó en una comisaría dos proyectiles de artillería naval",
-   "bajada": "El hombre, de 63 años, se presentó por su cuenta tras saber que no está permitido tenerlos; la División Explosivos los resguardó para su destrucción.",
+   "tema": "Abigeato",
+   "titulo": "Puerto Madryn: detuvieron a un hombre de 35 años con un vacuno vivo y otro faenado en el baúl",
+   "bajada": "La Policía interceptó un auto en la Ruta Provincial 42, dentro del área protegida El Doradillo. El acompañante escapó hacia el campo.",
    "cuerpo": [
-    "Un hombre de 63 años se presentó este martes por la mañana en la Comisaría Tercera de Puerto Madryn para entregar de forma voluntaria dos proyectiles de artillería naval que guardaba desde hacía tiempo. Fue alrededor de las 9:30.",
-    "Según el reporte oficial, el vecino, que es empleado, acudió por iniciativa propia después de que un amigo le advirtiera que no está permitido conservar ese tipo de material.",
-    "La Policía dio intervención a la División Explosivos, cuyos especialistas constataron que se trataba de dos proyectiles tipo ojiva de artillería naval. Quedaron bajo resguardo de esa división para su peritaje y posterior destrucción, según los protocolos vigentes."
+    "El procedimiento comenzó cerca de las 12:40 de este lunes, cuando un empleado rural de un establecimiento sobre la Ruta Provincial 2, cerca del acceso a la Ruta 42, vio un Chevrolet Corsa blanco que circulaba lento por la banquina y avisó a la Policía.",
+    "Efectivos que patrullaban Playa El Doradillo interceptaron el auto frente a Playa Bañuls. El acompañante bajó y huyó hacia el interior del campo; según la información policial, habría llevado un rifle. En el baúl había dos vacunos: uno vivo y otro ya faenado y despostado.",
+    "El conductor, de 35 años, quedó detenido y el vehículo fue secuestrado. La Policía hizo un rastrillaje para ubicar al segundo sospechoso, que hasta el momento no había sido hallado."
    ],
    "foto": "policia",
-   "arte": "faro",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-un-hombre-de-63-anos-entrego-voluntariamente-dos-proyectiles-de-artilleria-naval-en-una-comisaria/"
+   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
+   "arte": "ruta",
+   "origen": "https://canal12web.com/detuvieron-a-un-hombre-por-abigeato-en-puerto-madryn-y-recuperaron-dos-vacunos/"
   },
   {
-   "id": "madryn-cena-navidena-gratuita-120",
+   "id": "noche-de-guerreros-boxeo-trelew",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Boxeo",
+   "titulo": "\"Noche de Guerreros\": festival de boxeo amateur este viernes en el Gimnasio Municipal Nº 1 de Trelew",
+   "bajada": "La velada, organizada por la escuela \"Guerreros del Inta\", empieza a las 21.30 y abrirán Marcelo Manso y Brian Zabala.",
+   "cuerpo": [
+    "El viernes 4 desde las 21.30 se hará la \"Noche de Guerreros\" en el Gimnasio Municipal Nº 1 de Trelew, con organización de la escuela que dirige Diego Herminio Sañanco. Los primeros en subir al ring serán Marcelo \"Chelo\" Manso y Brian Zabala, compañeros en la escuela anfitriona.",
+    "Sañanco explicó que los combates de los cadetes son a tres rounds de dos minutos y los mayores pelean tres rounds de tres. Si hay ambulancia y médico, quieren largar a las 21.30 y no a las 22, como se acostumbra.",
+    "El organizador agradeció a la Coordinación de Deportes el espacio y dijo que el año fue muy positivo para el boxeo amateur, con varios festivales en Trelew, Madryn, Dolavon y Rawson."
+   ],
+   "foto": "boxeo",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/428051/deportes/noche_de_guerreros_en_el_municipal_n_1_de_trelew"
+  },
+  {
+   "id": "corte-agua-los-aromos-trelew",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Solidaridad",
-   "titulo": "Madryn: organizan una cena navideña gratuita para 120 personas",
-   "bajada": "Vecinos de una comunidad cristiana del barrio San Miguel convocan a quienes están solos, en situación de calle o con dificultades económicas.",
+   "ciudad": "Trelew",
+   "tema": "Servicios",
+   "titulo": "Trelew: sin agua el barrio Los Aromos por una falla en la red",
+   "bajada": "La Cooperativa Eléctrica informó que debe reemplazar una válvula sobre calle Estados Árabes y estima normalizar el servicio hacia la tarde-noche.",
    "cuerpo": [
-    "Un grupo de vecinos de Puerto Madryn, integrantes de una comunidad cristiana, organiza una cena navideña gratuita para unas 120 personas. Se hará el 24 de diciembre, con entrada libre y abierta a toda la familia. A diferencia de otras iniciativas que entregan viandas, la idea es que los asistentes puedan sentarse a la mesa y compartir la comida.",
-    "Bruno Godoy, que junto a su esposa Damaris está a cargo de la tarea pastoral en el barrio San Miguel desde hace tres años, explicó que la convocatoria apunta a quienes quedan al margen de las celebraciones: \"Si no tienen cómo pasarla, están solos o en situación de calle, se pueden acercar\".",
-    "La capacidad es limitada, por lo que piden inscripción previa. Godoy advirtió que muchas personas en situación de calle no tienen redes sociales ni teléfono, y pidió a la comunidad que acerque la información a quienes conozcan, para que los organizadores puedan contactarlos personalmente e invitarlos."
+    "La distribución de agua potable se interrumpió este martes en el barrio Los Aromos de Trelew por una nueva falla en la red. Según la Cooperativa Eléctrica, el problema se originó en una válvula que debe ser reemplazada.",
+    "Los equipos técnicos trabajan sobre calle Estados Árabes. La reparación demandará algunas horas y el servicio comenzaría a restablecerse durante la tarde-noche. La entidad pidió disculpas a los vecinos por las molestias."
    ],
-   "foto": "asado",
-   "arte": "noche",
-   "origen": "https://canal12web.com/madryn-organizan-una-cena-navidena-gratuita-para-120-personas-en-situaciones-de-vulnerabilidad/"
-  },
-  {
-   "id": "comodoro-moratoria-prorroga-4-diciembre",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Tributos municipales",
-   "titulo": "Comodoro extendió hasta el 4 de diciembre la moratoria para deudas municipales",
-   "bajada": "Alcanza obligaciones tributarias vencidas hasta julio de 2026 y ofrece quitas de intereses y planes de hasta 48 cuotas.",
-   "cuerpo": [
-    "El intendente Othar Macharashvili dispuso extender hasta este viernes 4 de diciembre el plazo para adherir a la moratoria que permite regularizar obligaciones tributarias vencidas hasta julio de 2026 inclusive. La campaña había comenzado en septiembre.",
-    "El secretario de Recaudación, Luis Perea, explicó que quienes cancelen toda la deuda en un solo pago acceden a una quita del 75% de los intereses. También hay planes de hasta 48 cuotas, aunque la condonación baja a medida que aumentan los pagos. Con tarjeta, Banco Hipotecario ofrece 6 cuotas sin interés y Banco del Chubut, 3.",
-    "La adhesión puede hacerse en la Oficina Virtual de comodoroweb.gob.ar o en forma presencial en San Martín 51, el CCK8, el Área Central de Km. 3 y el Gimnasio Municipal N° 2, de lunes a viernes de 8:15 a 14.",
-    "Perea destacó la respuesta positiva de los contribuyentes y señaló que, a nivel provincial y nacional, no hay hoy una herramienta de alivio fiscal de similar alcance."
-   ],
-   "foto": "comercio",
+   "foto": "agua",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-rivadavia-prorrogo-moratoria-municipal-quitas-cuotas.html"
+   "origen": "https://www.elchubut.com.ar/trelew/2026-12-1-13-43-0-corte-de-agua-en-barrio-los-aromos-por-una-falla-en-la-red"
   }
  ],
  "descartadas": [
   "https://www.diariojornada.com.ar/428043/policiales/la_velocidad_maxima_en_ruta_7_es_de_80_kmh",
-  "https://www.diariojornada.com.ar/428044/politica/quiroga_gano_las_elecciones_de_seros",
-  "https://www.diariojornada.com.ar/428047/politica/gestiones_para_construir_sede_fiscal_de_nacion",
-  "https://www.elchubut.com.ar/nota/2026-12-1-17-2-0-cuantos-anos-lleva-cada-uno-de-los-semifinalistas-sin-ganar-un-titulo-de-liga",
-  "https://www.elchubut.com.ar/nota/2026-12-1-16-56-0-la-estadistica-que-ilusiona-a-river-de-cara-a-la-semi-con-independiente",
+  "https://www.diariojornada.com.ar/428025/policiales/secuestraron_armas_tras_una_denuncia_de_violencia_de_genero",
+  "https://www.diariojornada.com.ar/428032/policiales/fuerte_accidente_en_rawson_y_edison",
+  "https://www.adnsur.com.ar/sociedad/lo-grabaron-robando-una-rueda-en-comodoro--se-ofendio-y-termino-devolviendola_a6b0ef54da79997c86b6b533f",
+  "https://www.adnsur.com.ar/sociedad/un-vecino-de-comodoro-convirtio-su-casa-en-un-museo-con-mas-de-350-metros-cuadrados-de-historia_a6b0efafaa79997c86b6c1ed2",
+  "https://www.adnsur.com.ar/sociedad/como-es-el-terreno-de-mas-de-2-100-m--en-rada-tilly-que-se-puso-nuevamente-en-venta_a6b0ef98ba79997c86b6bee2b",
+  "https://www.adnsur.com.ar/sociedad/dia-nacional-del-mate--como-lo-celebraron-los-vecinos-de-comodoro-en-una-tarde-de-plaza_a6b0e269e40470e6bfecfc1fe",
+  "https://www.opisantacruz.com.ar/2026/11/30/el-banco-nacion-se-suma-al-plan-de-refinanciacion-de-deudas-en-chubut/",
+  "https://www.opisantacruz.com.ar/2026/11/30/el-mapa-electoral-de-chubut-empieza-a-definirse-en-el-valle-y-la-costa/",
+  "https://www.opisantacruz.com.ar/2026/11/30/la-fiscalia-acuso-a-cristina-kirchner-de-liderar-un-esquema-de-lavado-hotelero/",
+  "https://www.opisantacruz.com.ar/2026/12/01/el-agro-liquido-us-1-976-millones-en-noviembre/",
+  "https://www.elchubut.com.ar/trelew/2026-12-1-12-6-0-silvia-evans-asumio-como-jefa-de-la-unidad-regional-trelew-y-anticipo-cambios-en-las-comisarias",
+  "https://www.elchubut.com.ar/regionales/2026-12-1-10-31-0-torres-confirmo-68-viviendas-para-trabajadores-de-la-salud-y-anuncio-otras-160-para-sectores-esenciales-en-trelew",
+  "https://www.elchubut.com.ar/regionales/2026-12-1-9-51-0-elecciones-del-issys-guillermo-quiroga-gano-entre-los-activos-y-el-sector-pasivo-se-define-voto-a-voto",
+  "https://www.eldiarioweb.com/2026/12/argentina-presento-una-denuncia-penal-por-un-vuelo-no-autorizado-entre-punta-arenas-y-malvinas/",
+  "https://www.eldiarioweb.com/2026/12/glinski-tras-reunirse-con-quiroga-ocho-de-cada-diez-empleados-publicos-votaron-contra-torres/",
+  "https://www.eldiarioweb.com/2026/12/el-riesgo-pais-vuelve-a-superar-los-1-000-puntos/",
+  "https://www.eldiarioweb.com/2026/12/mensaje-para-mauricio-3/",
+  "https://www.madrynahora.com/chubut/denunciaron-amenazas-con-un-arma-en-un-caso-de-violencia-de-genero-y-realizaron-un-allanamiento/",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-un-hombre-de-63-anos-entrego-voluntariamente-dos-proyectiles-de-artilleria-naval-en-una-comisaria/",
   "https://www.madrynahora.com/puerto-madryn/violencia-de-genero-en-madryn-llego-alcoholizado-a-su-casa-golpeo-a-su-pareja-y-provoco-destrozos/",
   "https://www.madrynahora.com/puerto-madryn/puerto-madryn-paseaba-a-sus-perros-y-encontro-una-moto-abandonada-en-un-baldio/",
-  "https://www.madrynahora.com/chubut/recambio-en-la-cupula-policial-asumieron-nuevos-jefes-en-areas-clave-de-la-policia-del-chubut/",
-  "https://canal12web.com/abren-las-inscripciones-para-la-colonia-de-verano-2027-en-puerto-madryn/",
-  "https://canal12web.com/chubut-se-prepara-para-competir-en-la-copa-argentina-de-tiro-olimpico/",
-  "https://canal12web.com/policia-del-chubut-renovo-tres-areas-estrategicas-de-su-plana-mayor-y-designo-nuevos-responsables/",
-  "https://cholilaonline.ar/2026/12/premiaron-videos-sobre-vih-alumnos-de-madryn-en-concurso-dale-play.html",
-  "https://cholilaonline.ar/2026/12/el-municipio-dio-por-concluido-el-vinculo-con-la-ex-prestataria-del-transporte-urbano.html",
-  "https://cholilaonline.ar/2026/12/nuevo-paseo-frente-al-mar-comodoro-abrio-la-vieja-usina.html"
+  "https://canal12web.com/los-radares-de-chubut-comenzaran-a-funcionar-el-1-de-enero/",
+  "https://canal12web.com/madryn-organizan-una-cena-navidena-gratuita-para-120-personas-en-situaciones-de-vulnerabilidad/",
+  "https://canal12web.com/chubut-abrio-la-inscripcion-para-ser-autoridad-de-mesa-en-las-elecciones-de-2027-como-anotarse/",
+  "https://cholilaonline.ar/2026/12/ex-distrito-militar-de-trelew-patrimonio-municipal.html",
+  "https://cholilaonline.ar/2026/12/corte-de-agua-en-trelew-barrio-los-aromos.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5919",
+  "https://noticias.chubut.gob.ar/gacetilla/5917",
+  "https://noticias.chubut.gob.ar/gacetilla/5911"
  ]
 }

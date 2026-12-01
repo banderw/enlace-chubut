@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "corte-agua-los-aromos-trelew",
+   "fecha": "2026-12-01T18:09:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: sin agua el barrio Los Aromos por una falla en la red",
+   "bajada": "La Cooperativa Eléctrica informó que debe reemplazar una válvula sobre calle Estados Árabes y estima normalizar el servicio hacia la tarde-noche.",
+   "cuerpo": [
+    "La distribución de agua potable se interrumpió este martes en el barrio Los Aromos de Trelew por una nueva falla en la red. Según la Cooperativa Eléctrica, el problema se originó en una válvula que debe ser reemplazada.",
+    "Los equipos técnicos trabajan sobre calle Estados Árabes. La reparación demandará algunas horas y el servicio comenzaría a restablecerse durante la tarde-noche. La entidad pidió disculpas a los vecinos por las molestias."
+   ],
+   "arte": "ciudad",
+   "tema": "Servicios"
+  },
+  {
+   "id": "noche-de-guerreros-boxeo-trelew",
+   "fecha": "2026-12-01T18:09:47-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "\"Noche de Guerreros\": festival de boxeo amateur este viernes en el Gimnasio Municipal Nº 1 de Trelew",
+   "bajada": "La velada, organizada por la escuela \"Guerreros del Inta\", empieza a las 21.30 y abrirán Marcelo Manso y Brian Zabala.",
+   "cuerpo": [
+    "El viernes 4 desde las 21.30 se hará la \"Noche de Guerreros\" en el Gimnasio Municipal Nº 1 de Trelew, con organización de la escuela que dirige Diego Herminio Sañanco. Los primeros en subir al ring serán Marcelo \"Chelo\" Manso y Brian Zabala, compañeros en la escuela anfitriona.",
+    "Sañanco explicó que los combates de los cadetes son a tres rounds de dos minutos y los mayores pelean tres rounds de tres. Si hay ambulancia y médico, quieren largar a las 21.30 y no a las 22, como se acostumbra.",
+    "El organizador agradeció a la Coordinación de Deportes el espacio y dijo que el año fue muy positivo para el boxeo amateur, con varios festivales en Trelew, Madryn, Dolavon y Rawson."
+   ],
+   "arte": "cancha",
+   "tema": "Boxeo"
+  },
+  {
+   "id": "abigeato-madryn-el-doradillo-detenido",
+   "fecha": "2026-12-01T18:09:46-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: detuvieron a un hombre de 35 años con un vacuno vivo y otro faenado en el baúl",
+   "bajada": "La Policía interceptó un auto en la Ruta Provincial 42, dentro del área protegida El Doradillo. El acompañante escapó hacia el campo.",
+   "cuerpo": [
+    "El procedimiento comenzó cerca de las 12:40 de este lunes, cuando un empleado rural de un establecimiento sobre la Ruta Provincial 2, cerca del acceso a la Ruta 42, vio un Chevrolet Corsa blanco que circulaba lento por la banquina y avisó a la Policía.",
+    "Efectivos que patrullaban Playa El Doradillo interceptaron el auto frente a Playa Bañuls. El acompañante bajó y huyó hacia el interior del campo; según la información policial, habría llevado un rifle. En el baúl había dos vacunos: uno vivo y otro ya faenado y despostado.",
+    "El conductor, de 35 años, quedó detenido y el vehículo fue secuestrado. La Policía hizo un rastrillaje para ubicar al segundo sospechoso, que hasta el momento no había sido hallado."
+   ],
+   "arte": "ruta",
+   "tema": "Abigeato"
+  },
+  {
+   "id": "torres-bna-cfi-lineas-financiamiento",
+   "fecha": "2026-12-01T18:09:45-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Torres presentó más de 20 líneas de financiamiento con Banco Nación y el CFI para la producción",
+   "bajada": "El gobernador encabezó en Casa de Gobierno un encuentro con cámaras empresarias, productores e intendentes bajo el lema \"Crédito para Producir e Invertir en Chubut\".",
+   "cuerpo": [
+    "Junto al presidente del Banco Nación, Darío Wasserman, y al secretario general del Consejo Federal de Inversiones, Ignacio Lamothe, Ignacio Torres presentó más de 20 líneas de crédito para promover inversiones, renovar maquinaria y vehículos, financiar capital de trabajo e impulsar exportaciones.",
+    "Participaron el vicegobernador Gustavo Menna, los intendentes de Rawson, Trelew, Gaiman y 28 de Julio, y el presidente del Banco del Chubut, Paulino Caballero, además de representantes de entidades empresarias.",
+    "\"Algo fundamental para poder dinamizar la economía es el acceso al crédito\", sostuvo Torres, que destacó la línea para renovar flota y la Ley de Fomento a la Industria Naval: \"Hoy Chubut tiene el astillero más importante de toda la Patagonia\"."
+   ],
+   "arte": "banco",
+   "gacetilla": true,
+   "tema": "Refinanciación de deudas"
+  },
+  {
+   "id": "banco-nacion-refinanciacion-deudas-chubut",
+   "fecha": "2026-12-01T18:09:44-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Jubilados y trabajadores con cuenta en Banco Nación podrán refinanciar sus deudas con el plan provincial",
+   "bajada": "El gobernador Ignacio Torres y el presidente del Banco Nación, Darío Wasserman, anunciaron la adhesión de la entidad al Programa de Refinanciación de Deuda de Chubut.",
+   "cuerpo": [
+    "Desde este martes, jubilados de ANSES y trabajadores de los sectores público y privado con cuenta en el Banco Nación, además de pymes y emprendedores, pueden acceder al plan de regularización que ya funcionaba para clientes del Banco del Chubut. El acuerdo se firmó el lunes en Casa de Gobierno.",
+    "El programa permitirá que más de 35.000 beneficiarios refinancien tarjetas de crédito y préstamos personales. La tasa prevista es del 30%, con una bonificación de cinco puntos para quienes paguen las cuotas en término, lo que la reduce al 25% anual.",
+    "Torres informó que, a través del Banco del Chubut, más de 7.500 familias ya refinanciaron deudas por más de $22.000 millones. \"Estamos logrando que nadie tenga que salir a la clandestinidad financiera y que no se beneficien los usureros de siempre\", afirmó, y anticipó que en una segunda etapa se invitará a otras entidades privadas a sumarse."
+   ],
+   "arte": "banco",
+   "gacetilla": true,
+   "tema": "Refinanciación de deudas"
+  },
+  {
    "id": "comodoro-moratoria-prorroga-4-diciembre",
    "fecha": "2026-12-01T17:08:02-03:00",
    "sec": "cuenca",
@@ -1288,83 +1364,6 @@
    ],
    "arte": "tren",
    "tema": "La Trochita"
-  },
-  {
-   "id": "esquel-licitacion-pala-retroexcavadora",
-   "fecha": "2026-11-30T20:08:17-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "Esquel abrió las ofertas para comprar una pala cargadora y una retroexcavadora 0 km",
-   "bajada": "Cinco oferentes se presentaron a la Licitación Pública 10/2026 de la Municipalidad, con un presupuesto oficial de 240 millones de pesos.",
-   "cuerpo": [
-    "La Municipalidad de Esquel realizó este lunes la apertura de sobres de la Licitación Pública 10/2026 para adquirir dos máquinas viales 0 km. Se presentaron cinco oferentes y el presupuesto oficial es de 240 millones de pesos.",
-    "Según el pliego, se comprará una pala cargadora frontal articulada, que se destinará a la Planta de Tratamiento de Residuos Sólidos Urbanos (GIRSU), y una retroexcavadora 4x4 para la Secretaría de Espacios Públicos y Gestión Ambiental. Las unidades servirán para movimiento de suelo en obras de adoquinado, zanjeo para obras de gas y otras intervenciones de infraestructura.",
-    "El pliego contempla la Ordenanza 119/17 de Compre Local y exige que el adjudicatario garantice servicio técnico oficial en la ciudad. Ahora la Comisión Municipal de Pre-Adjudicación analizará las propuestas y emitirá el dictamen en breve.",
-    "El secretario general de Intendencia, Juan Ripa, destacó que la gestión del intendente Matías Taccetta invierte en maquinaria que no se renovaba hacía 20 años, y recordó compras anteriores como una motoniveladora, un camión barredor y un hidroelevador."
-   ],
-   "arte": "ciudad",
-   "tema": "Obras municipales"
-  },
-  {
-   "id": "curso-gas-sanitarios-rawson-2027",
-   "fecha": "2026-11-30T19:08:36-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: abren inscripción al curso gratuito de instalaciones sanitarias y de gas",
-   "bajada": "La cursada comienza el 4 de enero de 2027 y los cupos son limitados.",
-   "cuerpo": [
-    "La Municipalidad de Rawson, a través de la Dirección General de Promoción de Empleo, y el CFP N.º 662 del Ministerio de Educación habilitaron la inscripción a un curso gratuito de gas y sanitarios. Se dictará en un aula móvil instalada en el Corralón Municipal.",
-    "Los interesados deben presentar fotocopia del DNI y tener estudios de EGB o Ciclo Básico, en Hipólito Yrigoyen 99 (de 8 a 14) o en el CFP N.º 662, en Pasaje Burmeister y Gregorio Mayo. La cursada será de lunes a viernes, de 18 a 21:15. Consultas: cfp662@chubut.edu.ar o 2804 706095.",
-    "La directora general de Empleo, Vanina Castaño, dijo que el objetivo es que los vecinos puedan \"generar sus propios ingresos a partir de la formación en un oficio\"."
-   ],
-   "arte": "escuela",
-   "tema": "Capacitación"
-  },
-  {
-   "id": "ader-universidad-del-chubut-convenio",
-   "fecha": "2026-11-30T19:08:35-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "ADER y la Universidad del Chubut firmaron un convenio de prácticas y capacitaciones para 2027",
-   "bajada": "Estudiantes de Energías Renovables, Software y Redes harán prácticas en la Agencia de Desarrollo Económico de Rawson.",
-   "cuerpo": [
-    "La Agencia de Desarrollo Económico de Rawson (ADER) y la Universidad del Chubut (UDC) firmaron este lunes un convenio para realizar acciones conjuntas durante 2027, con prácticas de estudiantes y capacitaciones para el personal de la Agencia y la comunidad.",
-    "Participaron el gerente de ADER, Fernando Vosecky, y la rectora de la UDC, Marcela Inés Freytes Frey, junto a Mónica Kozykariski, directora de la Escuela de Producción, Ambiente y Desarrollo Sostenible, y Romina Agüero, coordinadora de la Tecnicatura en Energías Renovables.",
-    "En una primera etapa, las prácticas serán para estudiantes de Energías Renovables, Desarrollo de Software y Redes y Telecomunicaciones, en las instalaciones de ADER.",
-    "Kozykariski explicó que elaboraron \"un plan de acción, una hoja de ruta\" para empezar a trabajar el año próximo y que seguramente surgirán nuevas acciones."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "expo-salud-los-altares-10-diciembre",
-   "fecha": "2026-11-30T19:08:34-03:00",
-   "sec": "ultimas",
-   "ciudad": "Los Altares",
-   "titulo": "Los Altares será sede por primera vez de la Expo Salud el 10 de diciembre",
-   "bajada": "La quinta edición se hará en el Salón Comunitario, de 10 a 18, con instituciones, profesionales y vecinos.",
-   "cuerpo": [
-    "Los Altares recibirá el 10 de diciembre la quinta edición de la Expo Salud 2026, que se realiza por primera vez en la localidad. Será en el Salón Comunitario, de 10 a 18 horas.",
-    "La jornada reunirá a instituciones, profesionales y miembros de la comunidad para compartir información y actividades sobre salud.",
-    "Los artesanos y emprendedores podían inscribirse hasta hoy, 30 de noviembre. Las instituciones y profesionales que quieran ofrecer talleres, charlas o actividades tienen tiempo hasta el 3 de diciembre, al 280 462-4264 o al 280 430-4860. También se puede pedir información en el Puesto Sanitario de Los Altares o en el Hospital Rural de Paso de Indios."
-   ],
-   "arte": "meseta",
-   "tema": "Salud"
-  },
-  {
-   "id": "un-juguete-para-navidad-solo-ana-madryn",
-   "fecha": "2026-11-30T19:08:33-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: el musical \"Solo Ana\" se presenta el 11 de diciembre a beneficio de \"Un Juguete para Navidad\"",
-   "bajada": "La entrada será un juguete nuevo o usado en excelente estado, que se entregará a chicos de comedores y merenderos de la ciudad en Nochebuena.",
-   "cuerpo": [
-    "Aluar, a través del programa Acciones que se multiplican, junto con CAMAD, Conciencia Colectiva, Infa, el Cine Teatro Auditórium, un comedor infantil, la Escuela de la Costa y la Fundación Aprender con Nativos Digitales (FAND), invita a la sexta edición de \"Un Juguete para Navidad\".",
-    "La función será el viernes 11 de diciembre a las 22 en la Sala 1 del Cine Teatro Auditórium, en 28 de Julio 129. Se presentará \"Solo Ana\", un musical inspirado en la vida de Ana Frank, escrito por Diego Cacciavillani, con dirección teatral de Germán Pérez y dirección musical de Leandro Versace.",
-    "Contará con la participación especial del tenor Eduardo Bosio, del Coro Estable del Teatro Colón. El musical recibió tres menciones en el XI Festival Mundial de Teatro Adolescente \"Vamos que Venimos\"."
-   ],
-   "arte": "escenario",
-   "tema": "Solidaridad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
