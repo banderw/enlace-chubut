@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "club-de-los-lunes-cierre-temporada-30-madryn",
+   "fecha": "2026-11-30T22:19:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Club de los Lunes cierra su temporada 30 en Puerto Madryn con la película «La Cena»",
+   "bajada": "La última función del año es este lunes 30 de noviembre a las 21.15 en el Cine Teatro Auditorium.",
+   "cuerpo": [
+    "El Cine Teatro Auditorium de Puerto Madryn despide esta noche una nueva temporada de El Club de los Lunes, el ciclo que ya cumple 30 temporadas acercando al público películas diferentes y otras miradas sobre el cine.",
+    "La última función de 2026 será este lunes 30 de noviembre a las 21.15, con la proyección de «La Cena», una coproducción española y francesa dirigida por Manuel Gómez Pereira. La historia transcurre después de la Guerra Civil española, durante un banquete organizado por Francisco Franco en un gran hotel de Madrid, con un grupo de republicanos detenidos convocados a trabajar en la cocina.",
+    "El encargado de programación, Rubén Petrucci, hizo un balance positivo del año y destacó la fidelidad del público. Una de las particularidades del ciclo es que muchos espectadores van sin saber qué película se proyectará, confiando en la selección de cada lunes."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura",
+   "sinFoto": true
+  },
+  {
+   "id": "esquel-km-de-inclusion-cuarta-edicion",
+   "fecha": "2026-11-30T22:19:57-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Más de 100 personas corrieron en Esquel la cuarta edición del Km de Inclusión",
+   "bajada": "La actividad, impulsada por la Escuela N° 527, tuvo un recorrido de 3 kilómetros y un trekking de 10 kilómetros hasta la Laguna La Zeta.",
+   "cuerpo": [
+    "Con más de un centenar de participantes, Esquel vivió el domingo la cuarta edición del Km de Inclusión, organizada por la Escuela N° 527 con el acompañamiento de Chubut Deportes y la Municipalidad.",
+    "La propuesta formó parte de las actividades por la Semana de la Discapacidad y buscó concientizar sobre la importancia de que los espacios deportivos sean accesibles, para que todas las personas puedan participar sin barreras.",
+    "Hubo dos opciones: un recorrido de 3 kilómetros por las calles de la zona y una prueba de 10 kilómetros entre la escuela y la Laguna La Zeta, un circuito de trekking exigente, con subidas y bajadas pronunciadas.",
+    "El gerente regional de Chubut Deportes, Lucas De Godos, acompañó la jornada y destacó el valor de este tipo de iniciativas para promover la inclusión y la igualdad de oportunidades a través del deporte."
+   ],
+   "arte": "cordillera",
+   "tema": "Semana de la Discapacidad",
+   "sinFoto": true
+  },
+  {
    "id": "mallada-medina-pre-cosquin-rio-gallegos",
    "fecha": "2026-11-30T22:07:05-03:00",
    "sec": "ultimas",
@@ -197,7 +230,8 @@
     "El gerente ejecutivo de Comodoro Turismo, Eduardo Carrasco, valoró \"el esfuerzo de los emprendedores gastronómicos\" y recordó que Km. 5 integra el circuito \"Barrios con Encanto\", declarado por ordenanza por su valor patrimonial vinculado al Ferrocarril."
    ],
    "arte": "mar",
-   "tema": "Paseo gastronómico"
+   "tema": "Paseo gastronómico",
+   "lugar": "lado"
   },
   {
    "id": "madryn-academia-bach-6-diciembre",
@@ -501,7 +535,8 @@
    ],
    "arte": "banco",
    "gacetilla": true,
-   "tema": "Alivio financiero"
+   "tema": "Alivio financiero",
+   "lugar": "lead"
   },
   {
    "id": "lago-puelo-incendio-operativo-forestal",
@@ -612,8 +647,7 @@
    ],
    "arte": "banco",
    "gacetilla": true,
-   "tema": "Alivio financiero",
-   "lugar": "lead"
+   "tema": "Alivio financiero"
   },
   {
    "id": "trelew-juicio-jurados-farmacia-gutierrez",
@@ -734,7 +768,8 @@
     "La distinción pone el patrimonio paleontológico de la Patagonia y el trabajo científico y de divulgación del museo en el mapa cultural internacional."
    ],
    "arte": "ciudad",
-   "tema": "MEF Trelew"
+   "tema": "MEF Trelew",
+   "lugar": "lado"
   },
   {
    "id": "beliz-fuerza-del-trabajo-despierta-chubut",
@@ -1306,37 +1341,6 @@
    "tema": "Atletismo"
   },
   {
-   "id": "madryn-brown-abech-final-80-73",
-   "fecha": "2026-11-30T00:07:38-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn venció 80-73 a Guillermo Brown y quedó a un paso del título en la ABECh",
-   "bajada": "El Aurinegro ganó el tercer partido de la final del Clausura en el Luján Barrientos y lidera la serie 2-1. El miércoles puede consagrarse campeón.",
-   "cuerpo": [
-    "Deportivo Madryn se impuso por 80-73 sobre Guillermo Brown en el tercer juego de la serie final del Torneo Clausura de la Asociación de Básquet del Este del Chubut y pasó a liderar la definición 2-1.",
-    "La serie venía igualada: en el gimnasio Benito García cada equipo se había llevado una victoria. Con el cruce trasladado al estadio Luján Barrientos, el local aprovechó su condición y ganó por siete puntos de diferencia.",
-    "El cuarto partido se jugará el miércoles a las 21 en el mismo estadio. Si Madryn gana, será campeón; si Brown se impone, la serie quedará 2-2 y habrá un quinto y decisivo encuentro en el Benito García."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet ABECh"
-  },
-  {
-   "id": "pesca-infantil-playa-union-segunda-fecha",
-   "fecha": "2026-11-29T23:07:24-03:00",
-   "sec": "deportes",
-   "ciudad": "Playa Unión",
-   "titulo": "Casi un centenar de chicos participó del segundo Encuentro Infantil de Pesca en Playa Unión",
-   "bajada": "La jornada se hizo en el sector de Los Palos, con mar calmo, y reunió a niños de 6 a 15 años junto a sus familias.",
-   "cuerpo": [
-    "Cerca de cien chicos y chicas participaron de la segunda fecha del Encuentro Infantil de Pesca que organiza el Club de Pesca Náutica y Caza Submarina de Trelew en el sector de Los Palos, en Playa Unión. Se dividieron en dos categorías, de 6 a 9 años y de 10 a 15 años.",
-    "La actividad comenzó a las 11 y se extendió hasta las 14, con una mañana soleada y el mar en calma. Al terminar hubo sorteos y entrega de premios.",
-    "El encuentro tiene más de aprendizaje que de competencia: pescadores con experiencia recorrieron la playa para explicar a los más chicos cómo encarnar y cómo hacer el lanzamiento según la distancia. También acompañaron padres, hermanos y abuelos.",
-    "La tercera y última fecha será el 7 de febrero y, según anticiparon los organizadores, tendrá un carácter más competitivo."
-   ],
-   "arte": "playa",
-   "tema": "Pesca infantil"
-  },
-  {
    "id": "hospital-humphreys-14-respiradores",
    "fecha": "2026-11-29T11:07:31-03:00",
    "sec": "ultimas",
@@ -1350,8 +1354,7 @@
     "El personal de los servicios que usarán los respiradores ya recibió la capacitación correspondiente, coordinada por especialistas de la empresa proveedora."
    ],
    "arte": "escuela",
-   "tema": "Salud pública",
-   "lugar": "lado"
+   "tema": "Salud pública"
   },
   {
    "id": "madryn-gimnasia-jujuy-semifinales-reducido",
@@ -1367,8 +1370,7 @@
     "El próximo rival del Aurinegro será Atlanta. El primer partido está previsto para el miércoles a las 19, nuevamente en Puerto Madryn."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

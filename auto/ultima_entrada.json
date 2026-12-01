@@ -1,49 +1,33 @@
-{
- "notas": [
-  {
-   "id": "luque-recorrida-rio-mayo-alto-rio-senguer",
-   "sec": "politica",
-   "ciudad": "Río Mayo",
-   "tema": "Interior productivo",
-   "titulo": "Luque recorrió Río Mayo, Alto Río Senguer y Aldea Apeleg y planteó potenciar el interior de Chubut",
-   "bajada": "El diputado nacional Juan Pablo Luque se reunió con vecinos, comerciantes y trabajadores y pidió una estrategia de desarrollo para el interior de la provincia.",
-   "cuerpo": [
-    "El diputado nacional Juan Pablo Luque estuvo en Río Mayo, Alto Río Senguer y Aldea Apeleg, donde conversó con vecinos, comerciantes y trabajadores. \"Hay que activar el potencial productivo del interior de nuestra provincia\", sostuvo.",
-    "En los encuentros se habló de las dificultades de las economías locales, la falta de fuentes de trabajo y el aumento de los costos de vida y producción. En Río Mayo, comerciantes describieron lo difícil que resulta sostener sus negocios con la caída del consumo y el aumento de los servicios. Luque cuestionó el incremento de las tarifas de luz y gas y responsabilizó al Estado nacional y al gobierno de Chubut.",
-    "En Alto Río Senguer, adonde también llegaron vecinos de Aldea Apeleg, los planteos fueron similares: incertidumbre por la continuidad del empleo, necesidad de nuevas obras y más acompañamiento del Estado. También se mencionó la falta de profesionales, equipamiento y servicios básicos de salud, que obliga a muchas personas a viajar a otras localidades para recibir atención.",
-    "\"Pensar estratégicamente la provincia es potenciar los recursos que ya tienen estas localidades para poder crecer\", concluyó el legislador."
-   ],
-   "foto": "campo",
-   "arte": "meseta",
-   "origen": "https://www.madrynahora.com/chubut/luque-hay-que-poner-a-funcionar-el-potencial-productivo-del-interior-de-nuestra-provincia/"
-  },
-  {
-   "id": "mallada-medina-pre-cosquin-rio-gallegos",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Pre-Cosquín",
-   "titulo": "Mariana Mallada y Pablo Medina ganaron en el Pre-Cosquín y van por el escenario mayor",
-   "bajada": "La cantante de Puerto San Julián, que vive en Chubut, fue primera como solista vocal y junto a Medina ganó como mejor dúo vocal en Río Gallegos.",
-   "cuerpo": [
-    "Mariana Mallada y Pablo Medina volvieron de Río Gallegos con premios del Pre-Cosquín: ella obtuvo el primer puesto como solista vocal y juntos ganaron como mejor dúo vocal. Además, Medina recibió una distinción como mejor músico del certamen.",
-    "Mallada, nacida en Puerto San Julián y radicada en Chubut, ya había clasificado a la instancia nacional el año pasado como solista. Ahora volverá a competir en esa categoría y también en dúo con Medina. \"Estamos súper contentos de transitar esta experiencia juntos\", expresó.",
-    "El dúo nació hace unos tres meses, a partir de amigos en común y de una peña en la que ambos subieron al escenario como invitados y cantaron la \"Zamba del Ángel\", de Pedro Cheli Díaz. Ahora se preparan con ensayos y producción del repertorio para seguir camino hacia el Festival Nacional de Folklore de Cosquín.",
-    "El viaje por Santa Cruz también tuvo un sentido especial para Mallada, que se reencontró con Puerto San Julián y se presentó en el cine teatro Talía, en el marco del V Congreso de Arte Rupestre."
-   ],
-   "foto": "folclore",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/mariana-mallada-y-pablo-medina-triunfaron-en-el-pre-cosquin-y-van-por-el-escenario-mayor/"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428007/sapiens/rio_negro_creo_una_reserva_donde_funcionaran_proyectos_petroleros",
-  "https://www.madrynahora.com/puerto-madryn/quiroga-se-adjudico-el-triunfo-en-chubut-y-terraza-gano-en-tres-de-las-cuatro-mesas-de-activos-de-puerto-madryn/",
-  "https://canal12web.com/la-academia-bach-de-buenos-aires-llega-a-puerto-madryn-con-un-concierto-junto-al-coro-estable-municipal/",
-  "https://canal12web.com/causa-andis-la-justicia-flexibilizo-las-restricciones-de-spagnuolo-pero-le-prohibio-salir-del-pais/",
-  "https://canal12web.com/tragedia-aerea-en-esquel-la-justicia-absolvio-al-piloto-del-avion-sanitario-que-se-estrello-y-dejo-tres-muertos/",
-  "https://cholilaonline.ar/2026/11/joven-con-oreja-amputada-en-trelew-hospital.html",
-  "https://cholilaonline.ar/2026/11/ley-malvinas-la-libertad-avanza-129-votos-diputados-provincias-unidas-pro.html",
-  "https://cholilaonline.ar/2026/11/vuelo-no-autorizado-a-malvinas-denuncia-gobierno.html",
-  "https://cholilaonline.ar/2026/11/whatsapp-exige-ios-15-5-modelos-iphone-lista-completa.html"
- ]
-}
+{"notas": [
+ {"id": "esquel-km-de-inclusion-cuarta-edicion",
+  "sec": "deportes", "ciudad": "Esquel", "tema": "Semana de la Discapacidad",
+  "titulo": "Más de 100 personas corrieron en Esquel la cuarta edición del Km de Inclusión",
+  "bajada": "La actividad, impulsada por la Escuela N° 527, tuvo un recorrido de 3 kilómetros y un trekking de 10 kilómetros hasta la Laguna La Zeta.",
+  "cuerpo": [
+   "Con más de un centenar de participantes, Esquel vivió el domingo la cuarta edición del Km de Inclusión, organizada por la Escuela N° 527 con el acompañamiento de Chubut Deportes y la Municipalidad.",
+   "La propuesta formó parte de las actividades por la Semana de la Discapacidad y buscó concientizar sobre la importancia de que los espacios deportivos sean accesibles, para que todas las personas puedan participar sin barreras.",
+   "Hubo dos opciones: un recorrido de 3 kilómetros por las calles de la zona y una prueba de 10 kilómetros entre la escuela y la Laguna La Zeta, un circuito de trekking exigente, con subidas y bajadas pronunciadas.",
+   "El gerente regional de Chubut Deportes, Lucas De Godos, acompañó la jornada y destacó el valor de este tipo de iniciativas para promover la inclusión y la igualdad de oportunidades a través del deporte."
+  ],
+  "foto": null, "arte": "cordillera",
+  "origen": "https://canal12web.com/esquel-fue-escenario-de-una-nueva-edicion-de-km-de-inclusion-con-mas-de-100-participantes/"},
+ {"id": "club-de-los-lunes-cierre-temporada-30-madryn",
+  "sec": "ultimas", "ciudad": "Puerto Madryn", "tema": "Cultura",
+  "titulo": "El Club de los Lunes cierra su temporada 30 en Puerto Madryn con la película «La Cena»",
+  "bajada": "La última función del año es este lunes 30 de noviembre a las 21.15 en el Cine Teatro Auditorium.",
+  "cuerpo": [
+   "El Cine Teatro Auditorium de Puerto Madryn despide esta noche una nueva temporada de El Club de los Lunes, el ciclo que ya cumple 30 temporadas acercando al público películas diferentes y otras miradas sobre el cine.",
+   "La última función de 2026 será este lunes 30 de noviembre a las 21.15, con la proyección de «La Cena», una coproducción española y francesa dirigida por Manuel Gómez Pereira. La historia transcurre después de la Guerra Civil española, durante un banquete organizado por Francisco Franco en un gran hotel de Madrid, con un grupo de republicanos detenidos convocados a trabajar en la cocina.",
+   "El encargado de programación, Rubén Petrucci, hizo un balance positivo del año y destacó la fidelidad del público. Una de las particularidades del ciclo es que muchos espectadores van sin saber qué película se proyectará, confiando en la selección de cada lunes."
+  ],
+  "foto": null, "arte": "escenario",
+  "origen": "https://canal12web.com/el-club-de-los-lunes-despide-su-temporada-30-con-la-pelicula-espanola-la-cena-en-puerto-madryn/"}
+],
+"descartadas": [
+ "https://canal12web.com/aguinaldo-de-diciembre-2026-hasta-cuando-se-puede-cobrar-como-calcularlo-y-quienes-lo-reciben/",
+ "https://canal12web.com/el-avance-de-la-derecha-en-espana-reconfigura-el-vinculo-con-milei-y-pone-en-juego-inversiones/",
+ "https://cholilaonline.ar/2026/11/dolar-y-riesgo-pais-cierre-noviembre-mercados.html",
+ "https://cholilaonline.ar/2026/11/joven-quemado-en-un-incendio-en-rawson-murio.html",
+ "https://cholilaonline.ar/2026/11/que-son-dumbphones-celulares-basicos-sin-redes-sociales-chicos-adultos-mayores.html",
+ "https://cholilaonline.ar/2026/11/ilei-presento-libro-palacio-libertad-anticipo-reeleccion-2031.html"
+]}
