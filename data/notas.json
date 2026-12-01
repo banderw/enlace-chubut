@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "esquel-congreso-paisajismo-patagonico",
+   "fecha": "2026-12-01T10:09:19-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "Esquel será sede del 2° Congreso Binacional de Paisajismo Patagónico el 4 y 5 de diciembre",
+   "bajada": "El encuentro, con cupo completo y más de 130 participantes, reunirá a especialistas de Argentina, Chile y Europa bajo el lema «La percepción del paisaje».",
+   "cuerpo": [
+    "La Municipalidad de Esquel realizará el 4 y 5 de diciembre el congreso, que propone reflexionar sobre las distintas maneras de observar, interpretar y construir el paisaje. Ya tiene el cupo completo.",
+    "Entre los disertantes estarán Ximena Nazal y María Jesús May, de Chile; Jelle Grintjes, diseñador de jardines de los Países Bajos y referente del movimiento Dutch Wave; y los argentinos Ariel Massoni (INTA), Andrés Plager y Cecilia Deane.",
+    "El congreso coincide con la floración de las peonías en la región. Los participantes harán recorridos por el arbolado urbano, la Reserva Natural Urbana Laguna La Zeta, el Paseo de la Cascada, la Plaza del Cielo, un vivero de bonsái y un campo de peonías."
+   ],
+   "arte": "valle",
+   "tema": "Turismo floral"
+  },
+  {
+   "id": "madryn-guardavidas-25-puestos",
+   "fecha": "2026-12-01T10:09:18-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn completa el operativo de guardavidas: 25 puestos desde este miércoles",
+   "bajada": "El servicio funcionará todos los días de 10 a 19 hasta mediados de marzo, con puestos en el sector céntrico, Punta Cuevas y Paraná.",
+   "cuerpo": [
+    "Puerto Madryn pondrá en marcha el miércoles 2 de diciembre el operativo completo de guardavidas, con 25 puestos a lo largo de la costa. David Peresenda, jefe del Servicio de Guardavidas, explicó que este martes se completa la incorporación del plantel y la entrega de equipamiento.",
+    "Veinte puestos estarán entre Punta Cuevas y el muelle Piedra Buena, tres en la zona del otro lado de Punta Cuevas (bajada de la Armada, Kaiser y frente a la cancha de rugby) y dos en Paraná. Algunos puestos cubrirán desde la mañana y otros desde las 13.",
+    "El despliegue irá creciendo y alcanzará su máximo entre las fiestas de fin de año y fines de enero. A mediados de marzo se reducirá el personal y el servicio se concentrará en el turno tarde.",
+    "Peresenda marcó además la preocupación por quienes ingresan al mar con tablas y otros elementos náuticos, por los cambios repentinos de viento. El operativo incluye protocolos de evacuación ante tormentas eléctricas."
+   ],
+   "arte": "playa",
+   "tema": "Temporada de verano"
+  },
+  {
+   "id": "ballenatos-erisipela-peninsula-valdes",
+   "fecha": "2026-12-01T10:09:17-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Identificaron la bacteria detrás de la mortandad de ballenatos en Península Valdés",
+   "bajada": "Los estudios determinaron que la bacteria responsable de erisipela provocó la muerte de crías de ballena franca austral en el Golfo Nuevo durante la última temporada.",
+   "cuerpo": [
+    "Muestras recolectadas por equipos de investigación permitieron identificar la bacteria que causa erisipela, una infección capaz de desencadenar una septicemia mortal. Los resultados fueron confirmados por Mariano Coscarella, investigador del CONICET.",
+    "La veterinaria Marcela Uhart, coordinadora del Programa de Monitoreo Sanitario Ballena Franca Austral, había advertido la magnitud del fenómeno: según sus registros, murió cerca del 47% de los ballenatos nacidos en la temporada.",
+    "Una de las hipótesis es que las heridas que las gaviotas provocan en el lomo de las crías habrían servido de puerta de entrada a la bacteria. Los especialistas todavía buscan explicar por qué la infección fue tan agresiva y si podría repetirse.",
+    "Según las proyecciones, el impacto sobre la población se vería hacia 2034, con aproximadamente un 2% menos de hembras adultas que sin este episodio."
+   ],
+   "arte": "mar",
+   "tema": "Ballenas"
+  },
+  {
    "id": "madryn-moto-robada-hallada-calle-charcas",
    "fecha": "2026-12-01T09:07:26-03:00",
    "sec": "policiales",
@@ -1319,52 +1366,6 @@
    ],
    "arte": "faro",
    "tema": "Astillero Patagonia Naval"
-  },
-  {
-   "id": "trelew-gala-aerobica-gimnasio-municipal",
-   "fecha": "2026-11-30T11:08:37-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew tendrá una Gala Aeróbica gratuita este jueves en el Gimnasio Municipal N° 1",
-   "bajada": "La actividad, con entrada libre, cerrará los talleres municipales de Gimnasia Aeróbica y tendrá sorteos para el público.",
-   "cuerpo": [
-    "Este jueves 3 de diciembre, a las 18, se realizará en Trelew una Gala Aeróbica con música, movimiento y diversión, como cierre de los talleres municipales de Gimnasia Aeróbica. Será en el Gimnasio Municipal N° 1, en Mitre 26.",
-    "La entrada es libre y gratuita y la invitación está abierta a toda la familia. Los organizadores recomendaron llevar mate y agua para compartir, y habrá sorteos entre el público.",
-    "A cargo de la propuesta estará el staff de profesoras integrado por Bety Boga, Miriam García, Iris Riquelme, Graciela Garay, Ethel Martín y Claudia Riquelme."
-   ],
-   "arte": "escuela",
-   "tema": "Trelew"
-  },
-  {
-   "id": "madryn-atlanta-semifinal-20-horas",
-   "fecha": "2026-11-30T11:08:36-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn recibirá a Atlanta a las 20 y no a las 19 en la ida de la semifinal",
-   "bajada": "El partido del miércoles en el Abel Sastre cambió de horario: arrancará una hora más tarde que lo previsto.",
-   "cuerpo": [
-    "El Aurinegro será local de Atlanta este miércoles en el estadio Abel Sastre, pero el encuentro se jugará a las 20 y no a las 19, como estaba programado en un principio.",
-    "El equipo dirigido por Luis García llega a esta instancia tras eliminar a Gimnasia de Jujuy por 3 a 2 en el global. El sábado, en el Abel Sastre, revirtió la serie y se metió entre los cuatro mejores que pelean por el segundo ascenso. Atlanta, por su parte, dejó en el camino a Ciudad de Bolívar: ganó 1 a 0 la ida y perdió por el mismo resultado la vuelta, pero avanzó por ventaja deportiva.",
-    "Un dato clave de la llave es que Deportivo Madryn no tendrá ventaja deportiva: Atlanta terminó mejor ubicado en la fase regular y, si el global queda igualado, avanzará el equipo de Villa Crespo. Por eso el Aurinegro necesita una diferencia favorable en los dos partidos.",
-    "La revancha todavía no tiene confirmación oficial, aunque existe la posibilidad de que se juegue el próximo lunes."
-   ],
-   "arte": "cancha",
-   "tema": "Reducido"
-  },
-  {
-   "id": "comodoro-intento-robo-rueda-camioneta-video",
-   "fecha": "2026-11-30T10:08:54-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: una vecina filmó a un hombre que intentaba llevarse la rueda de una camioneta",
-   "bajada": "Al verse descubierto, el sospechoso volvió a dejar el neumático en la calle y huyó en su auto.",
-   "cuerpo": [
-    "Un video filmado por una vecina de Comodoro Rivadavia registró un intento de robo: un hombre cargaba en su auto una rueda sacada de una camioneta Ford Raptor estacionada en la vía pública.",
-    "Según se ve en las imágenes que circularon en redes, ya había colocado el neumático dentro de un Fiat Duna cuando la mujer lo advirtió y empezó a grabarlo mientras le reclamaba.",
-    "El hombre reaccionó ofuscado, bajó la rueda y la dejó sobre la calzada, subió a su vehículo y se fue rápidamente del lugar."
-   ],
-   "arte": "ciudad",
-   "tema": "Policiales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,67 +1,75 @@
 {
  "notas": [
   {
-   "id": "museo-trevelin-55-anos-capsula-tiempo",
+   "id": "ballenatos-erisipela-peninsula-valdes",
    "sec": "ultimas",
-   "ciudad": "Trevelin",
-   "tema": "Museo Regional Trevelin",
-   "titulo": "El Museo Regional de Trevelin cumplió 55 años con una cápsula del tiempo y nuevos documentos históricos",
-   "bajada": "El aniversario incluyó la donación de copias de documentos del coronel Fontana y el entierro de una cápsula que se abrirá cuando el museo cumpla 105 años.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Ballenas",
+   "titulo": "Identificaron la bacteria detrás de la mortandad de ballenatos en Península Valdés",
+   "bajada": "Los estudios determinaron que la bacteria responsable de erisipela provocó la muerte de crías de ballena franca austral en el Golfo Nuevo durante la última temporada.",
    "cuerpo": [
-    "El Museo Regional de Trevelin celebró el viernes por la tarde su 55° aniversario con un acto que presidieron el intendente Héctor Ingram, la titular de la Asociación Galesa «16 de Octubre», María Esther Evans, y la coordinadora del museo, Laura Morón. Participaron además funcionarios municipales, concejales y vecinos.",
-    "Uno de los momentos centrales fue la donación del licenciado en Ciencias Políticas Hernán Gómez, que entregó una copia del legajo militar del coronel Jorge Luis Fontana y una copia del telegrama con el que el entonces ministro del Interior, Bernardo de Irigoyen, le comunicó en noviembre de 1884 su nombramiento como gobernador del Territorio Nacional del Chubut. Ambos documentos pasan a integrar el acervo del museo.",
-    "También se enterró una cápsula del tiempo, en la que colaboraron estudiantes de distintas escuelas de la localidad. Quedará resguardada hasta que el museo cumpla 105 años, cuando las próximas generaciones podrán conocer los mensajes y recuerdos reunidos.",
-    "El cierre artístico estuvo a cargo de Alejandro Jones, que interpretó dos canciones, entre ellas «My Way»."
+    "Muestras recolectadas por equipos de investigación permitieron identificar la bacteria que causa erisipela, una infección capaz de desencadenar una septicemia mortal. Los resultados fueron confirmados por Mariano Coscarella, investigador del CONICET.",
+    "La veterinaria Marcela Uhart, coordinadora del Programa de Monitoreo Sanitario Ballena Franca Austral, había advertido la magnitud del fenómeno: según sus registros, murió cerca del 47% de los ballenatos nacidos en la temporada.",
+    "Una de las hipótesis es que las heridas que las gaviotas provocan en el lomo de las crías habrían servido de puerta de entrada a la bacteria. Los especialistas todavía buscan explicar por qué la infección fue tan agresiva y si podría repetirse.",
+    "Según las proyecciones, el impacto sobre la población se vería hacia 2034, con aproximadamente un 2% menos de hembras adultas que sin este episodio."
    ],
-   "foto": "museo",
+   "foto": "ballenas",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "mar",
+   "origen": "https://www.madrynahora.com/chubut/identificaron-la-causa-de-la-muerte-masiva-de-ballenatos-en-peninsula-valdes/"
+  },
+  {
+   "id": "madryn-guardavidas-25-puestos",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Temporada de verano",
+   "titulo": "Puerto Madryn completa el operativo de guardavidas: 25 puestos desde este miércoles",
+   "bajada": "El servicio funcionará todos los días de 10 a 19 hasta mediados de marzo, con puestos en el sector céntrico, Punta Cuevas y Paraná.",
+   "cuerpo": [
+    "Puerto Madryn pondrá en marcha el miércoles 2 de diciembre el operativo completo de guardavidas, con 25 puestos a lo largo de la costa. David Peresenda, jefe del Servicio de Guardavidas, explicó que este martes se completa la incorporación del plantel y la entrega de equipamiento.",
+    "Veinte puestos estarán entre Punta Cuevas y el muelle Piedra Buena, tres en la zona del otro lado de Punta Cuevas (bajada de la Armada, Kaiser y frente a la cancha de rugby) y dos en Paraná. Algunos puestos cubrirán desde la mañana y otros desde las 13.",
+    "El despliegue irá creciendo y alcanzará su máximo entre las fiestas de fin de año y fines de enero. A mediados de marzo se reducirá el personal y el servicio se concentrará en el turno tarde.",
+    "Peresenda marcó además la preocupación por quienes ingresan al mar con tablas y otros elementos náuticos, por los cambios repentinos de viento. El operativo incluye protocolos de evacuación ante tormentas eléctricas."
+   ],
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "playa",
+   "origen": "https://canal12web.com/madryn-completa-el-operativo-de-guardavidas-y-tendra-25-puestos-activos-desde-este-miercoles/"
+  },
+  {
+   "id": "esquel-congreso-paisajismo-patagonico",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "tema": "Turismo floral",
+   "titulo": "Esquel será sede del 2° Congreso Binacional de Paisajismo Patagónico el 4 y 5 de diciembre",
+   "bajada": "El encuentro, con cupo completo y más de 130 participantes, reunirá a especialistas de Argentina, Chile y Europa bajo el lema «La percepción del paisaje».",
+   "cuerpo": [
+    "La Municipalidad de Esquel realizará el 4 y 5 de diciembre el congreso, que propone reflexionar sobre las distintas maneras de observar, interpretar y construir el paisaje. Ya tiene el cupo completo.",
+    "Entre los disertantes estarán Ximena Nazal y María Jesús May, de Chile; Jelle Grintjes, diseñador de jardines de los Países Bajos y referente del movimiento Dutch Wave; y los argentinos Ariel Massoni (INTA), Andrés Plager y Cecilia Deane.",
+    "El congreso coincide con la floración de las peonías en la región. Los participantes harán recorridos por el arbolado urbano, la Reserva Natural Urbana Laguna La Zeta, el Paseo de la Cascada, la Plaza del Cielo, un vivero de bonsái y un campo de peonías."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-8-26-0-el-museo-regional-trevelin-celebro-55-anos-de-historia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg"
-  },
-  {
-   "id": "murgas-patagonia-madryn-encuentro",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Murgas",
-   "titulo": "Puerto Madryn recibirá a unas 15 murgas en el 3° Encuentro Patagónico durante el fin de semana largo",
-   "bajada": "Habrá tres jornadas de espectáculos gratuitos en el Playón del Muelle Piedrabuena, con talleres de formación durante el día.",
-   "cuerpo": [
-    "Puerto Madryn será sede del 3° Encuentro Patagónico de Murgas, que reunirá a alrededor de 15 agrupaciones de distintos puntos de la Patagonia y de Bahía Blanca durante el fin de semana largo. El escenario principal estará en el Playón del Muelle Piedrabuena y la entrada es libre y gratuita.",
-    "Mariano González, director de murgas de Puerto Madryn, explicó que la organización comenzó en febrero y está a cargo de las cuatro murgas de la ciudad: La Máquina de Hacer Chorizos, La Caterva, Murga del Montón y Viento en Contra. Las funciones se desarrollarán desde las 18 o 19 hasta cerca de la medianoche, con presentaciones de entre 40 y 45 minutos por agrupación, y habrá carritos de comida.",
-    "Durante el día se dictarán talleres de arreglos corales, maquillaje, humor en murgas y batería murguera, con capacitadores de Uruguay. Según González, se espera la llegada de unas 200 personas de otras localidades, y también pueden sumarse quienes no integran una murga pero quieren conocer esta expresión artística."
-   ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/puerto-madryn-recibira-a-15-murgas-de-la-patagonia-en-un-encuentro-con-tres-dias-de-musica-y-fiesta/"
-  },
-  {
-   "id": "madryn-moto-robada-hallada-calle-charcas",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Policiales Madryn",
-   "titulo": "Puerto Madryn: un vecino encontró escondida una moto con pedido de secuestro por robo",
-   "bajada": "Estaba tapada con cartones y arbustos en un terreno baldío de la calle Charcas; ya fue devuelta a su dueño.",
-   "cuerpo": [
-    "Un vecino que paseaba a sus perros descubrió una motocicleta abandonada en un terreno baldío de la calle Charcas, al 600, en Puerto Madryn. Era una Zanella de 110 cc, negra y roja, que estaba oculta bajo cartones y entre arbustos, aparentemente para que pasara inadvertida.",
-    "Tras el aviso a la Policía se comprobó que el rodado tenía pedido de secuestro por un robo. Personal de la División Sustracción de Automotores intervino para establecer la titularidad y, cuando el propietario presentó la documentación, la Fiscalía dispuso la entrega inmediata de la moto."
-   ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428012/policiales/salio_a_caminar_con_sus_perros_y_encontro_una_moto",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg"
+   "origen": "https://cholilaonline.ar/2026/12/esquel-sede-2-congreso-binacional-paisajismo-patagonico-4-5-diciembre.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428011/magazine/llegan_los_radares_de_velocidad_sobre_la_ruta_7",
-  "https://www.elchubut.com.ar/nacionales/2026-12-1-8-38-0-entro-en-vigencia-el-fondo-de-asistencia-laboral-como-funcionara-y-que-cambia-en-las-indemnizaciones",
-  "https://www.elchubut.com.ar/regionales/2026-12-1-8-18-0-gaiman-deposito-los-sueldos-municipales-de-noviembre",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-1-8-22-0-netflix-anuncia-un-thiller-espanol-con-la-participacion-de-nicolas-francella",
-  "https://www.eldiarioweb.com/2026/12/juicio-a-la-acusada-de-envenenar-a-olenik-y-tratar-de-hacerlo-pasar-por-suicidio/",
-  "https://www.madrynahora.com/argentina/un-exdiputado-casi-se-ahoga-durante-una-regata-en-kayak-en-el-rio-limay/",
-  "https://www.madrynahora.com/chubut/arranca-la-cobertura-de-guardavidas-en-playa-union-cuales-seran-los-horarios/",
-  "https://canal12web.com/alivio-financiero-anunciaron-nuevas-lineas-de-credito-para-familias-y-empresas-en-chubut/",
-  "https://canal12web.com/gaiman-informo-que-los-haberes-de-noviembre-de-municipales-ya-estan-disponibles/",
-  "https://canal12web.com/quien-era-el-medico-que-encontraron-sin-vida-mientras-cumplia-guardia-en-el-hospital-regional-de-comodoro/",
-  "https://cholilaonline.ar/2026/12/clima-en-chubut-hoy-martes-rafagas.html"
+  "https://www.diariojornada.com.ar/428016/genero/rocio_de_su_diagnostico_a_los_16_a_encabezar_la_respuesta_al_vih",
+  "https://www.diariojornada.com.ar/428019/magazine/corte_de_energia_recorren_la_zona_para_ubicar_la_falla",
+  "https://www.diariojornada.com.ar/428017/policiales/una_mujer_y_su_hija_chocaron_su_moto_contra_una_camioneta",
+  "https://www.diariojornada.com.ar/428021/magazine/circular_con_precaucion_por_falla_de_semaforos_en_zona_centrica",
+  "https://www.elchubut.com.ar/rawson/2026-12-1-9-3-0-se-incendio-un-auto-en-el-area-12-y-hubo-otro-foco-cerca-del-puente-nestor-kirchner",
+  "https://www.elchubut.com.ar/regionales/2026-12-1-9-41-0-clima-en-chubut-martes-con-fuertes-rafagas-de-viento-y-temperaturas-de-hasta-23-grados",
+  "https://www.elchubut.com.ar/meseta-y-comarca/2026-12-1-8-17-0-catorce-adolescentes-recibieron-el-sacramento-de-la-confirmacion",
+  "https://www.elchubut.com.ar/pixeles/2026-12-1-8-13-0-whatsapp-suma-tres-funciones-que-cambiaran-la-forma-de-usar-la-aplicacion-mensajes-programados-stickers-con-sonido-y-conexion-a-internet-para-viajeros",
+  "https://www.eldiarioweb.com/2026/12/luque-hay-que-poner-a-funcionar-el-potencial-productivo-de-nuestra-provincia/",
+  "https://www.madrynahora.com/chubut/conmocion-en-rawson-murio-el-joven-que-habia-sufrido-quemaduras-en-el-90-de-su-cuerpo/",
+  "https://canal12web.com/corte-de-luz-imprevisto-en-trelew-que-barrio-esta-afectado/",
+  "https://canal12web.com/dia-mundial-del-sida-la-importancia-de-la-prevencion-los-tratamientos-y-la-lucha-contra-el-estigma/",
+  "https://canal12web.com/trelew-con-gran-convocatoria-comenzo-el-ultimo-juicio-por-jurados-del-ano-por-dos-robos-ocurridos-en-2024/",
+  "https://cholilaonline.ar/2026/12/fondo-asistencia-laboral-fal-argentina-financian-indemnizaciones-empresas.html",
+  "https://cholilaonline.ar/2026/12/bancos-cerrados-diciembre-2026-atencion-presencial-cuatro-dias-reabren.html",
+  "https://cholilaonline.ar/2026/12/dolar-hoy-martes-1-diciembre-oficial-banco-nacion-blue-mep-ccl.html"
  ]
 }
