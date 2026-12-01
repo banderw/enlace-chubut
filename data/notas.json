@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "viento-canal-7-rawson-desprendimientos-evacuaron-personal",
+   "fecha": "2026-12-01T18:27:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El viento provocó desprendimientos en la planta de Canal 7 en Rawson y evacuaron al personal",
+   "bajada": "Las fuertes ráfagas dañaron parte del revestimiento del edificio sobre la Ruta 7. No hubo heridos.",
+   "cuerpo": [
+    "Las fuertes ráfagas que afectan a Rawson provocaron desprendimientos y voladuras en la planta de Canal 7, la Televisión Pública del Chubut, ubicada sobre la Ruta 7. Ante el riesgo, los trabajadores que estaban en el lugar fueron evacuados de manera preventiva y no se registraron personas heridas.",
+    "En las imágenes del lugar se ve cómo parte del revestimiento y de los paneles de la fachada quedó arrancada y los restos se acumularon en el piso, junto al edificio. Personal de bomberos recorrió el sector para evaluar los daños.",
+    "El episodio ocurrió en medio de una jornada de viento fuerte en la costa chubutense. El Servicio Meteorológico Nacional mantiene una alerta amarilla por vientos de entre 40 y 60 km/h, con ráfagas que pueden superar los 90 km/h, para Biedma, Rawson, Gaiman, Mártires, Telsen y Florentino Ameghino. En la ciudad también hubo intervenciones por árboles caídos, y la Municipalidad restringió el paso peatonal por la Plaza Guillermo Rawson.",
+    "Se recomienda evitar circular si no es necesario, alejarse de árboles, postes, carteles y estructuras inestables, no refugiarse bajo los árboles, asegurar los objetos que puedan volarse y no tocar cables caídos, avisando de inmediato a los organismos de emergencia."
+   ],
+   "arte": "humo",
+   "tema": "Clima",
+   "lugar": "lado"
+  },
+  {
    "id": "corte-agua-los-aromos-trelew",
    "fecha": "2026-12-01T18:09:48-03:00",
    "sec": "ultimas",
@@ -640,7 +657,8 @@
     "Participaron el secretario de Salud, Sergio Wisky; el de Infraestructura, Hernán Tórtola, y el titular del SiSaP, Carlos Sepúlveda, quien destacó la iniciativa."
    ],
    "arte": "ciudad",
-   "tema": "Viviendas"
+   "tema": "Viviendas",
+   "lugar": "lead"
   },
   {
    "id": "trelew-corte-emergencia-barracas",
@@ -730,8 +748,7 @@
     "Tras el acto del 10 de diciembre se habilitará una segunda inscripción para que los trabajadores conozcan la ubicación de los lotes, que tendrán cordón cuneta y todos los servicios. Las cuotas irán a un fideicomiso destinado exclusivamente a construir más viviendas."
    ],
    "arte": "ciudad",
-   "tema": "Viviendas",
-   "lugar": "lado"
+   "tema": "Viviendas"
   },
   {
    "id": "esquel-congreso-paisajismo-patagonico",
@@ -1082,8 +1099,7 @@
     "Glinski interpretó el adelantamiento electoral como una muestra de debilidad del gobierno provincial y dijo: «Nosotros no podemos bailar al ritmo que nos propone el gobernador». También diferenció una lista de unidad de una lista única y advirtió que condiciones reglamentarias que excluyan alternativas pueden fragmentar al peronismo. «Hay margen todavía para negociar y tenemos que ser creativos», agregó."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lead"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "comodoro-operativo-antinarco-jorge-newbery",
