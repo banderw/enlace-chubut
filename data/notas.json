@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "trelew-camioneta-incendio-molotov-barrio-peron",
+   "fecha": "2026-12-01T07:07:13-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: intentaron incendiar por segunda vez en una semana la camioneta de un empleado municipal",
+   "bajada": "El último ataque ocurrió en la madrugada del lunes en el barrio Presidente Perón; presuntamente arrojaron una bomba molotov.",
+   "cuerpo": [
+    "Una camioneta Volkswagen Amarok oscura, propiedad de un empleado municipal que viviría en Puerto Madryn, sufrió un intento de incendio en la madrugada del lunes en Trelew. Estaba estacionada frente a una vivienda de la calle Mitre Norte al 200, entre Costa Rica y Nicaragua, en el barrio Presidente Perón.",
+    "Según la Policía, es el segundo ataque en menos de una semana: en ambos casos habrían arrojado una bomba molotov al vehículo. Los daños fueron importantes, pero el fuego no llegó a destruirla porque el dueño, algún vecino o los bomberos lograron frenarlo. Esta vez fueron vecinos que llamaron al 101 los que evitaron que se generalizara.",
+    "Los efectivos buscaron al propietario y consultaron en el vecindario, pero nadie aportó información. Tampoco encontraron cámaras de seguridad en la zona."
+   ],
+   "arte": "humo",
+   "tema": "Policiales"
+  },
+  {
+   "id": "delfin-patagonico-estudiantes-playa-union",
+   "fecha": "2026-12-01T07:07:12-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Estudiantes de Playa Unión navegaron para conocer al delfín patagónico en su hábitat",
+   "bajada": "Alumnos de los últimos años del Orientado en Turismo de la Escuela 776 vivieron una salida embarcada para ver de cerca a esta especie.",
+   "cuerpo": [
+    "Estudiantes de 5.º y 6.º año del Orientado en Turismo de la Escuela 776 de Playa Unión pudieron conocer al delfín patagónico en su hábitat natural. Para eso se embarcaron en una salida de avistaje junto a sus docentes.",
+    "Desde la dirección del establecimiento agradecieron a la Estación Marítima Commersoni por hacer posible la experiencia para los jóvenes y el cuerpo docente. Los acompañaron las profesoras Carla Arbe, Patricia Araujo y Sandra Fernández.",
+    "Los estudiantes destacaron que pudieron observar un ejemplar de una especie que forma parte del patrimonio natural y turístico de la región."
+   ],
+   "arte": "mar",
+   "tema": "Escuelas"
+  },
+  {
    "id": "comodoro-condena-demora-entrega-0km",
    "fecha": "2026-12-01T06:06:38-03:00",
    "sec": "policiales",
@@ -1336,36 +1366,6 @@
    ],
    "arte": "noche",
    "tema": "Seguridad"
-  },
-  {
-   "id": "deportivo-madryn-atlanta-semis-reducido-ida",
-   "fecha": "2026-11-30T08:11:27-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn recibirá a Atlanta el miércoles 2 en la ida de las semis del Reducido",
-   "bajada": "El Aurinegro jugará a las 19 en el Abel Sastre y, por su peor ubicación en la fase regular, la ventaja deportiva quedó para el Bohemio.",
-   "cuerpo": [
-    "Tras dejar en el camino a Gimnasia y Esgrima de Jujuy, Deportivo Madryn ya piensa en las semifinales del Reducido de la Primera Nacional, que definen el segundo y último ascenso a la máxima categoría. El primer cruce con Atlanta será el miércoles 2 de diciembre a las 19 en el estadio Abel Sastre.",
-    "A diferencia de las rondas anteriores, esta vez la ventaja deportiva la tendrá el rival: Atlanta terminó segundo en la Zona B y el equipo que dirige Luis García fue cuarto en la Zona A. En caso de igualdad global, avanzará el Bohemio.",
-    "La revancha se jugará el domingo 6 de diciembre en Villa Crespo. La otra semifinal enfrenta a Colón de Santa Fe con Tristán Suárez, que perdió la final por el primer ascenso ante Godoy Cruz; el Sabalero, con mejor posición, tiene la ventaja.",
-    "La final por el ascenso también será a doble partido y sin ventaja deportiva: si hay empate se jugará alargue y, de persistir, se definirá por penales."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "correcaminata-educacion-adultos-trelew",
-   "fecha": "2026-11-30T07:11:15-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Se realizó la segunda correcaminata por el Día de la Educación de Adultos en Trelew",
-   "bajada": "La prueba se disputó el sábado a las 9 en el Parque Recreativo Laguna Cacique Chiquichano, con buena cantidad de participantes.",
-   "cuerpo": [
-    "El sábado temprano se corrió la segunda edición de la Correcaminata «Día de la Educación de Adultos» en el Parque Recreativo Laguna Cacique Chiquichano, que volvió a ser sede del evento deportivo.",
-    "En caballeros ganó Gabriel Griffiths, seguido por Victorio Sánchez y Ariel Zanatha. En damas, el primer puesto fue para Romina Hidalgo, con María Tromén segunda y Micaela Soria tercera."
-   ],
-   "arte": "ciudad",
-   "tema": "Atletismo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
