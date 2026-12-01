@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "cgt-define-paro-diciembre",
+   "fecha": "2026-12-01T02:07:03-03:00",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "titulo": "La CGT define este jueves la fecha y la duración del paro de diciembre",
+   "bajada": "El Consejo Directivo se reúne a las 15 para decidir una medida de fuerza, que según se evalúa sería un cese de actividades de entre dos y cuatro horas antes del 20 de diciembre.",
+   "cuerpo": [
+    "El Consejo Directivo de la CGT se reunirá este jueves a las 15 para definir cuándo y cómo será el paro contra el Gobierno nacional en diciembre. En el mismo encuentro analizará cómo avanzar con el reclamo por el desfinanciamiento de las obras sociales, tras la protesta de la semana pasada frente a la Superintendencia de Servicios de Salud.",
+    "La alternativa que aparece como más firme es una jornada nacional con cuatro horas de cese de actividades, aunque la duración no está cerrada y se debatirán opciones de entre dos y cuatro horas. La conducción apunta a realizar la medida antes del 20 de diciembre, impulsada por el malestar de las bases ante la caída del empleo, el cierre de empresas y la pérdida del poder adquisitivo.",
+    "El cosecretario general Cristian Jerónimo explicó que el planteo incluye un cese en todo el país junto con asambleas sectoriales. Dijo que no quieren hacerle perder un día de trabajo a un compañero «que después no lo recupera» y que no se descarta una medida mucho más grande más adelante."
+   ],
+   "arte": "ciudad",
+   "tema": "CGT"
+  },
+  {
+   "id": "sonamos-primaria-gaiman-concierto",
+   "fecha": "2026-12-01T02:07:02-03:00",
+   "sec": "ultimas",
+   "ciudad": "Gaiman",
+   "titulo": "Escuelas del Valle participaron del concierto «Sonamos Primaria» en Gaiman",
+   "bajada": "El Gimnasio Municipal de Gaiman se llenó con alumnos de escuelas de Gaiman, Dolavon y 28 de Julio que cantaron junto a la Orquesta Escuela de barrio Inta.",
+   "cuerpo": [
+    "Se realizó en el Gimnasio Municipal de Gaiman el concierto «Sonamos Primaria», una propuesta que se desarrolla en todos los niveles educativos, en Trelew y en el Valle, y que impulsa la Orquesta Escuela de barrio Inta.",
+    "El último sábado, con el gimnasio colmado, participaron con sus voces y junto a la Orquesta los alumnos de las Escuelas 55 de Treorki, 61 de Bryn Gwyn, 125 de Bethesda y 100 de Gaiman.",
+    "También subieron al escenario estudiantes de las Escuelas 139 y 140 de 28 de Julio y de la Escuela 101 de Dolavon."
+   ],
+   "arte": "escenario",
+   "tema": "Educación"
+  },
+  {
    "id": "combustibles-impuesto-posterga-enero-2027",
    "fecha": "2026-12-01T01:06:58-03:00",
    "sec": "nacionales",
@@ -1339,37 +1369,6 @@
    ],
    "arte": "mar",
    "tema": "Ballena jorobada"
-  },
-  {
-   "id": "playa-union-bandera-azul",
-   "fecha": "2026-11-30T02:07:41-03:00",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "titulo": "Playa Unión va por la certificación internacional Bandera Azul",
-   "bajada": "Si supera las auditorías de la temporada 2026-2027, podría izar la bandera en octubre de 2027, algo inédito en la Patagonia.",
-   "cuerpo": [
-    "Playa Unión trabaja formalmente para aspirar a la certificación Bandera Azul, uno de los sellos ambientales más reconocidos del mundo para playas y espacios costeros. Si supera las auditorías previstas durante la temporada 2026-2027, podría izar la bandera en octubre de 2027, un caso inédito para toda la Patagonia.",
-    "La iniciativa surge del trabajo conjunto entre la fundación Sin Azul No Hay Verde, autoridades municipales, organizaciones locales y organismos vinculados a la educación ambiental y la gestión costera.",
-    "El proyecto se apoya en años de trabajo de la fundación en la costa chubutense. Sus impulsores explicaron que el vínculo con el municipio de Rawson se fortaleció con talleres sobre contaminación marina y microplásticos y jornadas de limpieza costera con estudiantes y vecinos."
-   ],
-   "arte": "playa",
-   "tema": "Bandera Azul"
-  },
-  {
-   "id": "satsanga-altos-san-david-trelew",
-   "fecha": "2026-11-30T02:07:40-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Satsanga se presenta el 5 de diciembre en los Altos del San David de Trelew",
-   "bajada": "La banda de Puerto Madryn tocará a las 20 en la planta alta del edificio de la Asociación San David, en San Martín 88.",
-   "cuerpo": [
-    "Satsanga ofrecerá un concierto el sábado 5 de diciembre, a las 20, en los Altos del San David, en San Martín 88 de Trelew. Las entradas anticipadas cuestan $10.000 y en puerta, $15.000.",
-    "El grupo, cuyo nombre significa “buena compañía” en sánscrito, es una banda del Este chubutense que fusiona canciones poético-filosóficas y socioambientales con música instrumental. Su propuesta se inspira en la naturaleza y la espiritualidad y combina músicas americanas con reminiscencias de distintas culturas del mundo.",
-    "La formación está integrada por Diego Corso (voz, batería, percusión y ronroco), Ariel “Grock” Gómez (voz, bajo y guitarra), Susana Quilaqueo (violín, bandoneón y cello) y Pablo Ceriotti (guitarra, flauta y clarinete).",
-    "Con más de quince años de trayectoria, en 2018 lanzó su primer disco, “Otoño”, grabado en los estudios ION de Buenos Aires y Enroque de Puerto Madryn."
-   ],
-   "arte": "escenario",
-   "tema": "Música en vivo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
