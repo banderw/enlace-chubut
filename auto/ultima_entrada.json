@@ -1,46 +1,45 @@
 {
  "notas": [
   {
-   "id": "folklore-28-de-julio-dolavon-teatro-espanol",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Folklore",
-   "titulo": "Más de 70 bailarines del Valle cerraron el año con folklore en el Teatro Español de Trelew",
-   "bajada": "El Taller Municipal de Danzas Folklóricas de 28 de Julio y el Movimiento Nativo de Dolavon ofrecieron un espectáculo de casi dos horas.",
+   "id": "jornada-ciberdelito-banco-chubut-justicia",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Ciberdelito",
+   "titulo": "Banco del Chubut y la Justicia capacitaron sobre fraudes digitales y ciberdelito financiero",
+   "bajada": "La jornada se hizo el jueves 26 de noviembre, en el marco de un convenio entre la entidad bancaria y el Superior Tribunal de Justicia.",
    "cuerpo": [
-    "Más de 70 bailarines del Taller Municipal de Danzas Folklóricas de 28 de Julio y del Movimiento Nativo de Dolavon cerraron el año en el Teatro Español de Trelew con una velada de casi dos horas, sin interrupciones. Subieron al escenario desde pequeñas de 2 años hasta grupos de principiantes.",
-    "Ambos espacios están dirigidos por los profesores y bailarines Selva Vera y Sergio «Checho» Sosa, a cargo del taller de 28 de Julio desde hace seis años. En abril de este año crearon el Movimiento Nativo, con sede en Dolavon, donde se sumaron personas sin conocimientos previos de danza y se formaron varios grupos, entre ellos los de peñeras.",
-    "El repertorio incluyó zambas, gatos, chacareras, malambo, carnavalito, huella y escondido, con vestuarios y tocados cuidados. Estuvo presente el intendente de 28 de Julio, Luka Jones, junto a concejales invitados."
+    "Especialistas en ciberdelincuencia y prevención de fraudes participaron de una jornada de capacitación organizada por el Banco del Chubut junto al Superior Tribunal de Justicia, en el marco de un convenio de cooperación institucional, académica y técnica.",
+    "Entre los expositores estuvieron el secretario de la Unidad Fiscal Especializada en Ciberdelincuencia de la Nación, Francisco Faiella; Joaquín Alfieri, del área de prevención de fraudes del Banco de Neuquén; y Leandro Balbi, de Red Link, junto a equipos técnicos del banco provincial. Acompañaron el presidente de la entidad, Paulino Caballero, su gerente general, Gustavo González, y el ministro del Superior Tribunal, Mario Vivas.",
+    "El programa abordó la seguridad y prevención, con el resguardo de dispositivos, credenciales y canales digitales y estrategias contra fraudes financieros, y también la investigación y la prueba: manejo de evidencia digital, trazabilidad y procedimientos de investigación judicial."
    ],
-   "foto": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-20-43-0-mas-de-70-bailarines-de-folklore-del-valle-brillaron-en-el-teatro-espanol-de-trelew"
+   "foto": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
+   "arte": "banco",
+   "origen": "https://cholilaonline.ar/2026/11/freno-al-fraude-digital-capacitan-a-banco-del-chubut-y-justicia.html"
   },
   {
-   "id": "instituto-aeronaval-puertas-abiertas-base-zar",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Base Almirante Zar",
-   "titulo": "El Instituto Aeronaval participó de la jornada de puertas abiertas en la Base Zar de Trelew",
-   "bajada": "La entidad compartió con la comunidad su historia y su trabajo para mantener vivo el legado de la Aviación Naval argentina.",
+   "id": "esquel-robo-hilux-llaves-puestas",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "tema": "Robos",
+   "titulo": "Esquel: le robaron una Toyota Hilux que había quedado estacionada con las llaves puestas",
+   "bajada": "El dueño la dejó frente a su casa de calle Sáenz Peña durante la madrugada y la advirtió faltante por la mañana.",
    "cuerpo": [
-    "El Instituto Aeronaval participó de la jornada de puertas abiertas de la Base Aeronaval Almirante Marcos A. Zar, en Trelew, donde mostró a la comunidad parte de su historia, su misión y su tarea por preservar el legado de la Aviación Naval argentina.",
-    "Fundado el 11 de marzo de 1966, el Instituto busca conservar la historia, los valores y las experiencias de quienes integraron la Aviación Naval, y difundir su vínculo con el mar y la soberanía nacional. Es además un espacio de encuentro de pilotos, mecánicos, suboficiales, exconscriptos y civiles ligados a la actividad.",
-    "A través de sus sedes y delegaciones en distintos puntos del país, incluidas localidades patagónicas, realiza charlas, publicaciones, ceremonias y encuentros comunitarios para acercar la historia aeronaval a la sociedad."
+    "Un hombre denunció el domingo por la mañana en Esquel el robo de su camioneta Toyota Hilux dorada, modelo 2001, que había quedado estacionada durante la madrugada frente a su vivienda de calle Sáenz Peña al 1400. El denunciante contó que había dejado las llaves colocadas, algo que los ladrones aprovecharon.",
+    "Tras recibir la denuncia se dio aviso a la red policial para buscar el rodado y tomó intervención la División de Policía de Investigaciones. Además, se relevaron cámaras de videovigilancia del sector para establecer qué ocurrió y dar con el vehículo."
    ],
-   "foto": null,
+   "foto": "policia",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-20-43-0-el-instituto-aeronaval-participo-de-jornada-de-puertas-abiertas-en-la-base-almirante-zar"
+   "arte": "cordillera",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-11-30-20-37-0-le-robaron-la-camioneta-con-las-llaves-puestas-estacionada-frente-a-su-vivienda"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/esquel/2026-11-30-20-42-0-taccetta-y-funcionarios-de-su-gabinete-participaron-del-congreso-foresto-industrial-en-buenos-aires",
-  "https://www.elchubut.com.ar/esquel/2026-11-30-20-41-0-esquel-y-trevelin-solicitaron-audiencia-ante-el-stj-para-definir-participacion-en-la-inversion",
-  "https://cholilaonline.ar/2026/11/bianco-critico-a-quirno-por-el-fallo-sobre-malvinas.html",
-  "https://cholilaonline.ar/2026/11/vuelo-irregular-entre-chile-y-malvinas.html",
-  "https://cholilaonline.ar/2026/11/tension-en-diputados-apuran-biocombustibles-y-choca-con-aliados.html",
-  "https://cholilaonline.ar/2026/11/nacho-torres-articulo-con-el-banco-nacion-y-el-cfi-mas-de-20-lineas-de-financiamiento-para-impulsar-la-produccion-chubutense.html"
+  "https://www.elchubut.com.ar/rawson/2026-11-30-20-39-0-ader-y-la-universidad-del-chubut-acordaron-practicas-para-estudiantes-y-capacitaciones-para-la-comunidad",
+  "https://www.elchubut.com.ar/rawson/2026-11-30-20-39-0-hoy-comienza-el-servicio-de-guardavidas-en-playa-union",
+  "https://www.elchubut.com.ar/rawson/2026-11-30-20-38-0-inician-inscripciones-para-curso-de-instalaciones-sanitarias-y-de-gas",
+  "https://cholilaonline.ar/2026/11/motosierra-a-fondo-mas-de-83-mil-bajas-en-el-estado.html",
+  "https://cholilaonline.ar/2026/11/donald-trump-freno-ofensiva-israel-iran-nuevo-gobierno.html",
+  "https://cholilaonline.ar/2026/11/argentina-vuelo-de-chile-a-malvinas-violo-su-espacio.html"
  ]
 }

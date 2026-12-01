@@ -77,6 +77,35 @@
  ],
  "notas": [
   {
+   "id": "esquel-robo-hilux-llaves-puestas",
+   "fecha": "2026-12-01T05:07:02-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: le robaron una Toyota Hilux que había quedado estacionada con las llaves puestas",
+   "bajada": "El dueño la dejó frente a su casa de calle Sáenz Peña durante la madrugada y la advirtió faltante por la mañana.",
+   "cuerpo": [
+    "Un hombre denunció el domingo por la mañana en Esquel el robo de su camioneta Toyota Hilux dorada, modelo 2001, que había quedado estacionada durante la madrugada frente a su vivienda de calle Sáenz Peña al 1400. El denunciante contó que había dejado las llaves colocadas, algo que los ladrones aprovecharon.",
+    "Tras recibir la denuncia se dio aviso a la red policial para buscar el rodado y tomó intervención la División de Policía de Investigaciones. Además, se relevaron cámaras de videovigilancia del sector para establecer qué ocurrió y dar con el vehículo."
+   ],
+   "arte": "cordillera",
+   "tema": "Robos"
+  },
+  {
+   "id": "jornada-ciberdelito-banco-chubut-justicia",
+   "fecha": "2026-12-01T05:07:01-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Banco del Chubut y la Justicia capacitaron sobre fraudes digitales y ciberdelito financiero",
+   "bajada": "La jornada se hizo el jueves 26 de noviembre, en el marco de un convenio entre la entidad bancaria y el Superior Tribunal de Justicia.",
+   "cuerpo": [
+    "Especialistas en ciberdelincuencia y prevención de fraudes participaron de una jornada de capacitación organizada por el Banco del Chubut junto al Superior Tribunal de Justicia, en el marco de un convenio de cooperación institucional, académica y técnica.",
+    "Entre los expositores estuvieron el secretario de la Unidad Fiscal Especializada en Ciberdelincuencia de la Nación, Francisco Faiella; Joaquín Alfieri, del área de prevención de fraudes del Banco de Neuquén; y Leandro Balbi, de Red Link, junto a equipos técnicos del banco provincial. Acompañaron el presidente de la entidad, Paulino Caballero, su gerente general, Gustavo González, y el ministro del Superior Tribunal, Mario Vivas.",
+    "El programa abordó la seguridad y prevención, con el resguardo de dispositivos, credenciales y canales digitales y estrategias contra fraudes financieros, y también la investigación y la prueba: manejo de evidencia digital, trazabilidad y procedimientos de investigación judicial."
+   ],
+   "arte": "banco",
+   "tema": "Ciberdelito"
+  },
+  {
    "id": "instituto-aeronaval-puertas-abiertas-base-zar",
    "fecha": "2026-12-01T04:08:59-03:00",
    "sec": "ultimas",
@@ -1338,37 +1367,6 @@
    ],
    "arte": "cordillera",
    "tema": "Parque Los Alerces"
-  },
-  {
-   "id": "issys-elecciones-vocales-activos-pasivos",
-   "fecha": "2026-11-30T06:07:37-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "ISSyS: afiliados eligen hoy a dos vocales del Directorio, con siete listas por los activos y cuatro por los pasivos",
-   "bajada": "Con un padrón de 71.000 afiliados, la votación se realiza entre las 9 y las 16 en 138 mesas distribuidas en la provincia y en la Ciudad de Buenos Aires.",
-   "cuerpo": [
-    "Los afiliados al Instituto de Seguridad Social y Seguros (ISSyS) de Chubut votan este lunes para elegir a sus dos representantes en el Directorio del organismo, uno por el sector activo y otro por el pasivo. El padrón habilitado es de 71.000 personas.",
-    "Por los trabajadores activos compiten siete listas, encabezadas por María Alejandra Soto, Pedro Alberto Perdomo, Edgardo Hompanera, Roxana Jara, Guillermo Quiroga, Paola Etcheverry y Daniel «Gato» Terraza. Por los jubilados y retirados se presentan cuatro: Alberto Scheifler, Alicia Pope, Blanca Gayone y José Carlos Barcelona. Cada candidato titular lleva dos suplentes.",
-    "La votación funciona de 9 a 16 con boleta única y 138 mesas, repartidas en partes iguales entre ambos sectores: 134 están en Chubut y cuatro en la Ciudad Autónoma de Buenos Aires.",
-    "Quienes resulten electos tendrán un mandato de dos años y participarán de la conducción del organismo que administra el sistema previsional provincial y la obra social Seros."
-   ],
-   "arte": "banco",
-   "tema": "ISSyS"
-  },
-  {
-   "id": "esquel-marcha-profesorado-educacion-inicial",
-   "fecha": "2026-11-30T03:11:07-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: docentes y estudiantes marchan por la apertura del Profesorado de Educación Inicial",
-   "bajada": "Se movilizarán este lunes a las 19 en reclamo de carreras en los institutos de formación docente, tras la decisión del Ministerio de Educación de no habilitar la preinscripción.",
-   "cuerpo": [
-    "Docentes y estudiantes del Instituto 809 de Esquel se movilizarán este lunes a las 19 para pedir la apertura de carreras en los profesorados de educación docente. La concejal del PJ Agostina Kadomoto se sumó al reclamo ante la decisión del Ministerio de Educación de no autorizar el Profesorado de Educación Inicial para el próximo ciclo lectivo.",
-    "«Es una situación que se viene repitiendo año tras año», advirtió la edil, y explicó que al cierre de cada ciclo los institutos elevan una proyección con las carreras necesarias para la región. Este año el pedido tuvo notas de respaldo y el acompañamiento de intendentes de la zona, pero no se habilitó la preinscripción para Nivel Inicial.",
-    "Kadomoto también cuestionó la incertidumbre sobre el resto de la oferta, ya que la apertura de otras carreras depende de completar un cupo mínimo de estudiantes. «Si nos queremos constituir como ciudad polo educativo que recibe jóvenes de otras localidades, estas medidas restrictivas vienen a cortar con ese derecho a la educación», sostuvo."
-   ],
-   "arte": "escuela",
-   "tema": "Educación superior"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
