@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "chubut-testeos-vih-gratuitos-hospitales-caps",
+   "fecha": "2026-12-01T11:11:12-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Chubut ofrece testeos gratuitos y confidenciales de VIH en hospitales y centros de salud",
+   "bajada": "Durante toda la semana habrá actividades de prevención, información y testeos rápidos de VIH y sífilis.",
+   "cuerpo": [
+    "Hospitales y Centros de Atención Primaria de la Salud de la provincia garantizarán testeos gratuitos y confidenciales por el Día Mundial de la Respuesta al VIH, con actividades preventivas y de concientización durante toda la semana. Las acciones las impulsa la Secretaría de Salud, a través del Programa de VIH, ITS y Hepatitis Virales.",
+    "Las jornadas incluyen información, asesoramiento y testeos rápidos de VIH y sífilis mediante una pequeña punción en el dedo, con resultados en unos 15 minutos. La infectóloga Julieta Sabatino, referente del programa, explicó que este año se reforzó el trabajo territorial con recorridas por barrios y equipos de salud en espacios públicos.",
+    "Bajo el lema «Decidir, cuidar y vincular», se busca promover la prevención y el diagnóstico temprano. El test puede hacerse desde los 13 años, de manera autónoma y confidencial."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "alerta-amarilla-viento-este-chubut",
+   "fecha": "2026-12-01T11:11:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Alerta amarilla por vientos fuertes en el este de Chubut, con ráfagas de más de 90 km/h",
+   "bajada": "El Servicio Meteorológico Nacional prevé que lo más intenso se sienta desde el mediodía y durante la tarde.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por vientos para el este de Chubut. Se esperan vientos del sector sur de entre 40 y 60 km/h, con ráfagas que podrían superar los 90 km/h.",
+    "Las ráfagas más fuertes se darían después del mediodía y se intensificarían durante la tarde, para luego disminuir hacia el final de la jornada. Entre las recomendaciones figuran cerrar y alejarse de puertas y ventanas, y no refugiarse bajo marquesinas, carteles publicitarios, árboles o postes."
+   ],
+   "arte": "meseta",
+   "tema": "Clima"
+  },
+  {
+   "id": "esquel-licitacion-18-cuadras-adoquinado",
+   "fecha": "2026-12-01T11:11:10-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel licita 18 cuadras de cordón cuneta y adoquinado en tres barrios",
+   "bajada": "La obra tiene un presupuesto oficial de $530,6 millones y las ofertas se abrirán el 22 de diciembre.",
+   "cuerpo": [
+    "La Municipalidad de Esquel lanzó la Licitación Pública N° 09/2026 para ejecutar 18 cuadras de cordón cuneta y adoquinado, con una inversión oficial prevista de $530.630.866,78. Las propuestas se recibirán y abrirán el 22 de diciembre de 2026 en la Oficina de Intendencia.",
+    "Los trabajos se repartirán en tres barrios: seis cuadras en Malvinas Argentinas, ocho en Jorge Newbery y cuatro en Belgrano. El proyecto incluye cordones cuneta de hormigón, badenes y otras estructuras complementarias, además del acondicionamiento del suelo con bases de material granular.",
+    "El intendente Matías Taccetta destacó la continuidad del plan de infraestructura vial: «Tenemos una decisión clara: seguir invirtiendo en infraestructura y llegar con obras a los barrios que durante muchos años esperaron estas mejoras»."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras municipales"
+  },
+  {
+   "id": "torres-68-viviendas-salud-160-mas-trelew",
+   "fecha": "2026-12-01T11:11:09-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Torres confirmó la entrega de 68 viviendas a trabajadores de la Salud el 10 de diciembre en Trelew",
+   "bajada": "El gobernador anunció además la construcción de otras 160 casas en Trelew para agentes de Salud, Educación y Seguridad.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres encabezó un encuentro con más de un centenar de trabajadores de la Salud en el Salón de los Constituyentes de Casa de Gobierno, donde confirmó que el jueves 10 de diciembre se entregarán 68 viviendas en Trelew. Participaron los secretarios de Salud, Sergio Wisky, y de Infraestructura, Energía y Planificación, Hernán Tórtola, además del titular del Sindicato de la Salud Pública, Carlos Sepúlveda.",
+    "Torres recordó que el convenio de compensación de deudas con el Gobierno nacional permitió reactivar y terminar con fondos provinciales el desarrollo urbanístico Pro.Cre.Ar. de Trelew. Explicó que las cuotas mensuales estarán entre 450 mil y 550 mil pesos, por debajo del costo actual de un alquiler, y que las familias tendrán seis meses de gracia para mudarse sin afrontar un doble gasto.",
+    "Después de la entrega comenzará la construcción de otras 160 viviendas en Trelew: un tercio para policías, otro para trabajadores de la educación y el resto para el sistema de salud. «Este es un programa que va a tener continuidad en el tiempo», aseguró el gobernador.",
+    "Tras el acto del 10 de diciembre se habilitará una segunda inscripción para que los trabajadores conozcan la ubicación de los lotes, que tendrán cordón cuneta y todos los servicios. Las cuotas irán a un fideicomiso destinado exclusivamente a construir más viviendas."
+   ],
+   "arte": "ciudad",
+   "tema": "Viviendas",
+   "lugar": "lado"
+  },
+  {
    "id": "esquel-congreso-paisajismo-patagonico",
    "fecha": "2026-12-01T10:09:19-03:00",
    "sec": "turismo",
@@ -1197,8 +1258,7 @@
     "La distinción pone el patrimonio paleontológico de la Patagonia y el trabajo científico y de divulgación del museo en el mapa cultural internacional."
    ],
    "arte": "ciudad",
-   "tema": "MEF Trelew",
-   "lugar": "lado"
+   "tema": "MEF Trelew"
   },
   {
    "id": "beliz-fuerza-del-trabajo-despierta-chubut",
@@ -1304,68 +1364,6 @@
    ],
    "arte": "ciudad",
    "tema": "Policía del Chubut"
-  },
-  {
-   "id": "trelew-simposio-internacional-literatura",
-   "fecha": "2026-11-30T11:08:41-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew será sede del 47° Simposio Internacional de Literatura el 2 y 3 de diciembre",
-   "bajada": "Escritores, docentes e investigadores de Argentina y otros países se reunirán en tres espacios de la ciudad.",
-   "cuerpo": [
-    "Trelew será sede del XLVII Simposio Internacional de Literatura, organizado por el Instituto Literario y Cultural Hispánico (ILCH), los días 2 y 3 de diciembre. El eje será “Literatura, humanidades, ciencias humanas y el rol del intelectual en el Siglo XXI”.",
-    "Las actividades se desarrollarán en el Hotel Aguada, la Asociación San David y la Biblioteca Popular Agustín Álvarez. El acto inaugural será el miércoles 2, de 10 a 10.45, en el Hotel Aguada, con la presencia prevista del intendente Gerardo Merino.",
-    "La conferencia inaugural estará a cargo de Rafael Felipe Oteriño, presidente de la Academia Argentina de Letras, con “La poesía como celebración”. Habrá conferencias, ponencias, presentaciones de libros, mesas de poetas y narradores, exposiciones sobre literatura patagónica y cultura galesa, y entrega de premios del ILCH. Participarán especialistas de Chile, Brasil, Perú, Canadá, Estados Unidos e Italia."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "rawson-residuos-langostino-minibasurales",
-   "fecha": "2026-11-30T11:08:40-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: con la temporada de langostino vuelven los residuos pesqueros y los minibasurales",
-   "bajada": "El secretario de Ambiente municipal pidió mayor participación de las autoridades portuarias y de Prefectura Naval.",
-   "cuerpo": [
-    "Con el inicio de la temporada de pesca, Rawson volvió a registrar acumulación y disposición irregular de residuos pesqueros, sobre todo restos de langostino, en distintos sectores de la ciudad. El secretario de Ambiente municipal, Miguel Larrauri, confirmó que el municipio tuvo que intervenir con personal propio para limpiar durante el fin de semana.",
-    "“Todos los años sabemos que cada vez que arranca la actividad pesquera tenemos estos inconvenientes”, explicó. Reconoció la importancia económica del puerto, pero advirtió por el perjuicio ambiental.",
-    "Las nuevas autoridades portuarias dispusieron reinstalar volquetes en el sector, una medida que Larrauri calificó de paliativa. También reclamó que Prefectura Naval Argentina se involucre en los controles del ámbito portuario y anticipó que durante la semana buscarán una reunión para tratar otras cuestiones vinculadas al manejo de los residuos."
-   ],
-   "arte": "mar",
-   "tema": "Rawson"
-  },
-  {
-   "id": "comodoro-camara-multa-demora-0km",
-   "fecha": "2026-11-30T11:08:39-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: la Cámara confirmó una multa de $22,3 millones por demorar la entrega de un 0 km",
-   "bajada": "La Sala 1 rechazó que las trabas a las importaciones fueran un caso fortuito y ratificó la condena a una administradora de planes de ahorro y a una concesionaria.",
-   "cuerpo": [
-    "La Sala 1 de la Cámara de Apelaciones de Comodoro Rivadavia, integrada por los jueces María Fernanda Zanatta y Fernando Nahuelanca, confirmó que FCA S.A. de Ahorro para Fines Determinados y la concesionaria Autoterra S.A. deben pagar la multa prevista en el contrato a un ahorrista que recibió su Jeep Renegade 0 km con casi seis meses de demora. La multa quedó en unos $22,3 millones, más intereses.",
-    "El cliente firmó el pedido el 18 de julio de 2023. El contrato fijaba 60 días para la entrega, pero el auto llegó recién el 5 de marzo de 2024. Al recibirlo dejó constancia escrita de que reclamaba la multa. En abril de 2025 el juzgado de primera instancia condenó a las dos empresas, que apelaron.",
-    "Las empresas sostuvieron que la demora se debió a los cambios en el régimen de importaciones. La Cámara lo rechazó: sostuvo que conocían ese panorama cuando siguieron vendiendo planes de ahorro para autos importados y que no probaron qué gestiones hicieron para cumplir el plazo.",
-    "El tribunal también descartó un formulario firmado al pedir la unidad en el que el cliente aceptaba las demoras, porque la ley de defensa del consumidor no admite esa renuncia."
-   ],
-   "arte": "ciudad",
-   "tema": "Justicia"
-  },
-  {
-   "id": "astillero-patagonia-naval-einaval-mar-del-plata",
-   "fecha": "2026-11-30T11:08:38-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "El astillero de Comodoro se mostró en Mar del Plata: se inaugura el 18 de diciembre",
-   "bajada": "La administradora del Puerto, Digna Hernando, presentó el proyecto en el Encuentro Internacional de la Industria Naval y destacó el syncrolift que comenzará a funcionar.",
-   "cuerpo": [
-    "Chubut participó del Encuentro Internacional de la Industria Naval (Einaval 2026), en Mar del Plata, donde expuso el horizonte industrial y logístico del Astillero Patagonia Naval y las ventajas del corredor bioceánico, además de la necesidad de impulsar el cabotaje marítimo y diversificar la producción.",
-    "La administradora del Puerto de Comodoro Rivadavia, Digna Hernando, explicó que la inauguración oficial del astillero está prevista para el 18 de diciembre y coincidirá con el primer uso del sistema de elevación de buques, el syncrolift, recuperado por la empresa concesionaria.",
-    "“Es el astillero más grande de la Patagonia. Tiene una envergadura acorde a la cantidad de pesqueros que hay frente al Golfo San Jorge”, señaló. La inversión permitirá atender la demanda de reparaciones de embarcaciones pesqueras y fortalecer el entramado industrial de la región.",
-    "La participación se enmarca en las políticas del gobernador Ignacio Torres para potenciar la actividad portuaria, la producción y la logística, junto con el Régimen de Incentivo y Promoción de la Industria Naval de Chubut."
-   ],
-   "arte": "faro",
-   "tema": "Astillero Patagonia Naval"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
