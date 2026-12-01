@@ -1,102 +1,49 @@
 {
  "notas": [
   {
-   "id": "issys-elecciones-quiroga-gayone",
+   "id": "luque-recorrida-rio-mayo-alto-rio-senguer",
    "sec": "politica",
+   "ciudad": "Río Mayo",
+   "tema": "Interior productivo",
+   "titulo": "Luque recorrió Río Mayo, Alto Río Senguer y Aldea Apeleg y planteó potenciar el interior de Chubut",
+   "bajada": "El diputado nacional Juan Pablo Luque se reunió con vecinos, comerciantes y trabajadores y pidió una estrategia de desarrollo para el interior de la provincia.",
+   "cuerpo": [
+    "El diputado nacional Juan Pablo Luque estuvo en Río Mayo, Alto Río Senguer y Aldea Apeleg, donde conversó con vecinos, comerciantes y trabajadores. \"Hay que activar el potencial productivo del interior de nuestra provincia\", sostuvo.",
+    "En los encuentros se habló de las dificultades de las economías locales, la falta de fuentes de trabajo y el aumento de los costos de vida y producción. En Río Mayo, comerciantes describieron lo difícil que resulta sostener sus negocios con la caída del consumo y el aumento de los servicios. Luque cuestionó el incremento de las tarifas de luz y gas y responsabilizó al Estado nacional y al gobierno de Chubut.",
+    "En Alto Río Senguer, adonde también llegaron vecinos de Aldea Apeleg, los planteos fueron similares: incertidumbre por la continuidad del empleo, necesidad de nuevas obras y más acompañamiento del Estado. También se mencionó la falta de profesionales, equipamiento y servicios básicos de salud, que obliga a muchas personas a viajar a otras localidades para recibir atención.",
+    "\"Pensar estratégicamente la provincia es potenciar los recursos que ya tienen estas localidades para poder crecer\", concluyó el legislador."
+   ],
+   "foto": "campo",
+   "arte": "meseta",
+   "origen": "https://www.madrynahora.com/chubut/luque-hay-que-poner-a-funcionar-el-potencial-productivo-del-interior-de-nuestra-provincia/"
+  },
+  {
+   "id": "mallada-medina-pre-cosquin-rio-gallegos",
+   "sec": "ultimas",
    "ciudad": "Provincia",
-   "tema": "ISSyS",
-   "titulo": "Elecciones del ISSyS: Quiroga se adjudicó el triunfo entre los activos y Gayone entre los pasivos",
-   "bajada": "Los resultados son preliminares: el escrutinio definitivo se hará el martes para los pasivos y el miércoles para los activos, en Rawson.",
+   "tema": "Pre-Cosquín",
+   "titulo": "Mariana Mallada y Pablo Medina ganaron en el Pre-Cosquín y van por el escenario mayor",
+   "bajada": "La cantante de Puerto San Julián, que vive en Chubut, fue primera como solista vocal y junto a Medina ganó como mejor dúo vocal en Río Gallegos.",
    "cuerpo": [
-    "Guillermo Quiroga, secretario general de ATE Chubut y candidato de la Lista Verde, se adjudicó el triunfo en la elección del vocal por los afiliados activos del Instituto de Seguridad Social y Seguros (ISSyS), con una diferencia de unos 200 votos. Lo acompañan como suplentes Cecilia Ivana Ocampo y Ricardo Antonio Chemin.",
-    "Por el sector pasivo, las primeras tendencias indican que se impuso Blanca Rosalía Gayone, de la Lista Blanca, con Víctor Hugo Pérez y Norma Solís Jones como suplentes. La Junta Electoral todavía no difundió resultados oficiales.",
-    "La votación se hizo de 9 a 16 en 138 mesas distribuidas en Chubut y en la Ciudad de Buenos Aires, con más de 71 mil afiliados habilitados. En el sector activo compitieron siete listas y en el pasivo, cuatro.",
-    "El escrutinio definitivo del sector pasivo será el martes y el del activo el miércoles, en Rawson, y recién entonces quedarán oficializados los resultados."
+    "Mariana Mallada y Pablo Medina volvieron de Río Gallegos con premios del Pre-Cosquín: ella obtuvo el primer puesto como solista vocal y juntos ganaron como mejor dúo vocal. Además, Medina recibió una distinción como mejor músico del certamen.",
+    "Mallada, nacida en Puerto San Julián y radicada en Chubut, ya había clasificado a la instancia nacional el año pasado como solista. Ahora volverá a competir en esa categoría y también en dúo con Medina. \"Estamos súper contentos de transitar esta experiencia juntos\", expresó.",
+    "El dúo nació hace unos tres meses, a partir de amigos en común y de una peña en la que ambos subieron al escenario como invitados y cantaron la \"Zamba del Ángel\", de Pedro Cheli Díaz. Ahora se preparan con ensayos y producción del repertorio para seguir camino hacia el Festival Nacional de Folklore de Cosquín.",
+    "El viaje por Santa Cruz también tuvo un sentido especial para Mallada, que se reencontró con Puerto San Julián y se presentó en el cine teatro Talía, en el marco del V Congreso de Arte Rupestre."
    ],
-   "foto": "politica",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://canal12web.com/el-sector-de-quiroga-se-adjudico-el-triunfo-en-las-elecciones-del-issys-mientras-continua-el-escrutinio/"
-  },
-  {
-   "id": "scpl-audiencia-publica-aumento-tarifas",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Tarifas SCPL",
-   "titulo": "Convocan a audiencia pública por un nuevo aumento de tarifas de la SCPL el 11 de diciembre",
-   "bajada": "La cooperativa pidió actualizar energía, alumbrado, agua y saneamiento; para la luz residencial el ajuste sería de 11,80%.",
-   "cuerpo": [
-    "El Ente de Control de los Servicios Públicos (ENCOSEP) de Comodoro convocó a una audiencia pública para evaluar el pedido de actualización tarifaria de la Sociedad Cooperativa Popular Limitada (SCPL). Será el viernes 11 de diciembre, a las 10, en el Ceptur.",
-    "El pedido abarca energía eléctrica, alumbrado público, agua y saneamiento, por variaciones en los costos no controlados por la prestadora. Según el ente, un usuario residencial con 250 kWh mensuales tendría un aumento de 11,80% y la categoría comercial, de 17,72%. En agua y saneamiento la adecuación solicitada es de 21,50%.",
-    "Ezequiel García asumirá la presidencia del ente y estará a cargo del procedimiento. \"Son variables que tienen que ver con las paritarias, fundamentalmente la mano de obra, y los índices de precios mayoristas de distintos insumos\", explicó sobre los componentes del pedido."
-   ],
-   "foto": "ciudad",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428006/economia/convocan_a_audiencia_publica_por_nuevo_aumento_de_las_tarifas_de_la_scpl"
-  },
-  {
-   "id": "comodoro-laboratorio-geotecnica-equipamiento",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Cerro Hermitte",
-   "titulo": "Comodoro: el intendente recorrió el Laboratorio de Geotécnica con nuevo equipamiento para evaluar riesgos del suelo",
-   "bajada": "El equipamiento se incorporó por un convenio entre el Municipio, la UNPSJB y Comodoro Conocimiento.",
-   "cuerpo": [
-    "El intendente Othar Macharashvili recorrió el Laboratorio de Geotécnica de la Facultad de Ingeniería de la UNPSJB, donde supervisó el equipamiento incorporado mediante un convenio entre el Municipio, la universidad y el Ente Comodoro Conocimiento. Lo acompañó el titular del ente, Rubén Zárate.",
-    "Macharashvili celebró el cierre de esta primera etapa, que permite estudiar componentes de distintas zonas y determinar grados de riesgo y comportamiento del suelo. \"Esto agiliza y acorta los plazos de entrega de datos\", dijo, y señaló que el equipamiento es único en el país.",
-    "Zárate explicó que las herramientas quedarán a disposición del Ejecutivo local para avanzar en un sistema de alerta temprana, con diagnósticos que antes demoraban hasta diez meses. Aclaró que el programa excede los análisis del desplazamiento de suelo en el Cerro Hermitte e incluirá aspectos hídricos, marítimos y del ecosistema de la ciudad."
-   ],
-   "foto": "universidad",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/11/othar-superviso-el-nuevo-equipamiento-tecnologico-para-evaluar-riesgos-en-la-ciudad.html"
-  },
-  {
-   "id": "km3-radar-pasivos-ambientales-informes",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Pasivos ambientales",
-   "titulo": "Pasivos ambientales en Km. 3: la organización RADAR pide los informes técnicos",
-   "bajada": "El pedido surge tras los dichos del secretario de Ambiente provincial, Juan José Rivera, quien sostuvo que el pasivo no alcanzaría la costa.",
-   "cuerpo": [
-    "La organización RADAR solicitó información para dimensionar el impacto de los pasivos ambientales de Km. 3, en Comodoro, y verificar qué trabajos se ejecutaron. Su director, Nicolás Coluccio, explicó que el pedido responde a una declaración del secretario de Ambiente provincial, Juan José Rivera.",
-    "\"Nos pareció importante y oportuno solicitar toda la información para poder evaluar y constatar esto que dijo el funcionario\", expresó Coluccio, y aclaró que la entidad no afirma que haya contaminación marina comprobada, sino que busca los informes que permitan descartarla.",
-    "Recordó que el predio fue primero terminal marítima de embarque de crudo y luego playa de almacenamiento de combustibles líquidos, y que los afloramientos en la costa responden a años de operaciones hidrocarburíferas. Admitió que en los últimos años hubo medidas paliativas, pero pidió ver la documentación técnica."
-   ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/11/pasivos-km-3-radar-informes-tecnicos-riesgo-pozos-inactivos.html"
-  },
-  {
-   "id": "bowen-octavo-local-mdf-comodoro",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Elecciones 2027",
-   "titulo": "Bowen inauguró en Comodoro el octavo local de Chubut Futuro y el MDF",
-   "bajada": "El intendente de Dolavon y precandidato a gobernador habló ante más de 150 militantes.",
-   "cuerpo": [
-    "El intendente de Dolavon y precandidato a gobernador, Dante Bowen, inauguró el lunes en Comodoro el octavo local de campaña de Chubut Futuro y el Movimiento Derecho al Futuro (MDF) en la provincia, con más de 150 militantes políticos, sindicales y sociales. Estuvieron también Gustavo Fita, Renata Hiller y Juan Humberto Calo.",
-    "Bowen planteó la necesidad de una alternativa que enfrente al Gobierno nacional y al gobernador Ignacio Torres: \"Chubut no necesita un gobernador que administre el ajuste de Milei. Necesita un gobierno que defienda nuestros recursos, genere trabajo y ponga la riqueza de esta provincia al servicio de su pueblo\".",
-    "Sobre la unidad del peronismo, dijo que \"no puede ser un acuerdo entre cuatro dirigentes\" y que debe expresar un proyecto colectivo."
-   ],
-   "foto": "politica",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-20-18-0-a-salon-lleno-dante-bowen-inauguro-el-octavo-local-del-mdf-y-chubut-futuro-en-comodoro-rivadavia"
+   "foto": "folclore",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/mariana-mallada-y-pablo-medina-triunfaron-en-el-pre-cosquin-y-van-por-el-escenario-mayor/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428005/politica/guillermo_quiroga_se_adjudico_el_triunfo_en_seros",
-  "https://www.elchubut.com.ar/espectaculos/2026-11-30-8-28-0-mirtha-legrand-no-tendria-muchas-ganas-de-volver-a-la-tele",
-  "https://www.elchubut.com.ar/esquel/2026-11-29-20-48-0-destacan-el-funcionamiento-del-modulo-2-del-relleno-sanitario-y-la-mejora-ambiental-en-la-planta",
-  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-encontro-una-moto-en-un-baldio-mientras-sacaba-a-pasear-a-sus-perros/",
-  "https://www.madrynahora.com/chubut/chubut-lanzo-mas-de-20-lineas-de-credito-junto-al-banco-nacion-y-el-cfi-para-potenciar-la-inversion-y-el-empleo/",
-  "https://canal12web.com/confirman-una-multa-de-unos-223-millones-por-demora-en-la-entrega-de-un-0-km-en-comodoro-rivadavia/",
-  "https://canal12web.com/un-sismo-de-magnitud-4-0-se-registro-en-la-patagonia-este-lunes/",
-  "https://canal12web.com/encontraron-el-cuerpo-sin-vida-de-un-medico-en-la-guardia-del-hospital-regional-de-comodoro-rivadavia/",
-  "https://cholilaonline.ar/2026/11/licitacion-esquel-maquinaria-vial-240-millones.html",
-  "https://cholilaonline.ar/2026/11/faltantes-de-insumos-clave-contra-el-vih.html"
+  "https://www.diariojornada.com.ar/428007/sapiens/rio_negro_creo_una_reserva_donde_funcionaran_proyectos_petroleros",
+  "https://www.madrynahora.com/puerto-madryn/quiroga-se-adjudico-el-triunfo-en-chubut-y-terraza-gano-en-tres-de-las-cuatro-mesas-de-activos-de-puerto-madryn/",
+  "https://canal12web.com/la-academia-bach-de-buenos-aires-llega-a-puerto-madryn-con-un-concierto-junto-al-coro-estable-municipal/",
+  "https://canal12web.com/causa-andis-la-justicia-flexibilizo-las-restricciones-de-spagnuolo-pero-le-prohibio-salir-del-pais/",
+  "https://canal12web.com/tragedia-aerea-en-esquel-la-justicia-absolvio-al-piloto-del-avion-sanitario-que-se-estrello-y-dejo-tres-muertos/",
+  "https://cholilaonline.ar/2026/11/joven-con-oreja-amputada-en-trelew-hospital.html",
+  "https://cholilaonline.ar/2026/11/ley-malvinas-la-libertad-avanza-129-votos-diputados-provincias-unidas-pro.html",
+  "https://cholilaonline.ar/2026/11/vuelo-no-autorizado-a-malvinas-denuncia-gobierno.html",
+  "https://cholilaonline.ar/2026/11/whatsapp-exige-ios-15-5-modelos-iphone-lista-completa.html"
  ]
 }

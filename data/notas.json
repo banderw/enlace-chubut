@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "mallada-medina-pre-cosquin-rio-gallegos",
+   "fecha": "2026-11-30T22:07:05-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Mariana Mallada y Pablo Medina ganaron en el Pre-Cosquín y van por el escenario mayor",
+   "bajada": "La cantante de Puerto San Julián, que vive en Chubut, fue primera como solista vocal y junto a Medina ganó como mejor dúo vocal en Río Gallegos.",
+   "cuerpo": [
+    "Mariana Mallada y Pablo Medina volvieron de Río Gallegos con premios del Pre-Cosquín: ella obtuvo el primer puesto como solista vocal y juntos ganaron como mejor dúo vocal. Además, Medina recibió una distinción como mejor músico del certamen.",
+    "Mallada, nacida en Puerto San Julián y radicada en Chubut, ya había clasificado a la instancia nacional el año pasado como solista. Ahora volverá a competir en esa categoría y también en dúo con Medina. \"Estamos súper contentos de transitar esta experiencia juntos\", expresó.",
+    "El dúo nació hace unos tres meses, a partir de amigos en común y de una peña en la que ambos subieron al escenario como invitados y cantaron la \"Zamba del Ángel\", de Pedro Cheli Díaz. Ahora se preparan con ensayos y producción del repertorio para seguir camino hacia el Festival Nacional de Folklore de Cosquín.",
+    "El viaje por Santa Cruz también tuvo un sentido especial para Mallada, que se reencontró con Puerto San Julián y se presentó en el cine teatro Talía, en el marco del V Congreso de Arte Rupestre."
+   ],
+   "arte": "escenario",
+   "tema": "Pre-Cosquín"
+  },
+  {
+   "id": "luque-recorrida-rio-mayo-alto-rio-senguer",
+   "fecha": "2026-11-30T22:07:04-03:00",
+   "sec": "politica",
+   "ciudad": "Río Mayo",
+   "titulo": "Luque recorrió Río Mayo, Alto Río Senguer y Aldea Apeleg y planteó potenciar el interior de Chubut",
+   "bajada": "El diputado nacional Juan Pablo Luque se reunió con vecinos, comerciantes y trabajadores y pidió una estrategia de desarrollo para el interior de la provincia.",
+   "cuerpo": [
+    "El diputado nacional Juan Pablo Luque estuvo en Río Mayo, Alto Río Senguer y Aldea Apeleg, donde conversó con vecinos, comerciantes y trabajadores. \"Hay que activar el potencial productivo del interior de nuestra provincia\", sostuvo.",
+    "En los encuentros se habló de las dificultades de las economías locales, la falta de fuentes de trabajo y el aumento de los costos de vida y producción. En Río Mayo, comerciantes describieron lo difícil que resulta sostener sus negocios con la caída del consumo y el aumento de los servicios. Luque cuestionó el incremento de las tarifas de luz y gas y responsabilizó al Estado nacional y al gobierno de Chubut.",
+    "En Alto Río Senguer, adonde también llegaron vecinos de Aldea Apeleg, los planteos fueron similares: incertidumbre por la continuidad del empleo, necesidad de nuevas obras y más acompañamiento del Estado. También se mencionó la falta de profesionales, equipamiento y servicios básicos de salud, que obliga a muchas personas a viajar a otras localidades para recibir atención.",
+    "\"Pensar estratégicamente la provincia es potenciar los recursos que ya tienen estas localidades para poder crecer\", concluyó el legislador."
+   ],
+   "arte": "meseta",
+   "tema": "Interior productivo"
+  },
+  {
    "id": "bowen-octavo-local-mdf-comodoro",
    "fecha": "2026-11-30T21:10:00-03:00",
    "sec": "politica",
@@ -1303,37 +1335,6 @@
    ],
    "arte": "playa",
    "tema": "Pesca infantil"
-  },
-  {
-   "id": "comodoro-buceo-lobos-marinos-escolleras",
-   "fecha": "2026-11-29T22:06:56-03:00",
-   "sec": "turismo",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro sumará buceo y snorkel con lobos marinos en las escolleras del puerto",
-   "bajada": "La propuesta ya cuenta con decreto provincial y con la aprobación ambiental; resta la reglamentación y la habilitación del Ministerio de Turismo para empezar a operar en el verano.",
-   "cuerpo": [
-    "Comodoro Rivadavia prepara una nueva experiencia de turismo de naturaleza: buceo, apnea y snorkel con lobos marinos. La actividad se hará en el sector exterior de las escolleras del puerto, en un espacio habilitado por la administración portuaria.",
-    "Eduardo Carrasco, gerente de Comodoro Turismo, explicó que ya se aprobó la Descripción Ambiental del Proyecto ante la Secretaría de Medio Ambiente y que salió el decreto. Lo que sigue es la reglamentación y la definición de los protocolos para la zona. También falta que el Ministerio de Turismo provincial complete las instancias necesarias para habilitar el servicio.",
-    "Las excursiones partirán desde la costanera, cerca de la Zona Franca, y tras una navegación de unos diez minutos se llegará a la colonia de lobos marinos. «Es una actividad muy buscada en la provincia del Chubut y que a partir de ahora se va a poder hacer en Comodoro», remarcó Carrasco.",
-    "A diferencia de otras excursiones náuticas, cuya temporada suele ir de octubre a junio, el buceo y el snorkel con lobos marinos podrían ofrecerse casi todo el año, según el clima y la demanda. Además, se sumarán nuevos servicios, entre ellos un paseo gastronómico en Caleta Córdova."
-   ],
-   "arte": "mar",
-   "tema": "Turismo en Comodoro"
-  },
-  {
-   "id": "bowen-internas-abiertas-pj",
-   "fecha": "2026-11-29T21:07:10-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Bowen reclamó internas abiertas en el PJ rumbo a las elecciones del 21 de marzo de 2027",
-   "bajada": "El precandidato pidió que los afiliados participen y advirtió que el nuevo calendario electoral aceleró los tiempos del partido.",
-   "cuerpo": [
-    "En la previa de la reunión del PJ en Rawson, Dante Bowen reclamó internas abiertas y la participación de los afiliados de cara a los comicios del 21 de marzo de 2027.",
-    "Para el dirigente, el peronismo necesita un mecanismo democrático frente al nuevo calendario. \"Se aceleraron los tiempos electorales con el llamado del gobernador, que es para intentar inclinar la cancha a su favor. La unidad tiene varias formas de construirse\", dijo.",
-    "Bowen aclaró que su planteo no va contra la unidad: \"No hay que confundir unidad con lista única e impuesta\". Y agregó que harán esfuerzos y buscarán el diálogo para ver si se puede llegar a esa lista."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "hospital-humphreys-14-respiradores",
