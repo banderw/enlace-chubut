@@ -1,97 +1,124 @@
 {
  "notas": [
   {
-   "id": "policia-chubut-cambios-plana-mayor",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Policía del Chubut",
-   "titulo": "La Policía del Chubut renovó tres direcciones de su Plana Mayor",
-   "bajada": "Walter Ibarra, César Lloyd y Hugo Melipil asumieron al frente de las direcciones de Recursos Humanos, Recursos Materiales y Acción Social.",
+   "id": "madryn-encuentro-empresas-aerocomerciales",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Conectividad aérea",
+   "titulo": "Puerto Madryn recibe a aerolíneas para sumar nuevas rutas aéreas",
+   "bajada": "Se inauguró en la ciudad el VI Encuentro Conjunto de Empresas Aerocomerciales, con representantes de compañías del país, autoridades y el sector turístico.",
    "cuerpo": [
-    "En el marco de una reorganización interna, la Policía del Chubut puso en funciones a nuevos responsables en tres áreas de su Plana Mayor. El acto se realizó en la sede de la Jefatura, en Rawson.",
-    "El comisario mayor Walter Ibarra, que hasta ahora conducía la Unidad Regional Trelew, quedó al frente de Recursos Humanos, en reemplazo del comisario general Alejandro Silva. El comisario César Lloyd asumió en Recursos Materiales, función que cumplía el comisario Cristian Cedrón, y el comisario inspector Hugo Melipil tomó la Dirección de Acción Social tras dejar la Unidad Regional Esquel.",
-    "La ceremonia contó con el ministro de Seguridad y Justicia, Héctor Iturrioz, el jefe de la Policía, comisario general Andrés García, y el subjefe, comisario general Mauricio Zabala. Los directores salientes agradecieron el trabajo compartido y el acompañamiento de sus familias."
+    "Con el objetivo de consolidar la conectividad aérea de la región y abrir nuevas rutas comerciales, este martes se realizó en Puerto Madryn la apertura oficial del VI Encuentro Conjunto de Empresas Aerocomerciales. Participaron representantes de las principales aerolíneas del país, autoridades locales y referentes del sector turístico e industrial.",
+    "El acto fue encabezado por el intendente Gustavo Sastre y por Hernán Espíndola, director ejecutivo de la consultora APUAS y coorganizador del evento, junto al ministro de Turismo, Diego Lapenna, y representantes del sector turístico de la comarca VIRCh-Valdés.",
+    "Espíndola destacó el potencial de la zona: \"Tener dos aeropuertos internacionales en 60 kilómetros es una de las mejores ventajas que tienen a nivel ubicación y disposición de aeropuertos en Argentina\". Explicó que el encuentro funciona como un nexo entre la oferta local y quienes toman decisiones en las compañías, que pueden conocer el lugar para evaluar la factibilidad de desarrollar un destino nuevo.",
+    "Sastre, por su parte, calificó la jornada como un hito para la gestión local y valoró la modernización de la aerostación El Tehuelche, que según dijo \"hoy cuenta con una de las mejores pistas de la República Argentina\". También remarcó la complementariedad histórica con el aeropuerto de Trelew."
+   ],
+   "foto": "avion",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428046/politica/chubut_apuesta_a_sumar_nuevas_rutas_aereas"
+  },
+  {
+   "id": "rawson-colonia-verano-2027-playa-union",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Colonia de verano",
+   "titulo": "Rawson abrió la inscripción a la Colonia Municipal de Verano 2027 en Playa Unión",
+   "bajada": "La propuesta es para chicos de 6 a 12 años y se desarrollará del 4 al 29 de enero en el gimnasio Héroes de Malvinas.",
+   "cuerpo": [
+    "La Dirección General de Deportes de la Municipalidad de Rawson presentó la Colonia Municipal de Verano 2027, que funcionará del 4 al 29 de enero, de lunes a viernes, de 8 a 12:30, en el gimnasio municipal Héroes de Malvinas de Playa Unión. Está destinada a niños y niñas de 6 a 12 años.",
+    "Las familias deben retirar las planillas con anticipación y completar los datos durante diciembre, además de realizar los controles médicos. Los formularios están disponibles en la Dirección de Deportes, en las oficinas de Turismo y en las asociaciones vecinales de cada barrio.",
+    "El director general de Deportes, Andrés Maidana, contó que en la edición anterior participaron más de 300 chicos y que la meta para 2027 es sumar más, para lo cual se reforzará la difusión y se convocará a instituciones deportivas.",
+    "El transporte del Ente Mixto Rawson Turístico (EMRaTur) pasará por los barrios alrededor de las 7:30 con un esquema rotativo semanal; la primera semana recorrerá 490 Viviendas, San Pablo y Área 16. Las familias con movilidad propia también pueden llevar a los chicos. Habrá actividades recreativas, propuestas de salud, intervenciones de Policía Comunitaria y prácticas deportivas."
+   ],
+   "foto": "futbolinfantil",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-1-15-56-0-ya-estan-abiertas-las-inscripciones-para-la-colonia-municipal-de-verano-2027-en-playa-union"
+  },
+  {
+   "id": "rawson-emal-muestra-proyectos",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Educación",
+   "titulo": "La EMAL de Rawson cerró el cuatrimestre con una muestra de proyectos educativos",
+   "bajada": "Estudiantes de las orientaciones de Ciencias Sociales y Naturales expusieron sus trabajos ante familias y vecinos; muchos de ellos egresan en esta instancia.",
+   "cuerpo": [
+    "La Escuela Municipal de Aprendizaje Laboral N° 2702 (EMAL) realizó la Muestra de Proyectos Educativos, en la que se expusieron los trabajos de los distintos módulos y de las orientaciones de Ciencias Sociales y Ciencias Naturales, como cierre del cuatrimestre. La apertura estuvo a cargo del director, Luis Walker, junto al cuerpo docente, familias y vecinos.",
+    "Desde Naturales se presentaron alimentos y conservas elaborados por los estudiantes; desde Sociales, producciones teóricas y de investigación. Walker destacó que el proceso incluye \"el estudio del producto, su comercialización, el diseño del envase y cada una de las etapas de producción\".",
+    "Ciencias Sociales organizó además un espacio de prevención de enfermedades de transmisión sexual con enfermeras del Hospital Santa Teresita, con toma de presión arterial y testeos de VIH. La muestra incluyó stands de gastronomía, actividades de inglés y juegos de mesa para los más chicos, y los alumnos hicieron una transmisión en vivo.",
+    "Al cierre, la directora de Acción Educativa Formal y No Formal de la Municipalidad de Rawson, Gabriela Locaso, felicitó a los estudiantes y reconoció a quienes integraron el Centro de Estudiantes."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-1-16-52-0-estudiantes-de-la-emal-compartieron-sus-proyectos-en-una-muestra-educativa-en-rawson"
+  },
+  {
+   "id": "madryn-entrega-proyectiles-artilleria-naval",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Policiales Madryn",
+   "titulo": "Puerto Madryn: un vecino entregó en una comisaría dos proyectiles de artillería naval",
+   "bajada": "El hombre, de 63 años, se presentó por su cuenta tras saber que no está permitido tenerlos; la División Explosivos los resguardó para su destrucción.",
+   "cuerpo": [
+    "Un hombre de 63 años se presentó este martes por la mañana en la Comisaría Tercera de Puerto Madryn para entregar de forma voluntaria dos proyectiles de artillería naval que guardaba desde hacía tiempo. Fue alrededor de las 9:30.",
+    "Según el reporte oficial, el vecino, que es empleado, acudió por iniciativa propia después de que un amigo le advirtiera que no está permitido conservar ese tipo de material.",
+    "La Policía dio intervención a la División Explosivos, cuyos especialistas constataron que se trataba de dos proyectiles tipo ojiva de artillería naval. Quedaron bajo resguardo de esa división para su peritaje y posterior destrucción, según los protocolos vigentes."
    ],
    "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428040/policiales/asumieron_nuevos_integrantes_de_la_plana_mayor_de_la_policia"
+   "arte": "faro",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-un-hombre-de-63-anos-entrego-voluntariamente-dos-proyectiles-de-artilleria-naval-en-una-comisaria/"
   },
   {
-   "id": "comodoro-paseo-gastronomico-vieja-usina",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Turismo Comodoro",
-   "titulo": "Comodoro inauguró “La Vieja Usina”, un paseo gastronómico frente al mar en Kilómetro 5",
-   "bajada": "Funcionará los fines de semana y feriados de toda la temporada de verano, de 10 a 24, con foodtrucks en el Paseo Costero.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de Comodoro Turismo, dejó inaugurada la primera edición de “La Vieja Usina”, un paseo gastronómico ubicado en el Paseo Costero de Kilómetro 5.",
-    "El espacio reúne a emprendedores en formato de foodtrucks, como un segmento derivado del Festín de Sabores, y abrirá los fines de semana y feriados de 10 a 00 durante todo el verano. Se prevé sumar artesanos, productores locales y espectáculos en vivo.",
-    "El gerente ejecutivo de Comodoro Turismo, Eduardo Carrasco, destacó el valor del lugar, que integra el circuito de “Barrios con Encanto”, declarados por ordenanza por su valor patrimonial e histórico vinculado al Ferrocarril."
-   ],
-   "foto": "costa",
-   "arte": "mar",
-   "origen": "https://canal12web.com/comodoro-inauguro-el-paseo-gastronomico-la-vieja-usina-en-el-paseo-costero/"
-  },
-  {
-   "id": "madryn-osde-reintegro-colegio-medico",
+   "id": "madryn-cena-navidena-gratuita-120",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Salud",
-   "titulo": "Puerto Madryn: los médicos atienden a afiliados de OSDE por reintegro",
-   "bajada": "El Colegio Médico resolvió en asamblea la modalidad de reintegro para todas las especialidades por el conflicto en los valores de la consulta.",
+   "tema": "Solidaridad",
+   "titulo": "Madryn: organizan una cena navideña gratuita para 120 personas",
+   "bajada": "Vecinos de una comunidad cristiana del barrio San Miguel convocan a quienes están solos, en situación de calle o con dificultades económicas.",
    "cuerpo": [
-    "El Colegio Médico de Puerto Madryn pasó a atender a los afiliados de OSDE bajo la modalidad de reintegro, medida que abarca todas las especialidades y fue respaldada por amplia mayoría en asamblea.",
-    "Su presidenta, Claudia Carcacha, explicó que el conflicto viene de larga data y que se agravó en los últimos meses por la dificultad de recomponer el valor de la consulta. Aseguró que se agotaron las instancias de negociación sin resultados y que la mesa sigue abierta a la espera de una respuesta de la obra social.",
-    "Según estimó, los afiliados alcanzados rondan los 6.000. La institución reúne a unos 280 profesionales y, según la dirigente, la calidad de la atención se mantiene sin distinciones."
+    "Un grupo de vecinos de Puerto Madryn, integrantes de una comunidad cristiana, organiza una cena navideña gratuita para unas 120 personas. Se hará el 24 de diciembre, con entrada libre y abierta a toda la familia. A diferencia de otras iniciativas que entregan viandas, la idea es que los asistentes puedan sentarse a la mesa y compartir la comida.",
+    "Bruno Godoy, que junto a su esposa Damaris está a cargo de la tarea pastoral en el barrio San Miguel desde hace tres años, explicó que la convocatoria apunta a quienes quedan al margen de las celebraciones: \"Si no tienen cómo pasarla, están solos o en situación de calle, se pueden acercar\".",
+    "La capacidad es limitada, por lo que piden inscripción previa. Godoy advirtió que muchas personas en situación de calle no tienen redes sociales ni teléfono, y pidió a la comunidad que acerque la información a quienes conozcan, para que los organizadores puedan contactarlos personalmente e invitarlos."
    ],
-   "foto": "medico",
-   "arte": "banco",
-   "origen": "https://cholilaonline.ar/2026/12/osde-pasa-a-reintegro-en-puerto-madryn.html"
+   "foto": "asado",
+   "arte": "noche",
+   "origen": "https://canal12web.com/madryn-organizan-una-cena-navidena-gratuita-para-120-personas-en-situaciones-de-vulnerabilidad/"
   },
   {
-   "id": "voleibol-madryn-torneo-clausura",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Voleibol",
-   "titulo": "La Escuela Madrynense de Voleibol se quedó con el Torneo Clausura",
-   "bajada": "EMV ganó en Primera Damas y Caballeros y en tres categorías formativas femeninas.",
+   "id": "comodoro-moratoria-prorroga-4-diciembre",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Tributos municipales",
+   "titulo": "Comodoro extendió hasta el 4 de diciembre la moratoria para deudas municipales",
+   "bajada": "Alcanza obligaciones tributarias vencidas hasta julio de 2026 y ofrece quitas de intereses y planes de hasta 48 cuotas.",
    "cuerpo": [
-    "Se jugaron las finales del Clausura de voleibol: las inferiores en Puerto Madryn y las mayores el domingo en el Gimnasio Municipal Nº1 de Trelew.",
-    "En Primera Damas, EMV A venció en la final a CSyD Trelew A y Costa Sur fue tercero. En Primera Caballeros también ganó EMV, con Savio segundo y Carnotauros tercero. En inferiores, EMV se impuso en Sub 14, Sub 16 y Sub 18 femenino, y Austral en Sub 12.",
-    "Hubo movimientos de categoría: en Primera Damas descendió Valhalla y ascendieron Alumni y Unión del Valle, mientras que en Primera Caballeros descendieron Alma Voley e Inter Voley y ascendió Carnotauros A."
+    "El intendente Othar Macharashvili dispuso extender hasta este viernes 4 de diciembre el plazo para adherir a la moratoria que permite regularizar obligaciones tributarias vencidas hasta julio de 2026 inclusive. La campaña había comenzado en septiembre.",
+    "El secretario de Recaudación, Luis Perea, explicó que quienes cancelen toda la deuda en un solo pago acceden a una quita del 75% de los intereses. También hay planes de hasta 48 cuotas, aunque la condonación baja a medida que aumentan los pagos. Con tarjeta, Banco Hipotecario ofrece 6 cuotas sin interés y Banco del Chubut, 3.",
+    "La adhesión puede hacerse en la Oficina Virtual de comodoroweb.gob.ar o en forma presencial en San Martín 51, el CCK8, el Área Central de Km. 3 y el Gimnasio Municipal N° 2, de lunes a viernes de 8:15 a 14.",
+    "Perea destacó la respuesta positiva de los contribuyentes y señaló que, a nivel provincial y nacional, no hay hoy una herramienta de alivio fiscal de similar alcance."
    ],
-   "foto": "chicos",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-1-16-0-0-la-escuela-madrynense-de-voleibol-conquisto-el-torneo-clausura"
-  },
-  {
-   "id": "tiro-olimpico-chubut-copa-argentina",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "tema": "Tiro olímpico",
-   "titulo": "Seis tiradores chubutenses viajan a la Copa Argentina de Tiro Olímpico",
-   "bajada": "Competirán del 5 al 7 de diciembre en Buenos Aires, con el acompañamiento de Chubut Deportes.",
-   "cuerpo": [
-    "Aylén Miguel, Zoe Franco, Jorge Ríos, Ismael Franco, Valentín Álvarez y Owen Williams representarán a Chubut en la Copa Argentina de Tiro Olímpico y el Nacional de Miras Abiertas, los días 5, 6 y 7 de diciembre.",
-    "Aylén Miguel competirá en rifle de aire a 10 metros junior y dijo que sus puntajes “ya están levantando”. Zoe Franco, pistola de aire a 10 metros, fue campeona sudamericana por equipos y subcampeona sudamericana individual este año, y también competirá en la modalidad mixta junto a su padre, Ismael.",
-    "Los deportistas hicieron un balance positivo de la temporada y valoraron el acompañamiento recibido."
-   ],
-   "foto": null,
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-1-15-50-0-chubut-se-prepara-para-cerrar-el-ano-en-la-copa-argentina"
+   "foto": "comercio",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/comodoro-rivadavia-prorrogo-moratoria-municipal-quitas-cuotas.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428038/magazine/escuela_762_asi_celebraron_el_ultimo_timbre_de_la_promo_2026",
-  "https://www.diariojornada.com.ar/428042/politica/torres_confirmo_68_viviendas_para_trabajadores_de_la_salud",
-  "https://www.diariojornada.com.ar/428041/policiales/egresaron_49_agentes_de_policia_en_madryn",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-1-15-43-0-murio-michael-caine-a-los-93-anos",
-  "https://www.elchubut.com.ar/nota/2026-12-1-15-32-0-boca-enfrenta-a-platense-en-la-gran-final-de-la-copa-argentina",
-  "https://canal12web.com/trelew-inicioi-el-expediente-digital-y-todas-las-oficinas-municipales-dejaron-de-iniciar-tramites-en-papel/",
-  "https://canal12web.com/la-industria-cayo-19-en-octubre-y-acumula-una-contraccion-de-26-en-lo-que-va-del-ano/",
-  "https://cholilaonline.ar/2026/12/ex-distrito-militar-de-trelew-patrimonio-municipal.html",
-  "https://cholilaonline.ar/2026/12/replicas-de-armas-en-playa-union-allanamiento.html",
-  "https://cholilaonline.ar/2026/12/arranca-el-operativo-de-verano-70-guardavidas-y-moviles-en-madryn.html"
+  "https://www.diariojornada.com.ar/428043/policiales/la_velocidad_maxima_en_ruta_7_es_de_80_kmh",
+  "https://www.diariojornada.com.ar/428044/politica/quiroga_gano_las_elecciones_de_seros",
+  "https://www.diariojornada.com.ar/428047/politica/gestiones_para_construir_sede_fiscal_de_nacion",
+  "https://www.elchubut.com.ar/nota/2026-12-1-17-2-0-cuantos-anos-lleva-cada-uno-de-los-semifinalistas-sin-ganar-un-titulo-de-liga",
+  "https://www.elchubut.com.ar/nota/2026-12-1-16-56-0-la-estadistica-que-ilusiona-a-river-de-cara-a-la-semi-con-independiente",
+  "https://www.madrynahora.com/puerto-madryn/violencia-de-genero-en-madryn-llego-alcoholizado-a-su-casa-golpeo-a-su-pareja-y-provoco-destrozos/",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-paseaba-a-sus-perros-y-encontro-una-moto-abandonada-en-un-baldio/",
+  "https://www.madrynahora.com/chubut/recambio-en-la-cupula-policial-asumieron-nuevos-jefes-en-areas-clave-de-la-policia-del-chubut/",
+  "https://canal12web.com/abren-las-inscripciones-para-la-colonia-de-verano-2027-en-puerto-madryn/",
+  "https://canal12web.com/chubut-se-prepara-para-competir-en-la-copa-argentina-de-tiro-olimpico/",
+  "https://canal12web.com/policia-del-chubut-renovo-tres-areas-estrategicas-de-su-plana-mayor-y-designo-nuevos-responsables/",
+  "https://cholilaonline.ar/2026/12/premiaron-videos-sobre-vih-alumnos-de-madryn-en-concurso-dale-play.html",
+  "https://cholilaonline.ar/2026/12/el-municipio-dio-por-concluido-el-vinculo-con-la-ex-prestataria-del-transporte-urbano.html",
+  "https://cholilaonline.ar/2026/12/nuevo-paseo-frente-al-mar-comodoro-abrio-la-vieja-usina.html"
  ]
 }
