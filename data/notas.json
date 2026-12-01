@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "madryn-moto-robada-hallada-calle-charcas",
+   "fecha": "2026-12-01T09:07:26-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: un vecino encontró escondida una moto con pedido de secuestro por robo",
+   "bajada": "Estaba tapada con cartones y arbustos en un terreno baldío de la calle Charcas; ya fue devuelta a su dueño.",
+   "cuerpo": [
+    "Un vecino que paseaba a sus perros descubrió una motocicleta abandonada en un terreno baldío de la calle Charcas, al 600, en Puerto Madryn. Era una Zanella de 110 cc, negra y roja, que estaba oculta bajo cartones y entre arbustos, aparentemente para que pasara inadvertida.",
+    "Tras el aviso a la Policía se comprobó que el rodado tenía pedido de secuestro por un robo. Personal de la División Sustracción de Automotores intervino para establecer la titularidad y, cuando el propietario presentó la documentación, la Fiscalía dispuso la entrega inmediata de la moto."
+   ],
+   "arte": "ciudad",
+   "tema": "Policiales Madryn"
+  },
+  {
+   "id": "murgas-patagonia-madryn-encuentro",
+   "fecha": "2026-12-01T09:07:25-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn recibirá a unas 15 murgas en el 3° Encuentro Patagónico durante el fin de semana largo",
+   "bajada": "Habrá tres jornadas de espectáculos gratuitos en el Playón del Muelle Piedrabuena, con talleres de formación durante el día.",
+   "cuerpo": [
+    "Puerto Madryn será sede del 3° Encuentro Patagónico de Murgas, que reunirá a alrededor de 15 agrupaciones de distintos puntos de la Patagonia y de Bahía Blanca durante el fin de semana largo. El escenario principal estará en el Playón del Muelle Piedrabuena y la entrada es libre y gratuita.",
+    "Mariano González, director de murgas de Puerto Madryn, explicó que la organización comenzó en febrero y está a cargo de las cuatro murgas de la ciudad: La Máquina de Hacer Chorizos, La Caterva, Murga del Montón y Viento en Contra. Las funciones se desarrollarán desde las 18 o 19 hasta cerca de la medianoche, con presentaciones de entre 40 y 45 minutos por agrupación, y habrá carritos de comida.",
+    "Durante el día se dictarán talleres de arreglos corales, maquillaje, humor en murgas y batería murguera, con capacitadores de Uruguay. Según González, se espera la llegada de unas 200 personas de otras localidades, y también pueden sumarse quienes no integran una murga pero quieren conocer esta expresión artística."
+   ],
+   "arte": "escenario",
+   "tema": "Murgas"
+  },
+  {
+   "id": "museo-trevelin-55-anos-capsula-tiempo",
+   "fecha": "2026-12-01T09:07:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trevelin",
+   "titulo": "El Museo Regional de Trevelin cumplió 55 años con una cápsula del tiempo y nuevos documentos históricos",
+   "bajada": "El aniversario incluyó la donación de copias de documentos del coronel Fontana y el entierro de una cápsula que se abrirá cuando el museo cumpla 105 años.",
+   "cuerpo": [
+    "El Museo Regional de Trevelin celebró el viernes por la tarde su 55° aniversario con un acto que presidieron el intendente Héctor Ingram, la titular de la Asociación Galesa «16 de Octubre», María Esther Evans, y la coordinadora del museo, Laura Morón. Participaron además funcionarios municipales, concejales y vecinos.",
+    "Uno de los momentos centrales fue la donación del licenciado en Ciencias Políticas Hernán Gómez, que entregó una copia del legajo militar del coronel Jorge Luis Fontana y una copia del telegrama con el que el entonces ministro del Interior, Bernardo de Irigoyen, le comunicó en noviembre de 1884 su nombramiento como gobernador del Territorio Nacional del Chubut. Ambos documentos pasan a integrar el acervo del museo.",
+    "También se enterró una cápsula del tiempo, en la que colaboraron estudiantes de distintas escuelas de la localidad. Quedará resguardada hasta que el museo cumpla 105 años, cuando las próximas generaciones podrán conocer los mensajes y recuerdos reunidos.",
+    "El cierre artístico estuvo a cargo de Alejandro Jones, que interpretó dos canciones, entre ellas «My Way»."
+   ],
+   "arte": "valle",
+   "tema": "Museo Regional Trevelin"
+  },
+  {
    "id": "madryn-atlanta-arbitro-semifinal",
    "fecha": "2026-12-01T08:07:12-03:00",
    "sec": "deportes",
@@ -1320,52 +1365,6 @@
    ],
    "arte": "ciudad",
    "tema": "Policiales"
-  },
-  {
-   "id": "comodoro-detenido-pedido-captura-plaza-san-martin",
-   "fecha": "2026-11-30T10:08:53-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: detuvieron en la Plaza San Martín a un hombre con pedido de captura",
-   "bajada": "Un joven de 27 años fue identificado durante un control policial el sábado a la noche y quedó alojado en la Comisaría Primera.",
-   "cuerpo": [
-    "Un hombre de 27 años fue detenido el sábado alrededor de las 23:50 en la Plaza San Martín, sobre la avenida Hipólito Yrigoyen, de Comodoro Rivadavia.",
-    "Personal de la Comisaría Seccional Primera realizaba tareas de control e identificación de personas y, al consultar los datos del hombre en el sistema policial, comprobó que tenía una orden de captura vigente.",
-    "Tras confirmar la medida judicial, los efectivos lo trasladaron a la dependencia policial, donde permanecerá hasta la audiencia de control de detención."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
-  },
-  {
-   "id": "trelew-sueldos-municipales-5-diciembre",
-   "fecha": "2026-11-30T10:08:52-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: los municipales cobrarán el sábado 5 de diciembre",
-   "bajada": "El Municipio depositará los haberes de noviembre el viernes 4 y los fondos estarán disponibles al día siguiente.",
-   "cuerpo": [
-    "La Municipalidad de Trelew informó que el viernes 4 de diciembre realizará el depósito de los sueldos de noviembre para su personal.",
-    "Los trabajadores municipales podrán disponer del dinero desde el sábado 5, en sus cuentas de las entidades bancarias habituales.",
-    "Desde el Ejecutivo local señalaron que el cronograma busca dar previsibilidad a los empleados y a sus familias."
-   ],
-   "arte": "banco",
-   "tema": "Sueldos estatales"
-  },
-  {
-   "id": "ver-para-ser-libres-chubut-3000-anteojos",
-   "fecha": "2026-11-30T09:07:50-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Más de 3.000 chicos de Chubut recibieron controles visuales y anteojos gratuitos",
-   "bajada": "El programa Ver para Ser Libres recorrió la provincia durante noviembre con dos unidades móviles que fabricaban los lentes en el lugar.",
-   "cuerpo": [
-    "Más de 3.000 niños y adolescentes de Chubut accedieron a controles oftalmológicos y, en muchos casos, a anteojos gratuitos en una nueva edición del programa «Ver para Ser Libres», impulsado por Nación junto al Gobierno provincial. Lo explicó la secretaria General de Gobierno, Macarena Acuipil.",
-    "Dos móviles con consultorio y laboratorio recorrieron la provincia: uno la cordillera y la Ruta 40, y el otro la costa y la Ruta 3, con paso por Comodoro Rivadavia, Trelew, Rawson y Puerto Madryn. Cada unidad podía fabricar hasta 180 pares por día, y la mayoría de los alumnos recibió sus anteojos a las pocas horas.",
-    "Antes, equipos de salud hicieron controles en las escuelas para detectar quiénes necesitaban corrección. Solo algunos casos con lentes especiales se derivaron a un laboratorio de Bahía Blanca.",
-    "Es la segunda edición en Chubut: en abril se entregaron unos 4.000 anteojos. Acuipil señaló que los oftalmólogos advierten más problemas visuales en chicos cada vez más pequeños y que el uso excesivo de pantallas es uno de los factores principales."
-   ],
-   "arte": "escuela",
-   "tema": "Salud visual"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
