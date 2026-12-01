@@ -1,45 +1,6 @@
-{
- "notas": [
-  {
-   "id": "jornada-ciberdelito-banco-chubut-justicia",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Ciberdelito",
-   "titulo": "Banco del Chubut y la Justicia capacitaron sobre fraudes digitales y ciberdelito financiero",
-   "bajada": "La jornada se hizo el jueves 26 de noviembre, en el marco de un convenio entre la entidad bancaria y el Superior Tribunal de Justicia.",
-   "cuerpo": [
-    "Especialistas en ciberdelincuencia y prevención de fraudes participaron de una jornada de capacitación organizada por el Banco del Chubut junto al Superior Tribunal de Justicia, en el marco de un convenio de cooperación institucional, académica y técnica.",
-    "Entre los expositores estuvieron el secretario de la Unidad Fiscal Especializada en Ciberdelincuencia de la Nación, Francisco Faiella; Joaquín Alfieri, del área de prevención de fraudes del Banco de Neuquén; y Leandro Balbi, de Red Link, junto a equipos técnicos del banco provincial. Acompañaron el presidente de la entidad, Paulino Caballero, su gerente general, Gustavo González, y el ministro del Superior Tribunal, Mario Vivas.",
-    "El programa abordó la seguridad y prevención, con el resguardo de dispositivos, credenciales y canales digitales y estrategias contra fraudes financieros, y también la investigación y la prueba: manejo de evidencia digital, trazabilidad y procedimientos de investigación judicial."
-   ],
-   "foto": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
-   "arte": "banco",
-   "origen": "https://cholilaonline.ar/2026/11/freno-al-fraude-digital-capacitan-a-banco-del-chubut-y-justicia.html"
-  },
-  {
-   "id": "esquel-robo-hilux-llaves-puestas",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "tema": "Robos",
-   "titulo": "Esquel: le robaron una Toyota Hilux que había quedado estacionada con las llaves puestas",
-   "bajada": "El dueño la dejó frente a su casa de calle Sáenz Peña durante la madrugada y la advirtió faltante por la mañana.",
-   "cuerpo": [
-    "Un hombre denunció el domingo por la mañana en Esquel el robo de su camioneta Toyota Hilux dorada, modelo 2001, que había quedado estacionada durante la madrugada frente a su vivienda de calle Sáenz Peña al 1400. El denunciante contó que había dejado las llaves colocadas, algo que los ladrones aprovecharon.",
-    "Tras recibir la denuncia se dio aviso a la red policial para buscar el rodado y tomó intervención la División de Policía de Investigaciones. Además, se relevaron cámaras de videovigilancia del sector para establecer qué ocurrió y dar con el vehículo."
-   ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "cordillera",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-11-30-20-37-0-le-robaron-la-camioneta-con-las-llaves-puestas-estacionada-frente-a-su-vivienda"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/rawson/2026-11-30-20-39-0-ader-y-la-universidad-del-chubut-acordaron-practicas-para-estudiantes-y-capacitaciones-para-la-comunidad",
-  "https://www.elchubut.com.ar/rawson/2026-11-30-20-39-0-hoy-comienza-el-servicio-de-guardavidas-en-playa-union",
-  "https://www.elchubut.com.ar/rawson/2026-11-30-20-38-0-inician-inscripciones-para-curso-de-instalaciones-sanitarias-y-de-gas",
-  "https://cholilaonline.ar/2026/11/motosierra-a-fondo-mas-de-83-mil-bajas-en-el-estado.html",
-  "https://cholilaonline.ar/2026/11/donald-trump-freno-ofensiva-israel-iran-nuevo-gobierno.html",
-  "https://cholilaonline.ar/2026/11/argentina-vuelo-de-chile-a-malvinas-violo-su-espacio.html"
- ]
-}
+{"notas":[
+{"id":"rawson-incendio-taller-la-isla","sec":"policiales","ciudad":"Rawson","tema":"Incendios","titulo":"Rawson: un incendio destruyó un auto y cubiertas en el exterior de un taller del barrio La Isla","bajada":"El fuego se registró el domingo a la noche sobre la calle Productores. Dos dotaciones de Bomberos lo apagaron en cerca de una hora y no hubo heridos.","cuerpo":["Un incendio afectó el domingo por la noche a un vehículo que estaba en reparación, un arenero y varias cubiertas ubicados en el exterior de un taller mecánico del barrio La Isla, en Rawson. No hubo personas lesionadas.","El aviso llegó a Bomberos Voluntarios alrededor de las 22:25. Acudieron dos dotaciones con ocho bomberos en los móviles 7 y 4, al mando del oficial principal Ricardo Sepúlveda, segundo jefe del Cuerpo Activo.","Los bomberos trabajaron aproximadamente una hora para extinguir las llamas y, una vez terminada la tarea, dieron por concluida la intervención. Desde el cuartel destacaron que no hubo víctimas."],"foto":"bomberos","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","arte":"humo","origen":"https://www.elchubut.com.ar/policiales/2026-11-30-20-36-0-incendio-afecto-un-vehiculo-y-objetos-en-el-exterior-de-un-taller-en-rawson"},
+{"id":"rawson-cooperativa-charlas-energia-solar-politecnica","sec":"ultimas","ciudad":"Rawson","tema":"Energías renovables","titulo":"La Escuela Politécnica 702 de Rawson cerró un ciclo de charlas sobre energía solar","bajada":"La Cooperativa Eléctrica lo desarrolló con estudiantes, junto a la instalación de paneles fotovoltaicos en el establecimiento, la primera escuela rawsense con este equipamiento.","cuerpo":["La Cooperativa Eléctrica de Rawson concluyó la semana pasada un ciclo de charlas sobre energías renovables para estudiantes de la Escuela Politécnica Nro 702. La propuesta se enmarcó en el convenio firmado con el Ministerio de Educación.","Estuvo vinculada con el sistema de generación de energía solar fotovoltaica que la Cooperativa instaló en la institución, que pasó a ser la primera escuela de Rawson con este tipo de equipamiento.","Los jóvenes conocieron cómo funciona la tecnología fotovoltaica, cuáles son sus componentes, cómo se genera y almacena la energía y qué beneficios aporta. También se habló de eficiencia energética y de alternativas más limpias y sustentables.","Las charlas estuvieron a cargo del área de Comunicaciones de la Cooperativa y de Daniela Flores, técnica en Energías Renovables, quien explicó los aspectos técnicos del sistema instalado."],"foto":"escuela","arte":"escuela","origen":"https://www.elchubut.com.ar/rawson/2026-11-30-20-37-0-la-cooperativa-finalizo-el-ciclo-de-charlas-sobre-energias-renovables-en-la-escuela-politecnica"},
+{"id":"comodoro-condena-demora-entrega-0km","sec":"policiales","ciudad":"Comodoro Rivadavia","tema":"Justicia","titulo":"Comodoro: confirman una condena de $22,3 millones por demorar casi seis meses la entrega de un 0 km","bajada":"La Cámara de Apelaciones redujo el monto fijado en primera instancia: dejó sin efecto el daño moral y el daño punitivo y mantuvo la multa por el incumplimiento.","cuerpo":["La Sala 1 de la Cámara de Apelaciones de Comodoro Rivadavia, integrada por los jueces María Fernanda Zanatta y Fernando Nahuelanca, confirmó una condena contra FCA S.A. de Ahorro para Fines Determinados y Autoterra S.A. por incumplir el plazo de entrega de un auto comprado por plan de ahorro. Deberán pagar unos $22,3 millones, más intereses.","El comprador se había incorporado al plan en septiembre de 2022, de 84 cuotas, y en julio de 2023 resultó adjudicado por licitación. Abonó cerca de $5 millones entre la oferta y el derecho de adjudicación. El pedido de la unidad, un Jeep Renegade, se firmó el 18 de julio y el contrato fijaba 60 días para la entrega, pero el vehículo llegó recién el 5 de marzo de 2024.","El tribunal revisó una sentencia de primera instancia que había fijado una condena cercana a los $64,6 millones. Mantuvo la multa contractual y dejó sin efecto los montos por daño moral y daño punitivo, con lo que la condena quedó en unos $22,3 millones por el incumplimiento."],"foto":"justicia","arte":"ciudad","origen":"https://www.elchubut.com.ar/policiales/2026-11-30-20-35-0-empresa-de-comodoro-debera-pagar-22-3-millones-por-demorar-casi-seis-meses-la-entrega-de-un-0-km"}
+],
+"descartadas":["https://www.elchubut.com.ar/policiales/2026-11-30-20-35-0-fallecio-joven-que-habia-sufrido-heridas-tras-el-incendio-de-su-casa-en-rawson","https://cholilaonline.ar/2026/11/mora-record-y-cft-arriba-del-500-crecen-financieras-a-sola-firma.html","https://cholilaonline.ar/2026/11/argentina-y-paraguay-impulsan-vaca-muerta.html","https://cholilaonline.ar/2026/11/sanciones-por-el-petroleo-en-malvinas.html","https://cholilaonline.ar/2026/11/final-con-platense.html"]}
