@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "instituto-aeronaval-puertas-abiertas-base-zar",
+   "fecha": "2026-12-01T04:08:59-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "El Instituto Aeronaval participó de la jornada de puertas abiertas en la Base Zar de Trelew",
+   "bajada": "La entidad compartió con la comunidad su historia y su trabajo para mantener vivo el legado de la Aviación Naval argentina.",
+   "cuerpo": [
+    "El Instituto Aeronaval participó de la jornada de puertas abiertas de la Base Aeronaval Almirante Marcos A. Zar, en Trelew, donde mostró a la comunidad parte de su historia, su misión y su tarea por preservar el legado de la Aviación Naval argentina.",
+    "Fundado el 11 de marzo de 1966, el Instituto busca conservar la historia, los valores y las experiencias de quienes integraron la Aviación Naval, y difundir su vínculo con el mar y la soberanía nacional. Es además un espacio de encuentro de pilotos, mecánicos, suboficiales, exconscriptos y civiles ligados a la actividad.",
+    "A través de sus sedes y delegaciones en distintos puntos del país, incluidas localidades patagónicas, realiza charlas, publicaciones, ceremonias y encuentros comunitarios para acercar la historia aeronaval a la sociedad."
+   ],
+   "arte": "ciudad",
+   "tema": "Base Almirante Zar"
+  },
+  {
+   "id": "folklore-28-de-julio-dolavon-teatro-espanol",
+   "fecha": "2026-12-01T04:08:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Más de 70 bailarines del Valle cerraron el año con folklore en el Teatro Español de Trelew",
+   "bajada": "El Taller Municipal de Danzas Folklóricas de 28 de Julio y el Movimiento Nativo de Dolavon ofrecieron un espectáculo de casi dos horas.",
+   "cuerpo": [
+    "Más de 70 bailarines del Taller Municipal de Danzas Folklóricas de 28 de Julio y del Movimiento Nativo de Dolavon cerraron el año en el Teatro Español de Trelew con una velada de casi dos horas, sin interrupciones. Subieron al escenario desde pequeñas de 2 años hasta grupos de principiantes.",
+    "Ambos espacios están dirigidos por los profesores y bailarines Selva Vera y Sergio «Checho» Sosa, a cargo del taller de 28 de Julio desde hace seis años. En abril de este año crearon el Movimiento Nativo, con sede en Dolavon, donde se sumaron personas sin conocimientos previos de danza y se formaron varios grupos, entre ellos los de peñeras.",
+    "El repertorio incluyó zambas, gatos, chacareras, malambo, carnavalito, huella y escondido, con vestuarios y tocados cuidados. Estuvo presente el intendente de 28 de Julio, Luka Jones, junto a concejales invitados."
+   ],
+   "arte": "escenario",
+   "tema": "Folklore"
+  },
+  {
    "id": "cgt-define-paro-diciembre",
    "fecha": "2026-12-01T02:07:03-03:00",
    "sec": "nacionales",
@@ -1339,36 +1369,6 @@
    ],
    "arte": "escuela",
    "tema": "Educación superior"
-  },
-  {
-   "id": "dolavon-cierre-talleres-municipales-2026",
-   "fecha": "2026-11-30T03:11:06-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "titulo": "Dolavon cerró los Talleres Municipales 2026 con una jornada abierta a la comunidad",
-   "bajada": "El Patio Cultural y la peatonal fueron escenario de exposiciones, música, danza y feria de emprendedores, con entrega de certificados.",
-   "cuerpo": [
-    "Dolavon cerró este sábado los Talleres Municipales 2026 con una jornada que reunió a talleristas, alumnos, familias y vecinos en el Patio Cultural y la peatonal.",
-    "La actividad incluyó exposiciones, presentaciones de danza, música en vivo, muestras, juegos, stands institucionales, feria de emprendedores y bingo, además de la entrega de certificados a quienes participaron de las propuestas.",
-    "Desde el Municipio destacaron que durante el año se impulsaron más de 30 talleres gratuitos para vecinos de todas las edades, con el objetivo de promover el aprendizaje, la recreación y el desarrollo de nuevas habilidades. Las actividades se retomarán el año próximo."
-   ],
-   "arte": "valle",
-   "tema": "Talleres municipales"
-  },
-  {
-   "id": "camarones-festival-ballena-jorobada",
-   "fecha": "2026-11-30T02:07:42-03:00",
-   "sec": "turismo",
-   "ciudad": "Camarones",
-   "titulo": "Camarones cerró el Festival de la Ballena Jorobada con arte y educación ambiental",
-   "bajada": "Durante tres días, del 27 al 29 de noviembre, la comunidad compartió talleres, charlas y música en vivo.",
-   "cuerpo": [
-    "La Municipalidad de Camarones realizó del 27 al 29 de noviembre el Festival de la Ballena Jorobada, una propuesta que reunió a la comunidad en torno al arte, la cultura, la educación ambiental y la identidad marítima de la localidad.",
-    "Hubo talleres artísticos inspirados en la ballena, actividades del Club del Mar para niños y mujeres, charlas sobre fotoidentificación de ballenas, juegos, sorteos y música en vivo.",
-    "La intendenta Claudia Loyola destacó el valor de estos espacios de encuentro para la comunidad y para conocer más sobre la especie y la importancia de proteger los ecosistemas marinos."
-   ],
-   "arte": "mar",
-   "tema": "Ballena jorobada"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
