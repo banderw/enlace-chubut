@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "bowen-octavo-local-mdf-comodoro",
+   "fecha": "2026-11-30T21:10:00-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Bowen inauguró en Comodoro el octavo local de Chubut Futuro y el MDF",
+   "bajada": "El intendente de Dolavon y precandidato a gobernador habló ante más de 150 militantes.",
+   "cuerpo": [
+    "El intendente de Dolavon y precandidato a gobernador, Dante Bowen, inauguró el lunes en Comodoro el octavo local de campaña de Chubut Futuro y el Movimiento Derecho al Futuro (MDF) en la provincia, con más de 150 militantes políticos, sindicales y sociales. Estuvieron también Gustavo Fita, Renata Hiller y Juan Humberto Calo.",
+    "Bowen planteó la necesidad de una alternativa que enfrente al Gobierno nacional y al gobernador Ignacio Torres: \"Chubut no necesita un gobernador que administre el ajuste de Milei. Necesita un gobierno que defienda nuestros recursos, genere trabajo y ponga la riqueza de esta provincia al servicio de su pueblo\".",
+    "Sobre la unidad del peronismo, dijo que \"no puede ser un acuerdo entre cuatro dirigentes\" y que debe expresar un proyecto colectivo."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "km3-radar-pasivos-ambientales-informes",
+   "fecha": "2026-11-30T21:09:59-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Pasivos ambientales en Km. 3: la organización RADAR pide los informes técnicos",
+   "bajada": "El pedido surge tras los dichos del secretario de Ambiente provincial, Juan José Rivera, quien sostuvo que el pasivo no alcanzaría la costa.",
+   "cuerpo": [
+    "La organización RADAR solicitó información para dimensionar el impacto de los pasivos ambientales de Km. 3, en Comodoro, y verificar qué trabajos se ejecutaron. Su director, Nicolás Coluccio, explicó que el pedido responde a una declaración del secretario de Ambiente provincial, Juan José Rivera.",
+    "\"Nos pareció importante y oportuno solicitar toda la información para poder evaluar y constatar esto que dijo el funcionario\", expresó Coluccio, y aclaró que la entidad no afirma que haya contaminación marina comprobada, sino que busca los informes que permitan descartarla.",
+    "Recordó que el predio fue primero terminal marítima de embarque de crudo y luego playa de almacenamiento de combustibles líquidos, y que los afloramientos en la costa responden a años de operaciones hidrocarburíferas. Admitió que en los últimos años hubo medidas paliativas, pero pidió ver la documentación técnica."
+   ],
+   "arte": "petroleo",
+   "tema": "Pasivos ambientales"
+  },
+  {
+   "id": "comodoro-laboratorio-geotecnica-equipamiento",
+   "fecha": "2026-11-30T21:09:58-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: el intendente recorrió el Laboratorio de Geotécnica con nuevo equipamiento para evaluar riesgos del suelo",
+   "bajada": "El equipamiento se incorporó por un convenio entre el Municipio, la UNPSJB y Comodoro Conocimiento.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili recorrió el Laboratorio de Geotécnica de la Facultad de Ingeniería de la UNPSJB, donde supervisó el equipamiento incorporado mediante un convenio entre el Municipio, la universidad y el Ente Comodoro Conocimiento. Lo acompañó el titular del ente, Rubén Zárate.",
+    "Macharashvili celebró el cierre de esta primera etapa, que permite estudiar componentes de distintas zonas y determinar grados de riesgo y comportamiento del suelo. \"Esto agiliza y acorta los plazos de entrega de datos\", dijo, y señaló que el equipamiento es único en el país.",
+    "Zárate explicó que las herramientas quedarán a disposición del Ejecutivo local para avanzar en un sistema de alerta temprana, con diagnósticos que antes demoraban hasta diez meses. Aclaró que el programa excede los análisis del desplazamiento de suelo en el Cerro Hermitte e incluirá aspectos hídricos, marítimos y del ecosistema de la ciudad."
+   ],
+   "arte": "ciudad",
+   "tema": "Cerro Hermitte"
+  },
+  {
+   "id": "scpl-audiencia-publica-aumento-tarifas",
+   "fecha": "2026-11-30T21:09:57-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Convocan a audiencia pública por un nuevo aumento de tarifas de la SCPL el 11 de diciembre",
+   "bajada": "La cooperativa pidió actualizar energía, alumbrado, agua y saneamiento; para la luz residencial el ajuste sería de 11,80%.",
+   "cuerpo": [
+    "El Ente de Control de los Servicios Públicos (ENCOSEP) de Comodoro convocó a una audiencia pública para evaluar el pedido de actualización tarifaria de la Sociedad Cooperativa Popular Limitada (SCPL). Será el viernes 11 de diciembre, a las 10, en el Ceptur.",
+    "El pedido abarca energía eléctrica, alumbrado público, agua y saneamiento, por variaciones en los costos no controlados por la prestadora. Según el ente, un usuario residencial con 250 kWh mensuales tendría un aumento de 11,80% y la categoría comercial, de 17,72%. En agua y saneamiento la adecuación solicitada es de 21,50%.",
+    "Ezequiel García asumirá la presidencia del ente y estará a cargo del procedimiento. \"Son variables que tienen que ver con las paritarias, fundamentalmente la mano de obra, y los índices de precios mayoristas de distintos insumos\", explicó sobre los componentes del pedido."
+   ],
+   "arte": "ciudad",
+   "tema": "Tarifas SCPL"
+  },
+  {
+   "id": "issys-elecciones-quiroga-gayone",
+   "fecha": "2026-11-30T21:09:56-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Elecciones del ISSyS: Quiroga se adjudicó el triunfo entre los activos y Gayone entre los pasivos",
+   "bajada": "Los resultados son preliminares: el escrutinio definitivo se hará el martes para los pasivos y el miércoles para los activos, en Rawson.",
+   "cuerpo": [
+    "Guillermo Quiroga, secretario general de ATE Chubut y candidato de la Lista Verde, se adjudicó el triunfo en la elección del vocal por los afiliados activos del Instituto de Seguridad Social y Seguros (ISSyS), con una diferencia de unos 200 votos. Lo acompañan como suplentes Cecilia Ivana Ocampo y Ricardo Antonio Chemin.",
+    "Por el sector pasivo, las primeras tendencias indican que se impuso Blanca Rosalía Gayone, de la Lista Blanca, con Víctor Hugo Pérez y Norma Solís Jones como suplentes. La Junta Electoral todavía no difundió resultados oficiales.",
+    "La votación se hizo de 9 a 16 en 138 mesas distribuidas en Chubut y en la Ciudad de Buenos Aires, con más de 71 mil afiliados habilitados. En el sector activo compitieron siete listas y en el pasivo, cuatro.",
+    "El escrutinio definitivo del sector pasivo será el martes y el del activo el miércoles, en Rawson, y recién entonces quedarán oficializados los resultados."
+   ],
+   "arte": "ciudad",
+   "tema": "ISSyS"
+  },
+  {
    "id": "comodoro-paseo-gastronomico-vieja-usina",
    "fecha": "2026-11-30T20:08:21-03:00",
    "sec": "cuenca",
@@ -1258,80 +1334,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "canotaje-provincial-cuarta-fecha-gaiman",
-   "fecha": "2026-11-29T21:07:09-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "Canotaje: Camwy Kayak se quedó con la Copa Challenger tras la última fecha del Provincial en Gaiman",
-   "bajada": "La cuarta fecha cerró el campeonato con Camwy en lo más alto, seguido por Regatas Rawson y Náutico.",
-   "cuerpo": [
-    "Gaiman fue sede de la cuarta y última fecha del Campeonato Provincial de Canotaje, organizada en conjunto por Regatas Rawson, Bigornia, Camwy Kayak y Náutico de Madryn.",
-    "En la Copa Challenger por clubes ganó Camwy Kayak con 1.769 puntos, seguido por Regatas Rawson con 1.255 y Náutico con 636.",
-    "Entre los resultados de la fecha, en K1 masculino A ganó Alejandro Russo, por delante de Lisandro Granieri y Lucio Broccolato; en K1 femenino se impuso Laila Hughes, y en 520 masculino A, Matías Wawryniuk."
-   ],
-   "arte": "valle",
-   "tema": "Canotaje"
-  },
-  {
-   "id": "los-aromos-trelew-rotura-canerias-tanque",
-   "fecha": "2026-11-29T21:07:08-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: una rotura de cañería puede dejar sin agua fría a vecinos del barrio Los Aromos",
-   "bajada": "La Cooperativa Eléctrica informó que sacó de servicio el tanque elevado del sector y que la reparación se hará durante la mañana del lunes.",
-   "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew, a través de su Área de Agua y Cloacas, detectó la rotura de un caño que alimenta el tanque elevado del barrio Los Aromos. Por eso se interrumpió de forma preventiva el bombeo y el tanque quedó transitoriamente fuera de servicio.",
-    "Como consecuencia, durante la noche podría faltar agua fría en las viviendas cuyo suministro depende directamente del tanque. La Cooperativa pidió a los vecinos hacer un uso cuidadoso del agua.",
-    "Este lunes se trabajará en el terreno para ubicar con precisión el punto de la rotura y repararlo. Según las previsiones del área técnica, el servicio se normalizará durante la mañana, cuando terminen los trabajos y vuelva a funcionar el tanque."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicios"
-  },
-  {
-   "id": "ader-huerta-comunitaria-discapacidad-rawson",
-   "fecha": "2026-11-29T20:07:58-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: jornada de huerta comunitaria con personas con discapacidad en el invernadero de ADER",
-   "bajada": "Hubo teoría, riego, siembra e hidroponía, y los participantes se llevaron plantines de tomate; habrá otra edición en diciembre.",
-   "cuerpo": [
-    "La Agencia de Desarrollo Económico de Rawson (ADER) y la Dirección General de Atención Integral a la Persona con Discapacidad hicieron una jornada de huerta comunitaria. Empezó con una charla sobre técnicas para producir en macetas, jardines y chacras, y siguió con una recorrida por el invernadero de ADER.",
-    "En la parte práctica se conocieron sistemas de riego, plantación, siembra e hidroponía, y los participantes se fueron con plantines de tomate para seguir produciendo en sus casas. El técnico Lucas Cabrera explicó las alternativas y el funcionamiento del invernadero.",
-    "El taller surgió del área de Proyectos Productivos de ADER y tendrá una nueva edición en diciembre, abierta al público, con cupo estimado de 30 personas."
-   ],
-   "arte": "valle",
-   "tema": "Producción"
-  },
-  {
-   "id": "luque-gaiman-dique-ameghino-recorrida",
-   "fecha": "2026-11-29T20:07:57-03:00",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "titulo": "Luque recorrió Gaiman y el Dique Florentino Ameghino y criticó a la gestión provincial",
-   "bajada": "El diputado nacional dialogó con vecinos y visitó un emprendimiento productivo; cuestionó la convocatoria a dos elecciones municipales en tres meses.",
-   "cuerpo": [
-    "El diputado nacional Juan Pablo Luque visitó Gaiman y el Dique Florentino Ameghino, donde se reunió con vecinos y recorrió un emprendimiento productivo. Entre los problemas planteados aparecieron el empleo, los servicios, la atención sanitaria y la falta de políticas para impulsar el turismo y la producción locales.",
-    "Luque se refirió al malestar de los gaimenses por la convocatoria a dos elecciones municipales en tres meses: \"Es lamentable que haya capacidad de organizar dos elecciones en poco tiempo, pero para reforzar el sistema público de salud y atender las necesidades básicas, el presupuesto y las ideas escasean\".",
-    "También advirtió sobre la falta de oportunidades para los jóvenes: \"Este gobierno está condenando a la gente al exilio de sus tierras\". Se abordaron además las dificultades de familias con personas con discapacidad para acceder a atención sanitaria y medicamentos."
-   ],
-   "arte": "valle",
-   "tema": "Política"
-  },
-  {
-   "id": "cai-eliminado-escorpion-regional-amateur",
-   "fecha": "2026-11-29T20:07:56-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "La CAI quedó afuera del Regional Amateur: perdió por penales ante Escorpión",
-   "bajada": "El equipo comodorense ganó 1 a 0 en Río Gallegos, igualó la serie 2-2 y cayó 3 a 2 en la definición desde los doce pasos.",
-   "cuerpo": [
-    "La Comisión de Actividades Infantiles (CAI) fue eliminada de las semifinales del Torneo Regional Amateur por Escorpión de Río Gallegos. Tras perder 2 a 1 la ida en Comodoro, ganó 1 a 0 de visitante y llevó la serie a los penales, donde Escorpión se impuso 3 a 2.",
-    "El equipo de Río Gallegos accedió así a la final de la Región Patagonia. Para Comodoro, el sueño de volver a tener un equipo en la tercera categoría del fútbol argentino deberá esperar, al menos, un año más."
-   ],
-   "arte": "cancha",
-   "tema": "Regional Amateur"
   },
   {
    "id": "hospital-humphreys-14-respiradores",

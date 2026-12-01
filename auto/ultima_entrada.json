@@ -1,104 +1,102 @@
 {
  "notas": [
   {
-   "id": "esquel-licitacion-pala-retroexcavadora",
+   "id": "issys-elecciones-quiroga-gayone",
    "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Obras municipales",
-   "titulo": "Esquel abrió las ofertas para comprar una pala cargadora y una retroexcavadora 0 km",
-   "bajada": "Cinco oferentes se presentaron a la Licitación Pública 10/2026 de la Municipalidad, con un presupuesto oficial de 240 millones de pesos.",
+   "ciudad": "Provincia",
+   "tema": "ISSyS",
+   "titulo": "Elecciones del ISSyS: Quiroga se adjudicó el triunfo entre los activos y Gayone entre los pasivos",
+   "bajada": "Los resultados son preliminares: el escrutinio definitivo se hará el martes para los pasivos y el miércoles para los activos, en Rawson.",
    "cuerpo": [
-    "La Municipalidad de Esquel realizó este lunes la apertura de sobres de la Licitación Pública 10/2026 para adquirir dos máquinas viales 0 km. Se presentaron cinco oferentes y el presupuesto oficial es de 240 millones de pesos.",
-    "Según el pliego, se comprará una pala cargadora frontal articulada, que se destinará a la Planta de Tratamiento de Residuos Sólidos Urbanos (GIRSU), y una retroexcavadora 4x4 para la Secretaría de Espacios Públicos y Gestión Ambiental. Las unidades servirán para movimiento de suelo en obras de adoquinado, zanjeo para obras de gas y otras intervenciones de infraestructura.",
-    "El pliego contempla la Ordenanza 119/17 de Compre Local y exige que el adjudicatario garantice servicio técnico oficial en la ciudad. Ahora la Comisión Municipal de Pre-Adjudicación analizará las propuestas y emitirá el dictamen en breve.",
-    "El secretario general de Intendencia, Juan Ripa, destacó que la gestión del intendente Matías Taccetta invierte en maquinaria que no se renovaba hacía 20 años, y recordó compras anteriores como una motoniveladora, un camión barredor y un hidroelevador."
+    "Guillermo Quiroga, secretario general de ATE Chubut y candidato de la Lista Verde, se adjudicó el triunfo en la elección del vocal por los afiliados activos del Instituto de Seguridad Social y Seguros (ISSyS), con una diferencia de unos 200 votos. Lo acompañan como suplentes Cecilia Ivana Ocampo y Ricardo Antonio Chemin.",
+    "Por el sector pasivo, las primeras tendencias indican que se impuso Blanca Rosalía Gayone, de la Lista Blanca, con Víctor Hugo Pérez y Norma Solís Jones como suplentes. La Junta Electoral todavía no difundió resultados oficiales.",
+    "La votación se hizo de 9 a 16 en 138 mesas distribuidas en Chubut y en la Ciudad de Buenos Aires, con más de 71 mil afiliados habilitados. En el sector activo compitieron siete listas y en el pasivo, cuatro.",
+    "El escrutinio definitivo del sector pasivo será el martes y el del activo el miércoles, en Rawson, y recién entonces quedarán oficializados los resultados."
    ],
-   "foto": "obra",
+   "foto": "politica",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-11-30-19-55-0-taccetta-seguimos-equipando-nuestro-municipio-con-equipos-pesados"
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://canal12web.com/el-sector-de-quiroga-se-adjudico-el-triunfo-en-las-elecciones-del-issys-mientras-continua-el-escrutinio/"
   },
   {
-   "id": "trochita-noche-museos-comarca-andina",
-   "sec": "turismo",
-   "ciudad": "El Maitén",
-   "tema": "La Trochita",
-   "titulo": "El Museo Ferroviario de El Maitén sumó a La Trochita a la primera Noche de los Museos de la Comarca Andina",
-   "bajada": "Con un juego de mensajes en código Morse, el museo recibió a numerosos visitantes interesados en la historia del tren centenario.",
-   "cuerpo": [
-    "El Viejo Expreso Patagónico, dependiente del Gobierno del Chubut, participó de la primera edición de La Noche de los Museos en la Comarca Andina. Abrieron sus puertas los museos de El Bolsón, Lago Puelo, El Hoyo, Cholila y El Maitén, con actividades especiales y recorridos para grandes y chicos.",
-    "En El Maitén, el Museo Ferroviario propuso la actividad \"Mensaje secreto en el museo\": un antiguo mensaje telegráfico de 1945, que llegó incompleto y nunca se pudo descifrar, que el público debía resolver usando código Morse. La guía María Luisa Osinaga explicó que, junto a las vías de La Trochita, funcionaba un sistema telegráfico clave para coordinar y dar seguridad al servicio.",
-    "El desafío final llevó a los participantes al exterior, a buscar una luz que parpadeaba desde los talleres ferroviarios. Al terminar, cada uno recibió un boleto para subir a La Trochita."
-   ],
-   "foto": "tren",
-   "arte": "tren",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-18-5-0-la-trochita-fue-protagonista-de-la-noche-de-los-museos-en-la-cordillera"
-  },
-  {
-   "id": "rawson-bomberos-cuatro-incendios-24-horas",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Bomberos",
-   "titulo": "Bomberos de Rawson atendieron cuatro incendios y un rescate en una sola jornada",
-   "bajada": "Hubo fuego en pastizales, en el lateral de un taller mecánico y en un vehículo; además liberaron a un gato atrapado en una reja.",
-   "cuerpo": [
-    "El Cuerpo de Bomberos Voluntarios de Rawson tuvo una jornada de 24 horas con intervenciones consecutivas: incendios de pastizales, un foco ígneo en el lateral de un taller mecánico, un incendio vehicular y el rescate de un gato.",
-    "El primer llamado llegó cerca de las 8 en calle Tomás Thomas, en el Área 16, por un gato que había quedado atrapado en una reja perimetral. Una dotación con el jefe del Cuerpo Activo, subcomandante Mariano Izquierdo, lo liberó y lo entregó a su dueña, con intervención de la Unidad Fiscal Especializada en Ambiente y Delitos contra Animales y el acompañamiento de una veterinaria.",
-    "Las causas de los incendios quedaron sujetas a investigación y no se descartó ninguna hipótesis. En algunos casos no se pudo determinar un origen en el momento, y los peritajes pueden retomarse con luz natural."
-   ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "origen": "https://canal12web.com/bomberos-de-rawson-intervinieron-en-cuatro-incendios-y-en-el-rescate-de-un-gato-en-solo-24-horas/"
-  },
-  {
-   "id": "madryn-academia-bach-6-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura",
-   "titulo": "La Academia Bach de Buenos Aires llega a Puerto Madryn el 6 de diciembre",
-   "bajada": "Se presentará a las 21.30 en la Parroquia Sagrado Corazón de Jesús, junto al Coro Estable Municipal.",
-   "cuerpo": [
-    "La Subsecretaría de Cultura de Puerto Madryn invita al concierto de la Academia Bach de Buenos Aires, que será el domingo 6 de diciembre a las 21.30 en la Parroquia Sagrado Corazón de Jesús (Belgrano 292), junto al Coro Estable Municipal.",
-    "El programa incluye una cantata de Johann Sebastian Bach y obras para solistas y ensamble instrumental. El Coro Estable, dirigido por el maestro Diego Lacunza, interpretará la Cantata BWV 196 junto al barítono Víctor Torres, que participa por primera vez.",
-    "La Academia fue fundada en 1983 por Mario Videla y difunde la obra de Bach con conciertos, publicaciones y actividades abiertas. El encuentro busca fortalecer el intercambio artístico entre músicos de Buenos Aires y de Madryn."
-   ],
-   "foto": "musica",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.diariojornada.com.ar/428001/espectaculos/la_academia_bach_de_buenos_aires_se_presentara_en_madryn"
-  },
-  {
-   "id": "comodoro-paseo-gastronomico-vieja-usina",
+   "id": "scpl-audiencia-publica-aumento-tarifas",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Paseo gastronómico",
-   "titulo": "Comodoro inauguró \"La Vieja Usina\", un paseo gastronómico frente al mar en Km. 5",
-   "bajada": "La primera edición se hizo el fin de semana, con foodtrucks de emprendedores, en un espacio ligado al patrimonio ferroviario del barrio.",
+   "tema": "Tarifas SCPL",
+   "titulo": "Convocan a audiencia pública por un nuevo aumento de tarifas de la SCPL el 11 de diciembre",
+   "bajada": "La cooperativa pidió actualizar energía, alumbrado, agua y saneamiento; para la luz residencial el ajuste sería de 11,80%.",
    "cuerpo": [
-    "La Municipalidad, a través de Comodoro Turismo, lanzó el paseo gastronómico \"La Vieja Usina\" en el barrio Km. 5, en la zona norte de la ciudad. La primera edición fue este fin de semana y se presenta como un nuevo espacio de encuentro frente al mar que revaloriza el patrimonio histórico y ferroviario del lugar.",
-    "El paseo reúne propuestas de emprendedores en foodtrucks, como un segmento del Festín de Sabores, y eventualmente podrá sumar artesanos, productores y espectáculos. Se suma a los espacios del Liceo, la Plaza San Martín, el Parque de la Ciudad y la Feria de Maricultores de Caleta Córdova. Próximamente se sumará otro a la salida del barrio, antes del ingreso a las playas del sector norte y al Área Natural Protegida Rocas Coloradas.",
-    "El gerente ejecutivo de Comodoro Turismo, Eduardo Carrasco, valoró \"el esfuerzo de los emprendedores gastronómicos\" y recordó que Km. 5 integra el circuito \"Barrios con Encanto\", declarado por ordenanza por su valor patrimonial vinculado al Ferrocarril."
+    "El Ente de Control de los Servicios Públicos (ENCOSEP) de Comodoro convocó a una audiencia pública para evaluar el pedido de actualización tarifaria de la Sociedad Cooperativa Popular Limitada (SCPL). Será el viernes 11 de diciembre, a las 10, en el Ceptur.",
+    "El pedido abarca energía eléctrica, alumbrado público, agua y saneamiento, por variaciones en los costos no controlados por la prestadora. Según el ente, un usuario residencial con 250 kWh mensuales tendría un aumento de 11,80% y la categoría comercial, de 17,72%. En agua y saneamiento la adecuación solicitada es de 21,50%.",
+    "Ezequiel García asumirá la presidencia del ente y estará a cargo del procedimiento. \"Son variables que tienen que ver con las paritarias, fundamentalmente la mano de obra, y los índices de precios mayoristas de distintos insumos\", explicó sobre los componentes del pedido."
    ],
-   "foto": "puerto",
-   "arte": "mar",
+   "foto": "ciudad",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428006/economia/convocan_a_audiencia_publica_por_nuevo_aumento_de_las_tarifas_de_la_scpl"
+  },
+  {
+   "id": "comodoro-laboratorio-geotecnica-equipamiento",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Cerro Hermitte",
+   "titulo": "Comodoro: el intendente recorrió el Laboratorio de Geotécnica con nuevo equipamiento para evaluar riesgos del suelo",
+   "bajada": "El equipamiento se incorporó por un convenio entre el Municipio, la UNPSJB y Comodoro Conocimiento.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili recorrió el Laboratorio de Geotécnica de la Facultad de Ingeniería de la UNPSJB, donde supervisó el equipamiento incorporado mediante un convenio entre el Municipio, la universidad y el Ente Comodoro Conocimiento. Lo acompañó el titular del ente, Rubén Zárate.",
+    "Macharashvili celebró el cierre de esta primera etapa, que permite estudiar componentes de distintas zonas y determinar grados de riesgo y comportamiento del suelo. \"Esto agiliza y acorta los plazos de entrega de datos\", dijo, y señaló que el equipamiento es único en el país.",
+    "Zárate explicó que las herramientas quedarán a disposición del Ejecutivo local para avanzar en un sistema de alerta temprana, con diagnósticos que antes demoraban hasta diez meses. Aclaró que el programa excede los análisis del desplazamiento de suelo en el Cerro Hermitte e incluirá aspectos hídricos, marítimos y del ecosistema de la ciudad."
+   ],
+   "foto": "universidad",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/11/othar-superviso-el-nuevo-equipamiento-tecnologico-para-evaluar-riesgos-en-la-ciudad.html"
+  },
+  {
+   "id": "km3-radar-pasivos-ambientales-informes",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Pasivos ambientales",
+   "titulo": "Pasivos ambientales en Km. 3: la organización RADAR pide los informes técnicos",
+   "bajada": "El pedido surge tras los dichos del secretario de Ambiente provincial, Juan José Rivera, quien sostuvo que el pasivo no alcanzaría la costa.",
+   "cuerpo": [
+    "La organización RADAR solicitó información para dimensionar el impacto de los pasivos ambientales de Km. 3, en Comodoro, y verificar qué trabajos se ejecutaron. Su director, Nicolás Coluccio, explicó que el pedido responde a una declaración del secretario de Ambiente provincial, Juan José Rivera.",
+    "\"Nos pareció importante y oportuno solicitar toda la información para poder evaluar y constatar esto que dijo el funcionario\", expresó Coluccio, y aclaró que la entidad no afirma que haya contaminación marina comprobada, sino que busca los informes que permitan descartarla.",
+    "Recordó que el predio fue primero terminal marítima de embarque de crudo y luego playa de almacenamiento de combustibles líquidos, y que los afloramientos en la costa responden a años de operaciones hidrocarburíferas. Admitió que en los últimos años hubo medidas paliativas, pero pidió ver la documentación técnica."
+   ],
+   "foto": "petroleo",
+   "arte": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/11/pasivos-km-3-radar-informes-tecnicos-riesgo-pozos-inactivos.html"
+  },
+  {
+   "id": "bowen-octavo-local-mdf-comodoro",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Elecciones 2027",
+   "titulo": "Bowen inauguró en Comodoro el octavo local de Chubut Futuro y el MDF",
+   "bajada": "El intendente de Dolavon y precandidato a gobernador habló ante más de 150 militantes.",
+   "cuerpo": [
+    "El intendente de Dolavon y precandidato a gobernador, Dante Bowen, inauguró el lunes en Comodoro el octavo local de campaña de Chubut Futuro y el Movimiento Derecho al Futuro (MDF) en la provincia, con más de 150 militantes políticos, sindicales y sociales. Estuvieron también Gustavo Fita, Renata Hiller y Juan Humberto Calo.",
+    "Bowen planteó la necesidad de una alternativa que enfrente al Gobierno nacional y al gobernador Ignacio Torres: \"Chubut no necesita un gobernador que administre el ajuste de Milei. Necesita un gobierno que defienda nuestros recursos, genere trabajo y ponga la riqueza de esta provincia al servicio de su pueblo\".",
+    "Sobre la unidad del peronismo, dijo que \"no puede ser un acuerdo entre cuatro dirigentes\" y que debe expresar un proyecto colectivo."
+   ],
+   "foto": "politica",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/11/paseo-gastronomico-en-comodoro-rivadavia-km-5.html"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-11-30-20-18-0-a-salon-lleno-dante-bowen-inauguro-el-octavo-local-del-mdf-y-chubut-futuro-en-comodoro-rivadavia"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428004/policiales/murio_paco_el_joven_de_21_anos_que_sufrio_graves_quemaduras_en_un_incendio",
-  "https://www.diariojornada.com.ar/428003/magazine/la_cooperativa_finalizo_el_ciclo_de_charlas_en_la_escuela_politecnica",
-  "https://www.diariojornada.com.ar/427997/economia/presentan_mas_de_20_lineas_de_financiamiento_para_la_produccion_chubutense",
-  "https://www.opisantacruz.com.ar/2026/11/30/la-fiscalia-acuso-a-cristina-kirchner-de-liderar-un-esquema-de-lavado-hotelero/",
-  "https://www.elchubut.com.ar/policiales/2026-11-30-18-56-0-joven-aparecio-con-una-oreja-a-medio-amputar-en-un-centro-asistencial-de-barrio-de-trelew",
-  "https://www.elchubut.com.ar/rawson/2026-11-30-18-14-0-comenzo-las-inscripciones-para-el-curso-de-instalaciones-sanitarias-y-de-gas",
-  "https://www.eldiarioweb.com/2026/11/sanchez-renuncia-como-lider-del-psoe-tras-la-derrota-electoral/",
-  "https://www.eldiarioweb.com/2026/11/la-seleccion-argentina-de-basquet-clasifico-al-mundial-de-qatar-2027/",
-  "https://canal12web.com/este-martes-comienza-el-servicio-de-guardavidas-en-playa-union/",
-  "https://canal12web.com/comienza-el-juicio-contra-la-mujer-acusada-de-envenenar-a-un-hombre-para-encubrir-a-su-hijo/",
-  "https://canal12web.com/el-dolar-y-el-riesgo-pais-cerraron-noviembre-al-alza/",
-  "https://cholilaonline.ar/2026/11/guardavidas-en-playa-union-temporada-verano.html",
-  "https://cholilaonline.ar/2026/11/gimnasio-de-rehabilitacion-en-rawson-kinarr.html",
-  "https://cholilaonline.ar/2026/11/ader-y-la-universidad-del-chubut-acordaron-practicas-para-estudiantes-y-capacitaciones-para-la-comunidad.html"
+  "https://www.diariojornada.com.ar/428005/politica/guillermo_quiroga_se_adjudico_el_triunfo_en_seros",
+  "https://www.elchubut.com.ar/espectaculos/2026-11-30-8-28-0-mirtha-legrand-no-tendria-muchas-ganas-de-volver-a-la-tele",
+  "https://www.elchubut.com.ar/esquel/2026-11-29-20-48-0-destacan-el-funcionamiento-del-modulo-2-del-relleno-sanitario-y-la-mejora-ambiental-en-la-planta",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-encontro-una-moto-en-un-baldio-mientras-sacaba-a-pasear-a-sus-perros/",
+  "https://www.madrynahora.com/chubut/chubut-lanzo-mas-de-20-lineas-de-credito-junto-al-banco-nacion-y-el-cfi-para-potenciar-la-inversion-y-el-empleo/",
+  "https://canal12web.com/confirman-una-multa-de-unos-223-millones-por-demora-en-la-entrega-de-un-0-km-en-comodoro-rivadavia/",
+  "https://canal12web.com/un-sismo-de-magnitud-4-0-se-registro-en-la-patagonia-este-lunes/",
+  "https://canal12web.com/encontraron-el-cuerpo-sin-vida-de-un-medico-en-la-guardia-del-hospital-regional-de-comodoro-rivadavia/",
+  "https://cholilaonline.ar/2026/11/licitacion-esquel-maquinaria-vial-240-millones.html",
+  "https://cholilaonline.ar/2026/11/faltantes-de-insumos-clave-contra-el-vih.html"
  ]
 }
