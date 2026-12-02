@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "pobreza-43-uca-tercer-trimestre",
+   "fecha": "2026-12-02T20:10:44-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "La pobreza llegó al 43,4% en el tercer trimestre de 2026, según la UCA",
+   "bajada": "La indigencia subió del 6,8% al 9,8% en la comparación interanual, de acuerdo con la Encuesta de la Deuda Social Argentina.",
+   "cuerpo": [
+    "La pobreza alcanzó al 43,4% de la población en el tercer trimestre de 2026, según la Encuesta de la Deuda Social Argentina de la Universidad Católica Argentina. Es 7,1 puntos más que el 36,3% del mismo período de 2025 y un nivel similar al de 2022. La indigencia pasó del 6,8% al 9,8%.",
+    "El director del Observatorio de la Deuda Social, Agustín Salvia, señaló que \"el gran problema de la pobreza estructural en el país es la falta de inversión y la falta de creación de empleo con mayor productividad y mejores ingresos\". El estudio es independiente de las mediciones del Indec.",
+    "El 66,9% de los hogares presenta al menos una carencia estructural y el 31,3% acumula tres o más. La pobreza multidimensional subió del 33,8% al 38,3%."
+   ],
+   "arte": "ciudad",
+   "tema": "Pobreza"
+  },
+  {
+   "id": "finales-hockey-valle-madryn",
+   "fecha": "2026-12-02T20:10:43-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Las finales del Torneo Oficial de hockey del Valle se juegan este fin de semana en Madryn",
+   "bajada": "Todas las categorías definirán a sus campeones en la cancha del Puerto Madryn Rugby Club.",
+   "cuerpo": [
+    "Este fin de semana se conocerán los campeones del Torneo Oficial 2026 de la Asociación de Hockey del Valle del Chubut. Todas las finales se jugarán en la cancha del Puerto Madryn RC.",
+    "El sábado se definirán las divisiones juveniles. En la Línea A, Trelew RC y CEC jugarán la Sub 14, y Puerto Madryn RC y Patoruzú, las Sub 16 y Sub 19. En la Línea B, Lobas e Indias definirán las Sub 14 y Sub 16, y Patoruzú B y Master Black jugarán por el título en Veteranas.",
+    "El domingo, desde las 11, jugarán Intermedia el local y Germinal; a las 13, Primera Damas, otra final entre Puerto Madryn RC y Patoruzú; y a las 15, la final de Caballeros, con clásico entre Bigornia y Germinal. Al terminar habrá entrega de premios."
+   ],
+   "arte": "cancha",
+   "tema": "Hockey",
+   "sinFoto": true
+  },
+  {
+   "id": "testeos-vih-sifilis-plaza-rawson",
+   "fecha": "2026-12-02T20:10:42-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: el Hospital Santa Teresita hizo testeos gratuitos de VIH y sífilis en la plaza",
+   "bajada": "La jornada por el Día Mundial de la Lucha contra el VIH incluyó el estreno del vacunatorio móvil del hospital.",
+   "cuerpo": [
+    "En el marco del Día Mundial de la Lucha contra el VIH, el Hospital Subzonal Santa Teresita realizó este miércoles una jornada de testeos rápidos y gratuitos en la Plaza Guillermo Rawson, de 9 a 13 horas. La actividad incluyó el estreno del vacunatorio móvil.",
+    "Hubo testeos voluntarios y confidenciales de VIH y sífilis, vacunación y difusión de información sobre las vías de transmisión y la importancia del diagnóstico temprano. Participaron trabajadoras comunitarias, el equipo del área externa del hospital y la coordinadora de Juventud del Municipio, Florencia di Nápoli.",
+    "La coordinadora del vacunatorio central, Gabriela Antillanca, explicó que los controles pueden hacerse todos los días en los centros de salud y en el hospital, y que la idea es armar un cronograma para llevar estas jornadas a los distintos barrios de Rawson."
+   ],
+   "arte": "ciudad",
+   "tema": "VIH"
+  },
+  {
+   "id": "vacunacion-antirrabica-playa-union",
+   "fecha": "2026-12-02T20:10:41-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: campaña gratuita de vacunación antirrábica este jueves en Playa Unión",
+   "bajada": "Será de 11:30 a 15 en las oficinas municipales del balneario, y el viernes habrá otra jornada en la Plaza Guillermo Rawson.",
+   "cuerpo": [
+    "La Dirección de Veterinaria y Saneamiento de la Municipalidad de Rawson realizará mañana, jueves 3 de diciembre, una campaña gratuita de vacunación antirrábica en las Oficinas Municipales de Playa Unión, de 11:30 a 15 horas.",
+    "Se recordó que la vacuna es obligatoria desde los tres meses de edad, se aplica una vez al año y no tiene costo. Los perros deben concurrir con correa y bozal, y los gatos, en caniles o mochilas transportadoras.",
+    "\"Invitamos a todos los vecinos a acercarse con sus perros o gatos. Cuidar la salud de nuestras mascotas también es cuidar la salud de toda la comunidad\", dijo el director de Veterinaria y Saneamiento, Sergio Villagrán. El viernes 4 habrá una nueva jornada, también de 11:30 a 15, en la Plaza Guillermo Rawson."
+   ],
+   "arte": "playa",
+   "tema": "Rabia"
+  },
+  {
+   "id": "72-nuevos-agentes-policia-rawson",
+   "fecha": "2026-12-02T20:10:40-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "La Policía del Chubut entregó despachos a 72 nuevos agentes en Rawson",
+   "bajada": "Con el acto realizado en el gimnasio del Club Germinal terminó el ciclo lectivo 2026 de formación de agentes en la capital provincial.",
+   "cuerpo": [
+    "El Ministerio de Seguridad y Justicia acompañó este miércoles la ceremonia de entrega de despachos a 72 nuevos agentes de la Policía del Chubut. Fue en el Gimnasio Don Luis González del Club Germinal, que estuvo colmado de familiares y allegados de los egresados.",
+    "El acto fue encabezado por el ministro de Seguridad y Justicia, Héctor Iturrioz, y por el jefe de la fuerza, comisario general Andrés García. También participaron los subsecretarios Rodrigo Miquelarena (Justicia) y Eduardo \"Lalo\" Pérez (Protección Ciudadana), el subjefe Mauricio Zabala y integrantes de la Plana Mayor.",
+    "Durante la ceremonia se valoró el esfuerzo de los egresados y la importancia de una formación profesional sólida. Desde el Ministerio señalaron que los 72 nuevos efectivos refuerzan las tareas de prevención y seguridad en el territorio provincial."
+   ],
+   "arte": "ciudad",
+   "tema": "Policía del Chubut"
+  },
+  {
    "id": "esquel-voley-proyecto-gimnasio-propio",
    "fecha": "2026-12-02T19:08:30-03:00",
    "sec": "deportes",
@@ -1237,83 +1313,6 @@
    ],
    "arte": "escuela",
    "tema": "VIH"
-  },
-  {
-   "id": "issys-gayone-representante-pasivos",
-   "fecha": "2026-12-02T03:07:56-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Blanca Gayone ganó por 47 votos la elección de los pasivos en el ISSyS",
-   "bajada": "Tras el recuento definitivo, la candidata de la Lista Blanca superó a Alicia Pope y ocupará la vocalía de jubilados y pensionados en el Directorio del organismo.",
-   "cuerpo": [
-    "Blanca Gayone se impuso en la elección para renovar la vocalía del sector pasivo en el Instituto de Seguridad Social y Seguros (ISSyS) luego del recuento definitivo. La candidata de la Lista Blanca sumó 1.116 votos (37,5%) y superó por 47 a Alicia Pope, de la Lista Fucsia, que en el escrutinio provisorio del lunes había quedado a solo tres votos cuando faltaban computar cinco mesas.",
-    "Al cierre del recuento faltaban dos mesas, pero no alteraban el resultado. Así quedó definida la representación de jubilados y pensionados en el Directorio.",
-    "En la categoría Activos ya había ganado Guillermo Quiroga con la Lista Verde, que obtuvo 2.002 votos (24%) de los 8.350 emitidos, 150 más que Paola Etcheverry, de la Lista Azul. Quiroga planteó profundizar los reclamos por las prestaciones de Seros, ampliar la oferta de médicos y especialistas, sobre todo en Comodoro Rivadavia y la zona sur, y avanzar en mecanismos para evitar el cobro de plus a los afiliados."
-   ],
-   "arte": "banco",
-   "tema": "Elecciones ISSyS"
-  },
-  {
-   "id": "puerto-madryn-11-alcoholemias-fin-de-semana",
-   "fecha": "2026-12-02T03:07:55-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: 11 alcoholemias positivas y un choque contra tres autos estacionados en el fin de semana",
-   "bajada": "El jefe de la Unidad Regional informó el balance de los controles. El caso más grave dejó tres vehículos dañados y un poste de luz derribado, sin heridos.",
-   "cuerpo": [
-    "El último fin de semana en Puerto Madryn se detectaron 11 conductores con alcoholemia positiva, según el balance que brindó el jefe de la Unidad Regional de Policía, comisario mayor Rodrigo Williams.",
-    "El hecho con más daños materiales ocurrió en Necochea y Manuel de Castro, donde un hombre que manejaba un Nissan Tiida con 1,7 de alcohol en sangre chocó tres vehículos estacionados y sin ocupantes: un Peugeot 208, un Renault Oroch y una Volkswagen Suran. No hubo lesionados, pero el auto también derribó un poste de luz y fue necesaria la intervención de personal de Servicoop para restablecer el servicio eléctrico.",
-    "En otro caso, un patrullero que se dirigía a una urgencia con sirenas y balizas encendidas fue embestido por detrás por un motociclista que arrojó 1,47 de alcohol en sangre. Además, personal del GRIM demoró a un motociclista que circulaba en zigzag, sin poder mantener el equilibrio y con una botella de cerveza en la mano, y se comprobó que tenía una graduación alcohólica muy alta.",
-    "En todos los operativos colaboró personal de tránsito municipal, que realizó las mediciones con alcoholímetros."
-   ],
-   "arte": "ruta",
-   "tema": "Alcohol al volante"
-  },
-  {
-   "id": "riesgo-pais-supero-1000-puntos",
-   "fecha": "2026-12-02T02:10:36-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "El riesgo país volvió a superar los 1.000 puntos tras una nueva caída de los bonos",
-   "bajada": "El indicador subió más del 3% y se ubicó en 1.004 unidades; el Gobierno lo atribuye al temor de los inversores sobre el futuro político.",
-   "cuerpo": [
-    "El riesgo país volvió a superar los 1.000 puntos este martes, al ubicarse en 1.004 unidades en la apertura de los mercados, en medio de una nueva caída de los títulos públicos nacionales.",
-    "El Gobierno nacional sostiene que el comportamiento del riesgo soberano responde sobre todo al temor de los inversores sobre el futuro político del país y descarta que haya dudas sobre el rumbo del plan económico.",
-    "El dólar oficial abrió sin cambios, a 1.580 pesos para la compra y 1.630 para la venta; el mayorista, a 1.601 y 1.610. Además, la producción manufacturera volvió a retroceder y quedó 12% por debajo de los niveles de 2022 y 2023."
-   ],
-   "arte": "banco",
-   "tema": "Economía"
-  },
-  {
-   "id": "colmena-10-anios-puerto-madryn",
-   "fecha": "2026-12-02T02:10:35-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Colmena cumplió 10 años en Puerto Madryn con música, teatro y feria de emprendedores",
-   "bajada": "El espacio cultural festejó el domingo 29 de noviembre en su sede de 9 de Julio 367.",
-   "cuerpo": [
-    "Colmena celebró sus diez años en Puerto Madryn con una jornada de música, teatro, actividades para las infancias y una feria de emprendedores que reunió a artistas, integrantes y vecinos. El festejo fue el domingo 29 de noviembre en su sede de 9 de Julio 367.",
-    "En un discurso, sus integrantes repasaron la historia del espacio: nació en una casa alquilada de la calle San Martín, pasó por una casona en Alvear y 9 de Julio y hoy funciona en su actual sede. \"Colmena es una casa en el sentido más real de la palabra\", expresaron.",
-    "Actualmente reúne a más de 40 emprendedoras y emprendedores en su tienda, trabaja con un equipo organizado en comisiones y está constituida como Asociación Civil. También reconocieron que sostener un proyecto colectivo no es sencillo, por las decisiones consensuadas y las cuentas en contextos económicos difíciles."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "chubut-medicamentos-400-por-ciento",
-   "fecha": "2026-12-02T02:10:34-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut entrega un 400% más de medicamentos y compró 50% más a un costo 42% menor",
-   "bajada": "El secretario de Salud, Sergio Wisky, atribuyó los resultados a una reorganización de las compras y a la planificación del abastecimiento.",
-   "cuerpo": [
-    "La entrega de medicamentos en el sistema público de salud de Chubut creció un 400% desde el inicio de la actual gestión, en un contexto de mayor demanda y de prestaciones que antes se cubrían por otros mecanismos. Lo afirmó el secretario de Salud, Sergio Wisky.",
-    "Entre los factores, el funcionario mencionó la salida del programa Remediar del sistema sanitario y la mayor presión sobre hospitales y centros de salud públicos. \"Nosotros cuando ingresamos gastábamos una determinada cantidad de medicamentos y ahora estamos entregando un 400% más\", señaló.",
-    "Según explicó, este año la Provincia logró comprar un 50% más de medicamentos a un costo 42% menor que el del año pasado, incluso con inflación, gracias a una nueva modalidad de gestión de las contrataciones.",
-    "Wisky agregó que en esta época del año, cuando solían registrarse problemas de disponibilidad, el sistema pudo sostener el stock: \"Este año, en esta época, habitualmente había dificultad de stock. No teníamos porque también se resolvió eso\"."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
   },
   {
    "id": "viento-canal-7-rawson-desprendimientos-evacuaron-personal",
