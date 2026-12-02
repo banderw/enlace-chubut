@@ -1,70 +1,104 @@
 {
  "notas": [
   {
-   "id": "trelew-pavimentacion-michael-jones",
+   "id": "embajadoras-lectura-madryn-sarmiento",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Obras en Trelew",
-   "titulo": "Trelew: esta semana empieza la pavimentación de la calle Michael Jones",
-   "bajada": "El intendente Gerardo Merino anunció que los primeros trabajos arrancarán en los próximos días. La obra unirá Oris de Roa, Scalabrini Ortiz y Musters.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Educación",
+   "titulo": "Dos alumnas de Madryn y Sarmiento fueron distinguidas como Embajadoras de la Lectura 2026",
+   "bajada": "Una nena de 11 años de la Escuela 158 de Puerto Madryn recibió una biblioteca de 100 libros para su escuela; otra alumna de 9, de Sarmiento, también fue reconocida.",
    "cuerpo": [
-    "Tras la entrega de viviendas del Procrear en Balcones del Valle, el intendente de Trelew, Gerardo Merino, anunció que durante esta semana comenzarán las primeras tareas de pavimentación de la calle Michael Jones.",
-    "La obra conectará Oris de Roa con Scalabrini Ortiz y, luego, con Musters. Según explicó Merino, se hace en el marco del desarrollo de un centro comercial en la zona, que crece y genera mucho tránsito, por lo que necesita pavimento para \"complementar y mejorar la red vial de nuestra ciudad\".",
-    "En los próximos días se darán a conocer recomendaciones para quienes circulan por el sector mientras avance la obra."
+    "Una alumna de 11 años de la Escuela 158 \"Padre Juan Muzio\" de Puerto Madryn fue elegida entre las 23 Embajadoras y Embajadores de la Lectura 2026, una distinción de la Fundación Leer. Recibió una mochila con 20 libros nuevos y una biblioteca de otros 100 ejemplares para su escuela, con el acompañamiento de Aluar e Infa.",
+    "También fue reconocida una alumna de 9 años de la Escuela 82 \"Juan María Gutiérrez\" de Sarmiento. La propuesta nacional reunió a 4.148 chicos y chicas de entre 6 y 17 años, que participaron de una expedición en la plataforma gratuita Desafío Leer, con lecturas de clásicos, trivias y misiones especiales.",
+    "Quienes completaron los cuatro niveles fueron nombrados Embajadores de la Lectura y entraron en el sorteo de premios. Desde la Fundación explicaron que la distinción valora el compromiso, la perseverancia, la práctica sostenida y la comprensión de lo que se lee."
    ],
-   "foto": "obra",
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.diariojornada.com.ar/428110/magazine/con_11_anos_gano_un_premio_de_lectura_y_recibio_100_libros_para_su_escuela"
+  },
+  {
+   "id": "un-juguete-para-navidad-solo-ana-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Navidad solidaria",
+   "titulo": "Madryn: el musical \"Solo Ana\" reunirá juguetes para chicos de comedores y merenderos",
+   "bajada": "La función será el viernes 11 de diciembre en el Cine Teatro Auditórium y la entrada es un juguete.",
+   "cuerpo": [
+    "Se presentó la sexta edición de \"Un Juguete para Navidad\", una iniciativa que reúne juguetes para niños y niñas de comedores y merenderos de Puerto Madryn para que reciban un regalo en Nochebuena. Forma parte del programa \"Acciones que se multiplican\" de Aluar y cuenta con el acompañamiento de CAMAD, Conciencia Colectiva, Infa, el Cine Teatro Auditórium, el Comedor Infantil, la Escuela de la Costa y la Fundación Aprender con Nativos Digitales.",
+    "La función del musical \"Solo Ana\", adaptación inspirada en el Diario de Ana Frank, será el viernes 11 de diciembre a las 22 en la Sala 1 del Auditórium, en 28 de Julio 129. La entrada consiste en donar un juguete nuevo o usado en excelente estado.",
+    "La obra se empezó a preparar en marzo con alumnos de primero a sexto año: diez jóvenes estarán en escena y sus compañeros se ocuparán de producción, técnica y organización. El texto es de Diego Cachaviliani, con dirección artística de Germán Pérez y dirección musical de Leandro Versacce. Como invitado especial participará Eduardo Bosio, tenor del Coro Estable del Teatro Colón, en el papel de Marco Ferretti."
+   ],
+   "foto": "escenario",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.diariojornada.com.ar/428105/magazine/un_musical_para_que_ningun_chico_se_quede_sin_regalo_en_navidad"
+  },
+  {
+   "id": "isfda-822-gaiman-edith-mac-donald",
+   "sec": "ultimas",
+   "ciudad": "Gaiman",
+   "tema": "Educación",
+   "titulo": "El Instituto de Formación Docente Artística N.º 822 de Gaiman pasó a llamarse Edith M. Mac Donald",
+   "bajada": "El acto de imposición del nombre se realizó el martes en el Gimnasio Municipal, con autoridades provinciales y municipales.",
+   "cuerpo": [
+    "El Instituto Superior de Formación Docente Artística (ISFDA) N.º 822 de Gaiman recibió el nombre de \"Edith M. Mac Donald\", en reconocimiento a su aporte a la historia educativa y cultural de la localidad y de la provincia. El acto se hizo el martes 1 de diciembre en el Gimnasio Municipal.",
+    "La iniciativa surgió en mayo, cuando se presentó el pedido ante el Ministerio de Educación con la idea de concretarlo durante los festejos del aniversario de Gaiman, en agosto. Después hubo un trabajo conjunto entre el Municipio, las autoridades del Instituto y el Ministerio, con la participación de la Dirección de Cultura municipal.",
+    "Estuvieron el ministro de Educación, Luis Punta; el ministro de Gobierno, Victoriano Eraso Parodi; la diputada provincial Sonia Cavagnini; el intendente de Gaiman, Raúl Ferrero, y el presidente del Concejo Deliberante, Jorge Caruso, entre otros funcionarios."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-2-15-31-0-se-impuso-el-nombre-de-edith-m-mac-donald-al-isfda-n-822-de-gaiman"
+  },
+  {
+   "id": "aerolineas-puerto-madryn-encuentro-aerocomercial",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Conectividad aérea",
+   "titulo": "Unas 14 aerolíneas analizan nuevas rutas para Puerto Madryn en un encuentro del sector",
+   "bajada": "El VI Encuentro Conjunto de Empresas Aerocomerciales reunió a representantes de compañías nacionales e internacionales para estudiar más frecuencias y destinos.",
+   "cuerpo": [
+    "Puerto Madryn recibió a representantes de unas 14 empresas aerocomerciales en el VI Encuentro Conjunto de Empresas Aerocomerciales, que se desarrolla hasta mañana. Lo organizan la Municipalidad y el Ente Mixto de Promoción Turística, con el acompañamiento del Ministerio de Turismo y Áreas Protegidas y Agencia Chubut.",
+    "El objetivo es sumar frecuencias, incorporar nuevas aerolíneas y posicionar a la ciudad como punto de conexión de la comarca. Se evalúan enlaces más allá de Buenos Aires, como Córdoba, Neuquén y Bahía Blanca. Se presentó además un observatorio con datos de demanda: el mercado regional representa más de 250.000 pasajeros potenciales si se suman Trelew, Rawson, Puerto Pirámides y otras localidades.",
+    "El intendente Gustavo Sastre dijo: \"Estamos contentos y esperanzados de poder incrementar frecuencias y la llegada de nuevas aerolíneas a Puerto Madryn\". Aclaró que todavía no hay fechas definidas, ya que primero las empresas deben evaluar las posibilidades comerciales."
+   ],
+   "foto": null,
    "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428102/politica/comienza_la_pavimentacion_en_michael_jones_entre_oris_de_roa_y_musters"
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://canal12web.com/nuevas-aerolineas-se-interesan-por-puerto-madryn-y-analizan-posibles-rutas-y-conexiones-aereas/"
   },
   {
-   "id": "alumni-cesped-sintetico-puerto-madryn",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Césped sintético",
-   "titulo": "Alumni tendrá cancha de césped sintético en Puerto Madryn",
-   "bajada": "El intendente Gustavo Sastre confirmó la obra durante una visita al club. Se hará en el marco del Plan Galina, junto al Gobierno del Chubut.",
+   "id": "comodoro-presupuesto-2027-subsidios-transporte-higiene",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Presupuesto municipal",
+   "titulo": "Comodoro destinará 102 mil millones de pesos en 2027 para subsidiar transporte y recolección",
+   "bajada": "El secretario de Economía hizo un balance de las tres audiencias públicas sobre el Presupuesto y la Tributaria 2027.",
    "cuerpo": [
-    "El intendente de Puerto Madryn, Gustavo Sastre, visitó el Club Alumni y compartió con dirigentes, socios y profesores la confirmación de que la cancha de fútbol 11 tendrá césped sintético.",
-    "El proyecto se hará dentro del Plan Galina, con participación del Gobierno del Chubut, Chubut Deportes y el propio club. Sastre destacó el trabajo articulado con el gobernador Ignacio Torres, Chubut Deportes y el secretario de Infraestructura provincial, Hernán Tórtola.",
-    "Alumni era el único club de Primera División de Puerto Madryn en la Liga del Valle que todavía no contaba con una cancha de estas características, y había lanzado una campaña pública para conseguirla.",
-    "Para la institución, la obra permitirá mejorar los entrenamientos y las condiciones para las categorías, los chicos, los jóvenes y las familias del club."
+    "El secretario de Economía y Finanzas de Comodoro Rivadavia, Fernando Barría, valoró las tres audiencias públicas del lunes: rendición de cuentas 2025, Ordenanza Tributaria 2027 y Presupuesto 2027. Aclaró que no son vinculantes, pero que el Ejecutivo toma nota de cada planteo.",
+    "Según explicó, el Municipio destinará 102 mil millones de pesos a cubrir los costos del transporte público, que usan entre 15 mil y 20 mil personas por día, y de la higiene urbana y recolección de residuos, que alcanza a todos los barrios.",
+    "\"Hay una decisión política tomada hace tiempo de acompañar a los vecinos\", dijo Barría, y agregó que se busca un equilibrio entre la actualización de tasas y tarifas y la capacidad de pago de las familias. Los reclamos de la comunidad se centraron en infraestructura barrial, mantenimiento de calles y cuidado de animales."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428097/deportes/alumni_tendra_su_cesped_sintetico_y_cumplira_un_sueno_historico"
-  },
-  {
-   "id": "brown-madryn-hummel-nueva-marca",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Guillermo Brown",
-   "titulo": "Guillermo Brown tendrá a Hummel como nueva marca de indumentaria",
-   "bajada": "El club presentó la alianza con la firma danesa, que reemplaza a Coach Argentina tras varios años.",
-   "cuerpo": [
-    "Guillermo Brown anunció a Hummel como su nueva marca oficial de indumentaria. El club dio la bienvenida a la firma danesa y destacó que el acuerdo es una oportunidad para seguir creciendo y fortalecer su prestigio.",
-    "La nueva indumentaria vestirá a los equipos y categorías del club y llegará con una nueva camiseta. Próximamente estará disponible en la Tienda Oficial, y los socios tendrán descuentos exclusivos.",
-    "El anuncio coincidió con la Asamblea General Ordinaria, en la que se aprobaron los balances y memorias de los ejercicios 2025 y 2026 y se designó Socios Honorarios a los Veteranos de Malvinas vinculados a la institución."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428096/deportes/brown_cambia_de_piel_hummel_sera_su_nueva_marca_oficial"
+   "foto": "ciudad",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/presupuesto-2027-en-comodoro-subsidios-tarifas-vecinos.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428109/deportes/neymar_revelo_que_en_su_salida_del_psg_influyeron_discusiones_con_mbappe",
-  "https://www.elchubut.com.ar/regionales/2026-12-2-15-22-0-chubut-aprobo-el-calendario-escolar-2027-las-clases-comenzaran-el-22-de-febrero",
-  "https://www.elchubut.com.ar/nota/2026-12-2-10-43-0-con-el-acompanamiento-de-chubut-deportes-mas-de-50-ciclistas-unieron-chile-con-rawson-en-una-travesia-binacional",
-  "https://www.elchubut.com.ar/nota/2026-12-2-15-50-0-esquel-fue-sede-de-la-ultima-fecha-del-torneo-provincial-de-la-fenach",
-  "https://www.elchubut.com.ar/nota/2026-12-2-15-35-0-guillermo-barros-schelotto-dejo-de-ser-el-dt-de-velez-sarsfield",
-  "https://www.madrynahora.com/puerto-madryn/alerta-sanitaria-en-puerto-madryn-aplicaron-mas-de-900-vacunas-antirrabicas-tras-hallar-un-murcielago-infectado/",
-  "https://www.madrynahora.com/chubut/educacion-definio-el-cronograma-escolar-2027-en-chubut-inicio-en-febrero-y-cierre-el-17-de-diciembre/",
-  "https://canal12web.com/de-los-deepfakes-al-acoso-la-violencia-digital-en-las-escuelas-de-chubut/",
-  "https://canal12web.com/un-empresario-cordobes-le-entrego-un-bono-de-1-millon-a-cada-empleado-para-que-disfruten-las-fiestas/",
-  "https://canal12web.com/chau-al-troquel-fisico-como-funcionara-el-nuevo-sistema-digital-para-retirar-medicamentos-a-partir-de-2027/",
-  "https://canal12web.com/el-bingo-de-madryn-renueva-sus-premios-con-un-pozo-acumulado-de-412-millones/",
-  "https://cholilaonline.ar/2026/12/mantenimiento-vial-desagues-municipalidad-barrios-cerro-hermitte.html",
-  "https://cholilaonline.ar/2026/12/inversion-de-us-1-068-millones-en-vaca-muerta.html",
-  "https://cholilaonline.ar/2026/12/feriado-del-7-y-8-de-diciembre.html",
-  "https://cholilaonline.ar/2026/12/swap-chino.html"
+  "https://www.diariojornada.com.ar/428108/deportes/puerto_madryn_rugby_club_tendra_la_primera_cancha_sintetica_de_rugby_de_chubut",
+  "https://www.diariojornada.com.ar/428098/magazine/naldo_estrena_sucursal_en_la_ciudad_de_trelew",
+  "https://www.elchubut.com.ar/nota/2026-12-2-17-1-0-agostina-hein-registro-nuevos-records-en-el-mundial-de-pileta-corta",
+  "https://www.elchubut.com.ar/nota/2026-12-2-16-25-0-la-carbonera-del-club-deportivo-y-cultural-alumni-tendra-cesped-sintetico",
+  "https://www.elchubut.com.ar/nota/2026-12-2-15-27-0-colapinto-en-abu-dhabi-horarios-y-cronograma-de-la-ultima-fecha",
+  "https://www.madrynahora.com/puerto-madryn/sastre-hace-anos-que-puerto-madryn-se-consolida-constantemente-como-el-centro-de-eventos-de-la-patagonia/",
+  "https://www.madrynahora.com/puerto-madryn/de-la-muerte-de-chuky-estremador-al-vertido-en-el-golfo-nuevo-puerto-madryn-vive-un-jueves-decisivo-en-tribunales/",
+  "https://www.madrynahora.com/chubut/piden-ayuda-urgente-en-trelew-para-rescatar-a-un-perro-anciano-abandonado-al-costado-de-la-ruta/",
+  "https://canal12web.com/lo-virtual-es-real-la-lucha-de-una-mama-para-prevenir-la-violencia-digital/",
+  "https://canal12web.com/mercado-pago-obtuvo-la-licencia-bancaria-del-banco-central-y-podra-pagar-jubilaciones-y-salarios/",
+  "https://canal12web.com/el-futuro-del-estatuto-del-periodista-mas-de-3-000-trabajadores-piden-que-se-garantice-su-continuidad/",
+  "https://cholilaonline.ar/2026/12/accidente-en-puerto-rawson-marineros-heridos-pesquero.html",
+  "https://cholilaonline.ar/2026/12/lanzan-roslot-ganado-a-corral.html",
+  "https://cholilaonline.ar/2026/12/proyectos-en-malvinas-tras-el-fallo.html"
  ]
 }
