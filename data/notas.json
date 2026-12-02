@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "brown-madryn-hummel-nueva-marca",
+   "fecha": "2026-12-02T16:07:49-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Guillermo Brown tendrá a Hummel como nueva marca de indumentaria",
+   "bajada": "El club presentó la alianza con la firma danesa, que reemplaza a Coach Argentina tras varios años.",
+   "cuerpo": [
+    "Guillermo Brown anunció a Hummel como su nueva marca oficial de indumentaria. El club dio la bienvenida a la firma danesa y destacó que el acuerdo es una oportunidad para seguir creciendo y fortalecer su prestigio.",
+    "La nueva indumentaria vestirá a los equipos y categorías del club y llegará con una nueva camiseta. Próximamente estará disponible en la Tienda Oficial, y los socios tendrán descuentos exclusivos.",
+    "El anuncio coincidió con la Asamblea General Ordinaria, en la que se aprobaron los balances y memorias de los ejercicios 2025 y 2026 y se designó Socios Honorarios a los Veteranos de Malvinas vinculados a la institución."
+   ],
+   "arte": "cancha",
+   "tema": "Guillermo Brown"
+  },
+  {
+   "id": "alumni-cesped-sintetico-puerto-madryn",
+   "fecha": "2026-12-02T16:07:48-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Alumni tendrá cancha de césped sintético en Puerto Madryn",
+   "bajada": "El intendente Gustavo Sastre confirmó la obra durante una visita al club. Se hará en el marco del Plan Galina, junto al Gobierno del Chubut.",
+   "cuerpo": [
+    "El intendente de Puerto Madryn, Gustavo Sastre, visitó el Club Alumni y compartió con dirigentes, socios y profesores la confirmación de que la cancha de fútbol 11 tendrá césped sintético.",
+    "El proyecto se hará dentro del Plan Galina, con participación del Gobierno del Chubut, Chubut Deportes y el propio club. Sastre destacó el trabajo articulado con el gobernador Ignacio Torres, Chubut Deportes y el secretario de Infraestructura provincial, Hernán Tórtola.",
+    "Alumni era el único club de Primera División de Puerto Madryn en la Liga del Valle que todavía no contaba con una cancha de estas características, y había lanzado una campaña pública para conseguirla.",
+    "Para la institución, la obra permitirá mejorar los entrenamientos y las condiciones para las categorías, los chicos, los jóvenes y las familias del club."
+   ],
+   "arte": "cancha",
+   "tema": "Césped sintético"
+  },
+  {
+   "id": "trelew-pavimentacion-michael-jones",
+   "fecha": "2026-12-02T16:07:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: esta semana empieza la pavimentación de la calle Michael Jones",
+   "bajada": "El intendente Gerardo Merino anunció que los primeros trabajos arrancarán en los próximos días. La obra unirá Oris de Roa, Scalabrini Ortiz y Musters.",
+   "cuerpo": [
+    "Tras la entrega de viviendas del Procrear en Balcones del Valle, el intendente de Trelew, Gerardo Merino, anunció que durante esta semana comenzarán las primeras tareas de pavimentación de la calle Michael Jones.",
+    "La obra conectará Oris de Roa con Scalabrini Ortiz y, luego, con Musters. Según explicó Merino, se hace en el marco del desarrollo de un centro comercial en la zona, que crece y genera mucho tránsito, por lo que necesita pavimento para \"complementar y mejorar la red vial de nuestra ciudad\".",
+    "En los próximos días se darán a conocer recomendaciones para quienes circulan por el sector mientras avance la obra."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Trelew"
+  },
+  {
    "id": "comodoro-balance-tres-meses-gas-lotes",
    "fecha": "2026-12-02T15:07:53-03:00",
    "sec": "cuenca",
@@ -1274,51 +1320,6 @@
    ],
    "arte": "valle",
    "tema": "Ciclismo"
-  },
-  {
-   "id": "gas-madryn-tarifa-diciembre",
-   "fecha": "2026-12-01T22:08:59-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Rige la nueva tarifa de gas en Puerto Madryn: el consumo define cómo impacta en la factura",
-   "bajada": "Desde el 1 de diciembre se aplican los nuevos cuadros tarifarios de Camuzzi, con bonificaciones por Zona Fría y subsidios focalizados.",
-   "cuerpo": [
-    "Desde este martes 1 de diciembre rigen las nuevas tarifas de gas natural para los usuarios de Puerto Madryn, tras la publicación de la Resolución 1017/2026 del Ente Nacional Regulador del Gas y la Electricidad en el Boletín Oficial. Establece los cuadros que deberá aplicar Camuzzi Gas del Sur durante diciembre.",
-    "Los importes variarán según la categoría residencial, el nivel de consumo y los beneficios que corresponda a cada hogar. La resolución contempla las bonificaciones del régimen de Zona Fría y del sistema de Subsidios Energéticos Focalizados (SEF).",
-    "Para diciembre se fijó una bonificación general del 50% y una extraordinaria adicional del 25% sobre el componente de gas alcanzado por el subsidio focalizado. El monto final de cada factura dependerá además de los impuestos y otros cargos."
-   ],
-   "arte": "ciudad",
-   "tema": "Tarifas"
-  },
-  {
-   "id": "cumehue-subcampeon-balonmano-nacional-c",
-   "fecha": "2026-12-01T22:08:58-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Cumehue, de Trelew, fue subcampeón del Súper 4 Provincial A de balonmano y jugará el Nacional C",
-   "bajada": "El equipo de Mayores perdió la final con Nueva Generación, pero consiguió un pase a una instancia que un equipo del Valle no alcanzaba hacía 15 años.",
-   "cuerpo": [
-    "El Club Cumehue de Trelew llegó a la final del Súper 4 Provincial A, organizado por la Federación Chubutense de Balonmano, en la categoría Mayores. Tras ganar la semifinal 29 a 21 frente a Km5, cayó en la definición del domingo ante Nueva Generación, que se quedó con el título.",
-    "Con el subcampeonato, el equipo que conducen Silvia Sandoval y Javier Ferrari clasificó al Nacional C 2027, con lugar y fecha a confirmar en la asamblea de este mes de la CAH.",
-    "Sandoval recordó el recorrido: el club arrancó con la primera categoría en 2023, fue campeón provincial del B, en 2024 quedó cuarto en el Súper 4 y en 2025 tercero. \"Es un proceso altamente positivo. El plantel está compuesto por chicos jóvenes que vienen jugando juntos desde el CEF\", dijo."
-   ],
-   "arte": "cancha",
-   "tema": "Balonmano"
-  },
-  {
-   "id": "mef-trelew-100-mejores-museos",
-   "fecha": "2026-12-01T22:08:57-03:00",
-   "sec": "turismo",
-   "ciudad": "Trelew",
-   "titulo": "El MEF de Trelew, entre los 100 mejores museos del mundo",
-   "bajada": "El Museo Paleontológico Egidio Feruglio quedó en el puesto 43 del ranking internacional The World's 100 Best Museums 2026.",
-   "cuerpo": [
-    "El Museo Paleontológico Egidio Feruglio (MEF), de Trelew, fue incluido en el ranking The World's 100 Best Museums 2026, elaborado por la guía especializada Worth a Journey. Ocupa el puesto 43 en una selección de 100 museos de 37 países.",
-    "El primer lugar corresponde al Museo Nacional de Antropología de Ciudad de México. El listado incluye además al Museo del Prado, el Hermitage y el Metropolitan Museum of Art de Nueva York.",
-    "Argentina tiene dos representantes, ambos de historia natural: el MEF y el Museo de La Plata. De la institución trelewense, la guía destaca su colección de esqueletos de dinosaurios y de fósiles hallados en la región, y menciona la reapertura de sus instalaciones tras un proceso de renovación."
-   ],
-   "arte": "escenario",
-   "tema": "MEF Trelew"
   },
   {
    "id": "viento-canal-7-rawson-desprendimientos-evacuaron-personal",
