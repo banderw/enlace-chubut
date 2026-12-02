@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "vih-chubut-100-casos-anuales-diagnostico-tardio",
+   "fecha": "2026-12-02T03:07:57-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "VIH: Chubut registra unos 100 casos nuevos por año y preocupan los diagnósticos tardíos",
+   "bajada": "La referente de Epidemiología, Julieta Levite, explicó que la cifra se mantiene estable y pidió testearse aun sin síntomas.",
+   "cuerpo": [
+    "En Chubut se diagnostican alrededor de 100 casos nuevos de VIH por año, una cifra estable que según Epidemiología muestra que el virus sigue circulando. Los registros provinciales oscilan entre 97 y 102 casos anuales, sin una tendencia sostenida a la baja.",
+    "La médica referente de Epidemiología, Julieta Levite, dijo que preocupa la aparición de diagnósticos tardíos: personas que conviven durante años con la infección sin saberlo, llegan con las defensas muy deterioradas y pueden transmitirla. «La circulación del virus no la hemos podido frenar y necesitamos más herramientas de prevención», sostuvo.",
+    "Levite insistió en que no hay que esperar a sentirse mal para hacerse un testeo: conocer el diagnóstico a tiempo permite comenzar el tratamiento, preservar el sistema inmunológico y cortar la cadena de transmisión.",
+    "También explicó que las infecciones de transmisión sexual afectan a distintos grupos: en adolescentes predomina la sífilis, en adultos jóvenes aparece más el VIH, y también hay casos en mayores de 60 años."
+   ],
+   "arte": "escuela",
+   "tema": "VIH"
+  },
+  {
+   "id": "issys-gayone-representante-pasivos",
+   "fecha": "2026-12-02T03:07:56-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Blanca Gayone ganó por 47 votos la elección de los pasivos en el ISSyS",
+   "bajada": "Tras el recuento definitivo, la candidata de la Lista Blanca superó a Alicia Pope y ocupará la vocalía de jubilados y pensionados en el Directorio del organismo.",
+   "cuerpo": [
+    "Blanca Gayone se impuso en la elección para renovar la vocalía del sector pasivo en el Instituto de Seguridad Social y Seguros (ISSyS) luego del recuento definitivo. La candidata de la Lista Blanca sumó 1.116 votos (37,5%) y superó por 47 a Alicia Pope, de la Lista Fucsia, que en el escrutinio provisorio del lunes había quedado a solo tres votos cuando faltaban computar cinco mesas.",
+    "Al cierre del recuento faltaban dos mesas, pero no alteraban el resultado. Así quedó definida la representación de jubilados y pensionados en el Directorio.",
+    "En la categoría Activos ya había ganado Guillermo Quiroga con la Lista Verde, que obtuvo 2.002 votos (24%) de los 8.350 emitidos, 150 más que Paola Etcheverry, de la Lista Azul. Quiroga planteó profundizar los reclamos por las prestaciones de Seros, ampliar la oferta de médicos y especialistas, sobre todo en Comodoro Rivadavia y la zona sur, y avanzar en mecanismos para evitar el cobro de plus a los afiliados."
+   ],
+   "arte": "banco",
+   "tema": "Elecciones ISSyS"
+  },
+  {
+   "id": "puerto-madryn-11-alcoholemias-fin-de-semana",
+   "fecha": "2026-12-02T03:07:55-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: 11 alcoholemias positivas y un choque contra tres autos estacionados en el fin de semana",
+   "bajada": "El jefe de la Unidad Regional informó el balance de los controles. El caso más grave dejó tres vehículos dañados y un poste de luz derribado, sin heridos.",
+   "cuerpo": [
+    "El último fin de semana en Puerto Madryn se detectaron 11 conductores con alcoholemia positiva, según el balance que brindó el jefe de la Unidad Regional de Policía, comisario mayor Rodrigo Williams.",
+    "El hecho con más daños materiales ocurrió en Necochea y Manuel de Castro, donde un hombre que manejaba un Nissan Tiida con 1,7 de alcohol en sangre chocó tres vehículos estacionados y sin ocupantes: un Peugeot 208, un Renault Oroch y una Volkswagen Suran. No hubo lesionados, pero el auto también derribó un poste de luz y fue necesaria la intervención de personal de Servicoop para restablecer el servicio eléctrico.",
+    "En otro caso, un patrullero que se dirigía a una urgencia con sirenas y balizas encendidas fue embestido por detrás por un motociclista que arrojó 1,47 de alcohol en sangre. Además, personal del GRIM demoró a un motociclista que circulaba en zigzag, sin poder mantener el equilibrio y con una botella de cerveza en la mano, y se comprobó que tenía una graduación alcohólica muy alta.",
+    "En todos los operativos colaboró personal de tránsito municipal, que realizó las mediciones con alcoholímetros."
+   ],
+   "arte": "ruta",
+   "tema": "Alcohol al volante"
+  },
+  {
    "id": "riesgo-pais-supero-1000-puntos",
    "fecha": "2026-12-02T02:10:36-03:00",
    "sec": "nacionales",
@@ -1298,51 +1345,6 @@
    ],
    "arte": "ciudad",
    "tema": "Salud"
-  },
-  {
-   "id": "alerta-amarilla-viento-este-chubut",
-   "fecha": "2026-12-01T11:11:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Alerta amarilla por vientos fuertes en el este de Chubut, con ráfagas de más de 90 km/h",
-   "bajada": "El Servicio Meteorológico Nacional prevé que lo más intenso se sienta desde el mediodía y durante la tarde.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional emitió una alerta amarilla por vientos para el este de Chubut. Se esperan vientos del sector sur de entre 40 y 60 km/h, con ráfagas que podrían superar los 90 km/h.",
-    "Las ráfagas más fuertes se darían después del mediodía y se intensificarían durante la tarde, para luego disminuir hacia el final de la jornada. Entre las recomendaciones figuran cerrar y alejarse de puertas y ventanas, y no refugiarse bajo marquesinas, carteles publicitarios, árboles o postes."
-   ],
-   "arte": "meseta",
-   "tema": "Clima"
-  },
-  {
-   "id": "esquel-licitacion-18-cuadras-adoquinado",
-   "fecha": "2026-12-01T11:11:10-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel licita 18 cuadras de cordón cuneta y adoquinado en tres barrios",
-   "bajada": "La obra tiene un presupuesto oficial de $530,6 millones y las ofertas se abrirán el 22 de diciembre.",
-   "cuerpo": [
-    "La Municipalidad de Esquel lanzó la Licitación Pública N° 09/2026 para ejecutar 18 cuadras de cordón cuneta y adoquinado, con una inversión oficial prevista de $530.630.866,78. Las propuestas se recibirán y abrirán el 22 de diciembre de 2026 en la Oficina de Intendencia.",
-    "Los trabajos se repartirán en tres barrios: seis cuadras en Malvinas Argentinas, ocho en Jorge Newbery y cuatro en Belgrano. El proyecto incluye cordones cuneta de hormigón, badenes y otras estructuras complementarias, además del acondicionamiento del suelo con bases de material granular.",
-    "El intendente Matías Taccetta destacó la continuidad del plan de infraestructura vial: «Tenemos una decisión clara: seguir invirtiendo en infraestructura y llegar con obras a los barrios que durante muchos años esperaron estas mejoras»."
-   ],
-   "arte": "ciudad",
-   "tema": "Obras municipales"
-  },
-  {
-   "id": "torres-68-viviendas-salud-160-mas-trelew",
-   "fecha": "2026-12-01T11:11:09-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Torres confirmó la entrega de 68 viviendas a trabajadores de la Salud el 10 de diciembre en Trelew",
-   "bajada": "El gobernador anunció además la construcción de otras 160 casas en Trelew para agentes de Salud, Educación y Seguridad.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres encabezó un encuentro con más de un centenar de trabajadores de la Salud en el Salón de los Constituyentes de Casa de Gobierno, donde confirmó que el jueves 10 de diciembre se entregarán 68 viviendas en Trelew. Participaron los secretarios de Salud, Sergio Wisky, y de Infraestructura, Energía y Planificación, Hernán Tórtola, además del titular del Sindicato de la Salud Pública, Carlos Sepúlveda.",
-    "Torres recordó que el convenio de compensación de deudas con el Gobierno nacional permitió reactivar y terminar con fondos provinciales el desarrollo urbanístico Pro.Cre.Ar. de Trelew. Explicó que las cuotas mensuales estarán entre 450 mil y 550 mil pesos, por debajo del costo actual de un alquiler, y que las familias tendrán seis meses de gracia para mudarse sin afrontar un doble gasto.",
-    "Después de la entrega comenzará la construcción de otras 160 viviendas en Trelew: un tercio para policías, otro para trabajadores de la educación y el resto para el sistema de salud. «Este es un programa que va a tener continuidad en el tiempo», aseguró el gobernador.",
-    "Tras el acto del 10 de diciembre se habilitará una segunda inscripción para que los trabajadores conozcan la ubicación de los lotes, que tendrán cordón cuneta y todos los servicios. Las cuotas irán a un fideicomiso destinado exclusivamente a construir más viviendas."
-   ],
-   "arte": "ciudad",
-   "tema": "Viviendas"
   },
   {
    "id": "comodoro-paseo-gastronomico-vieja-usina",
