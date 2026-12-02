@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "escuela-151-trelew-muestra-anual-jornada-completa",
+   "fecha": "2026-12-02T09:07:38-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "La Escuela N° 151 de Trelew hizo su primera muestra anual como escuela de jornada completa",
+   "bajada": "Durante la jornada, la institución recibió además la bandera de la Municipalidad.",
+   "cuerpo": [
+    "La Escuela N° 151 de Trelew presentó su muestra anual para compartir con las familias los trabajos del año. Fue la primera desde que funciona con jornada completa, y en la ocasión recibió la bandera de la Municipalidad. La directora, Débora Navarro, dijo: «Estamos muy contentos porque tuvimos la grata noticia de que recibimos la bandera de la Municipalidad».",
+    "Se exhibieron las producciones de los Talleres de Fortalecimiento e Intensificación, centrados en Lengua y Matemática y con propuestas artísticas. Navarro explicó que se trabajó de forma articulada para que cada estudiante potencie sus habilidades.",
+    "También se mostraron las salidas educativas: cuarto grado visitó Punta Tombo; tercero recorrió la ciudad; primero conoció el MEF; segundo fue al cuartel de Bomberos; sexto hizo un avistaje de ballenas y quinto recorrió la Estancia San Guillermo. La directora valoró el apoyo de las familias y de la cooperadora para concretarlas."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "madryn-persecucion-moto-robada-bicicleta",
+   "fecha": "2026-12-02T09:07:37-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: persiguieron a dos hombres en una moto robada y detuvieron a uno",
+   "bajada": "La Policía recuperó una Honda Wave denunciada como robada la noche anterior y secuestró una bicicleta. Un joven de 21 años quedó detenido.",
+   "cuerpo": [
+    "Cerca de las 5 de este miércoles, durante un patrullaje preventivo, efectivos de la Comisaría Quinta vieron a dos hombres que viajaban en una moto con una bicicleta, en Juan B. Justo y Dorrego. Al notar el móvil policial entraron a una estación de servicio y huyeron, sin atender las señales lumínicas y sonoras.",
+    "La persecución terminó cerca de Ushuaia y Francisco Remmusi, donde el acompañante arrojó la moto y fue aprehendido. El segundo, que vestía ropa oscura, escapó. Antes habían abandonado la bicicleta en Juan B. Justo y Alicia de Justo.",
+    "Se comprobó que la Honda Wave de 110 cc estaba a nombre de una mujer que había denunciado su robo la noche anterior. Se secuestraron la moto y una bicicleta Exact roja, y el joven de 21 años quedó a disposición de la Justicia."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "feriados-diciembre-2026-chubut",
+   "fecha": "2026-12-02T09:07:36-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Diciembre 2026 en Chubut: cuatro fechas de descanso y dos fines de semana largos",
+   "bajada": "El mes incluye un día no laborable, dos feriados nacionales y el feriado provincial del Día del Petróleo Nacional.",
+   "cuerpo": [
+    "El lunes 7 de diciembre es día no laborable con fines turísticos: en el sector privado el descanso queda a criterio del empleador, y en la administración pública provincial y los bancos no habrá actividad. El martes 8, Día de la Inmaculada Concepción, es feriado nacional inamovible y, junto con el fin de semana, forma un fin de semana extralargo de cuatro días.",
+    "El domingo 13 se conmemora el Día del Petróleo Nacional, feriado provincial en Chubut por la Ley I N.º 85, que el Gobierno confirmó que se mantendrá en su fecha original. El viernes 25, Navidad, es feriado nacional inamovible y da un segundo fin de semana largo, de tres días.",
+    "Quien trabaje el 8 o el 25 debe cobrar su remuneración habitual más un recargo del 100%, es decir, el doble del jornal. En cambio, el lunes 7 la decisión de trabajar queda en manos del empleador y, si la empresa mantiene su actividad, se paga una jornada simple, sin adicionales."
+   ],
+   "arte": "ciudad",
+   "tema": "Feriados"
+  },
+  {
+   "id": "los-aromos-valvula-agua-normaliza",
+   "fecha": "2026-12-02T09:07:35-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Terminó el recambio de la válvula que dejó sin agua a Los Aromos y se normaliza el servicio",
+   "bajada": "Los trabajos concluyeron a las 4 de la madrugada de este miércoles y ya se habilitó la distribución hacia todo el Sector 4.",
+   "cuerpo": [
+    "Los operarios terminaron a las 4 de la madrugada el recambio de una válvula en la red de impulsión de agua potable que abastece al barrio Los Aromos. De inmediato se puso en marcha la Planta Potabilizadora Nº 2 y se habilitó la distribución hacia el Sector 4.",
+    "Los trabajos se hicieron durante la noche, con reflectores y camiones desobstructores. Como la cañería es muy extensa y desagotarla por completo habría demandado varias horas más, el equipo hizo el recambio con flujo constante de agua.",
+    "A lo largo de la jornada el suministro se irá normalizando en todos los barrios afectados. Cuando se verifique que no hay pérdidas y que la nueva válvula funciona bien, se tapará el pozo abierto en la calle Estados Árabes, en el barrio Constitución. La Cooperativa agradeció a los vecinos la paciencia."
+   ],
+   "arte": "ciudad",
+   "tema": "Corte de agua"
+  },
+  {
    "id": "comodoro-allanamientos-narcomenudeo-newbery",
    "fecha": "2026-12-02T08:07:55-03:00",
    "sec": "policiales",
@@ -1271,68 +1331,6 @@
    ],
    "arte": "ciudad",
    "tema": "Policía del Chubut"
-  },
-  {
-   "id": "trelew-expediente-digital-gdi",
-   "fecha": "2026-12-01T15:08:00-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Trelew puso en marcha el expediente digital en todas las oficinas municipales",
-   "bajada": "Desde el 1 de diciembre los nuevos trámites internos se inician en el sistema de Gestión Documental Inteligente, sin papel.",
-   "cuerpo": [
-    "La Municipalidad de Trelew puso en marcha este lunes el sistema de Gestión Documental Inteligente (GDI). Desde ahora, todas las oficinas deben iniciar sus expedientes y notas internas de forma digital y se deja de usar papel para abrir nuevos trámites.",
-    "El sistema permite que varias áreas intervengan a la vez en un mismo expediente, sin traslado físico de documentos, e incorpora firma electrónica y firma digital para resoluciones y dictámenes.",
-    "Incluye una herramienta de inteligencia artificial para consultar procedimientos, reglamentaciones y dictámenes municipales y orientar a los agentes en cada trámite. Según se informó, las consultas se procesan en un servidor local, sin plataformas externas.",
-    "El Municipio destacó mayor transparencia y trazabilidad, un ahorro en compra, impresión y almacenamiento de papel, y un menor impacto ambiental."
-   ],
-   "arte": "ciudad",
-   "tema": "Trelew"
-  },
-  {
-   "id": "esquel-capacitacion-manipulacion-alimentos-240",
-   "fecha": "2026-12-01T15:07:59-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Unas 240 personas hicieron en Esquel la capacitación municipal en manipulación de alimentos",
-   "bajada": "El curso se realizó el 26 de noviembre en el Centro Cultural Melipal; la próxima edición será el 21 de diciembre.",
-   "cuerpo": [
-    "Alrededor de 240 personas participaron de una nueva jornada de capacitación en manipulación de alimentos organizada por la Municipalidad de Esquel, a través de la Secretaría de Gobierno y la Coordinación de Bromatología. Se hizo el 26 de noviembre en el salón Walter Cristiani del Centro Cultural Melipal, con curso y evaluación.",
-    "El objetivo es proteger la salud pública, promover buenas prácticas alimentarias y dar herramientas que faciliten la inserción laboral.",
-    "En paralelo, la Secretaría de Gobierno revisa y actualiza la normativa municipal sobre el tema para mejorar los procedimientos y fortalecer los controles. La próxima capacitación será el 21 de diciembre, en el mismo salón."
-   ],
-   "arte": "escuela",
-   "tema": "Esquel"
-  },
-  {
-   "id": "dale-play-prevencion-escuela-1737-madryn",
-   "fecha": "2026-12-01T15:07:58-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Una escuela de Madryn ganó el concurso \"Dale play a la prevención\" sobre VIH",
-   "bajada": "Estudiantes de 4º año presentaron 15 videos; el ganador fue el de la Escuela N° 1737 de la Fundación Ceferino Namuncurá.",
-   "cuerpo": [
-    "La Escuela N° 1737 de la Fundación Ceferino Namuncurá ganó el concurso \"Dale play a la prevención\", realizado por el Día Mundial de Respuesta al VIH. El cierre y la premiación se hicieron este martes en la sede de la Universidad del Chubut, en Puerto Madryn.",
-    "La iniciativa, organizada por el Servicio de Infectología y Epidemiología del Hospital Andrés Isola, convocó a estudiantes de 4º año de secundarias de la ciudad. Se proyectaron 15 videos que trabajaron la respuesta al VIH, la profilaxis preexposición (PrEP) y la reducción de riesgos, con lenguajes propios de los jóvenes.",
-    "El video ganador partió de una tendencia de TikTok con peluches para preguntarse si hay que creer todo lo que circula en redes, y llegó a un mensaje sobre el uso del preservativo como método de prevención.",
-    "El curso ganador recibió buzos de egresados para todos sus integrantes y la docente que los acompañó, una tablet. Los premios fueron donados por la empresa EISY de Puerto Madryn."
-   ],
-   "arte": "escuela",
-   "tema": "VIH"
-  },
-  {
-   "id": "museo-los-recuerdos-comodoro-standart-norte",
-   "fecha": "2026-12-01T15:07:57-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Un vecino de Comodoro convirtió su casa en el Museo Los Recuerdos",
-   "bajada": "Jorge Quispe reunió en el barrio Standart Norte más de 350 metros cuadrados de objetos antiguos, autos históricos y ambientaciones de época.",
-   "cuerpo": [
-    "En una casa del barrio Standart Norte, en Comodoro Rivadavia, Jorge Quispe convirtió su pasión familiar en el Museo Los Recuerdos, un espacio de más de 350 metros cuadrados donde cada objeto cuenta una historia. La visita arranca con un ritual: tocar una antigua campana.",
-    "El recorrido incluye una estación de servicio, un taller mecánico, una barbería, una pulpería y hasta una vieja oficina judicial. Entre las piezas hay teléfonos de magneto, radios, televisores, planchas de hierro, una caja registradora y una heladera que todavía funciona.",
-    "El museo conserva además tres vehículos antiguos y una sala dedicada al Ejército Argentino y a la Guerra de Malvinas."
-   ],
-   "arte": "ciudad",
-   "tema": "Sociedad"
   },
   {
    "id": "torres-160-viviendas-trabajadores-esenciales-trelew",
