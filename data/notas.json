@@ -77,6 +77,81 @@
  ],
  "notas": [
   {
+   "id": "comodoro-incendio-vivienda-avenida-segui",
+   "fecha": "2026-12-02T10:10:53-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: un hombre fue rescatado de un incendio en su casa mientras arreglaba una moto",
+   "bajada": "El fuego se inició en una habitación de avenida Seguí al 1700; el vecino quedó internado en observación por inhalación de humo.",
+   "cuerpo": [
+    "Cerca de las 16, un policía que hacía recorridas preventivas vio fuego en una vivienda de avenida Seguí al 1700, en Comodoro Rivadavia, y avisó a la comisaría. Al llegar, los efectivos encontraron una habitación en llamas y rescataron al propietario, que estaba solo dentro de la casa.",
+    "Bomberos Voluntarios trabajaron hasta extinguir el fuego y evitar que se propagara; hubo daños materiales de consideración en el sector. El hombre, adulto mayor, fue asistido por una ambulancia y trasladado al hospital, donde quedó en observación por inhalación de humo.",
+    "Según contó a la policía, el incendio fue accidental y se originó mientras hacía arreglos mecánicos en una motocicleta."
+   ],
+   "arte": "humo",
+   "tema": "Policiales"
+  },
+  {
+   "id": "estado-rutas-chubut-2-diciembre",
+   "fecha": "2026-12-02T10:10:52-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Rutas de Chubut: todos los tramos habilitados, con obras, desvíos y baches",
+   "bajada": "Vialidad Nacional informó el estado al miércoles 2 de diciembre y pidió precaución por obras, animales sueltos y viento.",
+   "cuerpo": [
+    "Según el relevamiento de Vialidad Nacional con datos de las 9, todos los tramos de las rutas de Chubut están habilitados. Hay sectores que exigen precaución por obras, deformaciones, baches y animales sueltos, y el organismo advirtió por el viento en distintos puntos.",
+    "En la Ruta 3, entre Puerto Madryn y Trelew hay repavimentación en el acceso norte a Trelew, con desvío habilitado y obras en la rotonda de ingreso. Entre Garayalde y Comodoro hay deformaciones y baches, sobre todo entre Malaspina y Salamanca, y bacheo entre los kilómetros 1728 y 1732. Al sur de Comodoro hay un desvío por obras en Ramón Santos.",
+    "En la Ruta 25, entre Las Plumas y Los Altares hay un desvío de ripio entre los kilómetros 259 y 261, con velocidad máxima de 40 km/h. Entre Paso de Indios y Tecka se hace bacheo entre los kilómetros 418 y 420. La Ruta 26 entre Comodoro y Sarmiento permanece habilitada."
+   ],
+   "arte": "ruta",
+   "tema": "Rutas"
+  },
+  {
+   "id": "proyecto-rehabilitacion-oncologica-gratuita",
+   "fecha": "2026-12-02T10:10:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Proponen un programa provincial de ejercicio y rehabilitación oncológica gratuita",
+   "bajada": "El proyecto del diputado Emanuel Coliñir fue presentado el 19 de noviembre en la Legislatura y está en análisis en comisiones.",
+   "cuerpo": [
+    "El proyecto de ley crea el Programa Provincial de Ejercicio Físico y Rehabilitación Oncológica, que garantizaría acceso gratuito y voluntario a actividades físicas adaptadas para personas con diagnóstico de cáncer. Lo presentó el diputado Emanuel Coliñir el 19 de noviembre y fue girado a las comisiones.",
+    "La propuesta contempla actividad física antes, durante y después de los tratamientos, para recuperar fuerza muscular, movilidad, resistencia y autonomía, y para prevenir efectos como la pérdida de masa muscular o el cansancio persistente. Cada persona tendría una evaluación individual y las actividades estarían indicadas y supervisadas por profesionales de la salud. El ejercicio se plantea como complemento, no como reemplazo de los tratamientos.",
+    "La iniciativa cuenta con el trabajo de la Asociación Madrynense de Arte y Salud (AMAS), cuya presidenta, Patricia Gebhard, y la voluntaria y abogada Cecilia Lancuba destacaron la importancia de vincularla con la capacitación y la concientización. Puerto Madryn fue sede de las primeras Jornadas Provinciales de Capacitación sobre Ejercicio Físico en Pacientes Oncológicos, el 21 y 22 de noviembre."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "chubut-historias-clinicas-digitales-80",
+   "fecha": "2026-12-02T10:10:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Chubut es la única provincia con más del 80% de su población en historias clínicas digitales",
+   "bajada": "El secretario de Salud, Sergio Wisky, informó que el sistema alcanza a más de 480.000 personas y suma 25 equipos de teleasistencia en 24 hospitales.",
+   "cuerpo": [
+    "El secretario de Salud provincial, Sergio Wisky, presentó en el 3° Encuentro Anual HSI Historia de Salud Integrada, realizado en Buenos Aires, los resultados del sistema de historias clínicas digitales: abarca a más de 480.000 personas sobre una población estimada de 590.000 habitantes, el 80% del total, algo que ninguna otra provincia logró.",
+    "La plataforma reúne atenciones de enfermería, consultas médicas y psicológicas, estudios de laboratorio, imágenes, derivaciones e interconsultas. Ya tiene más de 17 millones de documentos vinculados y durante el año registró unas 650.000 consultas. Wisky explicó que busca que un paciente pueda atenderse en distintas localidades con su historia clínica disponible para los profesionales.",
+    "El funcionario agregó que la provincia sumó 25 equipos de teleasistencia en 24 hospitales y que se contrataron profesionales de 14 especialidades, entre ellas reumatología, diabetología, nefrología, neumología y psicología. Así, habitantes de lugares como Alto Río Senguer, Paso de Indios, Las Plumas y Lago Puelo pueden consultar con especialistas a distancia."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "trelew-padron-extranjeros-actualizacion",
+   "fecha": "2026-12-02T10:10:49-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Trelew actualiza el padrón de extranjeros para las elecciones del 21 de marzo",
+   "bajada": "El Tribunal Electoral Municipal trabaja con unos 1.500 electores extranjeros habilitados y recibe verificaciones y reclamos hasta el 21 de diciembre.",
+   "cuerpo": [
+    "La presidenta del Tribunal Electoral Municipal de Trelew, Yanina Vera, confirmó que el organismo actualiza el padrón de electores extranjeros de cara a los comicios del 21 de marzo. Hoy el registro cuenta con aproximadamente 1.500 ciudadanos habilitados para votar en las categorías municipales.",
+    "A diferencia de 2023, cuando Trelew organizó su propia elección, esta vez el proceso se hará junto con la Provincia. Por eso, la principal tarea del Tribunal será confeccionar y actualizar el padrón de extranjeros, que luego se elevará a la Secretaría Electoral Permanente. Vera explicó que no hace falta armarlo desde cero, ya que se actualizó el año pasado, durante las elecciones vecinales, cuando se sumaron electores y se corrigieron domicilios.",
+    "Según el cronograma electoral, los ciudadanos extranjeros pueden verificar sus datos, hacer reclamos o pedir su incorporación hasta el 21 de diciembre, en las oficinas del Tribunal (A.P. Bell 210), de 8 a 14. Además, esta semana y la próxima se harán recorridas por asociaciones vecinales para facilitar el empadronamiento."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "escuela-151-trelew-muestra-anual-jornada-completa",
    "fecha": "2026-12-02T09:07:38-03:00",
    "sec": "ultimas",
@@ -1255,82 +1330,6 @@
    ],
    "arte": "ciudad",
    "tema": "Conectividad aérea"
-  },
-  {
-   "id": "tiro-olimpico-chubut-copa-argentina",
-   "fecha": "2026-12-01T16:07:53-03:00",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "titulo": "Seis tiradores chubutenses viajan a la Copa Argentina de Tiro Olímpico",
-   "bajada": "Competirán del 5 al 7 de diciembre en Buenos Aires, con el acompañamiento de Chubut Deportes.",
-   "cuerpo": [
-    "Aylén Miguel, Zoe Franco, Jorge Ríos, Ismael Franco, Valentín Álvarez y Owen Williams representarán a Chubut en la Copa Argentina de Tiro Olímpico y el Nacional de Miras Abiertas, los días 5, 6 y 7 de diciembre.",
-    "Aylén Miguel competirá en rifle de aire a 10 metros junior y dijo que sus puntajes “ya están levantando”. Zoe Franco, pistola de aire a 10 metros, fue campeona sudamericana por equipos y subcampeona sudamericana individual este año, y también competirá en la modalidad mixta junto a su padre, Ismael.",
-    "Los deportistas hicieron un balance positivo de la temporada y valoraron el acompañamiento recibido."
-   ],
-   "arte": "cancha",
-   "tema": "Tiro olímpico",
-   "sinFoto": true
-  },
-  {
-   "id": "voleibol-madryn-torneo-clausura",
-   "fecha": "2026-12-01T16:07:52-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Escuela Madrynense de Voleibol se quedó con el Torneo Clausura",
-   "bajada": "EMV ganó en Primera Damas y Caballeros y en tres categorías formativas femeninas.",
-   "cuerpo": [
-    "Se jugaron las finales del Clausura de voleibol: las inferiores en Puerto Madryn y las mayores el domingo en el Gimnasio Municipal Nº1 de Trelew.",
-    "En Primera Damas, EMV A venció en la final a CSyD Trelew A y Costa Sur fue tercero. En Primera Caballeros también ganó EMV, con Savio segundo y Carnotauros tercero. En inferiores, EMV se impuso en Sub 14, Sub 16 y Sub 18 femenino, y Austral en Sub 12.",
-    "Hubo movimientos de categoría: en Primera Damas descendió Valhalla y ascendieron Alumni y Unión del Valle, mientras que en Primera Caballeros descendieron Alma Voley e Inter Voley y ascendió Carnotauros A."
-   ],
-   "arte": "cancha",
-   "tema": "Voleibol"
-  },
-  {
-   "id": "madryn-osde-reintegro-colegio-medico",
-   "fecha": "2026-12-01T16:07:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: los médicos atienden a afiliados de OSDE por reintegro",
-   "bajada": "El Colegio Médico resolvió en asamblea la modalidad de reintegro para todas las especialidades por el conflicto en los valores de la consulta.",
-   "cuerpo": [
-    "El Colegio Médico de Puerto Madryn pasó a atender a los afiliados de OSDE bajo la modalidad de reintegro, medida que abarca todas las especialidades y fue respaldada por amplia mayoría en asamblea.",
-    "Su presidenta, Claudia Carcacha, explicó que el conflicto viene de larga data y que se agravó en los últimos meses por la dificultad de recomponer el valor de la consulta. Aseguró que se agotaron las instancias de negociación sin resultados y que la mesa sigue abierta a la espera de una respuesta de la obra social.",
-    "Según estimó, los afiliados alcanzados rondan los 6.000. La institución reúne a unos 280 profesionales y, según la dirigente, la calidad de la atención se mantiene sin distinciones."
-   ],
-   "arte": "banco",
-   "tema": "Salud"
-  },
-  {
-   "id": "comodoro-paseo-gastronomico-vieja-usina-2",
-   "fecha": "2026-12-01T16:07:50-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro inauguró “La Vieja Usina”, un paseo gastronómico frente al mar en Kilómetro 5",
-   "bajada": "Funcionará los fines de semana y feriados de toda la temporada de verano, de 10 a 24, con foodtrucks en el Paseo Costero.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de Comodoro Turismo, dejó inaugurada la primera edición de “La Vieja Usina”, un paseo gastronómico ubicado en el Paseo Costero de Kilómetro 5.",
-    "El espacio reúne a emprendedores en formato de foodtrucks, como un segmento derivado del Festín de Sabores, y abrirá los fines de semana y feriados de 10 a 00 durante todo el verano. Se prevé sumar artesanos, productores locales y espectáculos en vivo.",
-    "El gerente ejecutivo de Comodoro Turismo, Eduardo Carrasco, destacó el valor del lugar, que integra el circuito de “Barrios con Encanto”, declarados por ordenanza por su valor patrimonial e histórico vinculado al Ferrocarril."
-   ],
-   "arte": "mar",
-   "tema": "Turismo Comodoro"
-  },
-  {
-   "id": "policia-chubut-cambios-plana-mayor",
-   "fecha": "2026-12-01T16:07:49-03:00",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "titulo": "La Policía del Chubut renovó tres direcciones de su Plana Mayor",
-   "bajada": "Walter Ibarra, César Lloyd y Hugo Melipil asumieron al frente de las direcciones de Recursos Humanos, Recursos Materiales y Acción Social.",
-   "cuerpo": [
-    "En el marco de una reorganización interna, la Policía del Chubut puso en funciones a nuevos responsables en tres áreas de su Plana Mayor. El acto se realizó en la sede de la Jefatura, en Rawson.",
-    "El comisario mayor Walter Ibarra, que hasta ahora conducía la Unidad Regional Trelew, quedó al frente de Recursos Humanos, en reemplazo del comisario general Alejandro Silva. El comisario César Lloyd asumió en Recursos Materiales, función que cumplía el comisario Cristian Cedrón, y el comisario inspector Hugo Melipil tomó la Dirección de Acción Social tras dejar la Unidad Regional Esquel.",
-    "La ceremonia contó con el ministro de Seguridad y Justicia, Héctor Iturrioz, el jefe de la Policía, comisario general Andrés García, y el subjefe, comisario general Mauricio Zabala. Los directores salientes agradecieron el trabajo compartido y el acompañamiento de sus familias."
-   ],
-   "arte": "ciudad",
-   "tema": "Policía del Chubut"
   },
   {
    "id": "torres-160-viviendas-trabajadores-esenciales-trelew",
