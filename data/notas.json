@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "trelew-atropello-rotonda-doble-fractura",
+   "fecha": "2026-12-02T04:10:34-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: tras una discusión de tránsito, un conductor atropelló a un jubilado y se fue",
+   "bajada": "El hombre, de unos 70 años, sufrió una doble fractura de pierna y espera ser operado; la Policía no tenía novedades del agresor.",
+   "cuerpo": [
+    "Una discusión de tránsito terminó con un jubilado de cerca de 70 años atropellado en una rotonda de la zona sur de Trelew, en el límite entre los barrios Policial, Sarmiento y Médanos. Ocurrió el lunes, al comienzo de la tarde.",
+    "Según el relato de la víctima, el otro conductor le cerró el paso en la rotonda, bajó, golpeó un espejo retrovisor y volvió a acercarse. Cuando el hombre bajó para hablar, el agresor regresó a su auto y se lo tiró encima: quedó aprisionado entre su vehículo y la puerta. Luego el automovilista se fue marcha atrás.",
+    "El herido, que iba con su esposa, tiene una doble fractura en una pierna, está inmovilizado y será operado en los próximos días. Hasta las últimas horas la Policía no tenía novedades del conductor, que circulaba en un auto con patentes que serían de otro vehículo."
+   ],
+   "arte": "ruta",
+   "tema": "Policiales"
+  },
+  {
+   "id": "esquel-robo-hilux-saenz-pena",
+   "fecha": "2026-12-02T04:10:33-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: robaron una Toyota Hilux que estaba estacionada con las llaves puestas",
+   "bajada": "El hecho ocurrió en la madrugada del lunes en calle Sáenz Peña al 1400; la Policía busca el vehículo.",
+   "cuerpo": [
+    "Un hombre denunció el lunes por la mañana el robo de su camioneta Toyota Hilux dorada, modelo 2001, en Esquel. El vehículo había quedado estacionado durante la madrugada frente a una vivienda de calle Sáenz Peña al 1400, con las llaves colocadas.",
+    "El hecho se advirtió alrededor de las 9:05, cuando el damnificado se cruzó con efectivos del GRIM que hacían tareas preventivas sobre avenida Alvear. La Policía dio aviso a la red policial para buscar la camioneta.",
+    "Intervino la División de Policía de Investigaciones, que relevó cámaras de videovigilancia de la zona para reconstruir el recorrido del vehículo y tratar de localizarlo."
+   ],
+   "arte": "noche",
+   "tema": "Policiales"
+  },
+  {
+   "id": "rawson-vacunatorio-movil-santa-teresita",
+   "fecha": "2026-12-02T04:10:32-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Hospital Santa Teresita de Rawson ya tiene su vacunatorio móvil",
+   "bajada": "La Cooperadora lo presentó tras casi un año de trabajo; solo falta la homologación para empezar a usarlo.",
+   "cuerpo": [
+    "La Cooperadora del Hospital Santa Teresita presentó en la plaza de Rawson el nuevo vacunatorio móvil, una unidad que permitirá llevar la vacunación a distintos sectores. La concreción demandó casi un año de trabajo.",
+    "Su presidenta, Teresa Morán, dijo que es «un sueño cumplido». La iniciativa surgió de un pedido de la dirección del hospital, que no tenía unidad propia y usaba un carro facilitado por Defensa Civil. Para concretarla, la cooperadora hizo una permuta con la empresa Carrozados Patagónicos, a cambio de vehículos que tenía a la venta sin compradores.",
+    "El diseño siguió las indicaciones de Inés Ibáñez, jefa de Vacunación del hospital, y el ploteado estuvo a cargo de Pablo Muñoz. Según Morán, el vacunatorio está «completísimo»: falta que la dirección gestione la homologación y defina qué vehículo lo transportará, además de resolver el seguro."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "esquel-congreso-paisajismo-patagonico",
+   "fecha": "2026-12-02T04:10:31-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "Esquel será sede del segundo Congreso Binacional de Paisajismo Patagónico",
+   "bajada": "Será el 4 y 5 de diciembre, con más de 130 participantes y expositores de Argentina, Chile y Europa; el cupo ya está completo.",
+   "cuerpo": [
+    "La Municipalidad de Esquel realizará los días 4 y 5 de diciembre la segunda edición del Congreso Binacional de Paisajismo Patagónico, bajo el lema «La percepción del paisaje». Por la gran convocatoria, el cupo de más de 130 participantes ya está completo.",
+    "Entre los disertantes estarán Ximena Nazal y María Jesús May, de Chile; Jelle Grintjes, diseñador de jardines de los Países Bajos y referente del movimiento Dutch Wave; y los argentinos Ariel Massoni (INTA), Andrés Plager y Cecilia Deane.",
+    "La propuesta apunta a paisajistas, arquitectos, viveristas, jardineros, estudiantes y personas interesadas en la naturaleza. El encuentro coincide con la floración de las peonías en la región, y los asistentes tendrán recorridos y actividades complementarias por distintos espacios de Esquel."
+   ],
+   "arte": "cordillera",
+   "tema": "Paisajismo"
+  },
+  {
+   "id": "madryn-atlanta-semifinal-reducido",
+   "fecha": "2026-12-02T04:10:30-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn recibe a Atlanta en la ida de las semifinales del Reducido",
+   "bajada": "El Aurinegro juega este miércoles a las 20 en el Abel Sastre y define la serie como visitante el domingo 6.",
+   "cuerpo": [
+    "Deportivo Madryn recibirá a Atlanta este miércoles, desde las 20, en el estadio Abel Sastre, por el partido de ida de las semifinales del Torneo Reducido de la Primera Nacional. El árbitro será Pablo Giménez y la revancha se jugará el domingo 6 desde las 19.",
+    "El Aurinegro llega tras eliminar a Gimnasia y Esgrima de Jujuy (0-1 de visitante y 2-1 de local), serie que avanzó por su mejor ubicación en la tabla de la fase regular. El entrenador Luis Osvaldo García no haría cambios respecto del último sábado, con Silba y Peinipil como dupla de ataque.",
+    "Atlanta, dirigido por Cristian Pellerano, pasó de ronda con lo justo: venció 1-0 a Ciudad de Bolívar como visitante y perdió por la mínima en Villa Crespo, y en octavos igualó 1-1 con Estudiantes. Su única duda es el zaguero Patricio Ostachuk, que se recupera de una sobrecarga muscular.",
+    "Ambos equipos están igualados en la historia: jugaron siete partidos, con dos triunfos para cada uno y tres empates; en goles, Madryn lleva ventaja 10 a 6."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
    "id": "vih-chubut-100-casos-anuales-diagnostico-tardio",
    "fecha": "2026-12-02T03:07:57-03:00",
    "sec": "ultimas",
@@ -1255,36 +1331,6 @@
    "tema": "Alumbrado"
   },
   {
-   "id": "ex-distrito-militar-trelew-patrimonio-municipal",
-   "fecha": "2026-12-01T12:09:19-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El ex Distrito Militar de Trelew, más cerca de pasar al patrimonio municipal",
-   "bajada": "El Estado Mayor del Ejército reconoció el valor histórico del edificio y propuso abrir el diálogo con el Municipio para definir la transferencia.",
-   "cuerpo": [
-    "Las gestiones para que el ex Distrito Militar sea patrimonio de Trelew avanzaron: el Estado Mayor del Ejército reconoció el valor histórico del edificio y propuso una instancia de diálogo con el Municipio para definir las condiciones del traspaso.",
-    "El secretario de Gobierno municipal, Mario Romeo, explicó que la Comisión de Asuntos Municipales emitió un dictamen favorable y pidió opinión al Ejército, dueño del inmueble. La respuesta, firmada por el teniente general Santiago Suric, valoró la importancia histórica del lugar y planteó resguardar el patrimonio de la institución. El Ejército planteó que el traspaso podría ser mediante un acuerdo económico o a título gratuito.",
-    "Romeo destacó que el edificio dejó de ser un bien sujeto a subasta del Estado nacional, lo que \"da un poco de libertad\". Recordó antecedentes de 1993 y ordenanzas que contemplan su expropiación y su categoría de interés cultural y patrimonial.",
-    "El inmueble funciona hoy con oficinas públicas, integra el circuito turístico de Trelew y alberga el Archivo Histórico Municipal, inaugurado recientemente."
-   ],
-   "arte": "ciudad",
-   "tema": "Ex Distrito Militar"
-  },
-  {
-   "id": "autoridades-de-mesa-inscripcion-elecciones-2027",
-   "fecha": "2026-12-01T12:09:18-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Abrió la inscripción para ser autoridad de mesa en las elecciones del 21 de marzo",
-   "bajada": "La Secretaría Electoral Permanente necesita alrededor de 3.000 voluntarios; el formulario está en su sitio web.",
-   "cuerpo": [
-    "La Secretaría Electoral Permanente de Chubut habilitó este martes 1° de diciembre el formulario de inscripción para quienes quieran ser autoridades de mesa en las elecciones provinciales del 21 de marzo de 2027. El registro está disponible en el sitio web oficial del organismo.",
-    "Para los comicios se necesitarán alrededor de 3.000 autoridades de mesa en toda la provincia. El secretario Electoral Permanente, Alejandro Tullio, había anunciado que la inscripción de voluntarios estaría abierta durante diciembre y enero."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
    "id": "torres-160-viviendas-trabajadores-esenciales-trelew",
    "fecha": "2026-12-01T12:09:17-03:00",
    "sec": "politica",
@@ -1300,51 +1346,6 @@
    "arte": "ciudad",
    "tema": "Viviendas",
    "lugar": "lead"
-  },
-  {
-   "id": "trelew-corte-emergencia-barracas",
-   "fecha": "2026-12-01T12:09:16-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: corte de emergencia en el distribuidor Barracas afecta al Parque Industrial Pesado y a Primera Junta",
-   "bajada": "La Cooperativa Eléctrica trabaja sobre la línea de media tensión y no informó a qué hora se normalizará el servicio.",
-   "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew informó este martes que realiza un corte de emergencia en el distribuidor Barracas, para poder trabajar sobre la línea de media tensión.",
-    "La interrupción afecta al Parque Industrial Pesado y al barrio Primera Junta. Por el momento no se informó el horario en que quedará restablecido el servicio."
-   ],
-   "arte": "noche",
-   "tema": "Servicios"
-  },
-  {
-   "id": "inta-chubut-pierde-15-por-ciento-planta",
-   "fecha": "2026-12-01T12:09:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El INTA perdió cerca del 15% de su planta en Chubut por los retiros voluntarios",
-   "bajada": "El director de la Estación Experimental Trelew advirtió que se perdieron capacidades técnicas en fruticultura, vitivinicultura y sanidad vegetal.",
-   "cuerpo": [
-    "Alejandro Vozzi, director de la Estación Experimental del INTA Trelew, explicó que durante el último año el organismo perdió cerca del 15% de su planta de trabajadores en la provincia a través del programa de retiros voluntarios. Entre Esquel y Trelew, el instituto contaba con 97 agentes.",
-    "Según detalló, entre quienes se fueron había profesionales muy calificados y con años de experiencia. \"Formar un investigador o un técnico lleva muchos años de trabajo y de inversión del propio Estado. Eso se pierde\", sostuvo, y advirtió que las consecuencias se sentirán a mediano y largo plazo.",
-    "En Trelew se resintieron áreas estratégicas como la fruticultura (por ejemplo, el desarrollo de la cadena de la cereza), la vitivinicultura y la sanidad vegetal, además del trabajo con drones aplicados a la agricultura.",
-    "Vozzi aseguró que buscan sostener la institucionalidad y los vínculos con productores y otras organizaciones. En el marco de los 70 años del INTA a nivel nacional, la Estación Experimental organizó encuentros abiertos a vecinos y productores; el organismo tiene casi 68 años de presencia en Chubut."
-   ],
-   "arte": "valle",
-   "tema": "INTA"
-  },
-  {
-   "id": "chubut-testeos-vih-gratuitos-hospitales-caps",
-   "fecha": "2026-12-01T11:11:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut ofrece testeos gratuitos y confidenciales de VIH en hospitales y centros de salud",
-   "bajada": "Durante toda la semana habrá actividades de prevención, información y testeos rápidos de VIH y sífilis.",
-   "cuerpo": [
-    "Hospitales y Centros de Atención Primaria de la Salud de la provincia garantizarán testeos gratuitos y confidenciales por el Día Mundial de la Respuesta al VIH, con actividades preventivas y de concientización durante toda la semana. Las acciones las impulsa la Secretaría de Salud, a través del Programa de VIH, ITS y Hepatitis Virales.",
-    "Las jornadas incluyen información, asesoramiento y testeos rápidos de VIH y sífilis mediante una pequeña punción en el dedo, con resultados en unos 15 minutos. La infectóloga Julieta Sabatino, referente del programa, explicó que este año se reforzó el trabajo territorial con recorridas por barrios y equipos de salud en espacios públicos.",
-    "Bajo el lema «Decidir, cuidar y vincular», se busca promover la prevención y el diagnóstico temprano. El test puede hacerse desde los 13 años, de manera autónoma y confidencial."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
   },
   {
    "id": "comodoro-paseo-gastronomico-vieja-usina",
