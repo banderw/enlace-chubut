@@ -77,6 +77,98 @@
  ],
  "notas": [
   {
+   "id": "28-de-julio-feria-pena-muestra-galesa",
+   "fecha": "2026-12-02T12:09:18-03:00",
+   "sec": "turismo",
+   "ciudad": "28 de Julio",
+   "titulo": "28 de Julio tendrá feria navideña, peña y una muestra fotográfica sobre la comunidad galesa",
+   "bajada": "La jornada es el domingo 6 de diciembre, con entrada libre y gratuita.",
+   "cuerpo": [
+    "La Municipalidad de 28 de Julio invita a una jornada de actividades el domingo 6 de diciembre. Desde las 11, el Predio Ferial será sede de la Feria y Peña Navideña, con unos 40 stands de artesanos y productores, nueve espacios gastronómicos, espectáculos musicales, ballets folclóricos, bingo, juegos familiares, concurso de pan dulce y cocina en vivo.",
+    "A las 14, el Museo Histórico Tecnológico Ana Harris inaugurará la muestra fotográfica \"Aún estamos aquí. Los galeses en la Patagonia Argentina. Un siglo y medio de historia\", con imágenes de Marcos Zimmermann y la presentación del libro que la acompaña. Se organiza junto a la Asociación Cultural Galesa de Puerto Madryn por los 150 años de la llegada de los primeros colonos y estará abierta hasta el 27 de diciembre.",
+    "La directora de Cultura, Moira Yanca, destacó la variedad de propuestas. Se recomienda ir al predio con reposera, gorra, protector solar y repelente."
+   ],
+   "arte": "valle",
+   "tema": "Agenda cultural"
+  },
+  {
+   "id": "puerto-madryn-record-descargas-pesqueras",
+   "fecha": "2026-12-02T12:09:17-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El puerto de Puerto Madryn superó las 190 mil toneladas descargadas y marcó un récord",
+   "bajada": "Hasta el 24 de noviembre la terminal acumula casi 193 mil toneladas, un 32% más que el año pasado.",
+   "cuerpo": [
+    "El puerto de Puerto Madryn superó las 190 mil toneladas descargadas en lo que va del año, con casi 193 mil hasta el 24 de noviembre, un 32% más que en el mismo período de 2025 y más de 47 mil toneladas de diferencia.",
+    "El langostino fue el principal impulsor, con 85.877 toneladas y una suba del 44%. Le siguieron el calamar Illex, con 81.568 toneladas (24% más), y la merluza hubbsi del efectivo sur, con 24.852 toneladas (24% más). También crecieron las capturas de pampanito y de merluza hubbsi del efectivo norte.",
+    "A nivel nacional se desembarcaron 796.187 toneladas, contra 759.305 del año anterior, un alza del 5%. En la región, Puerto Deseado, en Santa Cruz, subió 43% y llegó a 83.369 toneladas."
+   ],
+   "arte": "mar",
+   "tema": "Pesca"
+  },
+  {
+   "id": "madryn-a-toda-costa-2x1-fin-de-semana-largo",
+   "fecha": "2026-12-02T12:09:16-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "\"Madryn a toda costa\": 2x1 en servicios turísticos para residentes durante el fin de semana largo",
+   "bajada": "Del 5 al 8 de diciembre, vecinos de Madryn y de la provincia podrán acceder a descuentos en actividades náuticas y de naturaleza.",
+   "cuerpo": [
+    "Con el acompañamiento del sector privado y la coordinación de la Secretaría de Turismo municipal, Puerto Madryn lanza la propuesta \"Madryn a toda costa\", en el marco del inicio de la temporada de verano, con 2x1 en todos los servicios adheridos.",
+    "Entre el 5 y el 8 de diciembre habrá stand up, kayak, snorkeling con lobos marinos, bautismo submarino, clases de windsurf, paseos náuticos, avistaje de toninas, mountain bike, windfoil, kitesurf y experiencias todo terreno.",
+    "Todas las opciones dependen de las condiciones climáticas y se recomienda reservar con al menos un día de anticipación. La promoción es exclusiva para residentes de Chubut y los interesados pueden consultar en la Secretaría de Turismo o con los operadores adheridos."
+   ],
+   "arte": "playa",
+   "tema": "Temporada 2027"
+  },
+  {
+   "id": "udc-inscripciones-2027-oferta-academica",
+   "fecha": "2026-12-02T12:09:15-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "La Universidad del Chubut abrió las inscripciones 2027 con carreras a distancia y gratuitas",
+   "bajada": "La oferta se organiza en dos escuelas e incluye tecnicaturas y licenciaturas en producción, ambiente y salud.",
+   "cuerpo": [
+    "La Universidad del Chubut habilitó desde el 1 de diciembre las inscripciones para el ciclo lectivo 2027. La propuesta se organiza en la Escuela de Producción, Ambiente y Desarrollo Sostenible y la Escuela de Salud Social y Comunitaria.",
+    "En la primera se dictarán, entre otras, la Licenciatura en Administración de Áreas Naturales y las tecnicaturas en Guardaparque, Desarrollo de Software, Energías Renovables, Paleontología y Administración de Emprendimientos Agropecuarios, además de Redes y Telecomunicaciones.",
+    "La segunda ofrece Acompañamiento Terapéutico, Cuidados Integrales, Gestión de la Información de Salud, Terapia Ocupacional y Enfermería, y un ciclo de complementación de la Licenciatura en Gestión Estratégica en Salud.",
+    "La rectora, Marcela Freytes Frey, destacó que muchas personas aprovechan la posibilidad de estudiar a distancia y sin costo, y dijo que la misión de la universidad pública provincial es llegar a la mayor cantidad de territorio posible."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "rio-pico-pequenos-gigantes-futbol-infantil",
+   "fecha": "2026-12-02T12:09:14-03:00",
+   "sec": "deportes",
+   "ciudad": "Río Pico",
+   "titulo": "Río Pico recibe a 21 equipos en el torneo infantil «Pequeños Gigantes»",
+   "bajada": "La tercera edición se juega del 5 al 7 de diciembre y fue declarada de Interés Legislativo.",
+   "cuerpo": [
+    "Durante el fin de semana largo, Río Pico será sede de la tercera edición del torneo de fútbol infantil «Pequeños Gigantes», con 21 equipos de seis localidades: Esquel, Gobernador Costa, Comodoro Rivadavia, Sarmiento, Alto Río Senguer y la anfitriona.",
+    "La organización está a cargo de Aldana Lahora y del grupo del equipo femenino Leonas, junto con la Comisión de Padres y el Área de Deportes de la Municipalidad. Habrá servicio de buffet los tres días, con turnos rotativos entre Leonas, Ruta 19 y Deportes Río Pico.",
+    "El certamen fue declarado de Interés Legislativo por la Legislatura del Chubut, a partir de un proyecto de la diputada Karina Otero, que destacó el fomento del deporte infantil, la integración regional y el turismo deportivo."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol infantil"
+  },
+  {
+   "id": "luz-y-fuerza-transpa-conflicto-colectivo",
+   "fecha": "2026-12-02T12:09:13-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Luz y Fuerza denunció un conflicto colectivo en Transpa por tercerización de trabajos",
+   "bajada": "El sindicato pidió a la Secretaría de Trabajo de Chubut que convoque a una audiencia urgente con la empresa.",
+   "cuerpo": [
+    "El Sindicato Regional de Luz y Fuerza de la Patagonia presentó el 1 de diciembre una denuncia formal por un conflicto colectivo de trabajo en Transpa S.A. y reclamó la intervención urgente de la Secretaría de Trabajo, a cargo de Nicolás Zárate, para convocar a las partes a una audiencia.",
+    "El reclamo apunta a un presunto incumplimiento del artículo 26 del Convenio Colectivo 002/2007, que regula la contratación y subcontratación y obliga a las empresas a informar al gremio sobre las firmas contratadas para tareas comprendidas en el acuerdo.",
+    "Como antecedente, el sindicato recordó que la Delegación Regional de Puerto Madryn ya había intervenido, por el expediente 04-1230/26, luego de detectar que la constructora Lesko S.A.C.I.F.I.A. realizaba trabajos propios de la actividad sobre la línea de alta tensión de 330 kV que une la represa Futaleufú con Puerto Madryn.",
+    "Según el gremio, esas tareas están alcanzadas por el convenio que rige las relaciones laborales en Transpa, por lo que pidió una solución al diferendo."
+   ],
+   "arte": "petroleo",
+   "tema": "Conflicto gremial"
+  },
+  {
    "id": "chubut-segunda-provincia-canasta-mas-cara",
    "fecha": "2026-12-02T11:08:30-03:00",
    "sec": "politica",
@@ -1237,98 +1329,6 @@
    "arte": "humo",
    "tema": "Clima",
    "lugar": "lado"
-  },
-  {
-   "id": "corte-agua-los-aromos-trelew",
-   "fecha": "2026-12-01T18:09:48-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: sin agua el barrio Los Aromos por una falla en la red",
-   "bajada": "La Cooperativa Eléctrica informó que debe reemplazar una válvula sobre calle Estados Árabes y estima normalizar el servicio hacia la tarde-noche.",
-   "cuerpo": [
-    "La distribución de agua potable se interrumpió este martes en el barrio Los Aromos de Trelew por una nueva falla en la red. Según la Cooperativa Eléctrica, el problema se originó en una válvula que debe ser reemplazada.",
-    "Los equipos técnicos trabajan sobre calle Estados Árabes. La reparación demandará algunas horas y el servicio comenzaría a restablecerse durante la tarde-noche. La entidad pidió disculpas a los vecinos por las molestias."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicios"
-  },
-  {
-   "id": "noche-de-guerreros-boxeo-trelew",
-   "fecha": "2026-12-01T18:09:47-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "\"Noche de Guerreros\": festival de boxeo amateur este viernes en el Gimnasio Municipal Nº 1 de Trelew",
-   "bajada": "La velada, organizada por la escuela \"Guerreros del Inta\", empieza a las 21.30 y abrirán Marcelo Manso y Brian Zabala.",
-   "cuerpo": [
-    "El viernes 4 desde las 21.30 se hará la \"Noche de Guerreros\" en el Gimnasio Municipal Nº 1 de Trelew, con organización de la escuela que dirige Diego Herminio Sañanco. Los primeros en subir al ring serán Marcelo \"Chelo\" Manso y Brian Zabala, compañeros en la escuela anfitriona.",
-    "Sañanco explicó que los combates de los cadetes son a tres rounds de dos minutos y los mayores pelean tres rounds de tres. Si hay ambulancia y médico, quieren largar a las 21.30 y no a las 22, como se acostumbra.",
-    "El organizador agradeció a la Coordinación de Deportes el espacio y dijo que el año fue muy positivo para el boxeo amateur, con varios festivales en Trelew, Madryn, Dolavon y Rawson."
-   ],
-   "arte": "cancha",
-   "tema": "Boxeo"
-  },
-  {
-   "id": "abigeato-madryn-el-doradillo-detenido",
-   "fecha": "2026-12-01T18:09:46-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: detuvieron a un hombre de 35 años con un vacuno vivo y otro faenado en el baúl",
-   "bajada": "La Policía interceptó un auto en la Ruta Provincial 42, dentro del área protegida El Doradillo. El acompañante escapó hacia el campo.",
-   "cuerpo": [
-    "El procedimiento comenzó cerca de las 12:40 de este lunes, cuando un empleado rural de un establecimiento sobre la Ruta Provincial 2, cerca del acceso a la Ruta 42, vio un Chevrolet Corsa blanco que circulaba lento por la banquina y avisó a la Policía.",
-    "Efectivos que patrullaban Playa El Doradillo interceptaron el auto frente a Playa Bañuls. El acompañante bajó y huyó hacia el interior del campo; según la información policial, habría llevado un rifle. En el baúl había dos vacunos: uno vivo y otro ya faenado y despostado.",
-    "El conductor, de 35 años, quedó detenido y el vehículo fue secuestrado. La Policía hizo un rastrillaje para ubicar al segundo sospechoso, que hasta el momento no había sido hallado."
-   ],
-   "arte": "ruta",
-   "tema": "Abigeato"
-  },
-  {
-   "id": "torres-bna-cfi-lineas-financiamiento",
-   "fecha": "2026-12-01T18:09:45-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Torres presentó más de 20 líneas de financiamiento con Banco Nación y el CFI para la producción",
-   "bajada": "El gobernador encabezó en Casa de Gobierno un encuentro con cámaras empresarias, productores e intendentes bajo el lema \"Crédito para Producir e Invertir en Chubut\".",
-   "cuerpo": [
-    "Junto al presidente del Banco Nación, Darío Wasserman, y al secretario general del Consejo Federal de Inversiones, Ignacio Lamothe, Ignacio Torres presentó más de 20 líneas de crédito para promover inversiones, renovar maquinaria y vehículos, financiar capital de trabajo e impulsar exportaciones.",
-    "Participaron el vicegobernador Gustavo Menna, los intendentes de Rawson, Trelew, Gaiman y 28 de Julio, y el presidente del Banco del Chubut, Paulino Caballero, además de representantes de entidades empresarias.",
-    "\"Algo fundamental para poder dinamizar la economía es el acceso al crédito\", sostuvo Torres, que destacó la línea para renovar flota y la Ley de Fomento a la Industria Naval: \"Hoy Chubut tiene el astillero más importante de toda la Patagonia\"."
-   ],
-   "arte": "banco",
-   "gacetilla": true,
-   "tema": "Refinanciación de deudas"
-  },
-  {
-   "id": "banco-nacion-refinanciacion-deudas-chubut",
-   "fecha": "2026-12-01T18:09:44-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Jubilados y trabajadores con cuenta en Banco Nación podrán refinanciar sus deudas con el plan provincial",
-   "bajada": "El gobernador Ignacio Torres y el presidente del Banco Nación, Darío Wasserman, anunciaron la adhesión de la entidad al Programa de Refinanciación de Deuda de Chubut.",
-   "cuerpo": [
-    "Desde este martes, jubilados de ANSES y trabajadores de los sectores público y privado con cuenta en el Banco Nación, además de pymes y emprendedores, pueden acceder al plan de regularización que ya funcionaba para clientes del Banco del Chubut. El acuerdo se firmó el lunes en Casa de Gobierno.",
-    "El programa permitirá que más de 35.000 beneficiarios refinancien tarjetas de crédito y préstamos personales. La tasa prevista es del 30%, con una bonificación de cinco puntos para quienes paguen las cuotas en término, lo que la reduce al 25% anual.",
-    "Torres informó que, a través del Banco del Chubut, más de 7.500 familias ya refinanciaron deudas por más de $22.000 millones. \"Estamos logrando que nadie tenga que salir a la clandestinidad financiera y que no se beneficien los usureros de siempre\", afirmó, y anticipó que en una segunda etapa se invitará a otras entidades privadas a sumarse."
-   ],
-   "arte": "banco",
-   "gacetilla": true,
-   "tema": "Refinanciación de deudas"
-  },
-  {
-   "id": "comodoro-moratoria-prorroga-4-diciembre",
-   "fecha": "2026-12-01T17:08:02-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro extendió hasta el 4 de diciembre la moratoria para deudas municipales",
-   "bajada": "Alcanza obligaciones tributarias vencidas hasta julio de 2026 y ofrece quitas de intereses y planes de hasta 48 cuotas.",
-   "cuerpo": [
-    "El intendente Othar Macharashvili dispuso extender hasta este viernes 4 de diciembre el plazo para adherir a la moratoria que permite regularizar obligaciones tributarias vencidas hasta julio de 2026 inclusive. La campaña había comenzado en septiembre.",
-    "El secretario de Recaudación, Luis Perea, explicó que quienes cancelen toda la deuda en un solo pago acceden a una quita del 75% de los intereses. También hay planes de hasta 48 cuotas, aunque la condonación baja a medida que aumentan los pagos. Con tarjeta, Banco Hipotecario ofrece 6 cuotas sin interés y Banco del Chubut, 3.",
-    "La adhesión puede hacerse en la Oficina Virtual de comodoroweb.gob.ar o en forma presencial en San Martín 51, el CCK8, el Área Central de Km. 3 y el Gimnasio Municipal N° 2, de lunes a viernes de 8:15 a 14.",
-    "Perea destacó la respuesta positiva de los contribuyentes y señaló que, a nivel provincial y nacional, no hay hoy una herramienta de alivio fiscal de similar alcance."
-   ],
-   "arte": "ciudad",
-   "tema": "Tributos municipales"
   },
   {
    "id": "torres-160-viviendas-trabajadores-esenciales-trelew",
