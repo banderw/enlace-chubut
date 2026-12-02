@@ -1,105 +1,106 @@
 {
  "notas": [
   {
-   "id": "trelew-padron-extranjeros-actualizacion",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Elecciones 2027",
-   "titulo": "Trelew actualiza el padrón de extranjeros para las elecciones del 21 de marzo",
-   "bajada": "El Tribunal Electoral Municipal trabaja con unos 1.500 electores extranjeros habilitados y recibe verificaciones y reclamos hasta el 21 de diciembre.",
+   "id": "pasarela-cavas-punta-cuevas-obra",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Punta Cuevas",
+   "titulo": "Comenzó la construcción de una nueva pasarela de acceso a las cavas de Punta Cuevas",
+   "bajada": "La estructura anterior había sido retirada por el deterioro de sus tablas de madera, que la volvían peligrosa en algunos sectores.",
    "cuerpo": [
-    "La presidenta del Tribunal Electoral Municipal de Trelew, Yanina Vera, confirmó que el organismo actualiza el padrón de electores extranjeros de cara a los comicios del 21 de marzo. Hoy el registro cuenta con aproximadamente 1.500 ciudadanos habilitados para votar en las categorías municipales.",
-    "A diferencia de 2023, cuando Trelew organizó su propia elección, esta vez el proceso se hará junto con la Provincia. Por eso, la principal tarea del Tribunal será confeccionar y actualizar el padrón de extranjeros, que luego se elevará a la Secretaría Electoral Permanente. Vera explicó que no hace falta armarlo desde cero, ya que se actualizó el año pasado, durante las elecciones vecinales, cuando se sumaron electores y se corrigieron domicilios.",
-    "Según el cronograma electoral, los ciudadanos extranjeros pueden verificar sus datos, hacer reclamos o pedir su incorporación hasta el 21 de diciembre, en las oficinas del Tribunal (A.P. Bell 210), de 8 a 14. Además, esta semana y la próxima se harán recorridas por asociaciones vecinales para facilitar el empadronamiento."
+    "Comenzaron los trabajos para levantar una nueva pasarela de acceso a las cavas de Punta Cuevas, en Puerto Madryn. La anterior había sido retirada porque sus tablas de madera estaban deterioradas.",
+    "Desde el Museo del Desembarco celebraron el inicio de la obra y señalaron que la pasarela vieja resultaba peligrosa en determinados tramos. La municipalidad está restaurando el acceso como parte de las mejoras en la zona.",
+    "En el sector también avanzan la renovación de la fachada del Museo del Desembarco, una rampa de accesibilidad y la ampliación del museo. \"Es muy bueno que se invierta en mejorar uno de los sitios más lindos y queridos de Puerto Madryn\", expresaron desde el equipo del museo."
+   ],
+   "foto": "obra",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "faro",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-2-10-53-0-comenzo-la-construccion-de-la-pasarela-de-acceso-a-cavas-de-punta-cuevas"
+  },
+  {
+   "id": "travesia-ciclista-futaleufu-rawson-696-km",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Ciclismo",
+   "titulo": "Más de 50 ciclistas unieron Futaleufú, en Chile, con Rawson tras 696 kilómetros",
+   "bajada": "La travesía binacional, que llegó a su tercera edición, reunió a 52 ciclistas durante seis jornadas y no tuvo carácter competitivo.",
+   "cuerpo": [
+    "Por tercer año consecutivo se realizó la travesía en bicicleta que une Futaleufú, en Chile, con Rawson. Participaron 52 ciclistas, aunque más de 70 personas se sumaron en distintos tramos. La organizó la agrupación Pasión por el Ciclismo, con el acompañamiento de Chubut Deportes.",
+    "Durante seis jornadas recorrieron 696 kilómetros de ripio y asfalto, pasando por Trevelin, Esquel, Tecka, Paso de Indios, Los Altares, Las Plumas y Dolavon hasta llegar a la capital provincial. En 2024 habían sido 32 los participantes; esta vez llegaron de Chile, Chubut, Río Negro y otras provincias.",
+    "Entre ellos hubo dos excombatientes de Malvinas, homenajeados en el camino, un ciclista de 80 años y una ciclista adaptada. Manuel \"Palito\" Tenorio, presidente de la agrupación, dijo: \"No es una competencia, es una experiencia abierta a todos. La idea es tener ganas y superarse a uno mismo\".",
+    "Los ciclistas contaron con apoyo logístico del Gobierno provincial, con patrulleros, ambulancias y camionetas de prevención vial en las localidades del recorrido."
+   ],
+   "foto": "ciclismo",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "ruta",
+   "origen": "https://www.madrynahora.com/chubut/mas-de-50-ciclistas-unieron-chile-con-rawson-tras-recorrer-696-kilometros/"
+  },
+  {
+   "id": "nuevo-edificio-municipal-stella-maris-comodoro",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Obra pública",
+   "titulo": "Comodoro está por inaugurar el nuevo edificio municipal del barrio Stella Maris",
+   "bajada": "El intendente Othar Macharashvili recorrió la obra, de más de 2.000 metros cuadrados, que se empezó a construir en 2012 y está en su etapa final.",
+   "cuerpo": [
+    "El intendente de Comodoro Rivadavia, Othar Macharashvili, recorrió el nuevo edificio municipal del barrio Stella Maris junto a la secretaria de Gobierno, Jordana Mrla, y al titular de Obras Públicas, Marcelo Solohaga. Se ultiman detalles de terminación y forestación antes de la inauguración.",
+    "El edificio tiene más de 2.000 metros cuadrados, capacidad para más de 100 personas y se hizo con fondos propios del Municipio. Su construcción había comenzado en 2012 y permaneció inconclusa durante años.",
+    "Macharashvili sostuvo: \"Después de muchos años, podemos decir que terminamos esta obra, que es para que el empleado municipal esté en condiciones óptimas y para que la sociedad también pueda tener un edificio con accesibilidad\".",
+    "Mrla explicó que permitirá reunir áreas municipales que hoy funcionan en inmuebles alquilados. Según se informó, es uno de los tres edificios que la gestión tiene próximos a inaugurar."
+   ],
+   "foto": "edificio",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/asi-es-el-nuevo-edificio-municipal-de-comodoro-que-esta-proximo-a-inaugurarse-en-el-barrio-stella-maris/"
+  },
+  {
+   "id": "glinski-peronismo-unidad-elecciones-2027",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "Glinski dice que el peronismo puede ganar en 2027 si llega unido a la elección",
+   "bajada": "El diputado nacional y precandidato a gobernador planteó que el PJ debe buscar una lista de unidad para los comicios del 21 de marzo.",
+   "cuerpo": [
+    "El diputado nacional y precandidato a gobernador por el PJ, José Glinski, afirmó que el principal desafío del peronismo es alcanzar una lista de unidad para las elecciones provinciales del 21 de marzo de 2027. Consideró que el adelantamiento de los comicios responde a una estrategia del gobernador Ignacio Torres.",
+    "Dijo que la fecha no cambió el escenario previsto, pero obliga a acelerar definiciones. \"Si nosotros vamos con una oferta fragmentada a la elección, vamos a perder porque en Chubut no hay balotaje\", advirtió. Si no hay consenso, planteó que la discusión se limite a la candidatura a gobernador y no se extienda a todas las categorías.",
+    "También cuestionó la gestión provincial: \"Lo único que parece funcionar bien es el Instagram del gobernador. Después la gente la está pasando muy mal\", y definió al Ejecutivo como \"socio pleno\" del gobierno de Javier Milei. Sostuvo que, con una propuesta clara, el peronismo tiene posibilidades reales de recuperar la Gobernación."
    ],
    "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-20-37-0-tribunal-electoral-de-trelew-trabaja-en-la-actualizacion-del-padron-de-extranjeros"
+   "origen": "https://canal12web.com/elecciones-2027-glinski-confia-en-la-oportunidad-para-el-peronismo-si-va-unido/"
   },
   {
-   "id": "chubut-historias-clinicas-digitales-80",
-   "sec": "ultimas",
+   "id": "chubut-segunda-provincia-canasta-mas-cara",
+   "sec": "politica",
    "ciudad": "Provincia",
-   "tema": "Salud",
-   "titulo": "Chubut es la única provincia con más del 80% de su población en historias clínicas digitales",
-   "bajada": "El secretario de Salud, Sergio Wisky, informó que el sistema alcanza a más de 480.000 personas y suma 25 equipos de teleasistencia en 24 hospitales.",
+   "tema": "Costo de vida",
+   "titulo": "Chubut es la segunda provincia más cara del país para llenar el changuito",
+   "bajada": "Según un relevamiento de noviembre de Analytica, la canasta en Chubut costó $1.087.985, solo por debajo de Santa Cruz.",
    "cuerpo": [
-    "El secretario de Salud provincial, Sergio Wisky, presentó en el 3° Encuentro Anual HSI Historia de Salud Integrada, realizado en Buenos Aires, los resultados del sistema de historias clínicas digitales: abarca a más de 480.000 personas sobre una población estimada de 590.000 habitantes, el 80% del total, algo que ninguna otra provincia logró.",
-    "La plataforma reúne atenciones de enfermería, consultas médicas y psicológicas, estudios de laboratorio, imágenes, derivaciones e interconsultas. Ya tiene más de 17 millones de documentos vinculados y durante el año registró unas 650.000 consultas. Wisky explicó que busca que un paciente pueda atenderse en distintas localidades con su historia clínica disponible para los profesionales.",
-    "El funcionario agregó que la provincia sumó 25 equipos de teleasistencia en 24 hospitales y que se contrataron profesionales de 14 especialidades, entre ellas reumatología, diabetología, nefrología, neumología y psicología. Así, habitantes de lugares como Alto Río Senguer, Paso de Indios, Las Plumas y Lago Puelo pueden consultar con especialistas a distancia."
+    "Llenar el changuito en Chubut costó $1.087.985 en noviembre, según el relevamiento de Analytica, lo que ubica a la provincia en el segundo lugar del país, detrás de Santa Cruz ($1.100.635). Siguen Río Negro ($1.077.160), Tierra del Fuego ($1.070.493) y Neuquén ($1.043.957).",
+    "El estudio mide una selección de alimentos y bebidas de una familia tipo de dos adultos y dos menores, con las mismas marcas y gramajes en todo el país. Ocho distritos superaron el millón de pesos. Las canastas más baratas fueron las de La Rioja ($957.173), Mendoza ($966.741) y San Luis ($968.891).",
+    "La brecha entre la provincia más cara y la más barata fue de $143.462. En la Patagonia, la cebolla bajó apenas un 1,7% en Chubut, mucho menos que la caída de entre 20% y 40% en la mayoría de los distritos."
    ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.madrynahora.com/chubut/chubut-es-la-unica-provincia-del-pais-con-mas-del-80-de-su-poblacion-incorporada-a-historias-clinicas-digitales/"
-  },
-  {
-   "id": "proyecto-rehabilitacion-oncologica-gratuita",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Salud",
-   "titulo": "Proponen un programa provincial de ejercicio y rehabilitación oncológica gratuita",
-   "bajada": "El proyecto del diputado Emanuel Coliñir fue presentado el 19 de noviembre en la Legislatura y está en análisis en comisiones.",
-   "cuerpo": [
-    "El proyecto de ley crea el Programa Provincial de Ejercicio Físico y Rehabilitación Oncológica, que garantizaría acceso gratuito y voluntario a actividades físicas adaptadas para personas con diagnóstico de cáncer. Lo presentó el diputado Emanuel Coliñir el 19 de noviembre y fue girado a las comisiones.",
-    "La propuesta contempla actividad física antes, durante y después de los tratamientos, para recuperar fuerza muscular, movilidad, resistencia y autonomía, y para prevenir efectos como la pérdida de masa muscular o el cansancio persistente. Cada persona tendría una evaluación individual y las actividades estarían indicadas y supervisadas por profesionales de la salud. El ejercicio se plantea como complemento, no como reemplazo de los tratamientos.",
-    "La iniciativa cuenta con el trabajo de la Asociación Madrynense de Arte y Salud (AMAS), cuya presidenta, Patricia Gebhard, y la voluntaria y abogada Cecilia Lancuba destacaron la importancia de vincularla con la capacitación y la concientización. Puerto Madryn fue sede de las primeras Jornadas Provinciales de Capacitación sobre Ejercicio Físico en Pacientes Oncológicos, el 21 y 22 de noviembre."
-   ],
-   "foto": "medico",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.png",
-   "origen": "https://www.madrynahora.com/puerto-madryn/presentaron-un-proyecto-para-garantizar-rehabilitacion-oncologica-gratuita-en-chubut/"
-  },
-  {
-   "id": "estado-rutas-chubut-2-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Rutas",
-   "titulo": "Rutas de Chubut: todos los tramos habilitados, con obras, desvíos y baches",
-   "bajada": "Vialidad Nacional informó el estado al miércoles 2 de diciembre y pidió precaución por obras, animales sueltos y viento.",
-   "cuerpo": [
-    "Según el relevamiento de Vialidad Nacional con datos de las 9, todos los tramos de las rutas de Chubut están habilitados. Hay sectores que exigen precaución por obras, deformaciones, baches y animales sueltos, y el organismo advirtió por el viento en distintos puntos.",
-    "En la Ruta 3, entre Puerto Madryn y Trelew hay repavimentación en el acceso norte a Trelew, con desvío habilitado y obras en la rotonda de ingreso. Entre Garayalde y Comodoro hay deformaciones y baches, sobre todo entre Malaspina y Salamanca, y bacheo entre los kilómetros 1728 y 1732. Al sur de Comodoro hay un desvío por obras en Ramón Santos.",
-    "En la Ruta 25, entre Las Plumas y Los Altares hay un desvío de ripio entre los kilómetros 259 y 261, con velocidad máxima de 40 km/h. Entre Paso de Indios y Tecka se hace bacheo entre los kilómetros 418 y 420. La Ruta 26 entre Comodoro y Sarmiento permanece habilitada."
-   ],
-   "foto": "ruta",
-   "arte": "ruta",
-   "origen": "https://canal12web.com/estado-de-rutas-en-chubut-este-miercoles-cuales-son-los-tramos-con-obras-y-desvios/"
-  },
-  {
-   "id": "comodoro-incendio-vivienda-avenida-segui",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales",
-   "titulo": "Comodoro: un hombre fue rescatado de un incendio en su casa mientras arreglaba una moto",
-   "bajada": "El fuego se inició en una habitación de avenida Seguí al 1700; el vecino quedó internado en observación por inhalación de humo.",
-   "cuerpo": [
-    "Cerca de las 16, un policía que hacía recorridas preventivas vio fuego en una vivienda de avenida Seguí al 1700, en Comodoro Rivadavia, y avisó a la comisaría. Al llegar, los efectivos encontraron una habitación en llamas y rescataron al propietario, que estaba solo dentro de la casa.",
-    "Bomberos Voluntarios trabajaron hasta extinguir el fuego y evitar que se propagara; hubo daños materiales de consideración en el sector. El hombre, adulto mayor, fue asistido por una ambulancia y trasladado al hospital, donde quedó en observación por inhalación de humo.",
-    "Según contó a la policía, el incendio fue accidental y se originó mientras hacía arreglos mecánicos en una motocicleta."
-   ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.diariojornada.com.ar/428082/policiales/reparaba_una_moto_se_incendio_su_casa_y_termino_hospitalizado"
+   "foto": "comercio",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "banco",
+   "origen": "https://cholilaonline.ar/2026/12/llenar-changuito-chubut-noviembre-segunda-provincia-mas-cara.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428080/policiales/interceptaron_a_un_camion_con_mercaderia_eludiendo_controles",
-  "https://www.diariojornada.com.ar/428079/policiales/dejo_una_olla_en_el_fuego_salio_a_comprar_y_se_le_quemo_la_cocina",
-  "https://www.diariojornada.com.ar/428075/policiales/le_robo_a_un_guardavidas_y_luego_lo_intento_en_un_restaurante",
-  "https://www.opisantacruz.com.ar/2026/12/02/trump-descarto-que-estados-unidos-busque-un-nuevo-acuerdo-con-iran/",
-  "https://www.elchubut.com.ar/trelew/2026-12-2-9-3-0-la-cooperativa-finalizo-los-trabajos-en-la-red-de-agua-y-el-servicio-se-normaliza-paulatinamente",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-2-0-27-0-cuatro-peliculas-argentinas-llegan-a-disney-despues-de-su-paso-por-el-cine",
-  "https://www.elchubut.com.ar/esquel/2026-12-1-20-30-0-mas-de-200-personas-participaron-de-la-capacitacion-en-manipulacion-de-alimentos",
-  "https://www.madrynahora.com/puerto-madryn/persecucion-en-puerto-madryn-uno-de-los-sospechosos-fue-detenido-y-el-otro-escapo/",
-  "https://www.madrynahora.com/chubut/torres-anuncio-160-nuevas-viviendas-para-trabajadores-esenciales-en-trelew/",
-  "https://canal12web.com/rock-soul-y-funk-en-puerto-madryn-con-una-noche-de-musica-en-vivo-y-entrada-gratuita/",
-  "https://canal12web.com/vih-en-chubut-preocupa-la-llegada-tardia-al-diagnostico-en-mayores-de-50-anos/",
-  "https://canal12web.com/chubut-supera-el-80-de-cobertura-con-historias-clinicas-digitales-y-alcanza-a-mas-de-480-000-personas/",
-  "https://cholilaonline.ar/2026/12/corte-de-agua-en-trelew-vuelve-servicio-cooperativa.html",
-  "https://cholilaonline.ar/2026/12/los-cuervitos-de-planta-campeones-baby-futbol.html",
-  "https://cholilaonline.ar/2026/12/final-copa-argentina-reglamento-boca-platense-empate-90-minutos.html",
-  "https://cholilaonline.ar/2026/12/alianza-historica-con-eeuu-milei-envio-el-pacto-comercial-al-senado.html"
+  "https://www.diariojornada.com.ar/428083/policiales/un_ciclista_fue_atropellado_y_debio_ser_hospitalizado",
+  "https://www.diariojornada.com.ar/428082/policiales/reparaba_una_moto_se_incendio_su_casa_y_lo_rescataron",
+  "https://www.diariojornada.com.ar/428086/internacional/una_medica_rusa_murio_tras_el_ataque_de_un_hipopotamo",
+  "https://www.diariojornada.com.ar/428077/genero/cansada_del_bullying_una_adolescente_se_quito_la_vida",
+  "https://www.adnsur.com.ar/nam/los-macarrones-con-hongos-y-nueces-que-se-roban-el-almuerzo_a6b09480c1af8333314b93185",
+  "https://www.elchubut.com.ar/regionales/2026-12-2-10-9-0-chubut-es-la-unica-provincia-argentina-que-alcanzo-a-mas-del-80-de-la-poblacion-con-historias-clinicas-digitales",
+  "https://www.elchubut.com.ar/policiales/2026-12-2-10-26-0-comodoro-una-pava-electrica-habria-provocado-un-incendio-en-una-vivienda",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-2-10-37-0-el-club-alumni-tendra-su-cancha-de-cesped-sintetico",
+  "https://www.madrynahora.com/puerto-madryn/detuvieron-a-un-hombre-tras-robarle-a-un-guardavidas-e-intentar-escapar/",
+  "https://canal12web.com/puerto-madryn-escapaban-en-una-moto-robada-mientras-llevaban-una-bicicleta-y-uno-termino-detenido/",
+  "https://canal12web.com/guillermo-barros-schelotto-se-despidio-de-velez-y-racing-avanza-para-contratarlo/",
+  "https://cholilaonline.ar/2026/12/milei-aseguro-que-los-argentinos-no-van-a-volver-para-atras.html",
+  "https://cholilaonline.ar/2026/12/alarma-politica-en-provincia-ningun-dirigente-logra-imagen-positiva.html",
+  "https://cholilaonline.ar/2026/12/juicio-hotesur-los-sauces-lectura-acusacion-fiscal-cristina-kirchner.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5923"
  ]
 }
