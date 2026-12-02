@@ -1,42 +1,104 @@
 {
  "notas": [
   {
-   "id": "colonia-de-la-muni-2027-inscripciones-madryn",
+   "id": "esquel-foresto-industria-congreso-ue-mercosur",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Foresto-industria",
+   "titulo": "Esquel busca oportunidades para su foresto-industria en un congreso sobre el acuerdo UE-Mercosur",
+   "bajada": "El intendente Matías Taccetta y la subsecretaria de Desarrollo Productivo, Paula Botto, participan en Buenos Aires de un encuentro con representantes de Argentina, Alemania y la Unión Europea.",
+   "cuerpo": [
+    "El intendente de Esquel, Matías Taccetta, y la subsecretaria de Desarrollo Productivo, Paula Botto, participaron este lunes en la ciudad de Buenos Aires del Congreso Foresto-Industrial sobre comercio y cooperación entre Argentina y la Unión Europea en el marco del acuerdo UE-Mercosur.",
+    "El encuentro reunió a representantes de Argentina, Alemania y la Unión Europea para analizar oportunidades de negocios, cooperación tecnológica, inversiones y alternativas de financiamiento para el sector. La agenda incluyó paneles sobre los desafíos del acuerdo, proyectos de innovación y modernización industrial y las condiciones para invertir en el país.",
+    "Taccetta y Botto buscan fortalecer vínculos institucionales y generar oportunidades para el desarrollo productivo de Esquel, con foco en la actividad forestal, el valor agregado y el empleo local.",
+    "Además, el intendente adelantó que volverá a presentar ante el Concejo Deliberante la ordenanza para impulsar la foresto-industria en la ciudad, una iniciativa que apunta a promover inversiones y fortalecer la producción local."
+   ],
+   "foto": "bosque",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/427987/politica/esquel_busca_nuevas_oportunidades_para_la_forestoindustria"
+  },
+  {
+   "id": "pj-chubut-unidad-precandidatos",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "El PJ volverá a convocar a sus precandidatos a gobernador para buscar la unidad",
+   "bajada": "La vicepresidenta del partido, Marina Barrera, dijo que se agotarán las instancias de diálogo, aunque no descartó una interna.",
+   "cuerpo": [
+    "El Partido Justicialista de Chubut volverá a convocar en los próximos días a los cinco precandidatos a gobernador para avanzar en la construcción de una unidad. Lo confirmó la vicepresidenta partidaria, Marina Barrera, aunque todavía no hay fecha definida.",
+    "«Vamos a agotar las últimas instancias para poder construir la unidad, pero si no se logra, también estamos en condiciones de poder llevar una interna a los compañeros. No sería lo ideal», afirmó. Calificó como positivo el encuentro reciente entre las autoridades y los precandidatos, y remarcó que «todos son peronistas».",
+    "Barrera recordó que el pedido de unidad surgió del Plenario de Consejeros, que sesionó el viernes 27 con 21 integrantes. Ese órgano también facultó, por mayoría, a la Mesa Ejecutiva para convocar a intendentes y dialogar con otras fuerzas políticas para conformar una alianza electoral transitoria."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-20-41-0-el-pj-volvera-a-convocar-a-precandidatos-y-agotara-las-instancias-de-dialogo-para-lograr-la-unidad"
+  },
+  {
+   "id": "pmrc-cancha-sintetico-hockey",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Césped sintético",
+   "titulo": "Puerto Madryn Rugby Club tendrá una cancha de césped sintético para hockey",
+   "bajada": "El gobernador Ignacio Torres anunció la obra en una reunión con el Municipio y Chubut Deportes.",
+   "cuerpo": [
+    "El Puerto Madryn Rugby Club contará con una cancha de césped sintético para la práctica del hockey. El anuncio lo hizo el gobernador Ignacio Torres en un encuentro con representantes del Gobierno provincial, el Municipio de Puerto Madryn y Chubut Deportes.",
+    "Participaron el intendente Gustavo Sastre, el presidente de Chubut Deportes, Milton Reyes, y el secretario de Infraestructura provincial, Hernán Tórtola.",
+    "La cancha dará al club un espacio específico para entrenamientos, competencias y el desarrollo de sus categorías. Se trata de una obra que la institución reclamaba desde hacía años y que se suma a otros anuncios de infraestructura para clubes de la ciudad."
+   ],
+   "foto": "hockey",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://canal12web.com/puerto-madryn-rugby-club-tambien-tendra-su-cancha-de-cesped-sintetico-para-hockey/"
+  },
+  {
+   "id": "madryn-vacunacion-antirrabica-murcielago",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Colonia de verano",
-   "titulo": "Puerto Madryn abrió las inscripciones para la Colonia de la Muni 2027",
-   "bajada": "La propuesta gratuita está destinada a chicos de 6 a 12 años y funcionará durante enero en ocho sedes de la ciudad.",
+   "tema": "Rabia",
+   "titulo": "Madryn: unas 500 mascotas fueron vacunadas tras detectar un murciélago con rabia",
+   "bajada": "El ejemplar apareció cerca de la Escuela N.º 110, en Villa Padilla. Zoonosis aclaró que no hay casos en animales domésticos.",
    "cuerpo": [
-    "La Municipalidad de Puerto Madryn, a través de la Subsecretaría de Deportes, lanzó la inscripción para la \"Colonia de la Muni – Verano 2027\", una propuesta recreativa y deportiva gratuita.",
-    "Está dirigida a niñas y niños de entre 6 y 12 años, que deben tener los 6 cumplidos al 31 de diciembre.",
-    "El trámite es digital y las familias interesadas deberán hacerlo durante una ventana de tres días. Las actividades se desarrollarán durante enero en ocho puntos distribuidos en distintos barrios y sectores costeros de la ciudad."
+    "Cerca de 500 perros y gatos fueron vacunados contra la rabia en Puerto Madryn luego de que se confirmara un caso en un murciélago hallado cerca de la Escuela N.º 110, en el barrio Villa Padilla, en Gales y Colón. El operativo comenzó el sábado y combinó un puesto sanitario con visitas casa por casa.",
+    "La Dirección de Veterinaria y Zoonosis activó los protocolos y delimitó un anillo epidemiológico entre las calles Reconquista, Estivariz, Piedra Buena y 9 de Julio. Además, el Quirófano Móvil se instaló sobre avenida Gales, frente a la escuela, para vacunar gratis; el domingo se habían aplicado unas 400 dosis.",
+    "La responsable de Zoonosis, Marianela Barbot, explicó que se trata de rabia silvestre, vinculada a la circulación del virus en murciélagos, y que no se detectaron casos en animales domésticos de la ciudad. El ejemplar fue advertido de madrugada por el portero de la escuela.",
+    "Las autoridades recordaron que la vacunación antirrábica es importante incluso en mascotas que no salen de casa, porque los murciélagos pueden entrar por ventanas u otras aberturas. Las tareas estaban previstas hasta este martes 1 de diciembre, de 8 a 16."
    ],
-   "foto": "playa",
-   "arte": "playa",
-   "origen": "https://canal12web.com/abren-las-inscripciones-para-la-colonia-de-verano-2027-en-puerto-madryn/"
+   "foto": "mascotas",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-9.jpg",
+   "origen": "https://canal12web.com/madryn-cerca-de-500-mascotas-fueron-vacunadas-tras-detectar-un-murcielago-con-rabia/"
+  },
+  {
+   "id": "abech-final-juego-4-madryn-brown-postergado",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Básquet ABECh",
+   "titulo": "La ABECh postergó 24 horas el cuarto juego de la final entre Deportivo Madryn y Brown",
+   "bajada": "El partido pasó del miércoles 2 al jueves 3 de diciembre porque el estadio Abel Sastre recibirá la semifinal de Deportivo Madryn en el Reducido.",
+   "cuerpo": [
+    "La Comisión Directiva de la ABECh informó que el cuarto juego de la final de Primera Masculino del Torneo Clausura, previsto para este miércoles 2 de diciembre, se jugará el jueves 3.",
+    "El cambio se autorizó a pedido de Deportivo Madryn, que no podrá usar sus instalaciones el miércoles porque el estadio Abel Sastre será escenario de la semifinal del Reducido de la Primera Nacional ante Atlanta.",
+    "La serie entre Deportivo Madryn y Guillermo Brown está igualada y el conjunto aurinegro puede definir el título ante su gente en el gimnasio Luján Barrientos. Brown buscará ganar para forzar un quinto partido.",
+    "La entidad aclaró que la modificación alcanza solo al Juego 4 de Primera Masculino: el resto de las finales, masculinas y femeninas, mantienen sus fechas y horarios."
+   ],
+   "foto": "basquet",
+   "arte": "cancha",
+   "origen": "https://canal12web.com/la-abech-postergo-24-horas-el-cuarto-juego-de-la-final-entre-deportivo-madryn-y-brown/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428035/politica/no_subsidiaran_a_ex_choferes_de_patagonia_argentina",
-  "https://www.diariojornada.com.ar/428013/politica/larreta_no_tendria_problemas_en_hablar_con_cristina",
-  "https://www.diariojornada.com.ar/428005/politica/guillermo_quiroga_se_adjudico_el_triunfo_en_seros",
-  "https://www.diariojornada.com.ar/427996/politica/la_asociacion_bancaria_anuncio_medidas_de_fuerza_en_banco_santander",
-  "https://www.elchubut.com.ar/rawson/2026-12-1-18-16-0-avanza-las-acciones-para-proteger-al-elefante-marino-del-sur-en-las-costas-chubutenses",
-  "https://www.elchubut.com.ar/rawson/2026-12-1-17-9-0-union-beach-organiza-un-torneo-de-newcom-por-su-segundo-aniversario",
-  "https://www.elchubut.com.ar/nota/2026-12-1-17-2-0-cuantos-anos-lleva-cada-uno-de-los-semifinalistas-sin-ganar-un-titulo-de-liga",
-  "https://www.elchubut.com.ar/nota/2026-12-1-16-56-0-la-estadistica-que-ilusiona-a-river-de-cara-a-la-semi-con-independiente",
-  "https://www.eldiarioweb.com/2026/12/una-bacteria-y-la-marea-roja-serian-causales-de-las-muertes-de-ballenas/",
-  "https://www.eldiarioweb.com/2026/11/argentina-goleo-a-mexico-y-clasifico-a-octavos-de-final-del-mundial-sub-17/",
-  "https://www.madrynahora.com/chubut/antonella-meza-esta-fuera-de-peligro-y-evoluciona-favorablemente/",
-  "https://www.madrynahora.com/argentina/un-exdiputado-casi-se-ahoga-durante-una-regata-en-kayak-en-el-rio-limay/",
-  "https://www.madrynahora.com/argentina/el-argentino-detenido-por-su-vinculo-con-isis-recibio-tres-anos-de-prision-condicional/",
-  "https://canal12web.com/chubut-se-prepara-para-competir-en-la-copa-argentina-de-tiro-olimpico/",
-  "https://canal12web.com/comodoro-inauguro-el-paseo-gastronomico-la-vieja-usina-en-el-paseo-costero/",
-  "https://canal12web.com/trelew-inicioi-el-expediente-digital-y-todas-las-oficinas-municipales-dejaron-de-iniciar-tramites-en-papel/",
-  "https://cholilaonline.ar/2026/12/danos-por-viento-en-canal-7-evacuacion-rawson.html",
-  "https://cholilaonline.ar/2026/12/esquel-mas-de-200-personas-participaron-de-la-capacitacion-municipal-en-manipulacion-de-alimentos.html",
-  "https://cholilaonline.ar/2026/12/adoquinado-en-esquel-licitacion-18-cuadras.html",
-  "https://cholilaonline.ar/2026/12/esquel-sede-2-congreso-binacional-paisajismo-patagonico-4-5-diciembre.html"
+  "https://www.diariojornada.com.ar/427990/politica/jubilados_y_trabajadores_con_cuenta_en_banco_nacion_podran_refinanciar_sus_deudas",
+  "https://www.diariojornada.com.ar/427993/politica/chubut_somos_todos_aun_no_decidio_adhesion_a_elecciones_de_marzo",
+  "https://www.diariojornada.com.ar/427992/politica/sastre_apuesta_a_un_frente_provincial",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-1-23-20-0-murio-el-director-de-cine-argentino-raul-perrone",
+  "https://www.elchubut.com.ar/regionales/2026-12-1-20-42-0-asumieron-nuevos-integrantes-de-la-plana-mayor-de-la-policia",
+  "https://www.elchubut.com.ar/regionales/2026-12-1-20-42-0-torres-confirmo-68-viviendas-para-trabajadores-de-salud-y-anuncio-otras-160-para-sectores-esenciales-en-trelew",
+  "https://canal12web.com/la-industria-cayo-19-en-octubre-y-acumula-una-contraccion-de-26-en-lo-que-va-del-ano/",
+  "https://cholilaonline.ar/2026/12/diputados-define-autoridades-2027-martin-menem-reeleccion-camara.html",
+  "https://cholilaonline.ar/2026/12/crimen-organizado-en-buenos-aires.html",
+  "https://cholilaonline.ar/2026/12/recaudacion-subio-314-noviembre-205-billones-debajo-inflacion.html",
+  "https://cholilaonline.ar/2026/12/campeon-de-la-copa-argentina-2026.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5922"
  ]
 }
