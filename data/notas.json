@@ -77,6 +77,96 @@
  ],
  "notas": [
   {
+   "id": "comodoro-camion-ingreso-irregular-abasto",
+   "fecha": "2026-12-01T22:09:02-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro detectó un camión que ingresó por un camino alternativo para evitar declarar la carga",
+   "bajada": "El Municipio reforzará los controles de mercadería que llega desde el sur tras una caída en las cargas declaradas.",
+   "cuerpo": [
+    "La Dirección de Abasto de la Municipalidad de Comodoro Rivadavia detectó este martes un camión que ingresó por un camino alternativo del acceso sur, en una maniobra para evitar declarar la carga y pagar los tributos correspondientes.",
+    "El secretario de Control Urbano y Operativo, Miguel Gómez, explicó que toda mercadería destinada a la venta en la ciudad que llegue desde el sur \"debe ingresar por el Módulo, donde corresponde declarar la carga y cumplir con las obligaciones tributarias\". Señaló que en los últimos días hubo \"una disminución considerable\" de camiones que declaraban su mercadería, lo que motivó el seguimiento.",
+    "Gómez anticipó que \"se planificarán nuevas medidas de control y procedimientos específicos\" para evitar el ingreso irregular y garantizar que quienes comercializan alimentos cumplan las normas."
+   ],
+   "arte": "ruta",
+   "tema": "Control urbano"
+  },
+  {
+   "id": "madryn-vehiculos-seguridad-verano",
+   "fecha": "2026-12-01T22:09:01-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn sumó vehículos e indumentaria para Protección Civil, Control Urbano y Tránsito",
+   "bajada": "El Municipio equipó a las áreas de seguridad y emergencias antes del lanzamiento de la temporada de verano, el viernes 4 de diciembre.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn entregó nuevos vehículos e indumentaria operativa al personal de Protección Civil, Control Urbano y Tránsito. El subsecretario de Prevención y Protección Ciudadana, Luis Báez, destacó que la flota ligera mejora la respuesta inmediata ante siniestros a través de la línea 103.",
+    "Según Báez, las unidades son clave para trasladar rápido al personal ante accidentes de tránsito y llamados de urgencia en los barrios. También se entrega indumentaria con un código de colores para que la comunidad identifique al personal en la vía pública.",
+    "De cara al lanzamiento de la temporada el viernes 4 de diciembre, las áreas de seguridad se reunirán en el Club Náutico con las fuerzas que actúan en la ciudad para ajustar el esquema de seguridad y definir corredores de emergencia sobre la costa, de modo que ambulancias y bomberos puedan circular por el Boulevard Brown pese a la congestión del verano."
+   ],
+   "arte": "mar",
+   "tema": "Temporada 2027"
+  },
+  {
+   "id": "las-torres-rural-bike-2026",
+   "fecha": "2026-12-01T22:09:00-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Gio Mansilla y Romina Milla ganaron la 7° edición de Las Torres Rural Bike en Puerto Madryn",
+   "bajada": "Unos 80 ciclistas compitieron el domingo en dos modalidades; la próxima edición será el 5 de diciembre de 2027.",
+   "cuerpo": [
+    "Puerto Madryn fue sede de la séptima edición del desafío Las Torres Rural Bike, que reunió a alrededor de 80 participantes. La categoría Promocional recorrió 37 kilómetros en dos giros al circuito y la Competitiva, 55,5 kilómetros.",
+    "Gio Mansilla ganó la clasificación general masculina y Romina Milla la femenina; ambos recibieron las casacas de campeones de la temporada 2026. El circuito tuvo 133 metros de desnivel acumulado, tramos de ascenso, senderos técnicos y sectores llanos, además del viento patagónico.",
+    "Participaron ciclistas de Puerto Madryn, Trelew, Rawson y Sierra Grande, Río Negro. La organización confirmó que la octava edición será el 5 de diciembre de 2027. Chubut Deportes acompañó la iniciativa."
+   ],
+   "arte": "valle",
+   "tema": "Ciclismo"
+  },
+  {
+   "id": "gas-madryn-tarifa-diciembre",
+   "fecha": "2026-12-01T22:08:59-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Rige la nueva tarifa de gas en Puerto Madryn: el consumo define cómo impacta en la factura",
+   "bajada": "Desde el 1 de diciembre se aplican los nuevos cuadros tarifarios de Camuzzi, con bonificaciones por Zona Fría y subsidios focalizados.",
+   "cuerpo": [
+    "Desde este martes 1 de diciembre rigen las nuevas tarifas de gas natural para los usuarios de Puerto Madryn, tras la publicación de la Resolución 1017/2026 del Ente Nacional Regulador del Gas y la Electricidad en el Boletín Oficial. Establece los cuadros que deberá aplicar Camuzzi Gas del Sur durante diciembre.",
+    "Los importes variarán según la categoría residencial, el nivel de consumo y los beneficios que corresponda a cada hogar. La resolución contempla las bonificaciones del régimen de Zona Fría y del sistema de Subsidios Energéticos Focalizados (SEF).",
+    "Para diciembre se fijó una bonificación general del 50% y una extraordinaria adicional del 25% sobre el componente de gas alcanzado por el subsidio focalizado. El monto final de cada factura dependerá además de los impuestos y otros cargos."
+   ],
+   "arte": "ciudad",
+   "tema": "Tarifas"
+  },
+  {
+   "id": "cumehue-subcampeon-balonmano-nacional-c",
+   "fecha": "2026-12-01T22:08:58-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Cumehue, de Trelew, fue subcampeón del Súper 4 Provincial A de balonmano y jugará el Nacional C",
+   "bajada": "El equipo de Mayores perdió la final con Nueva Generación, pero consiguió un pase a una instancia que un equipo del Valle no alcanzaba hacía 15 años.",
+   "cuerpo": [
+    "El Club Cumehue de Trelew llegó a la final del Súper 4 Provincial A, organizado por la Federación Chubutense de Balonmano, en la categoría Mayores. Tras ganar la semifinal 29 a 21 frente a Km5, cayó en la definición del domingo ante Nueva Generación, que se quedó con el título.",
+    "Con el subcampeonato, el equipo que conducen Silvia Sandoval y Javier Ferrari clasificó al Nacional C 2027, con lugar y fecha a confirmar en la asamblea de este mes de la CAH.",
+    "Sandoval recordó el recorrido: el club arrancó con la primera categoría en 2023, fue campeón provincial del B, en 2024 quedó cuarto en el Súper 4 y en 2025 tercero. \"Es un proceso altamente positivo. El plantel está compuesto por chicos jóvenes que vienen jugando juntos desde el CEF\", dijo."
+   ],
+   "arte": "cancha",
+   "tema": "Balonmano"
+  },
+  {
+   "id": "mef-trelew-100-mejores-museos",
+   "fecha": "2026-12-01T22:08:57-03:00",
+   "sec": "turismo",
+   "ciudad": "Trelew",
+   "titulo": "El MEF de Trelew, entre los 100 mejores museos del mundo",
+   "bajada": "El Museo Paleontológico Egidio Feruglio quedó en el puesto 43 del ranking internacional The World's 100 Best Museums 2026.",
+   "cuerpo": [
+    "El Museo Paleontológico Egidio Feruglio (MEF), de Trelew, fue incluido en el ranking The World's 100 Best Museums 2026, elaborado por la guía especializada Worth a Journey. Ocupa el puesto 43 en una selección de 100 museos de 37 países.",
+    "El primer lugar corresponde al Museo Nacional de Antropología de Ciudad de México. El listado incluye además al Museo del Prado, el Hermitage y el Metropolitan Museum of Art de Nueva York.",
+    "Argentina tiene dos representantes, ambos de historia natural: el MEF y el Museo de La Plata. De la institución trelewense, la guía destaca su colección de esqueletos de dinosaurios y de fósiles hallados en la región, y menciona la reapertura de sus instalaciones tras un proceso de renovación."
+   ],
+   "arte": "escenario",
+   "tema": "MEF Trelew"
+  },
+  {
    "id": "comodoro-actas-compromiso-lotes",
    "fecha": "2026-12-01T21:08:09-03:00",
    "sec": "cuenca",
@@ -1248,96 +1338,6 @@
    ],
    "arte": "cordillera",
    "tema": "Robos"
-  },
-  {
-   "id": "jornada-ciberdelito-banco-chubut-justicia",
-   "fecha": "2026-12-01T05:07:01-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Banco del Chubut y la Justicia capacitaron sobre fraudes digitales y ciberdelito financiero",
-   "bajada": "La jornada se hizo el jueves 26 de noviembre, en el marco de un convenio entre la entidad bancaria y el Superior Tribunal de Justicia.",
-   "cuerpo": [
-    "Especialistas en ciberdelincuencia y prevención de fraudes participaron de una jornada de capacitación organizada por el Banco del Chubut junto al Superior Tribunal de Justicia, en el marco de un convenio de cooperación institucional, académica y técnica.",
-    "Entre los expositores estuvieron el secretario de la Unidad Fiscal Especializada en Ciberdelincuencia de la Nación, Francisco Faiella; Joaquín Alfieri, del área de prevención de fraudes del Banco de Neuquén; y Leandro Balbi, de Red Link, junto a equipos técnicos del banco provincial. Acompañaron el presidente de la entidad, Paulino Caballero, su gerente general, Gustavo González, y el ministro del Superior Tribunal, Mario Vivas.",
-    "El programa abordó la seguridad y prevención, con el resguardo de dispositivos, credenciales y canales digitales y estrategias contra fraudes financieros, y también la investigación y la prueba: manejo de evidencia digital, trazabilidad y procedimientos de investigación judicial."
-   ],
-   "arte": "banco",
-   "tema": "Ciberdelito"
-  },
-  {
-   "id": "instituto-aeronaval-puertas-abiertas-base-zar",
-   "fecha": "2026-12-01T04:08:59-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El Instituto Aeronaval participó de la jornada de puertas abiertas en la Base Zar de Trelew",
-   "bajada": "La entidad compartió con la comunidad su historia y su trabajo para mantener vivo el legado de la Aviación Naval argentina.",
-   "cuerpo": [
-    "El Instituto Aeronaval participó de la jornada de puertas abiertas de la Base Aeronaval Almirante Marcos A. Zar, en Trelew, donde mostró a la comunidad parte de su historia, su misión y su tarea por preservar el legado de la Aviación Naval argentina.",
-    "Fundado el 11 de marzo de 1966, el Instituto busca conservar la historia, los valores y las experiencias de quienes integraron la Aviación Naval, y difundir su vínculo con el mar y la soberanía nacional. Es además un espacio de encuentro de pilotos, mecánicos, suboficiales, exconscriptos y civiles ligados a la actividad.",
-    "A través de sus sedes y delegaciones en distintos puntos del país, incluidas localidades patagónicas, realiza charlas, publicaciones, ceremonias y encuentros comunitarios para acercar la historia aeronaval a la sociedad."
-   ],
-   "arte": "ciudad",
-   "tema": "Base Almirante Zar"
-  },
-  {
-   "id": "folklore-28-de-julio-dolavon-teatro-espanol",
-   "fecha": "2026-12-01T04:08:58-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Más de 70 bailarines del Valle cerraron el año con folklore en el Teatro Español de Trelew",
-   "bajada": "El Taller Municipal de Danzas Folklóricas de 28 de Julio y el Movimiento Nativo de Dolavon ofrecieron un espectáculo de casi dos horas.",
-   "cuerpo": [
-    "Más de 70 bailarines del Taller Municipal de Danzas Folklóricas de 28 de Julio y del Movimiento Nativo de Dolavon cerraron el año en el Teatro Español de Trelew con una velada de casi dos horas, sin interrupciones. Subieron al escenario desde pequeñas de 2 años hasta grupos de principiantes.",
-    "Ambos espacios están dirigidos por los profesores y bailarines Selva Vera y Sergio «Checho» Sosa, a cargo del taller de 28 de Julio desde hace seis años. En abril de este año crearon el Movimiento Nativo, con sede en Dolavon, donde se sumaron personas sin conocimientos previos de danza y se formaron varios grupos, entre ellos los de peñeras.",
-    "El repertorio incluyó zambas, gatos, chacareras, malambo, carnavalito, huella y escondido, con vestuarios y tocados cuidados. Estuvo presente el intendente de 28 de Julio, Luka Jones, junto a concejales invitados."
-   ],
-   "arte": "escenario",
-   "tema": "Folklore"
-  },
-  {
-   "id": "cgt-define-paro-diciembre",
-   "fecha": "2026-12-01T02:07:03-03:00",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "titulo": "La CGT define este jueves la fecha y la duración del paro de diciembre",
-   "bajada": "El Consejo Directivo se reúne a las 15 para decidir una medida de fuerza, que según se evalúa sería un cese de actividades de entre dos y cuatro horas antes del 20 de diciembre.",
-   "cuerpo": [
-    "El Consejo Directivo de la CGT se reunirá este jueves a las 15 para definir cuándo y cómo será el paro contra el Gobierno nacional en diciembre. En el mismo encuentro analizará cómo avanzar con el reclamo por el desfinanciamiento de las obras sociales, tras la protesta de la semana pasada frente a la Superintendencia de Servicios de Salud.",
-    "La alternativa que aparece como más firme es una jornada nacional con cuatro horas de cese de actividades, aunque la duración no está cerrada y se debatirán opciones de entre dos y cuatro horas. La conducción apunta a realizar la medida antes del 20 de diciembre, impulsada por el malestar de las bases ante la caída del empleo, el cierre de empresas y la pérdida del poder adquisitivo.",
-    "El cosecretario general Cristian Jerónimo explicó que el planteo incluye un cese en todo el país junto con asambleas sectoriales. Dijo que no quieren hacerle perder un día de trabajo a un compañero «que después no lo recupera» y que no se descarta una medida mucho más grande más adelante."
-   ],
-   "arte": "ciudad",
-   "tema": "CGT"
-  },
-  {
-   "id": "sonamos-primaria-gaiman-concierto",
-   "fecha": "2026-12-01T02:07:02-03:00",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "titulo": "Escuelas del Valle participaron del concierto «Sonamos Primaria» en Gaiman",
-   "bajada": "El Gimnasio Municipal de Gaiman se llenó con alumnos de escuelas de Gaiman, Dolavon y 28 de Julio que cantaron junto a la Orquesta Escuela de barrio Inta.",
-   "cuerpo": [
-    "Se realizó en el Gimnasio Municipal de Gaiman el concierto «Sonamos Primaria», una propuesta que se desarrolla en todos los niveles educativos, en Trelew y en el Valle, y que impulsa la Orquesta Escuela de barrio Inta.",
-    "El último sábado, con el gimnasio colmado, participaron con sus voces y junto a la Orquesta los alumnos de las Escuelas 55 de Treorki, 61 de Bryn Gwyn, 125 de Bethesda y 100 de Gaiman.",
-    "También subieron al escenario estudiantes de las Escuelas 139 y 140 de 28 de Julio y de la Escuela 101 de Dolavon."
-   ],
-   "arte": "escenario",
-   "tema": "Educación"
-  },
-  {
-   "id": "combustibles-impuesto-posterga-enero-2027",
-   "fecha": "2026-12-01T01:06:58-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "El Gobierno nacional posterga hasta enero de 2027 el aumento del impuesto a los combustibles",
-   "bajada": "El Poder Ejecutivo difirió otra vez la actualización del impuesto a los combustibles líquidos y al dióxido de carbono, que regirá desde el 1 de enero de 2027.",
-   "cuerpo": [
-    "La medida alcanza a los incrementos pendientes de 2024 y 2025 y a los de los tres primeros trimestres de 2026. Los aumentos surtirán efecto sobre la nafta sin plomo, la nafta virgen y el gasoil para los hechos imponibles que se perfeccionen desde el 1 de enero de 2027.",
-    "En los fundamentos, el Ejecutivo explicó que la decisión busca «continuar estimulando el crecimiento de la economía a través de un sendero fiscal sostenible» y apuntalar el proceso de desinflación, que se ralentizó en los últimos meses.",
-    "El aplazamiento incluye también el monto fijo diferencial del impuesto sobre el gasoil de consumo en la Patagonia y zonas de influencia, que comprende a Chubut, Neuquén, La Pampa, Río Negro, Santa Cruz, Tierra del Fuego, el partido bonaerense de Patagones y el departamento mendocino de Malargüe."
-   ],
-   "arte": "ruta",
-   "tema": "Combustibles"
   },
   {
    "id": "comodoro-paseo-gastronomico-vieja-usina",
