@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "colonia-de-la-muni-2027-inscripciones-madryn",
+   "fecha": "2026-12-01T23:08:23-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn abrió las inscripciones para la Colonia de la Muni 2027",
+   "bajada": "La propuesta gratuita está destinada a chicos de 6 a 12 años y funcionará durante enero en ocho sedes de la ciudad.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn, a través de la Subsecretaría de Deportes, lanzó la inscripción para la \"Colonia de la Muni – Verano 2027\", una propuesta recreativa y deportiva gratuita.",
+    "Está dirigida a niñas y niños de entre 6 y 12 años, que deben tener los 6 cumplidos al 31 de diciembre.",
+    "El trámite es digital y las familias interesadas deberán hacerlo durante una ventana de tres días. Las actividades se desarrollarán durante enero en ocho puntos distribuidos en distintos barrios y sectores costeros de la ciudad."
+   ],
+   "arte": "playa",
+   "tema": "Colonia de verano"
+  },
+  {
    "id": "comodoro-camion-ingreso-irregular-abasto",
    "fecha": "2026-12-01T22:09:02-03:00",
    "sec": "ultimas",
@@ -1324,20 +1339,6 @@
    ],
    "arte": "humo",
    "tema": "Incendios"
-  },
-  {
-   "id": "esquel-robo-hilux-llaves-puestas",
-   "fecha": "2026-12-01T05:07:02-03:00",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: le robaron una Toyota Hilux que había quedado estacionada con las llaves puestas",
-   "bajada": "El dueño la dejó frente a su casa de calle Sáenz Peña durante la madrugada y la advirtió faltante por la mañana.",
-   "cuerpo": [
-    "Un hombre denunció el domingo por la mañana en Esquel el robo de su camioneta Toyota Hilux dorada, modelo 2001, que había quedado estacionada durante la madrugada frente a su vivienda de calle Sáenz Peña al 1400. El denunciante contó que había dejado las llaves colocadas, algo que los ladrones aprovecharon.",
-    "Tras recibir la denuncia se dio aviso a la red policial para buscar el rodado y tomó intervención la División de Policía de Investigaciones. Además, se relevaron cámaras de videovigilancia del sector para establecer qué ocurrió y dar con el vehículo."
-   ],
-   "arte": "cordillera",
-   "tema": "Robos"
   },
   {
    "id": "comodoro-paseo-gastronomico-vieja-usina",
