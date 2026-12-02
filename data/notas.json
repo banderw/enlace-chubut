@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "comodoro-allanamientos-narcomenudeo-newbery",
+   "fecha": "2026-12-02T08:07:55-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: cinco allanamientos por narcomenudeo terminaron con dos detenidos, armas y casi $3 millones",
+   "bajada": "Más de 80 efectivos participaron del operativo en los barrios Jorge Newbery y Balcón del Paraíso, tras una investigación de más de dos meses.",
+   "cuerpo": [
+    "La Policía del Chubut realizó cinco allanamientos en Comodoro Rivadavia, en los barrios Jorge Newbery y Balcón del Paraíso, contra una presunta organización dedicada al narcomenudeo. Hubo dos hombres detenidos y se secuestraron armas de fuego, estupefacientes y dinero en efectivo, casi $3 millones.",
+    "La investigación, de más de dos meses, estuvo a cargo de la Unidad Fiscal Federal de Delitos Complejos y comenzó por episodios de violencia armada y tiroteos en la zona alta del barrio Jorge Newbery. Según se estableció, la actividad se desarrollaba desde distintos domicilios y un kiosco funcionaba como fachada.",
+    "Participaron más de 80 efectivos de Infantería, Canes y Operaciones de la Unidad Regional, junto al GEOP de Comodoro y Rawson. Según el informe policial, los dos detenidos ofrecieron resistencia. El principal investigado fue notificado y quedó detenido porque tiene una condena y gozaba de libertad condicional."
+   ],
+   "arte": "noche",
+   "tema": "Narcomenudeo"
+  },
+  {
+   "id": "spagnol-motocross-rada-tilly-40-anios",
+   "fecha": "2026-12-02T08:07:54-03:00",
+   "sec": "deportes",
+   "ciudad": "Rada Tilly",
+   "titulo": "El subcampeón argentino Federico Spagnol correrá en Rada Tilly en los 40 años del circuito",
+   "bajada": "La fecha será el sábado 12 y el domingo 13 de diciembre en el circuito \"Jorge Alí Ambrós\".",
+   "cuerpo": [
+    "El piloto Federico Spagnol, actual subcampeón argentino de motocross, confirmó su presencia en la fecha que celebra los 40 años de la primera carrera oficial en Rada Tilly, realizada en 1986. Lo ratificó el director deportivo del equipo Gas Gas - SM Motos JB Racing Team, Jorge Bucemo.",
+    "La competencia será el sábado 12 y el domingo 13 de diciembre en el circuito \"Jorge Alí Ambrós\". Spagnol compartirá la pista con el piloto local \"Leo\" Díaz, y también estará el máster Jonatan Montenegro en MX 1.",
+    "Mientras tanto se trabaja en el mantenimiento del predio para dejar el piso en condiciones. Se espera un partidor con más de cincuenta pilotos."
+   ],
+   "arte": "ruta",
+   "tema": "Motocross"
+  },
+  {
+   "id": "copa-esquel-antonio-anselmo-voley",
+   "fecha": "2026-12-02T08:07:53-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "CEF 26 de Trelew y Pirque de Epuyén ganaron la Copa Esquel \"Antonio Anselmo\" de vóley",
+   "bajada": "El torneo, de tres jornadas en el Gimnasio Municipal de Esquel, reunió a ocho equipos femeninos y cinco masculinos.",
+   "cuerpo": [
+    "Concluyó en el Gimnasio Municipal de Esquel la primera edición de la Copa Esquel 2026 \"Antonio Anselmo\", organizada por la Asociación Civil Cordillerana de Vóley. Durante tres jornadas, de viernes a domingo, compitieron ocho equipos femeninos y cinco masculinos.",
+    "En varones, el CEF 26 de Trelew se impuso en la final a Líder House de Esquel por 3 a 0 (25-23, 25-19 y 25-18). Se destacó Sergio Corzo, quien a los 49 años volvió a mostrar un gran nivel.",
+    "En mujeres, Pirque de Epuyén derrotó a Retorno Vóley por 3 a 1 (25-20, 19-25, 28-26 y 25-18). El equipo, dirigido por Hugo Franco, jugó todo el campeonato con apenas siete jugadoras.",
+    "El certamen contó con el acompañamiento de Chubut Deportes, que apoya la competencia en toda la provincia."
+   ],
+   "arte": "cancha",
+   "tema": "Vóley"
+  },
+  {
+   "id": "futbol-inclusivo-trelew-taller-municipal",
+   "fecha": "2026-12-02T08:07:52-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Chubut Deportes visitó el taller de fútbol inclusivo del Gimnasio Municipal 2 de Trelew",
+   "bajada": "Autoridades del ente deportivo compartieron una jornada con el equipo \"Los Amigos\" y entregaron material para entrenar.",
+   "cuerpo": [
+    "Integrantes de Chubut Deportes visitaron el Taller Municipal de Fútbol Inclusivo, que funciona en el Gimnasio Municipal Nº 2 de Trelew. La directora del ente, Alejandra Ibrahim, estuvo junto a Estefanía Guzmán y Camila Méndez, de la subgerencia de Deporte Adaptado.",
+    "Compartieron una jornada con el equipo \"Los Amigos\", acompañado por el profesor Ramiro Montenegro, que está a cargo de los entrenamientos. Durante la visita se entregó material deportivo para acompañar las actividades.",
+    "El taller entrena los martes y jueves, de 10:30 a 12, y funciona como espacio de encuentro, aprendizaje y recreación, donde el fútbol sirve para fortalecer vínculos, autonomía y compañerismo."
+   ],
+   "arte": "cancha",
+   "tema": "Deporte adaptado"
+  },
+  {
    "id": "radares-ruta-7-instalacion",
    "fecha": "2026-12-02T07:07:58-03:00",
    "sec": "ultimas",
@@ -1272,68 +1333,6 @@
    ],
    "arte": "ciudad",
    "tema": "Sociedad"
-  },
-  {
-   "id": "comodoro-sin-subsidio-ex-choferes-patagonia-argentina",
-   "fecha": "2026-12-01T15:07:56-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro descartó un subsidio para los ex choferes de Patagonia Argentina",
-   "bajada": "El Ejecutivo municipal sostiene que se trata de un conflicto entre privados que está en la Justicia y no irá a la convocatoria del Concejo Deliberante.",
-   "cuerpo": [
-    "El Ejecutivo municipal de Comodoro Rivadavia descartó otorgar un subsidio a los ex trabajadores de Patagonia Argentina y consideró agotada su intervención, más allá de las gestiones de incorporación de choferes que siguen en trámite. La secretaria de Servicios Públicos y Control de Concesiones, Cintia Juárez, anunció que no concurrirá a la convocatoria del Concejo Deliberante.",
-    "Juárez explicó que se trata de un conflicto laboral entre una empresa privada y sus extrabajadores, despedidos en los términos del artículo 245 de la Ley de Contrato de Trabajo, con reclamos ya judicializados. \"No es competencia de los concejales ni tampoco del Poder Ejecutivo municipal. Es competencia de los juzgados laborales\", afirmó.",
-    "Del universo de 63 trabajadores, 17 fueron convocados por MR, la nueva prestataria del transporte urbano, y ocho ya están trabajando. De los nueve restantes, dos deben completar estudios médicos, otros dos tuvieron resultados positivos en controles de sustancias, dos no están en la ciudad y tres fueron declarados no aptos para conducir. Se prevé cubrir esas vacantes con otros choferes de la lista.",
-    "Desde el Municipio destacaron además las reuniones con distintos grupos de extrabajadores y el trabajo con la UTA para facilitar su reinserción laboral."
-   ],
-   "arte": "ciudad",
-   "tema": "Transporte Comodoro"
-  },
-  {
-   "id": "uocra-trelew-300-obreros-sin-trabajo",
-   "fecha": "2026-12-01T15:07:55-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "UOCRA Trelew: 300 obreros quedaron sin trabajo al terminar etapas de obras reactivadas",
-   "bajada": "El referente del gremio, Miguel Matamala, pidió agilizar los trámites para poner en marcha nuevos proyectos y reactivar el empleo en el sector.",
-   "cuerpo": [
-    "Miguel Matamala, referente de la UOCRA en Trelew, confirmó que 300 trabajadores que se desempeñaban en obras nacionales reactivadas por la Provincia volvieron a quedar sin empleo, al finalizar algunas etapas de esas obras. \"Hoy tenemos que darles la noticia de que 300 compañeros que estaban en esas obras se quedan sin trabajo\", señaló.",
-    "Desde la Provincia le mencionaron proyectos que esperan iniciar a la brevedad: la construcción de 160 viviendas en Trelew, la doble trocha Trelew-Rawson y obras urbanas con 54 cuadras de pavimento, bacheo y cordón cuneta. El dirigente pidió acelerar los trámites administrativos, porque las empresas también necesitan tiempo para comenzar a ejecutarlas.",
-    "Sobre la asistencia a los desocupados, que se canaliza sobre todo con módulos alimentarios, dijo que es una ayuda mínima y que esperan que algún día deje de ser necesaria porque la gente tenga su trabajo. Entre las obras que siguen en marcha en la ciudad mencionó la doble trocha Trelew-Madryn y la de Oris de Roa, que generan empleo pero con poca mano de obra.",
-    "Matamala admitió que el cierre de año será complicado para muchas familias del sector: \"Nos toca estar alegres por todas esas familias que pudieron recibir una vivienda, pero también entramos en una preocupación porque todos esos compañeros quedan sin trabajo\"."
-   ],
-   "arte": "ciudad",
-   "tema": "Empleo en la construcción"
-  },
-  {
-   "id": "condena-robos-lago-puelo-el-hoyo",
-   "fecha": "2026-12-01T14:10:36-03:00",
-   "sec": "policiales",
-   "ciudad": "Lago Puelo",
-   "titulo": "Condenaron a seis años y ocho meses de prisión por dos asaltos en El Hoyo y Lago Puelo",
-   "bajada": "El juez impuso el mínimo legal tras el veredicto unánime de un jurado popular, porque la Fiscalía no precisó cuántos años de pena pedía.",
-   "cuerpo": [
-    "El juez técnico Martín O’Connor dictó la condena luego de que, el 14 de noviembre, un jurado popular declarara culpable por unanimidad al imputado de dos robos domiciliarios ocurridos con menos de una semana de diferencia en 2024.",
-    "El primero fue el 29 de febrero en El Hoyo: tres hombres encapuchados entraron a una vivienda, ataron a sus ocupantes y se llevaron cinco millones de pesos, celulares y joyas. El segundo fue el 5 de marzo en el paraje Las Golondrinas, en Lago Puelo, donde el condenado participó junto a otros tres hombres armados y las víctimas sufrieron violencia física; se llevaron cuatro millones de pesos y dispositivos móviles.",
-    "La escala penal iba de seis años y ocho meses a treinta años. La Fiscalía enumeró agravantes, pero no indicó un monto concreto de pena, por lo que el juez aplicó el mínimo: sostuvo que fijar una condena mayor sin un pedido expreso implicaría asumir funciones propias del Ministerio Público Fiscal y comprometer la imparcialidad del tribunal."
-   ],
-   "arte": "ciudad",
-   "tema": "Juicio por jurados"
-  },
-  {
-   "id": "policia-chubut-egreso-madryn-balance-zabala",
-   "fecha": "2026-12-01T14:10:35-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Egresaron nuevos agentes en Madryn y Zabala hizo un balance positivo del año policial",
-   "bajada": "El subjefe de la Policía dijo que se suman unos 400 agentes y 30 oficiales en la provincia y destacó los procedimientos contra el narcotráfico.",
-   "cuerpo": [
-    "Puerto Madryn fue escenario de un acto de egreso de nuevos agentes, presidido por el subjefe de la Policía del Chubut, comisario general Mauricio Zabala. Según explicó, en toda la provincia se incorporan unos 400 agentes y 30 oficiales, aunque advirtió que \"siempre se necesita más, porque todos los años hay personal que se retira\".",
-    "Los egresos y las ceremonias institucionales continuarán hasta el 7 de diciembre, Día de la Policía. La fuerza también atraviesa cambios en su plana mayor: dos directores pasaron a retiro en las áreas de Recursos Humanos y otra dependencia, y asumieron nuevas autoridades en dos Unidades Regionales.",
-    "Al hacer un balance del año, Zabala habló de procedimientos que calificó de históricos contra el narcotráfico y el crimen organizado. Indicó además que casi 4.000 efectivos recibieron capacitaciones, sobre una estructura operativa de alrededor de 6.200 integrantes."
-   ],
-   "arte": "ciudad",
-   "tema": "Policía del Chubut"
   },
   {
    "id": "torres-160-viviendas-trabajadores-esenciales-trelew",
