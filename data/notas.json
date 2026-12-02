@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "parque-recreativo-rawson-temporada",
+   "fecha": "2026-12-02T06:10:32-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Parque Recreativo de Rawson recibe a estudiantes y familias en su nueva temporada",
+   "bajada": "El predio municipal sumó juegos infantiles y fogones, y abre de jueves a domingos y feriados.",
+   "cuerpo": [
+    "Egresados de todos los niveles, grupos religiosos, deportivos y familias llenan estos días el Parque Recreativo Municipal de Rawson, un espacio con juegos, fogones, arboleda y tranquilidad. Ayer estuvo allí un grupo de alumnos de la Escuela Nº 4 con sus familias, y también hubo vecinos y estudiantes de Trelew y Puerto Madryn.",
+    "Con la apertura de temporada se incorporaron más juegos infantiles y más fogones. El parque cuenta además con canchas de tejo, fútbol-tenis y newcom, y con mesas para truco y cartas.",
+    "Abre de jueves a domingos y feriados, de 9 a 19. La entrada cuesta 3.500 pesos para mayores de 12 años y 2.000 para chicos de 4 a 11 y jubilados; el uso de fogones, 7.000. Personas con discapacidad y veteranos de Malvinas ingresan gratis."
+   ],
+   "arte": "valle",
+   "tema": "Rawson"
+  },
+  {
+   "id": "guardavidas-madryn-25-puestos",
+   "fecha": "2026-12-02T06:10:31-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn pone en marcha el operativo completo de guardavidas con 25 puestos",
+   "bajada": "Desde este miércoles 2 de diciembre habrá cobertura diaria de 10 a 19 en las playas de la ciudad, que se extenderá hasta mediados de marzo.",
+   "cuerpo": [
+    "Puerto Madryn activa desde este miércoles el operativo completo de guardavidas, con 25 puestos distribuidos a lo largo de la costa. Lo confirmó David Peresenda, jefe del Servicio de Guardavidas, quien explicó que durante este martes se completa la incorporación del plantel y la entrega de equipamiento.",
+    "En el sector céntrico, entre Punta Cuevas y el muelle Piedra Buena, funcionarán 20 puestos. Se suman tres en la zona del otro lado de Punta Cuevas (bajada de la Armada, Kaiser y frente a la cancha de rugby) y dos en Paraná. Algunos puestos cubrirán desde la mañana y otros solo de 13 a 19.",
+    "El servicio suele comenzar con una cobertura más acotada y ampliarse de manera progresiva. El mayor despliegue se dará entre las fiestas de fin de año y fines de enero y, a mediados de marzo, se reducirá la dotación.",
+    "Peresenda señaló además que a los guardavidas les preocupa la seguridad de quienes entran al mar con tablas y otros elementos náuticos, por los cambios repentinos de viento que caracterizan a la región."
+   ],
+   "arte": "playa",
+   "tema": "Temporada de verano"
+  },
+  {
    "id": "pinguinos-isla-tova-camaras-en-vivo",
    "fecha": "2026-12-02T05:09:39-03:00",
    "sec": "ultimas",
@@ -1300,36 +1331,6 @@
    ],
    "arte": "valle",
    "tema": "Registro Civil móvil"
-  },
-  {
-   "id": "othar-fecha-propia-votar-comodoro-2027",
-   "fecha": "2026-12-01T13:08:07-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Othar Macharashvili evalúa una fecha propia para votar en Comodoro en 2027",
-   "bajada": "El intendente dijo que no hay hoy ninguna variable que lo lleve a marzo y que analizará los tiempos; además respaldó las internas en el PJ.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, dejó abierta la posibilidad de que la ciudad vote en una fecha distinta de marzo y de octubre de 2027. Lo dijo durante una recorrida por el CERET, al ser consultado por el llamado a urnas dispuesto por el gobernador Ignacio Torres. \"Hoy no hay ninguna variable que nos haga ir a marzo, así que todavía falta y nosotros nos vamos a tomar los tiempos para analizarlo\", señaló.",
-    "Hasta ahora se había inclinado por unificar la votación municipal con el calendario nacional. Esta vez planteó que \"estamos para ir más a la fecha nacional o en otra fecha\", aunque evitó adelantar jornadas y aclaró que definirá antes de oficializar.",
-    "Sobre la discusión interna del PJ del Chubut para definir la candidatura a gobernador, tras el encuentro del viernes en Rawson con los cinco precandidatos (José Glinski, Juan Pablo Luque, Dante Bowen, Nicanor Arbeletche y Omar Burgoa), confirmó que participó de conversaciones pero respeta los tiempos del partido. Dijo que la unidad \"no es juntarse, sino ver cómo se logra el mejor armado\" y que, si no hay acuerdo, \"no hay que tener miedo a las internas\". Consultado sobre quién está mejor posicionado, evitó pronunciarse."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "fiesta-italianidad-puerto-madryn-2026",
-   "fecha": "2026-12-01T13:08:06-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Fiesta de la Italianidad vuelve a Puerto Madryn el 7 de diciembre frente al Auditorium",
-   "bajada": "La sexta edición será de 18 a 23 horas, con comidas típicas de distintas regiones de Italia, espectáculos y propuestas para toda la familia.",
-   "cuerpo": [
-    "Puerto Madryn celebrará el lunes 7 de diciembre, de 18 a 23 horas, la sexta Fiesta de la Italianidad, frente al Cine Teatro Auditorium, con la calle cortada, carpas y mesas. Este año cambia el horario para aprovechar las últimas horas de la tarde. La organizan la Sociedad Italiana y la Asociación Dante Alighieri de la ciudad, cuyas representantes, María Eugenia Fernández y María Elisa Moroni, invitaron a la comunidad. El año pasado asistieron más de 1.000 personas y esperan una concurrencia aún mayor.",
-    "La gastronomía será el gran atractivo, con especialidades del norte, centro y sur de Italia: pizzas y focaccias rellenas (una con mortadela y pesto de pistachos, otra con jamón crudo, rúcula y tomate), y en la mesa dulce cannoli sicilianos, tiramisú y struffoli. Prevén elaborar alrededor de 300 cannoli rellenos con ricota, crema y sabores como limón y pistacho.",
-    "También habrá bebidas y tragos, entre ellos Aperol, con promociones especiales, además de espectáculos y luces. La fiesta busca mantener vivas las raíces y costumbres de la comunidad italiana y el legado de las familias que llegaron al país."
-   ],
-   "arte": "escenario",
-   "tema": "Fiesta de la Italianidad"
   },
   {
    "id": "torres-160-viviendas-trabajadores-esenciales-trelew",
