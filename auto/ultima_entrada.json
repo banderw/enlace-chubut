@@ -1,55 +1,103 @@
 {
  "notas": [
   {
-   "id": "guardavidas-madryn-25-puestos",
-   "sec": "ultimas",
+   "id": "madryn-atlanta-horario-arbitro",
+   "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Temporada de verano",
-   "titulo": "Puerto Madryn pone en marcha el operativo completo de guardavidas con 25 puestos",
-   "bajada": "Desde este miércoles 2 de diciembre habrá cobertura diaria de 10 a 19 en las playas de la ciudad, que se extenderá hasta mediados de marzo.",
+   "tema": "Reducido Primera Nacional",
+   "titulo": "Madryn recibe a Atlanta a las 20 y ya se conoce la terna arbitral",
+   "bajada": "El partido de ida de la semifinal del Reducido se jugará este miércoles en el Abel Sastre y se retrasó una hora respecto del horario original.",
    "cuerpo": [
-    "Puerto Madryn activa desde este miércoles el operativo completo de guardavidas, con 25 puestos distribuidos a lo largo de la costa. Lo confirmó David Peresenda, jefe del Servicio de Guardavidas, quien explicó que durante este martes se completa la incorporación del plantel y la entrega de equipamiento.",
-    "En el sector céntrico, entre Punta Cuevas y el muelle Piedra Buena, funcionarán 20 puestos. Se suman tres en la zona del otro lado de Punta Cuevas (bajada de la Armada, Kaiser y frente a la cancha de rugby) y dos en Paraná. Algunos puestos cubrirán desde la mañana y otros solo de 13 a 19.",
-    "El servicio suele comenzar con una cobertura más acotada y ampliarse de manera progresiva. El mayor despliegue se dará entre las fiestas de fin de año y fines de enero y, a mediados de marzo, se reducirá la dotación.",
-    "Peresenda señaló además que a los guardavidas les preocupa la seguridad de quienes entran al mar con tablas y otros elementos náuticos, por los cambios repentinos de viento que caracterizan a la región."
+    "Deportivo Madryn será local de Atlanta este miércoles en el estadio Abel Sastre por la ida de las semifinales del Reducido por el segundo ascenso. El encuentro, que estaba programado para las 19, comenzará finalmente a las 20.",
+    "Pablo Giménez será el árbitro principal, secundado por Diego Bonfá y Eric Grunmann como asistentes, mientras que Julián Jeréz actuará como cuarto árbitro.",
+    "El equipo que dirige Luis García llegó a esta instancia tras dejar en el camino a Gimnasia de Jujuy: el global quedó 2 a 2 y avanzó por ventaja deportiva. El sábado, en el Abel Sastre, logró dar vuelta la serie. Atlanta, por su parte, eliminó a Ciudad de Bolívar con la misma ventaja.",
+    "En esta llave el Aurinegro no tendrá ventaja deportiva: Atlanta terminó mejor ubicado en la fase regular y avanzará si la serie queda igualada. Por eso Madryn necesita sacar diferencia en los dos partidos. La revancha aún no tiene confirmación oficial, aunque podría jugarse el lunes próximo."
    ],
-   "foto": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "arte": "playa",
-   "origen": "https://canal12web.com/madryn-completa-el-operativo-de-guardavidas-y-tendra-25-puestos-activos-desde-este-miercoles/"
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/427967/deportes/madryn_y_atlanta_se_conocieron_el_arbitro_y_el_nuevo_horario"
   },
   {
-   "id": "parque-recreativo-rawson-temporada",
+   "id": "basquet-femenino-semifinales-ferro-madryn",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Básquet femenino",
+   "titulo": "Ferro y Deportivo Madryn ganaron el primer juego de las semifinales del básquet femenino",
+   "bajada": "Ferrocarril Patagónico superó 87 a 58 a Huracán y el Aurinegro venció 62 a 50 a Guillermo Brown; este miércoles se juegan los segundos partidos.",
+   "cuerpo": [
+    "Ferrocarril Patagónico se impuso con autoridad sobre Huracán de Trelew por 87 a 58. Catalina Giovanoli fue la goleadora de la Maquinita con 26 puntos y Zoe Romero aportó 16. En Huracán se destacó Isabella Borchuk, con 13 puntos y 10 rebotes.",
+    "Con este triunfo, Ferro extendió su invicto y quedó a una victoria de volver a la final, donde buscará su décimo título consecutivo, una marca histórica.",
+    "En la otra serie, Deportivo Madryn ganó el clásico frente a Guillermo Brown por 62 a 50. Morena Pino Fernández lideró el ataque aurinegro con 24 puntos y Florencia Nahuel sumó 18. En Brown, la máxima anotadora fue Florencia Fernández, con 22.",
+    "Los segundos partidos de ambas semifinales se jugarán este miércoles desde las 21. Ferro tendrá la chance de cerrar la serie en Trelew y Madryn intentará hacer lo mismo frente a Brown."
+   ],
+   "foto": "basquet",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/427949/deportes/ferro_y_madryn_pegaron_primero_en_las_semifinales"
+  },
+  {
+   "id": "dolavon-regional-amateur-2027",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "tema": "Liga del Valle",
+   "titulo": "Dolavon goleó 8 a 1 a Alianza y clasificó al Regional Amateur 2027",
+   "bajada": "El equipo de Jaime Giordanella cerró el Clausura de la Liga del Valle en el cuarto lugar y aprovechó el corrimiento de plazas.",
+   "cuerpo": [
+    "Dolavon cerró el Torneo Clausura de la Liga del Valle con una goleada como local sobre Alianza FO por 8 a 1. Los goles fueron de Paul Cayunao (2), Bruno Ramos (2), Gonzalo Entraigas, Brian Castillo, Maxi Suazo Jara y Rodrigo Mendoza.",
+    "El triunfo cerró un buen semestre con Jaime Giordanella como entrenador y le permitió clasificar al Regional Amateur 2027. El campeón Germinal ya tiene lugar en el Federal A, el subcampeón CEC clasificó por haber ganado el Apertura 2026 y el tercero, Deportivo Madryn, participa de la Primera Nacional. Hubo corrimiento de plazas y el cuarto puesto de Dolavon le dio el pase.",
+    "Además, su delantero Brian Castillo terminó como goleador del torneo con 12 tantos, y convirtió tres goles en tres partidos distintos."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/427995/deportes/dolavon_cerro_un_campanon_y_tuvo_su_premio"
+  },
+  {
+   "id": "lili-mendez-locutora-para-araucania",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "tema": "Deporte adaptado",
+   "titulo": "Lili Méndez, tres veces campeona en los Para Araucanía, se recibió de locutora",
+   "bajada": "La deportista chubutense, de 40 años, visitó Chubut Deportes para compartir su título luego de ganar tres medallas de oro en Chile.",
+   "cuerpo": [
+    "Lili Méndez, que acaba de conquistar tres medallas de oro en los Juegos Binacionales Para Araucanía 2026, disputados en Valdivia, Chile, alcanzó otra meta: se recibió de locutora integral de radio y televisión.",
+    "Este lunes visitó la sede de Chubut Deportes, donde la recibieron el presidente del organismo, Milton Reyes, la directora Alejandra Ibrahim y la subgerenta de Deporte Adaptado, Ariana Romanelli. \"Me siento muy feliz, la verdad que fueron tres años de esfuerzo, pero valieron la pena todos\", expresó.",
+    "Méndez contó que primero terminó el secundario y después empezó la carrera, y destacó el apoyo de su familia y las largas jornadas de estudio que combinó con su preparación deportiva. Ahora espera desempeñarse profesionalmente en la comunicación.",
+    "\"Cuando tenemos muchas ganas de hacer algo, se puede hacer y todo en la vida se puede lograr\", dejó como mensaje."
+   ],
+   "foto": "corredores",
+   "arte": "escenario",
+   "origen": "https://www.diariojornada.com.ar/427998/deportes/lili_mendez_de_las_pistas_a_los_microfonos"
+  },
+  {
+   "id": "radares-ruta-7-instalacion",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Rawson",
-   "titulo": "El Parque Recreativo de Rawson recibe a estudiantes y familias en su nueva temporada",
-   "bajada": "El predio municipal sumó juegos infantiles y fogones, y abre de jueves a domingos y feriados.",
+   "tema": "Radares",
+   "titulo": "Comenzó la instalación de radares de velocidad en la Ruta 7, en el acceso a Rawson",
+   "bajada": "Habrá un período de prueba con simulacro de multa y el 1 de enero arrancaría la etapa de prueba, según el ministro Iturrioz.",
    "cuerpo": [
-    "Egresados de todos los niveles, grupos religiosos, deportivos y familias llenan estos días el Parque Recreativo Municipal de Rawson, un espacio con juegos, fogones, arboleda y tranquilidad. Ayer estuvo allí un grupo de alumnos de la Escuela Nº 4 con sus familias, y también hubo vecinos y estudiantes de Trelew y Puerto Madryn.",
-    "Con la apertura de temporada se incorporaron más juegos infantiles y más fogones. El parque cuenta además con canchas de tejo, fútbol-tenis y newcom, y con mesas para truco y cartas.",
-    "Abre de jueves a domingos y feriados, de 9 a 19. La entrada cuesta 3.500 pesos para mayores de 12 años y 2.000 para chicos de 4 a 11 y jubilados; el uso de fogones, 7.000. Personas con discapacidad y veteranos de Malvinas ingresan gratis."
+    "Comenzaron los trabajos para instalar radares de velocidad sobre la Ruta Provincial 7, uno de los principales accesos a Rawson. Forma parte del sistema de control vial que el Gobierno provincial implementará en distintos puntos de Chubut.",
+    "El ministro de Seguridad y Justicia, Héctor Iturrioz, explicó que los equipos recién se están colocando y que luego habrá un período de prueba con simulacro de multa, para ver si baja la siniestralidad. \"Las sanciones van a ser severísimas, hasta quitar absolutamente la licencia de conducción\", advirtió, aunque eso dependerá de que entre en vigencia el juzgado provincial de faltas.",
+    "La primera etapa contempla 14 radares de prueba en las rutas 7, 25 y 26, con la idea de llegar a unos 60 en toda la provincia. Iturrioz recordó que todos estarán señalizados según la Ley Nacional de Tránsito y que en la Ruta 7 la velocidad máxima es de 80 km/h."
    ],
-   "foto": "parque",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-20-20-0-estudiantes-y-familias-disfrutan-en-el-parque-recreativo-de-rawson"
+   "foto": "transito",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-1-20-15-0-comenzo-la-instalacion-de-radares-de-velocidad-en-la-ruta-7"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428053/deportes/nueva_leon_camarones_y_telefonicos_soyeap_jugaran_en_senior_a_el_proximo_torneo",
-  "https://www.diariojornada.com.ar/428050/deportes/gimnastas_comodorenses_con_titulos_y_podios_en_misiones",
-  "https://www.diariojornada.com.ar/428045/deportes/rompe_balls_campeon_del_torneo_por_equipos",
-  "https://www.diariojornada.com.ar/428008/deportes/las_semifinales_del_torneo_clausura_ya_tienen_dia_y_horario",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-1-15-8-0-un-joven-fue-detenido-por-agredir-a-su-pareja-y-provocar-destrozos-en-una-vivienda",
-  "https://www.elchubut.com.ar/policiales/2026-11-30-18-56-0-joven-aparecio-con-una-oreja-a-medio-amputar-en-un-centro-asistencial-de-barrio-de-trelew",
-  "https://www.elchubut.com.ar/policiales/2026-12-1-20-17-0-fuertes-rafagas-de-viento-causaron-danos-en-canal-7",
-  "https://canal12web.com/dia-mundial-del-sida-chubut-garantiza-testeos-gratuitos-y-confidenciales-de-vih-en-hospitales-y-caps/",
-  "https://canal12web.com/bomberos-de-rawson-trabajaron-en-tres-incendios-en-distintos-sectores-de-la-ciudad/",
-  "https://canal12web.com/corte-de-luz-imprevisto-en-trelew-que-barrio-esta-afectado/",
-  "https://cholilaonline.ar/2026/12/vox-pide-un-ministerio-como-el-de-sturzenegger-en-espana.html",
-  "https://cholilaonline.ar/2026/12/neoproteccionismo-verde.html",
-  "https://cholilaonline.ar/2026/12/millones-bajo-la-lupa-lijo-pidio-explicar-giro-a-tapia-en-afa.html",
-  "https://cholilaonline.ar/2026/12/alerta-en-aeropuertos-ate-anac-inicia-medidas-de-fuerza-todo-diciembre.html"
+  "https://www.elchubut.com.ar/policiales/2026-12-1-20-16-0-allanan-vivienda-tras-denuncia-por-violencia-de-genero-en-playa-union",
+  "https://www.elchubut.com.ar/regionales/2026-12-1-20-14-0-cierre-del-taller-de-teatro-en-hilando-caminos",
+  "https://www.elchubut.com.ar/deportes/2026-12-1-20-12-0-cumehue-disputo-la-final-del-provincial-a-y-clasifico-al-nacional-de-handball",
+  "https://canal12web.com/boca-y-platense-van-por-la-gloria-en-la-final-de-la-copa-argentina/",
+  "https://canal12web.com/dia-mundial-del-sida-la-importancia-de-la-prevencion-los-tratamientos-y-la-lucha-contra-el-estigma/",
+  "https://canal12web.com/trelew-con-gran-convocatoria-comenzo-el-ultimo-juicio-por-jurados-del-ano-por-dos-robos-ocurridos-en-2024/",
+  "https://canal12web.com/alivio-financiero-anunciaron-nuevas-lineas-de-credito-para-familias-y-empresas-en-chubut/",
+  "https://cholilaonline.ar/2026/12/el-60-quiere-boleta-unica-encuesta-clave-rumbo-a-2027.html",
+  "https://cholilaonline.ar/2026/12/copa-argentina-de-tiro-olimpico-representantes-chubut.html",
+  "https://cholilaonline.ar/2026/12/el-fondo-de-asistencia-laboral-llega-al-campo-chubutense-que-cambia-para-estancias-chacras-y-feedlots.html",
+  "https://cholilaonline.ar/2026/12/dia-mundial-de-la-respuesta-al-vih-hospitales-y-caps-de-chubut-garantizan-acceso-al-test-gratuito-y-confidencial.html"
  ]
 }
