@@ -1,191 +1,127 @@
 {
  "notas": [
   {
-   "id": "torres-armas-chalecos-patrulleros-policia-trelew",
+   "id": "26-nuevos-oficiales-policia-trelew",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Policía del Chubut",
+   "titulo": "La Policía del Chubut sumó 26 oficiales ayudantes, que irán sobre todo a Trelew, Madryn y Comodoro",
+   "bajada": "Los egresados recibieron sus despachos en el Teatro Español de Trelew. El jefe de la fuerza anticipó que la próxima promoción superará los 70 integrantes.",
+   "cuerpo": [
+    "La Policía del Chubut incorporó 26 nuevos oficiales ayudantes, que recibieron sus despachos este jueves en una ceremonia en el Teatro Español de Trelew. El acto fue encabezado por el ministro de Seguridad, Héctor Iturrioz, el jefe de la Policía, comisario general Andrés García, y el intendente de Trelew, Gerardo Merino.",
+    "García confirmó que los destinos se definirán en los próximos días y que la mayoría de los egresados se distribuirá entre Trelew, Puerto Madryn y Comodoro Rivadavia, las localidades con mayor déficit de personal. Calificó a la promoción como pequeña y recordó que el año pasado egresó una camada récord de cerca de 60 oficiales.",
+    "El jefe policial anticipó además que la promoción que está en formación superará los 70 integrantes el año próximo. \"Es esperanzador, son nuevas generaciones que van renovando la estructura policial\", expresó.",
+    "Merino, por su parte, sostuvo que \"a medida que la ciudad va creciendo, indudablemente se necesita más presencia policial\" y valoró que Trelew haya sido sede de la ceremonia."
+   ],
+   "foto": "policia",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-3-13-52-0-la-policia-del-chubut-sumo-26-nuevos-oficiales-la-mayoria-sera-destinada-a-trelew-madryn-y-comodoro"
+  },
+  {
+   "id": "gastre-campeon-futsal-femenino-juegos-comunales",
+   "sec": "deportes",
+   "ciudad": "Playa Unión",
+   "tema": "Juegos Comunales",
+   "titulo": "Gastre ganó el Provincial de futsal femenino de los Juegos Comunales 2026",
+   "bajada": "El equipo venció 1 a 0 a Río Mayo en la final disputada en Playa Unión, con gol de Gisela Cofré, la goleadora del certamen.",
+   "cuerpo": [
+    "Terminó en Playa Unión la Final Provincial de Futsal Femenino Libre de los Juegos Comunales 2026, organizada por el Gobierno del Chubut a través de Chubut Deportes. Participaron los ocho equipos ganadores de las zonales: Gastre, Dolavon, Paso del Sapo, Cholila, Corcovado, Paso de Indios, Río Mayo y Sarmiento.",
+    "El miércoles se jugó la fase clasificatoria, con 12 partidos en dos zonas de cuatro equipos. Este jueves, las semifinales se definieron por penales: Río Mayo superó 3-2 a Sarmiento tras igualar 2-2, y Gastre ganó 6-5 a Paso de Indios luego de empatar 3-3. Sarmiento se quedó con el tercer puesto al vencer 2-1 por penales a Paso de Indios.",
+    "En la final, Gastre derrotó 1 a 0 a Río Mayo con un tanto de Gisela Cofré, elegida figura y goleadora del torneo. La premiación estuvo a cargo del presidente de Chubut Deportes, Milton Reyes."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-3-16-42-0-gastre-se-quedo-con-el-provincial-de-los-juegos-comunales"
+  },
+  {
+   "id": "pecom-comodoro-incendio-controlado",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio PECOM",
+   "titulo": "Comodoro: controlaron el incendio en la base de PECOM y el Municipio recomienda usar barbijo",
+   "bajada": "El fuego en el Parque Industrial fue controlado antes de las 8 con 14 dotaciones de bomberos. No hubo heridos y la Ruta 3 volvió a habilitarse.",
+   "cuerpo": [
+    "El incendio que afectó la base de PECOM, en el Parque Industrial de Comodoro Rivadavia, fue controlado poco antes de las 8 de este jueves tras varias horas de trabajo. Participaron 14 dotaciones de bomberos, brigadas de empresas, Defensa Civil, Policía, Tránsito y cuadrillas municipales. El fuego alcanzó galpones, camiones y camionetas, y durante la noche se escucharon explosiones.",
+    "El ministro de Seguridad y Justicia, Héctor Iturrioz, dijo que la situación está \"absolutamente controlada\" y confirmó que no hubo personas heridas. Cuando terminen las tareas de emergencia se investigarán las causas. La Ruta Nacional 3 quedó habilitada en ambos sentidos luego de los cortes preventivos.",
+    "El viento llevó parte del humo hacia el barrio Stella Maris. La Municipalidad, a través de la Secretaría de Salud, recomendó usar barbijo y evitar la exposición prolongada al humo en los sectores afectados. Los CAPS de la zona sur atienden con normalidad y entregan barbijos a quienes lo necesiten. PECOM informó que monitorea la calidad del aire."
+   ],
+   "foto": "bomberos",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.png",
+   "origen": "https://www.madrynahora.com/chubut/comodoro-controlaron-el-incendio-en-la-planta-de-pecom-tras-un-operativo-con-14-dotaciones/"
+  },
+  {
+   "id": "salud-chubut-acuerdo-paritario-ipc-mayo-2027",
    "sec": "politica",
    "ciudad": "Rawson",
-   "tema": "Seguridad",
-   "titulo": "Torres entregó 600 armas y 300 chalecos a la Policía y anunció más de 50 patrulleros para Trelew",
-   "bajada": "El gobernador también confirmó el sistema 911 en Trelew, la recuperación de 100 móviles en Comodoro y un fideicomiso para viviendas policiales.",
+   "tema": "Paritarias",
+   "titulo": "Salud: el Gobierno y los gremios acordaron aumentos con actualización mensual por IPC hasta mayo de 2027",
+   "bajada": "El acuerdo paritario también eleva de forma escalonada los adicionales por Servicio Esencial y Zona Desfavorable.",
    "cuerpo": [
-    "El gobernador Ignacio Torres encabezó este jueves en el Salón de los Constituyentes de Casa de Gobierno la entrega de 600 pistolas nuevas y 300 chalecos balísticos para agentes recién egresados de la Policía del Chubut. El equipamiento se suma a las mil pistolas incorporadas durante 2025.",
-    "El material está destinado al Instituto Superior de Formación Policial N° 811 y a las escuelas de personal subalterno de Rawson, Comodoro Rivadavia, Esquel y Puerto Madryn.",
-    "Torres anunció además la implementación de la línea de emergencias 911 en Trelew, la incorporación de más de 50 patrulleros para esa ciudad, la puesta en valor de otros 100 vehículos en Comodoro Rivadavia y la creación de un fideicomiso para financiar viviendas para el personal policial. En los próximos días, adelantó, se adjudicarán lotes para nuevas casas en Esquel, Trelew, Rawson y otras localidades.",
-    "«Todo esto se hizo gracias a que pudimos ordenar las cuentas y lograr una partida específica», sostuvo el mandatario, que remarcó que por primera vez todos los egresados tendrán armamento nuevo, indumentaria y chalecos renovados."
+    "El Gobierno del Chubut, a través de la Secretaría de Salud, cerró junto a los gremios del sector un acuerdo paritario de mejoras salariales. Se alcanzó este miércoles en una reunión en Rawson, al retomarse el cuarto intermedio de la audiencia del 25 de noviembre.",
+    "El entendimiento prevé la actualización mensual del sueldo básico según el IPC hasta mayo de 2027 y el aumento escalonado del Adicional Servicio Esencial y del Adicional por Zona Desfavorable. También se trabajó en los adicionales por Responsabilidad Jerárquica y Profesional, y se avanzó en la distribución del arancelamiento hospitalario entre el personal.",
+    "Participaron los ministros Victoriano Eraso Parodi (Gobierno) y Gustavo Paz (Economía), el secretario de Trabajo, Nicolás Zárate, y representantes de ATSA, SiSAP, UPCN, ATE y AGREMEDCH. Desde Salud destacaron que el acuerdo es fruto del diálogo con los trabajadores."
    ],
-   "foto": null,
+   "foto": "hospital",
    "arte": "ciudad",
-   "origen": "https://noticias.chubut.gob.ar/gacetilla/5937",
-   "gacetilla": true
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/salud-provincia-acordo-mejoras-salariales-para-el-sector.html"
   },
   {
-   "id": "pecom-comodoro-incendio-quimicos-arroyo-la-mata-mar",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio en PECOM",
-   "titulo": "Incendio en PECOM: los líquidos químicos llegaron al mar por el arroyo La Mata en Comodoro",
-   "bajada": "La Justicia federal abrió actuaciones y el Municipio le exige a la empresa informes ambientales y un plan de remediación.",
+   "id": "merino-internas-10-enero-despierta-chubut",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "tema": "Elecciones 2027",
+   "titulo": "Merino anticipó que las internas de Despierta Chubut podrían hacerse el 10 de enero",
+   "bajada": "Las listas se presentarían a fines de diciembre en las localidades donde no haya acuerdo, según el intendente de Trelew y presidente de la UCR.",
    "cuerpo": [
-    "El incendio que se desató en la madrugada de este jueves en la planta de productos químicos de PECOM, en el Parque Industrial de Comodoro Rivadavia, derivó en un problema ambiental: los líquidos derramados escurrieron por el arroyo La Mata y desembocaron en el mar.",
-    "El Juzgado Federal y la Fiscalía Federal iniciaron actuaciones de oficio para determinar la magnitud de la contaminación, la composición de los fluidos y las eventuales responsabilidades. Prefectura relevó y fotografió la desembocadura, y a la altura del puente sobre el arroyo se colocaron barreras flotantes de contención.",
-    "El Municipio exigió a la empresa mediciones de gases, información sobre las cenizas, la lista de productos químicos almacenados, su plan de contingencia y un plan de remediación ambiental. «Vamos a ir por las vías que tengamos que ir», advirtió la secretaria de Gobierno, Jordana Mrla.",
-    "Con el fuego prácticamente extinguido, durante la mañana se reactivaron algunos focos aislados y comenzaron las tareas para retirar el suelo afectado."
+    "El intendente de Trelew, Gerardo Merino, estimó que las internas de Despierta Chubut se realizarían alrededor del 10 de enero en los lugares donde no se llegue a un acuerdo. La presentación de listas sería a fines de diciembre, entre el 27 y el 29.",
+    "\"Estamos en un proceso que tiene que ver con la administración interna de nuestros partidos, que es la formación de alianzas\", explicó. Como presidente de la UCR, deberá firmar en breve el acuerdo con otros partidos y luego convocar a la elección interna correspondiente.",
+    "Merino agregó que en los próximos días se darán las negociaciones y los perfiles para ver cómo se integran las listas, también a nivel provincial."
    ],
-   "foto": null,
-   "arte": "humo",
-   "origen": "https://www.diariojornada.com.ar/428156/magazine/los_quimicos_del_incendio_en_comodoro_llegaron_al_mar"
+   "foto": "legislatura",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428158/politica/merino_las_internas_podrian_ser_el_10_de_enero"
   },
   {
-   "id": "cerro-hermitte-nuevo-desprendimiento-sismografica",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Cerro Hermitte",
-   "titulo": "Nuevo desprendimiento en el Cerro Hermitte: el Municipio asegura que estaba previsto en los estudios",
-   "bajada": "Una masa de tierra y rocas cayó este jueves sobre la ladera, en una zona declarada no habitable desde el gran deslizamiento de febrero.",
-   "cuerpo": [
-    "Un nuevo desprendimiento de tierra y rocas se produjo este jueves por la mañana en el Cerro Hermitte, en la zona norte de Comodoro Rivadavia, en el sector de Sismográfica, bajo monitoreo permanente desde el gran deslizamiento de febrero.",
-    "El secretario de Infraestructura, Marcelo Solohaga, explicó que el comportamiento del terreno estaba contemplado en los informes técnicos y que los profesionales evalúan cada movimiento para decidir si el material debe retirarse o sirve para reforzar algún sector.",
-    "El Municipio trabaja con equipos viales en la ladera que da al barrio Médanos, con movimientos de suelo y aterrazamiento según un proyecto con asesoramiento técnico de IATASA. Solohaga recordó que la decisión de declarar no habitable el sector responde a criterios técnicos y a la necesidad de que nadie quede expuesto."
-   ],
-   "foto": null,
-   "arte": "meseta",
-   "origen": "https://www.diariojornada.com.ar/428147/magazine/preocupa_un_nuevo_derrumbe_del_cerro_hermitte"
-  },
-  {
-   "id": "conarpesa-condena-contaminacion-golfo-nuevo",
+   "id": "trelew-imputado-encubrimiento-empleado-concejo",
    "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Golfo Nuevo",
-   "titulo": "Condenan a tres años de prisión en suspenso a dos responsables de Conarpesa por contaminar el Golfo Nuevo",
-   "bajada": "La Justicia de Puerto Madryn dio por probado el vertido de líquidos industriales sin tratamiento mediante una conexión clandestina.",
-   "cuerpo": [
-    "La Justicia penal de Puerto Madryn condenó a tres años de prisión en suspenso a dos responsables de la pesquera Conarpesa por contaminación ambiental dolosa, por el vertido de efluentes del procesamiento pesquero sin tratamiento al Golfo Nuevo.",
-    "La causa comenzó en febrero de 2023, cuando se detectaron líquidos anaranjados que llegaban al mar desde el Parque Industrial Pesquero. Inspecciones y pericias revelaron una conexión clandestina que evitaba el tratamiento exigido por la normativa.",
-    "Los análisis de laboratorio hallaron concentraciones de materia orgánica superiores a los 1.500 miligramos por litro, cuando el límite permitido es de 50.",
-    "Fue el segundo juicio oral por estos hechos: el Superior Tribunal de Justicia había anulado por unanimidad la absolución inicial, a pedido del Ministerio Público Fiscal."
-   ],
-   "foto": null,
-   "arte": "mar",
-   "origen": "https://www.madrynahora.com/puerto-madryn/contaminacion-del-golfo-nuevo-condenaron-a-tres-anos-de-prision-a-los-responsables-de-conarpesa/"
-  },
-  {
-   "id": "madryn-ordenanza-plantas-desalinizadoras",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Agua",
-   "titulo": "Puerto Madryn regula la instalación de plantas desalinizadoras con controles ambientales",
-   "bajada": "La nueva ordenanza exige estudio de impacto ambiental y autorización previa del Municipio y de Servicoop.",
-   "cuerpo": [
-    "El Concejo Deliberante de Puerto Madryn aprobó la Ordenanza N° 15.391, que fija pautas, controles ambientales y autorizaciones previas para construir y operar plantas desalinizadoras, de ósmosis inversa, potabilizadoras u otros sistemas de producción de agua con fuentes alternativas.",
-    "La norma exige una evaluación de impacto ambiental con un horizonte de 50 años, con especial atención al Golfo Nuevo, con intervención de la Secretaría de Ecología municipal y aprobación de la Secretaría de Ambiente de Chubut.",
-    "Todo proyecto, sea privado o de la concesionaria, deberá contar con el visto bueno previo del Municipio y de Servicoop, ser compatible con el plan de expansión de los servicios y tener sistemas independientes de circulación y almacenamiento para evitar retornos hacia la red."
-   ],
-   "foto": null,
-   "arte": "mar",
-   "origen": "https://www.eldiarioweb.com/2026/12/puerto-madryn-regula-la-instalacion-de-plantas-desalinizadoras/"
-  },
-  {
-   "id": "ideaton-federal-impulso-cipres-jovenes-chubut",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Ciencia",
-   "titulo": "Un proyecto de jóvenes de Chubut para restaurar bosques nativos ganó el Ideatón Federal",
-   "bajada": "«Impulso CIPRES» fue elegido entre las tres mejores propuestas del certamen del Consejo Federal de Inversiones.",
-   "cuerpo": [
-    "Un equipo interdisciplinario de jóvenes chubutenses quedó entre los tres ganadores del Ideatón Federal, organizado por el Consejo Federal de Inversiones, junto a propuestas de Córdoba y Formosa.",
-    "El proyecto «Impulso CIPRES» propone una política pública para fortalecer la producción de especies forestales nativas y crear una cadena de valor local ligada a la recuperación de los bosques afectados por incendios en la Comarca Andina, articulando viveros públicos, productores privados, organismos estatales y empresas.",
-    "El equipo está integrado por Darío Litterio, Rebeca López García, Liliana Ludmila Escobar, Andrés Llop, Agustina Paolella y Mirko Schiavi. La premiación se realizó en Buenos Aires, durante la Semana de Integración Federal."
-   ],
-   "foto": null,
-   "arte": "cordillera",
-   "origen": "https://www.madrynahora.com/chubut/orgullo-chubutense-un-proyecto-de-jovenes-de-la-provincia-fue-premiado-a-nivel-nacional/"
-  },
-  {
-   "id": "escuela-1737-madryn-concurso-prevencion-vih",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Salud",
-   "titulo": "La Escuela 1737 de Puerto Madryn ganó el concurso de videos sobre prevención del VIH",
-   "bajada": "El certamen «Dale play a la prevención» fue organizado por el Hospital Isola y reunió 15 producciones de estudiantes.",
-   "cuerpo": [
-    "La Escuela N° 1737 de la Fundación Ceferino Namuncurá ganó el concurso «Dale play a la prevención», organizado por el Servicio de Infectología y Epidemiología del Hospital Zonal «Dr. Andrés Isola» por el Día Mundial de la Respuesta al VIH.",
-    "El cierre fue en la Universidad del Chubut, donde se proyectaron los 15 videos realizados por estudiantes con acompañamiento docente, sobre prevención, profilaxis y reducción de riesgos.",
-    "El trabajo ganador partió de una tendencia de TikTok para preguntar si hay que creer todo lo que circula en las redes, e invita a informarse sobre las vías de transmisión y el uso del preservativo."
-   ],
-   "foto": null,
-   "arte": "escuela",
-   "origen": "https://www.madrynahora.com/puerto-madryn/una-escuela-de-puerto-madryn-gano-un-concurso-de-prevencion-del-vih/"
-  },
-  {
-   "id": "trelew-descuento-30-impuestos-2027-pago-anual",
-   "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Impuestos",
-   "titulo": "Trelew: 30% de descuento por el pago anual adelantado de impuestos 2027",
-   "bajada": "El beneficio ya rige para Automotor y este viernes se habilita para Inmobiliario, durante todo diciembre.",
+   "tema": "Justicia",
+   "titulo": "Trelew: imputaron por encubrimiento a un empleado del Concejo Deliberante por bienes robados",
+   "bajada": "La Justicia abrió una investigación de seis meses por elementos de un robo del 28 de julio que fueron hallados en su casa.",
    "cuerpo": [
-    "La Municipalidad de Trelew puso en marcha el pago anual anticipado de 2027 con un 30% de descuento. Ya está habilitado para el impuesto Automotor y desde este viernes 4 de diciembre también para el Inmobiliario.",
-    "Para acceder hay que tener pago la totalidad del impuesto 2026. Quienes tengan cuotas atrasadas deberán regularizarlas antes.",
-    "Se puede pagar desde la aplicación de Mercado Pago ingresando el número de DNI, y con la tarjeta Patagonia 365 del Banco del Chubut es posible financiarlo en hasta 12 cuotas sin interés."
+    "Un empleado del Concejo Deliberante de Trelew, identificado por sus iniciales F.S., fue imputado por encubrimiento en una causa por un robo ocurrido el 28 de julio en una vivienda de la ciudad. La audiencia se realizó este jueves ante el juez penal Gustavo Castro, a pedido de la Fiscalía.",
+    "Según la hipótesis fiscal, habría recibido elementos provenientes del robo. La División Policial de Investigaciones hizo dos allanamientos en su domicilio, el 29 de julio y el 14 de agosto, y secuestró televisores, computadoras portátiles, electrodomésticos, ropa, una guitarra y otros efectos que la víctima reconoció como suyos.",
+    "El juez dispuso la apertura de la investigación penal preparatoria por seis meses. La causa está a cargo de Camila Nardelli Carrizo, bajo la dirección del fiscal general Mauro Quinteros, y la Fiscalía prevé presentar la acusación formal."
    ],
-   "foto": null,
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/trelew-ahorro-impuestos-2027-pago-anual-anticipado.html"
-  },
-  {
-   "id": "noche-de-los-comercios-trelew-19-diciembre-2026",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Comercio",
-   "titulo": "La Noche de los Comercios vuelve a Trelew el 19 de diciembre y sorteará una moto 0 km",
-   "bajada": "Habrá promociones, actividades y un concurso de vidrieras navideñas.",
-   "cuerpo": [
-    "El sábado 19 de diciembre se hará en Trelew una nueva edición de La Noche de los Comercios, organizada por la Municipalidad y la Cámara de Industria y Comercio del Este del Chubut para impulsar las compras locales antes de las fiestas.",
-    "Los comercios adheridos tendrán promociones y propuestas especiales, y quienes participen podrán ganar una moto 0 km y una orden de compra de 500 mil pesos, a través de un código QR disponible en los locales del concurso «Vidrieras que Inspiran».",
-    "El sorteo será el domingo 20 a las 20 en la Glorieta de la Plaza Independencia."
-   ],
-   "foto": null,
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/noche-de-los-comercios-trelew-19-diciembre-promociones-sorteo-moto-0km.html"
-  },
-  {
-   "id": "senado-presupuesto-2027-universidades-negociacion",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Presupuesto 2027",
-   "titulo": "El Senado frena el dictamen del Presupuesto 2027 para negociar los fondos universitarios",
-   "bajada": "El oficialismo busca un acuerdo con los rectores sobre el artículo aprobado en Diputados.",
-   "cuerpo": [
-    "La Libertad Avanza postergó hasta la semana próxima la firma del dictamen del Presupuesto 2027 en el Senado para negociar con las universidades una salida al artículo sobre su financiamiento votado en Diputados.",
-    "El Poder Ejecutivo había previsto 7,3 billones de pesos para las universidades, pero la oposición y aliados del oficialismo elevaron la cifra a 11 billones, como piden los rectores.",
-    "Si hay acuerdo, el dictamen saldría el próximo jueves y el Senado votaría el 17 de diciembre, con lo que el proyecto volvería a Diputados. Sin consenso, los aliados ya anticiparon que respaldarán el texto aprobado por la Cámara baja."
-   ],
-   "foto": null,
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2026/12/fondos-universitarios-frenan-el-dictamen-del-presupuesto-en-el-senado/"
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://canal12web.com/trelew-imputaron-por-encubrimiento-a-un-empleado-del-concejo-deliberante-tras-recuperar-bienes-robados/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428175/politica/armas_y_chalecos_a_la_policia_y_anuncio_50_patrulleros_para_trelew",
-  "https://www.diariojornada.com.ar/428155/policiales/se_graduaron_26_oficiales_con_su_correspondiente_equipamento",
-  "https://www.adnsur.com.ar/sociedad/preocupacion-en-comodoro--los-liquidos-de-pecom-desembocaron-en-el-mar-por-el-arroyo-la-mata_a6b1191f0fb2f2a8cca24a143",
-  "https://www.adnsur.com.ar/policiales---judiciales/asi-se-vio-desde-el-aire-el-impresionante-incendio-en-pecom-tras-la-explosion-en-comodoro_a6b1103855df3206bc83e92d4",
-  "https://www.adnsur.com.ar/policiales---judiciales/-mira-como-explota---el-dramatico-video-que-filmo-un-hombre-durante-el-incendio-en-pecom_a6b1106725df3206bc83ee2a8",
-  "https://www.adnsur.com.ar/especiales/cuanto-cuesta-un-cordero-en-comodoro-para-navidad-y-cuanto-hay-que-pagar-por-uno-entero_a6b10a3885df3206bc8320bfe",
-  "https://www.opisantacruz.com.ar/2026/12/03/controlaron-un-incendio-en-la-planta-de-pecom-en-comodoro-rivadavia/",
-  "https://www.opisantacruz.com.ar/2026/12/03/fuego-y-quimicos-inflamables-tras-una-fuerte-explosion-en-pecom-comodoro/",
-  "https://www.opisantacruz.com.ar/2026/12/03/tierra-del-fuego-sumo-diez-adelantos-de-coparticipacion-en-el-ano/",
-  "https://www.opisantacruz.com.ar/2026/12/03/la-venta-de-combustibles-cayo-054-en-octubre/",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-12-38-0-los-liquidos-quimicos-del-incendio-en-pecom-llegaron-al-mar-a-traves-del-arroyo-la-mata",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-12-23-0-quedan-focos-encendidos-y-el-municipio-le-exige-a-pecom-que-presente-su-plan-de-remediacion-ambiental",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-17-18-0-renovacion-total-para-la-policia-del-chubut-torres-entrego-600-armas-300-chalecos-y-anuncio-50-patrulleros-para-trelew",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-13-4-0-pecom-debera-entregar-informes-sobre-gases-cenizas-y-productos-quimicos-almacenados",
-  "https://www.eldiarioweb.com/2026/12/jueza-autorizo-que-un-menor-se-radique-junto-a-su-madre-en-espana-a-pesar-de-la-negativa-del-padre/",
-  "https://www.eldiarioweb.com/2026/12/mal-dia-para-comodoro-rivadavia-nuevo-derrumbe-en-el-cerro-hermite/",
-  "https://www.madrynahora.com/chubut/la-policia-del-chubut-incorporo-26-nuevos-oficiales-ayudantes-egresados-en-trelew/",
-  "https://canal12web.com/torres-entrego-600-armas-y-300-chalecos-a-la-policia-y-anuncio-mas-de-50-patrulleros-para-trelew/",
-  "https://canal12web.com/caso-conarpesa-condenaron-a-dos-empleados-por-contaminacion-ambiental/",
-  "https://canal12web.com/quedo-en-prision-preventiva-por-el-robo-de-terneros-en-puerto-madryn/",
-  "https://canal12web.com/desprendimiento-en-sismografica-el-municipio-de-comodoro-monitorea-el-cerro-y-continua-con-los-trabajos-de-estabilizacion/"
+  "https://www.diariojornada.com.ar/428166/magazine/recomiendan_no_ingresar_al_mar_ante_una_posible_contaminacion",
+  "https://www.diariojornada.com.ar/428168/magazine/advierten_sobre_el_riesgo_de_contaminacion_del_suelo_y_el_agua",
+  "https://www.diariojornada.com.ar/428163/policiales/contaminacion_condenaron_a_directivos_de_conarpesa",
+  "https://www.adnsur.com.ar/sociedad/mcdonald-s-confirmo-la-fecha-de-inauguracion-en-comodoro-y-oficializo-los-horarios-de-atencion-al-publico_a6b10197616fbbb7a8f7c2435",
+  "https://www.adnsur.com.ar/nam/mesa-de-fiestas--vitel-tone-casero-con-la-salsa-que-no-se-corta_a6b000df6b96a482cac6429b5",
+  "https://www.opisantacruz.com.ar/2026/12/03/pettovello-rechazo-el-informe-de-la-uca-que-marco-434-de-pobreza/",
+  "https://www.opisantacruz.com.ar/2026/12/03/un-ciberataque-en-canada-comprometio-125-000-documentos-oficiales/",
+  "https://www.elchubut.com.ar/rawson/2026-12-3-17-14-0-el-vivero-municipal-amplia-su-produccion-y-prepara-un-espacio-para-recibir-a-las-escuelas-en-2027",
+  "https://www.eldiarioweb.com/2026/12/como-se-distribuiria-el-presupuesto-2027-en-chubut/",
+  "https://www.eldiarioweb.com/2026/12/la-pobreza-alcanzo-al-434-y-subio-mas-de-siete-puntos-en-un-ano-segun-la-uca/",
+  "https://www.eldiarioweb.com/2026/12/sobran-candidatos-para-la-lista-de-diputados-de-la-mega-alianza-oficialista-en-chubut/",
+  "https://www.madrynahora.com/argentina/rescataron-a-siete-trabajadores-sometidos-a-explotacion-laboral-en-un-criadero-de-cerdos/",
+  "https://www.madrynahora.com/argentina/san-juan-una-adolescente-sufrio-quemaduras-en-el-60-del-cuerpo-durante-un-desafio-de-tiktok/",
+  "https://www.madrynahora.com/puerto-madryn/tres-noches-de-bingo-en-puerto-madryn-con-un-pozo-acumulado-millonario/",
+  "https://canal12web.com/rio-chubut-una-decada-de-tragedias-y-una-advertencia-que-se-repite-cada-verano/",
+  "https://canal12web.com/los-bancos-estaran-cerrados-durante-cuatro-dias-en-diciembre-cuando-volveran-a-atender/",
+  "https://canal12web.com/puerto-madryn-una-jueza-autorizo-que-un-nino-se-mude-con-su-madre-a-espana-pese-a-la-oposicion-del-padre/",
+  "https://cholilaonline.ar/2026/12/trelew-testeos-gratuitos-vih-sifilis-barrio-moreira-jornada-salud.html",
+  "https://cholilaonline.ar/2026/12/rawson-vacunas-antirrabicas-playa-union-jornada-gratuita-plaza-central.html",
+  "https://cholilaonline.ar/2026/12/vivero-municipal-de-rawson-visitas-escolares-2027.html"
  ]
 }
