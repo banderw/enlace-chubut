@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "presupuesto-2027-chubut-proyecto",
+   "fecha": "2026-12-03T19:09:49-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Chubut envió a la Legislatura el Presupuesto 2027 con gastos por $4,9 billones",
+   "bajada": "El proyecto prioriza el sistema educativo, la obra pública del Plan Galina y los corredores viales estratégicos.",
+   "cuerpo": [
+    "El Poder Ejecutivo provincial formalizó ante la Legislatura el proyecto de ley 1.412/26, que contiene el Presupuesto General de la Administración Provincial para 2027. Calcula erogaciones por $4.908.744.536.426: $4.655.088.173.592 para la Administración Central y $253.656.362.834 para organismos descentralizados.",
+    "La estimación de recursos es de $4.745.141.526.184. El gasto en personal explica el 54,59% del total, unos $3.066.336.206.853. Según el mensaje que acompaña el proyecto, las partidas responden a tres ejes: el sostenimiento del sistema educativo, la continuidad de la obra pública mediante el Plan Galina y la inversión en corredores viales estratégicos.",
+    "Para las proyecciones se tomó como referencia el presupuesto nacional 2027: un crecimiento del PBI de 4% anual, una inflación que bajaría del 29% en diciembre de 2026 al 18% en diciembre de 2027 y un dólar oficial de $1.600 a fin de 2026 y $1.847,60 en diciembre de 2027."
+   ],
+   "arte": "banco",
+   "tema": "Presupuesto 2027"
+  },
+  {
+   "id": "rawson-vivero-municipal-escuelas-2027",
+   "fecha": "2026-12-03T19:09:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Vivero Municipal de Rawson se prepara para recibir visitas escolares desde marzo de 2027",
+   "bajada": "El intendente Damián Biss recorrió el predio, donde se construyen senderos, un jardín de mariposas y un estanque con cascada.",
+   "cuerpo": [
+    "El intendente de Rawson, Damián Biss, junto al secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, recorrió el Vivero Municipal para ver las mejoras y los proyectos del próximo año. El objetivo es empezar a recibir escuelas en marzo de 2027.",
+    "El plan es transformar el predio en un paseo educativo y recreativo. Ya se trabaja en senderos, nuevas áreas de césped, canteros, plantas madre y un jardín de mariposas; además se construye un estanque con cascada y se proyecta un sector de plantas aromáticas.",
+    "La producción de ornamentales abastece plazas y bulevares de la ciudad. En el invernadero se propagan herbáceas, árboles, gramíneas y flores por semillas y esquejes.",
+    "El encargado, Claudio Hidalgo, explicó que el equipo trabaja a contratemporada: \"Nuestra actividad se concentra durante el otoño y el invierno, con la idea de tener las plantas listas para la primavera y el verano\"."
+   ],
+   "arte": "valle",
+   "tema": "Rawson"
+  },
+  {
+   "id": "rada-tilly-recomienda-no-ingresar-al-mar",
+   "fecha": "2026-12-03T19:09:47-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Rada Tilly recomienda no ingresar al mar por el posible impacto del incendio de PECOM",
+   "bajada": "El Municipio pidió evitar el agua y las actividades acuáticas en la playa hasta contar con información oficial sobre el alcance de la contaminación.",
+   "cuerpo": [
+    "La Municipalidad de Rada Tilly emitió un comunicado preventivo en el que aconsejó a la comunidad no meterse al mar ni realizar actividades deportivas o recreativas acuáticas en la playa de la localidad.",
+    "La advertencia se vincula con el incendio en la planta de PECOM de Comodoro Rivadavia. Se confirmó que los líquidos derramados escurrieron por el arroyo La Mata y llegaron al mar, por lo que intervino la Justicia Federal y se desplegaron medidas de contención y relevamiento.",
+    "\"Esta medida responde a un criterio de precaución, priorizando el resguardo de la salud de la comunidad y el cuidado del ambiente\", señalaron desde el Municipio.",
+    "La recomendación, de carácter preventivo, se mantendrá hasta que los organismos competentes informen oficialmente el alcance de la contingencia ambiental."
+   ],
+   "arte": "mar",
+   "tema": "Incendio PECOM"
+  },
+  {
    "id": "trelew-imputado-encubrimiento-empleado-concejo",
    "fecha": "2026-12-03T19:09:19-03:00",
    "sec": "policiales",
@@ -1324,52 +1371,6 @@
    ],
    "arte": "cancha",
    "tema": "Deporte adaptado"
-  },
-  {
-   "id": "radares-ruta-7-instalacion",
-   "fecha": "2026-12-02T07:07:58-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Comenzó la instalación de radares de velocidad en la Ruta 7, en el acceso a Rawson",
-   "bajada": "Habrá un período de prueba con simulacro de multa y el 1 de enero arrancaría la etapa de prueba, según el ministro Iturrioz.",
-   "cuerpo": [
-    "Comenzaron los trabajos para instalar radares de velocidad sobre la Ruta Provincial 7, uno de los principales accesos a Rawson. Forma parte del sistema de control vial que el Gobierno provincial implementará en distintos puntos de Chubut.",
-    "El ministro de Seguridad y Justicia, Héctor Iturrioz, explicó que los equipos recién se están colocando y que luego habrá un período de prueba con simulacro de multa, para ver si baja la siniestralidad. \"Las sanciones van a ser severísimas, hasta quitar absolutamente la licencia de conducción\", advirtió, aunque eso dependerá de que entre en vigencia el juzgado provincial de faltas.",
-    "La primera etapa contempla 14 radares de prueba en las rutas 7, 25 y 26, con la idea de llegar a unos 60 en toda la provincia. Iturrioz recordó que todos estarán señalizados según la Ley Nacional de Tránsito y que en la Ruta 7 la velocidad máxima es de 80 km/h."
-   ],
-   "arte": "ruta",
-   "tema": "Radares"
-  },
-  {
-   "id": "lili-mendez-locutora-para-araucania",
-   "fecha": "2026-12-02T07:07:57-03:00",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "titulo": "Lili Méndez, tres veces campeona en los Para Araucanía, se recibió de locutora",
-   "bajada": "La deportista chubutense, de 40 años, visitó Chubut Deportes para compartir su título luego de ganar tres medallas de oro en Chile.",
-   "cuerpo": [
-    "Lili Méndez, que acaba de conquistar tres medallas de oro en los Juegos Binacionales Para Araucanía 2026, disputados en Valdivia, Chile, alcanzó otra meta: se recibió de locutora integral de radio y televisión.",
-    "Este lunes visitó la sede de Chubut Deportes, donde la recibieron el presidente del organismo, Milton Reyes, la directora Alejandra Ibrahim y la subgerenta de Deporte Adaptado, Ariana Romanelli. \"Me siento muy feliz, la verdad que fueron tres años de esfuerzo, pero valieron la pena todos\", expresó.",
-    "Méndez contó que primero terminó el secundario y después empezó la carrera, y destacó el apoyo de su familia y las largas jornadas de estudio que combinó con su preparación deportiva. Ahora espera desempeñarse profesionalmente en la comunicación.",
-    "\"Cuando tenemos muchas ganas de hacer algo, se puede hacer y todo en la vida se puede lograr\", dejó como mensaje."
-   ],
-   "arte": "escenario",
-   "tema": "Deporte adaptado"
-  },
-  {
-   "id": "dolavon-regional-amateur-2027",
-   "fecha": "2026-12-02T07:07:56-03:00",
-   "sec": "deportes",
-   "ciudad": "Dolavon",
-   "titulo": "Dolavon goleó 8 a 1 a Alianza y clasificó al Regional Amateur 2027",
-   "bajada": "El equipo de Jaime Giordanella cerró el Clausura de la Liga del Valle en el cuarto lugar y aprovechó el corrimiento de plazas.",
-   "cuerpo": [
-    "Dolavon cerró el Torneo Clausura de la Liga del Valle con una goleada como local sobre Alianza FO por 8 a 1. Los goles fueron de Paul Cayunao (2), Bruno Ramos (2), Gonzalo Entraigas, Brian Castillo, Maxi Suazo Jara y Rodrigo Mendoza.",
-    "El triunfo cerró un buen semestre con Jaime Giordanella como entrenador y le permitió clasificar al Regional Amateur 2027. El campeón Germinal ya tiene lugar en el Federal A, el subcampeón CEC clasificó por haber ganado el Apertura 2026 y el tercero, Deportivo Madryn, participa de la Primera Nacional. Hubo corrimiento de plazas y el cuarto puesto de Dolavon le dio el pase.",
-    "Además, su delantero Brian Castillo terminó como goleador del torneo con 12 tantos, y convirtió tres goles en tres partidos distintos."
-   ],
-   "arte": "cancha",
-   "tema": "Liga del Valle"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,127 +1,83 @@
 {
  "notas": [
   {
-   "id": "26-nuevos-oficiales-policia-trelew",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policía del Chubut",
-   "titulo": "La Policía del Chubut sumó 26 oficiales ayudantes, que irán sobre todo a Trelew, Madryn y Comodoro",
-   "bajada": "Los egresados recibieron sus despachos en el Teatro Español de Trelew. El jefe de la fuerza anticipó que la próxima promoción superará los 70 integrantes.",
-   "cuerpo": [
-    "La Policía del Chubut incorporó 26 nuevos oficiales ayudantes, que recibieron sus despachos este jueves en una ceremonia en el Teatro Español de Trelew. El acto fue encabezado por el ministro de Seguridad, Héctor Iturrioz, el jefe de la Policía, comisario general Andrés García, y el intendente de Trelew, Gerardo Merino.",
-    "García confirmó que los destinos se definirán en los próximos días y que la mayoría de los egresados se distribuirá entre Trelew, Puerto Madryn y Comodoro Rivadavia, las localidades con mayor déficit de personal. Calificó a la promoción como pequeña y recordó que el año pasado egresó una camada récord de cerca de 60 oficiales.",
-    "El jefe policial anticipó además que la promoción que está en formación superará los 70 integrantes el año próximo. \"Es esperanzador, son nuevas generaciones que van renovando la estructura policial\", expresó.",
-    "Merino, por su parte, sostuvo que \"a medida que la ciudad va creciendo, indudablemente se necesita más presencia policial\" y valoró que Trelew haya sido sede de la ceremonia."
-   ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-3-13-52-0-la-policia-del-chubut-sumo-26-nuevos-oficiales-la-mayoria-sera-destinada-a-trelew-madryn-y-comodoro"
-  },
-  {
-   "id": "gastre-campeon-futsal-femenino-juegos-comunales",
-   "sec": "deportes",
-   "ciudad": "Playa Unión",
-   "tema": "Juegos Comunales",
-   "titulo": "Gastre ganó el Provincial de futsal femenino de los Juegos Comunales 2026",
-   "bajada": "El equipo venció 1 a 0 a Río Mayo en la final disputada en Playa Unión, con gol de Gisela Cofré, la goleadora del certamen.",
-   "cuerpo": [
-    "Terminó en Playa Unión la Final Provincial de Futsal Femenino Libre de los Juegos Comunales 2026, organizada por el Gobierno del Chubut a través de Chubut Deportes. Participaron los ocho equipos ganadores de las zonales: Gastre, Dolavon, Paso del Sapo, Cholila, Corcovado, Paso de Indios, Río Mayo y Sarmiento.",
-    "El miércoles se jugó la fase clasificatoria, con 12 partidos en dos zonas de cuatro equipos. Este jueves, las semifinales se definieron por penales: Río Mayo superó 3-2 a Sarmiento tras igualar 2-2, y Gastre ganó 6-5 a Paso de Indios luego de empatar 3-3. Sarmiento se quedó con el tercer puesto al vencer 2-1 por penales a Paso de Indios.",
-    "En la final, Gastre derrotó 1 a 0 a Río Mayo con un tanto de Gisela Cofré, elegida figura y goleadora del torneo. La premiación estuvo a cargo del presidente de Chubut Deportes, Milton Reyes."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-3-16-42-0-gastre-se-quedo-con-el-provincial-de-los-juegos-comunales"
-  },
-  {
-   "id": "pecom-comodoro-incendio-controlado",
+   "id": "rada-tilly-recomienda-no-ingresar-al-mar",
    "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
+   "ciudad": "Rada Tilly",
    "tema": "Incendio PECOM",
-   "titulo": "Comodoro: controlaron el incendio en la base de PECOM y el Municipio recomienda usar barbijo",
-   "bajada": "El fuego en el Parque Industrial fue controlado antes de las 8 con 14 dotaciones de bomberos. No hubo heridos y la Ruta 3 volvió a habilitarse.",
+   "titulo": "Rada Tilly recomienda no ingresar al mar por el posible impacto del incendio de PECOM",
+   "bajada": "El Municipio pidió evitar el agua y las actividades acuáticas en la playa hasta contar con información oficial sobre el alcance de la contaminación.",
    "cuerpo": [
-    "El incendio que afectó la base de PECOM, en el Parque Industrial de Comodoro Rivadavia, fue controlado poco antes de las 8 de este jueves tras varias horas de trabajo. Participaron 14 dotaciones de bomberos, brigadas de empresas, Defensa Civil, Policía, Tránsito y cuadrillas municipales. El fuego alcanzó galpones, camiones y camionetas, y durante la noche se escucharon explosiones.",
-    "El ministro de Seguridad y Justicia, Héctor Iturrioz, dijo que la situación está \"absolutamente controlada\" y confirmó que no hubo personas heridas. Cuando terminen las tareas de emergencia se investigarán las causas. La Ruta Nacional 3 quedó habilitada en ambos sentidos luego de los cortes preventivos.",
-    "El viento llevó parte del humo hacia el barrio Stella Maris. La Municipalidad, a través de la Secretaría de Salud, recomendó usar barbijo y evitar la exposición prolongada al humo en los sectores afectados. Los CAPS de la zona sur atienden con normalidad y entregan barbijos a quienes lo necesiten. PECOM informó que monitorea la calidad del aire."
+    "La Municipalidad de Rada Tilly emitió un comunicado preventivo en el que aconsejó a la comunidad no meterse al mar ni realizar actividades deportivas o recreativas acuáticas en la playa de la localidad.",
+    "La advertencia se vincula con el incendio en la planta de PECOM de Comodoro Rivadavia. Se confirmó que los líquidos derramados escurrieron por el arroyo La Mata y llegaron al mar, por lo que intervino la Justicia Federal y se desplegaron medidas de contención y relevamiento.",
+    "\"Esta medida responde a un criterio de precaución, priorizando el resguardo de la salud de la comunidad y el cuidado del ambiente\", señalaron desde el Municipio.",
+    "La recomendación, de carácter preventivo, se mantendrá hasta que los organismos competentes informen oficialmente el alcance de la contingencia ambiental."
    ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.png",
-   "origen": "https://www.madrynahora.com/chubut/comodoro-controlaron-el-incendio-en-la-planta-de-pecom-tras-un-operativo-con-14-dotaciones/"
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "mar",
+   "origen": "https://www.diariojornada.com.ar/428166/magazine/recomiendan_no_ingresar_al_mar_ante_una_posible_contaminacion"
   },
   {
-   "id": "salud-chubut-acuerdo-paritario-ipc-mayo-2027",
-   "sec": "politica",
+   "id": "rawson-vivero-municipal-escuelas-2027",
+   "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Paritarias",
-   "titulo": "Salud: el Gobierno y los gremios acordaron aumentos con actualización mensual por IPC hasta mayo de 2027",
-   "bajada": "El acuerdo paritario también eleva de forma escalonada los adicionales por Servicio Esencial y Zona Desfavorable.",
+   "tema": "Rawson",
+   "titulo": "El Vivero Municipal de Rawson se prepara para recibir visitas escolares desde marzo de 2027",
+   "bajada": "El intendente Damián Biss recorrió el predio, donde se construyen senderos, un jardín de mariposas y un estanque con cascada.",
    "cuerpo": [
-    "El Gobierno del Chubut, a través de la Secretaría de Salud, cerró junto a los gremios del sector un acuerdo paritario de mejoras salariales. Se alcanzó este miércoles en una reunión en Rawson, al retomarse el cuarto intermedio de la audiencia del 25 de noviembre.",
-    "El entendimiento prevé la actualización mensual del sueldo básico según el IPC hasta mayo de 2027 y el aumento escalonado del Adicional Servicio Esencial y del Adicional por Zona Desfavorable. También se trabajó en los adicionales por Responsabilidad Jerárquica y Profesional, y se avanzó en la distribución del arancelamiento hospitalario entre el personal.",
-    "Participaron los ministros Victoriano Eraso Parodi (Gobierno) y Gustavo Paz (Economía), el secretario de Trabajo, Nicolás Zárate, y representantes de ATSA, SiSAP, UPCN, ATE y AGREMEDCH. Desde Salud destacaron que el acuerdo es fruto del diálogo con los trabajadores."
+    "El intendente de Rawson, Damián Biss, junto al secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, recorrió el Vivero Municipal para ver las mejoras y los proyectos del próximo año. El objetivo es empezar a recibir escuelas en marzo de 2027.",
+    "El plan es transformar el predio en un paseo educativo y recreativo. Ya se trabaja en senderos, nuevas áreas de césped, canteros, plantas madre y un jardín de mariposas; además se construye un estanque con cascada y se proyecta un sector de plantas aromáticas.",
+    "La producción de ornamentales abastece plazas y bulevares de la ciudad. En el invernadero se propagan herbáceas, árboles, gramíneas y flores por semillas y esquejes.",
+    "El encargado, Claudio Hidalgo, explicó que el equipo trabaja a contratemporada: \"Nuestra actividad se concentra durante el otoño y el invierno, con la idea de tener las plantas listas para la primavera y el verano\"."
    ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/salud-provincia-acordo-mejoras-salariales-para-el-sector.html"
+   "foto": "plaza",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-3-17-14-0-el-vivero-municipal-amplia-su-produccion-y-prepara-un-espacio-para-recibir-a-las-escuelas-en-2027"
   },
   {
-   "id": "merino-internas-10-enero-despierta-chubut",
+   "id": "presupuesto-2027-chubut-proyecto",
    "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Elecciones 2027",
-   "titulo": "Merino anticipó que las internas de Despierta Chubut podrían hacerse el 10 de enero",
-   "bajada": "Las listas se presentarían a fines de diciembre en las localidades donde no haya acuerdo, según el intendente de Trelew y presidente de la UCR.",
+   "ciudad": "Provincia",
+   "tema": "Presupuesto 2027",
+   "titulo": "Chubut envió a la Legislatura el Presupuesto 2027 con gastos por $4,9 billones",
+   "bajada": "El proyecto prioriza el sistema educativo, la obra pública del Plan Galina y los corredores viales estratégicos.",
    "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, estimó que las internas de Despierta Chubut se realizarían alrededor del 10 de enero en los lugares donde no se llegue a un acuerdo. La presentación de listas sería a fines de diciembre, entre el 27 y el 29.",
-    "\"Estamos en un proceso que tiene que ver con la administración interna de nuestros partidos, que es la formación de alianzas\", explicó. Como presidente de la UCR, deberá firmar en breve el acuerdo con otros partidos y luego convocar a la elección interna correspondiente.",
-    "Merino agregó que en los próximos días se darán las negociaciones y los perfiles para ver cómo se integran las listas, también a nivel provincial."
+    "El Poder Ejecutivo provincial formalizó ante la Legislatura el proyecto de ley 1.412/26, que contiene el Presupuesto General de la Administración Provincial para 2027. Calcula erogaciones por $4.908.744.536.426: $4.655.088.173.592 para la Administración Central y $253.656.362.834 para organismos descentralizados.",
+    "La estimación de recursos es de $4.745.141.526.184. El gasto en personal explica el 54,59% del total, unos $3.066.336.206.853. Según el mensaje que acompaña el proyecto, las partidas responden a tres ejes: el sostenimiento del sistema educativo, la continuidad de la obra pública mediante el Plan Galina y la inversión en corredores viales estratégicos.",
+    "Para las proyecciones se tomó como referencia el presupuesto nacional 2027: un crecimiento del PBI de 4% anual, una inflación que bajaría del 29% en diciembre de 2026 al 18% en diciembre de 2027 y un dólar oficial de $1.600 a fin de 2026 y $1.847,60 en diciembre de 2027."
    ],
    "foto": "legislatura",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428158/politica/merino_las_internas_podrian_ser_el_10_de_enero"
-  },
-  {
-   "id": "trelew-imputado-encubrimiento-empleado-concejo",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Justicia",
-   "titulo": "Trelew: imputaron por encubrimiento a un empleado del Concejo Deliberante por bienes robados",
-   "bajada": "La Justicia abrió una investigación de seis meses por elementos de un robo del 28 de julio que fueron hallados en su casa.",
-   "cuerpo": [
-    "Un empleado del Concejo Deliberante de Trelew, identificado por sus iniciales F.S., fue imputado por encubrimiento en una causa por un robo ocurrido el 28 de julio en una vivienda de la ciudad. La audiencia se realizó este jueves ante el juez penal Gustavo Castro, a pedido de la Fiscalía.",
-    "Según la hipótesis fiscal, habría recibido elementos provenientes del robo. La División Policial de Investigaciones hizo dos allanamientos en su domicilio, el 29 de julio y el 14 de agosto, y secuestró televisores, computadoras portátiles, electrodomésticos, ropa, una guitarra y otros efectos que la víctima reconoció como suyos.",
-    "El juez dispuso la apertura de la investigación penal preparatoria por seis meses. La causa está a cargo de Camila Nardelli Carrizo, bajo la dirección del fiscal general Mauro Quinteros, y la Fiscalía prevé presentar la acusación formal."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/trelew-imputaron-por-encubrimiento-a-un-empleado-del-concejo-deliberante-tras-recuperar-bienes-robados/"
+   "arte": "banco",
+   "origen": "https://www.eldiarioweb.com/2026/12/como-se-distribuiria-el-presupuesto-2027-en-chubut/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428166/magazine/recomiendan_no_ingresar_al_mar_ante_una_posible_contaminacion",
+  "https://www.diariojornada.com.ar/428158/politica/merino_las_internas_podrian_ser_el_10_de_enero",
   "https://www.diariojornada.com.ar/428168/magazine/advierten_sobre_el_riesgo_de_contaminacion_del_suelo_y_el_agua",
   "https://www.diariojornada.com.ar/428163/policiales/contaminacion_condenaron_a_directivos_de_conarpesa",
   "https://www.adnsur.com.ar/sociedad/mcdonald-s-confirmo-la-fecha-de-inauguracion-en-comodoro-y-oficializo-los-horarios-de-atencion-al-publico_a6b10197616fbbb7a8f7c2435",
   "https://www.adnsur.com.ar/nam/mesa-de-fiestas--vitel-tone-casero-con-la-salsa-que-no-se-corta_a6b000df6b96a482cac6429b5",
   "https://www.opisantacruz.com.ar/2026/12/03/pettovello-rechazo-el-informe-de-la-uca-que-marco-434-de-pobreza/",
   "https://www.opisantacruz.com.ar/2026/12/03/un-ciberataque-en-canada-comprometio-125-000-documentos-oficiales/",
-  "https://www.elchubut.com.ar/rawson/2026-12-3-17-14-0-el-vivero-municipal-amplia-su-produccion-y-prepara-un-espacio-para-recibir-a-las-escuelas-en-2027",
-  "https://www.eldiarioweb.com/2026/12/como-se-distribuiria-el-presupuesto-2027-en-chubut/",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-13-52-0-la-policia-del-chubut-sumo-26-nuevos-oficiales-la-mayoria-sera-destinada-a-trelew-madryn-y-comodoro",
+  "https://www.elchubut.com.ar/nota/2026-12-3-16-42-0-gastre-se-quedo-con-el-provincial-de-los-juegos-comunales",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-11-11-0-la-municipalidad-de-comodoro-recomienda-usar-barbijo-y-evitar-la-exposicion-al-humo",
   "https://www.eldiarioweb.com/2026/12/la-pobreza-alcanzo-al-434-y-subio-mas-de-siete-puntos-en-un-ano-segun-la-uca/",
   "https://www.eldiarioweb.com/2026/12/sobran-candidatos-para-la-lista-de-diputados-de-la-mega-alianza-oficialista-en-chubut/",
+  "https://www.eldiarioweb.com/2026/12/el-incendio-en-las-instalaciones-de-pecom-fue-controlado/",
   "https://www.madrynahora.com/argentina/rescataron-a-siete-trabajadores-sometidos-a-explotacion-laboral-en-un-criadero-de-cerdos/",
+  "https://www.madrynahora.com/chubut/comodoro-controlaron-el-incendio-en-la-planta-de-pecom-tras-un-operativo-con-14-dotaciones/",
   "https://www.madrynahora.com/argentina/san-juan-una-adolescente-sufrio-quemaduras-en-el-60-del-cuerpo-durante-un-desafio-de-tiktok/",
   "https://www.madrynahora.com/puerto-madryn/tres-noches-de-bingo-en-puerto-madryn-con-un-pozo-acumulado-millonario/",
   "https://canal12web.com/rio-chubut-una-decada-de-tragedias-y-una-advertencia-que-se-repite-cada-verano/",
   "https://canal12web.com/los-bancos-estaran-cerrados-durante-cuatro-dias-en-diciembre-cuando-volveran-a-atender/",
   "https://canal12web.com/puerto-madryn-una-jueza-autorizo-que-un-nino-se-mude-con-su-madre-a-espana-pese-a-la-oposicion-del-padre/",
+  "https://canal12web.com/trelew-imputaron-por-encubrimiento-a-un-empleado-del-concejo-deliberante-tras-recuperar-bienes-robados/",
   "https://cholilaonline.ar/2026/12/trelew-testeos-gratuitos-vih-sifilis-barrio-moreira-jornada-salud.html",
   "https://cholilaonline.ar/2026/12/rawson-vacunas-antirrabicas-playa-union-jornada-gratuita-plaza-central.html",
-  "https://cholilaonline.ar/2026/12/vivero-municipal-de-rawson-visitas-escolares-2027.html"
+  "https://cholilaonline.ar/2026/12/vivero-municipal-de-rawson-visitas-escolares-2027.html",
+  "https://cholilaonline.ar/2026/12/salud-provincia-acordo-mejoras-salariales-para-el-sector.html"
  ]
 }
