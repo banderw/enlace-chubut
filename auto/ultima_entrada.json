@@ -1,119 +1,121 @@
 {
  "notas": [
   {
-   "id": "pecom-blanco-critica-ausencia-duenos",
-   "sec": "cuenca",
+   "id": "mcdonalds-comodoro-primer-local",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Comodoro",
+   "titulo": "McDonald's abrió su primer local en Chubut, en la costanera de Comodoro Rivadavia",
+   "bajada": "El restaurante, que funciona desde este viernes frente al mar, generó más de 100 puestos de trabajo para jóvenes de la ciudad.",
+   "cuerpo": [
+    "Comodoro Rivadavia ya tiene su primer restaurante de McDonald's, el primero de la cadena en Chubut y el más austral del país. Abrió sus puertas este viernes 4 de diciembre en avenida Hipólito Yrigoyen 1450, frente al mar, dentro del complejo Costanera Shopping.",
+    "El local tiene 318 metros cuadrados cubiertos, capacidad para 105 personas en el salón, acceso independiente desde la calle y servicio AutoMac para pedir sin bajar del vehículo. Atenderá además durante toda la madrugada de los sábados.",
+    "El franquiciado Claudio Beaulieu destacó que se abrieron «más de 100 oportunidades laborales para jóvenes de la ciudad», que se capacitaron antes de la apertura. El acto protocolar de inauguración está previsto para el 10 de diciembre, con directivos de la empresa y autoridades."
+   ],
+   "foto": "comercio",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/mcdonalds-llego-a-comodoro-rivadavia-donde-esta-el-nuevo-local-y-cuantos-empleos-generara/"
+  },
+  {
+   "id": "pirotecnia-cero-comodoro-movilizacion",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Pirotecnia Cero",
+   "titulo": "Comodoro: movilización para que vuelva la ordenanza Pirotecnia Cero",
+   "bajada": "Organizaciones y vecinos se concentran esta tarde en el centro para reclamar la restitución de la norma de cara a las fiestas.",
+   "cuerpo": [
+    "Vecinos y organizaciones se movilizan este viernes por la tarde en el centro de Comodoro Rivadavia para reclamar que vuelva a regir la ordenanza «Pirotecnia Cero» en todo el ejido urbano, de cara a las fiestas de fin de año. La iniciativa cuenta con el acompañamiento de concejales.",
+    "Los convocantes sostienen que la norma es clave para proteger a los sectores más vulnerables al ruido y las luces: las personas con Trastorno del Espectro Autista, que pueden sufrir crisis sensoriales y estrés agudo; los animales, que padecen pánico, taquicardia y extravíos; y los adultos mayores, cuyo descanso y salud se ven afectados por los estruendos."
+   ],
+   "foto": "protesta",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/pirotecnia-cero-comodoro-movilizacion-plaza-escuela-83.html"
+  },
+  {
+   "id": "comodoro-robo-cable-trece-barrios-sin-luz",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Robo de cables",
+   "titulo": "Un robo de cable dejó sin luz a trece barrios de Comodoro durante cinco horas",
+   "bajada": "Delincuentes se llevaron unos 100 metros de tendido de cobre y sacaron de servicio una estación transformadora; el apagón alcanzó también a Rada Tilly.",
+   "cuerpo": [
+    "Miles de vecinos de la zona sur y oeste de Comodoro Rivadavia, además de sectores de Rada Tilly, amanecieron este viernes sin energía eléctrica por un nuevo robo de cables de cobre. El corte comenzó a las 2.10, cuando se sustrajeron unos 100 metros de tendido cerca de Fracción 14, en el sector del salitral.",
+    "El daño dejó fuera de servicio la Estación Transformadora de Parque Industrial y obligó a desplegar cuadrillas de emergencia en plena noche. Reconectar el sistema demandó casi cinco horas por lo complejo del acceso al punto del corte; la luz volvió alrededor de las 7.",
+    "El apagón afectó al menos a trece barrios, además de La Herradura, Rada Tilly y tramos de la Ruta Nacional 26."
+   ],
+   "foto": "electricidad",
+   "arte": "noche",
+   "origen": "https://www.diariojornada.com.ar/428198/policiales/robaron_100_metros_de_cable_y_dejaron_sin_luz_a_trece_barrios_durante_cinco_horas"
+  },
+  {
+   "id": "pecom-calidad-aire-parametros-normales",
+   "sec": "ultimas",
    "ciudad": "Comodoro Rivadavia",
    "tema": "Incendio PECOM",
-   "titulo": "Comodoro: el Municipio cuestionó a PECOM por falta de plan y documentación tras el incendio",
-   "bajada": "Tras la reunión con directivos de la empresa, funcionarios municipales marcaron falencias en los expedientes y criticaron que los dueños no dieran la cara.",
+   "titulo": "PECOM dice que no detectó valores fuera de norma en el aire y suma una empresa para contener el derrame",
+   "bajada": "La compañía informó que frenó el vertido al mar por el arroyo La Mata y que presentará un informe técnico a las autoridades este viernes.",
    "cuerpo": [
-    "El intendente Othar Macharashvili se reunió el jueves con representantes de PECOM, algunos llegados desde Buenos Aires, que expusieron los dispositivos de respuesta activados por el incendio en la planta del barrio Industrial. También se repasaron los monitoreos ambientales en curso y los pedidos de documentación del Municipio.",
-    "La secretaria de Gobierno, Jordana Mrla, explicó que todavía no hay resultados oficiales: las mediciones de aire se harán con un dron y las de agua y suelo estarán en los próximos días. Dijo que se le plantearon a la empresa las falencias de los expedientes y que se comprometió a presentar los resultados del monitoreo. Pidió prudencia en la comunicación hasta contar con datos verificados.",
-    "El secretario general, Andrés Blanco, fue más duro: habló de “falta de previsibilidad y compromiso”, dijo que no se presentó un plan de acción definido ni documentación respaldatoria y calificó de “una vergüenza” que ningún integrante de la familia Pérez Companc se haya comunicado con el intendente. “Hace más de un año que PECOM viene despreciando a Comodoro”, afirmó.",
-    "Blanco también pidió que los organismos provinciales intervengan de manera adecuada."
+    "Tras el incendio en su planta de Comodoro Rivadavia, PECOM informó que se logró detener el vertido de líquidos al mar a través del arroyo La Mata. Las tareas de contención se hacen en tres puntos: piletas de almacenamiento a la salida de la planta, un corte del arroyo en el puente del Camino Juan Domingo Perón para formar una laguna de retención, y barreras y un muro de contención en la desembocadura.",
+    "La empresa contrató a Cleansea, habilitada por la Prefectura Naval, que enviará personal, dos embarcaciones y equipos, y sumó el apoyo de la firma estadounidense T&T Salvage.",
+    "Para el aire, PECOM usa un dron que mide gases y hace inspecciones térmicas, además de tomar muestras para laboratorio durante siete días. Según los resultados preliminares, hasta ahora no se detectaron valores fuera de los parámetros establecidos. El informe técnico se presentará este viernes ante las autoridades."
    ],
    "foto": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
    "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-8-55-0-blanco-cargo-contra-pecom-hace-mas-de-un-ano-que-viene-despreciando-a-comodoro"
+   "origen": "https://www.eldiarioweb.com/2026/12/tras-el-incendio-pecom-afirma-que-la-calidad-del-aire-esta-en-los-parametros-normales/"
   },
   {
-   "id": "trelew-tres-detenidos-pedido-captura",
-   "sec": "policiales",
+   "id": "trelew-corte-energia-programado-domingo",
+   "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Policiales",
-   "titulo": "Trelew: detuvieron a tres personas con pedido de captura, una de ellas paseando en bicicleta",
-   "bajada": "Un hombre de 29 años y una mujer de 26 fueron aprehendidos en la Laguna Chiquichano; otro de 40 había dado un nombre falso.",
+   "tema": "Servicios",
+   "titulo": "Trelew: corte de energía programado el domingo por mantenimiento en la Estación Transformadora",
+   "bajada": "Habrá dos cortes entre las 7 y las 11 por tareas solicitadas por la empresa transportista.",
    "cuerpo": [
-    "Un hombre de 29 años y una mujer de 26 fueron detenidos el jueves después del mediodía cuando circulaban en bicicleta por la Laguna Cacique Chiquichano, en Trelew. La Policía confirmó con la Oficina Judicial que ambos tenían pedidos de captura vigentes: él era buscado en Trelew y ella en Puerto Madryn. Quedaron alojados en la Comisaría Segunda hasta la audiencia de control de detención.",
-    "Por la tarde, alrededor de las 19:40, la División Canes detuvo en Cuba y San Martín a un hombre de 40 años que lavaba un camión. Al ser identificado dio datos falsos, pero tras coordinar con la División de Investigaciones se confirmó su identidad y que tenía pedido de captura por rebeldía dispuesto el 2 de septiembre por la Oficina Judicial de Trelew.",
-    "Permanecerá detenido hasta la audiencia de control de detención."
+    "La Cooperativa Eléctrica de Trelew informó que este domingo 6 de diciembre, entre las 7 y las 11, se harán dos cortes programados del suministro. Responden al mantenimiento anual de las celdas 2 y 3 (barras de 13,2 kV) de la Estación Transformadora Trelew, a pedido de la transportista TRANSPA S.A.",
+    "Los trabajos quedan sujetos a las condiciones climáticas o a razones de fuerza mayor."
    ],
-   "foto": "policia",
-   "arte": "ciudad",
+   "foto": "electricidad",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/428195/policiales/una_pareja_iba_en_bici_por_la_laguna_con_pedido_de_captura"
-  },
-  {
-   "id": "madryn-estudiantes-impresion-3d-rehabilitacion",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Inclusión",
-   "titulo": "Estudiantes de Madryn crearon con impresión 3D juegos y adaptadores para rehabilitación",
-   "bajada": "Los elementos fueron entregados al servicio de rehabilitación del hospital durante el acto municipal por la inclusión.",
-   "cuerpo": [
-    "Estudiantes de Puerto Madryn diseñaron e imprimieron en 3D juegos y adaptadores para el servicio de rehabilitación del hospital. La entrega se hizo en el acto municipal en el que se reconoció a quienes trabajan por la inclusión en la ciudad.",
-    "Entre los reconocidos estuvieron los alumnos de la Escuela N.º 728, que hicieron prácticas profesionalizantes en la Dirección de Discapacidad, además de la Escuela Municipal de Pesca, la Escuela N.º 524 y la Escuela Técnica de la CAMAD.",
-    "También se entregaron certificados a trabajadores municipales capacitados para atender al público con sistemas alternativos de comunicación, y se destacó a los equipos de los centros de primera infancia y del Punto Digital, que sumaron un protocolo de atención a personas con discapacidad auditiva."
-   ],
-   "foto": "hospital",
-   "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.madrynahora.com/puerto-madryn/estudiantes-de-madryn-disenaron-juegos-y-adaptadores-en-3d-para-rehabilitacion/"
-  },
-  {
-   "id": "playa-union-mantenimiento-temporada",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Temporada 2027",
-   "titulo": "Playa Unión ultima el mantenimiento de muretes, anfiteatro y baños para la temporada",
-   "bajada": "Obras Públicas de Rawson dijo que las tareas están en su etapa final.",
-   "cuerpo": [
-    "La Municipalidad de Rawson avanza con el mantenimiento integral de Playa Unión: muretes, casetas de guardavidas, baños y anfiteatro. Federico Figueroa, subsecretario de Obras Públicas, explicó que los trabajos empezaron hace unas semanas y están en la etapa final.",
-    "Tras el último temporal de viento, que acumuló arena sobre la primera fila, Obras Públicas y Ambiente retiraron los sedimentos con maquinaria pesada. Los muretes, algunos con grafitis o deterioro climático, demandaron unas tres semanas y llegarán a la temporada acondicionados. En el anfiteatro hay trabajos de pintura y arreglo de accesos, y se demarcaron sendas peatonales.",
-    "Sobre los baños, Figueroa recordó que el año pasado se sumaron cisternas propias en cada uno, y que los que tienen duchas funcionan con personal asignado."
-   ],
-   "foto": "playa",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://canal12web.com/playa-union-realizan-trabajos-de-mantenimiento-para-recibir-la-temporada/"
-  },
-  {
-   "id": "madryn-epamur-murga-teatro-ciego",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura",
-   "titulo": "Puerto Madryn vive tres días de murga con el Epamur y una experiencia de teatro ciego",
-   "bajada": "El encuentro reunirá a 16 agrupaciones y a referentes de Uruguay y Buenos Aires.",
-   "cuerpo": [
-    "Puerto Madryn recibe este fin de semana el Encuentro Patagónico de Murgas (Epamur), con talleres, espectáculos y 16 agrupaciones. La organizadora Nacha Brunetti contó los detalles y destacó el trabajo de todo el año.",
-    "La Previa Murguera será este viernes 4 de diciembre a las 21 en el Centro Cultural El Tablado, con Alejandro Balbis y Jesús Fernández, referentes de la murga rioplatense radicados en Buenos Aires. Las entradas anticipadas cuestan $25.000 y en puerta $30.000; según Brunetti, más de la mitad de la sala estaba vendida. Reservas al (280) 420-9585.",
-    "Además, el taller de teatro que Brunetti dirige en Colmena cerrará con una experiencia de teatro ciego, en la que el público recorre la sala con los ojos vendados guiado por los sonidos."
-   ],
-   "foto": "escenario",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
-   "origen": "https://canal12web.com/puerto-madryn-se-prepara-para-tres-dias-de-murga-y-una-experiencia-de-teatro-ciego/"
-  },
-  {
-   "id": "sisap-viviendas-salud-trelew-paritaria",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Salud",
-   "titulo": "El SISAP valoró las 68 viviendas para trabajadores de la salud y el acuerdo paritario",
-   "bajada": "El gremio destacó que el personal sanitario sea destinatario de los departamentos en Trelew.",
-   "cuerpo": [
-    "El Sindicato de la Salud Pública celebró el anuncio de nuevas soluciones habitacionales en Trelew que incluyen a trabajadores sanitarios. Carlos Sepúlveda destacó la decisión del gobernador de incluir a la salud pública en la entrega. Según indicó, son unos 68 departamentos y las primeras entregas empezarían la semana próxima; además, otro anuncio contempla entre 164 y 168 viviendas para principios del año próximo.",
-    "Sobre la paritaria, dijo que hubo acuerdo con todos los gremios. El adicional por servicio esencial, hoy de $600.000, superará los $800.000, una mejora de unos $181.000 en dos tramos desde enero, junto con la actualización por IPC. El adicional por zona se aplicará en cuatro cuotas el año próximo, con una mejora de $174.000.",
-    "También se avanzó en el arancelamiento hospitalario, sin cambios hacía más de diez años, con un primer aumento del porcentaje de distribución per cápita. Lo demás se seguirá analizando en próximas mesas."
-   ],
-   "foto": "hospital",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-9.jpg",
-   "origen": "https://canal12web.com/el-sisap-destaco-las-68-viviendas-anunciadas-para-trabajadores-de-la-salud/"
+   "origen": "https://www.elchubut.com.ar/trelew/2026-12-4-9-40-0-corte-de-energia-programado-para-este-domingo-que-barrios-afectara"
+  },
+  {
+   "id": "milei-cumbre-mercosur-presidencia-pro-tempore",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "Mercosur",
+   "titulo": "Milei viaja a Montevideo a la Cumbre del Mercosur y recibirá la presidencia pro tempore",
+   "bajada": "El Presidente impulsará flexibilizar las reglas comerciales del bloque; la Argentina conducirá el Mercosur durante el primer semestre de 2027.",
+   "cuerpo": [
+    "Javier Milei participará este viernes de la 69° Cumbre de Jefes de Estado del Mercosur en Montevideo. Buscará flexibilizar las normas comerciales del bloque y que sus miembros puedan negociar acuerdos con terceros países de manera individual.",
+    "Partirá a las 8.30, se reunirá con el presidente uruguayo Yamandú Orsi y, tras la foto oficial a las 10, hablará en la ronda de presidentes. A las 12.50 Uruguay traspasará a la Argentina la presidencia pro tempore, que ejercerá en el primer semestre de 2027. El regreso a Buenos Aires está previsto a las 13.30.",
+    "Una fuente oficial explicó que el país llega «impulsando una mayor flexibilización del bloque» y «una mayor autonomía de los Estados miembros para negociar acuerdos comerciales»."
+   ],
+   "foto": "gobierno",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/milei-viajara-a-uruguay-para-la-cumbre-del-mercosur-y-buscara-flexibilizar-las-reglas-comerciales-del-bloque/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428196/magazine/pecom_ya_trabaja_para_contener_el_derrame",
-  "https://www.diariojornada.com.ar/428193/policiales/una_mujer_sufrio_lesiones_tras_ser_atropellada",
-  "https://www.diariojornada.com.ar/428194/magazine/alerta_amarilla_por_temperaturas_muy_altas_para_este_viernes",
-  "https://www.elchubut.com.ar/regionales/2026-12-4-8-37-0-el-municipio-de-comodoro-advirtio-falencias-en-los-expedientes-y-aguarda-los-resultados-ambientales",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-19-59-0-el-rotary-club-trelew-distinguio-a-los-mejores-companeros",
-  "https://www.elchubut.com.ar/policiales/2026-12-4-8-17-0-trelew-dio-una-identidad-falsa-pero-la-policia-descubrio-que-tenia-pedido-de-captura",
-  "https://www.madrynahora.com/chubut/una-mujer-de-puerto-madryn-con-pedido-de-captura-fue-detenida-en-trelew-mientras-paseaba-en-bicicleta/",
-  "https://www.madrynahora.com/chubut/trelew-tenia-pedido-de-captura-desde-septiembre-y-lo-detuvieron-mientras-lavaba-un-camion/",
-  "https://www.madrynahora.com/puerto-madryn/cocinando-suenos-cumplio-diez-anos-en-el-hospital-isola-de-puerto-madryn/",
-  "https://canal12web.com/gastre-se-quedo-con-el-titulo-provincial-del-futsal-femenino-libre-en-playa-union/"
+  "https://www.diariojornada.com.ar/428192/policiales/lo_capturaron_lavando_un_camion_con_nombre_falso",
+  "https://www.diariojornada.com.ar/428195/policiales/una_pareja_con_pedido_de_captura_iba_en_bici_por_la_laguna",
+  "https://www.diariojornada.com.ar/428197/genero/no_podran_debitar_del_salario_de_una_mujer_sobreendeudada_",
+  "https://www.adnsur.com.ar/nam/como-hacer-salmon-marinado-en-casa-para-el-entrante-de-las-fiestas_a6b12ae65fb2f2a8cca465e6b",
+  "https://www.adnsur.com.ar/nam/salsa-de-miel-y-mostaza-para-el-lechon-y-el-pollo-de-las-fiestas_a6b12a97efb2f2a8cca458dc6",
+  "https://www.adnsur.com.ar/nam/cocktail-de-langostinos--la-entrada-fria-que-abre-la-nochebuena_a6b12a85dfb2f2a8cca455ae1",
+  "https://www.adnsur.com.ar/nam/brindis-de-ano-nuevo--sidra-con-limonada--te-negro-y-romero_a6b12a9dbfb2f2a8cca459dd1",
+  "https://www.elchubut.com.ar/regionales/2026-12-4-9-18-0-calor-y-viento-en-chubut-el-viernes-tendra-maximas-de-hasta-34-grados-en-el-valle",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-4-9-22-0-netflix-muestra-el-avance-de-las-serie-sobre-la-familia-kenedy",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-27-0-el-municipio-trabaja-en-la-instalacion-de-medidores-comunitarios-en-el-loteo-belgrano",
+  "https://www.eldiarioweb.com/2026/12/condenado-por-lesionar-a-su-hijo-menor-de-edad/",
+  "https://www.eldiarioweb.com/2026/12/condenaron-a-responsables-de-conarpesa-por-contaminacion-del-golfo-nuevo/",
+  "https://www.madrynahora.com/puerto-madryn/un-aviso-por-una-bicicleta-llevo-a-la-policia-hasta-una-moto-con-pedido-de-secuestro/",
+  "https://www.madrynahora.com/puerto-madryn/recuperaron-una-rueda-de-auxilio-y-otros-objetos-que-faltaban-de-una-kangoo-en-madryn/",
+  "https://www.madrynahora.com/puerto-madryn/2-una-mujer-sufrio-un-corte-en-el-labio-al-intervenir-en-una-discusion-entre-sus-hijos/",
+  "https://www.madrynahora.com/chubut/prision-preventiva-por-intentar-prenderle-fuego-a-una-mujer-y-al-fallar-el-encendedor-querer-asfixiarla/",
+  "https://canal12web.com/juicio-a-conarpesa-williams-destaco-las-condenas-y-no-descarta-un-reclamo-por-dano-ambiental/",
+  "https://canal12web.com/barro-y-viento-reunira-a-ceramistas-de-toda-la-patagonia-en-comodoro-rivadavia/",
+  "https://cholilaonline.ar/2026/12/anses-bono-70000-aguinaldo-fechas-montos-diciembre-decreto-1432.html"
  ]
 }
