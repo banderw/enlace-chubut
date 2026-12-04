@@ -1,101 +1,79 @@
 {
  "notas": [
   {
-   "id": "gabriel-mercado-descenso-internacional",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Fútbol",
-   "titulo": "El madrynense Gabriel Mercado vivió el descenso de Internacional a la Serie B de Brasil",
-   "bajada": "El defensor nacido en Puerto Madryn no pudo jugar el partido decisivo por suspensión: el club de Porto Alegre perdió 3 a 2 ante Cruzeiro y cayó por segunda vez en su historia.",
+   "id": "rondas-sanitarias-interior-los-altares",
+   "sec": "ultimas",
+   "ciudad": "Los Altares",
+   "tema": "Salud rural",
+   "titulo": "Salud refuerza las rondas sanitarias en el interior rural de Chubut",
+   "bajada": "El secretario de Salud, Sergio Wisky, visitó el Puesto Sanitario de Los Altares y valoró el trabajo de los equipos que recorren los campos para controlar a los pobladores rurales.",
    "cuerpo": [
-    "Internacional de Porto Alegre descendió a la Serie B del fútbol brasileño al caer 3 a 2 ante Cruzeiro, en el Mineirão, por la última fecha del Brasileirao. El equipo terminó en el 18.º puesto con 41 puntos, producto de 10 victorias, 11 empates y 17 derrotas. Es su segundo descenso, diez años después del primero, en 2016.",
-    "Entre sus filas estaba Gabriel Mercado, defensor nacido en Puerto Madryn el 18 de marzo de 1987. A sus 39 años jugó 36 partidos oficiales en la temporada: 25 por el Campeonato Brasileño, con un gol, cinco por la Copa de Brasil y seis por el Campeonato Gaúcho. Fue titular en 24 de sus 25 presentaciones en el torneo local, pero no pudo estar ante Cruzeiro por acumulación de tarjetas amarillas.",
-    "Mercado surgió de Racing, donde debutó en 2007, y pasó por Estudiantes de La Plata, River y Sevilla, además de Al-Rayyan de Qatar. Con la Selección argentina disputó 25 partidos y convirtió cuatro goles; integró el plantel del Mundial de Rusia 2018, donde marcó ante Nigeria."
+    "Las rondas sanitarias, coordinadas con el Hospital Rural de Paso de Indios, recorren grandes distancias para visitar los campos, asistir a las familias, llevar medicación y hacer controles de salud. Wisky estuvo en Los Altares junto al subsecretario de Finanzas y Administración, Nicolás Jasin, y dialogó con la enfermera Violeta Cárdenas y con el trabajador comunitario Eusebio Retamal.",
+    "Con apoyo de las autoridades de la comuna, Retamal relevó los establecimientos ganaderos y, tras una capacitación, presentó un proyecto para instalar paneles solares que den electricidad a las familias de las zonas rurales más alejadas.",
+    "Wisky mantuvo además una reunión con el jefe comunal, Alejandro Sandoval, para tratar la atención sanitaria y la gestión de recursos, y acordaron reforzar el trabajo coordinado entre la Secretaría de Salud y la comuna rural."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
+   "foto": "medico",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428174/deportes/el_madrynense_gabriel_mercado_y_un_descenso_historico_en_brasil"
-  },
-  {
-   "id": "sitraed-canastas-navidenas-interior",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Sitraed",
-   "titulo": "El Sitraed entregó más de cien canastas navideñas a afiliados del sur de Chubut",
-   "bajada": "El secretario general del gremio, Jorge Barrionuevo, recorrió siete localidades y anunció que en las próximas dos semanas se repartirán más de 700 canastas en el interior.",
-   "cuerpo": [
-    "Jorge Barrionuevo, secretario general del Sindicato de Trabajadores de la Educación del Chubut (Sitraed), recorrió Río Pico, Gobernador Costa, José de San Martín, Río Senguer, Aldea Beleiro, Ricardo Rojas y Facundo. Entregó en mano más de cien canastas navideñas 2026 a docentes y auxiliares y conversó con los afiliados sobre sus necesidades.",
-    "Según explicó, está previsto entregar más de 700 canastas a afiliados del interior en las próximas dos semanas, antes de que termine el ciclo lectivo. \"Vamos a ir a todas las escuelas donde haya un afiliado\", dijo.",
-    "Barrionuevo destacó que es la primera vez que estas canastas llegan a los afiliados del interior: hasta ahora la entrega se hacía a nivel seccional, en Rawson, y al asumir la conducción provincial se decidió replicarla en cada rincón de la provincia."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-3-20-19-0-el-sitraed-entrego-mas-de-cien-canastas-navidenas-a-afiliados-de-la-zona-sur-de-chubut"
-  },
-  {
-   "id": "tiradores-chubut-final-nacional-carabina",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "tema": "Tiro deportivo",
-   "titulo": "Dos tiradores de Chubut van por el título en la final nacional de carabina 22",
-   "bajada": "Pablo Darío Morales y Rubén Rodríguez compiten del 5 al 7 de diciembre en el Tiro Federal de Buenos Aires.",
-   "cuerpo": [
-    "Pablo Darío Morales y Rubén Rodríguez representarán a Chubut en la final nacional organizada por la Federación Argentina de Tiro (FAT), que se disputará el 5, 6 y 7 de diciembre y reunirá a tiradores de todo el país.",
-    "Los dos ya comenzaron las sesiones de entrenamiento oficial en las pedanas del Tiro Federal de Buenos Aires, sede de la definición, para adaptarse al polígono y ajustar sus equipos antes del debut, previsto para este sábado 5.",
-    "Ambos buscan cerrar la temporada en lo más alto. Su participación es motivo de orgullo para la provincia y un impulso para el tiro deportivo en Chubut."
-   ],
-   "foto": "corredores",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/tiradores-de-chubut-final-nacional-carabina-22.html"
-  },
-  {
-   "id": "olivos-aguas-tratadas-comodoro-conicet",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Ciencia",
-   "titulo": "Investigadores de Comodoro lograron que olivos crezcan más con agua tratada",
-   "bajada": "Un estudio de dos años del INBIOP (CONICET-UNPSJB) regó olivos jóvenes con efluentes de la planta de Rada Tilly y obtuvo más crecimiento y más frutos.",
-   "cuerpo": [
-    "Especialistas del Instituto de Biociencias de la Patagonia (INBIOP, CONICET-UNPSJB) y del IEGEBA (CONICET-UBA) evaluaron durante dos años cuatro variedades de olivos jóvenes en macetas, al aire libre, en el predio de la UNPSJB en Comodoro Rivadavia. Compararon un grupo regado con agua dulce y otro con efluentes tratados de la planta de Rada Tilly.",
-    "Las plantas regadas con agua tratada mostraron mayor crecimiento y biomasa, más actividad fotosintética y más frutos, sin perder eficiencia en el uso del agua. El equipo atribuye el resultado al nitrógeno y otros nutrientes de los efluentes, que actúan como abono natural. El trabajo se publicó en la revista Agricultural Water Management.",
-    "\"La reutilización del agua tratada en ecosistemas áridos y fríos como la estepa patagónica no solo responde a la urgencia climática e hídrica, sino que abre líneas de desarrollo productivo sostenible\", destacó Gisela Parra, primera autora del estudio y becaria cofinanciada por el Gobierno del Chubut y el CONICET."
-   ],
-   "foto": "universidad",
    "arte": "meseta",
-   "origen": "https://cholilaonline.ar/2026/12/patagonia-riegan-olivos-con-aguas-tratadas-conicet.html"
+   "origen": "https://cholilaonline.ar/2026/12/provincia-refuerza-las-rondas-sanitarias-en-el-interior-chubutense.html"
   },
   {
-   "id": "trelew-corradi-cierre-talleres-vecinal",
+   "id": "pria-teatro-madryn-marcha-orgullo",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Barrio Corradi",
-   "titulo": "Trelew: el barrio Corradi cierra el año con la entrega de certificados de más de 30 talleres",
-   "bajada": "El acto será este lunes a las 17 en el Gimnasio Municipal N.º 3, con muestra de trabajos y presentaciones artísticas.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Marcha del Orgullo",
+   "titulo": "Puerto Madryn: la obra \"Pría\" se presenta el sábado en la previa de la Marcha del Orgullo",
+   "bajada": "La función será el 5 de diciembre a las 21 en El Galpón de La Escalera, con entrada gratuita.",
    "cuerpo": [
-    "La Asociación Vecinal del barrio Corradi cerrará este lunes, desde las 17, los talleres que se dictaron durante el año, con entrega de certificados a los participantes. La sede vecinal ofreció más de 30 propuestas de distinto tipo.",
-    "La actividad será en el Gimnasio Municipal N.º 3, en el corazón del barrio, y además habrá una muestra de trabajos y presentaciones artísticas. También se informarán las propuestas para el año próximo.",
-    "Los vecinalistas agradecieron la organización y el acompañamiento al coordinador de Vecinales, Cristian Galeano, y a Cecilia Iaciofani Saiz, y destacaron que detrás de cada curso hay un trabajo hecho \"con amor, valores y a pulmón\" durante todo el año."
+    "Puerto Madryn suma una propuesta artística a las actividades de la 8.ª Marcha Provincial del Orgullo Chubut. El sábado 5 de diciembre, a las 21, se presentará \"Pría\", una obra que cuenta una historia trans a través de la actuación y la dramaturgia, en El Galpón de La Escalera (San Martín 894).",
+    "La entrada es gratuita, con colaboración voluntaria a la gorra. Actúa Maribel Bordenave, con dramaturgia y dirección de Eze Canosa, y la puesta en escena es de ambos. Es una producción de La Escalera.",
+    "La función se hará un día antes de la movilización provincial, prevista para el domingo 6 de diciembre. Para asistir se puede confirmar lugar al (280) 457-8922."
    ],
-   "foto": "barrio",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-3-20-21-0-cierre-de-talleres-de-la-asociacion-vecinal-del-barrio-corradi"
+   "foto": "teatro",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/puerto-madryn-tendra-una-noche-de-teatro-con-identidad-trans-en-la-previa-de-la-marcha-del-orgullo/"
+  },
+  {
+   "id": "pilluelos-tango-cierre-ano-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cultura",
+   "titulo": "Los Pilluelos del Tango despiden el año con dos encuentros de baile en Puerto Madryn",
+   "bajada": "Habrá una milonga con música en vivo y karaoke este sábado y un cierre de gala con entrada libre el 13 de diciembre.",
+   "cuerpo": [
+    "Yamilé Ramos y Los Pilluelos del Tango cerrarán 2026 con dos propuestas. La primera es la Milonga Bailingo, este sábado 5 de diciembre desde las 21 en el buffet del Club Brown, con tango, rock, bachata, folclore y música comercial, música en vivo y karaoke. La entrada cuesta $5.000 y se compra en puerta.",
+    "La segunda será el domingo 13 de diciembre a las 20 en el Teatro de la Rosada, con entrada libre y gratuita: un espectáculo que mostrará el trabajo de formación del grupo durante el año, con Cato Giménez y Grisel como invitados.",
+    "\"Fue un año de mucho trabajo y muchos objetivos logrados\", expresó Ramos."
+   ],
+   "foto": "musica",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/los-pilluelos-del-tango-preparan-dos-encuentros-para-despedir-el-ano-a-puro-baile-en-puerto-madryn/"
+  },
+  {
+   "id": "futbol-infantil-rio-pico-pequenos-gigantes",
+   "sec": "deportes",
+   "ciudad": "Río Pico",
+   "tema": "Fútbol infantil",
+   "titulo": "Río Pico recibe a 22 equipos en el torneo infantil Pequeños Gigantes",
+   "bajada": "Durante el fin de semana largo se jugarán 56 partidos en cuatro categorías, con delegaciones de seis localidades.",
+   "cuerpo": [
+    "El torneo reunirá a 22 equipos de seis localidades de la provincia, que competirán en cuatro categorías durante tres jornadas, con dos canchas en simultáneo y 56 partidos. Llegan delegaciones de Esquel, Gobernador Costa, Comodoro Rivadavia, Sarmiento y Alto Río Senguer, además de los anfitriones.",
+    "La organización está a cargo de la Comisión de Padres y Madres de Leonas, junto al Área de Deportes de la Municipalidad de Río Pico. La Legislatura declaró el evento de Interés Legislativo, a partir de una iniciativa de la diputada Karina Otero.",
+    "Las categorías son 2012/2013, 2014/2015, 2016/2017 y 2018/2019, con equipos como Deportes Río Pico, Juventud Unida de Gobernador Costa, Sarmientito de Sarmiento y CAI de Comodoro Rivadavia."
+   ],
+   "foto": "futbolinfantil",
+   "arte": "cancha",
+   "origen": "https://cholilaonline.ar/2026/12/torneo-futbol-infantil-rio-pico-pequenos-gigantes.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428188/deportes/talleres_goleo_a_river_evito_el_superclasico_y_se_metio_en_la_final_contra_boca",
-  "https://www.diariojornada.com.ar/428187/deportes/_veron_cuestiono_al_chiqui_tapia_por_ahi_no_le_llego_el_avion",
-  "https://www.diariojornada.com.ar/428173/deportes/gastre_se_consagro_campeon_provincial_del_futsal_femenino_libre",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-20-22-0-estudiantes-del-nacional-culminaron-sus-pasantias-en-diario-el-chubut",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-20-21-0-vecinalistas-preparando-los-certificados-de-los-mas-de-30-talleres-que-se-dictaron-en-barrio-corradi",
-  "https://canal12web.com/matias-biscay-el-elegido-para-tomar-las-riendas-de-huracan/",
-  "https://canal12web.com/comodoro-habilitaron-la-circulacion-en-la-ruta-nacional-n3-tras-el-siniestro-en-pecom/",
-  "https://canal12web.com/comodoro-controlaron-el-impresionante-incendio-en-las-instalaciones-de-pecom-tras-horas-de-trabajo/",
-  "https://canal12web.com/impactante-incendio-en-pecom-las-llamas-destruyeron-vehiculos-maquinaria-y-galpones-en-comodoro/",
-  "https://cholilaonline.ar/2026/12/cuando-cobro-anses-pago-unico-asignaciones-familiares-pnc-jueves-3-diciembre.html",
-  "https://cholilaonline.ar/2026/12/retirar-medicamentos-en-2027-sin-troquel-fisico.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-18-0-docentes-despidieron-el-ano",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-16-0-flamantes-profesoras-de-ingles",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-16-0-proyecto-de-jovenes-de-chubut-fue-premiado-en-el-ideaton-federal-del-cfi",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-15-0-academia-de-musica-presenta-hoy-su-espectaculo-en-el-verdi",
+  "https://canal12web.com/pecom-pidio-cerrar-las-ventanas-y-no-acercarse-al-predio-tras-la-explosion-en-comodoro-rivadavia/",
+  "https://canal12web.com/dia-soleado-temperaturas-en-aumento-y-algo-de-viento-asi-estara-el-clima-en-chubut-este-jueves/",
+  "https://cholilaonline.ar/2026/12/alerta-ambiental-patagonia-veneno-ratas-aves-rapaces-chubut-rio-negro-neuquen.html",
+  "https://cholilaonline.ar/2026/12/alerta-rio-chubut-decada-de-tragedias-verano.html"
  ]
 }
