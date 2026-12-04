@@ -1,121 +1,114 @@
 {
  "notas": [
   {
-   "id": "torres-veta-articulos-ley-pesca-deportiva",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Acceso a costas",
-   "titulo": "Torres vetó dos artículos de la nueva Ley de Pesca Deportiva tras el reclamo de los pescadores",
-   "bajada": "El gobernador observó los artículos 12 y 52 de la norma sancionada por la Legislatura; el resto de la ley queda en pie.",
+   "id": "rada-tilly-muestras-agua-arena-playa",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Incendio PECOM",
+   "titulo": "Rada Tilly tomó muestras de agua y arena de su playa tras el derrame de PECOM",
+   "bajada": "El Municipio realizó siete muestreos de agua de mar y sedimentos para medir el posible impacto del vertido del arroyo La Mata en la costa.",
    "cuerpo": [
-    "El gobernador Ignacio Torres vetó parcialmente la nueva Ley de Pesca Deportiva en Aguas Continentales. La decisión alcanza a los artículos 12 y 52, que habían sido modificados durante el tratamiento en comisión.",
-    "El artículo 12 se refiere al derecho a pescar y a las condiciones de acceso a los ambientes acuáticos continentales. El 52 establece la derogación de distintas disposiciones del marco normativo anterior.",
-    "Los clubes de pesca deportiva de Chubut habían presentado este viernes una nota al gobernador pidiendo el veto, después de una reunión de todas las entidades realizada el jueves en Trelew. Advirtieron que condicionar el ingreso a un ambiente de dominio público a un convenio con los propietarios de las tierras vecinas contradice lo que ya resolvieron amparos en tribunales provinciales.",
-    "Con el veto parcial se conservan el resto de los cambios: planes de manejo por cuenca, un Consejo Provincial de carácter consultivo, la actualización del régimen de sanciones, la jerarquización de los guardapescas y un programa permanente de educación sobre pesca continental."
+    "La Municipalidad de Rada Tilly llevó adelante un operativo de toma de muestras de agua de mar y sedimentos en distintos sectores de su playa. Se hicieron siete muestreos para determinar el posible impacto ambiental del vertido de líquidos del arroyo La Mata a la zona costera, tras el incendio en las instalaciones de PECOM, en Comodoro Rivadavia.",
+    "Ante la posible afectación de su costa, el Municipio decidió avanzar con estudios ambientales propios, que se suman a las gestiones realizadas ante la empresa y las autoridades provinciales y a las recomendaciones preventivas emitidas para resguardar la salud de la comunidad.",
+    "Mientras tanto, mantiene comunicación con la empresa y con la Secretaría de Ambiente de la Provincia, a quienes solicita información sobre el incidente y las tareas de mitigación y remediación."
    ],
-   "foto": "pesca",
-   "arte": "valle",
-   "origen": "https://canal12web.com/torres-veto-parcialmente-la-nueva-ley-de-pesca-deportiva-tras-planteos-de-asociaciones-del-sector/"
+   "foto": "playa",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-15-27-0-rada-tilly-realiza-estudios-de-agua-y-arena-de-su-playa-tras-el-incendio-en-pecom"
   },
   {
-   "id": "siguiendo-ballenas-temporada-11-30-dispositivos",
+   "id": "madryn-reconocimiento-inclusion-laboral",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Ballenas francas",
-   "titulo": "Comenzó la 11.ª temporada de seguimiento satelital de ballenas francas australes",
-   "bajada": "El proyecto «Siguiendo Ballenas» colocó en septiembre dispositivos a 30 ejemplares para conocer sus rutas y sus áreas clave.",
+   "tema": "Discapacidad",
+   "titulo": "Madryn reconoció experiencias de inclusión laboral en el Día de las Personas con Discapacidad",
+   "bajada": "El intendente Gustavo Sastre entregó distinciones y certificados a vecinos e instituciones; el Consejo Municipal de Discapacidad y la CAMAD buscan derribar prejuicios en el ámbito privado.",
    "cuerpo": [
-    "El proyecto colaborativo «Siguiendo Ballenas» inició su 11.ª temporada de seguimiento satelital de ballenas francas australes, que registra sus movimientos en los golfos norpatagónicos y en sus viajes migratorios por el Atlántico sudoccidental. En septiembre se colocaron dispositivos a 30 individuos.",
-    "La temporada anterior marcó un hito: gracias a los avances tecnológicos se documentaron tres recorridos migratorios completos entre las áreas de cría y las de alimentación. Cada año las ballenas llegan a Península Valdés para reproducirse y tener sus crías.",
-    "Los dispositivos se colocan desde una embarcación, con investigadores de distintas instituciones y países, priorizando el bienestar animal. Cada ballena recibe un nombre; en 2026-2027 están inspirados en La Odisea, como Penélope, Sparta, Troy, Naussica, Hermés y Ulises.",
-    "Con el tiempo los aparatos dejan de transmitir y se desprenden sin dañar a los animales. Los recorridos pueden consultarse en www.siguiendoballenas.org."
+    "En el marco del Día Internacional de las Personas con Discapacidad, la Municipalidad de Puerto Madryn realizó un acto de reconocimiento a quienes trabajan desde hace años por una sociedad más igualitaria. El intendente Gustavo Sastre entregó condecoraciones a cientos de vecinos e instituciones de la ciudad.",
+    "También se entregaron certificados de procesos formativos, entre ellos el uso de sistemas aumentativos y alternativos de comunicación en la atención al público para agentes municipales.",
+    "Por otra parte, el Consejo Municipal de Discapacidad (CMD), junto a la Cámara de Industria, Comercio, Producción y Turismo (CAMAD), impulsó una distinción a comerciantes y empresarios comprometidos con la inclusión laboral. Su presidenta, Xenia Gabella, explicó que se busca mostrar casos concretos que sirvan de referencia a otros empleadores y generen un efecto multiplicador en el sector privado."
+   ],
+   "foto": "reunion",
+   "arte": "ciudad",
+   "origen": "https://www.madrynahora.com/puerto-madryn/sastre-encabezo-los-reconocimientos-a-quienes-hacen-de-puerto-madryn-una-ciudad-cada-vez-mas-inclusiva/"
+  },
+  {
+   "id": "trelew-gala-deporte-2026-11-diciembre",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Gala del Deporte",
+   "titulo": "La Gala del Deporte de Trelew distinguirá a representantes de más de 40 disciplinas",
+   "bajada": "La ceremonia será el viernes 11 de diciembre en el Gimnasio Municipal Nº1 y reconocerá a deportistas convencionales y adaptados, equipos e instituciones.",
+   "cuerpo": [
+    "La Municipalidad de Trelew realizará el viernes 11 de diciembre una nueva edición de la Gala del Deporte 2026. La ceremonia reunirá a deportistas, entrenadores, dirigentes e instituciones para reconocer el trabajo y los resultados de la temporada.",
+    "El escenario será el Gimnasio Municipal Nº1, con representantes de más de 40 disciplinas, tanto convencionales como adaptadas. Habrá ternas y menciones especiales por desempeño, trayectoria y aportes al deporte local.",
+    "La nómina de ternados incluye disciplinas como ajedrez, arquería y atletismo, entre otras."
+   ],
+   "foto": "futbol",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-4-15-36-0-la-gala-del-deporte-de-trelew-distinguira-a-representantes-de-mas-de-40-disciplinas"
+  },
+  {
+   "id": "cenpat-cuatro-investigadores-conicet",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Ciencia",
+   "titulo": "El CONICET incorporó a planta permanente a cuatro investigadores del CENPAT de Puerto Madryn",
+   "bajada": "La Decisión Administrativa 30/2026 efectivizó 300 cargos de investigador y 30 de apoyo en todo el país.",
+   "cuerpo": [
+    "El CONICET oficializó el ingreso de cuatro nuevos profesionales científicos a la planta permanente del Centro Científico Tecnológico CCT CONICET-CENPAT, en Puerto Madryn.",
+    "La medida se formalizó con la Decisión Administrativa 30/2026, publicada en el Boletín Oficial, que concretó la efectivización de 300 cargos de la Carrera del Investigador Científico y Tecnológico y 30 plazas de la Carrera del Personal de Apoyo a la Investigación, a nivel nacional.",
+    "Las incorporaciones priorizaron a postulantes con evaluación y aprobación previa en la convocatoria 2022."
    ],
    "foto": "ballena",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-4-14-53-0-comenzo-una-nueva-temporada-de-seguimiento-satelital-de-ballenas-francas"
+   "origen": "https://canal12web.com/el-conicet-efectivizo-el-ingreso-de-cuatro-nuevos-investigadores-al-cenpat-de-puerto-madryn/"
   },
   {
-   "id": "olivia-conesa-mejor-atleta-sub18",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "tema": "Atletismo",
-   "titulo": "La esquelense Olivia Conesa fue elegida la mejor atleta argentina sub-18 de 2026",
-   "bajada": "La corredora del Club Independiente Deportivo de Esquel ganó la votación de la Confederación Argentina de Atletismo con el 39,5 %.",
+   "id": "pecom-pedido-informes-legislatura-comodoro",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio PECOM",
+   "titulo": "Incendio en PECOM: el Municipio de Comodoro y un legislador prepararán un pedido de informes",
+   "bajada": "Blanco y Fita acordaron un requerimiento para la Legislatura con aspectos ambientales, sanitarios, sociales, económicos y de seguridad.",
    "cuerpo": [
-    "Olivia Conesa recibió el premio de la Confederación Argentina de Atletismo a la mejor atleta del año en la categoría femenina sub-18. Encabezó la votación con el 39,5 %, seguida por Ornella Pérez (33,3 %) e Irene Pernía (27,2 %).",
-    "El 26 de octubre, en los Juegos Binacionales de la Araucanía, en Chile, ganó los 400 metros llanos con 55,43 segundos y superó el récord argentino sub-18 vigente desde 1977. En esos Juegos también ganó los 100 y los 200 metros.",
-    "En septiembre había corrido los 100 metros en 11,65 segundos en el Campeonato Nacional de Venado Tuerto, cuatro centésimas menos que su propio récord de marzo. Con la camiseta argentina ganó además dos medallas de plata en los Juegos Suramericanos de la Juventud de Panamá."
+    "En el marco de las acciones de la Municipalidad de Comodoro Rivadavia tras el incendio en las instalaciones de PECOM, Blanco y Fita acordaron trabajar en un requerimiento que se presentará en la Legislatura provincial. Abarcará aspectos ambientales, sanitarios, sociales, económicos y de seguridad.",
+    "\"Desde el primer momento de la emergencia, el Municipio asumió un rol activo. Ahora es necesario conocer en profundidad los protocolos de prevención y respuesta con los que contaba la empresa, determinar si existieron fallas y establecer las responsabilidades correspondientes\", sostuvo Blanco."
    ],
-   "foto": "corredores",
-   "arte": "cancha",
-   "origen": "https://www.madrynahora.com/chubut/la-chubutense-olivia-conesa-fue-elegida-la-mejor-atleta-argentina-sub-18-de-2026/"
+   "foto": "legislatura",
+   "arte": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/pedido-de-informes-incendio-pecom-comodoro-legislatura.html"
   },
   {
-   "id": "elecciones-2027-secretaria-electoral-padron-provisorio",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Elecciones 2027: la Secretaría Electoral pidió revisar el padrón provisorio y busca 3.000 autoridades de mesa",
-   "bajada": "Su titular, Alejandro Tullio, aseguró que todos los partidos con personería vigente podrán participar de los comicios del 21 de marzo.",
-   "cuerpo": [
-    "La Secretaría Electoral Permanente avanza con los preparativos para las elecciones provinciales del 21 de marzo de 2027. Su titular, Alejandro Tullio, brindó una conferencia en la Legislatura, donde repasó el cronograma y la implementación del nuevo Código Electoral.",
-    "Tullio aclaró que las agrupaciones a las que el Tribunal Electoral no les retiró la personería conservan su derecho a competir y desestimó las versiones que ponían en duda la situación de algunos espacios. Durante la semana se difundirá el listado actualizado de partidos habilitados.",
-    "El padrón provisorio ya está disponible en el sitio web del organismo y se recomienda consultarlo para detectar errores y presentar reclamos dentro del plazo del cronograma.",
-    "Este 4 de diciembre estaba previsto que se reuniera por primera vez el Consejo de Partidos Políticos, órgano consultivo del proceso. Además, en diciembre y enero se habilitará un registro de voluntarios para ser autoridades de mesa: harán falta unas 3.000 personas en toda la provincia.",
-    "Las listas deberán respetar la paridad de género y no podrán ser candidatos quienes tengan una doble condena judicial firme ni quienes figuren en el registro de deudores alimentarios morosos."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/elecciones-2027-la-secretaria-electoral-confirmo-el-cronograma-y-pidio-revisar-el-padron-provisorio/"
-  },
-  {
-   "id": "trelew-residuos-feriados-7-8-diciembre",
+   "id": "esquel-talleres-navidenos-sedes-vecinales",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Servicios",
-   "titulo": "Trelew: la recolección de residuos funcionará con normalidad en el fin de semana largo",
-   "bajada": "El servicio no tendrá cambios el lunes 7 y el martes 8 de diciembre.",
+   "ciudad": "Esquel",
+   "tema": "Navidad",
+   "titulo": "Esquel: talleres navideños gratuitos en nueve sedes vecinales",
+   "bajada": "Niños, adolescentes y adultos podrán confeccionar adornos y llevárselos a casa; no hace falta llevar materiales.",
    "cuerpo": [
-    "La Municipalidad de Trelew informó que la recolección de residuos domiciliarios se prestará de manera normal durante el fin de semana largo, sin modificaciones en el esquema habitual.",
-    "El servicio, a cargo de la empresa Ashira, se mantendrá el lunes 7 de diciembre (día no laborable turístico) y el martes 8 (feriado nacional por la Inmaculada Concepción de María).",
-    "Desde la Secretaría de Servicios Públicos recordaron que la prestación se desarrollará sin cambios en sus dos modalidades habituales."
+    "El Municipio de Esquel desarrollará talleres gratuitos en nueve sedes vecinales para que la comunidad confeccione sus propios adornos navideños.",
+    "\"La idea es que se acerque la comunidad, ya sean niños, adolescentes o adultos, puedan confeccionar en el taller un adornito y que ese adornito se lo puedan llevar a su casa\", explicó Rosana Ledesma, coordinadora de primera infancia del municipio.",
+    "La iniciativa surgió del trabajo articulado entre la Coordinación de Jardines, la Dirección de Inclusión y la Coordinación de Juntas Vecinales. Los encuentros están abiertos a toda la comunidad y los materiales serán provistos."
    ],
-   "foto": "limpieza",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/como-funcionara-el-servicio-de-recoleccion-de-residuos-durante-los-feriados-del-7-y-8-de-diciembre/"
-  },
-  {
-   "id": "gobernador-costa-fiesta-animador-destrezas-gauchas",
-   "sec": "turismo",
-   "ciudad": "Gobernador Costa",
-   "tema": "Fiestas populares",
-   "titulo": "Gobernador Costa realiza el 12 y 13 de diciembre la 6.ª Fiesta del Animador de Destrezas Gauchas",
-   "bajada": "Habrá jineteadas, peña, baile, bingo y un homenaje al floreador Julio Secundino Cabezas.",
-   "cuerpo": [
-    "Gobernador Costa abre su temporada festiva con la 6.ª Fiesta del Animador de Destrezas Gauchas, el 12 y 13 de diciembre. La cartelera incluye peña, baile, jineteadas, destrezas, bingo, emprendedores y almuerzos populares.",
-    "La fiesta nació en 2020 para homenajear a Julio Secundino Cabezas, nacido en el Valle del Genoa e impulsor del relato y el floreo a nivel nacional. El 13 de diciembre es el Día del Animador Gaucho. Su primera edición se hizo en 2021, con el impulso de Miguel Cabezas, sobrino nieto de Secundino, y el acompañamiento del intendente Miguel Gómez. Es además el anticipo de la Fiesta Provincial del Caballo, que se hace en febrero.",
-    "El sábado arrancarán los juegos criollos, la tirada de riendas y el campeonato de cuero tendido y gurupa. En el escenario mayor se presentarán Leo Miranda, de Esquel, y Los Halcones del Sur, y el baile seguirá en el gimnasio con Mario Guajardo y su conjunto.",
-    "El domingo habrá jineteadas, almuerzo, finales, el homenaje a Secundino y bingo, con la actuación de Agustín y su teclado, joven de Aldea El Escorial."
-   ],
-   "foto": "folclore",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "meseta",
-   "origen": "https://www.elchubut.com.ar/meseta-y-comarca/2026-12-4-14-20-0-relatos-floreos-jineteadas-bailes-y-bingo-en-la-6ta-fiesta-del-animador-de-destrezas-gauchas"
+   "foto": "fiesta",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/talleres-gratuitos-navidenos-en-esquel-sedes-vecinales.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428218/policiales/pescadores_aseguran_que_se_presentaran_ante_la_justicia_por_el_derrame",
-  "https://www.diariojornada.com.ar/428219/policiales/detuvieron_a_un_joven_tras_lesionar_a_su_mama",
-  "https://www.diariojornada.com.ar/428206/magazine/la_feria_solidaria_entregara_bolsas_con_ropa",
-  "https://www.elchubut.com.ar/nacionales/2026-12-3-15-24-0-la-pobreza-subio-en-el-tercer-trimestre-del-ano",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-3-11-27-0-aseguran-que-l-gante-atraviesa-una-situacion-grave-de-la-que-hablara-en-breve",
-  "https://www.eldiarioweb.com/2026/12/luque-el-incendio-en-pecom-fue-un-desastre-que-todavia-no-podemos-dimensionar/",
-  "https://canal12web.com/rada-tilly-analiza-el-agua-y-la-arena-de-su-playa-tras-el-incendio-de-pecom/",
-  "https://cholilaonline.ar/2026/12/lavaba-un-camion-en-trelew-mintio-su-nombre-y-cayo-por-pedido-de-captura.html",
-  "https://cholilaonline.ar/2026/12/a-punto-para-el-verano-asi-renuevan-playa-union-antes-del-estreno.html",
-  "https://cholilaonline.ar/2026/12/verano-explosivo-en-madryn-ulises-bueno-axel-y-desakta2-en-vivo.html",
-  "https://cholilaonline.ar/2026/12/cumbre-del-arte-en-comodoro-llega-el-encuentro-ceramico-barro-y-viento.html",
-  "https://noticias.chubut.gob.ar/gacetilla/5941"
+  "https://www.diariojornada.com.ar/428205/politica/torres_veto_articulos_que_habian_rechazado_los_pescadores_",
+  "https://www.diariojornada.com.ar/428201/magazine/nuevas_profes_de_matematica",
+  "https://www.elchubut.com.ar/nota/2026-12-4-15-55-0-el-arquero-santiago-beltran-renovo-su-contrato-con-river",
+  "https://www.elchubut.com.ar/nota/2026-12-4-15-25-0-el-atletismo-infantil-tiene-su-cita-en-el-tiro-federal-de-trelew",
+  "https://www.eldiarioweb.com/2026/12/las-transferencias-no-automaticas-a-provincias-cayeron-424-en-noviembre/",
+  "https://canal12web.com/identificaron-a-otros-11-desaparecidos-en-la-perla-y-ya-son-49/",
+  "https://canal12web.com/un-quimico-letal-tres-cartas-y-un-suicidio-simulado-la-acusan-de-matar-para-liberar-a-su-hijo/",
+  "https://canal12web.com/esperando-que-alguien-la-elija-la-historia-de-una-perrita-ciega-que-busca-un-hogar/",
+  "https://cholilaonline.ar/2026/12/incendio-en-pecom-comodoro-rivadavia-chubut-querellante.html"
  ]
 }
