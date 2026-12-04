@@ -1,114 +1,83 @@
 {
  "notas": [
   {
-   "id": "santa-teresita-rawson-equipos-cardiologia",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Salud Rawson",
-   "titulo": "El hospital Santa Teresita de Rawson suma equipos para estudios cardiológicos donados por el Municipio",
-   "bajada": "El hospital incorporó por primera vez equipamiento para ergometrías y un Holter de ritmo, que hasta ahora obligaban a derivar pacientes al ámbito privado.",
-   "cuerpo": [
-    "El Municipio de Rawson entregó al hospital Santa Teresita equipamiento para realizar ergometrías y un Holter de ritmo. La entrega contó con la presencia del intendente Damián Biss, la secretaria de Desarrollo Social, Familia y Salud, Mirna Vallejos, y la directora del hospital, Nora Fuentes.",
-    "Los equipos fortalecerán el servicio de Cardiología y la Unidad de Pie Diabético y Cardio-Reno-Metabolismo, que funciona desde junio y es la única de la provincia. Además permitirán detectar de manera temprana arritmias y posibles isquemias para prevenir enfermedades cardiovasculares.",
-    "La doctora María Cecilia Patriarca, jefa del Departamento Médico, explicó que hasta ahora los pacientes debían ser derivados al ámbito privado, con costos y demoras para conseguir turno. Remarcó que el hospital cuenta con cardiólogos para realizar estos estudios y que el equipamiento \"es un significativo aporte para la salud pública\" de los vecinos de Rawson."
-   ],
-   "foto": "hospital",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-4-18-36-0-el-hospital-santa-teresita-incorporo-equipamiento-donado-por-el-municipio-para-estudios-cardiologicos"
-  },
-  {
-   "id": "playa-union-mini-hospital-guardias-verano",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Salud Rawson",
-   "titulo": "El mini hospital de Playa Unión ampliará las guardias médicas para la temporada de verano",
-   "bajada": "Con el aumento de visitantes, el Centro de Salud reforzará la presencia de médicos clínicos y generalistas.",
-   "cuerpo": [
-    "El Centro de Salud de Playa Unión, conocido como mini hospital, ampliará la cobertura médica durante el verano 2026/27. Este año ya había incorporado guardias médicas de lunes a viernes de 17 a 00 y los fines de semana y feriados de 8 a 00, además de la atención habitual de lunes a viernes de 8 a 17.",
-    "Aunque el establecimiento permanece abierto las 24 horas, después de las 17 solo contaba con personal de enfermería antes de este esquema. Ahora se reforzará la presencia de profesionales para responder a la mayor demanda estival.",
-    "La doctora María Cecilia Patriarca, jefa del Departamento Médico del hospital Santa Teresita, explicó que en temporada \"se triplica el caudal de pacientes\" por la llegada de vecinos y visitantes, y que por eso se reforzaron las guardias con profesionales clínicos y generalistas."
-   ],
-   "foto": "hospital",
-   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
-   "arte": "playa",
-   "origen": "https://cholilaonline.ar/2026/12/el-mini-hospital-de-playa-union-ampliara-las-guardias-medicas-y-sumara-atencion-las-24-horas.html"
-  },
-  {
-   "id": "esquel-concurso-hacheros-la-trochita",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Agenda Esquel",
-   "titulo": "Esquel: concurso de hacheros con premios de hasta $500 mil en el predio de La Trochita",
-   "bajada": "Será este sábado y domingo, con juegos camperos y concurso de chamamé, organizado por la Junta Vecinal del barrio Estación.",
-   "cuerpo": [
-    "Este sábado y domingo se realizará una nueva edición del concurso de hacheros en el predio del Viejo Expreso Patagónico La Trochita, en Esquel. Lo organiza la Junta Vecinal del barrio Estación y habrá además juegos camperos, como cinchadas y palo enjabonado, y un concurso de chamamé.",
-    "La presidenta de la Junta Vecinal, Sandra Goroso, informó que participarán hacheros de la zona y también de El Bolsón, Bariloche y San Martín de los Andes. La inscripción es gratuita y los premios en efectivo los aporta la Municipalidad: $500 mil para los primeros puestos de hombres y mujeres, $300 mil para los segundos y $200 mil para los terceros.",
-    "Goroso contó que el objetivo para el año próximo es darle a la actividad carácter de fiesta regional, y agradeció al subgerente de La Trochita, Miguel Sepúlveda, por ceder el predio, y al área de Espacios Verdes del municipio por ordenarlo."
-   ],
-   "foto": "esquel",
-   "arte": "cordillera",
-   "origen": "https://www.diariojornada.com.ar/428227/magazine/se_realizara_el_concurso_de_hacheros_en_el_predio_de_la_trochita"
-  },
-  {
-   "id": "madryn-monitoreo-costero-verano-2027",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Verano 2027",
-   "titulo": "Madryn tendrá un sistema de monitoreo costero para controlar playas y proteger la fauna marina",
-   "bajada": "Fue uno de los anuncios del lanzamiento de la temporada de verano, en el que la Provincia ratificó su acompañamiento con el programa Verano Activo.",
-   "cuerpo": [
-    "En el acto de apertura de la Temporada de Verano 2026-2027 en Puerto Madryn, encabezado por el intendente Gustavo Sastre y el ministro de Turismo y Áreas Protegidas, Diego Lapenna, se adelantó la instalación de un sistema de monitoreo costero para controlar las playas y proteger la fauna marina.",
-    "Lapenna aseguró que el Gobierno provincial estará presente durante toda la temporada a través del programa Verano Activo, con presencia en los destinos y en las fiestas populares, y destacó la recuperación de la Fiesta Nacional del Cordero como uno de los eventos centrales de la agenda madrynense.",
-    "El ministro también se refirió a la Evaluación Ambiental Estratégica sobre el Golfo Nuevo, un estudio que contempla las dimensiones ambientales, sociales y económicas de las actividades náuticas y turísticas. Sus resultados servirán para avanzar durante 2027 en el ordenamiento de esas actividades y en el desarrollo del Área Natural Protegida Punta Loma junto al Municipio."
-   ],
-   "foto": "costa",
-   "arte": "playa",
-   "origen": "https://www.madrynahora.com/chubut/verano-en-madryn-instalaran-un-sistema-de-monitoreo-costero-para-controlar-playas-y-proteger-la-fauna-marina/"
-  },
-  {
-   "id": "trelew-kartodromo-autodromo-trabajos-2027",
+   "id": "juvenil-dolavon-defensa-y-justicia",
    "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Automovilismo",
-   "titulo": "Trelew prepara el kartódromo y el autódromo Mar y Valle para la temporada 2027",
-   "bajada": "Ambos escenarios ya trabajan en mantenimiento y mejoras, y la semana próxima podrían comenzar el cableado y la colocación de luminarias en el kartódromo.",
+   "ciudad": "Dolavon",
+   "tema": "Fútbol juvenil",
+   "titulo": "Un juvenil de Dolavon fue seleccionado para sumarse a Defensa y Justicia",
+   "bajada": "Lautaro Coutinho da Silva, categoría 2011 y surgido del Club Social y Deportivo Dolavon, viajará en enero a la pensión del club de Florencio Varela.",
    "cuerpo": [
-    "El automovilismo de Trelew comenzó a preparar sus escenarios de cara a 2027. Tanto el Kartódromo Juan Albertella como el Autódromo Mar y Valle pusieron en marcha tareas de mantenimiento y acondicionamiento.",
-    "En el kartódromo estaba previsto completar la colocación de todas las palmas, un paso del plan de infraestructura del predio. Si las condiciones de trabajo lo permiten, la próxima semana podrían empezar el cableado y la colocación de luminarias.",
-    "El Mar y Valle, por su parte, también comenzó labores de acondicionamiento para dejar el circuito listo para la actividad de 2027."
+    "Lautaro Coutinho da Silva, futbolista categoría 2011 formado en las divisiones formativas del Club Social y Deportivo Dolavon, fue elegido para incorporarse a Defensa y Justicia, equipo de Primera División del fútbol argentino.",
+    "El joven se instalará el 19 de enero en la pensión del club de Florencio Varela, donde comenzará la pretemporada. Durante el último año integró la octava división de la Comisión de Actividades Infantiles de Comodoro Rivadavia en competencias locales y también jugó el Regional Sub15.",
+    "Desde el club de Dolavon destacaron que el logro refleja el esfuerzo de Lautaro, de su familia y de la institución, y señalaron que su paso entusiasma a los chicos que hoy se forman en las divisiones formativas."
    ],
-   "foto": null,
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-4-18-40-0-trabajos-en-el-kartodromo-y-autodromo-mar-y-valle-de-trelew"
-  },
-  {
-   "id": "trelew-master-finals-tenis-2026",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Tenis",
-   "titulo": "Arrancó el Master Finals de tenis en el Trelew Tennis Club",
-   "bajada": "El torneo de primera categoría masculina reúne a los mejores jugadores del año y define al campeón el miércoles por la noche.",
-   "cuerpo": [
-    "El Trelew Tennis Club recibió el inicio del Master Finals de primera categoría masculina, que reúne a los mejores jugadores del año. En el debut, Fernando Nogueira superó a Joaquín Vulcano en un súper tie-break (4/6, 6/1 y 10/5), Tomás Atucha venció a Esteban Cerutti por 6/3 y 6/2 y Lorenzo March derrotó a Lucas González por 6/2 y 6/0.",
-    "La actividad sigue este sábado desde las 17 con la fase de grupos y continuará el domingo. Las semifinales se jugarán el martes y la final, el miércoles a las 20."
-   ],
-   "foto": "tenis",
+   "foto": "futbolinfantil",
    "arte": "cancha",
-   "origen": "https://cholilaonline.ar/2026/12/master-finals-de-tenis-en-trelew-tennis-club-programacion.html"
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-4-19-34-0-un-prometedor-juvenil-de-dolavon-jugara-en-defensa-y-justicia"
+  },
+  {
+   "id": "triangular-futbol-femenino-roca-rawson",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Fútbol femenino",
+   "titulo": "Rawson: triangular amistoso de fútbol femenino formativo este sábado en el Club Roca",
+   "bajada": "Participarán las categorías Sub13, Sub11 y Sub9 de Roca, Racing Club y Empleados de Comercio, desde las 10 en el predio del club.",
+   "cuerpo": [
+    "El Departamento de Fútbol Femenino del Club Social y Deportivo Roca de Rawson organiza este sábado un triangular amistoso para las categorías formativas, con la participación de Racing Club y el Club Empleados de Comercio.",
+    "La actividad comenzará a las 10 con las Sub13 y seguirá durante la mañana y la tarde con las Sub11 y las Sub9, en el predio que el club tiene en la capital provincial.",
+    "La entrada costará $5000 y habrá servicio de buffet."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-4-18-25-0-roca-sera-anfitrion-del-cec-y-racing-en-un-triangular-amistoso"
+  },
+  {
+   "id": "glinski-cuestiona-torres-pecom",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio PECOM",
+   "titulo": "Incendio en PECOM: el diputado Glinski le pidió explicaciones a Torres por los controles y la transición petrolera",
+   "bajada": "El legislador nacional reclamó que se conozcan los convenios, habilitaciones y controles sobre la planta y pidió la intervención de la Justicia Federal.",
+   "cuerpo": [
+    "El diputado nacional José Glinski reclamó al gobernador Ignacio Torres explicaciones sobre los controles del Gobierno provincial, las habilitaciones de la planta de PECOM y los acuerdos de la salida de YPF, tras el incendio en Comodoro Rivadavia.",
+    "Recordó que, cuando se adjudicaron los yacimientos a PECOM en 2024, se había prometido preservar los puestos de trabajo y aumentar la producción. \"Nada de eso pasó. Hay menos producción. Hay miles y miles de puestos de trabajo perdidos\", sostuvo. También cuestionó los acuerdos con YPF por los pasivos ambientales y pidió que se hagan públicos.",
+    "Sobre la decisión de la Provincia de ser querellante en la causa, consideró que es una obligación mínima que no exime al Ejecutivo de dar explicaciones. Planteó además que intervenga la Justicia Federal por el posible alcance interprovincial del impacto, con eventuales consecuencias para Punta del Marqués y las costas de Santa Cruz, donde localidades como Caleta Olivia usan desalinización para el agua de consumo.",
+    "Glinski llamó a los sectores políticos y a la sociedad civil a exigir explicaciones sin sacar provecho electoral y afirmó: \"PECOM se tiene que hacer cargo hasta la última consecuencia de esto\"."
+   ],
+   "foto": "petroleo",
+   "arte": "petroleo",
+   "origen": "https://www.eldiarioweb.com/2026/12/incendio-en-pecom-glinski-cuestiono-a-torres-por-su-responsabilidad-en-la-transicion-petrolera/"
+  },
+  {
+   "id": "conarpesa-fiscal-williams-bypass",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Conarpesa",
+   "titulo": "Conarpesa: el fiscal explicó por qué el presidente de la empresa no fue imputado y detalló la segunda causa",
+   "bajada": "Alex Williams dijo que no hubo elementos para acreditar que Álvarez Castellano conociera el bypass y adelantó que otra causa podría derivar en una pena efectiva.",
+   "cuerpo": [
+    "El fiscal jefe Alex Williams explicó que el presidente de Conarpesa, Fernando Álvarez Castellano, no fue imputado porque los chats entre la responsable ambiental, Nadine Parry, y él mostraron que ella no le informaba del bypass y presentaba lo ocurrido como un invento. \"No encontramos ningún elemento que se pudiera acreditar que estaba al tanto\", afirmó.",
+    "La condena se dictó en un segundo juicio con los mismos hechos y pruebas, después de que el Superior Tribunal revisara y desestimara un planteo técnico sobre la intervención del fiscal. La investigación empezó por un video de un vecino que alertó sobre el vertido de líquidos al mar; se probaron derrames el 10 y el 13 de febrero de 2023, cuando se halló el conducto clandestino desde la planta hasta la costa.",
+    "En paralelo, la fiscalía tramita otra causa que involucra a Conarpesa y a otras tres firmas, llegada desde el fuero federal por incompetencia tras casi diez años y recibida veinte días antes de prescribir. Incluye mediciones de organismos nacionales que excedían los parámetros permitidos. Williams indicó que, en un escenario hipotético, una condena allí podría implicar una pena de cumplimiento efectivo, aunque ambos procesos tienen instancias por delante."
+   ],
+   "foto": "justicia",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/conarpesa-fiscal-alex-williams-alvarez-castellano-sin-responsabilidad-desvio-bypass.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428229/policiales/habia_adn_de_cornejo_en_un_coche_usado_para_el_asalto_en_bonorino",
-  "https://www.diariojornada.com.ar/428222/deportes/se_conocieron_los_ternados_y_las_distinciones_para_la_gala_del_deporte_2026",
-  "https://www.diariojornada.com.ar/428224/magazine/identifican_los_restos_del_hermano_de_una_fusilada_en_la_masacre_de_trelew",
-  "https://www.opisantacruz.com.ar/2026/12/04/chubut-propuso-subas-mensuales-por-ipc-a-los-docentes-para-iniciar-2027/",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-4-18-5-0-chubut-acompano-el-lanzamiento-de-temporada-de-verano-en-puerto-madryn",
-  "https://www.elchubut.com.ar/nota/2026-12-4-19-4-0-el-clausura-entra-en-su-etapa-decisiva-con-semis-de-formativas",
-  "https://canal12web.com/calor-extremo-y-tormentas-como-estara-el-tiempo-en-chubut-este-fin-de-semana-y-las-recomendaciones-para-cuidarse/",
-  "https://canal12web.com/el-reducido-define-a-sus-finalistas-madryn-visita-a-atlanta-y-colon-enfrenta-a-tristan-suarez/",
-  "https://cholilaonline.ar/2026/12/triangular-amistoso-de-futbol-femenino-en-roca-cec-racing.html",
-  "https://cholilaonline.ar/2026/12/equipamiento-para-el-hospital-santa-teresita-rawson-cardiologia.html",
-  "https://noticias.chubut.gob.ar/gacetilla/5943"
+  "https://www.diariojornada.com.ar/428230/deportes/el_triatlon_susana_bonet_la_primera_estacion_de_trelew",
+  "https://www.diariojornada.com.ar/428231/deportes/comenzo_el_master_final_de_1_en_el_trelew",
+  "https://www.diariojornada.com.ar/428081/internacional/trump_admitio_que_ya_no_busca_ningun_acuerdo_con_iran",
+  "https://www.diariojornada.com.ar/428065/internacional/la_fraternidad_san_pio_x_incurrio_en_un_cisma_y_excomulgan_a_sus_referentes",
+  "https://www.opisantacruz.com.ar/2026/12/04/delimitaron-un-sector-costero-en-tolhuin-tras-hallar-restos-fosiles/",
+  "https://www.elchubut.com.ar/policiales/2026-12-4-19-47-0-tragico-choque-de-motos-en-la-zona-oeste-de-trelew-una-mujer-murio-en-el-acto",
+  "https://www.elchubut.com.ar/nota/2026-12-4-18-21-0-comenzo-el-master-finals-de-primera-en-trelew-tennis-club",
+  "https://www.madrynahora.com/chubut/trelew-murio-una-motociclista-tras-chocar-contra-otra-moto-en-25-de-mayo-y-mosconi/",
+  "https://canal12web.com/el-mini-hospital-de-playa-union-tendra-atencion-las-24-horas/",
+  "https://cholilaonline.ar/2026/12/rawson-sede-tour-atlantico-patagonico-golfistas-tamariscos-golf-club.html",
+  "https://cholilaonline.ar/2026/12/chubut-acompano-el-lanzamiento-de-temporada-de-verano-en-puerto-madryn.html",
+  "https://cholilaonline.ar/2026/12/fuerte-cruce-en-el-mercosur-lula-cruzo-a-milei-por-pactar-con-ee-uu.html"
  ]
 }
