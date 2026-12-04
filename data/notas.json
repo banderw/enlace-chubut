@@ -77,6 +77,81 @@
  ],
  "notas": [
   {
+   "id": "trelew-corradi-cierre-talleres-vecinal",
+   "fecha": "2026-12-04T03:07:18-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: el barrio Corradi cierra el año con la entrega de certificados de más de 30 talleres",
+   "bajada": "El acto será este lunes a las 17 en el Gimnasio Municipal N.º 3, con muestra de trabajos y presentaciones artísticas.",
+   "cuerpo": [
+    "La Asociación Vecinal del barrio Corradi cerrará este lunes, desde las 17, los talleres que se dictaron durante el año, con entrega de certificados a los participantes. La sede vecinal ofreció más de 30 propuestas de distinto tipo.",
+    "La actividad será en el Gimnasio Municipal N.º 3, en el corazón del barrio, y además habrá una muestra de trabajos y presentaciones artísticas. También se informarán las propuestas para el año próximo.",
+    "Los vecinalistas agradecieron la organización y el acompañamiento al coordinador de Vecinales, Cristian Galeano, y a Cecilia Iaciofani Saiz, y destacaron que detrás de cada curso hay un trabajo hecho \"con amor, valores y a pulmón\" durante todo el año."
+   ],
+   "arte": "ciudad",
+   "tema": "Barrio Corradi"
+  },
+  {
+   "id": "olivos-aguas-tratadas-comodoro-conicet",
+   "fecha": "2026-12-04T03:07:17-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Investigadores de Comodoro lograron que olivos crezcan más con agua tratada",
+   "bajada": "Un estudio de dos años del INBIOP (CONICET-UNPSJB) regó olivos jóvenes con efluentes de la planta de Rada Tilly y obtuvo más crecimiento y más frutos.",
+   "cuerpo": [
+    "Especialistas del Instituto de Biociencias de la Patagonia (INBIOP, CONICET-UNPSJB) y del IEGEBA (CONICET-UBA) evaluaron durante dos años cuatro variedades de olivos jóvenes en macetas, al aire libre, en el predio de la UNPSJB en Comodoro Rivadavia. Compararon un grupo regado con agua dulce y otro con efluentes tratados de la planta de Rada Tilly.",
+    "Las plantas regadas con agua tratada mostraron mayor crecimiento y biomasa, más actividad fotosintética y más frutos, sin perder eficiencia en el uso del agua. El equipo atribuye el resultado al nitrógeno y otros nutrientes de los efluentes, que actúan como abono natural. El trabajo se publicó en la revista Agricultural Water Management.",
+    "\"La reutilización del agua tratada en ecosistemas áridos y fríos como la estepa patagónica no solo responde a la urgencia climática e hídrica, sino que abre líneas de desarrollo productivo sostenible\", destacó Gisela Parra, primera autora del estudio y becaria cofinanciada por el Gobierno del Chubut y el CONICET."
+   ],
+   "arte": "meseta",
+   "tema": "Ciencia"
+  },
+  {
+   "id": "tiradores-chubut-final-nacional-carabina",
+   "fecha": "2026-12-04T03:07:16-03:00",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "titulo": "Dos tiradores de Chubut van por el título en la final nacional de carabina 22",
+   "bajada": "Pablo Darío Morales y Rubén Rodríguez compiten del 5 al 7 de diciembre en el Tiro Federal de Buenos Aires.",
+   "cuerpo": [
+    "Pablo Darío Morales y Rubén Rodríguez representarán a Chubut en la final nacional organizada por la Federación Argentina de Tiro (FAT), que se disputará el 5, 6 y 7 de diciembre y reunirá a tiradores de todo el país.",
+    "Los dos ya comenzaron las sesiones de entrenamiento oficial en las pedanas del Tiro Federal de Buenos Aires, sede de la definición, para adaptarse al polígono y ajustar sus equipos antes del debut, previsto para este sábado 5.",
+    "Ambos buscan cerrar la temporada en lo más alto. Su participación es motivo de orgullo para la provincia y un impulso para el tiro deportivo en Chubut."
+   ],
+   "arte": "cancha",
+   "tema": "Tiro deportivo"
+  },
+  {
+   "id": "sitraed-canastas-navidenas-interior",
+   "fecha": "2026-12-04T03:07:15-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "El Sitraed entregó más de cien canastas navideñas a afiliados del sur de Chubut",
+   "bajada": "El secretario general del gremio, Jorge Barrionuevo, recorrió siete localidades y anunció que en las próximas dos semanas se repartirán más de 700 canastas en el interior.",
+   "cuerpo": [
+    "Jorge Barrionuevo, secretario general del Sindicato de Trabajadores de la Educación del Chubut (Sitraed), recorrió Río Pico, Gobernador Costa, José de San Martín, Río Senguer, Aldea Beleiro, Ricardo Rojas y Facundo. Entregó en mano más de cien canastas navideñas 2026 a docentes y auxiliares y conversó con los afiliados sobre sus necesidades.",
+    "Según explicó, está previsto entregar más de 700 canastas a afiliados del interior en las próximas dos semanas, antes de que termine el ciclo lectivo. \"Vamos a ir a todas las escuelas donde haya un afiliado\", dijo.",
+    "Barrionuevo destacó que es la primera vez que estas canastas llegan a los afiliados del interior: hasta ahora la entrega se hacía a nivel seccional, en Rawson, y al asumir la conducción provincial se decidió replicarla en cada rincón de la provincia."
+   ],
+   "arte": "escuela",
+   "tema": "Sitraed"
+  },
+  {
+   "id": "gabriel-mercado-descenso-internacional",
+   "fecha": "2026-12-04T03:07:14-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El madrynense Gabriel Mercado vivió el descenso de Internacional a la Serie B de Brasil",
+   "bajada": "El defensor nacido en Puerto Madryn no pudo jugar el partido decisivo por suspensión: el club de Porto Alegre perdió 3 a 2 ante Cruzeiro y cayó por segunda vez en su historia.",
+   "cuerpo": [
+    "Internacional de Porto Alegre descendió a la Serie B del fútbol brasileño al caer 3 a 2 ante Cruzeiro, en el Mineirão, por la última fecha del Brasileirao. El equipo terminó en el 18.º puesto con 41 puntos, producto de 10 victorias, 11 empates y 17 derrotas. Es su segundo descenso, diez años después del primero, en 2016.",
+    "Entre sus filas estaba Gabriel Mercado, defensor nacido en Puerto Madryn el 18 de marzo de 1987. A sus 39 años jugó 36 partidos oficiales en la temporada: 25 por el Campeonato Brasileño, con un gol, cinco por la Copa de Brasil y seis por el Campeonato Gaúcho. Fue titular en 24 de sus 25 presentaciones en el torneo local, pero no pudo estar ante Cruzeiro por acumulación de tarjetas amarillas.",
+    "Mercado surgió de Racing, donde debutó en 2007, y pasó por Estudiantes de La Plata, River y Sevilla, además de Al-Rayyan de Qatar. Con la Selección argentina disputó 25 partidos y convirtió cuatro goles; integró el plantel del Mundial de Rusia 2018, donde marcó ante Nigeria."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol"
+  },
+  {
    "id": "cabotaje-dictamen-diputados-treffinger",
    "fecha": "2026-12-04T02:07:27-03:00",
    "sec": "nacionales",
@@ -1291,82 +1366,6 @@
    ],
    "arte": "ciudad",
    "tema": "Obras en Madryn"
-  },
-  {
-   "id": "trelew-fiesta-automovilismo-caravana-28-de-julio",
-   "fecha": "2026-12-02T15:07:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew prepara una Fiesta del Automovilismo con caravana a 28 de Julio y exposición de autos antiguos",
-   "bajada": "El intendente Gerardo Merino adelantó que la actividad sería en la segunda quincena de enero, con epicentro en el autódromo Mar y Valle.",
-   "cuerpo": [
-    "Merino explicó que la caravana partirá desde Trelew hacia 28 de Julio por la Ruta Nacional 25 y volverá por la Ruta Provincial 7 hasta el autódromo Mar y Valle, donde habrá una exposición de vehículos antiguos, un Telebingo Chubutense y, posiblemente, un espectáculo musical. La fecha, cercana al 20 de enero, todavía se define.",
-    "El intendente contó que ya conversó con referentes del automovilismo local y con la Asociación de Volantes Mar y Valle, y que la propuesta permitirá sumar a dueños de autos antiguos que no participaron de la Doble Camarones por no querer exponerlos a caminos de ripio.",
-    "También mencionó que el 13 de diciembre se presentará Eugenia Quevedo en La Lotefest, organizada por la Lotería del Chubut, y que en enero comenzarán las colonias de vacaciones para niños y adultos mayores. Además, antes de fin de año se entregarán más viviendas del Procrear a docentes y trabajadores de la salud."
-   ],
-   "arte": "ruta",
-   "tema": "Verano en Trelew"
-  },
-  {
-   "id": "cerro-hermitte-canal-descarga-no-grieta",
-   "fecha": "2026-12-02T15:07:50-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Cerro Hermitte: el Municipio aclaró que lo observado es un canal de descarga y no una grieta",
-   "bajada": "El secretario de Infraestructura de Comodoro, Marcelo Solohaga, desmintió que haya aparecido una nueva falla en el sector del aterrazamiento.",
-   "cuerpo": [
-    "Ante versiones sobre una supuesta nueva grieta en el Cerro Hermitte, Solohaga explicó que lo que se ve desde abajo es el cauce por el que escurre el agua de lluvia, previsto en el proyecto para que no se acumule en las terrazas. \"Queremos llevar tranquilidad a los vecinos: no es ninguna grieta, es por donde descarga el agua\", dijo.",
-    "Precisó que cada terraza tiene su propio canal para llevar el agua hacia un sector del cañadón y su cauce natural. El aterrazamiento avanza desde hace cinco meses entre la primera y la segunda etapa, que ya ronda el 30 % de ejecución, con estudios técnicos y monitoreo permanente.",
-    "El funcionario sostuvo que la aclaración busca evitar preocupaciones innecesarias y que las tareas continuarán para dar seguridad y previsibilidad en la zona."
-   ],
-   "arte": "cordillera",
-   "tema": "Cerro Hermitte"
-  },
-  {
-   "id": "calendario-escolar-2027-chubut",
-   "fecha": "2026-12-02T15:07:49-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Las clases 2027 en Chubut empiezan el 22 de febrero y terminan el 17 de diciembre",
-   "bajada": "El Ministerio de Educación aprobó el Calendario Escolar 2027, con 186 días de clases para escuelas públicas, privadas y de gestión social de toda la provincia.",
-   "cuerpo": [
-    "Las instituciones de período común, que abarcan los niveles Inicial, Primario, Secundario y Superior, comenzarán el lunes 22 de febrero de 2027. Antes, los supervisores y equipos directivos se presentarán el 10 de febrero y el personal docente el 17.",
-    "Las escuelas de período especial, de nivel Inicial, Primario y Secundario, arrancarán antes: el 25 de enero. En ese caso, los equipos directivos se presentan el 13 de enero y los docentes el 18.",
-    "Para ambos períodos, las actividades con estudiantes y docentes terminarán el 17 de diciembre de 2027. El receso invernal será del 12 al 23 de julio en el período común, y del 14 de junio al 23 de julio en el especial.",
-    "El calendario fue aprobado por la Resolución ME Nº 755/26."
-   ],
-   "arte": "escuela",
-   "tema": "Calendario escolar"
-  },
-  {
-   "id": "sarmiento-condena-tres-anios-disparo-boliche",
-   "fecha": "2026-12-02T14:08:32-03:00",
-   "sec": "policiales",
-   "ciudad": "Sarmiento",
-   "titulo": "Sarmiento: un hombre de 35 años acordó tres años de prisión por un disparo dentro de un boliche",
-   "bajada": "Fue acusado de portar un arma de guerra y disparar en el baño de un local nocturno; la bala terminó cerca de una empleada.",
-   "cuerpo": [
-    "Un hombre de 35 años aceptó una condena de tres años de prisión efectiva por portación ilegítima de arma de guerra, tras un juicio abreviado acordado entre la Fiscalía de Sarmiento y la Defensa Pública. En la audiencia reconoció su participación y aceptó la pena. Tiene antecedentes: una condena condicional anterior por robo simple.",
-    "El hecho ocurrió el 15 de junio de 2025, cerca de las 4.36, en un local nocturno de la avenida Regimiento de Infantería Mecanizada 25. Según la reconstrucción de la Fiscalía, el acusado disparó dentro del baño; el proyectil atravesó una pared y golpeó una botella de vidrio que estaba junto a una empleada, entre sus piernas, en el borde de un mostrador.",
-    "Testigos contaron que, al salir del baño, dijo: “Mala mía, se me escapó”, y se fue del lugar. El juez penal Alejandro Rosales analizará el acuerdo antes de resolver. Si la sentencia queda firme, la pena comenzará a cumplirse el 20 de diciembre de 2026."
-   ],
-   "arte": "noche",
-   "tema": "Justicia"
-  },
-  {
-   "id": "marineros-heridos-pesquero-punta-pardelas",
-   "fecha": "2026-12-02T14:08:31-03:00",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "titulo": "Dos marineros heridos por la caída de cajones a bordo de un pesquero en Rawson",
-   "bajada": "El accidente ocurrió en el buque Punta Pardelas durante la temporada de langostino; los trabajadores fueron trasladados al hospital Santa Teresita.",
-   "cuerpo": [
-    "Dos marineros resultaron heridos este miércoles cerca de las 11 cuando varios cajones de pescado les cayeron encima a bordo del buque Punta Pardelas, que opera desde Puerto Rawson en la temporada provincial de langostino. Uno de ellos permaneció inconsciente un tiempo prolongado y tuvo convulsiones; el otro quedó afectado por el golpe.",
-    "El barco se dirigió al muelle provincial, donde ya había un dispositivo con personal policial y al menos una ambulancia. Durante el trayecto la tripulación mantuvo comunicación por radio con un médico de la Prefectura Naval Argentina, que la guió en los primeros auxilios. Los heridos fueron llevados al hospital Santa Teresita de Rawson.",
-    "Tras la emergencia, el buque ingresó al puerto para ser inspeccionado. Los datos del episodio son por ahora extraoficiales y no hubo información oficial sobre el estado de los trabajadores."
-   ],
-   "arte": "mar",
-   "tema": "Puerto Rawson"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
