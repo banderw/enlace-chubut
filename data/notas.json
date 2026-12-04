@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "impulso-tecnico-escuelas-tecnicas-comodoro",
+   "fecha": "2026-12-04T08:08:12-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Lanzan \"Impulso Técnico\", un programa para estudiantes de escuelas técnicas de Comodoro",
+   "bajada": "Pan American Energy y otras empresas petroleras, con el Ministerio de Educación, ofrecen cinco encuentros para acercar a los jóvenes del último año al mundo del trabajo.",
+   "cuerpo": [
+    "Empresas del sector petrolero pusieron en marcha \"Impulso Técnico\", un programa de capacitación para estudiantes del último año de escuelas técnicas de Comodoro Rivadavia. Lo impulsa Pan American Energy junto a otras compañías y a las consultoras Red Working y Files, con el acompañamiento del Ministerio de Educación del Chubut.",
+    "La propuesta consta de cinco encuentros, entre ellos una visita a las operaciones de las empresas, y apunta a fortalecer habilidades blandas y herramientas de empleabilidad. También incluye instancias de voluntariado corporativo, en las que colaboradores de las empresas acompañan a los jóvenes en su formación y les ofrecen contactos profesionales.",
+    "Entre sus objetivos figuran favorecer la inserción laboral formal, consolidar alianzas entre el sector privado, el Estado y la comunidad, y acercar a los participantes a oportunidades de empleo a través de las cadenas de valor y las bolsas de trabajo de las organizaciones involucradas.",
+    "La subsecretaria de Instituciones Educativas, Adriana Di Sarli, destacó la importancia de la alianza entre las empresas y el Ministerio para que los chicos tengan \"un contacto más real con el mundo del trabajo\"."
+   ],
+   "arte": "escuela",
+   "tema": "Educación técnica"
+  },
+  {
+   "id": "cocinando-suenos-hospital-isola-10-anos",
+   "fecha": "2026-12-04T08:08:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El bufet \"Cocinando Sueños\" del Hospital Isola de Madryn cumplió diez años",
+   "bajada": "Funciona en el hall del hospital como espacio de inclusión sociolaboral para usuarios del Servicio de Salud Mental.",
+   "cuerpo": [
+    "El bufet \"Cocinando Sueños\", ubicado en el hall de ingreso del Hospital Zonal Dr. Andrés Isola de Puerto Madryn, cumplió este jueves 3 de diciembre diez años de funcionamiento. La iniciativa empezó a gestarse en octubre de 2015, con capacitaciones y trabajo articulado entre distintos equipos e instituciones, y abrió al público el 3 de diciembre de 2016, en el Día Internacional de las Personas con Discapacidad.",
+    "El espacio es parte del dispositivo Empresa Social del Servicio de Salud Mental del hospital y busca promover la inclusión y la reinserción sociolaboral de sus usuarios. Los emprendedores participan de la preparación de alimentos, la atención al público, el manejo de caja y la organización, bajo una modalidad de empleo con apoyo y con acompañamiento de un equipo interdisciplinario.",
+    "El proyecto se sostuvo con el trabajo en red entre el hospital, organismos provinciales y nacionales, el Municipio y organizaciones de la sociedad civil. Entre los primeros apoyos se destacaron el Programa de Empleo Independiente municipal y la Asociación Alibuen, a través de la empresa social Nuevos Sabores. Desde el hospital renovaron su compromiso con la salud mental comunitaria y la generación de oportunidades."
+   ],
+   "arte": "ciudad",
+   "tema": "Inclusión"
+  },
+  {
+   "id": "pecom-comodoro-contencion-derrame-monitoreo-ambiental",
+   "fecha": "2026-12-04T08:08:10-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "PECOM trabaja en tres puntos para contener el derrame al mar y monitorea el aire en Comodoro",
+   "bajada": "La empresa instaló piletas, un corte con laguna de retención en el arroyo La Mata y barreras en la desembocadura, y lanzó una campaña de monitoreo de siete días.",
+   "cuerpo": [
+    "PECOM informó que sigue con las tareas de contención y monitoreo ambiental tras el incendio en su planta industrial de Comodoro Rivadavia. Según detalló en un comunicado difundido este 4 de diciembre, el plan de contingencia busca frenar el escurrimiento de líquidos hacia el arroyo La Mata y vigilar la calidad del aire en la zona.",
+    "Los trabajos se desarrollan en simultáneo en tres sectores. A la salida de la planta se instalaron dos piletas de almacenamiento temporal, y se prevé sumar materiales absorbentes a medida que baje el caudal. En el puente del Camino J. D. Perón se hizo un corte físico del arroyo con maquinaria vial para formar una laguna de retención, reforzada con absorbentes y barreras aguas abajo. En la desembocadura se colocaron barreras costeras y un muro de contención.",
+    "La compañía contrató a Cleansea, empresa habilitada por la Prefectura Naval Argentina para intervenir en derrames, y sumó la colaboración de la estadounidense T&T Salvage. Durante la mañana, Cleansea iba a desplegar personal especializado, dos embarcaciones y equipos de contención.",
+    "En paralelo, el aire se monitorea en tiempo real con un dron que mide gases y realiza inspecciones térmicas y visuales, y se toman muestras en distintos puntos para analizarlas en laboratorio. La empresa puso en marcha una campaña intensiva de monitoreo de siete días, con informes técnicos para evaluar la situación ambiental."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio PECOM"
+  },
+  {
    "id": "banco-chubut-refinanciaciones-23000-millones",
    "fecha": "2026-12-04T07:06:47-03:00",
    "sec": "politica",
@@ -1322,54 +1369,6 @@
    ],
    "arte": "ciudad",
    "tema": "Obras en Madryn"
-  },
-  {
-   "id": "rawson-presupuesto-2027-86840-millones",
-   "fecha": "2026-12-02T18:11:03-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "El Concejo de Rawson aprobó un presupuesto de $86.840 millones para 2027",
-   "bajada": "La votación fue por mayoría en la sesión del miércoles: dos concejales votaron en contra.",
-   "cuerpo": [
-    "El Concejo Deliberante de Rawson aprobó por mayoría el Cálculo de Recursos y el Presupuesto General de Gastos de 2027, que fija un total de $86.840 millones para la Municipalidad. Se trató en la décimo octava sesión ordinaria, presidida por Dulio Monti, con nueve de los diez concejales presentes.",
-    "Votaron en contra Federico González, de Unión por la Patria, y Ester Luque, del bloque libertario.",
-    "En la misma sesión se declararon de interés municipal las jornadas de capacitación de la Federación Argentina de Boxeo, que se harán el 6, 7 y 8 de diciembre en la capital provincial, y se resolvió que la Sala de Exposiciones del Centro de Interpretación de la Biodiversidad Regional Aquavida, en Playa Unión, lleve el nombre de la Dra. Ana Esther Ruiz.",
-    "Luego, en una sesión especial, el cuerpo designó al abogado Bruno Gerardo Arias como nuevo secretario Administrativo, en reemplazo de José Casimiro Porras, que se jubiló."
-   ],
-   "arte": "ciudad",
-   "tema": "Presupuesto 2027"
-  },
-  {
-   "id": "cerro-hermitte-torres-viviendas-prospero-palazzo",
-   "fecha": "2026-12-02T18:11:02-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Torres visitó a familias de Cerro Hermitte que ya viven en sus nuevas casas de Próspero Palazzo",
-   "bajada": "El gobernador recorrió viviendas de la primera etapa de 52 unidades entregadas a damnificados por el desplazamiento del cerro y ratificó que el programa seguirá con otras 50.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres visitó este martes a familias damnificadas por el desplazamiento del Cerro Hermitte que ya habitan sus nuevas viviendas en el barrio Próspero Palazzo, de Comodoro Rivadavia. Las casas forman parte del programa habitacional de la Provincia para atender la emergencia geológica.",
-    "Durante la recorrida, el mandatario entró a varios hogares y dialogó con los vecinos sobre lo que vivieron desde el inicio de la emergencia, la relocalización y esta nueva etapa. Los vecinos valoraron recuperar la tranquilidad tras meses de incertidumbre.",
-    "“Detrás de cada una hay una familia que vuelve a tener la tranquilidad de contar con un hogar, de poder hacer planes y proyectar su futuro”, sostuvo Torres, y ratificó que el programa continuará hasta dar una solución definitiva a cada familia afectada.",
-    "La primera etapa comprende 52 unidades construidas por el Gobierno provincial, y comienza ahora la construcción de otras 50 viviendas para los damnificados."
-   ],
-   "arte": "ciudad",
-   "gacetilla": true,
-   "tema": "Cerro Hermitte"
-  },
-  {
-   "id": "comodoro-presupuesto-2027-subsidios-transporte-higiene",
-   "fecha": "2026-12-02T17:08:11-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro destinará 102 mil millones de pesos en 2027 para subsidiar transporte y recolección",
-   "bajada": "El secretario de Economía hizo un balance de las tres audiencias públicas sobre el Presupuesto y la Tributaria 2027.",
-   "cuerpo": [
-    "El secretario de Economía y Finanzas de Comodoro Rivadavia, Fernando Barría, valoró las tres audiencias públicas del lunes: rendición de cuentas 2025, Ordenanza Tributaria 2027 y Presupuesto 2027. Aclaró que no son vinculantes, pero que el Ejecutivo toma nota de cada planteo.",
-    "Según explicó, el Municipio destinará 102 mil millones de pesos a cubrir los costos del transporte público, que usan entre 15 mil y 20 mil personas por día, y de la higiene urbana y recolección de residuos, que alcanza a todos los barrios.",
-    "\"Hay una decisión política tomada hace tiempo de acompañar a los vecinos\", dijo Barría, y agregó que se busca un equilibrio entre la actualización de tasas y tarifas y la capacidad de pago de las familias. Los reclamos de la comunidad se centraron en infraestructura barrial, mantenimiento de calles y cuidado de animales."
-   ],
-   "arte": "ciudad",
-   "tema": "Presupuesto municipal"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

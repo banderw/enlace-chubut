@@ -1,36 +1,67 @@
 {
  "notas": [
   {
-   "id": "banco-chubut-refinanciaciones-23000-millones",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Banco del Chubut",
-   "titulo": "El Banco del Chubut superó los $23.000 millones en refinanciaciones de deudas",
-   "bajada": "El presidente de la entidad, Paulino Caballero, repasó los resultados del Programa de Alivio Financiero para trabajadores y jubilados y anticipó un cierre de balance 2026 positivo.",
+   "id": "pecom-comodoro-contencion-derrame-monitoreo-ambiental",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio PECOM",
+   "titulo": "PECOM trabaja en tres puntos para contener el derrame al mar y monitorea el aire en Comodoro",
+   "bajada": "La empresa instaló piletas, un corte con laguna de retención en el arroyo La Mata y barreras en la desembocadura, y lanzó una campaña de monitoreo de siete días.",
    "cuerpo": [
-    "Caballero explicó que el programa nació para enfrentar el aumento de la morosidad por tarjetas de crédito y préstamos de mutuales o cooperativas, que generaban retenciones salariales de hasta el 90% del ingreso líquido de empleados públicos y jubilados. Aclaró que las líneas de refinanciación no tienen fecha de vencimiento y seguirán en la cartera del banco.",
-    "Para extender el beneficio a clientes de otras entidades, la Provincia dispuso una rebaja del 50% en Ingresos Brutos sobre lo refinanciado y la exención del Impuesto de Sellos para los bancos que adhieran. Ya se sumó el Banco Nación, que además atiende de forma presencial a jubilados de ANSES para reorganizar sus deudas.",
-    "El titular del banco destacó también la creación del Fondo de Garantía Provincial junto al Consejo Federal de Inversiones (CFI), que da avales para reducir el riesgo crediticio de las deudas empresariales y sostener el empleo. Señaló que la entidad tiene liquidez para proyectos productivos, con una tasa máxima del 35% en préstamos personales, la línea hipotecaria Casa Propia y asistencia de capital de trabajo para pesca, petróleo, agricultura y ganadería.",
-    "Caballero anticipó que el Banco del Chubut cerrará el ejercicio 2026 con un resultado positivo y superior al del año anterior."
+    "PECOM informó que sigue con las tareas de contención y monitoreo ambiental tras el incendio en su planta industrial de Comodoro Rivadavia. Según detalló en un comunicado difundido este 4 de diciembre, el plan de contingencia busca frenar el escurrimiento de líquidos hacia el arroyo La Mata y vigilar la calidad del aire en la zona.",
+    "Los trabajos se desarrollan en simultáneo en tres sectores. A la salida de la planta se instalaron dos piletas de almacenamiento temporal, y se prevé sumar materiales absorbentes a medida que baje el caudal. En el puente del Camino J. D. Perón se hizo un corte físico del arroyo con maquinaria vial para formar una laguna de retención, reforzada con absorbentes y barreras aguas abajo. En la desembocadura se colocaron barreras costeras y un muro de contención.",
+    "La compañía contrató a Cleansea, empresa habilitada por la Prefectura Naval Argentina para intervenir en derrames, y sumó la colaboración de la estadounidense T&T Salvage. Durante la mañana, Cleansea iba a desplegar personal especializado, dos embarcaciones y equipos de contención.",
+    "En paralelo, el aire se monitorea en tiempo real con un dron que mide gases y realiza inspecciones térmicas y visuales, y se toman muestras en distintos puntos para analizarlas en laboratorio. La empresa puso en marcha una campaña intensiva de monitoreo de siete días, con informes técnicos para evaluar la situación ambiental."
    ],
-   "foto": "banco",
-   "arte": "banco",
+   "foto": "petroleo",
+   "arte": "petroleo",
+   "origen": "https://canal12web.com/comodoro-pecom-avanza-con-la-contencion-del-derrame-y-el-monitoreo-ambiental-tras-el-incendio-en-su-planta/"
+  },
+  {
+   "id": "cocinando-suenos-hospital-isola-10-anos",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Inclusión",
+   "titulo": "El bufet \"Cocinando Sueños\" del Hospital Isola de Madryn cumplió diez años",
+   "bajada": "Funciona en el hall del hospital como espacio de inclusión sociolaboral para usuarios del Servicio de Salud Mental.",
+   "cuerpo": [
+    "El bufet \"Cocinando Sueños\", ubicado en el hall de ingreso del Hospital Zonal Dr. Andrés Isola de Puerto Madryn, cumplió este jueves 3 de diciembre diez años de funcionamiento. La iniciativa empezó a gestarse en octubre de 2015, con capacitaciones y trabajo articulado entre distintos equipos e instituciones, y abrió al público el 3 de diciembre de 2016, en el Día Internacional de las Personas con Discapacidad.",
+    "El espacio es parte del dispositivo Empresa Social del Servicio de Salud Mental del hospital y busca promover la inclusión y la reinserción sociolaboral de sus usuarios. Los emprendedores participan de la preparación de alimentos, la atención al público, el manejo de caja y la organización, bajo una modalidad de empleo con apoyo y con acompañamiento de un equipo interdisciplinario.",
+    "El proyecto se sostuvo con el trabajo en red entre el hospital, organismos provinciales y nacionales, el Municipio y organizaciones de la sociedad civil. Entre los primeros apoyos se destacaron el Programa de Empleo Independiente municipal y la Asociación Alibuen, a través de la empresa social Nuevos Sabores. Desde el hospital renovaron su compromiso con la salud mental comunitaria y la generación de oportunidades."
+   ],
+   "foto": "salud",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://canal12web.com/el-banco-del-chubut-supero-los-23-000-millones-en-refinanciaciones-y-proyecta-un-cierre-de-balance-positivo/"
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428162/magazine/el_bufet_cocinando_suenos_celebro_sus_10_anos_de_vida"
+  },
+  {
+   "id": "impulso-tecnico-escuelas-tecnicas-comodoro",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Educación técnica",
+   "titulo": "Lanzan \"Impulso Técnico\", un programa para estudiantes de escuelas técnicas de Comodoro",
+   "bajada": "Pan American Energy y otras empresas petroleras, con el Ministerio de Educación, ofrecen cinco encuentros para acercar a los jóvenes del último año al mundo del trabajo.",
+   "cuerpo": [
+    "Empresas del sector petrolero pusieron en marcha \"Impulso Técnico\", un programa de capacitación para estudiantes del último año de escuelas técnicas de Comodoro Rivadavia. Lo impulsa Pan American Energy junto a otras compañías y a las consultoras Red Working y Files, con el acompañamiento del Ministerio de Educación del Chubut.",
+    "La propuesta consta de cinco encuentros, entre ellos una visita a las operaciones de las empresas, y apunta a fortalecer habilidades blandas y herramientas de empleabilidad. También incluye instancias de voluntariado corporativo, en las que colaboradores de las empresas acompañan a los jóvenes en su formación y les ofrecen contactos profesionales.",
+    "Entre sus objetivos figuran favorecer la inserción laboral formal, consolidar alianzas entre el sector privado, el Estado y la comunidad, y acercar a los participantes a oportunidades de empleo a través de las cadenas de valor y las bolsas de trabajo de las organizaciones involucradas.",
+    "La subsecretaria de Instituciones Educativas, Adriana Di Sarli, destacó la importancia de la alianza entre las empresas y el Ministerio para que los chicos tengan \"un contacto más real con el mundo del trabajo\"."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://canal12web.com/empresas-del-sector-petrolero-lanzan-programa-de-formacion/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428151/politica/lado_b__basura_que_tapa_ideas",
-  "https://www.diariojornada.com.ar/428180/magazine/jornada_inclusiva_reunio_a_familias_e_instituciones_en_la_pista_de_atletismo",
-  "https://www.diariojornada.com.ar/428179/magazine/entregan_reconocimientos_a_quienes_hacen_de_madryn_una_ciudad_mas_inclusiva",
-  "https://www.diariojornada.com.ar/428170/magazine/llegaron_medios_aereos_para_la_temporada_de_incendios",
-  "https://www.elchubut.com.ar/deportes/2026-12-3-20-6-0-un-total-de-56-partidos-se-jugaran-en-el-torneo-pequenos-gigantes",
-  "https://www.elchubut.com.ar/deportes/2026-12-3-20-4-0-los-cuervitos-de-planta-son-campeones-del-baby-futbol",
-  "https://www.elchubut.com.ar/rawson/2026-12-3-20-3-0-biss-recorrio-el-vivero-municipal-y-superviso-trabajos-de-ampliacion-para-recibir-a-escuelas",
-  "https://www.elchubut.com.ar/rawson/2026-12-3-20-2-0-adultos-mayores-de-la-colonia-recreativa-visitaron-la-pinguinera-en-punta-tombo",
-  "https://cholilaonline.ar/2026/12/imputaron-a-beligoy-por-lavado-de-dinero-afa.html",
-  "https://cholilaonline.ar/2026/12/veron-confirmo-continuidad-medina-dt-estudiantes.html",
-  "https://cholilaonline.ar/2026/12/finales-torneo-oficial-hockey-puerto-madryn-rc.html",
-  "https://cholilaonline.ar/2026/12/ascensos-liga-veteranos-de-trelew-resultados.html"
+  "https://www.diariojornada.com.ar/428192/policiales/lavaba_el_camion_y_lo_identificaron_pero_dio_otra_identidad",
+  "https://www.diariojornada.com.ar/428191/sapiens/este_viernes_el_agujero_de_ozono_estara_sobre_chubut",
+  "https://www.diariojornada.com.ar/428167/magazine/aprobaron_marco_regulatorio_para_las_plantas_desalinizadoras",
+  "https://www.elchubut.com.ar/rawson/2026-12-3-20-1-0-positivo-balance-de-la-campana-de-vacunacion-antirrabica-en-playa-union",
+  "https://www.elchubut.com.ar/rawson/2026-12-3-20-0-0-actividades-inclusivas-en-la-pista-de-atletismo",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-3-12-57-0-el-actor-de-la-casa-de-papel-pedro-alonso-disfruta-de-sus-vacaciones-en-la-patagonia",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-3-12-34-0-muere-chi-mcbride-actor-de-hawaii-5-0",
+  "https://canal12web.com/el-clima-en-chubut-este-viernes-temperaturas-de-hasta-34-c-grados-y-algo-de-viento/",
+  "https://canal12web.com/el-vivero-municipal-de-rawson-se-prepara-para-recibir-visitas-escolares-en-2027/",
+  "https://cholilaonline.ar/2026/12/river-recupera-figuras-clasico-independiente-semifinal.html"
  ]
 }
