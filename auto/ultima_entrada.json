@@ -1,72 +1,91 @@
 {
  "notas": [
   {
-   "id": "torres-gaiman-elecciones-carta-organica",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "tema": "Elecciones 2027",
-   "titulo": "Torres sobre Gaiman: \"Quiero que siga ese camino\" y pidió respetar la Carta Orgánica",
-   "bajada": "El gobernador valoró la gestión de Darío James y dijo que la votación en la localidad debe regirse por lo que establece la norma municipal.",
+   "id": "brown-madryn-final-abech-quinto-partido",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Básquet",
+   "titulo": "Brown venció 80-75 a Deportivo Madryn y la final del básquet del Valle se define en un quinto partido",
+   "bajada": "Guillermo Brown evitó la consagración del Aurinegro en el cuarto juego y mantiene viva la ilusión del bicampeonato.",
    "cuerpo": [
-    "Ignacio Torres habló este jueves sobre las elecciones en Gaiman durante la entrega de equipamiento a policías en Rawson. Dijo que desea que la localidad continúe con la forma de gobernar de Darío James y la propuso como ejemplo para otros municipios.",
-    "\"Si hay algo que Darío James demostró es que se puede ser coherente en el tiempo\", afirmó el mandatario, que destacó su franqueza con los vecinos, incluso cuando la respuesta a un pedido es negativa.",
-    "Sobre la discusión acerca de si correspondía votar, señaló que la respuesta está en la Carta Orgánica municipal: \"Es lo que la gente eligió, es lo que la norma dice, es lo que la ley dice y hay que respetarlo\".",
-    "Torres habló en el Salón de los Constituyentes, donde encabezó la entrega de armamento nuevo y chalecos de protección balística a los policías que el miércoles recibieron sus despachos. Acompañó el ministro de Seguridad, Héctor Iturrioz."
+    "Por el cuarto juego de la final del Torneo Clausura 2026, Guillermo Brown se impuso 80-75 sobre Deportivo Madryn y forzó un quinto y definitorio partido. Madryn llegaba con la chance de salir campeón si ganaba.",
+    "El Aurinegro, dirigido por Fabio Sanz, dominó los dos primeros parciales, llegó a sacar hasta 11 puntos y se fue al descanso largo arriba por 44-36.",
+    "En la segunda mitad Brown ajustó la defensa, ganó intensidad y encontró mejores respuestas en ataque. Con un gran último cuarto dio vuelta el resultado en una noche con mucho público.",
+    "Ahora, el campeón se conocerá en el quinto partido de la serie."
    ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/chubut/torres-sobre-las-elecciones-en-gaiman-quiero-que-siga-ese-camino/"
+   "foto": "basquet",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428186/deportes/brown_se_quedo_con_el_cuarto_juego_y_la_final_se_definira_en_un_quinto_partido"
   },
   {
-   "id": "aeroclub-trelew-inscripciones-2027",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Educación",
-   "titulo": "Aeroclub de Trelew: inscripciones abiertas para 2027 y 104 egresados este año",
-   "bajada": "La convocatoria cierra el 6 de diciembre, aunque podría extenderse; quedan lugares en algunos cursos.",
+   "id": "pecom-reunion-intendente-comodoro-monitoreo",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio PECOM",
+   "titulo": "Incendio en PECOM: directivos de la empresa se reunieron con el intendente de Comodoro y el Municipio reclamó documentación",
+   "bajada": "La Municipalidad planteó falencias en los expedientes de la firma y todavía no hay resultados oficiales de los estudios ambientales.",
    "cuerpo": [
-    "El Aeroclub de Trelew sigue con las inscripciones para el ciclo 2027. El cierre está previsto para el 6 de diciembre, pero la institución evaluará el viernes si extiende el plazo algunos días, según las vacantes.",
-    "Su director, Fabio Orellano, contó que hubo mucha demanda y que la capacidad está cerca del límite: \"En algunos cursos todavía quedan lugares\".",
-    "La oferta incluye piloto privado, piloto comercial, señalero, operador y supervisor de rampa, despachante de aeronaves, asistente de comercio exterior y tripulante de cabina de pasajeros, además de inglés, portugués y lengua de señas.",
-    "Este año egresarán 104 alumnos. El acto de colación será el 7 de diciembre, a las 19, en el Teatro Español. Los estudiantes provienen de Trelew, de otras localidades de la zona y de otras provincias."
+    "El intendente Othar Macharashvili recibió a representantes de PECOM, entre ellos directivos llegados desde Buenos Aires, tras el incendio en la base de la empresa en el barrio Industrial. Los representantes presentaron los procedimientos de respuesta que se activaron y se habló del estado de los monitoreos ambientales.",
+    "La secretaria de Gobierno, Jordana Mrla, explicó que aún no hay resultados oficiales: las mediciones de calidad del aire se hacen con un dron y en los próximos días se conocerán los análisis de agua y suelo.",
+    "«Le hemos planteado a la empresa las falencias que contienen los expedientes municipales», dijo Mrla, y agregó que la firma se comprometió a presentar ese mismo día los resultados de su monitoreo. El Municipio seguirá con su propia investigación y pedirá conocer los avances de la que lleva adelante la empresa.",
+    "La funcionaria pidió prudencia en la difusión de información sin verificar y aclaró que la comunicación oficial será la que emita la Municipalidad."
    ],
-   "foto": "avion",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/aeroclub-de-trelew-que-cursos-ofrece-y-hasta-cuando-hay-tiempo-de-inscribirse/"
-  },
-  {
-   "id": "punta-tombo-personas-mayores-colonia-rawson",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "tema": "Punta Tombo",
-   "titulo": "Cuarenta personas mayores de Rawson conocieron Punta Tombo al cerrar la Colonia Recreativa",
-   "bajada": "Para muchos fue la primera visita a la pingüinera, con recorrido guiado y almuerzo.",
-   "cuerpo": [
-    "Un grupo de 40 adultos mayores visitó Punta Tombo como cierre de la Colonia Recreativa 2026 de Rawson. Para muchos fue la primera vez en la reserva.",
-    "Recorrieron el Centro de Interpretación y realizaron una visita guiada de casi dos horas entre los pingüinos, a cargo de Rubén Lincoman. Después compartieron un almuerzo.",
-    "La coordinadora de Personas Mayores, Gisel Mansilla, destacó que la salida permitió una experiencia recreativa fuera de la ciudad. La propuesta se hizo junto con EMRaTur, que gestionó los ingresos.",
-    "Acompañaron la secretaria de Desarrollo Social, Familia y Salud, Mirna Vallejos, y la subsecretaria de Promoción Social, Mónica Pereira."
-   ],
-   "foto": "pinguinos",
-   "arte": "playa",
+   "foto": "bomberos",
+   "arte": "humo",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/40-personas-mayores-visitaron-punta-tombo-en-el-cierre-de-la-colonia-recreativa-2026.html"
+   "origen": "https://cholilaonline.ar/2026/12/pecom-intento-dar-explicaciones-al-intendente-tras-el-siniestro-en-barrio-industrial.html"
+  },
+  {
+   "id": "esquel-aviones-trevelin-helicoptero-incendios",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Incendios forestales",
+   "titulo": "Esquel ya tiene tres aeronaves para la temporada de incendios y Trevelin sumará un helicóptero",
+   "bajada": "El despliegue de la Agencia Federal de Emergencias refuerza la prevención en la cordillera para el verano 2026-2027.",
+   "cuerpo": [
+    "Con las altas temperaturas y la cercanía del verano, la cordillera chubutense empezó a reforzar sus recursos contra incendios forestales. Desde el Parque Nacional Los Alerces informaron que ya hay tres aeronaves operativas en el aeropuerto de Esquel.",
+    "Son un avión observador, para reconocimiento y seguimiento de focos, y dos aviones hidrantes: uno anfibio, que puede cargar agua directamente de los lagos, y otro que se abastece en pista.",
+    "Además, está previsto que este jueves se incorpore un helicóptero con base en Trevelin. Todos los medios fueron gestionados por la Agencia Federal de Emergencias.",
+    "En verano, las temperaturas elevadas, la baja humedad, la vegetación seca y el viento favorecen el inicio y la propagación del fuego, sobre todo en zonas boscosas de difícil acceso."
+   ],
+   "foto": "bomberos",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://canal12web.com/esquel-ya-cuenta-con-tres-aviones-y-trevelin-sumara-un-helicoptero-para-prevenir-incendios-forestales/"
+  },
+  {
+   "id": "esquel-segundo-lugar-indice-ciudades",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Esquel",
+   "titulo": "Esquel quedó segunda a nivel nacional en un índice de calidad urbana",
+   "bajada": "La consultora Enclave ubicó a la ciudad en el segundo puesto de su Índice de Ciudades Argentinas.",
+   "cuerpo": [
+    "Esquel obtuvo el segundo lugar en el Índice de Ciudades Argentinas de la consultora Enclave, que evalúa desarrollo urbano, actividad económica y calidad de vida.",
+    "El intendente Matías Taccetta lo calificó como «el reflejo de una ciudad que avanza» y destacó que Esquel tiene la menor tasa de robos entre los municipios de menos de 100 mil habitantes y 100% de cobertura de fibra óptica en el casco urbano.",
+    "También señaló que el peso de los sueldos en el presupuesto bajó del 90% al 65% y que es el único municipio de Chubut con una ordenanza que obliga a publicar todos los actos de gobierno.",
+    "En energía, mencionó obras de gas que ya benefician a más de 400 familias, la ampliación de la subestación Legua 7 y el recambio de luminarias LED."
+   ],
+   "foto": null,
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/la-ciudad-de-esquel-fue-distinguida-con-el-segundo-lugar-a-nivel-nacional-por-su-calidad-urbana.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428184/policiales/dos_policias_identificaron_en_el_golpe_comando_a_los_imputados_",
-  "https://www.diariojornada.com.ar/428152/policiales/empleado_del_concejo_deliberante_guardaba_cosas_robadas",
-  "https://www.diariojornada.com.ar/428149/policiales/incendio_en_pecom_no_tenemos_un_panorama_de_riesgo",
-  "https://www.diariojornada.com.ar/428146/policiales/una_mujer_resulto_herida_tras_chocar_contra_un_auto_frente_a_la_catedral",
-  "https://www.elchubut.com.ar/nota/2026-12-3-16-57-0-river-recupera-dos-piezas-para-la-semifinal-ante-independiente",
-  "https://www.elchubut.com.ar/nota/2026-12-3-16-28-0-el-festejo-de-paredes-en-sus-redes-por-el-tercer-titulo-de-boca",
-  "https://www.elchubut.com.ar/trelew/2026-12-3-16-25-0-trelew-esta-vigente-un-30-de-descuento-para-el-pago-anual-anticipado-de-los-impuestos-automotor-e-inmobiliario-2027",
-  "https://www.elchubut.com.ar/nota/2026-12-3-16-2-0-colon-y-madryn-sacaron-ventaja-en-un-polemico-inicio-de-las-semis",
-  "https://canal12web.com/por-que-seguimos-cayendo-en-las-estafas-virtuales-y-como-actuan-los-delincuentes/",
-  "https://canal12web.com/escandalo-es-aceptar-el-presente-de-madryn/",
-  "https://canal12web.com/pobreza-en-argentina-la-uca-midio-un-434-y-el-gobierno-defendio-los-datos-del-indec/",
-  "https://cholilaonline.ar/2026/12/nuevos-oficiales-ayudantes-egresaron-del-instituto-superior-de-formacion-policial-no-811.html",
-  "https://cholilaonline.ar/2026/12/una-jornada-inclusiva-reunio-a-familias-e-instituciones-en-la-pista-de-atletismo.html",
-  "https://cholilaonline.ar/2026/12/el-vivero-municipal-amplia-su-produccion-y-prepara-un-espacio-para-recibir-a-las-escuelas-en-2027.html"
+  "https://www.diariojornada.com.ar/428142/policiales/mas_de_70_bomberos_y_600_metros_de_llamas_asi_fue_el_incendio_en_pecom",
+  "https://www.diariojornada.com.ar/428137/policiales/tras_7_horas_controlaron_el_incendio_en_pecom",
+  "https://www.diariojornada.com.ar/428138/policiales/se_uso_maquinaria_pesada_para_contener_el_fuego",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-33-0-los-productos-quimicos-llegaron-a-las-costas-de-rada-tilly-y-el-municipio-pidio-a-la-gente-que-no-ingrese-al-mar",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-32-0-vecinos-reclaman-informacion-real",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-32-0-recomiendan-usar-barbijo-y-evitar-la-exposicion-al-humo",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-31-0-mientras-el-municipio-y-provincia-exigen-informes-a-pecom-la-empresa-pidio-a-los-vecinos-cerrar-las-ventanas",
+  "https://www.madrynahora.com/argentina/santa-fe-un-juez-declaro-inconstitucional-la-baja-de-la-edad-de-imputabilidad/",
+  "https://canal12web.com/brown-le-gano-a-madryn-y-habra-quinto-partido-para-definir-el-campeon-de-la-abech/",
+  "https://canal12web.com/que-hacer-en-trelew-este-fin-de-semana-con-boxeo-folklore-triatlon-y-espectaculos-gratuitos/",
+  "https://canal12web.com/el-concejo-deliberante-de-rawson-aprobo-el-presupuesto-2027-y-designo-a-un-nuevo-secretario-legislativo/",
+  "https://cholilaonline.ar/2026/12/el-municipio-inauguro-la-muestra-encuentro-de-talentos-en-el-marco-del-dia-internacional-de-las-personas-con-discapacidad.html",
+  "https://cholilaonline.ar/2026/12/jornada-de-inclusion-en-comodoro-5-de-diciembre.html"
  ]
 }
