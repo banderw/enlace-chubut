@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "ballet-juvenil-madryn-20-anios-gala",
+   "fecha": "2026-12-04T16:46:07-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Ballet Estable Juvenil de Puerto Madryn celebra sus 20 años con una Velada de Gala",
+   "bajada": "La función será este domingo 6 de diciembre, a las 20, en el Cine Teatro Auditorium, y cerrará el ciclo de actividades 2026.",
+   "cuerpo": [
+    "El Ballet Estable Juvenil Municipal de Puerto Madryn festejará sus veinte años de trayectoria con una Velada de Gala que además marcará el cierre de su ciclo 2026. La cita es el domingo 6 de diciembre, a las 20, en el Cine Teatro Auditorium.",
+    "El elenco interpretará «La Fille mal gardée» («La niña mal educada»), una de las obras más antiguas del repertorio clásico, estrenada el 1 de julio de 1789 en Burdeos, Francia, con coreografía de Jean Dauberval. La elección propone un recorrido por la historia de la danza.",
+    "El cuerpo de baile está dirigido por la profesora Patricia Rodríguez Tosti y depende de la Subsecretaría de Cultura de la Municipalidad. La gala será una oportunidad para acompañar a los bailarines en el cierre de un nuevo año de trabajo y celebrar dos décadas de formación y desarrollo de la danza en la ciudad."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
+   "id": "paritaria-docente-pauta-enero-abril-2027",
+   "fecha": "2026-12-04T16:46:06-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Paritaria docente: Gobierno y gremios acordaron la pauta salarial de enero a abril de 2027",
+   "bajada": "La propuesta ajusta el básico por el IPC del INDEC y suma diez puntos al ítem Recursos Materiales, con un incremento acumulado cercano al 15,23%.",
+   "cuerpo": [
+    "El Gobierno del Chubut y los sindicatos docentes retomaron este viernes la negociación paritaria en una audiencia realizada en Rawson, donde las autoridades presentaron una nueva propuesta salarial para el período enero-abril de 2027, que fue acompañada por los gremios presentes: AMET, UDA, SADOP, SITRAED y ATECH.",
+    "Durante esos cuatro meses, el salario básico tendrá incrementos mensuales equivalentes al IPC nacional que publica el INDEC. A eso se suma una suba progresiva de diez puntos porcentuales en el ítem Recursos Materiales, repartida en partes iguales: para un maestro de jornada completa pasará del 40% al 50%. El incremento acumulado ronda el 15,23%.",
+    "Por el Ejecutivo participaron los ministros de Educación, José Luis Punta; de Economía, Gustavo Paz; y de Gobierno, Victoriano Eraso Parodi, junto al subsecretario de Gestión Presupuestaria, Carlos Tapia, y el secretario de Trabajo, Nicolás Zárate.",
+    "También se ratificó que seguirá el trabajo conjunto para completar la reestructuración del Nomenclador Docente durante enero, febrero y marzo de 2027, un proceso que modificará el salario básico de los distintos cargos. Los gremios valoraron las instancias de negociación y plantearon la necesidad de sostener nuevas reuniones paritarias cuando concluya esta etapa."
+   ],
+   "arte": "escuela",
+   "tema": "Paritaria docente"
+  },
+  {
    "id": "esquel-talleres-navidenos-sedes-vecinales",
    "fecha": "2026-12-04T16:07:20-03:00",
    "sec": "ultimas",
@@ -1288,36 +1319,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "chubut-radares-1-enero-sin-multas",
-   "fecha": "2026-12-03T22:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Los radares de Chubut empiezan a funcionar el 1° de enero, en modo prueba y sin multas",
-   "bajada": "El ministro Héctor Iturrioz confirmó 12 puntos de control en las rutas 7, 25 y 26, con la meta de llegar a unos 60 equipos.",
-   "cuerpo": [
-    "El Gobierno del Chubut pondrá en funcionamiento sus radares de control de velocidad el 1° de enero de 2027. Según confirmó el ministro de Seguridad y Justicia, Héctor Iturrioz, en esta primera etapa los equipos operarán solo en modalidad de prueba y sin emitir multas.",
-    "El período inicial servirá para calibrar los dispositivos, realizar simulaciones de infracciones y medir el impacto preventivo sobre la conducta de los conductores. Arrancarán 12 puntos de control en tramos de las rutas 7, 25 y 26, y el plan prevé ampliar la red hasta unos 60 cinemómetros en corredores provinciales y nacionales.",
-    "Todos los puestos tendrán señalización previa visible. Iturrioz advirtió que el exceso de velocidad es uno de los principales factores de los siniestros graves, sobre todo en tramos de doble trocha: \"buscamos modificar las conductas de circulación\"."
-   ],
-   "arte": "ruta",
-   "tema": "Radares"
-  },
-  {
-   "id": "esquel-jardin-409-juegos-paredon",
-   "fecha": "2026-12-03T22:07:17-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: el Jardín 409 estrenó juegos hechos por herreros municipales y un paredón renovado",
-   "bajada": "Las mejoras incluyeron revoque y pintura del muro exterior, a cargo de una cooperativa local.",
-   "cuerpo": [
-    "El Jardín N° 409 de Esquel inauguró nuevos juegos y obras edilicias, con la presencia del intendente Matías Taccetta, la subsecretaria de Espacios Verdes, Carolina Lemir, y la directora de Educación, Aldana Roberts.",
-    "Las estructuras fueron fabricadas por herreros municipales. Además se revocó y pintó el paredón exterior del establecimiento, trabajo para el que se contrató a una cooperativa local, lo que generó puestos de trabajo.",
-    "Taccetta explicó que forma parte del mantenimiento y las obras que el Municipio realiza en los establecimientos junto al Ministerio de Educación. La directora, Nancy Mansilla, se mostró \"súper feliz\" y pidió a la comunidad cuidar los juegos y el paredón nuevos."
-   ],
-   "arte": "escuela",
-   "tema": "Escuelas"
   },
   {
    "id": "conarpesa-condena-contaminacion-golfo-nuevo",
