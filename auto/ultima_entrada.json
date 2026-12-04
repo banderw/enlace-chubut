@@ -1,85 +1,101 @@
 {
  "notas": [
   {
-   "id": "alerta-amarilla-calor-cordillera-chubut",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Alerta por calor",
-   "titulo": "Alerta amarilla por altas temperaturas en cinco departamentos de la cordillera de Chubut",
-   "bajada": "El Servicio Meteorológico Nacional emitió el aviso para este jueves por la tarde; se esperan valores cercanos o superiores a los 30°C.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional emitió una alerta amarilla por altas temperaturas para sectores de la cordillera de Chubut, vigente durante la tarde de este jueves. El aviso fue difundido por la Subsecretaría de Protección Ciudadana de la provincia.",
-    "Alcanza a los departamentos Cushamen, Futaleufú, Languiñeo, Tehuelches y Río Senguer. Aunque el organismo no precisó los valores máximos, las estimaciones indican que la temperatura podría rondar o superar los 30°C.",
-    "La alerta amarilla implica posibles efectos leves a moderados en la salud, sobre todo en niños, mayores de 65 años y personas con enfermedades crónicas. Se recomienda hidratarse bien, evitar el sol en las horas de mayor temperatura y reducir la actividad física intensa al aire libre.",
-    "También se aconseja prestar atención a síntomas como dolor de cabeza, mareos, debilidad o deshidratación, y consultar a un médico ante cualquier señal de alerta."
-   ],
-   "foto": "cordillera",
-   "arte": "cordillera",
-   "origen": "https://canal12web.com/rige-una-alerta-amarilla-por-altas-temperaturas-en-chubut-que-zonas-afecta/"
-  },
-  {
-   "id": "huemul-ruta-71-los-alerces",
-   "sec": "turismo",
-   "ciudad": "Esquel",
-   "tema": "Los Alerces",
-   "titulo": "Un huemul apareció en la Ruta 71 y fue filmado en el Parque Nacional Los Alerces",
-   "bajada": "El avistaje ocurrió en Punta Mattos. El parque difundió las imágenes y recordó cómo actuar ante la fauna silvestre.",
-   "cuerpo": [
-    "Un huemul cruzó la Ruta 71, en la zona de Punta Mattos del Parque Nacional Los Alerces, y las imágenes fueron difundidas en las redes oficiales del área protegida con la frase «Hay momentos que solo la Patagonia te puede regalar».",
-    "Las autoridades del parque celebraron la aparición de huemules en zonas cordilleranas de Los Alerces, donde mantienen programas específicos de conservación y acciones desplegadas tras los incendios forestales para proteger a esta especie emblemática.",
-    "Desde el parque reiteraron pautas para quienes circulan por rutas y senderos: manejar con precaución porque la fauna puede aparecer de manera imprevista, no cortarles el paso ni invadir su espacio, mantener distancia, fotografiar o filmar sin modificar su conducta y avisar a los guardaparques del avistaje."
-   ],
-   "foto": "bosque",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/sorpresa-en-la-ruta-71-un-huemul-aparecio-en-los-alerces.html"
-  },
-  {
-   "id": "madryn-concejo-pavimentacion-ciudad-universitaria",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Concejo de Madryn",
-   "titulo": "El Concejo de Madryn trata obras de pavimentación y la adhesión a la ley de Ciudad Universitaria",
-   "bajada": "La 22ª sesión ordinaria incluye varios expedientes de pavimentación y un proyecto del bloque Arriba Chubut.",
-   "cuerpo": [
-    "El Concejo Deliberante de Puerto Madryn sesiona este jueves con un temario centrado en la pavimentación de calles de distintos sectores y en el proyecto para adherir a la ley provincial que declara a la ciudad como Ciudad Universitaria.",
-    "Entre las obras bajo la modalidad de obra pública mixta, con participación del Municipio y de los vecinos frentistas, figuran Territorios Nacionales entre Piedrabuena y Bouchard; Río Negro entre Villarino y Fournier; Azcuénaga entre Mitre y Marcos A. Zar; Buenos Aires entre avenida Gales y España; San Luis entre Alem y Villarino, y Colón entre Villarino y Fournier. También hay proyectos con intervención de Vialidad Provincial y la pavimentación de Euclides Argentino More, entre Charles Darwin y Juan Moore.",
-    "El bloque Arriba Chubut propone adherir a la Ley Provincial VIII N.º 160, que declara a Puerto Madryn Ciudad Universitaria, y crear una Mesa Interinstitucional de la Ciudad Universitaria."
-   ],
-   "foto": "reunion",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/concejales-de-madryn-tratan-obras-de-pavimentacion-y-la-adhesion-a-la-ley-que-declara-a-la-ciudad-universitaria/"
-  },
-  {
-   "id": "abel-sastre-fortaleza-deportivo-madryn",
+   "id": "master-primera-trelew-tennis-club",
    "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn perdió solo 4 de sus últimos 50 partidos como local en el Abel Sastre",
-   "bajada": "El Aurinegro sostiene hace dos años y cuatro meses una marca de localía que se volvió una de sus principales fortalezas.",
+   "ciudad": "Trelew",
+   "tema": "Tenis",
+   "titulo": "Comenzó el Master de 1º Categoría del Trelew Tennis Club con las ocho mejores raquetas de la zona",
+   "bajada": "El torneo por invitación arrancó este jueves a las 19 con el duelo entre Tomás Atucha y Esteban Cerrutti.",
    "cuerpo": [
-    "Deportivo Madryn perdió apenas 4 de los últimos 50 partidos que jugó en el estadio Abel Sastre, en un período de dos años y cuatro meses, una regularidad que lo convirtió en un escenario difícil para los visitantes.",
-    "Las derrotas fueron ante Racing de Córdoba (2-1, en febrero de 2025), Ferro Carril Oeste (1-0, el 17 de mayo de 2026, que cortó un invicto de 25 partidos), Colón (2-1, el 5 de julio) y Chaco For Ever (2-1, el 11 de octubre).",
-    "En ese lapso el equipo llegó a las instancias finales de los últimos tres torneos, apoyado en el rendimiento como local y en el respaldo de su gente."
+    "Las ocho mejores raquetas de la zona disputan el Master de 1º Categoría en el Trelew Tennis Club. El partido inaugural enfrenta a Tomás Atucha y Esteban Cerrutti, desde las 19 de este jueves.",
+    "Los tres primeros preclasificados son el madrynense Gabriel Mamani, campeón del Otoño; Lorenzo March, flamante ganador del Nacional Sub 16 en Neuquén; y Fernando “Nono” Nogueira. Completan el cuadro Joaquín y Lucio Vulcano y Lucas González.",
+    "El torneo se juega en dos zonas de cuatro integrantes. Los dos primeros de cada una se cruzarán el martes en las semifinales. La organización invita a socios y aficionados a seguir las distintas instancias, que además son válidas para el ranking anual."
    ],
-   "foto": "futbol",
+   "foto": "tenis",
    "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/428160/deportes/el_abel_sastre_una_pesadilla_para_los_visitantes"
+   "origen": "https://www.diariojornada.com.ar/428178/deportes/se_juega_el_master_de_1_categoria"
+  },
+  {
+   "id": "reuque-intendente-interino-dolavon",
+   "sec": "politica",
+   "ciudad": "Dolavon",
+   "tema": "Elecciones 2027",
+   "titulo": "Leonardo Reuque asumirá como intendente interino de Dolavon y será el candidato del oficialismo",
+   "bajada": "Reemplazará a Dante Bowen, que pedirá licencia para dedicarse a su campaña como candidato a gobernador.",
+   "cuerpo": [
+    "El secretario de Gobierno de Dolavon, Leonardo Reuque, será el candidato a intendente del oficialismo municipal y asumirá a mediados de diciembre al frente del Ejecutivo local. Reemplazará a Dante Bowen, que solicitará licencia para concentrarse en su campaña como candidato a gobernador de Chubut.",
+    "La dirigente dolavense Rosario Nervi lo confirmó y explicó que se trata de un proceso de renovación dentro del espacio que gobierna la localidad desde 2015. Todavía no está definido hasta cuándo se extenderá la licencia, aunque estimó que podría llegar hasta fines de marzo.",
+    "Nervi indicó además que Dolavon aún no resolvió si adherirá al cronograma electoral provincial, que fija los comicios para el 21 de marzo. El Municipio tiene plazo hasta el 20 de diciembre para decidirlo y por ahora no se dictó la norma correspondiente.",
+    "Sobre el encuentro de precandidatos a gobernador en Rawson, la dirigente lo calificó como positivo y dijo esperar que se respeten los acuerdos y el trabajo político de cada localidad para llegar con el mejor proyecto."
+   ],
+   "foto": null,
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-3-20-26-0-reuque-asumira-la-intendencia-interina-de-dolavon-y-sera-el-candidato-del-oficialismo-municipal"
+  },
+  {
+   "id": "guajardo-intendencia-el-maiten",
+   "sec": "politica",
+   "ciudad": "El Maitén",
+   "tema": "Elecciones 2027",
+   "titulo": "Sergio Guajardo confirmó que competirá por la intendencia de El Maitén dentro de Despierta Chubut",
+   "bajada": "El presidente de la UCR local dijo que está dispuesto a ir a una interna si el espacio la define.",
+   "cuerpo": [
+    "El dirigente radical y presidente de la UCR de El Maitén, Sergio Guajardo, confirmó que buscará la intendencia de la localidad en 2027 y que quiere hacerlo dentro de Despierta Chubut. “Somos radicales, por lo tanto estamos dentro del espacio”, afirmó.",
+    "Guajardo dijo que trabaja en alianzas locales que están avanzadas, aunque su formalización depende de la autorización del partido. Aseguró que no le teme a una interna: “A las internas no hay que tenerles miedo”.",
+    "Sobre el actual intendente, Oscar Currilén, de origen justicialista, que manifestó su intención de sumarse al frente, le pareció “correcto” y valoró que haya “libertad de acción para todos”. Aclaró que su situación todavía no está definida, ya que también se mencionó una posible candidatura legislativa.",
+    "Contó que días atrás le transmitió su decisión al gobernador, a quien le dijo que su intención era “100% a fondo”, ya sea en internas o en generales."
+   ],
+   "foto": null,
+   "arte": "cordillera",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-3-20-25-0-guajardo-confirmo-que-competira-por-la-intendencia-dentro-de-despierta-chubut"
+  },
+  {
+   "id": "confiteria-titan-centro-visitantes-patagotitan",
+   "sec": "turismo",
+   "ciudad": "Trelew",
+   "tema": "Patagotitán",
+   "titulo": "Abrió la Confitería Titán en el Centro de Visitantes del Patagotitán, en el acceso norte de Trelew",
+   "bajada": "El emprendimiento de Gabriela Salerno funciona sobre la Ruta 3 y por ahora atiende de 8 a 15.",
+   "cuerpo": [
+    "El Centro de Visitantes del Patagotitán, sobre la Ruta Nacional 3 en el acceso norte de Trelew, suma una propuesta gastronómica: la Confitería Titán, encabezada por Gabriela Salerno, que surgió a partir de la licitación del espacio.",
+    "Salerno contó que ya trabajan en gastronomía con un food truck en la plaza Brown y que este local es un desafío distinto. “Es un riesgo total de un típico emprendedor que quiere siempre un poco más”, dijo. Destacó el paisaje y la tranquilidad del lugar.",
+    "La propuesta apunta tanto a turistas como a vecinos. Por ahora atiende de 8 a 15, para adaptarse a la circulación de turistas y guías. La inauguración formal estaba prevista para este jueves a las 11 y trabajan de manera gradual, con acompañamiento del Municipio, en mejoras como la cartelería.",
+    "Las novedades y promociones se pueden seguir en Instagram, en la cuenta Titán Trelew."
+   ],
+   "foto": "turismo",
+   "arte": "meseta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://canal12web.com/confiteria-titan-abrio-en-el-centro-de-visitantes-del-patagotitan-en-trelew/"
+  },
+  {
+   "id": "cabotaje-dictamen-diputados-treffinger",
+   "sec": "nacionales",
+   "ciudad": "Provincia",
+   "tema": "Cabotaje",
+   "titulo": "Diputados dio dictamen a la reforma del régimen de cabotaje, en un plenario que encabezó Treffinger",
+   "bajada": "El proyecto, con media sanción del Senado, busca bajar los costos logísticos y quedó listo para llegar al recinto.",
+   "cuerpo": [
+    "Un plenario de comisiones de Diputados emitió dictamen favorable a la reforma del régimen de cabotaje y de la marina mercante, que ya tiene media sanción del Senado. Lo encabezó el diputado nacional por Chubut César Treffinger, que preside la comisión de Intereses Marítimos, Fluviales, Pesqueros y Portuarios, junto con las de Transportes y de Presupuesto y Hacienda.",
+    "El proyecto apunta a simplificar procedimientos, promover más competencia entre operadores y reducir costos logísticos, además de aprovechar mejor las vías navegables para el comercio interno. Durante el plenario expuso el secretario de Desregulación, Alejandro Cacace.",
+    "Desde el oficialismo sostienen que la reforma puede tener un impacto significativo en Chubut y la Patagonia, donde las distancias pesan en los costos, y que podría mejorar la conectividad marítima y atraer inversiones. Con el dictamen, el texto queda habilitado para ser debatido en el recinto."
+   ],
+   "foto": "puerto",
+   "arte": "mar",
+   "origen": "https://canal12web.com/treffinger-encabezo-el-plenario-que-dio-dictamen-a-la-reforma-del-regimen-de-cabotaje/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428139/policiales/imagenes_de_una_noche_de_terror_en_comodoro",
-  "https://www.diariojornada.com.ar/428129/policiales/hablo_un_acusado_no_tengo_nada_que_ver_con_este_hecho",
-  "https://www.diariojornada.com.ar/428126/policiales/dos_empleadas_y_un_viaje_de_diez_minutos_al_corazon_del_miedo",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-4-0-31-0-quienes-son-los-invitados-de-andy-kusnetzoff-para-ph-podemos-hablar",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-20-34-0-un-incendio-de-gran-magnitud-en-pecom-obligo-a-desplegar-un-amplio-operativo-en-comodoro",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-20-30-0-torres-entrego-equipamiento-para-la-policia-y-anuncio-50-nuevos-patrulleros-para-trelew",
-  "https://www.elchubut.com.ar/regionales/2026-12-3-20-28-0-se-egresaron-nuevos-efectivos-de-la-policia-en-trelew",
-  "https://canal12web.com/incendio-en-pecom-la-empresa-confirmo-que-el-fuego-fue-contenido-y-que-no-afecto-al-personal/",
-  "https://canal12web.com/comodoro-desplego-equipos-toda-la-madrugada-por-el-incendio-en-pecom/",
-  "https://cholilaonline.ar/2026/12/sanciones-en-malvinas-cuatro-empresas-petroleras.html",
-  "https://cholilaonline.ar/2026/12/claudio-vidal-doble-respaldo-mineria-nacion-adelmo-gabbi.html",
-  "https://cholilaonline.ar/2026/12/cumbre-cgt-fecha-paro-parcial-javier-milei-antes-navidad.html"
+  "https://www.diariojornada.com.ar/428176/deportes/palermo_podria_reemplazar_a_barros_schelotto_en_velez",
+  "https://www.diariojornada.com.ar/428190/deportes/tevez_confirmo_a_roberto_mancini_pablo_sorin_y_patrice_evra_para_su_despedida",
+  "https://www.diariojornada.com.ar/428189/deportes/cristian_medina_de_irse_de_boca_por_la_clausula_de_los_15_millones_al_descenso_y_un_futuro_incierto",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-4-0-53-0-ricardo-darin-fue-distinguido-por-el-gobierno-de-francia",
+  "https://www.elchubut.com.ar/regionales/2026-12-3-20-23-0-el-nuevo-local-de-naldo-recibio-a-numerosos-clientes-con-importantes-ofertas-y-promociones",
+  "https://canal12web.com/el-medanito-fracaso-por-segunda-vez-la-licitacion-petrolera-y-el-gobierno-de-la-pampa-vuelve-a-quedar-bajo-presion/",
+  "https://canal12web.com/incendio-en-pecom-estiman-que-el-fuego-afecto-al-70-de-la-planta-y-provoco-graves-danos-en-comodoro/",
+  "https://cholilaonline.ar/2026/12/presupuesto-2027-santilli-bullrich-bloques-dialoguistas-senado-partidas-universitarias.html",
+  "https://cholilaonline.ar/2026/12/presupuesto-2027-senado-freno-dictamen-negociacion-universitaria.html",
+  "https://cholilaonline.ar/2026/12/salto-de-la-pobreza-argentina-informe-uca-2026.html",
+  "https://cholilaonline.ar/2026/12/cotizacion-dolar-hoy-oficial-banco-nacion-blue-jueves-3-diciembre.html"
  ]
 }
