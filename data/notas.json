@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "banco-chubut-refinanciaciones-23000-millones",
+   "fecha": "2026-12-04T07:06:47-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "El Banco del Chubut superó los $23.000 millones en refinanciaciones de deudas",
+   "bajada": "El presidente de la entidad, Paulino Caballero, repasó los resultados del Programa de Alivio Financiero para trabajadores y jubilados y anticipó un cierre de balance 2026 positivo.",
+   "cuerpo": [
+    "Caballero explicó que el programa nació para enfrentar el aumento de la morosidad por tarjetas de crédito y préstamos de mutuales o cooperativas, que generaban retenciones salariales de hasta el 90% del ingreso líquido de empleados públicos y jubilados. Aclaró que las líneas de refinanciación no tienen fecha de vencimiento y seguirán en la cartera del banco.",
+    "Para extender el beneficio a clientes de otras entidades, la Provincia dispuso una rebaja del 50% en Ingresos Brutos sobre lo refinanciado y la exención del Impuesto de Sellos para los bancos que adhieran. Ya se sumó el Banco Nación, que además atiende de forma presencial a jubilados de ANSES para reorganizar sus deudas.",
+    "El titular del banco destacó también la creación del Fondo de Garantía Provincial junto al Consejo Federal de Inversiones (CFI), que da avales para reducir el riesgo crediticio de las deudas empresariales y sostener el empleo. Señaló que la entidad tiene liquidez para proyectos productivos, con una tasa máxima del 35% en préstamos personales, la línea hipotecaria Casa Propia y asistencia de capital de trabajo para pesca, petróleo, agricultura y ganadería.",
+    "Caballero anticipó que el Banco del Chubut cerrará el ejercicio 2026 con un resultado positivo y superior al del año anterior."
+   ],
+   "arte": "banco",
+   "tema": "Banco del Chubut"
+  },
+  {
    "id": "anabel-pena-despierta-chubut-madryn",
    "fecha": "2026-12-04T06:07:10-03:00",
    "sec": "politica",
@@ -1354,21 +1370,6 @@
    ],
    "arte": "ciudad",
    "tema": "Presupuesto municipal"
-  },
-  {
-   "id": "aerolineas-puerto-madryn-encuentro-aerocomercial",
-   "fecha": "2026-12-02T17:08:10-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Unas 14 aerolíneas analizan nuevas rutas para Puerto Madryn en un encuentro del sector",
-   "bajada": "El VI Encuentro Conjunto de Empresas Aerocomerciales reunió a representantes de compañías nacionales e internacionales para estudiar más frecuencias y destinos.",
-   "cuerpo": [
-    "Puerto Madryn recibió a representantes de unas 14 empresas aerocomerciales en el VI Encuentro Conjunto de Empresas Aerocomerciales, que se desarrolla hasta mañana. Lo organizan la Municipalidad y el Ente Mixto de Promoción Turística, con el acompañamiento del Ministerio de Turismo y Áreas Protegidas y Agencia Chubut.",
-    "El objetivo es sumar frecuencias, incorporar nuevas aerolíneas y posicionar a la ciudad como punto de conexión de la comarca. Se evalúan enlaces más allá de Buenos Aires, como Córdoba, Neuquén y Bahía Blanca. Se presentó además un observatorio con datos de demanda: el mercado regional representa más de 250.000 pasajeros potenciales si se suman Trelew, Rawson, Puerto Pirámides y otras localidades.",
-    "El intendente Gustavo Sastre dijo: \"Estamos contentos y esperanzados de poder incrementar frecuencias y la llegada de nuevas aerolíneas a Puerto Madryn\". Aclaró que todavía no hay fechas definidas, ya que primero las empresas deben evaluar las posibilidades comerciales."
-   ],
-   "arte": "ciudad",
-   "tema": "Conectividad aérea"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
