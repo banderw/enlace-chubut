@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "abel-sastre-fortaleza-deportivo-madryn",
+   "fecha": "2026-12-04T01:06:56-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn perdió solo 4 de sus últimos 50 partidos como local en el Abel Sastre",
+   "bajada": "El Aurinegro sostiene hace dos años y cuatro meses una marca de localía que se volvió una de sus principales fortalezas.",
+   "cuerpo": [
+    "Deportivo Madryn perdió apenas 4 de los últimos 50 partidos que jugó en el estadio Abel Sastre, en un período de dos años y cuatro meses, una regularidad que lo convirtió en un escenario difícil para los visitantes.",
+    "Las derrotas fueron ante Racing de Córdoba (2-1, en febrero de 2025), Ferro Carril Oeste (1-0, el 17 de mayo de 2026, que cortó un invicto de 25 partidos), Colón (2-1, el 5 de julio) y Chaco For Ever (2-1, el 11 de octubre).",
+    "En ese lapso el equipo llegó a las instancias finales de los últimos tres torneos, apoyado en el rendimiento como local y en el respaldo de su gente."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "madryn-concejo-pavimentacion-ciudad-universitaria",
+   "fecha": "2026-12-04T01:06:55-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Concejo de Madryn trata obras de pavimentación y la adhesión a la ley de Ciudad Universitaria",
+   "bajada": "La 22ª sesión ordinaria incluye varios expedientes de pavimentación y un proyecto del bloque Arriba Chubut.",
+   "cuerpo": [
+    "El Concejo Deliberante de Puerto Madryn sesiona este jueves con un temario centrado en la pavimentación de calles de distintos sectores y en el proyecto para adherir a la ley provincial que declara a la ciudad como Ciudad Universitaria.",
+    "Entre las obras bajo la modalidad de obra pública mixta, con participación del Municipio y de los vecinos frentistas, figuran Territorios Nacionales entre Piedrabuena y Bouchard; Río Negro entre Villarino y Fournier; Azcuénaga entre Mitre y Marcos A. Zar; Buenos Aires entre avenida Gales y España; San Luis entre Alem y Villarino, y Colón entre Villarino y Fournier. También hay proyectos con intervención de Vialidad Provincial y la pavimentación de Euclides Argentino More, entre Charles Darwin y Juan Moore.",
+    "El bloque Arriba Chubut propone adherir a la Ley Provincial VIII N.º 160, que declara a Puerto Madryn Ciudad Universitaria, y crear una Mesa Interinstitucional de la Ciudad Universitaria."
+   ],
+   "arte": "ciudad",
+   "tema": "Concejo de Madryn"
+  },
+  {
+   "id": "huemul-ruta-71-los-alerces",
+   "fecha": "2026-12-04T01:06:54-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "Un huemul apareció en la Ruta 71 y fue filmado en el Parque Nacional Los Alerces",
+   "bajada": "El avistaje ocurrió en Punta Mattos. El parque difundió las imágenes y recordó cómo actuar ante la fauna silvestre.",
+   "cuerpo": [
+    "Un huemul cruzó la Ruta 71, en la zona de Punta Mattos del Parque Nacional Los Alerces, y las imágenes fueron difundidas en las redes oficiales del área protegida con la frase «Hay momentos que solo la Patagonia te puede regalar».",
+    "Las autoridades del parque celebraron la aparición de huemules en zonas cordilleranas de Los Alerces, donde mantienen programas específicos de conservación y acciones desplegadas tras los incendios forestales para proteger a esta especie emblemática.",
+    "Desde el parque reiteraron pautas para quienes circulan por rutas y senderos: manejar con precaución porque la fauna puede aparecer de manera imprevista, no cortarles el paso ni invadir su espacio, mantener distancia, fotografiar o filmar sin modificar su conducta y avisar a los guardaparques del avistaje."
+   ],
+   "arte": "cordillera",
+   "tema": "Los Alerces"
+  },
+  {
+   "id": "alerta-amarilla-calor-cordillera-chubut",
+   "fecha": "2026-12-04T01:06:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Alerta amarilla por altas temperaturas en cinco departamentos de la cordillera de Chubut",
+   "bajada": "El Servicio Meteorológico Nacional emitió el aviso para este jueves por la tarde; se esperan valores cercanos o superiores a los 30°C.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por altas temperaturas para sectores de la cordillera de Chubut, vigente durante la tarde de este jueves. El aviso fue difundido por la Subsecretaría de Protección Ciudadana de la provincia.",
+    "Alcanza a los departamentos Cushamen, Futaleufú, Languiñeo, Tehuelches y Río Senguer. Aunque el organismo no precisó los valores máximos, las estimaciones indican que la temperatura podría rondar o superar los 30°C.",
+    "La alerta amarilla implica posibles efectos leves a moderados en la salud, sobre todo en niños, mayores de 65 años y personas con enfermedades crónicas. Se recomienda hidratarse bien, evitar el sol en las horas de mayor temperatura y reducir la actividad física intensa al aire libre.",
+    "También se aconseja prestar atención a síntomas como dolor de cabeza, mareos, debilidad o deshidratación, y consultar a un médico ante cualquier señal de alerta."
+   ],
+   "arte": "cordillera",
+   "tema": "Alerta por calor"
+  },
+  {
    "id": "esquel-segundo-lugar-indice-ciudades",
    "fecha": "2026-12-04T00:07:33-03:00",
    "sec": "ultimas",
@@ -1304,67 +1365,6 @@
    ],
    "arte": "playa",
    "tema": "Seguridad en el mar"
-  },
-  {
-   "id": "natacion-esquel-subcampeon-provincial",
-   "fecha": "2026-12-02T13:08:28-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "La Escuela Municipal de Natación de Esquel fue subcampeona provincial 2026",
-   "bajada": "El equipo local cerró el calendario con 3.834 puntos en la clasificación anual, en una competencia con más de 320 nadadores.",
-   "cuerpo": [
-    "Esquel fue sede, el sábado 28 y el domingo 29 de noviembre, de la última fecha del calendario provincial de natación, en el Natatorio Municipal N° 1. Compitieron más de 320 nadadores de nueve instituciones de la provincia.",
-    "La Escuela Municipal de Natación, con 42 nadadores, se consagró subcampeona provincial 2026 con 3.834 puntos en la clasificación general anual. Además, nueve deportistas del equipo alcanzaron las marcas para pasar a la categoría Federados, y hubo un reconocimiento a los jóvenes que representaron a Chubut en los Juegos Nacionales Evita.",
-    "La organización estuvo a cargo de la Comisión de Padres y Madres de la escuela junto a la Subsecretaría de Deportes municipal. El subsecretario de Deportes valoró que Esquel vuelva a recibir una competencia provincial de esta magnitud y felicitó a nadadores y profesores."
-   ],
-   "arte": "ciudad",
-   "tema": "Natación"
-  },
-  {
-   "id": "mcdonalds-comodoro-apertura-4-diciembre",
-   "fecha": "2026-12-02T13:08:27-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "El primer McDonald’s de Comodoro abre el viernes 4 de diciembre con más de 100 empleos",
-   "bajada": "El local estará en el complejo Costanera Shopping y será el más austral de la cadena en el continente. El acto formal de inauguración será el 10.",
-   "cuerpo": [
-    "El primer McDonald’s de Comodoro Rivadavia abrirá sus puertas este viernes 4 de diciembre en avenida Hipólito Yrigoyen 1450, dentro del complejo Costanera Shopping. Será la primera sucursal de la cadena en Chubut y la más austral del continente. El acto protocolar de inauguración se hará el 10 de diciembre, con directivos de la compañía y autoridades.",
-    "El local tiene 318 metros cuadrados cubiertos y capacidad para 105 personas, con acceso independiente desde la calle. Ofrecerá atención tradicional, AutoMac para pedidos desde el vehículo, McCafé y Playland, un espacio de juegos para chicos.",
-    "La apertura permitirá incorporar a más de 100 trabajadores de la ciudad, principalmente jóvenes que se capacitaron en los últimos meses. «Son más de 100 oportunidades laborales para jóvenes de la ciudad», señaló el franquiciado Claudio Beaulieu, quien definió la apertura como «cumplir un sueño y afrontar un verdadero desafío»."
-   ],
-   "arte": "ciudad",
-   "tema": "Comercio"
-  },
-  {
-   "id": "encuentro-murgas-puerto-madryn",
-   "fecha": "2026-12-02T13:08:26-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Quince murgas de la región se reúnen en Puerto Madryn con tres noches de tablados gratuitos",
-   "bajada": "Las cuatro murgas madrynenses organizan el encuentro, que arranca el viernes 4 con una previa y sigue con entrada libre desde el sábado.",
-   "cuerpo": [
-    "Las cuatro murgas de Puerto Madryn —La Máquina de Hacer Chorizos, La Caterva, Viento en Contra y Murga del Montón— se unieron para organizar un encuentro que recibirá a agrupaciones de Lago Puelo, El Bolsón, Esquel, General Roca y Bahía Blanca, entre otras ciudades. Se espera la llegada de unas 250 personas entre murguistas, familiares y acompañantes.",
-    "La primera cita será el viernes 4 a las 21 con la Previa Murguera, un espectáculo conjunto de Alejandro Balbis y Jesús Fernández con entrada paga (consultas al 280 420 9585). Desde el sábado, el acceso a los tablados en el playón es libre y gratuito. El domingo 6 el tablado compartirá escenario con la Marcha del Orgullo, que prevé llegar cerca de las 22.",
-    "El domingo y el lunes habrá además talleres en la Escuela 750, pensados sobre todo para las murgas participantes: estética murguera con Carolina de Fontana y Matías Braca, comicidad con Julia Pérez, y batería y percusión con Juan Solco y Chompi."
-   ],
-   "arte": "escenario",
-   "tema": "Agenda cultural"
-  },
-  {
-   "id": "simposio-literatura-trelew",
-   "fecha": "2026-12-02T13:08:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew recibe el 47° Simposio Internacional de Literatura con invitados de varios países",
-   "bajada": "El intendente Gerardo Merino encabezó la apertura del encuentro, que se extiende hoy y mañana en tres sedes de la ciudad.",
-   "cuerpo": [
-    "Trelew es sede este miércoles y jueves del XLVII Simposio Internacional de Literatura, que reúne a escritores, investigadores y académicos de Argentina y otros países. La apertura se realizó en el Hotel Aguada, con el intendente Gerardo Merino y autoridades del Instituto Literario y Cultural Hispánico (ILCH), organizador del evento.",
-    "La presidenta del Concejo Deliberante, Claudia Solís, entregó la declaración de Interés Municipal, Cultural y Educativo. Merino destacó que la ciudad reciba un encuentro de alcance internacional con escritores de distintos puntos de Latinoamérica y del país.",
-    "El simposio gira en torno al eje «Literatura, humanidades, ciencias humanas y el rol del intelectual en el Siglo XXI». Las actividades se reparten entre el Hotel Aguada, la Asociación San David y la Biblioteca Popular Agustín Álvarez, con conferencias magistrales, ponencias, presentaciones de libros y mesas de poetas y narradores.",
-    "Participan especialistas de Chile, Brasil, Perú, Canadá, Estados Unidos e Italia, además de autores e investigadores argentinos."
-   ],
-   "arte": "escenario",
-   "tema": "Agenda cultural"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
