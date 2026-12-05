@@ -1,84 +1,13 @@
-{
- "notas": [
-  {
-   "id": "esquel-tu-barrio-vive-baden-festival",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Tu Barrio Vive",
-   "titulo": "Tu Barrio Vive llega al Badén con un festival de música y feria el lunes 7",
-   "bajada": "La Municipalidad de Esquel y la Junta Vecinal organizan una jornada cultural con artistas del barrio y más de 35 puestos de feriantes.",
-   "cuerpo": [
-    "La Municipalidad de Esquel, a través del programa Tu Barrio Vive, realizará el lunes 7 de diciembre, de 17 a 20 horas, un festival cultural en el barrio Badén. La actividad será en el Playón del Centro de Encuentro y combinará música en vivo con una feria de artesanos y emprendedores.",
-    "La propuesta surgió del trabajo conjunto entre la Secretaría de Cultura, la Coordinación de Juntas Vecinales y la comisión del barrio. El intendente Matías Taccetta destacó la importancia de llevar las propuestas culturales a distintos sectores de la ciudad, y Sonia Baliente, del área de Cultura, explicó que el objetivo es descentralizar actividades que suelen concentrarse en el centro.",
-    "Entre los artistas confirmados están Miguel Ibáñez con su banda, Los Cordilleranos, La Chancletera y el grupo Semilla de Malambo. Miguel Motesino, presidente de la Junta Vecinal, contó que ya había más de 40 interesados en la feria y que se prevén 35 puestos con estructura y cerramiento.",
-    "La jornada es abierta a la comunidad y marca el inicio de una iniciativa que el Municipio busca extender a otros barrios durante 2027."
-   ],
-   "foto": "musica",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-4-15-8-0-esquel-tu-barrio-vive-llegara-al-baden-con-un-festival-de-musica-y-feria-organizado-por-la-municipalidad-junto-a-la-junta-vecinal"
-  },
-  {
-   "id": "comodoro-pecom-respaldo-diputados-nacionales",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio en PECOM",
-   "titulo": "Incendio en PECOM: diputados nacionales respaldaron al intendente de Comodoro y gestionan ayuda de Prefectura",
-   "bajada": "Treffinger y Frías se reunieron con Othar Macharashvili y detallaron gestiones ante la Prefectura Naval y Seguridad Nacional.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, y su equipo se reunieron este viernes con los diputados nacionales César Treffinger y Maira Frías, que fueron a expresar su apoyo por la emergencia generada por el incendio en las instalaciones de PECOM.",
-    "El secretario general municipal, Andrés Blanco, explicó que los legisladores generaron vinculaciones con autoridades nacionales, entre ellas la Prefectura Naval. Pidió dejar de lado las diferencias partidarias: \"Debemos evitar mezquindades políticas y trabajar todos juntos en pos de lo mejor para Comodoro\".",
-    "Treffinger detalló las gestiones realizadas ante el prefecto naval nacional, José Guillermo Jiménez Pérez, y el secretario de Seguridad Nacional, Martín Ferlauto. Contó que la Prefectura puso sus recursos y logística a disposición para los análisis solicitados y felicitó a Bomberos Voluntarios, Defensa Civil y las fuerzas que intervinieron en el operativo. Agregó que ahora habrá que avanzar con la remediación ambiental y el saneamiento del sector.",
-    "El Municipio mantiene contacto permanente con la Agencia Federal de Emergencias."
-   ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/respaldo-a-othar-tras-el-incendio-en-pecom-comodoro.html"
-  },
-  {
-   "id": "parques-nacionales-patagonia-emergencia-ignea",
-   "sec": "nacionales",
-   "ciudad": "Patagonia",
-   "tema": "Incendios forestales",
-   "titulo": "Parques Nacionales declaró la emergencia ígnea en la Patagonia hasta abril de 2027 y prohíbe hacer fuego",
-   "bajada": "La medida alcanza a los parques y reservas nacionales de toda la región y prevé denuncia penal y sanciones máximas para quien la incumpla.",
-   "cuerpo": [
-    "La Administración de Parques Nacionales prohibió encender fuego en los parques y reservas nacionales de toda la Patagonia mientras dure la emergencia ígnea, que se extenderá hasta abril de 2027. La única excepción son las instalaciones expresamente habilitadas para cocinar en campamentos organizados por prestadores turísticos autorizados, pobladores, propiedades privadas y otros emprendimientos turísticos.",
-    "Además, cualquier uso del fuego en el resto de las áreas protegidas, fuera de los espacios habilitados, requerirá el aval previo de la Dirección de Lucha contra Incendios Forestales y Emergencias.",
-    "El endurecimiento responde a los pronósticos del Servicio Meteorológico Nacional, que advierte sobre fenómenos intensos ligados a El Niño durante el verano 2026-2027, lluvias por debajo de lo normal y temperaturas superiores a los registros históricos, una combinación que eleva el peligro de incendios forestales.",
-    "Ante cualquier infracción en el uso del fuego dentro de las áreas protegidas se radicará la denuncia penal y se aplicarán las sanciones máximas previstas durante todo el período de emergencia."
-   ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/alerta-maxima-en-la-patagonia-prohiben-hacer-fuego-en-parques-nacionales.html"
-  },
-  {
-   "id": "trelew-expo59-fundacion-patagonia-tercer-milenio",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Educación",
-   "titulo": "Expo59: alumnos de la Escuela 759 exponen sus obras en la Fundación Patagonia Tercer Milenio",
-   "bajada": "La muestra reúne dibujos, pinturas, collages y objetos y forma parte de un trabajo conjunto que cumple cinco años.",
-   "cuerpo": [
-    "Quedó inaugurada este viernes por la tarde una muestra de trabajos de alumnos de la Escuela Nº 759 en la Fundación Patagonia Tercer Milenio. La exposición reúne producciones de distintas disciplinas artísticas, entre ellas dibujos, pinturas, collages y objetos.",
-    "En la apertura estuvieron los profesores Florencia Paolini, Juan Díaz y José Luis Urrutia, quienes compartieron detalles del proceso de gestación de la muestra.",
-    "La propuesta forma parte de las actividades que la escuela y la fundación desarrollan juntas desde hace cinco años, con el arte y la producción de los estudiantes como protagonistas."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.diariojornada.com.ar/428235/magazine/se_inauguro_la_expo59_en_la_fundacion_patagonia_3m"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428232/policiales/murio_una_motociclista_tras_chocar_con_otra_moto",
-  "https://www.diariojornada.com.ar/427941/internacional/espana_el_pp_y_vox_superan_la_mayoria_absoluta_del_parlamento",
-  "https://www.diariojornada.com.ar/427921/internacional/venezuela_tendra_elecciones_presidenciales_en_2027",
-  "https://www.elchubut.com.ar/rawson/2026-12-4-18-0-0-el-mini-hospital-de-playa-union-ampliara-las-guardias-medicas-y-sumara-atencion-las-24-horas",
-  "https://www.elchubut.com.ar/rawson/2026-12-4-17-58-0-el-club-la-ribera-avanza-con-la-instalacion-de-cuatro-torres-de-iluminacion",
-  "https://www.elchubut.com.ar/nota/2026-12-4-17-12-0-cristiano-ronaldo-cada-vez-mas-cerca-de-los-1000-goles",
-  "https://cholilaonline.ar/2026/12/mini-hospital-de-playa-union-atencion-24-horas-verano.html",
-  "https://cholilaonline.ar/2026/12/fuerte-defensa-de-la-cgt-explicaron-por-que-el-paro-dura-solo-4-horas.html"
- ]
-}
+{"notas":[
+{"id":"fiesta-nacional-cordero-madryn-febrero-2027","sec":"turismo","ciudad":"Puerto Madryn","tema":"Temporada Madryn","titulo":"La Fiesta Nacional del Cordero vuelve a Puerto Madryn del 19 al 21 de febrero de 2027","bajada":"Se realizará en la zona sur de la ciudad, con la organización conjunta de la UOM, el Club de Equitación, el Centro Tradicionalista y el Puerto Madryn Rugby Club.","cuerpo":["La Fiesta Nacional del Cordero tendrá una nueva edición en Puerto Madryn los días 19, 20 y 21 de febrero de 2027. El anuncio se hizo durante el lanzamiento oficial de la temporada de verano, realizado en el Ecocentro con autoridades municipales y provinciales.","El evento surge del trabajo conjunto entre la Unión Obrera Metalúrgica, el Club de Equitación, el Centro Tradicionalista y el Puerto Madryn Rugby Club, y se llevará adelante en la zona sur de la ciudad.","El intendente Gustavo Sastre sostuvo que es una fiesta que identifica a los madrynenses y que querían que volviera. Explicó que durante años el principal problema fue encontrar un lugar adecuado, y que la unión de las cuatro entidades permitió resolverlo."],"foto":"fiesta","arte":"escenario","origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-4-13-32-0-este-verano-vuelve-la-fiesta-nacional-del-cordero"},
+{"id":"pecom-ambiente-sano-quimicos-sin-datos","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Incendio PECOM","titulo":"Incendio en PECOM: una especialista calificó de \"gravísima\" la falta de datos sobre los químicos quemados","bajada":"Antonella Risso, de la consultora Ambiente Sano, pidió a los vecinos registrar por escrito cualquier síntoma que puedan vincular con una exposición.","cuerpo":["Antonella Risso, integrante de la consultora Ambiente Sano, consideró \"gravísima\" la falta de precisiones sobre los productos químicos alcanzados por el incendio en la planta de PECOM. Según explicó, sin saber qué sustancias había almacenadas ni en qué volúmenes —entre ellas el tolueno, además del monóxido de carbono y el material particulado liberado— es imposible dimensionar la toxicidad real del aire.","\"No sabemos qué estamos respirando. Si no saben qué tienen en una planta de químicos, no merece estar habilitada\", afirmó. La especialista advirtió que las irregularidades en el manejo de la información podrían derivar en múltiples causas judiciales contra la empresa.","Risso detalló que los olores que llegan por oleadas responden al desplazamiento de una pluma de contaminación, y pidió a la población estar atenta a señales compatibles con una exposición química. Recomendó dejar constancia escrita y médica de cada malestar: \"En un mes la gente se va a olvidar de lo que siente; lo mejor es anotarlo y documentarlo bien\"."],"foto":"incendioforestal","arte":"humo","origen":"https://cholilaonline.ar/2026/12/incendio-pecom-gravisima-falta-datos-quimicos-quemados-causas-judiciales.html"},
+{"id":"pecom-barria-actuaciones-escribano-carta-documento","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Incendio PECOM","titulo":"PECOM: el Municipio de Comodoro hizo presentaciones con escribano y carta documento y promete \"ir a fondo\"","bajada":"El secretario de Economía, Fernando Barría, dijo que la empresa \"tiene que dar muchas respuestas todavía\" y que se actúa en coordinación con la Provincia.","cuerpo":["El secretario de Economía y Finanzas de Comodoro Rivadavia, Fernando Barría, confirmó que el Municipio ya concretó las primeras presentaciones formales por el incendio en PECOM, mediante escribano público y carta documento. \"Vamos a ir a fondo con esto\", aseguró.","Sobre la reunión con representantes de la firma, opinó que persisten interrogantes sin aclarar: \"La impresión es que tienen que dar muchas respuestas todavía\". Precisó que estas actuaciones permiten formalizar la intervención municipal en la investigación, en coordinación con el Gobierno provincial por las distintas jurisdicciones alcanzadas por el siniestro. \"Estamos firmes en encontrar responsabilidades\", enfatizó.","En la misma entrevista, Barría analizó el proyecto de Presupuesto municipal y advirtió que el incremento estimado se ubica entre seis y ocho puntos por debajo de la inflación, lo que implica una pérdida real de recursos. Lo atribuyó al recorte de transferencias nacionales y a la evolución de la coparticipación."],"foto":"edificio","arte":"ciudad","origen":"https://cholilaonline.ar/2026/12/barria-confirmo-actuaciones-escribano-incendio-pecom-reclamo-respuestas.html"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/428235/magazine/se_inauguro_la_expo59_en_la_fundacion_patagonia_tercer_milenio",
+"https://www.diariojornada.com.ar/427915/internacional/un_cardenal_destaco_que_leon_xiv_sigue_el_legado_de_francisco",
+"https://www.diariojornada.com.ar/427911/internacional/elecciones_en_espana_sanchez_y_feijoo_ya_votaron_en_una_jornada_clave",
+"https://www.diariojornada.com.ar/427870/internacional/denunciaron_a_vladimir_putin_en_la_justicia_argentina_por_crimenes_de_lesa_humanidad",
+"https://cholilaonline.ar/2026/12/campeonato-patagonico-de-triatlon-en-trelew-segunda-fecha.html",
+"https://cholilaonline.ar/2026/12/accidente-fatal-en-trelew-murio-mujer-choque-motos.html"
+]}
