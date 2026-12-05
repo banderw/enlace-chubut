@@ -1,113 +1,71 @@
 {
  "notas": [
   {
-   "id": "corte-agua-doradillo-trabajos-electricos",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Servicios",
-   "titulo": "Cortarán el bombeo de agua al Parque Ecológico El Doradillo por trabajos eléctricos",
-   "bajada": "La interrupción será este sábado de 7 a 14 aproximadamente, por el montaje de un nuevo tablero en el Parque Industrial Pesado.",
+   "id": "mesa-patagonica-sanidad-animal-ganaderia",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Ganadería",
+   "titulo": "Chubut, Santa Cruz y Río Negro acordaron crear una Mesa Patagónica de Sanidad Animal",
+   "bajada": "El encuentro, pedido por el Gobierno del Chubut a Nación, se hizo en la Sociedad Rural de Comodoro Rivadavia y abordó sarna ovina, depredadores y guanaco.",
    "cuerpo": [
-    "Servicoop informó que hoy personal de la Cooperativa montará un nuevo tablero general de baja tensión en inmediaciones de la empresa Murchison, en el Parque Industrial Pesado de Puerto Madryn.",
-    "Para hacer el trabajo hay que cortar el suministro eléctrico en el Centro de Distribución y Subestación N°45. Eso afecta a la estación presurizadora, por lo que el bombeo de agua potable hacia el Parque Ecológico El Doradillo quedará interrumpido de 7 a 14 horas, aproximadamente.",
-    "Se pidió a los usuarios que residen en El Doradillo hacer un uso responsable del agua para sostener los niveles de reserva de sus domicilios."
+    "Autoridades de Chubut, Río Negro y Santa Cruz, representantes regionales del SENASA y entidades de productores se reunieron en la Sociedad Rural de Comodoro Rivadavia para analizar los problemas de la producción ganadera. La convocatoria fue de la Secretaría de Agricultura, Ganadería y Pesca de la Nación, a pedido del Gobierno del Chubut.",
+    "La reunión fue encabezada por el subsecretario de Agricultura y Ganadería de la Nación, Manuel Chiappe, y tuvo como anfitrión al ministro de Producción chubutense, Julio Kresteff. Se trataron la sanidad animal, con foco en erradicar la sarna ovina, el piojo y el melófago, el impacto de los depredadores y la situación del guanaco.",
+    "Como resultado, se acordó avanzar en una Mesa Patagónica de Sanidad Animal, con representantes de las provincias, organismos nacionales, SENASA, productores y colegios veterinarios, para articular el trabajo de las Comisiones Provinciales de Sanidad Animal.",
+    "Santa Cruz presentó los avances de su plan de aprovechamiento del guanaco, mientras que Chubut y Río Negro propusieron avanzar en relevamientos y censos como parte de sus propios esquemas."
    ],
-   "foto": "agua",
+   "foto": "campo",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "meseta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-5-10-27-0-chubut-fue-sede-de-un-encuentro-patagonico-centrado-en-la-produccion-ganadera"
+  },
+  {
+   "id": "madryn-extranjeros-padron-municipal",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Elecciones 2027",
+   "titulo": "Madryn: los extranjeros pueden empadronarse hasta el 21 de diciembre para votar",
+   "bajada": "Podrán elegir intendente, viceintendente y concejales. El trámite se hace en el Tribunal Electoral Municipal, en Fontana 236.",
+   "cuerpo": [
+    "El Tribunal Electoral Municipal de Puerto Madryn convocó a los extranjeros residentes a inscribirse en el padrón especial para las elecciones municipales. Podrán votar intendente, viceintendente y los 12 concejales titulares con sus suplentes. El plazo vence el 21 de diciembre, en coincidencia con el calendario electoral provincial.",
+    "Quienes quieran anotarse deben presentarse con su DNI, documentación que acredite domicilio en la ciudad y los certificados que prueben el cumplimiento de los requisitos constitucionales. Cada caso será evaluado de manera particular. Las oficinas están en Fontana 236, de lunes a viernes de 8 a 13, y este sábado atenderán de 10 a 14.",
+    "Duarte adelantó que los electores extranjeros tendrán una boleta con solo las categorías municipales y que se habilitarían entre cuatro y cinco mesas, posiblemente en la Escuela N.º 7726, como en elecciones anteriores.",
+    "El Tribunal también define un convenio con las autoridades electorales provinciales y buscará recibir la documentación de los partidos y oficializar las listas municipales. Además, el 20 de diciembre habrá las últimas elecciones vecinales del año, en tres barrios."
+   ],
+   "foto": "elecciones",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-5-9-16-0-corte-de-agua-en-la-zona-norte-de-la-ciudad"
+   "origen": "https://www.diariojornada.com.ar/428248/magazine/madryn_convocan_a_extranjeros_a_empadronarse_para_sufragar"
   },
   {
-   "id": "bailarinas-trelew-campeonas-nacionales-reggaeton",
+   "id": "madryn-marcha-orgullo-ocupamos-todos-los-espacios",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Danzas urbanas",
-   "titulo": "Una academia de Trelew se coronó campeona nacional de Reggaeton en Mar del Plata",
-   "bajada": "Es la cuarta vez que el grupo que dirige la profesora Iara Tartara Pacheco gana el primer lugar en el encuentro nacional de Danzas Urbanas.",
-   "cuerpo": [
-    "En Mar del Plata se realizó un encuentro nacional de Danzas Urbanas y la representación de Trelew obtuvo el máximo galardón en la categoría Reggaeton. La academia que dirige la profesora Iara Tartara Pacheco logró así por cuarta vez el primer puesto entre delegaciones de todo el país.",
-    "Durante la competencia presentaron cuatro coreografías. Viajaron 34 bailarinas, que mostraron capacidad y talento a lo largo del evento."
-   ],
-   "foto": "fiesta",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-20-47-0-bailarinas-de-trelew-campeonas-nacionales"
-  },
-  {
-   "id": "galardon-melipalense-2026-esquel",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Cultura",
-   "titulo": "Esquel vivió la primera noche del Galardón Melipalense 2026, tras 31 años",
-   "bajada": "La distinción reconoció la trayectoria de personas e instituciones que enriquecen la cultura de la ciudad.",
-   "cuerpo": [
-    "Esquel vivió la primera noche del Galardón Melipalense 2026, que después de 31 años reconoció la trayectoria de quienes contribuyeron y siguen enriqueciendo la cultura local. Fue una velada de mucha emoción y alegría.",
-    "Los primeros galardonados fueron el Grupo Melipal, la Escuela de Danzas María Teresa Fernández M. y el Instituto Integral de Arte de Berta «Cuqui» Calderón de Anselmo. Hubo además un reconocimiento generacional a la familia Tapia.",
-    "En música fueron distinguidos Félix Baliente, Eduardo Paillacán y Agustín Cristiani; en artesanías, Helmut Thumann. Entre las instituciones socioculturales estuvieron el Museo Lituano Olgbrun, el Grupo Joven Ceferino, la Asociación Sirio Libanesa, El Pacheco (Bandi2) y No a la Mina.",
-    "También fueron reconocidos María Marta Novella, Jorge Oriola y Sergio Sepiurka en Literatura e Investigación; Margot Montuenga y José Bastía en Artes Visuales; Daniel García en Artes Escénicas; Guillermo Glass en Audiovisuales; y Néstor Camino y Néstor Martínez por su trayectoria cultural. En Cultura popular se distinguió a la Fiesta del Carrero y a la Junta vecinal de Río Percy."
-   ],
-   "foto": "teatro",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-4-20-40-0-noche-del-galardon-melipalense-2026"
-  },
-  {
-   "id": "caps-playa-union-guardias-24-horas",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Salud",
-   "titulo": "El centro de salud de Playa Unión ampliará las guardias y tendrá atención 24 horas algunos días",
-   "bajada": "El CAPS reforzará la cobertura desde diciembre para responder a la mayor demanda de la temporada de verano.",
-   "cuerpo": [
-    "El Centro de Atención Primaria de la Salud (CAPS) de Playa Unión extenderá los horarios de sus guardias médicas desde diciembre y contará con atención las 24 horas en determinados días, ante el aumento de la demanda en verano.",
-    "Este año el centro incorporó guardias de lunes a viernes de 17 a 00 y, los fines de semana y feriados, de 8 a 00. Esto amplió la cobertura habitual, de lunes a viernes de 8 a 17, con consultorio de médicos y enfermeros.",
-    "Lo explicó la doctora María Cecilia Patriarca, jefa del Departamento Médico del Hospital Santa Teresita: con la ampliación se reforzará la presencia de profesionales durante la temporada estival."
-   ],
-   "foto": "hospital",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-20-39-0-el-mini-hospital-de-playa-union-ampliara-las-guardias-medicas-y-atencion-24-horas"
-  },
-  {
-   "id": "trelew-allanamiento-tiro-federal-marihuana-armas",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Narcomenudeo",
-   "titulo": "Trelew: cuatro detenidos y más de 1,4 kilos de marihuana secuestrados en el barrio Tiro Federal",
-   "bajada": "El allanamiento, en una causa por robo agravado, también permitió incautar 12 plantas de cannabis y dos armas de fuego.",
-   "cuerpo": [
-    "Dos mujeres y dos hombres, todos mayores de edad, fueron detenidos en Trelew tras un allanamiento el jueves 3 de diciembre, cerca del mediodía, en una vivienda de calle José Ingenieros al 400, barrio Tiro Federal. Lo realizó la División Policial de Investigaciones por disposición de la Oficina Judicial, en una causa por robo doblemente agravado, cometido en poblado, en banda y con arma de fuego.",
-    "Los efectivos secuestraron una pistola Bersa calibre 9 milímetros y una escopeta con sus cartuchos. También hallaron sustancias preparadas para su venta al menudeo, por lo que intervino la División Drogas Peligrosas y Leyes Especiales, que secuestró 1.459,5 gramos de marihuana en cigarrillos y envoltorios, además de 12 plantas de cannabis.",
-    "La Policía estimó el material en unos 15 millones de pesos. Los cuatro quedaron detenidos por presunta infracción a la ley nacional de estupefacientes y este viernes por la mañana se realizó la audiencia de control de detención y formalización de cargos en el Tribunal Federal, con la Fiscalía Federal de Rawson a cargo."
-   ],
-   "foto": "cannabis",
-   "arte": "noche",
-   "origen": "https://canal12web.com/trelew-un-allanamiento-en-el-barrio-tiro-federal-termino-con-cuatro-detenidos-y-el-secuestro-de-marihuana-y-armas/"
-  },
-  {
-   "id": "abech-final-brown-madryn-quinto-partido",
-   "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Básquet ABECh",
-   "titulo": "Brown y Madryn definen hoy al campeón del Clausura de la ABECh en el Benito García",
-   "bajada": "La serie final llega 2 a 2 y el quinto partido se juega desde las 21.30 en el gimnasio Benito García.",
+   "tema": "Marcha del Orgullo",
+   "titulo": "Puerto Madryn será sede de la 8.ª Marcha Provincial del Orgullo bajo el lema \"Ocupamos todos los espacios\"",
+   "bajada": "Marcela Pérez Bogado, de la Fundación Transformar Futuro, convocó a toda la ciudadanía a sumarse a la movilización.",
    "cuerpo": [
-    "Guillermo Brown y Deportivo Madryn jugarán este sábado, desde las 21.30, el quinto y último partido de la final del Torneo Clausura de la Asociación de Básquet del Este del Chubut. Brown tiene la ventaja de la localía y buscará el bicampeonato tras haber ganado el Apertura; Madryn quiere volver a levantar un trofeo después de dos años sin títulos.",
-    "La serie empezó con triunfo de Madryn 91-84 en el Benito García. Brown igualó con un 101-91 en dos suplementarios, con 28 puntos y siete triples de Catriel Aredes. En el Luján Barrientos, Madryn ganó 80-73 el tercero y quedó a un paso del título.",
-    "En el cuarto, Brown remontó una desventaja de 15 puntos y ganó 80-75, con 17 de Augusto Rossi y de Lucas Manitta y 22 de Nicolás Rodríguez para Madryn. Con dos victorias para cada uno, todo se define en una sola noche."
+    "Con vistas a la 8.ª Marcha Provincial del Orgullo en Puerto Madryn, Marcela Pérez Bogado, referente de la Fundación Transformar Futuro, convocó a la ciudadanía a participar. Explicó que el lema de este año, \"Ocupamos todos los espacios\", busca mostrar la presencia cotidiana del colectivo LGBTQ+ en todos los ámbitos y desarmar estigmas.",
+    "\"Estamos en todos los lugares y luchamos fundamentalmente por los derechos humanos\", afirmó. Anunció además que los padrinos de esta edición son Ian Rubéi y Morena Gómez, reconocidos por impulsar uno de los primeros espacios locales de acompañamiento.",
+    "Pérez Bogado destacó el trabajo con niñeces y juventudes e invitó en particular a sindicatos y trabajadores de la educación. Aclaró que no hace falta integrar el colectivo para sumarse y ayudar a portar la bandera arcoíris de 40 metros que encabezará parte de la columna."
    ],
-   "foto": "basquet",
-   "arte": "cancha",
-   "origen": "https://canal12web.com/brown-y-madryn-van-por-el-titulo-este-sabado-se-define-el-campeon-de-la-abech/"
+   "foto": "plaza",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428250/magazine/ocupamos_todos_los_espacios_aseguro_marcela_perez_bogado"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428247/politica/un_diputado_de_lla_destaco_el_impacto_de_la_reforma_en_el_empleo",
-  "https://www.madrynahora.com/chubut/accidente-en-playa-union-una-mujer-resulto-herida-tras-chocar-y-quedar-atrapada-en-su-auto/",
-  "https://canal12web.com/el-clima-en-chubut-este-sabado-calor-viento-y-posibles-tormentas/",
-  "https://canal12web.com/sierra-grande-identificaron-el-cuerpo-del-hombre-hallado-enterrado-en-una-estacion-de-servicio-abandonada/",
-  "https://cholilaonline.ar/2026/12/crisis-en-las-jugueterias-frenan-aumentos-para-salvar-la-navidad.html",
-  "https://cholilaonline.ar/2026/12/boom-de-empleo-en-el-norte-avanza-la-reforma-de-biocombustibles.html",
-  "https://cholilaonline.ar/2026/12/escandalo-hotesur-asi-funcionaba-la-millonaria-ruta-del-lavado-k.html",
-  "https://cholilaonline.ar/2026/12/tension-en-neuquen-cerraron-alianzas-y-lla-pelea-por-su-formula.html"
+  "https://www.diariojornada.com.ar/428254/economia/chubut_fue_sede_de_un_encuentro_patagonico_centrado_en_la_produccion_ganadera",
+  "https://www.elchubut.com.ar/regionales/2026-12-5-10-47-0-parques-nacionales-declaro-la-emergencia-ignea-en-toda-la-patagonia-y-prohibio-el-uso-del-fuego-hasta-abril-de-2027",
+  "https://www.elchubut.com.ar/policiales/2026-12-5-10-34-0-una-mujer-resulto-herida-en-un-fuerte-choque-durante-la-madrugada-en-playa-union",
+  "https://www.elchubut.com.ar/regionales/2026-12-5-10-54-0-el-coro-huanguelen-cerro-su-ciclo-2026-con-un-concierto-en-la-legislatura-del-chubut",
+  "https://www.eldiarioweb.com/2026/12/parques-nacionales-declaro-la-emergencia-ignea-en-la-patagonia/",
+  "https://www.eldiarioweb.com/2026/12/el-70-de-las-industrias-necesito-credito-y-la-mitad-no-logro-concretarlo/",
+  "https://www.eldiarioweb.com/2026/12/putin-rechazo-la-invitacion-de-trump-y-no-viajara-a-la-cumbre-del-g20-en-miami/",
+  "https://www.eldiarioweb.com/2026/12/boca-se-prepara-para-enfrentar-a-rosario-central/",
+  "https://canal12web.com/putin-rechazo-la-invitacion-de-trump-y-no-participara-de-la-cumbre-del-g20-en-estados-unidos/",
+  "https://canal12web.com/la-premier-league-tendra-una-intensa-jornada-de-sabado-con-siete-partidos/",
+  "https://cholilaonline.ar/2026/12/golpe-al-narcomenudeo-en-trelew-caen-cuatro-con-drogas-y-armas.html",
+  "https://cholilaonline.ar/2026/12/choque-en-playa-union-rescataron-a-una-mujer-atrapada.html",
+  "https://cholilaonline.ar/2026/12/chubut-fue-sede-de-un-encuentro-patagonico-centrado-en-la-produccion-ganadera.html",
+  "https://cholilaonline.ar/2026/12/tension-en-los-mercados-el-riesgo-electoral-frena-al-dolar-y-al-merval.html"
  ]
 }
