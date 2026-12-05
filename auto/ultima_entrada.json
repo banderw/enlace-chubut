@@ -1,44 +1,15 @@
-{
- "notas": [
-  {
-   "id": "handball-clausura-semifinales-formativas-madryn",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Handball",
-   "titulo": "El Clausura de handball define las semifinales de formativas en Puerto Madryn",
-   "bajada": "Este sábado, el gimnasio de la Escuela 790 recibe los cruces de Menores y Cadetes, y el domingo sigue la fase regular de Mayores en Trelew.",
-   "cuerpo": [
-    "El Torneo Clausura de la Asociación de Handball del Valle entra en su etapa definitoria. Este sábado, el gimnasio de la Escuela Nº 790 de Puerto Madryn será sede de las semifinales de Menores y Cadetes, en las ramas femenina y masculina.",
-    "En Menores femenino jugarán Kaizen ante Grilli y APEF frente a Cumehue; en Menores masculino, APEF contra Kaizen y Cumehue ante Grilli. En Cadetes femenino se enfrentarán Kaizen con Independiente y APEF con Austral, mientras que en varones lo harán Kaizen con Independiente y Austral con Cumehue.",
-    "La actividad continuará el domingo en el Santuario «Nuestra Señora de la Paz», del barrio San Martín de Trelew, con los partidos que completan la fase regular de Mayores, masculino y femenino. Las semifinales de esa categoría se jugarán el martes 8 en la misma sede, con horarios a confirmar."
-   ],
-   "foto": null,
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-4-20-28-0-el-torneo-clausura-entra-en-la-recta-de-las-semifinales-en-formativas"
-  },
-  {
-   "id": "camwy-kayak-botera-plan-galina-gaiman",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "tema": "Plan Galina",
-   "titulo": "El Club Camwy Kayak de Gaiman inauguró una botera para guardar sus embarcaciones",
-   "bajada": "La obra se hizo en el marco del Plan Galina y suma infraestructura para la práctica del canotaje en la localidad.",
-   "cuerpo": [
-    "En el marco del Plan Galina, impulsado por el Gobierno del Chubut, se inauguró en el Club Camwy Kayak una botera destinada al resguardo de las embarcaciones que se usan para el canotaje.",
-    "Los trabajos incluyeron la construcción del espacio, cerramientos laterales y portones de acceso, el piso y una instalación eléctrica con iluminación. Según se indicó, las mejoras permiten cuidar mejor el equipamiento y desarrollar la actividad en mejores condiciones.",
-    "Estuvieron en la inauguración el presidente de Chubut Deportes, Milton Reyes; el gerente general, Mariano Ferro; el gerente legal, Federico Landau; la directora de Deportes de Gaiman, Noelia Bragoli, y el intendente interino, Raúl Ferrero. El Plan Galina acompaña el fortalecimiento de la infraestructura deportiva en distintos puntos de la provincia, en articulación con los municipios."
-   ],
-   "foto": "obra",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-4-20-26-0-camwy-inauguro-una-botera-para-fortalecer-la-practica-del-canotaje"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428241/politica/parques_nacionales_declaro_la_emergencia_ignea_en_la_patagonia",
-  "https://www.diariojornada.com.ar/428242/politica/milei_califico_de_delincuente_al_jefe_del_observatorio_social_de_la_uca_por_el_dato_de_la_pobreza",
-  "https://www.diariojornada.com.ar/428243/politica/el_respaldo_de_los_presidentes_del_mercosur_a_argentina_en_el_conflicto_por_las_islas_malvinas",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-4-14-2-0-argentina-de-pelicula-proyectara-chay-buenos-aires",
-  "https://www.elchubut.com.ar/deportes/2026-12-4-20-27-0-gran-arranque-de-uzcudun-y-loskin-en-el-sudamericano"
- ]
-}
+{"notas":[
+{"id":"frigorifico-trevelin-reactivacion","sec":"ultimas","ciudad":"Trevelin","tema":"Frigorífico Trevelin","titulo":"Apuran la reactivación del frigorífico de Trevelin, que volvería a faenar en 2027","bajada":"Un grupo inversor llegará la semana próxima para poner a punto la planta, con la idea de reabrir en febrero o marzo de 2027 y reincorporar a unos 60 operarios.","cuerpo":["Los inversores que reactivarán el frigorífico Dicasur de Trevelin llegarán a la zona la semana entrante para comenzar con la puesta a punto de las instalaciones. El objetivo es iniciar la producción en febrero o marzo de 2027.","Una persona cercana a la planta señaló que el equipamiento está completo y que solo hace falta revisarlo para constatar su funcionamiento. El grupo empresario planea ofrecer la reincorporación de los aproximadamente 60 trabajadores que se desempeñaron hasta el cierre, hace un año, y no descarta sumar más personal según el volumen de producción que estiman.","La faena se destinaría al mercado zonal, aunque el propósito principal es la exportación a Europa, como ocurría años atrás. La inversión llega tras los contactos y reuniones que mantuvo en Buenos Aires el intendente de Esquel, Matías Taccetta.","Mientras tanto, las carnicerías de Esquel y Trevelin se abastecen con carne de otras localidades, como Dolavon y 28 de Julio, porque no hay un frigorífico habilitado ni mataderos cercanos."],"foto":"campo","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"valle","origen":"https://www.diariojornada.com.ar/428246/magazine/apuran_la_reactivacion_del_frigorifico_de_trevelin"},
+{"id":"trelew-presupuesto-2027-montes-concejales","sec":"politica","ciudad":"Trelew","tema":"Presupuesto 2027","titulo":"Concejales de Trelew analizaron el Presupuesto 2027 con el secretario de Planificación","bajada":"Julián Montes y equipos técnicos del Municipio se reunieron con los ediles para revisar la parte del proyecto que corresponde a Planificación y Desarrollo Urbano.","cuerpo":["Concejales de Trelew mantuvieron una reunión de trabajo con el secretario de Planificación y Desarrollo Urbano, Julián Montes, y equipos técnicos del Municipio, en el marco del tratamiento del Presupuesto Municipal para el ejercicio 2027.","El encuentro forma parte del análisis del proyecto que está bajo consideración del Concejo Deliberante y que contempla las previsiones económicas y administrativas de la gestión para el próximo año.","La participación de Montes se enmarcó en la revisión de los aspectos de su secretaría, una de las áreas del Ejecutivo municipal que interviene en la planificación de las políticas y proyectos vinculados con el crecimiento y la organización de la ciudad."],"foto":"reunion","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-4-21-9-0-el-secretario-montes-se-reunio-con-concejales-por-el-presupuesto-2027"},
+{"id":"gaiman-marlen-rodriguez-recta-final","sec":"politica","ciudad":"Gaiman","tema":"Elecciones municipales","titulo":"Marlén Rodríguez cierra la campaña en Gaiman con recorridas barriales","bajada":"La candidata a intendenta por Renovación y Desarrollo dijo que llega con expectativas a las elecciones municipales del 13 de diciembre.","cuerpo":["A poco más de una semana de las elecciones municipales del 13 de diciembre, la concejal y candidata a intendenta de Gaiman por Renovación y Desarrollo, Marlén Rodríguez, aseguró que transita la recta final de la campaña con expectativas, manteniendo el contacto con los vecinos mediante recorridas por los barrios, reuniones y actividades de su equipo.","Rodríguez señaló que, pese al poco tiempo disponible, siguen visitando distintos sectores de la localidad y recibiendo inquietudes de los habitantes. También destacó la participación de jóvenes y su interés en sumarse a las propuestas del espacio. \"Estamos con muchas expectativas y seguimos en contacto con el vecino, charlando y sumando ideas\", expresó.","La candidata reconoció que una de las dificultades de esta etapa es llegar a todos los barrios por los pocos días que restan. Explicó que su equipo está integrado mayoritariamente por jóvenes que, además de la campaña, tienen otras responsabilidades, y que mantienen abierto un local partidario y usan las redes sociales para comunicarse."],"foto":"elecciones","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-4-21-8-0-marlen-rodriguez-apuesta-al-contacto-con-los-vecinos-en-la-recta-final-de-la-campana"},
+{"id":"dolavon-diplomatura-gestion-publica-utn","sec":"ultimas","ciudad":"Dolavon","tema":"Capacitación municipal","titulo":"Agentes municipales de Dolavon terminaron la Diplomatura en Gestión Pública Local","bajada":"La UTN Facultad Regional Chubut dictó la formación a pedido del Municipio y entregó los certificados en una jornada de cierre.","cuerpo":["La Facultad Regional Chubut de la Universidad Tecnológica Nacional, a través de su Secretaría de Extensión y Vinculación Tecnológica, culminó el dictado de la Diplomatura en Gestión Pública Local y Políticas Públicas destinada a agentes del Municipio de Dolavon. La propuesta busca fortalecer las capacidades de los equipos municipales y contribuir a la profesionalización de la administración pública local.","En la jornada de cierre se presentaron los proyectos finales y se entregaron los certificados. Participaron el secretario de Extensión, Mariano Bariffuzza, el subsecretario de Vinculación Tecnológica, Emanuel Rodríguez, y el coordinador de la diplomatura, Leandro García Pasik, junto al intendente interino de Dolavon, Leonardo Reuque.","La iniciativa surgió de una demanda del propio Municipio y fue diseñada para brindar herramientas a quienes trabajan en la gestión pública local."],"foto":"universidad","arte":"escuela","origen":"https://www.elchubut.com.ar/regionales/2026-12-4-20-59-0-culmino-diplomatura-en-gestion-publica-local-y-politicas-publicas-en-dolavon"},
+{"id":"playa-union-choque-mujer-atrapada","sec":"policiales","ciudad":"Playa Unión","tema":"Siniestros viales","titulo":"Playa Unión: una mujer fue rescatada por bomberos tras chocar contra un auto estacionado","bajada":"El hecho ocurrió de madrugada en la avenida José Hernández al 750; la conductora fue trasladada al Hospital Santa Teresita.","cuerpo":["Una mujer resultó herida en un accidente de tránsito ocurrido alrededor de las 03:30 de este sábado en la avenida José Hernández al 750, en Playa Unión. Por causas que se investigan, un Chevrolet chocó contra un Nissan que estaba estacionado y terminó montado sobre el otro vehículo, con su conductora atrapada en el interior.","Acudieron personal policial y dos dotaciones de Bomberos Voluntarios de Playa Unión, con siete efectivos al mando del subcomandante Mariano Izquierdo, que realizaron las maniobras para liberar a la mujer. Luego fue llevada en ambulancia al Hospital Santa Teresita, donde recibió atención por las lesiones sufridas.","Personal de Criminalística realizó las pericias para establecer las circunstancias del siniestro."],"foto":"accidente","arte":"noche","origen":"https://canal12web.com/accidente-en-playa-union-una-mujer-quedo-atrapada-tras-chocar-contra-un-auto-estacionado/"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/428245/deportes/colapinto_termino_13ro_y_norris_domino_la_fp3_en_abu_dhabi",
+"https://www.diariojornada.com.ar/428244/magazine/jugueterias_frenan_aumentos_y_apuestan_a_ofertas_para_salvar_la_navidad",
+"https://www.elchubut.com.ar/nota/2026-12-5-8-49-0-cuando-lo-imprevisto-entra-en-casa-la-crueldad-humana-en-los-cuentos-de-eugenia-almeida",
+"https://canal12web.com/tragedia-en-peru-cuatro-futbolistas-murieron-al-caer-una-camioneta-a-una-barranca-de-600-metros/",
+"https://canal12web.com/la-serie-a-italiana-tendra-tres-partidos-este-sabado-juega-el-inter-y-cierra-el-napoli/",
+"https://canal12web.com/barcelona-recibe-al-celta-en-una-jornada-de-sabado-con-cuatro-partidos-en-la-liga/"
+]}
