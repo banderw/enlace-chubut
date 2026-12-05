@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "ceps-primeros-auxilios-gan-gan-gastre",
+   "fecha": "2026-12-05T02:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Gastre",
+   "titulo": "Capacitaron en primeros auxilios y RCP a vecinos de Gan Gan y Gastre",
+   "bajada": "La formación, organizada por el Gobierno provincial, incluyó el uso del desfibrilador externo automático y la presentación del Campus Virtual del CEPS.",
+   "cuerpo": [
+    "La Dirección de Formación y Capacitación y el Centro de Estudios Políticos y Sociales (CEPS) del Gobierno del Chubut realizaron jornadas de primeros auxilios en las comunas rurales de Gan Gan y Gastre, junto a la Secretaría de Salud y el área de Asuntos Municipales.",
+    "Los participantes practicaron maniobras de reanimación cardiopulmonar (RCP) y aprendieron a usar el desfibrilador externo automático (DEA), de la mano de Pedro Vandani, de la División Provincial de Capacitación de Enfermería.",
+    "Romina Millanao, directora de Formación y Capacitación, remarcó la importancia de llevar la formación a cada comunidad. También se presentó el Campus Virtual del CEPS, con más de 30 capacitaciones gratuitas que se pueden cursar a ritmo propio desde el celular o la computadora."
+   ],
+   "arte": "meseta",
+   "tema": "Salud rural"
+  },
+  {
+   "id": "sec-cierre-anual-polideportivo",
+   "fecha": "2026-12-05T02:06:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "El Sindicato de Empleados de Comercio cierra el año con una jornada abierta en su Polideportivo",
+   "bajada": "Este sábado 5 de diciembre desde las 17 habrá paseo de emprendedores, entrega de más de 150 certificados y espectáculos en vivo.",
+   "cuerpo": [
+    "El Sindicato de Empleados de Comercio (SEC) realizará este sábado 5 de diciembre el cierre anual de su Centro de Capacitación y del Auditorio SEC, con una jornada abierta a afiliados, familias y vecinos en su Polideportivo.",
+    "La actividad comenzará a las 17 con un paseo artesanal y gastronómico de más de 30 stands de emprendedores y artesanos, además de food trucks y exhibiciones de las actividades recreativas de la institución.",
+    "Durante el cierre académico se entregarán más de 150 certificados a quienes completaron cursos como Repositor de Productos en Góndolas, Empleados de Comercio 3.0, Lengua de Señas, Carteles de Neón y Fotografía. El Auditorio mostrará además el trabajo de los talleres de danzas árabes, folklore, tango, danzas clásicas y zumba.",
+    "Damián Pérez destacó que \"cada certificado que entregamos representa una persona que incorporó nuevas herramientas y conocimientos\". La jornada terminará con sorteos, reconocimientos y música en vivo."
+   ],
+   "arte": "escenario",
+   "tema": "Comercio y sindicatos"
+  },
+  {
    "id": "enre-proyecto-director-ejecutivo",
    "fecha": "2026-12-05T01:07:02-03:00",
    "sec": "politica",
@@ -1330,36 +1361,6 @@
    ],
    "arte": "ciudad",
    "tema": "Pirotecnia Cero"
-  },
-  {
-   "id": "mcdonalds-comodoro-primer-local",
-   "fecha": "2026-12-04T10:08:10-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "McDonald's abrió su primer local en Chubut, en la costanera de Comodoro Rivadavia",
-   "bajada": "El restaurante, que funciona desde este viernes frente al mar, generó más de 100 puestos de trabajo para jóvenes de la ciudad.",
-   "cuerpo": [
-    "Comodoro Rivadavia ya tiene su primer restaurante de McDonald's, el primero de la cadena en Chubut y el más austral del país. Abrió sus puertas este viernes 4 de diciembre en avenida Hipólito Yrigoyen 1450, frente al mar, dentro del complejo Costanera Shopping.",
-    "El local tiene 318 metros cuadrados cubiertos, capacidad para 105 personas en el salón, acceso independiente desde la calle y servicio AutoMac para pedir sin bajar del vehículo. Atenderá además durante toda la madrugada de los sábados.",
-    "El franquiciado Claudio Beaulieu destacó que se abrieron «más de 100 oportunidades laborales para jóvenes de la ciudad», que se capacitaron antes de la apertura. El acto protocolar de inauguración está previsto para el 10 de diciembre, con directivos de la empresa y autoridades."
-   ],
-   "arte": "ciudad",
-   "tema": "Comodoro"
-  },
-  {
-   "id": "sisap-viviendas-salud-trelew-paritaria",
-   "fecha": "2026-12-04T09:07:36-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "El SISAP valoró las 68 viviendas para trabajadores de la salud y el acuerdo paritario",
-   "bajada": "El gremio destacó que el personal sanitario sea destinatario de los departamentos en Trelew.",
-   "cuerpo": [
-    "El Sindicato de la Salud Pública celebró el anuncio de nuevas soluciones habitacionales en Trelew que incluyen a trabajadores sanitarios. Carlos Sepúlveda destacó la decisión del gobernador de incluir a la salud pública en la entrega. Según indicó, son unos 68 departamentos y las primeras entregas empezarían la semana próxima; además, otro anuncio contempla entre 164 y 168 viviendas para principios del año próximo.",
-    "Sobre la paritaria, dijo que hubo acuerdo con todos los gremios. El adicional por servicio esencial, hoy de $600.000, superará los $800.000, una mejora de unos $181.000 en dos tramos desde enero, junto con la actualización por IPC. El adicional por zona se aplicará en cuatro cuotas el año próximo, con una mejora de $174.000.",
-    "También se avanzó en el arancelamiento hospitalario, sin cambios hacía más de diez años, con un primer aumento del porcentaje de distribución per cápita. Lo demás se seguirá analizando en próximas mesas."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
