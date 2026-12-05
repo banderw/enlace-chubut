@@ -1,96 +1,65 @@
 {
  "notas": [
   {
-   "id": "pecom-provincia-querellante",
+   "id": "scpl-audiencia-publica-11-diciembre",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio en PECOM",
-   "titulo": "Incendio en PECOM: la Provincia será querellante en la causa por la contaminación",
-   "bajada": "El Gobierno del Chubut resolvió presentarse como parte querellante en la investigación judicial por el siniestro en el Parque Industrial Pesado de Comodoro.",
+   "tema": "Tarifas SCPL",
+   "titulo": "Comodoro: audiencia pública el 11 de diciembre por el pedido de aumento de tarifas de la SCPL",
+   "bajada": "El ENCOSEP evaluará una actualización que, según sus estimaciones, sería del 11,80% en energía residencial y del 21,50% en agua y saneamiento.",
    "cuerpo": [
-    "La presentación estará a cargo de la Secretaría de Ambiente y Control del Desarrollo Sustentable, que conduce Juan José Rivera, junto con la Fiscalía de Estado. El objetivo, según se informó, es colaborar con la Justicia provincial y federal para esclarecer cómo se originó el incendio y determinar posibles responsabilidades penales.",
-    "Si la investigación establece conductas que merezcan reproche penal, la Provincia pedirá que se apliquen las sanciones correspondientes.",
-    "La decisión se apoya también en lo actuado por Ambiente desde el primer momento: los equipos técnicos fueron de inmediato al lugar y labraron las actas correspondientes. El incendio se registró en la noche del miércoles y fue controlado durante la madrugada por Bomberos Voluntarios de Comodoro y Rada Tilly, fuerzas especiales y empresas operadoras, mientras la Policía del Chubut montaba un perímetro de seguridad."
-   ],
-   "foto": "justicia",
-   "arte": "petroleo",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-21-20-0-provincia-se-constituira-como-querellante-en-la-causa-que-investiga-la-contaminacion-en-el-agua-tras-explosion-en-pecom"
-  },
-  {
-   "id": "pecom-mancha-hacia-santa-cruz",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio en PECOM",
-   "titulo": "Incendio en PECOM: la mancha contaminante avanza hacia el sur, rumbo a Santa Cruz",
-   "bajada": "El fiscal Cristian Olazábal confirmó que los líquidos ya llegaron a Rada Tilly y siguen desplazándose hacia La Herradura.",
-   "cuerpo": [
-    "Olazábal, a cargo de manera provisoria de la Fiscalía de Delitos Ambientales, explicó que los relevamientos mostraron que la mancha se movía hacia el sur, empujada por las marejadas y el viento, desde la desembocadura del arroyo La Mata. El seguimiento con drones permitió ver que ya había alcanzado el sector de Rada Tilly.",
-    "Si la contaminación cruza el límite provincial y llega a Santa Cruz, se generaría un conflicto de competencia que podría derivar en la intervención de la Justicia Federal.",
-    "La Fiscalía trabaja además para establecer si PECOM había previsto medidas de contención suficientes para evitar que los líquidos usados en la extinción del fuego terminaran en el mar. El fiscal indicó que se analiza si hubo conductas negligentes o imprudentes que agravaron las consecuencias ambientales, y recordó que el delito de estrago contempla tanto la modalidad intencional como la culposa."
-   ],
-   "foto": "costa",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-21-18-0-la-mancha-contaminante-avanza-hacia-santa-cruz"
-  },
-  {
-   "id": "policia-chubut-600-pistolas-chalecos",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Policía del Chubut",
-   "titulo": "La Policía del Chubut sumó 600 pistolas nuevas y espera otros 600 chalecos antibalas",
-   "bajada": "El jefe de la fuerza, comisario general Andrés García, detalló el recambio de equipamiento y la compra de vehículos para 2027.",
-   "cuerpo": [
-    "García explicó que la institución viene renovando sus herramientas principales, chalecos antibalas y armamento, y que ayer se incorporaron 600 pistolas nuevas. También llegó una primera tanda de 300 de los 600 chalecos adquiridos, que se suman a los comprados desde el inicio de la gestión.",
-    "Las pistolas son de doble acción y de fabricación nacional, con garantía de por vida y trazabilidad de repuestos. Servirán para equipar a los recién egresados y unificar el armamento de la fuerza.",
-    "Sobre los chalecos, aclaró que no tienen fecha de vencimiento: lo que caduca son las garantías de fábrica, pero el uso intensivo y los años obligan a reemplazar los más desgastados.",
-    "El jefe policial mencionó además la compra de 50 vehículos para Trelew y la entrega de móviles en Comodoro Rivadavia, dentro de un esquema que seguirá durante 2027 para sustituir unidades exigidas al límite, ya que funcionan las 24 horas del día todo el año."
-   ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/fuerte-refuerzo-en-chubut-sumaron-600-armas-moviles-y-240-policias.html"
-  },
-  {
-   "id": "pobreza-uca-43-4-tercer-trimestre",
-   "sec": "nacionales",
-   "ciudad": "Nación",
-   "tema": "Pobreza",
-   "titulo": "La pobreza llegó al 43,4% en el tercer trimestre, según la UCA",
-   "bajada": "El relevamiento del Observatorio de la Deuda Social marca un salto de 7,1 puntos frente al mismo período de 2025; la indigencia llegó al 9,8%.",
-   "cuerpo": [
-    "La pobreza medida por ingresos alcanzó al 43,4% en el tercer trimestre, contra el 36,3% de igual período de 2025. La indigencia subió tres puntos, del 6,8% al 9,8%. El ODSA de la UCA hace sus propios relevamientos en centros urbanos (incluye distritos que el Indec no mide) y usa como referencia las canastas del Indec.",
-    "Según el último informe del Indec, correspondiente al primer semestre de 2026 en 31 aglomerados urbanos, la pobreza era del 32,3% y la indigencia del 7,5%.",
-    "La UCA analizó también el efecto de las transferencias, como la AUH y las pensiones no contributivas, que sobre todo reducen la indigencia: sin ellas sería casi 70% mayor (16,4%) y la pobreza pasaría del 43,4% al 48,7%.",
-    "En la medición multidimensional, dos de cada tres hogares (66,9%) tienen al menos una privación en alimentación, salud, servicios básicos, vivienda, educación o empleo, y uno de cada tres (31,3%) acumula tres o más. A nivel personas, el 69,5% sufre al menos una carencia, el peor registro desde 2017."
-   ],
-   "foto": "barrio",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428131/economia/la_pobreza_subio_en_el_tercer_trimestre_del_ano"
-  },
-  {
-   "id": "tarifas-luz-gas-diciembre",
-   "sec": "nacionales",
-   "ciudad": "Nación",
-   "tema": "Tarifas",
-   "titulo": "Tarifas de diciembre: la luz baja 0,89% en el AMBA y el gas sube 2,26%",
-   "bajada": "El Gobierno nacional definió los nuevos valores; en electricidad influye el aumento del tope de consumo subsidiado.",
-   "cuerpo": [
-    "La boleta promedio de electricidad en el AMBA, con Edenor y Edesur, registra una baja del 0,89% frente a noviembre. Se debe a que, con el inicio de la temporada de mayor demanda, el régimen de Subsidios Energéticos Focalizados eleva el tope mensual bonificado de 200 a 300 kWh, lo que compensa los aumentos en los componentes regulados.",
-    "El gas natural, en cambio, sube en promedio 2,26% en todo el país por la actualización de las fórmulas polinómicas, la adecuación de la RQT y el mayor precio del gas en el Punto de Ingreso al Sistema de Transporte, atado a la cotización cambiaria."
+    "El Ente de Control de los Servicios Públicos (ENCOSEP) de Comodoro Rivadavia convocó a una audiencia pública para analizar el pedido de actualización tarifaria de la Sociedad Cooperativa Popular Limitada (SCPL). Será el viernes 11 de diciembre, desde las 10, en el Ceptur, y también se podrá participar de manera virtual.",
+    "El pedido abarca energía eléctrica, alumbrado público, agua y saneamiento, y responde a la variación de los costos que la cooperativa no controla, como paritarias e índices de precios mayoristas de insumos. Para un usuario residencial con 250 kWh mensuales, el ajuste de energía sería del 11,80%; para comercios rondaría el 17,72%. En agua y saneamiento, la suba solicitada es del 21,50%.",
+    "Ezequiel García, quien asumirá la presidencia del ente, aclaró que los porcentajes no se trasladarán de forma directa a cada factura, porque inciden los consumos y los beneficios para ciertos usuarios, como los jubilados. Cada expositor tendrá cinco minutos: “Queremos que el usuario tenga la posibilidad de manifestar su opinión”, dijo."
    ],
    "foto": "electricidad",
    "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428015/economia/el_gobierno_definio_la_tarifa_de_diciembre_de_luz_y_gas"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428006/economia/convocan_a_audiencia_publica_por_nuevo_aumento_de_las_tarifas_de_la_scpl"
+  },
+  {
+   "id": "credito-producir-invertir-chubut",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Financiamiento productivo",
+   "titulo": "Torres presentó más de 20 líneas de crédito para la producción chubutense",
+   "bajada": "El gobernador encabezó en Casa de Gobierno una mesa con el Banco Nación, el CFI, el Banco del Chubut, intendentes y cámaras empresarias.",
+   "cuerpo": [
+    "El gobernador Nacho Torres encabezó el lunes, junto al presidente del Banco Nación, Darío Wasserman, y al secretario general del CFI, Ignacio Lamothe, la jornada “Crédito para Producir e Invertir en Chubut”, en el Salón de los Constituyentes de Casa de Gobierno. Participaron intendentes, productores y representantes de cámaras empresarias.",
+    "Se presentaron nuevas líneas de financiamiento articuladas entre la Provincia, el Banco Nación, el CFI y el Banco del Chubut, pensadas para todos los sectores productivos. “Algo fundamental para poder dinamizar la economía es el acceso al crédito”, sostuvo Torres.",
+    "El mandatario se refirió a la línea para renovar la flota y destacó que, con la Ley de Fomento a la Industria Naval, “hoy Chubut tiene el astillero más importante de toda la Patagonia”. Dijo que la idea es que en la provincia se construyan los barcos de la Flota Amarilla y los pesqueros colorados."
+   ],
+   "foto": "gobierno",
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.diariojornada.com.ar/427997/economia/presentan_mas_de_20_lineas_de_financiamiento_para_la_produccion_chubutense"
+  },
+  {
+   "id": "enre-proyecto-director-ejecutivo",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Servicios públicos",
+   "titulo": "El Gobierno propone eliminar el Directorio del Ente Regulador de Servicios Públicos",
+   "bajada": "Un proyecto de ley enviado a la Legislatura reemplaza la conducción colegiada del ENRE por un Director Ejecutivo.",
+   "cuerpo": [
+    "El Gobierno del Chubut envió a la Legislatura el proyecto de ley 146/26, firmado por el gobernador Ignacio Torres y el ministro de Gobierno, Victoriano Eraso Parodi, que ingresó el 2 de diciembre. Propone reemplazar la Ley I Nro 196 y reorganizar el Ente Regulador de Servicios Públicos, que fiscaliza energía eléctrica, agua potable y desagües cloacales.",
+    "El cambio central es eliminar el Directorio y las dos vocalías para dejar una conducción unipersonal a cargo de un Director Ejecutivo. Según los fundamentos, se busca simplificar la estructura y reducir gastos de remuneraciones y viáticos, con recursos que podrían destinarse a otras prioridades.",
+    "El ente seguirá siendo autárquico y se vinculará con el Ejecutivo a través de la Subsecretaría de Servicios Públicos. Conservaría la tarea de hacer cumplir los marcos regulatorios, controlar los contratos de concesión e intervenir en cuestiones tarifarias."
+   ],
+   "foto": "legislatura",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-21-11-0-el-gobierno-del-chubut-busca-reestructurar-el-ente-regulador-de-servicios-publicos-y-eliminar-su-directorio"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428236/deportes/bichitos_colorados_en_el_mundialito_franca_austral_de_madryn",
-  "https://www.diariojornada.com.ar/427868/internacional/murieron_ocho_militares_al_estrellarse_un_helicoptero_en_peru",
-  "https://www.elchubut.com.ar/regionales/2026-12-4-21-19-0-realizan-estudios-de-agua-y-arena-en-la-playa-de-rada-tilly-para-determinar-el-impacto-ambiental",
-  "https://www.elchubut.com.ar/regionales/2026-12-4-21-17-0-municipio-de-comodoro-cuestiono-a-pecom-por-no-dar-informacion-tras-el-incendio",
-  "https://cholilaonline.ar/2026/12/seleccion-femenina-mundial-2027-victoria-historica-alemania-la-plata-uruguay.html",
-  "https://cholilaonline.ar/2026/12/interna-pj-bonaerense-campora-cruzo-magario-demora-ley-ludopatia.html",
-  "https://cholilaonline.ar/2026/12/adios-tv-abierta-copa-libertadores-2027-reparto-derechos-opcion-gratis.html"
+  "https://www.diariojornada.com.ar/428238/policiales/sierra_grande_hallan_asesinado_y_enterrado_a_un_hombre_oriundo_de_ushuaia",
+  "https://www.diariojornada.com.ar/428237/politica/milei_pidio_desarmar_la_union_aduanera_del_mercosur_y_lula_le_advirtio_que_se_esta_cruzando_una_linea_roja",
+  "https://www.elchubut.com.ar/regionales/2026-12-4-21-15-0-la-provincia-y-gremios-de-la-educacion-acordaron-la-pauta-salarial-para-el-primer-trimestre-de-2027",
+  "https://www.elchubut.com.ar/regionales/2026-12-4-21-15-0-con-inversion-de-mas-de-2-300-millones-el-gobierno-avanza-con-obras-de-gas-y-adoquinado-para-gaiman",
+  "https://www.elchubut.com.ar/regionales/2026-12-4-21-10-0-el-gobernador-torres-veto-dos-articulos-de-la-ley-de-pesca-deportiva-en-aguas-continentales",
+  "https://cholilaonline.ar/2026/12/canasta-navidad-2026-subio-interanual-bebidas-lideraron-aumentos.html",
+  "https://cholilaonline.ar/2026/12/mercado-proyecta-inflacion-noviembre-cierre-2026-freno-economico.html",
+  "https://cholilaonline.ar/2026/12/fuerte-respaldo-de-ee-uu-advierten-que-sus-firmas-llegan-a-invertir.html",
+  "https://cholilaonline.ar/2026/12/feriado-xl-y-mercados-cuando-vuelve-el-dolar-oficial-y-que-pasa-con-el-mep.html"
  ]
 }
