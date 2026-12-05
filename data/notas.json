@@ -105,7 +105,8 @@
     "Ante cualquier infracción en el uso del fuego dentro de las áreas protegidas se radicará la denuncia penal y se aplicarán las sanciones máximas previstas durante todo el período de emergencia."
    ],
    "arte": "humo",
-   "tema": "Incendios forestales"
+   "tema": "Incendios forestales",
+   "lugar": "lado"
   },
   {
    "id": "comodoro-pecom-respaldo-diputados-nacionales",
@@ -121,7 +122,8 @@
     "El Municipio mantiene contacto permanente con la Agencia Federal de Emergencias."
    ],
    "arte": "petroleo",
-   "tema": "Incendio en PECOM"
+   "tema": "Incendio en PECOM",
+   "lugar": "lado"
   },
   {
    "id": "esquel-tu-barrio-vive-baden-festival",
@@ -568,7 +570,8 @@
     "También se ratificó que seguirá el trabajo conjunto para completar la reestructuración del Nomenclador Docente durante enero, febrero y marzo de 2027, un proceso que modificará el salario básico de los distintos cargos. Los gremios valoraron las instancias de negociación y plantearon la necesidad de sostener nuevas reuniones paritarias cuando concluya esta etapa."
    ],
    "arte": "escuela",
-   "tema": "Paritaria docente"
+   "tema": "Paritaria docente",
+   "lugar": "lead"
   },
   {
    "id": "esquel-talleres-navidenos-sedes-vecinales",
@@ -1329,8 +1332,7 @@
     "Fue el segundo juicio oral por estos hechos: el Superior Tribunal de Justicia había anulado por unanimidad la absolución inicial, a pedido del Ministerio Público Fiscal."
    ],
    "arte": "mar",
-   "tema": "Golfo Nuevo",
-   "lugar": "lado"
+   "tema": "Golfo Nuevo"
   },
   {
    "id": "pecom-comodoro-incendio-quimicos-arroyo-la-mata-mar",
@@ -1346,8 +1348,7 @@
     "Con el fuego prácticamente extinguido, durante la mañana se reactivaron algunos focos aislados y comenzaron las tareas para retirar el suelo afectado."
    ],
    "arte": "humo",
-   "tema": "Incendio en PECOM",
-   "lugar": "lado"
+   "tema": "Incendio en PECOM"
   },
   {
    "id": "torres-armas-chalecos-patrulleros-policia-trelew",
@@ -1364,8 +1365,7 @@
    ],
    "arte": "ciudad",
    "gacetilla": true,
-   "tema": "Seguridad",
-   "lugar": "lead"
+   "tema": "Seguridad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
