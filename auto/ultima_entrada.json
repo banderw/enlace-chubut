@@ -1,65 +1,78 @@
 {
  "notas": [
   {
-   "id": "academia-bach-madryn-6-diciembre",
+   "id": "ballenas-seguimiento-satelital-2026-2027",
    "sec": "ultimas",
+   "ciudad": "Península Valdés",
+   "tema": "Ballenas",
+   "titulo": "Comenzó una nueva temporada de seguimiento satelital de ballenas francas en Península Valdés",
+   "bajada": "En septiembre se colocaron dispositivos a 30 ejemplares, que permitirán seguir sus rutas migratorias hacia las zonas de alimentación del Atlántico sur.",
+   "cuerpo": [
+    "Las ballenas francas australes llegan cada año a Península Valdés para reproducirse y tener crías. El proyecto científico \"Siguiendo Ballenas\" monitorea sus viajes migratorios con tecnología satelital, y en septiembre se colocaron dispositivos a 30 individuos para iniciar una nueva temporada.",
+    "Los equipos se instalan desde una embarcación, con participación de investigadores de distintas instituciones y países, y priorizando la salud y el bienestar de los animales. Cada ballena recibe un nombre: en la temporada 2026-2027 se inspiran en La Odisea, como Penélope, Sparta, Troy, Naussica, Hermés y Ulises.",
+    "El seguimiento permite conocer la velocidad y la distancia de los desplazamientos diarios, identificar rutas migratorias y reconocer áreas clave de alimentación en el Atlántico sudoccidental y los mares subantárticos. Los dispositivos dejan de transmitir y se desprenden sin dañar a los animales, y los recorridos pueden consultarse en siguiendoballenas.org."
+   ],
+   "foto": "ballena",
+   "foto_archivo": "auto/fotos_candidatas/cand-9.jpg",
+   "arte": "mar",
+   "origen": "https://www.diariojornada.com.ar/428217/sapiens/comenzo_una_nueva_temporada_de_seguimiento_satelital_de_ballenas"
+  },
+  {
+   "id": "charla-eclipse-anular-madryn-8-diciembre",
+   "sec": "turismo",
    "ciudad": "Puerto Madryn",
-   "tema": "Cultura",
-   "titulo": "La Academia Bach de Buenos Aires se presenta en Madryn junto al Coro Estable Municipal",
-   "bajada": "El concierto será el 6 de diciembre a las 21.30 en la Parroquia Sagrado Corazón de Jesús.",
+   "tema": "Eclipse 2027",
+   "titulo": "Puerto Madryn recibe el ciclo de charlas rumbo al eclipse solar anular de 2027",
+   "bajada": "La próxima charla será el martes 8 de diciembre a las 19 en Corvi RestoBar, con entrada abierta a la comunidad.",
    "cuerpo": [
-    "La Subsecretaría de Cultura de Puerto Madryn invitó a un concierto de la Academia Bach de Buenos Aires, que llegará a la ciudad el 6 de diciembre. Será a las 21.30 en la Parroquia Sagrado Corazón de Jesús, en Belgrano 292.",
-    "El programa incluye una cantata de Johann Sebastian Bach y obras para cantantes solistas y ensamble instrumental, con la participación del Coro Estable Municipal y artistas de la ciudad. Por primera vez se sumará el solista Víctor Torres, y junto al coro, dirigido por el maestro Diego Lacunza, se interpretará la Cantata BWV 196.",
-    "La propuesta busca fortalecer el intercambio artístico entre músicos de Buenos Aires y de Puerto Madryn. La Academia Bach fue fundada en 1983 por Mario Videla y se dedica a difundir la obra del compositor mediante conciertos, publicaciones y actividades abiertas al público."
+    "El Gobierno del Chubut, a través de la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo y Áreas Protegidas, invita a un nuevo encuentro del ciclo de divulgación científica sobre el eclipse solar anular del 6 de febrero de 2027. La charla \"Eclipse en Carnaval – Eclipse Anular de Sol\" se hará el martes 8 de diciembre, a las 19, en Corvi RestoBar (Roque Sáenz Peña 15), junto a Patagonia Sky Astroturismo.",
+    "Se explicarán las características del fenómeno, los procesos astronómicos que lo originan, las condiciones privilegiadas de Chubut para observarlo y las recomendaciones para verlo de manera segura. Turismo presentará además la oferta provincial y las experiencias de astroturismo previstas.",
+    "El eclipse, declarado de Interés Turístico Provincial y de Interés Legislativo, se verá como un \"anillo de fuego\" cuando la Luna se interponga entre la Tierra y el Sol sin cubrir por completo su disco."
    ],
-   "foto": "musica",
+   "foto": "eclipse",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "escenario",
-   "origen": "https://www.diariojornada.com.ar/428001/espectaculos/la_academia_bach_de_buenos_aires_se_presentara_en_madryn"
+   "arte": "noche",
+   "origen": "https://www.diariojornada.com.ar/428203/sapiens/llega_a_madryn_el_ciclo_de_charlas_rumbo_al_eclipse_solar_anular_de_2027"
   },
   {
-   "id": "orquesta-inta-sonamos-15-anios",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Cultura",
-   "titulo": "SONAMOS cumplió 15 años: la Orquesta del Barrio INTA reunió a unos 1.200 estudiantes en tres conciertos",
-   "bajada": "El proyecto que une a la orquesta con coros escolares de primaria festejó su aniversario en Trelew y Gaiman.",
+   "id": "aguas-tratadas-riego-olivos-inbiop",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Ciencia",
+   "titulo": "Aguas residuales tratadas: una alternativa para regar olivos en la estepa patagónica",
+   "bajada": "Investigadores del INBIOP (CONICET-UNPSJB) comprobaron que plantas jóvenes regadas con efluentes tratados de Rada Tilly crecieron más y dieron más frutos.",
    "cuerpo": [
-    "La Orquesta Infanto Juvenil del Barrio INTA celebró los 15 años de SONAMOS, el proyecto que reúne a la formación orquestal con coros escolares de nivel primario. El festejo incluyó tres conciertos en Trelew y Gaiman, con cerca de 1.200 estudiantes en total.",
-    "La presentación del viernes 27 de noviembre en el Gimnasio Municipal N.º 1 de Trelew tuvo uno de sus momentos más emotivos con la «Zamba de mi esperanza», con la solista Laura De Iudicibus. El repertorio incluyó temas como «Inconsciente colectivo», «Bella Ciao» y «Somos el mundo», además de «Tico Tico» y «Malambo» a cargo de la orquesta sola.",
-    "Hubo artistas invitados, entre ellos Gabriela Carel, Pablo Antieco, Michael Muñoz y Tahiel Parra, y se reconoció a docentes de las escuelas, artistas y al director invitado.",
-    "SONAMOS nació como un encuentro entre la orquesta y los coros escolares y con los años amplió su alcance: convocó a estudiantes de Trelew, Rawson, Playa Unión, Gaiman, Dolavon, 28 de Julio, Gobernador Costa, Telsen, Gan Gan y Gastre, entre otras localidades."
+    "Un equipo del Instituto de Biociencias de la Patagonia evaluó el uso de aguas residuales urbanas tratadas como fuente alternativa de riego para el olivo. Durante dos años trabajaron con plantas jóvenes de cuatro variedades, en macetas al aire libre en el predio de la UNPSJB en Comodoro Rivadavia; una parte recibió agua dulce y otra, efluentes tratados de la planta de Rada Tilly.",
+    "Las plantas regadas con agua tratada mostraron mayor asimilación de carbono, más crecimiento, más biomasa y más frutos, sin perder eficiencia en el uso del agua. Los investigadores creen que el nitrógeno y otros nutrientes del agua tratada explican el mejor desempeño, lo que permitiría reducir el uso de fertilizantes químicos.",
+    "El trabajo se publicó en la revista Agricultural Water Management y lo realizaron Gisela Parra, becaria cofinanciada por el Gobierno del Chubut y el CONICET, junto con Fabián Scholz, Sandra Bucci, Nadia Arias y Guillermo Goldstein. Abre perspectivas para un uso más sostenible del agua en regiones áridas y frías."
    ],
-   "foto": "escuela",
-   "arte": "escenario",
-   "origen": "https://www.diariojornada.com.ar/428055/espectaculos/el_sonamos_primaria_de_la_orquesta_del_inta_celebro_sus_15_anos"
+   "foto": "chacra",
+   "arte": "meseta",
+   "origen": "https://www.diariojornada.com.ar/428181/sapiens/aguas_tratadas_una_alternativa_para_el_riego_de_olivos_en_la_estepa_patagonica"
   },
   {
-   "id": "satsanga-altos-san-david-trelew",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Cultura",
-   "titulo": "Satsanga toca este sábado en los Altos del San David, en Trelew",
-   "bajada": "La banda madrynense se presenta a las 20 en la planta alta del edificio de la Asociación Galesa.",
+   "id": "esquel-inversor-hotel-cuatro-estrellas",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "tema": "Turismo Esquel",
+   "titulo": "Taccetta: una cadena hotelera internacional analiza construir otro hotel 4 estrellas en Esquel",
+   "bajada": "El intendente dijo que representantes del grupo inversor visitarían la ciudad en los próximos meses para recorrer posibles terrenos.",
    "cuerpo": [
-    "La banda Satsanga ofrecerá un concierto este sábado 5 de diciembre a las 20 en los Altos de San David, en San Martín 88, planta alta, de Trelew. Las entradas anticipadas cuestan $10.000 y en puerta, $15.000.",
-    "El grupo, cuyo nombre significa «buena compañía» en sánscrito, fusiona canciones poético-filosóficas y socioambientales con música instrumental, con inspiración en la naturaleza y la espiritualidad. Está integrado por Diego Corso, Ariel «Grock» Gómez, Susana Quilaqueo y Pablo Ceriotti.",
-    "Con más de quince años de trayectoria, en 2018 lanzó su primer disco, «Otoño», grabado en estudios de Buenos Aires y de Puerto Madryn."
+    "El intendente de Esquel, Matías Taccetta, contó que hay un inversor interesado en construir otro hotel de cuatro estrellas en la ciudad, una cadena hotelera de nivel internacional. Según explicó, el grupo conoce los beneficios de la ordenanza de incentivo a las inversiones turísticas y sus representantes visitarían Esquel en los próximos meses para evaluar posibles locaciones.",
+    "Taccetta recordó que el Hotel Carao demandó dos años de obra, más de cien puestos de trabajo permanentes y un edificio de 5.400 metros cuadrados. Dijo que este tipo de alojamientos \"viene a cubrir un segmento que necesitaba Esquel\", amplía la oferta de camas y se vincula con la ampliación del aeropuerto, una obra que está poniéndose en marcha y que permitiría contar con más vuelos.",
+    "El jefe comunal agregó que sigue en pie el interés de un empresario por construir una hostería."
    ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://www.diariojornada.com.ar/427950/espectaculos/satsanga_se_presentara_en_los_altos_del_san_david"
+   "foto": "esquel",
+   "arte": "cordillera",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-4-20-42-0-taccetta-dijo-que-hay-interes-de-inversores-por-construir-otro-hotel-4-estrellas-en-la-ciudad"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/427955/espectaculos/u2_anuncio_una_cuarta_fecha_en_river",
-  "https://www.elchubut.com.ar/regionales/2026-12-4-20-46-0-maximiliano-cumplio-su-sueno-y-ahora-es-contador",
-  "https://www.elchubut.com.ar/regionales/2026-12-4-20-45-0-se-cumplio-el-sueno-de-amanda-daiana",
-  "https://www.elchubut.com.ar/rawson/2026-12-4-20-44-0-el-intendente-biss-superviso-el-avance-de-las-obras-de-iluminacion-en-el-club-la-ribera",
-  "https://www.elchubut.com.ar/rawson/2026-12-4-20-43-0-el-centro-de-formacion-profesional-650-realizo-su-cierre-de-ciclo-lectivo",
-  "https://cholilaonline.ar/2026/12/el-centro-de-estudios-politicos-y-sociales-junto-a-salud-llevaron-capacitacion-en-primeros-auxilios-a-gan-gan-y-gastre.html",
-  "https://cholilaonline.ar/2026/12/chubut-obtuvo-importantes-reconocimientos-en-la-feria-de-educacion-artes-ciencias-y-tecnologia.html",
-  "https://cholilaonline.ar/2026/12/choque-total-en-el-mercosur-milei-pidio-libertad-comercial-y-lula-lo-cruzo.html",
-  "https://cholilaonline.ar/2026/12/freno-en-la-industria-automotriz-exportaciones-cayeron-312-en-noviembre.html"
+  "https://www.diariojornada.com.ar/428185/sapiens/cientificos_de_la_uba_hallaron_que_la_ia_falla_mas_que_los_humanos",
+  "https://www.elchubut.com.ar/rawson/2026-12-4-20-42-0-se-presento-en-la-ciudad-la-segunda-edicion-del-tour-atlantico-patagonico",
+  "https://www.elchubut.com.ar/esquel/2026-12-4-20-41-0-el-programa-tu-barrio-vive-llegara-al-baden-con-un-festival-de-musica",
+  "https://www.elchubut.com.ar/esquel/2026-12-4-20-40-0-el-municipio-dictara-talleres-gratuitos-de-adornos-navidenos-en-las-sedes-vecinales",
+  "https://cholilaonline.ar/2026/12/giro-en-el-plan-nuclear-el-gobierno-busca-socios-privados-para-exportar.html",
+  "https://cholilaonline.ar/2026/12/cambia-tu-vida-desde-adentro-el-poder-del-coaching-ontologico.html"
  ]
 }

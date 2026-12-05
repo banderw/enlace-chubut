@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "esquel-inversor-hotel-cuatro-estrellas",
+   "fecha": "2026-12-05T05:07:07-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "Taccetta: una cadena hotelera internacional analiza construir otro hotel 4 estrellas en Esquel",
+   "bajada": "El intendente dijo que representantes del grupo inversor visitarían la ciudad en los próximos meses para recorrer posibles terrenos.",
+   "cuerpo": [
+    "El intendente de Esquel, Matías Taccetta, contó que hay un inversor interesado en construir otro hotel de cuatro estrellas en la ciudad, una cadena hotelera de nivel internacional. Según explicó, el grupo conoce los beneficios de la ordenanza de incentivo a las inversiones turísticas y sus representantes visitarían Esquel en los próximos meses para evaluar posibles locaciones.",
+    "Taccetta recordó que el Hotel Carao demandó dos años de obra, más de cien puestos de trabajo permanentes y un edificio de 5.400 metros cuadrados. Dijo que este tipo de alojamientos \"viene a cubrir un segmento que necesitaba Esquel\", amplía la oferta de camas y se vincula con la ampliación del aeropuerto, una obra que está poniéndose en marcha y que permitiría contar con más vuelos.",
+    "El jefe comunal agregó que sigue en pie el interés de un empresario por construir una hostería."
+   ],
+   "arte": "cordillera",
+   "tema": "Turismo Esquel"
+  },
+  {
+   "id": "aguas-tratadas-riego-olivos-inbiop",
+   "fecha": "2026-12-05T05:07:06-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Aguas residuales tratadas: una alternativa para regar olivos en la estepa patagónica",
+   "bajada": "Investigadores del INBIOP (CONICET-UNPSJB) comprobaron que plantas jóvenes regadas con efluentes tratados de Rada Tilly crecieron más y dieron más frutos.",
+   "cuerpo": [
+    "Un equipo del Instituto de Biociencias de la Patagonia evaluó el uso de aguas residuales urbanas tratadas como fuente alternativa de riego para el olivo. Durante dos años trabajaron con plantas jóvenes de cuatro variedades, en macetas al aire libre en el predio de la UNPSJB en Comodoro Rivadavia; una parte recibió agua dulce y otra, efluentes tratados de la planta de Rada Tilly.",
+    "Las plantas regadas con agua tratada mostraron mayor asimilación de carbono, más crecimiento, más biomasa y más frutos, sin perder eficiencia en el uso del agua. Los investigadores creen que el nitrógeno y otros nutrientes del agua tratada explican el mejor desempeño, lo que permitiría reducir el uso de fertilizantes químicos.",
+    "El trabajo se publicó en la revista Agricultural Water Management y lo realizaron Gisela Parra, becaria cofinanciada por el Gobierno del Chubut y el CONICET, junto con Fabián Scholz, Sandra Bucci, Nadia Arias y Guillermo Goldstein. Abre perspectivas para un uso más sostenible del agua en regiones áridas y frías."
+   ],
+   "arte": "meseta",
+   "tema": "Ciencia"
+  },
+  {
+   "id": "charla-eclipse-anular-madryn-8-diciembre",
+   "fecha": "2026-12-05T05:07:05-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn recibe el ciclo de charlas rumbo al eclipse solar anular de 2027",
+   "bajada": "La próxima charla será el martes 8 de diciembre a las 19 en Corvi RestoBar, con entrada abierta a la comunidad.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través de la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo y Áreas Protegidas, invita a un nuevo encuentro del ciclo de divulgación científica sobre el eclipse solar anular del 6 de febrero de 2027. La charla \"Eclipse en Carnaval – Eclipse Anular de Sol\" se hará el martes 8 de diciembre, a las 19, en Corvi RestoBar (Roque Sáenz Peña 15), junto a Patagonia Sky Astroturismo.",
+    "Se explicarán las características del fenómeno, los procesos astronómicos que lo originan, las condiciones privilegiadas de Chubut para observarlo y las recomendaciones para verlo de manera segura. Turismo presentará además la oferta provincial y las experiencias de astroturismo previstas.",
+    "El eclipse, declarado de Interés Turístico Provincial y de Interés Legislativo, se verá como un \"anillo de fuego\" cuando la Luna se interponga entre la Tierra y el Sol sin cubrir por completo su disco."
+   ],
+   "arte": "noche",
+   "tema": "Eclipse 2027"
+  },
+  {
+   "id": "ballenas-seguimiento-satelital-2026-2027",
+   "fecha": "2026-12-05T05:07:04-03:00",
+   "sec": "ultimas",
+   "ciudad": "Península Valdés",
+   "titulo": "Comenzó una nueva temporada de seguimiento satelital de ballenas francas en Península Valdés",
+   "bajada": "En septiembre se colocaron dispositivos a 30 ejemplares, que permitirán seguir sus rutas migratorias hacia las zonas de alimentación del Atlántico sur.",
+   "cuerpo": [
+    "Las ballenas francas australes llegan cada año a Península Valdés para reproducirse y tener crías. El proyecto científico \"Siguiendo Ballenas\" monitorea sus viajes migratorios con tecnología satelital, y en septiembre se colocaron dispositivos a 30 individuos para iniciar una nueva temporada.",
+    "Los equipos se instalan desde una embarcación, con participación de investigadores de distintas instituciones y países, y priorizando la salud y el bienestar de los animales. Cada ballena recibe un nombre: en la temporada 2026-2027 se inspiran en La Odisea, como Penélope, Sparta, Troy, Naussica, Hermés y Ulises.",
+    "El seguimiento permite conocer la velocidad y la distancia de los desplazamientos diarios, identificar rutas migratorias y reconocer áreas clave de alimentación en el Atlántico sudoccidental y los mares subantárticos. Los dispositivos dejan de transmitir y se desprenden sin dañar a los animales, y los recorridos pueden consultarse en siguiendoballenas.org."
+   ],
+   "arte": "mar",
+   "tema": "Ballenas"
+  },
+  {
    "id": "satsanga-altos-san-david-trelew",
    "fecha": "2026-12-05T04:06:51-03:00",
    "sec": "ultimas",
@@ -1302,68 +1362,6 @@
    ],
    "arte": "mar",
    "tema": "PECOM"
-  },
-  {
-   "id": "gaiman-gas-adoquinado-torres",
-   "fecha": "2026-12-04T12:08:22-03:00",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "titulo": "Torres supervisó en Gaiman obras por más de $2.300 millones y anunció gas para 57 familias",
-   "bajada": "El gobernador recorrió el adoquinado del Barrio Docente y el sector Günun a Küna, donde la Provincia hará la red de gas.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres recorrió Gaiman junto al intendente interino, Raúl Ferrero, y supervisó el adoquinado del Barrio Docente, una obra con inversión provincial de casi $2 mil millones.",
-    "También visitó el sector Günun a Küna, donde se hará una red de gas que permitirá a 57 familias acceder por primera vez al servicio domiciliario. La obra demandará más de $417 millones y las familias contarán con conexión interna, calefones, equipos de cocina y caloramas.",
-    "\"Es profundamente injusto que una provincia como la nuestra, que generó y genera tanta riqueza, todavía tenga barrios sin acceso al gas\", sostuvo Torres, quien explicó que una familia que usa leña paga hasta tres veces más que una conectada a la red. Dijo que el proyecto se incorporó al Presupuesto y al Plan Galina.",
-    "La agenda incluyó además la visita a un campo productivo de cerezas y un encuentro con las categorías infantiles del Gaiman Fútbol Club."
-   ],
-   "arte": "valle",
-   "gacetilla": true,
-   "tema": "Plan Galina"
-  },
-  {
-   "id": "gaiman-instituto-822-edith-mac-donald",
-   "fecha": "2026-12-04T11:07:43-03:00",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "titulo": "El Instituto de Formación Docente Artística N.º 822 de Gaiman ya lleva el nombre de Edith M. Mac Donald",
-   "bajada": "La imposición del nombre se hizo el martes 1 de diciembre en el Gimnasio Municipal, como reconocimiento a su aporte a la historia educativa y cultural de la localidad.",
-   "cuerpo": [
-    "El Instituto Superior de Formación Docente Artística N.º 822 de Gaiman lleva oficialmente el nombre de Edith M. Mac Donald, en reconocimiento a su aporte a la historia educativa y cultural de la localidad y de la provincia. La ceremonia se realizó el martes 1 de diciembre en el Gimnasio Municipal.",
-    "La iniciativa había sido impulsada en mayo por el entonces intendente Darío James y se concretó con el trabajo conjunto de las autoridades del instituto, el Ministerio de Educación y la Municipalidad de Gaiman, a través de la Dirección de Cultura. Durante el acto, el ministro de Educación, Luis Punta, compartió mensajes y textos que James le había transmitido.",
-    "Participaron autoridades educativas, provinciales y municipales, entre ellas el ministro de Gobierno, Victoriano Eraso Parodi, la diputada Sonia Cavagnini y el intendente Raúl Ferrero."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "emergencia-anestesiologia-terapia-pediatrica-2027",
-   "fecha": "2026-12-04T11:07:42-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Chubut pide prorrogar en 2027 las emergencias en Anestesiología y Terapia Intensiva Pediátrica",
-   "bajada": "El Ejecutivo reconoce que persiste la falta de especialistas y solicitó extender ambas emergencias sanitarias.",
-   "cuerpo": [
-    "El Gobierno del Chubut solicitó extender durante 2027 dos emergencias sanitarias: la de Anestesiología y la de Terapia Intensiva Pediátrica de Trelew. En ambos proyectos, el Ejecutivo reconoce que continúa la escasez de médicos especialistas y plantea mantener herramientas excepcionales para garantizar las prestaciones.",
-    "En Anestesiología se pide la prórroga hasta el 1 de julio de 2027; la emergencia rige en este servicio desde 2008. Las renuncias no serán efectivas hasta que otro profesional asuma las funciones y los anestesiólogos no podrán negarse a cumplir las exigencias del servicio.",
-    "Para la Terapia Intensiva Pediátrica, que alcanza al servicio del Hospital de Alta Complejidad María Humphreys, se pide la prórroga hasta el 31 de diciembre de 2027. Se suspenden las renuncias hasta que haya reemplazante o sean aceptadas y se contemplan sanciones administrativas y eventuales acciones civiles y penales ante incumplimientos. Además, se habilita la contratación de especialistas y la asignación transitoria de profesionales de otras ciudades."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "trelew-pago-anual-anticipado-2027",
-   "fecha": "2026-12-04T11:07:41-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: 30% de descuento en Automotor e Inmobiliario con el pago anual anticipado 2027",
-   "bajada": "El programa ya funciona para el Impuesto Automotor y desde este viernes 4 de diciembre se habilita para el Inmobiliario. Estará vigente todo el mes.",
-   "cuerpo": [
-    "La Municipalidad de Trelew puso en marcha el Pago Anual Anticipado 2027, que da un 30% de descuento a quienes abonen por adelantado todo el período fiscal de los impuestos Automotor e Inmobiliario. Para el Automotor rige desde el martes 1 de diciembre y para el Inmobiliario queda habilitado este viernes 4. El beneficio estará disponible durante todo diciembre.",
-    "Para acceder hay que tener al día el impuesto correspondiente a todo 2026; quienes tengan cuotas pendientes deberán regularizarlas antes. Como novedad, se podrá pagar con Mercado Pago ingresando con el DNI desde la aplicación, y quienes usen la tarjeta Patagonia 365 del Banco del Chubut podrán financiar el pago anual en hasta 12 cuotas sin interés.",
-    "Para más información, los contribuyentes pueden acercarse en forma presencial o ingresar al portal de rentas de la web municipal."
-   ],
-   "arte": "banco",
-   "tema": "Trelew"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
