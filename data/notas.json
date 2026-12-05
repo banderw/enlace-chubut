@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "deportivo-madryn-atlanta-vuelta-reducido",
+   "fecha": "2026-12-05T17:06:25-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn visita a Atlanta por un lugar en la final del Reducido",
+   "bajada": "El Aurinegro juega la vuelta el domingo a las 19:00 con un gol de ventaja tras ganar 2-1 la ida.",
+   "cuerpo": [
+    "Deportivo Madryn visitará a Atlanta el domingo a las 19:00 en el estadio Don León Kolbowski, por la revancha de la semifinal del Reducido de la Primera Nacional, que define el segundo ascenso a la Liga Profesional.",
+    "En la ida, el equipo del Golfo se impuso 2-1 con goles de Juan Peinipil y Nazareno Solís. Atlanta cuenta con ventaja deportiva, por lo que le alcanza el empate en el global para avanzar; Madryn debe mantener o ampliar la diferencia.",
+    "A las 21:00, Tristán Suárez recibirá a Colón de Santa Fe, que ganó 1-0 la ida, para definir al otro finalista. La final por el ascenso se jugará los fines de semana del 12 y el 19 de diciembre."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
    "id": "madryn-luz-restablecida-zona-norte-rayo",
    "fecha": "2026-12-05T17:05:33-03:00",
    "sec": "ultimas",
@@ -1336,21 +1351,6 @@
    ],
    "arte": "petroleo",
    "tema": "Incendio PECOM"
-  },
-  {
-   "id": "triangular-futbol-femenino-roca-rawson",
-   "fecha": "2026-12-04T20:07:18-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: triangular amistoso de fútbol femenino formativo este sábado en el Club Roca",
-   "bajada": "Participarán las categorías Sub13, Sub11 y Sub9 de Roca, Racing Club y Empleados de Comercio, desde las 10 en el predio del club.",
-   "cuerpo": [
-    "El Departamento de Fútbol Femenino del Club Social y Deportivo Roca de Rawson organiza este sábado un triangular amistoso para las categorías formativas, con la participación de Racing Club y el Club Empleados de Comercio.",
-    "La actividad comenzará a las 10 con las Sub13 y seguirá durante la mañana y la tarde con las Sub11 y las Sub9, en el predio que el club tiene en la capital provincial.",
-    "La entrada costará $5000 y habrá servicio de buffet."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol femenino"
   },
   {
    "id": "paritaria-docente-pauta-enero-abril-2027",

@@ -1,50 +1,29 @@
-{"notas": [
- {
-  "id": "rawson-ruta-26-iluminacion-155-luminarias",
-  "sec": "ultimas",
-  "ciudad": "Rawson",
-  "tema": "Obras",
-  "titulo": "Rawson: avanza la obra para iluminar la Ruta 26 con 155 luminarias LED",
-  "bajada": "La Cooperativa de Servicios Públicos empezó el tendido de media tensión en el tramo entre los puentes Néstor Kirchner y El Elsa.",
-  "cuerpo": [
-   "El Servicio Eléctrico de la Cooperativa de Servicios Públicos de Rawson comenzó el tendido de la red de media tensión sobre la Ruta Provincial N° 26, entre los puentes Néstor Kirchner y El Elsa. El proyecto prevé instalar 155 luminarias LED en un sector que durante años no tuvo alumbrado público.",
-   "En las primeras tareas se colocaron unos 1.000 metros lineales de conductor de aluminio con alma de acero. Esta etapa permitirá energizar la primera de las cuatro subestaciones transformadoras que contempla la obra.",
-   "Los trabajos seguirán la semana que viene con el montaje de la subestación transformadora y el tendido del conductor preensamblado de baja tensión.",
-   "La cooperativa pidió a vecinos y conductores circular con precaución por la zona, porque hay vehículos pesados de gran porte que maniobran y se desplazan a baja velocidad."
-  ],
-  "foto": "ruta",
-  "foto_archivo": "auto/fotos_candidatas/cand-25.webp",
-  "arte": "ruta",
-  "origen": "https://www.diariojornada.com.ar/428271/magazine/avanzan_con_la_obra_para_iluminar_la_ruta_n26"
- },
- {
-  "id": "madryn-luz-restablecida-zona-norte-rayo",
-  "sec": "ultimas",
-  "ciudad": "Puerto Madryn",
-  "tema": "Servicios",
-  "titulo": "Puerto Madryn: volvió la luz en gran parte de la zona norte tras el daño causado por un rayo",
-  "bajada": "Servicoop informó que el suministro quedó normalizado a las 15:30 en varios sectores. El Parque Industrial Liviano seguía sin energía.",
-  "cuerpo": [
-   "La cooperativa Servicoop informó que este sábado se normalizó el servicio eléctrico en gran parte de la zona norte de Puerto Madryn, afectada por un corte durante la tormenta.",
-   "Tras revisar redes e instalaciones, el personal de guardia detectó una avería en las líneas de media tensión de la Celda N° 9, provocada por el impacto de un rayo. Una vez reparado el daño, la celda volvió al sistema y el suministro se restableció a las 15:30.",
-   "El Parque Industrial Liviano continuaba sin energía por la rotura de una cadena de retención, también afectada por las descargas eléctricas. La cooperativa estimaba que allí el servicio volvería alrededor de las 17:30."
-  ],
-  "foto": "tormenta",
-  "foto_archivo": "auto/fotos_candidatas/cand-29.jpg",
-  "arte": "noche",
-  "origen": "https://canal12web.com/puerto-madryn-se-normalizo-parcialmente-el-servicio-electrico-en-la-zona-norte/"
- }
-],
-"descartadas": [
- "https://www.diariojornada.com.ar/428268/politica/torres_inauguro_obras_y_anuncio_un_nuevo_sum_para_la_escuela_n_716_de_rio_senguer",
- "https://www.diariojornada.com.ar/428255/deportes/canapino_consiguio_su_1_pole_del_ano_y_achico_la_diferencia_con_santero",
- "https://www.diariojornada.com.ar/428273/deportes/reconocieron_a_deportistas_y_entrenadores_de_trelew",
- "https://www.elchubut.com.ar/regionales/2026-12-5-15-22-0-torres-inauguro-obras-educativas-urbanas-y-habitacionales-y-anuncio-un-nuevo-sum-para-la-escuela-n-716",
- "https://www.elchubut.com.ar/policiales/2026-12-5-15-46-0-un-adolescente-murio-ahogado-en-el-rio-tecka",
- "https://www.elchubut.com.ar/trelew/2026-12-5-15-35-0-merino-distinguio-a-30-deportistas-y-13-entrenadores-por-sus-logros-en-competencias-regionales-y-nacionales",
- "https://www.elchubut.com.ar/rawson/2026-12-5-16-20-0-la-cooperativa-avanza-con-una-obra-historica-de-iluminacion-sobre-la-ruta-provincial-n-26",
- "https://cholilaonline.ar/2026/12/masacre-de-trelew-y-la-perla-identifican-restos.html",
- "https://cholilaonline.ar/2026/12/deporte-trelew-gerardo-merino-reconocio-deportistas-entrenadores-obras-pista-atletismo.html",
- "https://cholilaonline.ar/2026/12/tendido-electrico-en-la-ruta-provincial-26-rawson-led.html",
- "https://cholilaonline.ar/2026/12/emotivo-tributo-en-rawson-el-estudio-de-streaming-lleva-a-marcos-zulian.html"
-]}
+{
+ "notas": [
+  {
+   "id": "deportivo-madryn-atlanta-vuelta-reducido",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Deportivo Madryn visita a Atlanta por un lugar en la final del Reducido",
+   "bajada": "El Aurinegro juega la vuelta el domingo a las 19:00 con un gol de ventaja tras ganar 2-1 la ida.",
+   "cuerpo": [
+    "Deportivo Madryn visitará a Atlanta el domingo a las 19:00 en el estadio Don León Kolbowski, por la revancha de la semifinal del Reducido de la Primera Nacional, que define el segundo ascenso a la Liga Profesional.",
+    "En la ida, el equipo del Golfo se impuso 2-1 con goles de Juan Peinipil y Nazareno Solís. Atlanta cuenta con ventaja deportiva, por lo que le alcanza el empate en el global para avanzar; Madryn debe mantener o ampliar la diferencia.",
+    "A las 21:00, Tristán Suárez recibirá a Colón de Santa Fe, que ganó 1-0 la ida, para definir al otro finalista. La final por el ascenso se jugará los fines de semana del 12 y el 19 de diciembre."
+   ],
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-5-16-9-0-deportivo-madryn-visita-a-atlanta-por-un-lugar-en-la-final-del-reducido"
+  }
+ ],
+ "descartadas": [
+  "https://www.elchubut.com.ar/nota/2026-12-5-15-23-0-agostina-hein-consiguio-el-bronce-en-los-400-combinados-del-mundial",
+  "https://www.elchubut.com.ar/nota/2026-12-5-15-13-0-colapinto-largara-decimotercero-en-el-gran-premio-de-abu-dhabi",
+  "https://cholilaonline.ar/2026/12/acuerdo-clave-en-chubut-la-universidad-llega-al-interior-sin-mudarse.html",
+  "https://cholilaonline.ar/2026/12/esquel-primera-biblioteca-municipal-pais-horario-adaptado-autismo.html",
+  "https://cholilaonline.ar/2026/12/ministerio-publico-fiscal-en-esquel-terreno.html",
+  "https://cholilaonline.ar/2026/12/la-inflacion-en-argentina-no-bajara.html"
+ ]
+}
