@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "ozono-patagonia-radiacion-uv-recomendaciones",
+   "fecha": "2026-12-05T13:08:05-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Agujero de ozono sobre la Patagonia: una dermatóloga de Madryn explica cómo cuidarse de la radiación UV",
+   "bajada": "La especialista Rosario Peralta advirtió por los riesgos en la piel y los ojos y recomendó extremar la fotoprotección.",
+   "cuerpo": [
+    "La presencia del agujero de ozono sobre la Patagonia generó preocupación por los altos niveles de radiación ultravioleta. La dermatóloga de Puerto Madryn Rosario Peralta, especialista en cáncer de piel, explicó que el fenómeno ocurre cuando baja la concentración de ozono y llega más radiación a la superficie.",
+    "Entre las consecuencias mencionó lesiones oculares, posibles daños en la retina y mayor riesgo de cáncer de piel cuando las exposiciones se repiten. La radiación UVB, agregó, puede provocar quemaduras solares agudas y severas.",
+    "Aclaró que tener la piel más oscura no exime del cuidado: todas las personas necesitan protector solar. Para los chicos recomendó remeras con protección UV, que según dijo permiten no usar protector en las zonas cubiertas, y aconsejó evitar la exposición solar entre las 10 y las 16."
+   ],
+   "arte": "playa",
+   "tema": "Radiación UV"
+  },
+  {
    "id": "atletismo-velocista-esquelense-mejor-u18-2026",
    "fecha": "2026-12-05T13:06:54-03:00",
    "sec": "deportes",
@@ -1336,22 +1351,6 @@
    ],
    "arte": "cordillera",
    "tema": "Navidad"
-  },
-  {
-   "id": "servicoop-esquel-jubilados-tope-40-tramite-web",
-   "fecha": "2026-12-04T17:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Servicoop de Esquel subió 40% el tope de haberes para el subsidio a jubilados y habilitó el trámite web",
-   "bajada": "La cooperativa lo anunció en un encuentro con centros de jubilados y el Consejo de Adultos Mayores; la renovación podrá hacerse desde casa.",
-   "cuerpo": [
-    "Servicoop anunció que incrementó en un 40% el tope de haberes para acceder al subsidio destinado a jubilados y pensionados, y que puso en marcha una plataforma web para renovar el trámite sin ir a las oficinas comerciales. Las novedades se comunicaron en una reunión con representantes de centros de jubilados y adultos mayores.",
-    "La vicepresidenta de la cooperativa, Estella Soria, explicó que para acceder al beneficio hay que cumplir requisitos, entre ellos la fe de vida y un monto máximo de haberes. El presidente del Consejo de Administración, Jorge Ferrari, destacó que hasta ahora los beneficiarios debían concurrir a las oficinas para renovar y que con el portal digital lo podrán hacer desde su hogar.",
-    "Del encuentro participaron los centros de jubilados Amuyen, Pujol, Puerto Madryn y 26 de Abril, y el Consejo de Adultos local. Su titular, Oscar Furci, agradeció el espacio de diálogo, y las agrupaciones pidieron acompañamiento presencial para quienes tengan dificultades con lo digital.",
-    "El consejero Segundo Cerrato aseguró que la conducción mantiene \"las puertas abiertas\" para consultas, propuestas o reclamos."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicoop"
   },
   {
    "id": "paritaria-docente-pauta-enero-abril-2027",
