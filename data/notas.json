@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "madryn-luz-restablecida-zona-norte-rayo",
+   "fecha": "2026-12-05T17:05:33-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: volvió la luz en gran parte de la zona norte tras el daño causado por un rayo",
+   "bajada": "Servicoop informó que el suministro quedó normalizado a las 15:30 en varios sectores. El Parque Industrial Liviano seguía sin energía.",
+   "cuerpo": [
+    "La cooperativa Servicoop informó que este sábado se normalizó el servicio eléctrico en gran parte de la zona norte de Puerto Madryn, afectada por un corte durante la tormenta.",
+    "Tras revisar redes e instalaciones, el personal de guardia detectó una avería en las líneas de media tensión de la Celda N° 9, provocada por el impacto de un rayo. Una vez reparado el daño, la celda volvió al sistema y el suministro se restableció a las 15:30.",
+    "El Parque Industrial Liviano continuaba sin energía por la rotura de una cadena de retención, también afectada por las descargas eléctricas. La cooperativa estimaba que allí el servicio volvería alrededor de las 17:30."
+   ],
+   "arte": "noche",
+   "tema": "Servicios"
+  },
+  {
+   "id": "rawson-ruta-26-iluminacion-155-luminarias",
+   "fecha": "2026-12-05T17:05:32-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: avanza la obra para iluminar la Ruta 26 con 155 luminarias LED",
+   "bajada": "La Cooperativa de Servicios Públicos empezó el tendido de media tensión en el tramo entre los puentes Néstor Kirchner y El Elsa.",
+   "cuerpo": [
+    "El Servicio Eléctrico de la Cooperativa de Servicios Públicos de Rawson comenzó el tendido de la red de media tensión sobre la Ruta Provincial N° 26, entre los puentes Néstor Kirchner y El Elsa. El proyecto prevé instalar 155 luminarias LED en un sector que durante años no tuvo alumbrado público.",
+    "En las primeras tareas se colocaron unos 1.000 metros lineales de conductor de aluminio con alma de acero. Esta etapa permitirá energizar la primera de las cuatro subestaciones transformadoras que contempla la obra.",
+    "Los trabajos seguirán la semana que viene con el montaje de la subestación transformadora y el tendido del conductor preensamblado de baja tensión.",
+    "La cooperativa pidió a vecinos y conductores circular con precaución por la zona, porque hay vehículos pesados de gran porte que maniobran y se desplazan a baja velocidad."
+   ],
+   "arte": "ruta",
+   "tema": "Obras"
+  },
+  {
    "id": "comodoro-neurodesarrollo-infantil-197-ninos",
    "fecha": "2026-12-05T16:07:36-03:00",
    "sec": "cuenca",
@@ -1320,35 +1351,6 @@
    ],
    "arte": "cancha",
    "tema": "Fútbol femenino"
-  },
-  {
-   "id": "juvenil-dolavon-defensa-y-justicia",
-   "fecha": "2026-12-04T20:07:17-03:00",
-   "sec": "deportes",
-   "ciudad": "Dolavon",
-   "titulo": "Un juvenil de Dolavon fue seleccionado para sumarse a Defensa y Justicia",
-   "bajada": "Lautaro Coutinho da Silva, categoría 2011 y surgido del Club Social y Deportivo Dolavon, viajará en enero a la pensión del club de Florencio Varela.",
-   "cuerpo": [
-    "Lautaro Coutinho da Silva, futbolista categoría 2011 formado en las divisiones formativas del Club Social y Deportivo Dolavon, fue elegido para incorporarse a Defensa y Justicia, equipo de Primera División del fútbol argentino.",
-    "El joven se instalará el 19 de enero en la pensión del club de Florencio Varela, donde comenzará la pretemporada. Durante el último año integró la octava división de la Comisión de Actividades Infantiles de Comodoro Rivadavia en competencias locales y también jugó el Regional Sub15.",
-    "Desde el club de Dolavon destacaron que el logro refleja el esfuerzo de Lautaro, de su familia y de la institución, y señalaron que su paso entusiasma a los chicos que hoy se forman en las divisiones formativas."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol juvenil"
-  },
-  {
-   "id": "trelew-master-finals-tenis-2026",
-   "fecha": "2026-12-04T19:09:19-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Arrancó el Master Finals de tenis en el Trelew Tennis Club",
-   "bajada": "El torneo de primera categoría masculina reúne a los mejores jugadores del año y define al campeón el miércoles por la noche.",
-   "cuerpo": [
-    "El Trelew Tennis Club recibió el inicio del Master Finals de primera categoría masculina, que reúne a los mejores jugadores del año. En el debut, Fernando Nogueira superó a Joaquín Vulcano en un súper tie-break (4/6, 6/1 y 10/5), Tomás Atucha venció a Esteban Cerutti por 6/3 y 6/2 y Lorenzo March derrotó a Lucas González por 6/2 y 6/0.",
-    "La actividad sigue este sábado desde las 17 con la fase de grupos y continuará el domingo. Las semifinales se jugarán el martes y la final, el miércoles a las 20."
-   ],
-   "arte": "cancha",
-   "tema": "Tenis"
   },
   {
    "id": "paritaria-docente-pauta-enero-abril-2027",
