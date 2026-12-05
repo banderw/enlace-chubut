@@ -1,82 +1,101 @@
 {
  "notas": [
   {
-   "id": "hockey-finales-valle-puerto-madryn",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Hockey",
-   "titulo": "El hockey del Valle define a sus campeones este domingo en Puerto Madryn",
-   "bajada": "Con tres finales en la cancha de Puerto Madryn RC, culmina el Torneo Oficial 2026 de la Asociación de Hockey del Valle del Chubut.",
+   "id": "fiesta-hamburguesa-rawson-27-food-trucks",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Fiestas",
+   "titulo": "Rawson celebra la 4.ª Fiesta de la Hamburguesa con 27 food trucks y más de 200 feriantes",
+   "bajada": "La plaza Guillermo Rawson será escenario de un circuito gastronómico, patio cervecero y espectáculos en vivo con cierre pasada la medianoche.",
    "cuerpo": [
-    "Este domingo se juegan todas las finales del Torneo Oficial 2026 de la Asociación de Hockey del Valle del Chubut, y todas tendrán como escenario la cancha de Puerto Madryn RC.",
-    "La jornada arrancará a las 11 con la final de Intermedia, entre el local y Germinal. A las 13 será el turno de Primera Damas, con otra final protagonizada por Puerto Madryn RC, que se medirá con Pato.",
-    "El cierre llegará a las 15 con la definición de Caballeros, que tendrá un clásico de Rawson entre Bigornia y Germinal. Al terminar los partidos habrá entrega de premios y reconocimientos."
+    "La cuarta edición de la Fiesta de la Hamburguesa reunirá a 27 food trucks: 22 del rubro gastronómico y cinco patios cerveceros, tres de ellos de Comodoro Rivadavia, Neuquén y la provincia de Buenos Aires. Además habrá más de 200 feriantes, artesanos y productores en la plaza Guillermo Rawson.",
+    "El armado comenzará a las 14 y desde las 16 ingresarán los carros. La grilla artística arranca a las 19 con el Show Kung Jump y la escuela de danzas Odette, seguida a las 19:30 por un espectáculo infantil de Para Populares Circo. A las 20:30 subirá Chimangos Rock, de Rawson, luego Brisa Parodi a las 22:30 y el cierre, cerca de las 00, estará a cargo del Grupo Marea, de Puerto Madryn.",
+    "Habrá juegos, sorteos y la elección de la mejor hamburguesa, con premios de $500.000, $350.000 y $150.000 para los tres primeros puestos. El secretario de Educación, Cultura y Recreación, Daniel Tamame, explicó que se fijó un tope de 27 carros por espacio y por las conexiones eléctricas, y que todos los cupos de feriantes están cubiertos. Habrá operativo de Tránsito, Ambiente, Policía y Bomberos."
    ],
-   "foto": "futbol",
+   "foto": "fiesta",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428277/deportes/el_stick_define_a_sus_campeones_en_madryn"
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428281/magazine/fiesta_de_la_hamburguesa_con_27_food_trucks_y_mas_de_200_feriantes"
   },
   {
-   "id": "candela-velazquez-nacional-velocidad",
+   "id": "pecom-monitoreo-ambiental-nuevos-focos",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio en PECOM",
+   "titulo": "PECOM informó que controló dos nuevos focos y sigue extrayendo líquido del último dique",
+   "bajada": "La empresa detalló los trabajos de contención en el arroyo La Mata, los muestreos ambientales y el monitoreo del aire con drones tras el incendio en su planta.",
+   "cuerpo": [
+    "PECOM difundió este sábado su informe sobre los trabajos posteriores al incendio en su planta de Comodoro Rivadavia. Continúan la contención ambiental, la extracción de líquidos y el monitoreo de los recursos naturales. Durante la noche y la mañana se detectaron y controlaron dos nuevos focos en las instalaciones afectadas.",
+    "En el arroyo La Mata siguen las tareas de contención y retiro de líquidos de los diques, y la extracción del líquido remanente del último dique comenzó la tarde del 4 de diciembre. Se usan tres embarcaciones, más de 1.000 metros de barreras, equipos multigas, bombas, camiones de aspiración y retroexcavadoras. En la costa y la desembocadura, la empresa Cleansea desplegó una barrera y material absorbente.",
+    "Según el reporte preliminar del laboratorio INDUSER, las muestras de suelo de playa tienen valores cercanos a un pH neutro y las tomadas mar adentro en tres puntos están dentro del rango habitual del agua de mar, aunque faltan los resultados de otros parámetros. La calidad del aire se controla a diario con drones y se sumó un punto de medición en la zona norte de Rada Tilly."
+   ],
+   "foto": "petroleo",
+   "arte": "humo",
+   "origen": "https://canal12web.com/pecom-continua-realizando-trabajos-de-monitoreo-ambiental-y-controlo-dos-nuevos-focos-en-la-planta/"
+  },
+  {
+   "id": "madryn-tormenta-cierre-cerro-avanzado",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicios",
+   "titulo": "Tormenta en Madryn: cerraron el acceso a Cerro Avanzado y piden circular con precaución",
+   "bajada": "El Municipio emitió un alerta por acumulación de agua y posibles grietas en la calzada, e interrumpió el tránsito en Pasaje de los Niños y Tucumán.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn emitió este sábado a las 18 un alerta por las complicaciones que provocan las tormentas en la ciudad. Se dispuso el cierre del camino de acceso a Cerro Avanzado por la acumulación de agua y se pidió a los automovilistas extremar la precaución.",
+    "También se advirtió que en algunas calles podrían aparecer grietas sobre la calzada, y se interrumpió el tránsito en la intersección de Pasaje de los Niños y Tucumán, por lo que se recomienda buscar vías alternativas.",
+    "El Municipio pidió a vecinos y visitantes evitar los sectores afectados y seguir las indicaciones de las autoridades. Ante cualquier emergencia vinculada con la tormenta se puede llamar a Protección Civil al 103."
+   ],
+   "foto": "lluvia",
+   "arte": "mar",
+   "origen": "https://canal12web.com/tormenta-en-puerto-madryn-cortaron-el-acceso-a-cerro-avanzado-y-piden-circular-con-precaucion/"
+  },
+  {
+   "id": "triatlon-chubutense-segunda-fecha-trelew",
    "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Canotaje",
-   "titulo": "Candela Velázquez viaja al Nacional de Velocidad de canotaje en General Villegas",
-   "bajada": "La palista trelewense buscará ganar el selectivo en categoría Senior junto al equipo de Asociación Canoa's Trelew, con apoyo de Chubut Deportes.",
+   "tema": "Triatlón",
+   "titulo": "El Campeonato Chubutense de Triatlón tiene su segunda fecha este domingo en Trelew",
+   "bajada": "La competencia se largará a las 10 desde el Puente Hendre, con natación en el río Chubut, ciclismo y pedestrismo.",
    "cuerpo": [
-    "La palista Candela Velázquez viajará este fin de semana a General Villegas, Buenos Aires, para competir en el Campeonato Argentino y Selectivo de Velocidad, la última cita del año al más alto nivel del canotaje. Lo hará junto al equipo de Asociación Canoa's Trelew, con el apoyo de Chubut Deportes.",
-    "Velázquez buscará ganar el selectivo en categoría Senior y dominar así las dos disciplinas del canotaje argentino. Bajará a probar la pista el miércoles y el viernes disputará la serie de 500 metros y la semifinal de 300 por la tarde.",
-    "También debutará Celestina Benítez, de Concordia, Entre Ríos, que entrena con Manolo Velázquez y competirá en Sub 21. Él dijo estar muy conforme con la preparación de Candela: \"Esperemos que pueda dar el golpe de calidad\", y adelantó que en 2027 seguirán sumando palistas al equipo."
+    "Este domingo se disputa en Trelew la segunda fecha del Campeonato Chubutense de Triatlón «Susana Bonet», que organiza la Federación de Pruebas Combinadas de Chubut, presidida por Mario Sosa. Es la 15.ª edición del certamen. Desde las 8:30 funcionará el parque cerrado en el viejo Puente Hendre y a las 10 será la largada.",
+    "La natación comenzará en el puente «Stephen James», donde se ubica la Policía Montada, y terminará en el Puente Hendre. Luego los participantes irán al parque cerrado por sus bicicletas, completarán el circuito de ciclismo y cerrarán con el tramo de pedestrismo.",
+    "La primera fecha se corrió en Puerto Madryn y la ganaron Agustín Arro y, en damas, la comodorense Andrea Pariente. No estará el campeón vigente, Sebastián Arrative, que se recupera de un accidente en el Ironman de Valdivia, Chile. Se espera a Marcos Paves, Arro y la campeona Roxana Vallejos."
    ],
-   "foto": "corredores",
+   "foto": "ciclismo",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-5-17-58-0-candela-velazquez-rumbo-al-nacional-de-velocidad"
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-5-18-42-0-trelew-recibe-la-segunda-fecha-del-campeonato-chubutense"
   },
   {
-   "id": "gaiman-feria-navidena-20-diciembre",
-   "sec": "turismo",
-   "ciudad": "Gaiman",
-   "tema": "Fiestas",
-   "titulo": "Gaiman prepara su Feria Navideña para el domingo 20 de diciembre",
-   "bajada": "La Plaza de Gaiman recibirá artesanos, productores, espectáculos en vivo, actividades infantiles y la visita de Papá Noel.",
+   "id": "plogging-curva-el-elsa-playa-union",
+   "sec": "ultimas",
+   "ciudad": "Playa Unión",
+   "tema": "Ambiente",
+   "titulo": "Plogging en Playa Unión: vecinos juntaron más de 100 bolsas de residuos en la curva de El Elsa",
+   "bajada": "La jornada «1 km por nuestros ecosistemas» combinó actividad física y limpieza durante unas dos horas.",
    "cuerpo": [
-    "El domingo 20 de diciembre, de 12 a 20, la Plaza de Gaiman será sede de la Feria Navideña, organizada por la Comisión de Artesanos Feria de la Plaza con el acompañamiento de la Dirección de Turismo municipal.",
-    "Habrá stands de artesanos y productores locales y actividades para toda la familia. La programación arranca a las 16 con cocina navideña; a las 16:30 se presentará el Ballet Duende Peñero, a las 17 Tachuelita, a las 17:30 Las Voces de Gaiman y a las 18 Viento Sureño.",
-    "A las 19 llegará Papá Noel, pensado para los más chicos. El Municipio invita a vecinos y visitantes a ir con reposeras y equipo de mate para disfrutar de la jornada al aire libre."
+    "Vecinos, familias, personal municipal y representantes de entidades públicas y privadas participaron este sábado de la jornada «1 km por nuestros ecosistemas» en la curva de El Elsa, en Playa Unión. La organizó la Secretaría de Ambiente y Desarrollo Sustentable de Rawson, con apoyo de EMRaTur, El Náutico, la escuela de surf Marea Baja, Coralina Bazar Cotillón, RASA y La Anónima.",
+    "En unas dos horas se recolectaron más de 100 bolsas con plásticos, latas y otros materiales. El subsecretario de Control y Desarrollo Sustentable, Matías Passetti, explicó que por las mareas y la vegetación en ese sector se acumulan residuos que arrastra el río, a los que se suman desechos domiciliarios arrojados por algunos vecinos.",
+    "Passetti indicó que estas jornadas forman parte del trabajo de concientización de la Secretaría y que próximamente habrá una nueva en otro sector de la ciudad."
    ],
-   "foto": "plaza",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-5-17-35-0-gaiman-se-prepara-para-celebrar-una-nueva-edicion-de-la-feria-navidena"
-  },
-  {
-   "id": "comodoro-detenido-juan-xxiii-agresion",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales",
-   "titulo": "Comodoro: detienen a un joven de 27 años por agredir a un hombre en el barrio Juan XXIII",
-   "bajada": "Está acusado de hurto y lesiones leves tras una pelea cerca de un local nocturno, durante la madrugada de este sábado.",
-   "cuerpo": [
-    "Un joven de 27 años fue detenido alrededor de las 4 de la madrugada de este sábado en avenida Congreso y Manuela Pedraza, barrio Juan XXIII de Comodoro Rivadavia, luego de un disturbio cerca de un local nocturno. Una empleada del comercio había pedido ayuda a la Policía.",
-    "Al llegar, personal de la Comisaría Quinta lo encontró golpeando a un hombre de 35 años que estaba en el suelo, con lesiones contusas en el rostro y la cabeza. Además, una mujer de 45 años denunció que el mismo joven le había quitado las llaves de su auto y las había arrojado lejos.",
-    "El sospechoso quedó alojado en la Comisaría Quinta, a la espera de la audiencia de control de detención, acusado de hurto y lesiones leves."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-5-17-22-0-comodoro-golpeo-brutalmente-a-un-hombre-y-le-robo-las-llaves-del-auto-a-una-mujer"
+   "foto": "limpieza",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "playa",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-5-18-40-0-plogging-en-la-curva-de-el-elsa-vecinos-retiraron-mas-de-100-bolsas-de-residuos"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428278/policiales/tragedia_en_el_rio_tecka_murio_ahogado_un_joven_de_17_anos",
-  "https://www.diariojornada.com.ar/428280/deportes/inter_remonto_un_partido_increible_ante_frosinone",
-  "https://www.diariojornada.com.ar/428279/deportes/manchester_united_vencio_a_coventry_city_y_alivio_su_crisis",
-  "https://www.elchubut.com.ar/nota/2026-12-5-17-44-0-avanza-a-puro-gol-el-f7-del-sindicato-empleados-de-comercio",
-  "https://canal12web.com/puerto-madryn-servicoop-restablecio-el-servicio-electrico-en-el-parque-industrial-liviano/",
-  "https://canal12web.com/manchester-united-volvio-al-triunfo-chelsea-goleo-al-liverpool-y-aston-villa-protagonizo-una-remontada-agonica/",
-  "https://cholilaonline.ar/2026/12/armas-registradas-en-argentina.html",
-  "https://cholilaonline.ar/2026/12/lupa-sobre-los-dolares-de-2027-cuanto-hay-real-de-los-us32-000-m.html",
-  "https://cholilaonline.ar/2026/12/reforma-del-mercado-de-capitales.html",
-  "https://cholilaonline.ar/2026/12/inflacion-en-diciembre.html"
+  "https://www.diariojornada.com.ar/428282/policiales/un_sobrino_un_despecho_familiar_y_una_fortuna_en_ahorros_que_se_esfumo",
+  "https://www.diariojornada.com.ar/428283/deportes/germinal_yaniez_sigue_como_presidente",
+  "https://www.diariojornada.com.ar/428284/politica/nuevo_aumento_para_los_senadores_pasaran_a_cobrar_13_millones_a_partir_de_2027",
+  "https://www.elchubut.com.ar/nota/2026-12-5-18-59-0-se-jugo-el-tradicional-seven-a-la-bolsa-de-trelew-rugby-club",
+  "https://www.elchubut.com.ar/trelew/2026-12-5-18-52-0-el-instituto-psicounion-celebro-a-sus-egresados-en-tecnicas-de-intervencion-en-psicologia-social",
+  "https://www.eldiarioweb.com/2026/12/los-senadores-cobraran-13-millones-a-partir-de-2027/",
+  "https://www.eldiarioweb.com/2026/12/river-e-independiente-definen-al-primer-finalista-del-torneo-clausura/",
+  "https://www.eldiarioweb.com/2026/12/e-impuso-el-nombre-de-edith-mac-donald-al-instituto-superior-de-formacion-docente-y-artistica-no-822-de-gaiman/",
+  "https://cholilaonline.ar/2026/12/liga-f7-del-sindicato-empleados-de-comercio-trelew.html",
+  "https://cholilaonline.ar/2026/12/candela-velazquez-nacional-de-velocidad-canotaje.html",
+  "https://cholilaonline.ar/2026/12/cultura-rawson-instituto-805-cerro-ano-muestra-musica-danza-teatro-artes-visuales.html",
+  "https://cholilaonline.ar/2026/12/rasa-dono-un-nuevo-punto-limpio-que-ya-funciona-en-el-area-13-de-rawson.html"
  ]
 }
