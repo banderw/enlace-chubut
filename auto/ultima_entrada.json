@@ -1,13 +1,96 @@
-{"notas":[
-{"id":"fiesta-nacional-cordero-madryn-febrero-2027","sec":"turismo","ciudad":"Puerto Madryn","tema":"Temporada Madryn","titulo":"La Fiesta Nacional del Cordero vuelve a Puerto Madryn del 19 al 21 de febrero de 2027","bajada":"Se realizará en la zona sur de la ciudad, con la organización conjunta de la UOM, el Club de Equitación, el Centro Tradicionalista y el Puerto Madryn Rugby Club.","cuerpo":["La Fiesta Nacional del Cordero tendrá una nueva edición en Puerto Madryn los días 19, 20 y 21 de febrero de 2027. El anuncio se hizo durante el lanzamiento oficial de la temporada de verano, realizado en el Ecocentro con autoridades municipales y provinciales.","El evento surge del trabajo conjunto entre la Unión Obrera Metalúrgica, el Club de Equitación, el Centro Tradicionalista y el Puerto Madryn Rugby Club, y se llevará adelante en la zona sur de la ciudad.","El intendente Gustavo Sastre sostuvo que es una fiesta que identifica a los madrynenses y que querían que volviera. Explicó que durante años el principal problema fue encontrar un lugar adecuado, y que la unión de las cuatro entidades permitió resolverlo."],"foto":"fiesta","arte":"escenario","origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-4-13-32-0-este-verano-vuelve-la-fiesta-nacional-del-cordero"},
-{"id":"pecom-ambiente-sano-quimicos-sin-datos","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Incendio PECOM","titulo":"Incendio en PECOM: una especialista calificó de \"gravísima\" la falta de datos sobre los químicos quemados","bajada":"Antonella Risso, de la consultora Ambiente Sano, pidió a los vecinos registrar por escrito cualquier síntoma que puedan vincular con una exposición.","cuerpo":["Antonella Risso, integrante de la consultora Ambiente Sano, consideró \"gravísima\" la falta de precisiones sobre los productos químicos alcanzados por el incendio en la planta de PECOM. Según explicó, sin saber qué sustancias había almacenadas ni en qué volúmenes —entre ellas el tolueno, además del monóxido de carbono y el material particulado liberado— es imposible dimensionar la toxicidad real del aire.","\"No sabemos qué estamos respirando. Si no saben qué tienen en una planta de químicos, no merece estar habilitada\", afirmó. La especialista advirtió que las irregularidades en el manejo de la información podrían derivar en múltiples causas judiciales contra la empresa.","Risso detalló que los olores que llegan por oleadas responden al desplazamiento de una pluma de contaminación, y pidió a la población estar atenta a señales compatibles con una exposición química. Recomendó dejar constancia escrita y médica de cada malestar: \"En un mes la gente se va a olvidar de lo que siente; lo mejor es anotarlo y documentarlo bien\"."],"foto":"incendioforestal","arte":"humo","origen":"https://cholilaonline.ar/2026/12/incendio-pecom-gravisima-falta-datos-quimicos-quemados-causas-judiciales.html"},
-{"id":"pecom-barria-actuaciones-escribano-carta-documento","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Incendio PECOM","titulo":"PECOM: el Municipio de Comodoro hizo presentaciones con escribano y carta documento y promete \"ir a fondo\"","bajada":"El secretario de Economía, Fernando Barría, dijo que la empresa \"tiene que dar muchas respuestas todavía\" y que se actúa en coordinación con la Provincia.","cuerpo":["El secretario de Economía y Finanzas de Comodoro Rivadavia, Fernando Barría, confirmó que el Municipio ya concretó las primeras presentaciones formales por el incendio en PECOM, mediante escribano público y carta documento. \"Vamos a ir a fondo con esto\", aseguró.","Sobre la reunión con representantes de la firma, opinó que persisten interrogantes sin aclarar: \"La impresión es que tienen que dar muchas respuestas todavía\". Precisó que estas actuaciones permiten formalizar la intervención municipal en la investigación, en coordinación con el Gobierno provincial por las distintas jurisdicciones alcanzadas por el siniestro. \"Estamos firmes en encontrar responsabilidades\", enfatizó.","En la misma entrevista, Barría analizó el proyecto de Presupuesto municipal y advirtió que el incremento estimado se ubica entre seis y ocho puntos por debajo de la inflación, lo que implica una pérdida real de recursos. Lo atribuyó al recorte de transferencias nacionales y a la evolución de la coparticipación."],"foto":"edificio","arte":"ciudad","origen":"https://cholilaonline.ar/2026/12/barria-confirmo-actuaciones-escribano-incendio-pecom-reclamo-respuestas.html"}
-],
-"descartadas":[
-"https://www.diariojornada.com.ar/428235/magazine/se_inauguro_la_expo59_en_la_fundacion_patagonia_tercer_milenio",
-"https://www.diariojornada.com.ar/427915/internacional/un_cardenal_destaco_que_leon_xiv_sigue_el_legado_de_francisco",
-"https://www.diariojornada.com.ar/427911/internacional/elecciones_en_espana_sanchez_y_feijoo_ya_votaron_en_una_jornada_clave",
-"https://www.diariojornada.com.ar/427870/internacional/denunciaron_a_vladimir_putin_en_la_justicia_argentina_por_crimenes_de_lesa_humanidad",
-"https://cholilaonline.ar/2026/12/campeonato-patagonico-de-triatlon-en-trelew-segunda-fecha.html",
-"https://cholilaonline.ar/2026/12/accidente-fatal-en-trelew-murio-mujer-choque-motos.html"
-]}
+{
+ "notas": [
+  {
+   "id": "pecom-provincia-querellante",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio en PECOM",
+   "titulo": "Incendio en PECOM: la Provincia será querellante en la causa por la contaminación",
+   "bajada": "El Gobierno del Chubut resolvió presentarse como parte querellante en la investigación judicial por el siniestro en el Parque Industrial Pesado de Comodoro.",
+   "cuerpo": [
+    "La presentación estará a cargo de la Secretaría de Ambiente y Control del Desarrollo Sustentable, que conduce Juan José Rivera, junto con la Fiscalía de Estado. El objetivo, según se informó, es colaborar con la Justicia provincial y federal para esclarecer cómo se originó el incendio y determinar posibles responsabilidades penales.",
+    "Si la investigación establece conductas que merezcan reproche penal, la Provincia pedirá que se apliquen las sanciones correspondientes.",
+    "La decisión se apoya también en lo actuado por Ambiente desde el primer momento: los equipos técnicos fueron de inmediato al lugar y labraron las actas correspondientes. El incendio se registró en la noche del miércoles y fue controlado durante la madrugada por Bomberos Voluntarios de Comodoro y Rada Tilly, fuerzas especiales y empresas operadoras, mientras la Policía del Chubut montaba un perímetro de seguridad."
+   ],
+   "foto": "justicia",
+   "arte": "petroleo",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-21-20-0-provincia-se-constituira-como-querellante-en-la-causa-que-investiga-la-contaminacion-en-el-agua-tras-explosion-en-pecom"
+  },
+  {
+   "id": "pecom-mancha-hacia-santa-cruz",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio en PECOM",
+   "titulo": "Incendio en PECOM: la mancha contaminante avanza hacia el sur, rumbo a Santa Cruz",
+   "bajada": "El fiscal Cristian Olazábal confirmó que los líquidos ya llegaron a Rada Tilly y siguen desplazándose hacia La Herradura.",
+   "cuerpo": [
+    "Olazábal, a cargo de manera provisoria de la Fiscalía de Delitos Ambientales, explicó que los relevamientos mostraron que la mancha se movía hacia el sur, empujada por las marejadas y el viento, desde la desembocadura del arroyo La Mata. El seguimiento con drones permitió ver que ya había alcanzado el sector de Rada Tilly.",
+    "Si la contaminación cruza el límite provincial y llega a Santa Cruz, se generaría un conflicto de competencia que podría derivar en la intervención de la Justicia Federal.",
+    "La Fiscalía trabaja además para establecer si PECOM había previsto medidas de contención suficientes para evitar que los líquidos usados en la extinción del fuego terminaran en el mar. El fiscal indicó que se analiza si hubo conductas negligentes o imprudentes que agravaron las consecuencias ambientales, y recordó que el delito de estrago contempla tanto la modalidad intencional como la culposa."
+   ],
+   "foto": "costa",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "mar",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-4-21-18-0-la-mancha-contaminante-avanza-hacia-santa-cruz"
+  },
+  {
+   "id": "policia-chubut-600-pistolas-chalecos",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Policía del Chubut",
+   "titulo": "La Policía del Chubut sumó 600 pistolas nuevas y espera otros 600 chalecos antibalas",
+   "bajada": "El jefe de la fuerza, comisario general Andrés García, detalló el recambio de equipamiento y la compra de vehículos para 2027.",
+   "cuerpo": [
+    "García explicó que la institución viene renovando sus herramientas principales, chalecos antibalas y armamento, y que ayer se incorporaron 600 pistolas nuevas. También llegó una primera tanda de 300 de los 600 chalecos adquiridos, que se suman a los comprados desde el inicio de la gestión.",
+    "Las pistolas son de doble acción y de fabricación nacional, con garantía de por vida y trazabilidad de repuestos. Servirán para equipar a los recién egresados y unificar el armamento de la fuerza.",
+    "Sobre los chalecos, aclaró que no tienen fecha de vencimiento: lo que caduca son las garantías de fábrica, pero el uso intensivo y los años obligan a reemplazar los más desgastados.",
+    "El jefe policial mencionó además la compra de 50 vehículos para Trelew y la entrega de móviles en Comodoro Rivadavia, dentro de un esquema que seguirá durante 2027 para sustituir unidades exigidas al límite, ya que funcionan las 24 horas del día todo el año."
+   ],
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/fuerte-refuerzo-en-chubut-sumaron-600-armas-moviles-y-240-policias.html"
+  },
+  {
+   "id": "pobreza-uca-43-4-tercer-trimestre",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "Pobreza",
+   "titulo": "La pobreza llegó al 43,4% en el tercer trimestre, según la UCA",
+   "bajada": "El relevamiento del Observatorio de la Deuda Social marca un salto de 7,1 puntos frente al mismo período de 2025; la indigencia llegó al 9,8%.",
+   "cuerpo": [
+    "La pobreza medida por ingresos alcanzó al 43,4% en el tercer trimestre, contra el 36,3% de igual período de 2025. La indigencia subió tres puntos, del 6,8% al 9,8%. El ODSA de la UCA hace sus propios relevamientos en centros urbanos (incluye distritos que el Indec no mide) y usa como referencia las canastas del Indec.",
+    "Según el último informe del Indec, correspondiente al primer semestre de 2026 en 31 aglomerados urbanos, la pobreza era del 32,3% y la indigencia del 7,5%.",
+    "La UCA analizó también el efecto de las transferencias, como la AUH y las pensiones no contributivas, que sobre todo reducen la indigencia: sin ellas sería casi 70% mayor (16,4%) y la pobreza pasaría del 43,4% al 48,7%.",
+    "En la medición multidimensional, dos de cada tres hogares (66,9%) tienen al menos una privación en alimentación, salud, servicios básicos, vivienda, educación o empleo, y uno de cada tres (31,3%) acumula tres o más. A nivel personas, el 69,5% sufre al menos una carencia, el peor registro desde 2017."
+   ],
+   "foto": "barrio",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428131/economia/la_pobreza_subio_en_el_tercer_trimestre_del_ano"
+  },
+  {
+   "id": "tarifas-luz-gas-diciembre",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "Tarifas",
+   "titulo": "Tarifas de diciembre: la luz baja 0,89% en el AMBA y el gas sube 2,26%",
+   "bajada": "El Gobierno nacional definió los nuevos valores; en electricidad influye el aumento del tope de consumo subsidiado.",
+   "cuerpo": [
+    "La boleta promedio de electricidad en el AMBA, con Edenor y Edesur, registra una baja del 0,89% frente a noviembre. Se debe a que, con el inicio de la temporada de mayor demanda, el régimen de Subsidios Energéticos Focalizados eleva el tope mensual bonificado de 200 a 300 kWh, lo que compensa los aumentos en los componentes regulados.",
+    "El gas natural, en cambio, sube en promedio 2,26% en todo el país por la actualización de las fórmulas polinómicas, la adecuación de la RQT y el mayor precio del gas en el Punto de Ingreso al Sistema de Transporte, atado a la cotización cambiaria."
+   ],
+   "foto": "electricidad",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428015/economia/el_gobierno_definio_la_tarifa_de_diciembre_de_luz_y_gas"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/428236/deportes/bichitos_colorados_en_el_mundialito_franca_austral_de_madryn",
+  "https://www.diariojornada.com.ar/427868/internacional/murieron_ocho_militares_al_estrellarse_un_helicoptero_en_peru",
+  "https://www.elchubut.com.ar/regionales/2026-12-4-21-19-0-realizan-estudios-de-agua-y-arena-en-la-playa-de-rada-tilly-para-determinar-el-impacto-ambiental",
+  "https://www.elchubut.com.ar/regionales/2026-12-4-21-17-0-municipio-de-comodoro-cuestiono-a-pecom-por-no-dar-informacion-tras-el-incendio",
+  "https://cholilaonline.ar/2026/12/seleccion-femenina-mundial-2027-victoria-historica-alemania-la-plata-uruguay.html",
+  "https://cholilaonline.ar/2026/12/interna-pj-bonaerense-campora-cruzo-magario-demora-ley-ludopatia.html",
+  "https://cholilaonline.ar/2026/12/adios-tv-abierta-copa-libertadores-2027-reparto-derechos-opcion-gratis.html"
+ ]
+}

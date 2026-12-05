@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "tarifas-luz-gas-diciembre",
+   "fecha": "2026-12-05T00:06:50-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "titulo": "Tarifas de diciembre: la luz baja 0,89% en el AMBA y el gas sube 2,26%",
+   "bajada": "El Gobierno nacional definió los nuevos valores; en electricidad influye el aumento del tope de consumo subsidiado.",
+   "cuerpo": [
+    "La boleta promedio de electricidad en el AMBA, con Edenor y Edesur, registra una baja del 0,89% frente a noviembre. Se debe a que, con el inicio de la temporada de mayor demanda, el régimen de Subsidios Energéticos Focalizados eleva el tope mensual bonificado de 200 a 300 kWh, lo que compensa los aumentos en los componentes regulados.",
+    "El gas natural, en cambio, sube en promedio 2,26% en todo el país por la actualización de las fórmulas polinómicas, la adecuación de la RQT y el mayor precio del gas en el Punto de Ingreso al Sistema de Transporte, atado a la cotización cambiaria."
+   ],
+   "arte": "ciudad",
+   "tema": "Tarifas"
+  },
+  {
+   "id": "pobreza-uca-43-4-tercer-trimestre",
+   "fecha": "2026-12-05T00:06:49-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "titulo": "La pobreza llegó al 43,4% en el tercer trimestre, según la UCA",
+   "bajada": "El relevamiento del Observatorio de la Deuda Social marca un salto de 7,1 puntos frente al mismo período de 2025; la indigencia llegó al 9,8%.",
+   "cuerpo": [
+    "La pobreza medida por ingresos alcanzó al 43,4% en el tercer trimestre, contra el 36,3% de igual período de 2025. La indigencia subió tres puntos, del 6,8% al 9,8%. El ODSA de la UCA hace sus propios relevamientos en centros urbanos (incluye distritos que el Indec no mide) y usa como referencia las canastas del Indec.",
+    "Según el último informe del Indec, correspondiente al primer semestre de 2026 en 31 aglomerados urbanos, la pobreza era del 32,3% y la indigencia del 7,5%.",
+    "La UCA analizó también el efecto de las transferencias, como la AUH y las pensiones no contributivas, que sobre todo reducen la indigencia: sin ellas sería casi 70% mayor (16,4%) y la pobreza pasaría del 43,4% al 48,7%.",
+    "En la medición multidimensional, dos de cada tres hogares (66,9%) tienen al menos una privación en alimentación, salud, servicios básicos, vivienda, educación o empleo, y uno de cada tres (31,3%) acumula tres o más. A nivel personas, el 69,5% sufre al menos una carencia, el peor registro desde 2017."
+   ],
+   "arte": "ciudad",
+   "tema": "Pobreza"
+  },
+  {
+   "id": "policia-chubut-600-pistolas-chalecos",
+   "fecha": "2026-12-05T00:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "La Policía del Chubut sumó 600 pistolas nuevas y espera otros 600 chalecos antibalas",
+   "bajada": "El jefe de la fuerza, comisario general Andrés García, detalló el recambio de equipamiento y la compra de vehículos para 2027.",
+   "cuerpo": [
+    "García explicó que la institución viene renovando sus herramientas principales, chalecos antibalas y armamento, y que ayer se incorporaron 600 pistolas nuevas. También llegó una primera tanda de 300 de los 600 chalecos adquiridos, que se suman a los comprados desde el inicio de la gestión.",
+    "Las pistolas son de doble acción y de fabricación nacional, con garantía de por vida y trazabilidad de repuestos. Servirán para equipar a los recién egresados y unificar el armamento de la fuerza.",
+    "Sobre los chalecos, aclaró que no tienen fecha de vencimiento: lo que caduca son las garantías de fábrica, pero el uso intensivo y los años obligan a reemplazar los más desgastados.",
+    "El jefe policial mencionó además la compra de 50 vehículos para Trelew y la entrega de móviles en Comodoro Rivadavia, dentro de un esquema que seguirá durante 2027 para sustituir unidades exigidas al límite, ya que funcionan las 24 horas del día todo el año."
+   ],
+   "arte": "ciudad",
+   "tema": "Policía del Chubut"
+  },
+  {
+   "id": "pecom-mancha-hacia-santa-cruz",
+   "fecha": "2026-12-05T00:06:47-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Incendio en PECOM: la mancha contaminante avanza hacia el sur, rumbo a Santa Cruz",
+   "bajada": "El fiscal Cristian Olazábal confirmó que los líquidos ya llegaron a Rada Tilly y siguen desplazándose hacia La Herradura.",
+   "cuerpo": [
+    "Olazábal, a cargo de manera provisoria de la Fiscalía de Delitos Ambientales, explicó que los relevamientos mostraron que la mancha se movía hacia el sur, empujada por las marejadas y el viento, desde la desembocadura del arroyo La Mata. El seguimiento con drones permitió ver que ya había alcanzado el sector de Rada Tilly.",
+    "Si la contaminación cruza el límite provincial y llega a Santa Cruz, se generaría un conflicto de competencia que podría derivar en la intervención de la Justicia Federal.",
+    "La Fiscalía trabaja además para establecer si PECOM había previsto medidas de contención suficientes para evitar que los líquidos usados en la extinción del fuego terminaran en el mar. El fiscal indicó que se analiza si hubo conductas negligentes o imprudentes que agravaron las consecuencias ambientales, y recordó que el delito de estrago contempla tanto la modalidad intencional como la culposa."
+   ],
+   "arte": "mar",
+   "tema": "Incendio en PECOM"
+  },
+  {
+   "id": "pecom-provincia-querellante",
+   "fecha": "2026-12-05T00:06:46-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Incendio en PECOM: la Provincia será querellante en la causa por la contaminación",
+   "bajada": "El Gobierno del Chubut resolvió presentarse como parte querellante en la investigación judicial por el siniestro en el Parque Industrial Pesado de Comodoro.",
+   "cuerpo": [
+    "La presentación estará a cargo de la Secretaría de Ambiente y Control del Desarrollo Sustentable, que conduce Juan José Rivera, junto con la Fiscalía de Estado. El objetivo, según se informó, es colaborar con la Justicia provincial y federal para esclarecer cómo se originó el incendio y determinar posibles responsabilidades penales.",
+    "Si la investigación establece conductas que merezcan reproche penal, la Provincia pedirá que se apliquen las sanciones correspondientes.",
+    "La decisión se apoya también en lo actuado por Ambiente desde el primer momento: los equipos técnicos fueron de inmediato al lugar y labraron las actas correspondientes. El incendio se registró en la noche del miércoles y fue controlado durante la madrugada por Bomberos Voluntarios de Comodoro y Rada Tilly, fuerzas especiales y empresas operadoras, mientras la Policía del Chubut montaba un perímetro de seguridad."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio en PECOM"
+  },
+  {
    "id": "pecom-barria-actuaciones-escribano-carta-documento",
    "fecha": "2026-12-04T23:07:11-03:00",
    "sec": "cuenca",
@@ -1284,84 +1360,6 @@
    ],
    "arte": "escuela",
    "tema": "Inclusión"
-  },
-  {
-   "id": "trelew-tres-detenidos-pedido-captura",
-   "fecha": "2026-12-04T09:07:32-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: detuvieron a tres personas con pedido de captura, una de ellas paseando en bicicleta",
-   "bajada": "Un hombre de 29 años y una mujer de 26 fueron aprehendidos en la Laguna Chiquichano; otro de 40 había dado un nombre falso.",
-   "cuerpo": [
-    "Un hombre de 29 años y una mujer de 26 fueron detenidos el jueves después del mediodía cuando circulaban en bicicleta por la Laguna Cacique Chiquichano, en Trelew. La Policía confirmó con la Oficina Judicial que ambos tenían pedidos de captura vigentes: él era buscado en Trelew y ella en Puerto Madryn. Quedaron alojados en la Comisaría Segunda hasta la audiencia de control de detención.",
-    "Por la tarde, alrededor de las 19:40, la División Canes detuvo en Cuba y San Martín a un hombre de 40 años que lavaba un camión. Al ser identificado dio datos falsos, pero tras coordinar con la División de Investigaciones se confirmó su identidad y que tenía pedido de captura por rebeldía dispuesto el 2 de septiembre por la Oficina Judicial de Trelew.",
-    "Permanecerá detenido hasta la audiencia de control de detención."
-   ],
-   "arte": "ciudad",
-   "tema": "Policiales"
-  },
-  {
-   "id": "pecom-blanco-critica-ausencia-duenos",
-   "fecha": "2026-12-04T09:07:31-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: el Municipio cuestionó a PECOM por falta de plan y documentación tras el incendio",
-   "bajada": "Tras la reunión con directivos de la empresa, funcionarios municipales marcaron falencias en los expedientes y criticaron que los dueños no dieran la cara.",
-   "cuerpo": [
-    "El intendente Othar Macharashvili se reunió el jueves con representantes de PECOM, algunos llegados desde Buenos Aires, que expusieron los dispositivos de respuesta activados por el incendio en la planta del barrio Industrial. También se repasaron los monitoreos ambientales en curso y los pedidos de documentación del Municipio.",
-    "La secretaria de Gobierno, Jordana Mrla, explicó que todavía no hay resultados oficiales: las mediciones de aire se harán con un dron y las de agua y suelo estarán en los próximos días. Dijo que se le plantearon a la empresa las falencias de los expedientes y que se comprometió a presentar los resultados del monitoreo. Pidió prudencia en la comunicación hasta contar con datos verificados.",
-    "El secretario general, Andrés Blanco, fue más duro: habló de “falta de previsibilidad y compromiso”, dijo que no se presentó un plan de acción definido ni documentación respaldatoria y calificó de “una vergüenza” que ningún integrante de la familia Pérez Companc se haya comunicado con el intendente. “Hace más de un año que PECOM viene despreciando a Comodoro”, afirmó.",
-    "Blanco también pidió que los organismos provinciales intervengan de manera adecuada."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "impulso-tecnico-escuelas-tecnicas-comodoro",
-   "fecha": "2026-12-04T08:08:12-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Lanzan \"Impulso Técnico\", un programa para estudiantes de escuelas técnicas de Comodoro",
-   "bajada": "Pan American Energy y otras empresas petroleras, con el Ministerio de Educación, ofrecen cinco encuentros para acercar a los jóvenes del último año al mundo del trabajo.",
-   "cuerpo": [
-    "Empresas del sector petrolero pusieron en marcha \"Impulso Técnico\", un programa de capacitación para estudiantes del último año de escuelas técnicas de Comodoro Rivadavia. Lo impulsa Pan American Energy junto a otras compañías y a las consultoras Red Working y Files, con el acompañamiento del Ministerio de Educación del Chubut.",
-    "La propuesta consta de cinco encuentros, entre ellos una visita a las operaciones de las empresas, y apunta a fortalecer habilidades blandas y herramientas de empleabilidad. También incluye instancias de voluntariado corporativo, en las que colaboradores de las empresas acompañan a los jóvenes en su formación y les ofrecen contactos profesionales.",
-    "Entre sus objetivos figuran favorecer la inserción laboral formal, consolidar alianzas entre el sector privado, el Estado y la comunidad, y acercar a los participantes a oportunidades de empleo a través de las cadenas de valor y las bolsas de trabajo de las organizaciones involucradas.",
-    "La subsecretaria de Instituciones Educativas, Adriana Di Sarli, destacó la importancia de la alianza entre las empresas y el Ministerio para que los chicos tengan \"un contacto más real con el mundo del trabajo\"."
-   ],
-   "arte": "escuela",
-   "tema": "Educación técnica"
-  },
-  {
-   "id": "cocinando-suenos-hospital-isola-10-anos",
-   "fecha": "2026-12-04T08:08:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El bufet \"Cocinando Sueños\" del Hospital Isola de Madryn cumplió diez años",
-   "bajada": "Funciona en el hall del hospital como espacio de inclusión sociolaboral para usuarios del Servicio de Salud Mental.",
-   "cuerpo": [
-    "El bufet \"Cocinando Sueños\", ubicado en el hall de ingreso del Hospital Zonal Dr. Andrés Isola de Puerto Madryn, cumplió este jueves 3 de diciembre diez años de funcionamiento. La iniciativa empezó a gestarse en octubre de 2015, con capacitaciones y trabajo articulado entre distintos equipos e instituciones, y abrió al público el 3 de diciembre de 2016, en el Día Internacional de las Personas con Discapacidad.",
-    "El espacio es parte del dispositivo Empresa Social del Servicio de Salud Mental del hospital y busca promover la inclusión y la reinserción sociolaboral de sus usuarios. Los emprendedores participan de la preparación de alimentos, la atención al público, el manejo de caja y la organización, bajo una modalidad de empleo con apoyo y con acompañamiento de un equipo interdisciplinario.",
-    "El proyecto se sostuvo con el trabajo en red entre el hospital, organismos provinciales y nacionales, el Municipio y organizaciones de la sociedad civil. Entre los primeros apoyos se destacaron el Programa de Empleo Independiente municipal y la Asociación Alibuen, a través de la empresa social Nuevos Sabores. Desde el hospital renovaron su compromiso con la salud mental comunitaria y la generación de oportunidades."
-   ],
-   "arte": "ciudad",
-   "tema": "Inclusión"
-  },
-  {
-   "id": "pecom-comodoro-contencion-derrame-monitoreo-ambiental",
-   "fecha": "2026-12-04T08:08:10-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "PECOM trabaja en tres puntos para contener el derrame al mar y monitorea el aire en Comodoro",
-   "bajada": "La empresa instaló piletas, un corte con laguna de retención en el arroyo La Mata y barreras en la desembocadura, y lanzó una campaña de monitoreo de siete días.",
-   "cuerpo": [
-    "PECOM informó que sigue con las tareas de contención y monitoreo ambiental tras el incendio en su planta industrial de Comodoro Rivadavia. Según detalló en un comunicado difundido este 4 de diciembre, el plan de contingencia busca frenar el escurrimiento de líquidos hacia el arroyo La Mata y vigilar la calidad del aire en la zona.",
-    "Los trabajos se desarrollan en simultáneo en tres sectores. A la salida de la planta se instalaron dos piletas de almacenamiento temporal, y se prevé sumar materiales absorbentes a medida que baje el caudal. En el puente del Camino J. D. Perón se hizo un corte físico del arroyo con maquinaria vial para formar una laguna de retención, reforzada con absorbentes y barreras aguas abajo. En la desembocadura se colocaron barreras costeras y un muro de contención.",
-    "La compañía contrató a Cleansea, empresa habilitada por la Prefectura Naval Argentina para intervenir en derrames, y sumó la colaboración de la estadounidense T&T Salvage. Durante la mañana, Cleansea iba a desplegar personal especializado, dos embarcaciones y equipos de contención.",
-    "En paralelo, el aire se monitorea en tiempo real con un dron que mide gases y realiza inspecciones térmicas y visuales, y se toman muestras en distintos puntos para analizarlas en laboratorio. La empresa puso en marcha una campaña intensiva de monitoreo de siete días, con informes técnicos para evaluar la situación ambiental."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
