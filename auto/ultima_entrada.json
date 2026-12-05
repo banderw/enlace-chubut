@@ -1,101 +1,83 @@
 {
  "notas": [
   {
-   "id": "fiesta-hamburguesa-rawson-27-food-trucks",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Fiestas",
-   "titulo": "Rawson celebra la 4.ª Fiesta de la Hamburguesa con 27 food trucks y más de 200 feriantes",
-   "bajada": "La plaza Guillermo Rawson será escenario de un circuito gastronómico, patio cervecero y espectáculos en vivo con cierre pasada la medianoche.",
-   "cuerpo": [
-    "La cuarta edición de la Fiesta de la Hamburguesa reunirá a 27 food trucks: 22 del rubro gastronómico y cinco patios cerveceros, tres de ellos de Comodoro Rivadavia, Neuquén y la provincia de Buenos Aires. Además habrá más de 200 feriantes, artesanos y productores en la plaza Guillermo Rawson.",
-    "El armado comenzará a las 14 y desde las 16 ingresarán los carros. La grilla artística arranca a las 19 con el Show Kung Jump y la escuela de danzas Odette, seguida a las 19:30 por un espectáculo infantil de Para Populares Circo. A las 20:30 subirá Chimangos Rock, de Rawson, luego Brisa Parodi a las 22:30 y el cierre, cerca de las 00, estará a cargo del Grupo Marea, de Puerto Madryn.",
-    "Habrá juegos, sorteos y la elección de la mejor hamburguesa, con premios de $500.000, $350.000 y $150.000 para los tres primeros puestos. El secretario de Educación, Cultura y Recreación, Daniel Tamame, explicó que se fijó un tope de 27 carros por espacio y por las conexiones eléctricas, y que todos los cupos de feriantes están cubiertos. Habrá operativo de Tránsito, Ambiente, Policía y Bomberos."
-   ],
-   "foto": "fiesta",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428281/magazine/fiesta_de_la_hamburguesa_con_27_food_trucks_y_mas_de_200_feriantes"
-  },
-  {
-   "id": "pecom-monitoreo-ambiental-nuevos-focos",
-   "sec": "cuenca",
+   "id": "pecom-justicia-dos-investigaciones",
+   "sec": "policiales",
    "ciudad": "Comodoro Rivadavia",
    "tema": "Incendio en PECOM",
-   "titulo": "PECOM informó que controló dos nuevos focos y sigue extrayendo líquido del último dique",
-   "bajada": "La empresa detalló los trabajos de contención en el arroyo La Mata, los muestreos ambientales y el monitoreo del aire con drones tras el incendio en su planta.",
+   "titulo": "Incendio en PECOM: la Justicia investiga si el fuego fue intencional y analiza el daño ambiental",
+   "bajada": "El fiscal jefe Cristian Olazábal confirmó que hay dos causas en paralelo y que ya se reunieron filmaciones, muestras y documentación.",
    "cuerpo": [
-    "PECOM difundió este sábado su informe sobre los trabajos posteriores al incendio en su planta de Comodoro Rivadavia. Continúan la contención ambiental, la extracción de líquidos y el monitoreo de los recursos naturales. Durante la noche y la mañana se detectaron y controlaron dos nuevos focos en las instalaciones afectadas.",
-    "En el arroyo La Mata siguen las tareas de contención y retiro de líquidos de los diques, y la extracción del líquido remanente del último dique comenzó la tarde del 4 de diciembre. Se usan tres embarcaciones, más de 1.000 metros de barreras, equipos multigas, bombas, camiones de aspiración y retroexcavadoras. En la costa y la desembocadura, la empresa Cleansea desplegó una barrera y material absorbente.",
-    "Según el reporte preliminar del laboratorio INDUSER, las muestras de suelo de playa tienen valores cercanos a un pH neutro y las tomadas mar adentro en tres puntos están dentro del rango habitual del agua de mar, aunque faltan los resultados de otros parámetros. La calidad del aire se controla a diario con drones y se sumó un punto de medición en la zona norte de Rada Tilly."
+    "La Justicia lleva adelante dos investigaciones por el incendio en la planta industrial de PECOM, en Comodoro Rivadavia. Una busca establecer si el fuego fue provocado de manera intencional; la otra apunta a determinar las posibles responsabilidades de la empresa por el impacto ambiental generado durante las tareas de extinción.",
+    "El fiscal jefe de la Circunscripción Judicial, Cristian Olazábal, confirmó que ya se recolectaron registros audiovisuales, muestras y documentación. Las actuaciones sobre el origen del siniestro corren en el fuero ordinario, mientras que la causa ambiental está a cargo de la Unidad Fiscal de Delitos contra el Ambiente y Maltrato Animal.",
+    "Según explicó Olazábal, la investigación ambiental se abrió de oficio al conocerse la magnitud del incendio y advertirse que los fluidos usados para combatir las llamas escurrieron hacia el arroyo La Mata y luego al mar. Los resultados de las pericias y las próximas medidas podrían conocerse en los próximos días."
    ],
    "foto": "petroleo",
    "arte": "humo",
-   "origen": "https://canal12web.com/pecom-continua-realizando-trabajos-de-monitoreo-ambiental-y-controlo-dos-nuevos-focos-en-la-planta/"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-5-19-33-0-la-justicia-investiga-si-el-incendio-en-pecom-fue-intencional"
   },
   {
-   "id": "madryn-tormenta-cierre-cerro-avanzado",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Servicios",
-   "titulo": "Tormenta en Madryn: cerraron el acceso a Cerro Avanzado y piden circular con precaución",
-   "bajada": "El Municipio emitió un alerta por acumulación de agua y posibles grietas en la calzada, e interrumpió el tránsito en Pasaje de los Niños y Tucumán.",
-   "cuerpo": [
-    "La Municipalidad de Puerto Madryn emitió este sábado a las 18 un alerta por las complicaciones que provocan las tormentas en la ciudad. Se dispuso el cierre del camino de acceso a Cerro Avanzado por la acumulación de agua y se pidió a los automovilistas extremar la precaución.",
-    "También se advirtió que en algunas calles podrían aparecer grietas sobre la calzada, y se interrumpió el tránsito en la intersección de Pasaje de los Niños y Tucumán, por lo que se recomienda buscar vías alternativas.",
-    "El Municipio pidió a vecinos y visitantes evitar los sectores afectados y seguir las indicaciones de las autoridades. Ante cualquier emergencia vinculada con la tormenta se puede llamar a Protección Civil al 103."
-   ],
-   "foto": "lluvia",
-   "arte": "mar",
-   "origen": "https://canal12web.com/tormenta-en-puerto-madryn-cortaron-el-acceso-a-cerro-avanzado-y-piden-circular-con-precaucion/"
-  },
-  {
-   "id": "triatlon-chubutense-segunda-fecha-trelew",
+   "id": "mundialito-franca-austral-madryn",
    "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Triatlón",
-   "titulo": "El Campeonato Chubutense de Triatlón tiene su segunda fecha este domingo en Trelew",
-   "bajada": "La competencia se largará a las 10 desde el Puente Hendre, con natación en el río Chubut, ciclismo y pedestrismo.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Fútbol infantil",
+   "titulo": "Puerto Madryn recibe por primera vez el Mundialito de fútbol infantil \"Franca Austral\"",
+   "bajada": "El torneo comenzó este sábado y se juega hasta el 8 de diciembre con equipos de distintos puntos del país, entre ellos River y Vélez.",
    "cuerpo": [
-    "Este domingo se disputa en Trelew la segunda fecha del Campeonato Chubutense de Triatlón «Susana Bonet», que organiza la Federación de Pruebas Combinadas de Chubut, presidida por Mario Sosa. Es la 15.ª edición del certamen. Desde las 8:30 funcionará el parque cerrado en el viejo Puente Hendre y a las 10 será la largada.",
-    "La natación comenzará en el puente «Stephen James», donde se ubica la Policía Montada, y terminará en el Puente Hendre. Luego los participantes irán al parque cerrado por sus bicicletas, completarán el circuito de ciclismo y cerrarán con el tramo de pedestrismo.",
-    "La primera fecha se corrió en Puerto Madryn y la ganaron Agustín Arro y, en damas, la comodorense Andrea Pariente. No estará el campeón vigente, Sebastián Arrative, que se recupera de un accidente en el Ironman de Valdivia, Chile. Se espera a Marcos Paves, Arro y la campeona Roxana Vallejos."
+    "Puerto Madryn es por primera vez sede del Mundialito de Fútbol Infantil \"Franca Austral\", que arrancó este sábado y se extenderá hasta el 8 de diciembre. Participan chicos y chicas de distintos lugares del país en las categorías 2013 a 2020, con modalidades de fútbol 5, fútbol 8 y fútbol 11.",
+    "Los partidos se disputan en cuatro escenarios de la ciudad: los clubes Guillermo Brown, Deportivo Madryn, J.J. Moreno y Alianza Fontana Oeste. Entre las instituciones participantes figuran River Plate y Vélez Sarsfield.",
+    "Del acto de apertura participaron el presidente de Chubut Deportes, Milton Reyes; el intendente Gustavo Sastre; el secretario de Infraestructura, Hernán Tórtola; el organizador, Leandro Moreno, y representantes de los clubes. Además de la competencia, el certamen propone espacios de integración y convivencia, y mueve a delegaciones y familias durante varios días."
    ],
-   "foto": "ciclismo",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-5-18-42-0-trelew-recibe-la-segunda-fecha-del-campeonato-chubutense"
+   "foto": "futbolinfantil",
+   "arte": "cancha",
+   "origen": "https://canal12web.com/puerto-madryn-recibe-por-primera-vez-el-mundialito-de-futbol-infantil-franca-austral/"
   },
   {
-   "id": "plogging-curva-el-elsa-playa-union",
+   "id": "punto-limpio-area-13-rawson",
    "sec": "ultimas",
-   "ciudad": "Playa Unión",
+   "ciudad": "Rawson",
    "tema": "Ambiente",
-   "titulo": "Plogging en Playa Unión: vecinos juntaron más de 100 bolsas de residuos en la curva de El Elsa",
-   "bajada": "La jornada «1 km por nuestros ecosistemas» combinó actividad física y limpieza durante unas dos horas.",
+   "titulo": "Rawson suma un nuevo Punto Limpio en el Área 13, hecho con material reciclado",
+   "bajada": "Fue donado por una empresa y tiene unidades separadas para plásticos y metales; se inauguró en el Día Mundial del Suelo.",
    "cuerpo": [
-    "Vecinos, familias, personal municipal y representantes de entidades públicas y privadas participaron este sábado de la jornada «1 km por nuestros ecosistemas» en la curva de El Elsa, en Playa Unión. La organizó la Secretaría de Ambiente y Desarrollo Sustentable de Rawson, con apoyo de EMRaTur, El Náutico, la escuela de surf Marea Baja, Coralina Bazar Cotillón, RASA y La Anónima.",
-    "En unas dos horas se recolectaron más de 100 bolsas con plásticos, latas y otros materiales. El subsecretario de Control y Desarrollo Sustentable, Matías Passetti, explicó que por las mareas y la vegetación en ese sector se acumulan residuos que arrastra el río, a los que se suman desechos domiciliarios arrojados por algunos vecinos.",
-    "Passetti indicó que estas jornadas forman parte del trabajo de concientización de la Secretaría y que próximamente habrá una nueva en otro sector de la ciudad."
+    "La Secretaría de Ambiente y Desarrollo Sustentable de Rawson, junto con Rawson Ambiental S.A. (RASA), puso en funcionamiento un nuevo Punto Limpio en el Área 13, sobre la avenida Pueblos Chubutenses, en el marco del Día Mundial del Suelo.",
+    "Cuenta con dos unidades, una para plásticos y otra para metales, que permitirán reducir el volumen de residuos urbanos y recuperar materiales reutilizables como aluminio, vidrio, plástico y cartón. Fue construido íntegramente con material reciclado por la empresa Reciclados Patagónicos.",
+    "La gerente de RASA Ambiental, Adriana Sanz, explicó que la colocación de estos puntos forma parte de los programas de responsabilidad social ambiental de la empresa y que, junto con el Municipio, se gestiona el retiro de los residuos para su reciclado."
    ],
    "foto": "limpieza",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "playa",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-5-18-40-0-plogging-en-la-curva-de-el-elsa-vecinos-retiraron-mas-de-100-bolsas-de-residuos"
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-5-19-9-0-rasa-dono-un-nuevo-punto-limpio-que-ya-funciona-en-el-area-13-de-rawson"
+  },
+  {
+   "id": "chubut-en-movimiento-tiro-federal",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Atletismo",
+   "titulo": "Chubut en Movimiento: corrida infantil en el barrio Tiro Federal de Trelew",
+   "bajada": "Se realizó la segunda fecha de la prueba de atletismo para chicos de 2 a 17 años, organizada por Eventos Deportivos Trelew.",
+   "cuerpo": [
+    "Se disputó la segunda fecha de Chubut en Movimiento, una prueba de atletismo reservada para niñas, niños y adolescentes de 2 a 17 años que organiza Eventos Deportivos Trelew. La primera se había realizado en el barrio Etchepare, con gran concurrencia.",
+    "Al terminar la corrida hubo un tercer tiempo para compartir en familia. Los organizadores destacaron la respuesta de los pequeños, de sus familiares y amigos, que los acompañan y alientan en cada fecha."
+   ],
+   "foto": "corredores",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-5-19-37-0-el-atletismo-infantil-tuvo-su-cita-en-el-tiro-federal-de-trelew"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428282/policiales/un_sobrino_un_despecho_familiar_y_una_fortuna_en_ahorros_que_se_esfumo",
-  "https://www.diariojornada.com.ar/428283/deportes/germinal_yaniez_sigue_como_presidente",
-  "https://www.diariojornada.com.ar/428284/politica/nuevo_aumento_para_los_senadores_pasaran_a_cobrar_13_millones_a_partir_de_2027",
-  "https://www.elchubut.com.ar/nota/2026-12-5-18-59-0-se-jugo-el-tradicional-seven-a-la-bolsa-de-trelew-rugby-club",
-  "https://www.elchubut.com.ar/trelew/2026-12-5-18-52-0-el-instituto-psicounion-celebro-a-sus-egresados-en-tecnicas-de-intervencion-en-psicologia-social",
-  "https://www.eldiarioweb.com/2026/12/los-senadores-cobraran-13-millones-a-partir-de-2027/",
-  "https://www.eldiarioweb.com/2026/12/river-e-independiente-definen-al-primer-finalista-del-torneo-clausura/",
-  "https://www.eldiarioweb.com/2026/12/e-impuso-el-nombre-de-edith-mac-donald-al-instituto-superior-de-formacion-docente-y-artistica-no-822-de-gaiman/",
-  "https://cholilaonline.ar/2026/12/liga-f7-del-sindicato-empleados-de-comercio-trelew.html",
-  "https://cholilaonline.ar/2026/12/candela-velazquez-nacional-de-velocidad-canotaje.html",
-  "https://cholilaonline.ar/2026/12/cultura-rawson-instituto-805-cerro-ano-muestra-musica-danza-teatro-artes-visuales.html",
-  "https://cholilaonline.ar/2026/12/rasa-dono-un-nuevo-punto-limpio-que-ya-funciona-en-el-area-13-de-rawson.html"
+  "https://www.adnsur.com.ar/nam/el-mantecol-casero-que-se-hace-con-cuatro-ingredientes_a6b12a911fb2f2a8cca457ef0",
+  "https://www.adnsur.com.ar/nam/turron-de-coco-para-la-mesa-dulce-de-nochebuena_a6b12ae83fb2f2a8cca466313",
+  "https://www.adnsur.com.ar/nam/nochebuena-con-aroma-a-especias--galletas-de-jengibre-para-regalar_a6b12a92cfb2f2a8cca45831c",
+  "https://www.elchubut.com.ar/rawson/2026-12-5-18-21-0-fiesta-regional-de-la-hamburguesa-27-food-trucks-feria-y-shows-en-rawson",
+  "https://www.eldiarioweb.com/2026/12/ypf-congela-el-precio-de-sus-garrafas-y-anuncia-un-descuento-del-10/",
+  "https://www.madrynahora.com/puerto-madryn/reprogramaron-las-actividades-de-este-sabado-por-las-condiciones-climaticas/",
+  "https://canal12web.com/incendio-en-pecom-la-justicia-investiga-si-el-fuego-fue-intencional/",
+  "https://canal12web.com/murio-roberto-salvarezza-exministro-nacional-de-ciencia-y-tecnologia/",
+  "https://cholilaonline.ar/2026/12/campeonato-chubutense-de-triatlon-trelew-puente-hendre.html",
+  "https://cholilaonline.ar/2026/12/playa-union-retiraron-100-bolsas-residuos-jornada-plogging-curva-el-elsa.html",
+  "https://cholilaonline.ar/2026/12/limpieza-ambiental-en-playa-union-curva-el-elsa.html",
+  "https://cholilaonline.ar/2026/12/eclipse-solar-anular-en-chubut-2027-puerto-madryn.html"
  ]
 }

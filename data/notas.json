@@ -77,6 +77,65 @@
  ],
  "notas": [
   {
+   "id": "chubut-en-movimiento-tiro-federal",
+   "fecha": "2026-12-05T20:07:03-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Chubut en Movimiento: corrida infantil en el barrio Tiro Federal de Trelew",
+   "bajada": "Se realizó la segunda fecha de la prueba de atletismo para chicos de 2 a 17 años, organizada por Eventos Deportivos Trelew.",
+   "cuerpo": [
+    "Se disputó la segunda fecha de Chubut en Movimiento, una prueba de atletismo reservada para niñas, niños y adolescentes de 2 a 17 años que organiza Eventos Deportivos Trelew. La primera se había realizado en el barrio Etchepare, con gran concurrencia.",
+    "Al terminar la corrida hubo un tercer tiempo para compartir en familia. Los organizadores destacaron la respuesta de los pequeños, de sus familiares y amigos, que los acompañan y alientan en cada fecha."
+   ],
+   "arte": "ciudad",
+   "tema": "Atletismo"
+  },
+  {
+   "id": "punto-limpio-area-13-rawson",
+   "fecha": "2026-12-05T20:07:02-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson suma un nuevo Punto Limpio en el Área 13, hecho con material reciclado",
+   "bajada": "Fue donado por una empresa y tiene unidades separadas para plásticos y metales; se inauguró en el Día Mundial del Suelo.",
+   "cuerpo": [
+    "La Secretaría de Ambiente y Desarrollo Sustentable de Rawson, junto con Rawson Ambiental S.A. (RASA), puso en funcionamiento un nuevo Punto Limpio en el Área 13, sobre la avenida Pueblos Chubutenses, en el marco del Día Mundial del Suelo.",
+    "Cuenta con dos unidades, una para plásticos y otra para metales, que permitirán reducir el volumen de residuos urbanos y recuperar materiales reutilizables como aluminio, vidrio, plástico y cartón. Fue construido íntegramente con material reciclado por la empresa Reciclados Patagónicos.",
+    "La gerente de RASA Ambiental, Adriana Sanz, explicó que la colocación de estos puntos forma parte de los programas de responsabilidad social ambiental de la empresa y que, junto con el Municipio, se gestiona el retiro de los residuos para su reciclado."
+   ],
+   "arte": "ciudad",
+   "tema": "Ambiente"
+  },
+  {
+   "id": "mundialito-franca-austral-madryn",
+   "fecha": "2026-12-05T20:07:01-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn recibe por primera vez el Mundialito de fútbol infantil \"Franca Austral\"",
+   "bajada": "El torneo comenzó este sábado y se juega hasta el 8 de diciembre con equipos de distintos puntos del país, entre ellos River y Vélez.",
+   "cuerpo": [
+    "Puerto Madryn es por primera vez sede del Mundialito de Fútbol Infantil \"Franca Austral\", que arrancó este sábado y se extenderá hasta el 8 de diciembre. Participan chicos y chicas de distintos lugares del país en las categorías 2013 a 2020, con modalidades de fútbol 5, fútbol 8 y fútbol 11.",
+    "Los partidos se disputan en cuatro escenarios de la ciudad: los clubes Guillermo Brown, Deportivo Madryn, J.J. Moreno y Alianza Fontana Oeste. Entre las instituciones participantes figuran River Plate y Vélez Sarsfield.",
+    "Del acto de apertura participaron el presidente de Chubut Deportes, Milton Reyes; el intendente Gustavo Sastre; el secretario de Infraestructura, Hernán Tórtola; el organizador, Leandro Moreno, y representantes de los clubes. Además de la competencia, el certamen propone espacios de integración y convivencia, y mueve a delegaciones y familias durante varios días."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol infantil"
+  },
+  {
+   "id": "pecom-justicia-dos-investigaciones",
+   "fecha": "2026-12-05T20:07:00-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Incendio en PECOM: la Justicia investiga si el fuego fue intencional y analiza el daño ambiental",
+   "bajada": "El fiscal jefe Cristian Olazábal confirmó que hay dos causas en paralelo y que ya se reunieron filmaciones, muestras y documentación.",
+   "cuerpo": [
+    "La Justicia lleva adelante dos investigaciones por el incendio en la planta industrial de PECOM, en Comodoro Rivadavia. Una busca establecer si el fuego fue provocado de manera intencional; la otra apunta a determinar las posibles responsabilidades de la empresa por el impacto ambiental generado durante las tareas de extinción.",
+    "El fiscal jefe de la Circunscripción Judicial, Cristian Olazábal, confirmó que ya se recolectaron registros audiovisuales, muestras y documentación. Las actuaciones sobre el origen del siniestro corren en el fuero ordinario, mientras que la causa ambiental está a cargo de la Unidad Fiscal de Delitos contra el Ambiente y Maltrato Animal.",
+    "Según explicó Olazábal, la investigación ambiental se abrió de oficio al conocerse la magnitud del incendio y advertirse que los fluidos usados para combatir las llamas escurrieron hacia el arroyo La Mata y luego al mar. Los resultados de las pericias y las próximas medidas podrían conocerse en los próximos días."
+   ],
+   "arte": "humo",
+   "tema": "Incendio en PECOM"
+  },
+  {
    "id": "plogging-curva-el-elsa-playa-union",
    "fecha": "2026-12-05T19:07:17-03:00",
    "sec": "ultimas",
@@ -1253,66 +1312,6 @@
    ],
    "arte": "ciudad",
    "tema": "Policía del Chubut"
-  },
-  {
-   "id": "pecom-mancha-hacia-santa-cruz",
-   "fecha": "2026-12-05T00:06:47-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: la mancha contaminante avanza hacia el sur, rumbo a Santa Cruz",
-   "bajada": "El fiscal Cristian Olazábal confirmó que los líquidos ya llegaron a Rada Tilly y siguen desplazándose hacia La Herradura.",
-   "cuerpo": [
-    "Olazábal, a cargo de manera provisoria de la Fiscalía de Delitos Ambientales, explicó que los relevamientos mostraron que la mancha se movía hacia el sur, empujada por las marejadas y el viento, desde la desembocadura del arroyo La Mata. El seguimiento con drones permitió ver que ya había alcanzado el sector de Rada Tilly.",
-    "Si la contaminación cruza el límite provincial y llega a Santa Cruz, se generaría un conflicto de competencia que podría derivar en la intervención de la Justicia Federal.",
-    "La Fiscalía trabaja además para establecer si PECOM había previsto medidas de contención suficientes para evitar que los líquidos usados en la extinción del fuego terminaran en el mar. El fiscal indicó que se analiza si hubo conductas negligentes o imprudentes que agravaron las consecuencias ambientales, y recordó que el delito de estrago contempla tanto la modalidad intencional como la culposa."
-   ],
-   "arte": "mar",
-   "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "pecom-provincia-querellante",
-   "fecha": "2026-12-05T00:06:46-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: la Provincia será querellante en la causa por la contaminación",
-   "bajada": "El Gobierno del Chubut resolvió presentarse como parte querellante en la investigación judicial por el siniestro en el Parque Industrial Pesado de Comodoro.",
-   "cuerpo": [
-    "La presentación estará a cargo de la Secretaría de Ambiente y Control del Desarrollo Sustentable, que conduce Juan José Rivera, junto con la Fiscalía de Estado. El objetivo, según se informó, es colaborar con la Justicia provincial y federal para esclarecer cómo se originó el incendio y determinar posibles responsabilidades penales.",
-    "Si la investigación establece conductas que merezcan reproche penal, la Provincia pedirá que se apliquen las sanciones correspondientes.",
-    "La decisión se apoya también en lo actuado por Ambiente desde el primer momento: los equipos técnicos fueron de inmediato al lugar y labraron las actas correspondientes. El incendio se registró en la noche del miércoles y fue controlado durante la madrugada por Bomberos Voluntarios de Comodoro y Rada Tilly, fuerzas especiales y empresas operadoras, mientras la Policía del Chubut montaba un perímetro de seguridad."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "pecom-barria-actuaciones-escribano-carta-documento",
-   "fecha": "2026-12-04T23:07:11-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "PECOM: el Municipio de Comodoro hizo presentaciones con escribano y carta documento y promete \"ir a fondo\"",
-   "bajada": "El secretario de Economía, Fernando Barría, dijo que la empresa \"tiene que dar muchas respuestas todavía\" y que se actúa en coordinación con la Provincia.",
-   "cuerpo": [
-    "El secretario de Economía y Finanzas de Comodoro Rivadavia, Fernando Barría, confirmó que el Municipio ya concretó las primeras presentaciones formales por el incendio en PECOM, mediante escribano público y carta documento. \"Vamos a ir a fondo con esto\", aseguró.",
-    "Sobre la reunión con representantes de la firma, opinó que persisten interrogantes sin aclarar: \"La impresión es que tienen que dar muchas respuestas todavía\". Precisó que estas actuaciones permiten formalizar la intervención municipal en la investigación, en coordinación con el Gobierno provincial por las distintas jurisdicciones alcanzadas por el siniestro. \"Estamos firmes en encontrar responsabilidades\", enfatizó.",
-    "En la misma entrevista, Barría analizó el proyecto de Presupuesto municipal y advirtió que el incremento estimado se ubica entre seis y ocho puntos por debajo de la inflación, lo que implica una pérdida real de recursos. Lo atribuyó al recorte de transferencias nacionales y a la evolución de la coparticipación."
-   ],
-   "arte": "ciudad",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "pecom-ambiente-sano-quimicos-sin-datos",
-   "fecha": "2026-12-04T23:07:10-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: una especialista calificó de \"gravísima\" la falta de datos sobre los químicos quemados",
-   "bajada": "Antonella Risso, de la consultora Ambiente Sano, pidió a los vecinos registrar por escrito cualquier síntoma que puedan vincular con una exposición.",
-   "cuerpo": [
-    "Antonella Risso, integrante de la consultora Ambiente Sano, consideró \"gravísima\" la falta de precisiones sobre los productos químicos alcanzados por el incendio en la planta de PECOM. Según explicó, sin saber qué sustancias había almacenadas ni en qué volúmenes —entre ellas el tolueno, además del monóxido de carbono y el material particulado liberado— es imposible dimensionar la toxicidad real del aire.",
-    "\"No sabemos qué estamos respirando. Si no saben qué tienen en una planta de químicos, no merece estar habilitada\", afirmó. La especialista advirtió que las irregularidades en el manejo de la información podrían derivar en múltiples causas judiciales contra la empresa.",
-    "Risso detalló que los olores que llegan por oleadas responden al desplazamiento de una pluma de contaminación, y pidió a la población estar atenta a señales compatibles con una exposición química. Recomendó dejar constancia escrita y médica de cada malestar: \"En un mes la gente se va a olvidar de lo que siente; lo mejor es anotarlo y documentarlo bien\"."
-   ],
-   "arte": "humo",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
