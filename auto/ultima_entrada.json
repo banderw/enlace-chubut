@@ -1,29 +1,82 @@
 {
  "notas": [
   {
-   "id": "deportivo-madryn-atlanta-vuelta-reducido",
+   "id": "hockey-finales-valle-puerto-madryn",
    "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn visita a Atlanta por un lugar en la final del Reducido",
-   "bajada": "El Aurinegro juega la vuelta el domingo a las 19:00 con un gol de ventaja tras ganar 2-1 la ida.",
+   "tema": "Hockey",
+   "titulo": "El hockey del Valle define a sus campeones este domingo en Puerto Madryn",
+   "bajada": "Con tres finales en la cancha de Puerto Madryn RC, culmina el Torneo Oficial 2026 de la Asociación de Hockey del Valle del Chubut.",
    "cuerpo": [
-    "Deportivo Madryn visitará a Atlanta el domingo a las 19:00 en el estadio Don León Kolbowski, por la revancha de la semifinal del Reducido de la Primera Nacional, que define el segundo ascenso a la Liga Profesional.",
-    "En la ida, el equipo del Golfo se impuso 2-1 con goles de Juan Peinipil y Nazareno Solís. Atlanta cuenta con ventaja deportiva, por lo que le alcanza el empate en el global para avanzar; Madryn debe mantener o ampliar la diferencia.",
-    "A las 21:00, Tristán Suárez recibirá a Colón de Santa Fe, que ganó 1-0 la ida, para definir al otro finalista. La final por el ascenso se jugará los fines de semana del 12 y el 19 de diciembre."
+    "Este domingo se juegan todas las finales del Torneo Oficial 2026 de la Asociación de Hockey del Valle del Chubut, y todas tendrán como escenario la cancha de Puerto Madryn RC.",
+    "La jornada arrancará a las 11 con la final de Intermedia, entre el local y Germinal. A las 13 será el turno de Primera Damas, con otra final protagonizada por Puerto Madryn RC, que se medirá con Pato.",
+    "El cierre llegará a las 15 con la definición de Caballeros, que tendrá un clásico de Rawson entre Bigornia y Germinal. Al terminar los partidos habrá entrega de premios y reconocimientos."
    ],
    "foto": "futbol",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-5-16-9-0-deportivo-madryn-visita-a-atlanta-por-un-lugar-en-la-final-del-reducido"
+   "origen": "https://www.diariojornada.com.ar/428277/deportes/el_stick_define_a_sus_campeones_en_madryn"
+  },
+  {
+   "id": "candela-velazquez-nacional-velocidad",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Canotaje",
+   "titulo": "Candela Velázquez viaja al Nacional de Velocidad de canotaje en General Villegas",
+   "bajada": "La palista trelewense buscará ganar el selectivo en categoría Senior junto al equipo de Asociación Canoa's Trelew, con apoyo de Chubut Deportes.",
+   "cuerpo": [
+    "La palista Candela Velázquez viajará este fin de semana a General Villegas, Buenos Aires, para competir en el Campeonato Argentino y Selectivo de Velocidad, la última cita del año al más alto nivel del canotaje. Lo hará junto al equipo de Asociación Canoa's Trelew, con el apoyo de Chubut Deportes.",
+    "Velázquez buscará ganar el selectivo en categoría Senior y dominar así las dos disciplinas del canotaje argentino. Bajará a probar la pista el miércoles y el viernes disputará la serie de 500 metros y la semifinal de 300 por la tarde.",
+    "También debutará Celestina Benítez, de Concordia, Entre Ríos, que entrena con Manolo Velázquez y competirá en Sub 21. Él dijo estar muy conforme con la preparación de Candela: \"Esperemos que pueda dar el golpe de calidad\", y adelantó que en 2027 seguirán sumando palistas al equipo."
+   ],
+   "foto": "corredores",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "mar",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-5-17-58-0-candela-velazquez-rumbo-al-nacional-de-velocidad"
+  },
+  {
+   "id": "gaiman-feria-navidena-20-diciembre",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "tema": "Fiestas",
+   "titulo": "Gaiman prepara su Feria Navideña para el domingo 20 de diciembre",
+   "bajada": "La Plaza de Gaiman recibirá artesanos, productores, espectáculos en vivo, actividades infantiles y la visita de Papá Noel.",
+   "cuerpo": [
+    "El domingo 20 de diciembre, de 12 a 20, la Plaza de Gaiman será sede de la Feria Navideña, organizada por la Comisión de Artesanos Feria de la Plaza con el acompañamiento de la Dirección de Turismo municipal.",
+    "Habrá stands de artesanos y productores locales y actividades para toda la familia. La programación arranca a las 16 con cocina navideña; a las 16:30 se presentará el Ballet Duende Peñero, a las 17 Tachuelita, a las 17:30 Las Voces de Gaiman y a las 18 Viento Sureño.",
+    "A las 19 llegará Papá Noel, pensado para los más chicos. El Municipio invita a vecinos y visitantes a ir con reposeras y equipo de mate para disfrutar de la jornada al aire libre."
+   ],
+   "foto": "plaza",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-5-17-35-0-gaiman-se-prepara-para-celebrar-una-nueva-edicion-de-la-feria-navidena"
+  },
+  {
+   "id": "comodoro-detenido-juan-xxiii-agresion",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Policiales",
+   "titulo": "Comodoro: detienen a un joven de 27 años por agredir a un hombre en el barrio Juan XXIII",
+   "bajada": "Está acusado de hurto y lesiones leves tras una pelea cerca de un local nocturno, durante la madrugada de este sábado.",
+   "cuerpo": [
+    "Un joven de 27 años fue detenido alrededor de las 4 de la madrugada de este sábado en avenida Congreso y Manuela Pedraza, barrio Juan XXIII de Comodoro Rivadavia, luego de un disturbio cerca de un local nocturno. Una empleada del comercio había pedido ayuda a la Policía.",
+    "Al llegar, personal de la Comisaría Quinta lo encontró golpeando a un hombre de 35 años que estaba en el suelo, con lesiones contusas en el rostro y la cabeza. Además, una mujer de 45 años denunció que el mismo joven le había quitado las llaves de su auto y las había arrojado lejos.",
+    "El sospechoso quedó alojado en la Comisaría Quinta, a la espera de la audiencia de control de detención, acusado de hurto y lesiones leves."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-5-17-22-0-comodoro-golpeo-brutalmente-a-un-hombre-y-le-robo-las-llaves-del-auto-a-una-mujer"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/nota/2026-12-5-15-23-0-agostina-hein-consiguio-el-bronce-en-los-400-combinados-del-mundial",
-  "https://www.elchubut.com.ar/nota/2026-12-5-15-13-0-colapinto-largara-decimotercero-en-el-gran-premio-de-abu-dhabi",
-  "https://cholilaonline.ar/2026/12/acuerdo-clave-en-chubut-la-universidad-llega-al-interior-sin-mudarse.html",
-  "https://cholilaonline.ar/2026/12/esquel-primera-biblioteca-municipal-pais-horario-adaptado-autismo.html",
-  "https://cholilaonline.ar/2026/12/ministerio-publico-fiscal-en-esquel-terreno.html",
-  "https://cholilaonline.ar/2026/12/la-inflacion-en-argentina-no-bajara.html"
+  "https://www.diariojornada.com.ar/428278/policiales/tragedia_en_el_rio_tecka_murio_ahogado_un_joven_de_17_anos",
+  "https://www.diariojornada.com.ar/428280/deportes/inter_remonto_un_partido_increible_ante_frosinone",
+  "https://www.diariojornada.com.ar/428279/deportes/manchester_united_vencio_a_coventry_city_y_alivio_su_crisis",
+  "https://www.elchubut.com.ar/nota/2026-12-5-17-44-0-avanza-a-puro-gol-el-f7-del-sindicato-empleados-de-comercio",
+  "https://canal12web.com/puerto-madryn-servicoop-restablecio-el-servicio-electrico-en-el-parque-industrial-liviano/",
+  "https://canal12web.com/manchester-united-volvio-al-triunfo-chelsea-goleo-al-liverpool-y-aston-villa-protagonizo-una-remontada-agonica/",
+  "https://cholilaonline.ar/2026/12/armas-registradas-en-argentina.html",
+  "https://cholilaonline.ar/2026/12/lupa-sobre-los-dolares-de-2027-cuanto-hay-real-de-los-us32-000-m.html",
+  "https://cholilaonline.ar/2026/12/reforma-del-mercado-de-capitales.html",
+  "https://cholilaonline.ar/2026/12/inflacion-en-diciembre.html"
  ]
 }

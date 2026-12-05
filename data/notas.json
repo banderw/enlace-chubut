@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "comodoro-detenido-juan-xxiii-agresion",
+   "fecha": "2026-12-05T18:06:38-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: detienen a un joven de 27 años por agredir a un hombre en el barrio Juan XXIII",
+   "bajada": "Está acusado de hurto y lesiones leves tras una pelea cerca de un local nocturno, durante la madrugada de este sábado.",
+   "cuerpo": [
+    "Un joven de 27 años fue detenido alrededor de las 4 de la madrugada de este sábado en avenida Congreso y Manuela Pedraza, barrio Juan XXIII de Comodoro Rivadavia, luego de un disturbio cerca de un local nocturno. Una empleada del comercio había pedido ayuda a la Policía.",
+    "Al llegar, personal de la Comisaría Quinta lo encontró golpeando a un hombre de 35 años que estaba en el suelo, con lesiones contusas en el rostro y la cabeza. Además, una mujer de 45 años denunció que el mismo joven le había quitado las llaves de su auto y las había arrojado lejos.",
+    "El sospechoso quedó alojado en la Comisaría Quinta, a la espera de la audiencia de control de detención, acusado de hurto y lesiones leves."
+   ],
+   "arte": "noche",
+   "tema": "Policiales"
+  },
+  {
+   "id": "gaiman-feria-navidena-20-diciembre",
+   "fecha": "2026-12-05T18:06:37-03:00",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman prepara su Feria Navideña para el domingo 20 de diciembre",
+   "bajada": "La Plaza de Gaiman recibirá artesanos, productores, espectáculos en vivo, actividades infantiles y la visita de Papá Noel.",
+   "cuerpo": [
+    "El domingo 20 de diciembre, de 12 a 20, la Plaza de Gaiman será sede de la Feria Navideña, organizada por la Comisión de Artesanos Feria de la Plaza con el acompañamiento de la Dirección de Turismo municipal.",
+    "Habrá stands de artesanos y productores locales y actividades para toda la familia. La programación arranca a las 16 con cocina navideña; a las 16:30 se presentará el Ballet Duende Peñero, a las 17 Tachuelita, a las 17:30 Las Voces de Gaiman y a las 18 Viento Sureño.",
+    "A las 19 llegará Papá Noel, pensado para los más chicos. El Municipio invita a vecinos y visitantes a ir con reposeras y equipo de mate para disfrutar de la jornada al aire libre."
+   ],
+   "arte": "ciudad",
+   "tema": "Fiestas"
+  },
+  {
+   "id": "candela-velazquez-nacional-velocidad",
+   "fecha": "2026-12-05T18:06:36-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Candela Velázquez viaja al Nacional de Velocidad de canotaje en General Villegas",
+   "bajada": "La palista trelewense buscará ganar el selectivo en categoría Senior junto al equipo de Asociación Canoa's Trelew, con apoyo de Chubut Deportes.",
+   "cuerpo": [
+    "La palista Candela Velázquez viajará este fin de semana a General Villegas, Buenos Aires, para competir en el Campeonato Argentino y Selectivo de Velocidad, la última cita del año al más alto nivel del canotaje. Lo hará junto al equipo de Asociación Canoa's Trelew, con el apoyo de Chubut Deportes.",
+    "Velázquez buscará ganar el selectivo en categoría Senior y dominar así las dos disciplinas del canotaje argentino. Bajará a probar la pista el miércoles y el viernes disputará la serie de 500 metros y la semifinal de 300 por la tarde.",
+    "También debutará Celestina Benítez, de Concordia, Entre Ríos, que entrena con Manolo Velázquez y competirá en Sub 21. Él dijo estar muy conforme con la preparación de Candela: \"Esperemos que pueda dar el golpe de calidad\", y adelantó que en 2027 seguirán sumando palistas al equipo."
+   ],
+   "arte": "mar",
+   "tema": "Canotaje"
+  },
+  {
+   "id": "hockey-finales-valle-puerto-madryn",
+   "fecha": "2026-12-05T18:06:35-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El hockey del Valle define a sus campeones este domingo en Puerto Madryn",
+   "bajada": "Con tres finales en la cancha de Puerto Madryn RC, culmina el Torneo Oficial 2026 de la Asociación de Hockey del Valle del Chubut.",
+   "cuerpo": [
+    "Este domingo se juegan todas las finales del Torneo Oficial 2026 de la Asociación de Hockey del Valle del Chubut, y todas tendrán como escenario la cancha de Puerto Madryn RC.",
+    "La jornada arrancará a las 11 con la final de Intermedia, entre el local y Germinal. A las 13 será el turno de Primera Damas, con otra final protagonizada por Puerto Madryn RC, que se medirá con Pato.",
+    "El cierre llegará a las 15 con la definición de Caballeros, que tendrá un clásico de Rawson entre Bigornia y Germinal. Al terminar los partidos habrá entrega de premios y reconocimientos."
+   ],
+   "arte": "cancha",
+   "tema": "Hockey"
+  },
+  {
    "id": "deportivo-madryn-atlanta-vuelta-reducido",
    "fecha": "2026-12-05T17:06:25-03:00",
    "sec": "deportes",
@@ -1288,69 +1348,6 @@
    ],
    "arte": "cancha",
    "tema": "Fútbol infantil"
-  },
-  {
-   "id": "triatlon-trelew-segunda-fecha-patagonico",
-   "fecha": "2026-12-04T21:07:27-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Triatlón: Trelew recibe el domingo la segunda fecha del Campeonato Patagónico",
-   "bajada": "La prueba se largará a las 10 en la zona del Puente Hendre, con natación en el río Chubut. Agustín Arro, ganador de la primera fecha, estará presente.",
-   "cuerpo": [
-    "Trelew será sede este domingo de la segunda fecha del 15º Campeonato Patagónico de Triatlón \"Susana Bonet\", que organiza la Federación Chubutense de Pruebas Combinadas. El parque cerrado abrirá a las 8.30 en la zona del Puente Hendre y la largada será a las 10.",
-    "El presidente de la Federación, Mario Sosa, contó que ya revisaron el tramo del río entre el puente \"Stephen James\" y el Puente Hendre, donde se nada, y que está muy bajo. También dijo que se coordinó el operativo con la Policía y Tránsito Municipal y que se espera buen clima.",
-    "Faltará el actual campeón, Sebastián Arrative, que se recupera de un accidente en Valdivia, Chile. Estarán Marcos Paves y el madrynense Agustín Arro, ganador de la primera fecha en Madryn, y debutará la campeona vigente, la trelewense Roxana Vallejos. En Madryn también ganó la comodorense Andrea Pariente.",
-    "El sábado, de 17 a 18.30, se entregarán los kits en el Touring Club. Los atletas de otras ciudades podrán retirarlos el domingo antes de la apertura del parque, entre las 8.30 y las 10."
-   ],
-   "arte": "cancha",
-   "tema": "Triatlón"
-  },
-  {
-   "id": "banco-chubut-experiencia-cordillera-esquel",
-   "fecha": "2026-12-04T21:07:26-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "El Banco del Chubut reunió a más de 60 empresarios de la Cordillera en Pueblo Carao",
-   "bajada": "La entidad realizó en Esquel la \"Experiencia Cordillera BCH\", con 130 participantes y una oferta de líneas de crédito para el sector productivo.",
-   "cuerpo": [
-    "El Banco del Chubut llevó adelante este jueves 3 de diciembre, en Pueblo Carao, en Esquel, el encuentro institucional \"Experiencia Cordillera BCH\". Participaron 130 personas, entre ellas más de 60 empresarios y referentes de los principales sectores productivos de la región cordillerana.",
-    "La iniciativa buscó fortalecer los vínculos comerciales con los clientes y favorecer el intercambio directo entre empresarios, autoridades y equipos del Banco. Durante la jornada se destacó la importancia de reforzar la presencia de la entidad en el territorio y de conocer de cerca la realidad económica de cada región.",
-    "Entre las alternativas presentadas figuran la compra de cheques a 30 días sin comisión, con una TNA del 30%; acuerdos en cuenta corriente de hasta 60 días con la misma tasa; leasing para bienes registrables con tasa TAMAR + 250 puntos básicos; y créditos de hasta 50 millones de pesos para capital de trabajo, con plazos de hasta 36 meses y tasa TAMAR + 600 puntos básicos.",
-    "Al cierre, el Banco entregó reconocimientos a clientes destacados, algunos con varias décadas de vínculo con la entidad. Estuvieron presentes los directores Mariano Eylenstein y Emiliano Álvarez Raso, el gerente general Gustavo González y gerentes de la región."
-   ],
-   "arte": "banco",
-   "tema": "Banco del Chubut"
-  },
-  {
-   "id": "conarpesa-fiscal-williams-bypass",
-   "fecha": "2026-12-04T20:07:20-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Conarpesa: el fiscal explicó por qué el presidente de la empresa no fue imputado y detalló la segunda causa",
-   "bajada": "Alex Williams dijo que no hubo elementos para acreditar que Álvarez Castellano conociera el bypass y adelantó que otra causa podría derivar en una pena efectiva.",
-   "cuerpo": [
-    "El fiscal jefe Alex Williams explicó que el presidente de Conarpesa, Fernando Álvarez Castellano, no fue imputado porque los chats entre la responsable ambiental, Nadine Parry, y él mostraron que ella no le informaba del bypass y presentaba lo ocurrido como un invento. \"No encontramos ningún elemento que se pudiera acreditar que estaba al tanto\", afirmó.",
-    "La condena se dictó en un segundo juicio con los mismos hechos y pruebas, después de que el Superior Tribunal revisara y desestimara un planteo técnico sobre la intervención del fiscal. La investigación empezó por un video de un vecino que alertó sobre el vertido de líquidos al mar; se probaron derrames el 10 y el 13 de febrero de 2023, cuando se halló el conducto clandestino desde la planta hasta la costa.",
-    "En paralelo, la fiscalía tramita otra causa que involucra a Conarpesa y a otras tres firmas, llegada desde el fuero federal por incompetencia tras casi diez años y recibida veinte días antes de prescribir. Incluye mediciones de organismos nacionales que excedían los parámetros permitidos. Williams indicó que, en un escenario hipotético, una condena allí podría implicar una pena de cumplimiento efectivo, aunque ambos procesos tienen instancias por delante."
-   ],
-   "arte": "mar",
-   "tema": "Conarpesa"
-  },
-  {
-   "id": "glinski-cuestiona-torres-pecom",
-   "fecha": "2026-12-04T20:07:19-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: el diputado Glinski le pidió explicaciones a Torres por los controles y la transición petrolera",
-   "bajada": "El legislador nacional reclamó que se conozcan los convenios, habilitaciones y controles sobre la planta y pidió la intervención de la Justicia Federal.",
-   "cuerpo": [
-    "El diputado nacional José Glinski reclamó al gobernador Ignacio Torres explicaciones sobre los controles del Gobierno provincial, las habilitaciones de la planta de PECOM y los acuerdos de la salida de YPF, tras el incendio en Comodoro Rivadavia.",
-    "Recordó que, cuando se adjudicaron los yacimientos a PECOM en 2024, se había prometido preservar los puestos de trabajo y aumentar la producción. \"Nada de eso pasó. Hay menos producción. Hay miles y miles de puestos de trabajo perdidos\", sostuvo. También cuestionó los acuerdos con YPF por los pasivos ambientales y pidió que se hagan públicos.",
-    "Sobre la decisión de la Provincia de ser querellante en la causa, consideró que es una obligación mínima que no exime al Ejecutivo de dar explicaciones. Planteó además que intervenga la Justicia Federal por el posible alcance interprovincial del impacto, con eventuales consecuencias para Punta del Marqués y las costas de Santa Cruz, donde localidades como Caleta Olivia usan desalinización para el agua de consumo.",
-    "Glinski llamó a los sectores políticos y a la sociedad civil a exigir explicaciones sin sacar provecho electoral y afirmó: \"PECOM se tiene que hacer cargo hasta la última consecuencia de esto\"."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "paritaria-docente-pauta-enero-abril-2027",
