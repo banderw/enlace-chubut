@@ -1,59 +1,30 @@
 {
  "notas": [
   {
-   "id": "esquel-feria-navidena-barrio-malvinas",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Ferias navideñas",
-   "titulo": "Esquel: el barrio Malvinas Argentinas hace su primera Feria Navideña Artesanal",
-   "bajada": "Será este lunes 7 y martes 8 de diciembre, de 20 a 23.30, sobre calle Vuelta de Obligado, con unos 65 feriantes.",
+   "id": "playa-union-rescate-auto-choque-bomberos",
+   "sec": "policiales",
+   "ciudad": "Playa Unión",
+   "tema": "Siniestros viales",
+   "titulo": "Bomberos rescataron a una conductora tras un choque en Playa Unión",
+   "bajada": "El accidente ocurrió cerca de las 3:30 del sábado en la avenida José Hernández. La mujer sufrió lesiones y fue llevada al Hospital Santa Teresita.",
    "cuerpo": [
-    "Un grupo de vecinos del barrio Malvinas Argentinas de Esquel organiza su primera Feria Navideña Artesanal, con el acompañamiento de la junta vecinal y del municipio. Se hará este lunes 7 y martes 8 de diciembre, de 20 a 23.30, sobre calle Vuelta de Obligado, entre avenida Alvear y Sáenz Peña.",
-    "Participarán unos 65 feriantes, entre artesanos, manualeros y emprendedores, con una oferta pensada para regalos y adornos navideños. Además de los puestos habrá propuestas gastronómicas, espectáculos musicales y sorteos.",
-    "La presidenta de la junta vecinal, Marta Barrera, destacó que la iniciativa surgió de los propios vecinos. María González, por su parte, explicó que el objetivo es generar un espacio de encuentro para la comunidad y una oportunidad para quienes desarrollan emprendimientos y actividades artesanales."
+    "Un Chevrolet chocó contra un Nissan que estaba estacionado sobre la avenida José Hernández, a la altura del 750 aproximadamente, en Playa Unión. Las causas están en investigación.",
+    "El impacto fue tan fuerte que el primer vehículo quedó montado sobre el segundo y la conductora no pudo salir por sus propios medios. Intervinieron efectivos policiales y siete bomberos voluntarios de Rawson, coordinados por el subcomandante Mariano Izquierdo, que realizaron las maniobras para liberarla.",
+    "La mujer fue asistida y trasladada en ambulancia al Hospital Santa Teresita. Al terminar el operativo, personal de Criminalística realizó las pericias para determinar cómo se produjo el choque."
    ],
-   "foto": "esquel",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-5-21-55-0-el-barrio-malvinas-realiza-su-1-feria-navidena-artesanal"
-  },
-  {
-   "id": "chubut-ciclo-lectivo-2027-fechas",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Educación",
-   "titulo": "Chubut fijó el inicio de clases 2027: el 22 de febrero en escuelas de período común",
-   "bajada": "Las de período especial arrancarán antes, el 25 de enero. La provincia proyecta 186 días efectivos de clases.",
-   "cuerpo": [
-    "Las autoridades educativas de Chubut aprobaron el calendario del ciclo lectivo 2027. Las escuelas de período común empezarán el 22 de febrero y las de período especial lo harán el 25 de enero.",
-    "Con ese esquema, la cartera educativa busca alcanzar 186 días efectivos de clases a lo largo del año.",
-    "Chubut adelanta así el regreso a las aulas respecto de buena parte del país: según se informó, la mayoría de las jurisdicciones prevé volver el 1° de marzo y, hasta ahora, solo siete distritos publicaron oficialmente su cronograma."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://cholilaonline.ar/2026/12/confirmado-chubut-ya-tiene-fecha-oficial-para-el-ciclo-lectivo-2027.html"
-  },
-  {
-   "id": "valdes-seguimiento-satelital-ballenas-2026",
-   "sec": "ultimas",
-   "ciudad": "Península Valdés",
-   "tema": "Ballenas",
-   "titulo": "Península Valdés: colocan 30 dispositivos satelitales para seguir a las ballenas francas",
-   "bajada": "El proyecto «Siguiendo Ballenas» inició una nueva temporada de monitoreo tras documentar por primera vez tres migraciones completas.",
-   "cuerpo": [
-    "El proyecto «Siguiendo Ballenas» puso en marcha una nueva temporada de seguimiento satelital en Península Valdés. En septiembre se instalaron transmisores en 30 ejemplares de ballena franca austral, lo que permite seguir sus travesías hacia el Atlántico sur y detectar áreas marinas vitales para la especie.",
-    "Los dispositivos se colocan desde embarcaciones, con trabajo conjunto de investigadores de distintas instituciones y países, priorizando la salud de los animales. Cada aparato tiene un código único y, tras funcionar durante días o meses, se desprende de forma natural sin lastimar al animal.",
-    "El ciclo anterior documentó por primera vez tres recorridos migratorios completos entre las zonas de cría y de alimentación. Los datos se cruzan con el catálogo de fotoidentificación del Instituto de Conservación de Ballenas y Ocean Alliance, que reúne cerca de 6.000 individuos registrados desde 1971. Para esta temporada los ejemplares llevan nombres de «La Odisea», como Penélope, Sparta, Troy, Naussica, Hermés y Ulises."
-   ],
-   "foto": "ballena",
-   "arte": "mar",
-   "origen": "https://cholilaonline.ar/2026/12/seguimiento-satelital-de-ballenas-peninsula-valdes.html"
+   "foto": "bomberos",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.png",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-5-21-49-0-una-mujer-fue-rescatada-de-su-auto-tras-un-fuerte-choque-en-playa-union"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/esquel/2026-12-5-21-53-0-biblioteca-nicolas-avellaneda-inauguro-un-espacio-adaptado",
-  "https://www.elchubut.com.ar/policiales/2026-12-5-21-52-0-le-robaron-la-moto-del-patio-de-su-casa-mientras-dormia",
-  "https://www.elchubut.com.ar/regionales/2026-12-5-21-50-0-gaiman-celebrara-nueva-edicion-de-la-feria-navidena-con-artesanos-y-shows",
-  "https://cholilaonline.ar/2026/12/milei-contra-lula-por-la-pobreza-en-brasil-mercosur.html",
-  "https://cholilaonline.ar/2026/12/plan-galina-nacho-torres-inauguro-obras-educativas-urbanas-y-habitacionales-y-anuncio-un-nuevo-sum-para-la-escuela-n-716.html"
+  "https://www.elchubut.com.ar/policiales/2026-12-5-21-48-0-joven-murio-ahogado-en-el-rio-tecka",
+  "https://www.elchubut.com.ar/policiales/2026-12-5-21-47-0-seguidilla-de-choques-con-motociclistas-heridos",
+  "https://www.elchubut.com.ar/nota/2026-12-5-18-34-0-tc-canapino-se-quedo-con-la-pole-del-gran-premio-coronacion",
+  "https://cholilaonline.ar/2026/12/capacitacion-gratis-en-chubut-activa-tu-futuro-suma-ia-y-empleo.html",
+  "https://cholilaonline.ar/2026/12/caloron-y-rafagas-en-chubut-asi-estara-el-tiempo-este-sabado.html",
+  "https://cholilaonline.ar/2026/12/agenda-de-la-mineria-argentina.html",
+  "https://cholilaonline.ar/2026/12/genio-argentino-creo-un-papa-noel-con-ia-que-hace-streaming-solidario.html"
  ]
 }

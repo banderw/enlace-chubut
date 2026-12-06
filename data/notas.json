@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "playa-union-rescate-auto-choque-bomberos",
+   "fecha": "2026-12-06T07:06:31-03:00",
+   "sec": "policiales",
+   "ciudad": "Playa Unión",
+   "titulo": "Bomberos rescataron a una conductora tras un choque en Playa Unión",
+   "bajada": "El accidente ocurrió cerca de las 3:30 del sábado en la avenida José Hernández. La mujer sufrió lesiones y fue llevada al Hospital Santa Teresita.",
+   "cuerpo": [
+    "Un Chevrolet chocó contra un Nissan que estaba estacionado sobre la avenida José Hernández, a la altura del 750 aproximadamente, en Playa Unión. Las causas están en investigación.",
+    "El impacto fue tan fuerte que el primer vehículo quedó montado sobre el segundo y la conductora no pudo salir por sus propios medios. Intervinieron efectivos policiales y siete bomberos voluntarios de Rawson, coordinados por el subcomandante Mariano Izquierdo, que realizaron las maniobras para liberarla.",
+    "La mujer fue asistida y trasladada en ambulancia al Hospital Santa Teresita. Al terminar el operativo, personal de Criminalística realizó las pericias para determinar cómo se produjo el choque."
+   ],
+   "arte": "noche",
+   "tema": "Siniestros viales"
+  },
+  {
    "id": "valdes-seguimiento-satelital-ballenas-2026",
    "fecha": "2026-12-06T06:06:39-03:00",
    "sec": "ultimas",
@@ -1300,21 +1315,6 @@
    ],
    "arte": "noche",
    "tema": "Siniestros viales"
-  },
-  {
-   "id": "dolavon-diplomatura-gestion-publica-utn",
-   "fecha": "2026-12-05T09:06:55-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "titulo": "Agentes municipales de Dolavon terminaron la Diplomatura en Gestión Pública Local",
-   "bajada": "La UTN Facultad Regional Chubut dictó la formación a pedido del Municipio y entregó los certificados en una jornada de cierre.",
-   "cuerpo": [
-    "La Facultad Regional Chubut de la Universidad Tecnológica Nacional, a través de su Secretaría de Extensión y Vinculación Tecnológica, culminó el dictado de la Diplomatura en Gestión Pública Local y Políticas Públicas destinada a agentes del Municipio de Dolavon. La propuesta busca fortalecer las capacidades de los equipos municipales y contribuir a la profesionalización de la administración pública local.",
-    "En la jornada de cierre se presentaron los proyectos finales y se entregaron los certificados. Participaron el secretario de Extensión, Mariano Bariffuzza, el subsecretario de Vinculación Tecnológica, Emanuel Rodríguez, y el coordinador de la diplomatura, Leandro García Pasik, junto al intendente interino de Dolavon, Leonardo Reuque.",
-    "La iniciativa surgió de una demanda del propio Municipio y fue diseñada para brindar herramientas a quienes trabajan en la gestión pública local."
-   ],
-   "arte": "escuela",
-   "tema": "Capacitación municipal"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
