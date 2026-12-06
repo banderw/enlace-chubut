@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "instituto-805-rawson-muestra-formacion-artistica",
+   "fecha": "2026-12-06T05:07:01-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Instituto 805 de Rawson cerró el año con su muestra de Formación Artística Vocacional",
+   "bajada": "La muestra reunió en el Centro Cultural José Hernández a estudiantes de todas las edades, desde los 3 años hasta adultos mayores.",
+   "cuerpo": [
+    "El Instituto Superior de Formación Docente Artística 805, Anexo Rawson, presentó su muestra de Formación Artística Vocacional como cierre del ciclo lectivo 2026, en el Centro Cultural José Hernández. Participaron estudiantes, profesores, auxiliares y familias, y asistieron funcionarios municipales de Educación, Cultura y Juventud.",
+    "La coordinadora del anexo, Fernanda Defea, remarcó el arte como derecho cultural y herramienta para la formación integral. «Tenemos el privilegio de ver convivir todas las etapas de la vida alrededor del arte», expresó.",
+    "La muestra mostró el trabajo del año en música, artes visuales y otras disciplinas, y Defea agradeció a docentes, familias e instituciones que acompañaron el proceso."
+   ],
+   "arte": "escenario",
+   "tema": "Educación"
+  },
+  {
+   "id": "trevelin-108-aniversario-acto-plaza-fontana",
+   "fecha": "2026-12-06T05:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trevelin",
+   "titulo": "Trevelin celebró sus 108 años con un acto en la Plaza Coronel Fontana",
+   "bajada": "El intendente Héctor Ingram destacó el crecimiento y la identidad pluricultural de la localidad durante la celebración del sábado 5 de diciembre.",
+   "cuerpo": [
+    "Trevelin conmemoró este sábado el 108.º aniversario de su fundación con un acto en la Plaza Coronel Fontana, organizado por la Municipalidad y la Asociación Galesa 16 de Octubre. La fecha recuerda el 5 de diciembre de 1918, cuando se reservó un cuarto de legua para el trazado del pueblo.",
+    "En su discurso, el intendente Héctor Ingram resaltó el crecimiento de la localidad, su identidad pluricultural, la diversificación productiva y la solidaridad. «La historia de nuestro pueblo no está plasmada solo en los libros, sino también en las calles que pisamos y en el esfuerzo de quienes nos precedieron», expresó, y planteó la consigna de «avanzar sin dejar a nadie atrás».",
+    "Durante el acto hubo reconocimientos a los autores del himno local, a estudiantes de la Escuela 705 que participaron del desfile del 25 de noviembre y a deportistas, equipos y referentes que impulsan el deporte en Trevelin y sus parajes. La jornada cerró con danzas argentinas a cargo de un ballet."
+   ],
+   "arte": "cordillera",
+   "tema": "Aniversario Trevelin"
+  },
+  {
    "id": "activa-tu-futuro-capacitaciones-trabajo",
    "fecha": "2026-12-06T04:07:03-03:00",
    "sec": "politica",
@@ -1286,36 +1316,6 @@
    ],
    "arte": "valle",
    "tema": "Frigorífico Trevelin"
-  },
-  {
-   "id": "camwy-kayak-botera-plan-galina-gaiman",
-   "fecha": "2026-12-05T08:06:42-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "El Club Camwy Kayak de Gaiman inauguró una botera para guardar sus embarcaciones",
-   "bajada": "La obra se hizo en el marco del Plan Galina y suma infraestructura para la práctica del canotaje en la localidad.",
-   "cuerpo": [
-    "En el marco del Plan Galina, impulsado por el Gobierno del Chubut, se inauguró en el Club Camwy Kayak una botera destinada al resguardo de las embarcaciones que se usan para el canotaje.",
-    "Los trabajos incluyeron la construcción del espacio, cerramientos laterales y portones de acceso, el piso y una instalación eléctrica con iluminación. Según se indicó, las mejoras permiten cuidar mejor el equipamiento y desarrollar la actividad en mejores condiciones.",
-    "Estuvieron en la inauguración el presidente de Chubut Deportes, Milton Reyes; el gerente general, Mariano Ferro; el gerente legal, Federico Landau; la directora de Deportes de Gaiman, Noelia Bragoli, y el intendente interino, Raúl Ferrero. El Plan Galina acompaña el fortalecimiento de la infraestructura deportiva en distintos puntos de la provincia, en articulación con los municipios."
-   ],
-   "arte": "cancha",
-   "tema": "Plan Galina"
-  },
-  {
-   "id": "handball-clausura-semifinales-formativas-madryn",
-   "fecha": "2026-12-05T08:06:41-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Clausura de handball define las semifinales de formativas en Puerto Madryn",
-   "bajada": "Este sábado, el gimnasio de la Escuela 790 recibe los cruces de Menores y Cadetes, y el domingo sigue la fase regular de Mayores en Trelew.",
-   "cuerpo": [
-    "El Torneo Clausura de la Asociación de Handball del Valle entra en su etapa definitoria. Este sábado, el gimnasio de la Escuela Nº 790 de Puerto Madryn será sede de las semifinales de Menores y Cadetes, en las ramas femenina y masculina.",
-    "En Menores femenino jugarán Kaizen ante Grilli y APEF frente a Cumehue; en Menores masculino, APEF contra Kaizen y Cumehue ante Grilli. En Cadetes femenino se enfrentarán Kaizen con Independiente y APEF con Austral, mientras que en varones lo harán Kaizen con Independiente y Austral con Cumehue.",
-    "La actividad continuará el domingo en el Santuario «Nuestra Señora de la Paz», del barrio San Martín de Trelew, con los partidos que completan la fase regular de Mayores, masculino y femenino. Las semifinales de esa categoría se jugarán el martes 8 en la misma sede, con horarios a confirmar."
-   ],
-   "arte": "cancha",
-   "tema": "Handball"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
