@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "pesca-octubre-madryn-70-por-ciento",
+   "fecha": "2026-12-06T20:09:10-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn descargó 3.875 toneladas en octubre y concentró el 70% de la pesca de Chubut",
+   "bajada": "El puerto madrynense creció 89% interanual y empujó una suba de 29% en el total provincial, mientras Comodoro cayó 55,9%.",
+   "cuerpo": [
+    "Según las tablas oficiales de desembarques, en Puerto Madryn se descargaron 3.875,6 toneladas en octubre de 2026, frente a 2.050,5 en igual mes de 2025: un salto interanual del 89%. En el total de los puertos chubutenses se descargaron 5.535,9 toneladas, un 29% más, y Madryn concentró el 70% del volumen.",
+    "En Comodoro Rivadavia, en cambio, las descargas bajaron 55,9%: pasaron de 2.081,6 toneladas a 918,3. El resto de los puertos de la provincia sumó 742 toneladas.",
+    "A nivel nacional, el INDEC informó que la producción pesquera cayó 43,5% interanual en octubre, aunque el acumulado de los primeros diez meses del año mantiene una variación positiva de 18,8%. Los dos indicadores miden cosas distintas: el del INDEC es un índice de producción y el portuario cuenta toneladas descargadas en cada muelle."
+   ],
+   "arte": "mar",
+   "tema": "Pesca"
+  },
+  {
+   "id": "roca-campeon-veteranos-rawson",
+   "fecha": "2026-12-06T20:09:09-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Roca se consagró campeón invicto +50 de la Liga de Veteranos de Rawson",
+   "bajada": "El equipo dirigido por Ramiro Soler venció 2 a 0 a Malvinas en la final, con dos goles de Claudio Dos Santos.",
+   "cuerpo": [
+    "Los veteranos del Club Social y Deportivo Roca se quedaron con el título de la categoría +50 de la Liga de Fútbol Veteranos de Rawson, al ganarle por 2 a 0 a Malvinas en la final.",
+    "Claudio Dos Santos fue la gran figura: marcó los dos goles del partido. El equipo, conducido por Ramiro Soler, llegó a la definición y se consagró sin conocer la derrota durante el torneo.",
+    "De esta manera, los veteranos cierran el año con festejos para la institución."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol de Rawson"
+  },
+  {
+   "id": "luque-gonzalez-comercio-beliz",
+   "fecha": "2026-12-06T20:09:08-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Luque se reunió con José González y cuestionó el acercamiento de Béliz a Torres",
+   "bajada": "El diputado nacional por Chubut se juntó con el secretario general de Empleados de Comercio de Comodoro y dijo que \"nadie que defienda a los trabajadores puede ser funcional a Milei\".",
+   "cuerpo": [
+    "El diputado nacional Juan Pablo Luque se reunió con José González, secretario general del Centro de Empleados de Comercio de Comodoro Rivadavia, en medio de los movimientos del sindicalismo mercantil y de la incorporación de Alfredo Béliz al espacio del gobernador Ignacio Torres.",
+    "Sin nombrar a Béliz, Luque marcó una diferencia entre ambos dirigentes. Destacó a González como referente nacional del sector y lo definió como \"un dirigente coherente, que nunca antepuso intereses personales a los de sus compañeros\". Según señaló, más de 2.500 empleados de comercio de Chubut perdieron su trabajo en los últimos dos años.",
+    "\"En tiempos tan duros, nadie que defienda a los trabajadores puede ser funcional a Milei ni a sus cómplices en la provincia\", sostuvo el legislador."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "dolavon-diplomatura-empleados-municipales",
    "fecha": "2026-12-06T19:07:26-03:00",
    "sec": "ultimas",
@@ -1271,51 +1316,6 @@
    ],
    "arte": "cancha",
    "tema": "Fútbol infantil"
-  },
-  {
-   "id": "pecom-justicia-dos-investigaciones",
-   "fecha": "2026-12-05T20:07:00-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: la Justicia investiga si el fuego fue intencional y analiza el daño ambiental",
-   "bajada": "El fiscal jefe Cristian Olazábal confirmó que hay dos causas en paralelo y que ya se reunieron filmaciones, muestras y documentación.",
-   "cuerpo": [
-    "La Justicia lleva adelante dos investigaciones por el incendio en la planta industrial de PECOM, en Comodoro Rivadavia. Una busca establecer si el fuego fue provocado de manera intencional; la otra apunta a determinar las posibles responsabilidades de la empresa por el impacto ambiental generado durante las tareas de extinción.",
-    "El fiscal jefe de la Circunscripción Judicial, Cristian Olazábal, confirmó que ya se recolectaron registros audiovisuales, muestras y documentación. Las actuaciones sobre el origen del siniestro corren en el fuero ordinario, mientras que la causa ambiental está a cargo de la Unidad Fiscal de Delitos contra el Ambiente y Maltrato Animal.",
-    "Según explicó Olazábal, la investigación ambiental se abrió de oficio al conocerse la magnitud del incendio y advertirse que los fluidos usados para combatir las llamas escurrieron hacia el arroyo La Mata y luego al mar. Los resultados de las pericias y las próximas medidas podrían conocerse en los próximos días."
-   ],
-   "arte": "humo",
-   "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "plogging-curva-el-elsa-playa-union",
-   "fecha": "2026-12-05T19:07:17-03:00",
-   "sec": "ultimas",
-   "ciudad": "Playa Unión",
-   "titulo": "Plogging en Playa Unión: vecinos juntaron más de 100 bolsas de residuos en la curva de El Elsa",
-   "bajada": "La jornada «1 km por nuestros ecosistemas» combinó actividad física y limpieza durante unas dos horas.",
-   "cuerpo": [
-    "Vecinos, familias, personal municipal y representantes de entidades públicas y privadas participaron este sábado de la jornada «1 km por nuestros ecosistemas» en la curva de El Elsa, en Playa Unión. La organizó la Secretaría de Ambiente y Desarrollo Sustentable de Rawson, con apoyo de EMRaTur, El Náutico, la escuela de surf Marea Baja, Coralina Bazar Cotillón, RASA y La Anónima.",
-    "En unas dos horas se recolectaron más de 100 bolsas con plásticos, latas y otros materiales. El subsecretario de Control y Desarrollo Sustentable, Matías Passetti, explicó que por las mareas y la vegetación en ese sector se acumulan residuos que arrastra el río, a los que se suman desechos domiciliarios arrojados por algunos vecinos.",
-    "Passetti indicó que estas jornadas forman parte del trabajo de concientización de la Secretaría y que próximamente habrá una nueva en otro sector de la ciudad."
-   ],
-   "arte": "playa",
-   "tema": "Ambiente"
-  },
-  {
-   "id": "triatlon-chubutense-segunda-fecha-trelew",
-   "fecha": "2026-12-05T19:07:16-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El Campeonato Chubutense de Triatlón tiene su segunda fecha este domingo en Trelew",
-   "bajada": "La competencia se largará a las 10 desde el Puente Hendre, con natación en el río Chubut, ciclismo y pedestrismo.",
-   "cuerpo": [
-    "Este domingo se disputa en Trelew la segunda fecha del Campeonato Chubutense de Triatlón «Susana Bonet», que organiza la Federación de Pruebas Combinadas de Chubut, presidida por Mario Sosa. Es la 15.ª edición del certamen. Desde las 8:30 funcionará el parque cerrado en el viejo Puente Hendre y a las 10 será la largada.",
-    "La natación comenzará en el puente «Stephen James», donde se ubica la Policía Montada, y terminará en el Puente Hendre. Luego los participantes irán al parque cerrado por sus bicicletas, completarán el circuito de ciclismo y cerrarán con el tramo de pedestrismo.",
-    "La primera fecha se corrió en Puerto Madryn y la ganaron Agustín Arro y, en damas, la comodorense Andrea Pariente. No estará el campeón vigente, Sebastián Arrative, que se recupera de un accidente en el Ironman de Valdivia, Chile. Se espera a Marcos Paves, Arro y la campeona Roxana Vallejos."
-   ],
-   "arte": "valle",
-   "tema": "Triatlón"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
