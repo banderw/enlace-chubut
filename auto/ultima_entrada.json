@@ -1,50 +1,32 @@
 {
  "notas": [
   {
-   "id": "tenis-de-mesa-patagonico-cierre-2026",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Tenis de mesa",
-   "titulo": "El Torneo Patagónico de Tenis de Mesa cerró la temporada 2026 con unos 325 jugadores",
-   "bajada": "La décima fecha definió a los campeones de cada categoría y los organizadores ya proyectan un calendario con más localidades.",
-   "cuerpo": [
-    "El Torneo Patagónico de Tenis de Mesa llegó a su fin con la disputa de la décima fecha, una jornada especial en la que quedaron definidos los campeones de las distintas categorías de la temporada 2026.",
-    "Sebastián Patane, integrante del Club de Tenis de Mesa de Trelew, hizo un balance del año y destacó el crecimiento de la competencia y la importante convocatoria que tuvo el certamen, con jugadores de distintas localidades de la Patagonia y también de otros puntos del país.",
-    "Uno de los datos sobresalientes fue la presencia de unos 325 jugadores a lo largo de las distintas fechas, una cifra que refleja el desarrollo de la disciplina. De cara a la próxima temporada, el circuito proyecta un calendario con más localidades."
-   ],
-   "foto": "tenis",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
-   "origen": "https://canal12web.com/el-tenis-de-mesa-patagonico-cerro-la-temporada-2026-y-ya-proyecta-un-calendario-con-mas-localidades/"
-  },
-  {
-   "id": "puerto-visser-pueblo-fantasma-historia",
-   "sec": "turismo",
+   "id": "pescadores-comodoro-derrame-pecom-reclamo",
+   "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Historia de Chubut",
-   "titulo": "Puerto Visser, el pueblo fundado por colonos sudafricanos que quedó despoblado en la costa chubutense",
-   "bajada": "Situado a unos 58 kilómetros de Comodoro Rivadavia, llegó a tener escuela, hotel y embarcadero propio antes de desaparecer de los mapas cotidianos.",
+   "tema": "Incendio en PECOM",
+   "titulo": "Pescadores de Comodoro reclaman análisis del agua por el derrame de PECOM",
+   "bajada": "Entre 80 y 100 familias de pescadores artesanales quedaron sin ingresos tras la prohibición de ingresar al mar en la playa Stella Maris.",
    "cuerpo": [
-    "La historia de Puerto Visser comenzó a principios del siglo XX de la mano del inmigrante sudafricano Conrado Visser, dueño de la estancia Voorspred, que impulsó una colonia junto al mar Argentino. Las primeras familias bóeres llegaron al sudeste de Chubut en 1902, seguidas por nuevas oleadas entre 1904 y 1908.",
-    "Pese a la aridez y la falta de agua, los colonos encontraron similitudes entre la meseta patagónica y la región sudafricana del Karoo, lo que facilitó su arraigo. Hacia mediados de la década de 1920 el poblado tenía casi 200 habitantes y unas 25 viviendas, con correo, hotel, registro civil, destacamento policial, escuela y varios comercios.",
-    "Su embarcadero era una escala clave entre Camarones y Punta Borja para sacar fardos de lana en barcazas e ingresar insumos cuando los caminos eran casi intransitables.",
-    "El avance de las rutas terrestres y el descubrimiento de petróleo en Comodoro Rivadavia en 1907 concentraron inversiones y población en la ciudad petrolera. La Escuela N.º 25 casi no tenía alumnos a fines de 1921 y fue trasladada un año después. La localidad terminó de despoblarse en la década de 1940."
+    "Pescadores artesanales de Comodoro Rivadavia advirtieron que el derrame de químicos posterior a la explosión y el incendio en la planta de PECOM amenaza con dejar sin ingresos a entre 80 y 100 familias. La actividad de extracción costera quedó paralizada desde que el municipio colocó carteles que prohíben entrar al agua en la playa Stella Maris.",
+    "El trabajador pesquero Javier Toledo confirmó que el sector presentó un reclamo formal ante la Secretaría de Hidrocarburos de Chubut para exigir mediciones urgentes del agua de mar. El pedido se suma a las denuncias que ya habían realizado ante la Prefectura Naval Argentina y el área de Medio Ambiente municipal.",
+    "A fines de noviembre, los pescadores ya habían solicitado al Concejo Deliberante la declaración de emergencia económica por el deterioro de la actividad. Cuestionaron además la falta de información técnica oficial sobre el alcance del vertido.",
+    "“Ya no se va a poder pescar y no sabemos cuándo se van a sanear estas costas”, advirtió Toledo. El sector convocó a una asamblea abierta en la playa Stella Maris, que incluye a recolectores, pulperos y extractores de lombrices, para coordinar medidas conjuntas."
    ],
-   "foto": null,
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/el-pueblo-fantasma-de-chubut-la-increible-historia-de-puerto-visser.html"
+   "foto": "mar",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/06/derrame-de-pecom-deja-sin-sustento-a-100-familias/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428308/magazine/alerta_amarilla_por_lluvias_para_este_lunes",
-  "https://www.diariojornada.com.ar/428304/deportes/colapinto_termino_11_y_verstappen_no_perdono_en_abu_dhabi",
-  "https://www.diariojornada.com.ar/428299/sapiens/historico_seguimiento_de_tres_ballenas_francas_por_los_mares",
-  "https://www.diariojornada.com.ar/428309/internacional/iran_reporto_cinco_petroleros_en_llamas_en_ormuz",
-  "https://canal12web.com/intensifican-la-busqueda-de-una-turista-desaparecida-en-el-calafate-sumaran-un-helicoptero-al-operativo/",
-  "https://cholilaonline.ar/2026/12/salud-rural-aldea-epulef-parajes-chubut.html",
-  "https://cholilaonline.ar/2026/12/presa-nacimiento-rio-senguer-avance-chubut.html",
-  "https://cholilaonline.ar/2026/12/atrapados-sin-salida-se-disparan-los-desalojos-por-no-poder-mudarse.html",
-  "https://noticias.chubut.gob.ar/gacetilla/5955"
+  "https://www.diariojornada.com.ar/428312/magazine/un_perro_mordio_a_miguel_gomez_y_perdio_parte_de_una_oreja",
+  "https://www.diariojornada.com.ar/428310/internacional/un_surfista_murio_atacado_por_un_tiburon_en_australia",
+  "https://www.diariojornada.com.ar/428303/economia/la_crisis_dispara_los_juicios_por_desalojo_ante_la_imposibilidad_de_pagar_o_mudarse",
+  "https://www.adnsur.com.ar/sociedad/una-cita-a-ciegas--una-propuesta-inesperada-y-un-fin-de-semana-imposible-de-olvidar_a6b136de5fb2f2a8cca5f5247",
+  "https://cholilaonline.ar/2026/12/orgullo-de-trelew-premian-a-30-atletas-y-13-tecnicos-tras-sus-logros.html",
+  "https://cholilaonline.ar/2026/12/operativo-seduccion-asi-busca-outsiders-la-libertad-avanza-para-2027.html",
+  "https://cholilaonline.ar/2026/12/explotan-cinco-buques-petroleros-estrecho-de-ormuz.html",
+  "https://cholilaonline.ar/2026/12/furor-por-fonseca-estreno-video-y-anuncio-show-en-el-gran-rex.html"
  ]
 }
