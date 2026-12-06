@@ -1,30 +1,64 @@
 {
  "notas": [
   {
-   "id": "playa-union-rescate-auto-choque-bomberos",
-   "sec": "policiales",
-   "ciudad": "Playa Unión",
-   "tema": "Siniestros viales",
-   "titulo": "Bomberos rescataron a una conductora tras un choque en Playa Unión",
-   "bajada": "El accidente ocurrió cerca de las 3:30 del sábado en la avenida José Hernández. La mujer sufrió lesiones y fue llevada al Hospital Santa Teresita.",
+   "id": "ranking-regional-pesca-ultima-fecha-banuls",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Pesca deportiva",
+   "titulo": "Playa Bañuls recibe la última fecha del Ranking Regional de Pesca",
+   "bajada": "Este domingo se define el certamen que organizan el Club El Golfo de Puerto Madryn y el Club de Pesca, Náutica y Caza Submarina de Trelew.",
    "cuerpo": [
-    "Un Chevrolet chocó contra un Nissan que estaba estacionado sobre la avenida José Hernández, a la altura del 750 aproximadamente, en Playa Unión. Las causas están en investigación.",
-    "El impacto fue tan fuerte que el primer vehículo quedó montado sobre el segundo y la conductora no pudo salir por sus propios medios. Intervinieron efectivos policiales y siete bomberos voluntarios de Rawson, coordinados por el subcomandante Mariano Izquierdo, que realizaron las maniobras para liberarla.",
-    "La mujer fue asistida y trasladada en ambulancia al Hospital Santa Teresita. Al terminar el operativo, personal de Criminalística realizó las pericias para determinar cómo se produjo el choque."
+    "La competencia se desarrollará entre las 17 y las 21 en Playa Bañuls, en Puerto Madryn. El sorteo de estacas será a las 16.30.",
+    "La inscripción a la fecha cuesta 10.000 pesos y la secretaría, 5.000. Al terminar la jornada se hará la premiación y después los participantes compartirán un asado para despedir el ranking.",
+    "Los organizadores esperan una buena cantidad de cañófilos, como ocurrió en cada una de las fechas anteriores."
    ],
-   "foto": "bomberos",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.png",
+   "foto": "pesca",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-5-21-36-0-culmina-el-ranking-regional-de-pesca"
+  },
+  {
+   "id": "futbol-7-sec-trelew-cuarta-fecha",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Fútbol 7",
+   "titulo": "Torneo de fútbol 7 del SEC: Easy 146 y La 016 lideran sus zonas",
+   "bajada": "Se jugó la cuarta fecha del certamen de categoría libres que organiza el Sindicato de Empleados de Comercio de Trelew.",
+   "cuerpo": [
+    "El torneo se disputa en dos zonas. En la Zona 1 lidera Easy 146 con 10 puntos, seguido por 70/30 con 8. En la Zona 2 el puntero es La 016, con 12 unidades.",
+    "Entre los resultados de la fecha, Easy 146 le ganó 1 a 0 a Buenas Compras, Moskito FC y Shopping igualaron 4 a 4, y 70/30 y Roas Beef empataron 5 a 5. En la otra zona, Perrén y Cía venció 2 a 0 a Yaguar, La 016 se impuso 3 a 2 a Lácteos del Sur y Amecys FC igualó 2 a 2 con Maxiconsumo.",
+    "El goleador del certamen hasta el momento es Cristian Millanao, con 9 goles."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-5-21-31-0-futbol-7-en-el-sec-en-todo-su-esplendor"
+  },
+  {
+   "id": "charla-eclipse-anular-puerto-madryn",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Eclipse 2027",
+   "titulo": "Puerto Madryn tendrá una charla abierta sobre el eclipse solar anular de 2027",
+   "bajada": "Será el martes 8 de diciembre, en el ciclo de divulgación científica del Gobierno del Chubut.",
+   "cuerpo": [
+    "De cara al eclipse anular de Sol del 6 de febrero de 2027, la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo y Áreas Protegidas llegan a Puerto Madryn con una nueva fecha del ciclo \"Eclipse en Carnaval\". La propuesta continúa la agenda que ya se hizo en Trelew.",
+    "La charla es abierta a la comunidad y se hará en articulación con Patagonia Sky Astroturismo, en Corvi RestoBar, en Roque Sáenz Peña 15.",
+    "Se explicarán los procesos astronómicos que dan origen al fenómeno, las condiciones geográficas privilegiadas de Chubut para verlo y las medidas de seguridad necesarias para observar el Sol sin riesgos para la vista."
+   ],
+   "foto": null,
    "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-5-21-49-0-una-mujer-fue-rescatada-de-su-auto-tras-un-fuerte-choque-en-playa-union"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/eclipse-solar-anular-de-2027-en-chubut-madryn.html"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/policiales/2026-12-5-21-48-0-joven-murio-ahogado-en-el-rio-tecka",
-  "https://www.elchubut.com.ar/policiales/2026-12-5-21-47-0-seguidilla-de-choques-con-motociclistas-heridos",
-  "https://www.elchubut.com.ar/nota/2026-12-5-18-34-0-tc-canapino-se-quedo-con-la-pole-del-gran-premio-coronacion",
-  "https://cholilaonline.ar/2026/12/capacitacion-gratis-en-chubut-activa-tu-futuro-suma-ia-y-empleo.html",
-  "https://cholilaonline.ar/2026/12/caloron-y-rafagas-en-chubut-asi-estara-el-tiempo-este-sabado.html",
-  "https://cholilaonline.ar/2026/12/agenda-de-la-mineria-argentina.html",
-  "https://cholilaonline.ar/2026/12/genio-argentino-creo-un-papa-noel-con-ia-que-hace-streaming-solidario.html"
+  "https://www.elchubut.com.ar/deportes/2026-12-5-21-38-0-el-atletismo-infantil-tuvo-su-cita-en-el-tiro-federal",
+  "https://www.elchubut.com.ar/deportes/2026-12-5-21-36-0-hoy-se-disputa-la-segunda-fecha-del-torneo-patagonico-de-triatlon",
+  "https://canal12web.com/boca-busca-la-final-ante-rosario-central-con-el-sueno-de-alcanzar-una-historica-quintuple-corona/",
+  "https://canal12web.com/river-e-independiente-se-enfrentan-por-un-lugar-en-la-final-del-torneo-clausura/",
+  "https://cholilaonline.ar/2026/12/tension-acuerdo-lla-pro-provincia-intendencias.html",
+  "https://cholilaonline.ar/2026/12/deportivo-madryn-campeon-abech-vencio-brown.html",
+  "https://cholilaonline.ar/2026/12/el-futuro-ya-llego-secundarios-portenos-se-sumergen-en-la-ciencia-real.html"
  ]
 }

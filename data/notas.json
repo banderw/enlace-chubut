@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "charla-eclipse-anular-puerto-madryn",
+   "fecha": "2026-12-06T08:06:55-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn tendrá una charla abierta sobre el eclipse solar anular de 2027",
+   "bajada": "Será el martes 8 de diciembre, en el ciclo de divulgación científica del Gobierno del Chubut.",
+   "cuerpo": [
+    "De cara al eclipse anular de Sol del 6 de febrero de 2027, la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo y Áreas Protegidas llegan a Puerto Madryn con una nueva fecha del ciclo \"Eclipse en Carnaval\". La propuesta continúa la agenda que ya se hizo en Trelew.",
+    "La charla es abierta a la comunidad y se hará en articulación con Patagonia Sky Astroturismo, en Corvi RestoBar, en Roque Sáenz Peña 15.",
+    "Se explicarán los procesos astronómicos que dan origen al fenómeno, las condiciones geográficas privilegiadas de Chubut para verlo y las medidas de seguridad necesarias para observar el Sol sin riesgos para la vista."
+   ],
+   "arte": "noche",
+   "tema": "Eclipse 2027"
+  },
+  {
+   "id": "futbol-7-sec-trelew-cuarta-fecha",
+   "fecha": "2026-12-06T08:06:54-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Torneo de fútbol 7 del SEC: Easy 146 y La 016 lideran sus zonas",
+   "bajada": "Se jugó la cuarta fecha del certamen de categoría libres que organiza el Sindicato de Empleados de Comercio de Trelew.",
+   "cuerpo": [
+    "El torneo se disputa en dos zonas. En la Zona 1 lidera Easy 146 con 10 puntos, seguido por 70/30 con 8. En la Zona 2 el puntero es La 016, con 12 unidades.",
+    "Entre los resultados de la fecha, Easy 146 le ganó 1 a 0 a Buenas Compras, Moskito FC y Shopping igualaron 4 a 4, y 70/30 y Roas Beef empataron 5 a 5. En la otra zona, Perrén y Cía venció 2 a 0 a Yaguar, La 016 se impuso 3 a 2 a Lácteos del Sur y Amecys FC igualó 2 a 2 con Maxiconsumo.",
+    "El goleador del certamen hasta el momento es Cristian Millanao, con 9 goles."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol 7"
+  },
+  {
+   "id": "ranking-regional-pesca-ultima-fecha-banuls",
+   "fecha": "2026-12-06T08:06:53-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Playa Bañuls recibe la última fecha del Ranking Regional de Pesca",
+   "bajada": "Este domingo se define el certamen que organizan el Club El Golfo de Puerto Madryn y el Club de Pesca, Náutica y Caza Submarina de Trelew.",
+   "cuerpo": [
+    "La competencia se desarrollará entre las 17 y las 21 en Playa Bañuls, en Puerto Madryn. El sorteo de estacas será a las 16.30.",
+    "La inscripción a la fecha cuesta 10.000 pesos y la secretaría, 5.000. Al terminar la jornada se hará la premiación y después los participantes compartirán un asado para despedir el ranking.",
+    "Los organizadores esperan una buena cantidad de cañófilos, como ocurrió en cada una de las fechas anteriores."
+   ],
+   "arte": "playa",
+   "tema": "Pesca deportiva"
+  },
+  {
    "id": "playa-union-rescate-auto-choque-bomberos",
    "fecha": "2026-12-06T07:06:31-03:00",
    "sec": "policiales",
@@ -1271,50 +1316,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "bailarinas-trelew-campeonas-nacionales-reggaeton",
-   "fecha": "2026-12-05T10:07:19-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Una academia de Trelew se coronó campeona nacional de Reggaeton en Mar del Plata",
-   "bajada": "Es la cuarta vez que el grupo que dirige la profesora Iara Tartara Pacheco gana el primer lugar en el encuentro nacional de Danzas Urbanas.",
-   "cuerpo": [
-    "En Mar del Plata se realizó un encuentro nacional de Danzas Urbanas y la representación de Trelew obtuvo el máximo galardón en la categoría Reggaeton. La academia que dirige la profesora Iara Tartara Pacheco logró así por cuarta vez el primer puesto entre delegaciones de todo el país.",
-    "Durante la competencia presentaron cuatro coreografías. Viajaron 34 bailarinas, que mostraron capacidad y talento a lo largo del evento."
-   ],
-   "arte": "escenario",
-   "tema": "Danzas urbanas"
-  },
-  {
-   "id": "corte-agua-doradillo-trabajos-electricos",
-   "fecha": "2026-12-05T10:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Cortarán el bombeo de agua al Parque Ecológico El Doradillo por trabajos eléctricos",
-   "bajada": "La interrupción será este sábado de 7 a 14 aproximadamente, por el montaje de un nuevo tablero en el Parque Industrial Pesado.",
-   "cuerpo": [
-    "Servicoop informó que hoy personal de la Cooperativa montará un nuevo tablero general de baja tensión en inmediaciones de la empresa Murchison, en el Parque Industrial Pesado de Puerto Madryn.",
-    "Para hacer el trabajo hay que cortar el suministro eléctrico en el Centro de Distribución y Subestación N°45. Eso afecta a la estación presurizadora, por lo que el bombeo de agua potable hacia el Parque Ecológico El Doradillo quedará interrumpido de 7 a 14 horas, aproximadamente.",
-    "Se pidió a los usuarios que residen en El Doradillo hacer un uso responsable del agua para sostener los niveles de reserva de sus domicilios."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicios"
-  },
-  {
-   "id": "playa-union-choque-mujer-atrapada",
-   "fecha": "2026-12-05T09:06:56-03:00",
-   "sec": "policiales",
-   "ciudad": "Playa Unión",
-   "titulo": "Playa Unión: una mujer fue rescatada por bomberos tras chocar contra un auto estacionado",
-   "bajada": "El hecho ocurrió de madrugada en la avenida José Hernández al 750; la conductora fue trasladada al Hospital Santa Teresita.",
-   "cuerpo": [
-    "Una mujer resultó herida en un accidente de tránsito ocurrido alrededor de las 03:30 de este sábado en la avenida José Hernández al 750, en Playa Unión. Por causas que se investigan, un Chevrolet chocó contra un Nissan que estaba estacionado y terminó montado sobre el otro vehículo, con su conductora atrapada en el interior.",
-    "Acudieron personal policial y dos dotaciones de Bomberos Voluntarios de Playa Unión, con siete efectivos al mando del subcomandante Mariano Izquierdo, que realizaron las maniobras para liberar a la mujer. Luego fue llevada en ambulancia al Hospital Santa Teresita, donde recibió atención por las lesiones sufridas.",
-    "Personal de Criminalística realizó las pericias para establecer las circunstancias del siniestro."
-   ],
-   "arte": "noche",
-   "tema": "Siniestros viales"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
