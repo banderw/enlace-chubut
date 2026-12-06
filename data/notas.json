@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "magagna-vecinos-titulos-propiedad",
+   "fecha": "2026-12-06T02:06:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Vecinos de Magagna buscan regularizar los títulos de propiedad de sus viviendas",
+   "bajada": "Habitantes de cuatro barrios planean reunirse con el intendente Damián Biss el 17 o 18 de diciembre.",
+   "cuerpo": [
+    "Vecinos de Playa Bonita, El Faro, Cangrejales I y II, en Magagna, se reunieron para organizar un pedido de audiencia al intendente Damián Biss con el objetivo de regularizar los títulos de propiedad, una situación que arrastran desde hace años.",
+    "Según explicó el vecino César Galdámez, el grupo invirtió en agua e iluminación y busca llegar a un arreglo con la apoderada de las tierras. Los vecinos se harían cargo de los trámites en escribanía y se están asesorando.",
+    "Se trata de un complejo de viviendas con más de 50 años de antigüedad. Hace dos se formó un consorcio de vecinos; varios ya obtuvieron su título y otros esperan hacerlo en los próximos días.",
+    "Galdámez informó que esperan reunirse «el 17 o 18 de diciembre» con el intendente y el secretario de Planificación, Pablo Villalobos, para destrabar el conflicto."
+   ],
+   "arte": "playa",
+   "tema": "Magagna"
+  },
+  {
+   "id": "encuentro-patagonico-ganaderia-comodoro",
+   "fecha": "2026-12-06T02:06:23-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro fue sede de un encuentro patagónico sobre sanidad animal y producción ganadera",
+   "bajada": "Autoridades de Chubut, Río Negro y Santa Cruz acordaron avanzar en una Mesa Patagónica de Sanidad Animal.",
+   "cuerpo": [
+    "El Ministerio de Producción del Chubut fue anfitrión de una reunión convocada por la Secretaría de Agricultura, Ganadería y Pesca de la Nación, que se hizo en la Sociedad Rural de Comodoro Rivadavia. Participaron funcionarios de las tres provincias patagónicas, representantes regionales del Senasa y entidades de productores.",
+    "El encuentro fue encabezado por el subsecretario de Agricultura y Ganadería de la Nación, Manuel Chiappe, con el ministro de Producción chubutense, Julio Kresteff, como anfitrión. Se analizaron la sanidad animal, con foco en la erradicación de la sarna ovina, el piojo y el melófago, y el impacto de los depredadores sobre la actividad.",
+    "Como resultado, se acordó avanzar en la conformación de una Mesa Patagónica de Sanidad Animal, con representantes de las provincias, organismos nacionales, el Senasa, productores y colegios veterinarios, para articular el trabajo de las comisiones provinciales de sanidad animal.",
+    "Santa Cruz presentó además los avances de su plan de aprovechamiento del guanaco, y Chubut y Río Negro plantearon avanzar en relevamientos y censos propios de la especie, con criterios técnicos coordinados entre las jurisdicciones."
+   ],
+   "arte": "meseta",
+   "tema": "Ganadería"
+  },
+  {
    "id": "vecinales-comodoro-conferencia-derrame-pecom",
    "fecha": "2026-12-06T01:07:01-03:00",
    "sec": "cuenca",
@@ -1284,36 +1316,6 @@
    ],
    "arte": "noche",
    "tema": "Eclipse 2027"
-  },
-  {
-   "id": "ballenas-seguimiento-satelital-2026-2027",
-   "fecha": "2026-12-05T05:07:04-03:00",
-   "sec": "ultimas",
-   "ciudad": "Península Valdés",
-   "titulo": "Comenzó una nueva temporada de seguimiento satelital de ballenas francas en Península Valdés",
-   "bajada": "En septiembre se colocaron dispositivos a 30 ejemplares, que permitirán seguir sus rutas migratorias hacia las zonas de alimentación del Atlántico sur.",
-   "cuerpo": [
-    "Las ballenas francas australes llegan cada año a Península Valdés para reproducirse y tener crías. El proyecto científico \"Siguiendo Ballenas\" monitorea sus viajes migratorios con tecnología satelital, y en septiembre se colocaron dispositivos a 30 individuos para iniciar una nueva temporada.",
-    "Los equipos se instalan desde una embarcación, con participación de investigadores de distintas instituciones y países, y priorizando la salud y el bienestar de los animales. Cada ballena recibe un nombre: en la temporada 2026-2027 se inspiran en La Odisea, como Penélope, Sparta, Troy, Naussica, Hermés y Ulises.",
-    "El seguimiento permite conocer la velocidad y la distancia de los desplazamientos diarios, identificar rutas migratorias y reconocer áreas clave de alimentación en el Atlántico sudoccidental y los mares subantárticos. Los dispositivos dejan de transmitir y se desprenden sin dañar a los animales, y los recorridos pueden consultarse en siguiendoballenas.org."
-   ],
-   "arte": "mar",
-   "tema": "Ballenas"
-  },
-  {
-   "id": "satsanga-altos-san-david-trelew",
-   "fecha": "2026-12-05T04:06:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Satsanga toca este sábado en los Altos del San David, en Trelew",
-   "bajada": "La banda madrynense se presenta a las 20 en la planta alta del edificio de la Asociación Galesa.",
-   "cuerpo": [
-    "La banda Satsanga ofrecerá un concierto este sábado 5 de diciembre a las 20 en los Altos de San David, en San Martín 88, planta alta, de Trelew. Las entradas anticipadas cuestan $10.000 y en puerta, $15.000.",
-    "El grupo, cuyo nombre significa «buena compañía» en sánscrito, fusiona canciones poético-filosóficas y socioambientales con música instrumental, con inspiración en la naturaleza y la espiritualidad. Está integrado por Diego Corso, Ariel «Grock» Gómez, Susana Quilaqueo y Pablo Ceriotti.",
-    "Con más de quince años de trayectoria, en 2018 lanzó su primer disco, «Otoño», grabado en estudios de Buenos Aires y de Puerto Madryn."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
