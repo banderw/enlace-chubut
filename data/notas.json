@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "comodoro-detenido-pedido-captura-ameghino",
+   "fecha": "2026-12-06T09:07:26-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: detuvieron a un hombre de 30 años con pedido de captura durante un control en el centro",
+   "bajada": "El pedido de captura había sido dispuesto el 4 de diciembre. Fue identificado a pie en calle Ameghino.",
+   "cuerpo": [
+    "Un hombre de 30 años fue detenido el sábado por la tarde en Comodoro Rivadavia, luego de que la Policía comprobara que tenía un pedido de captura vigente durante un control de identificación.",
+    "El hecho ocurrió alrededor de las 13.15, cuando personal de la Comisaría Seccional Segunda, de la Unidad Regional Comodoro Rivadavia, realizaba controles de personas y vehículos sobre calle Ameghino, entre Alsina y Saavedra. Al consultar sus datos en el sistema policial, los efectivos constataron que el hombre era requerido por la Justicia desde el 4 de diciembre, por orden de la jueza penal Raquel Susana Tassello.",
+    "Ante ello, procedieron a su detención."
+   ],
+   "arte": "noche",
+   "tema": "Operativos policiales"
+  },
+  {
+   "id": "parque-de-la-ciudad-madryn-licitacion",
+   "fecha": "2026-12-06T09:07:25-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn licita el Parque de la Ciudad: el presupuesto oficial ronda los $533 millones",
+   "bajada": "Las ofertas se abrirán el 21 de diciembre en el Teatro del Muelle. La primera etapa incluye senderos, bicisendas y un anfiteatro circular.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn llamó a licitación pública N° 6 para el proyecto del Parque de la Ciudad. La apertura de sobres está prevista para el 21 de diciembre a las 11 en el Teatro del Muelle, y el presupuesto oficial ronda los 533 millones de pesos.",
+    "En una primera instancia se intervendrá el sector comprendido entre las calles San Martín, Villarino, Gobernador Maíz, la continuidad de Alem y Alvear. Las ofertas pueden presentarse hasta el mismo día en la Mesa de Entradas y Salidas del municipio, en Belgrano 250, de 7.30 a 10.30. Una comisión integrada por las secretarías de Hacienda, de Gobierno y de Obras Públicas y Desarrollo Urbano analizará la preadjudicación.",
+    "El proyecto prevé senderos peatonales, bicisendas y calles de servicio, además de espacios de descanso con bancos, un sector infantil con juegos integradores, uno saludable y otro para la tercera edad. También se construirá un anfiteatro circular con escenario y gradas para recitales y eventos gastronómicos, sobre la calle Villarino. El plazo de obra es de 150 días corridos."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras Madryn",
+   "sinFoto": true
+  },
+  {
+   "id": "supa-responde-conarpesa-paritaria-pesca",
+   "fecha": "2026-12-06T09:07:24-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "El SUPA acató la conciliación en Rawson y pidió una nueva paritaria para todo el sector pesquero",
+   "bajada": "El gremio de estibadores respondió al presidente de Conarpesa, rechazó que se atribuya la salida del conflicto y recordó que el acuerdo cuestionado se logró con intervención del gobernador Torres.",
+   "cuerpo": [
+    "Tras acatar la conciliación obligatoria en una audiencia en Rawson, el Sindicato Unidos Portuarios Argentinos (SUPA) salió al cruce de Fernando Álvarez Castellano, presidente de Conarpesa, quien había celebrado la vuelta a las tareas. En un comunicado, el gremio rechazó que el empresario se atribuya la salida del conflicto.",
+    "El conflicto se desató el viernes 27 de noviembre en los muelles privados de la margen sur de Puerto Rawson, cuando el SUPA dejó de proveer estibadores a Agropez, firma del grupo Conarpesa, y a Cañadón del Puerto. Ambas prestadoras no firmaron el acta acuerdo impulsada por el gremio, que incluye aportes a una mutual. La Secretaría de Trabajo dictó la conciliación obligatoria, pero las descargas no se normalizaron y las empresas recurrieron a la Justicia: la jueza Amorina Testino ordenó restablecer el servicio el lunes 30 para Cañadón del Puerto y el martes 1 de diciembre para Agropez.",
+    "El sindicato que conduce Alexis Gutiérrez sostuvo que el entendimiento que ahora se cuestiona se alcanzó con intervención del gobernador Ignacio Torres, la CAFACh y representantes empresariales de la estiba, y que permitió comenzar la temporada con paz social. Según el gremio, los estibadores aceptaron no trasladar a la tarifa del fresco la recomposición que reclamaban: “Las concesiones y las contrapartidas del acuerdo formaban un todo indivisible”.",
+    "Además, el SUPA pidió convocar a todo el sector a una nueva paritaria y planteó que “los chubutenses no necesitamos pedirle permiso” a la empresa para acordar el futuro de la actividad pesquera."
+   ],
+   "arte": "mar",
+   "tema": "Conflicto estibadores"
+  },
+  {
    "id": "charla-eclipse-anular-puerto-madryn",
    "fecha": "2026-12-06T08:06:55-03:00",
    "sec": "turismo",
@@ -1270,52 +1317,6 @@
    ],
    "arte": "cancha",
    "tema": "Básquet ABECh"
-  },
-  {
-   "id": "trelew-allanamiento-tiro-federal-marihuana-armas",
-   "fecha": "2026-12-05T10:07:22-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: cuatro detenidos y más de 1,4 kilos de marihuana secuestrados en el barrio Tiro Federal",
-   "bajada": "El allanamiento, en una causa por robo agravado, también permitió incautar 12 plantas de cannabis y dos armas de fuego.",
-   "cuerpo": [
-    "Dos mujeres y dos hombres, todos mayores de edad, fueron detenidos en Trelew tras un allanamiento el jueves 3 de diciembre, cerca del mediodía, en una vivienda de calle José Ingenieros al 400, barrio Tiro Federal. Lo realizó la División Policial de Investigaciones por disposición de la Oficina Judicial, en una causa por robo doblemente agravado, cometido en poblado, en banda y con arma de fuego.",
-    "Los efectivos secuestraron una pistola Bersa calibre 9 milímetros y una escopeta con sus cartuchos. También hallaron sustancias preparadas para su venta al menudeo, por lo que intervino la División Drogas Peligrosas y Leyes Especiales, que secuestró 1.459,5 gramos de marihuana en cigarrillos y envoltorios, además de 12 plantas de cannabis.",
-    "La Policía estimó el material en unos 15 millones de pesos. Los cuatro quedaron detenidos por presunta infracción a la ley nacional de estupefacientes y este viernes por la mañana se realizó la audiencia de control de detención y formalización de cargos en el Tribunal Federal, con la Fiscalía Federal de Rawson a cargo."
-   ],
-   "arte": "noche",
-   "tema": "Narcomenudeo"
-  },
-  {
-   "id": "caps-playa-union-guardias-24-horas",
-   "fecha": "2026-12-05T10:07:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "El centro de salud de Playa Unión ampliará las guardias y tendrá atención 24 horas algunos días",
-   "bajada": "El CAPS reforzará la cobertura desde diciembre para responder a la mayor demanda de la temporada de verano.",
-   "cuerpo": [
-    "El Centro de Atención Primaria de la Salud (CAPS) de Playa Unión extenderá los horarios de sus guardias médicas desde diciembre y contará con atención las 24 horas en determinados días, ante el aumento de la demanda en verano.",
-    "Este año el centro incorporó guardias de lunes a viernes de 17 a 00 y, los fines de semana y feriados, de 8 a 00. Esto amplió la cobertura habitual, de lunes a viernes de 8 a 17, con consultorio de médicos y enfermeros.",
-    "Lo explicó la doctora María Cecilia Patriarca, jefa del Departamento Médico del Hospital Santa Teresita: con la ampliación se reforzará la presencia de profesionales durante la temporada estival."
-   ],
-   "arte": "playa",
-   "tema": "Salud"
-  },
-  {
-   "id": "galardon-melipalense-2026-esquel",
-   "fecha": "2026-12-05T10:07:20-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel vivió la primera noche del Galardón Melipalense 2026, tras 31 años",
-   "bajada": "La distinción reconoció la trayectoria de personas e instituciones que enriquecen la cultura de la ciudad.",
-   "cuerpo": [
-    "Esquel vivió la primera noche del Galardón Melipalense 2026, que después de 31 años reconoció la trayectoria de quienes contribuyeron y siguen enriqueciendo la cultura local. Fue una velada de mucha emoción y alegría.",
-    "Los primeros galardonados fueron el Grupo Melipal, la Escuela de Danzas María Teresa Fernández M. y el Instituto Integral de Arte de Berta «Cuqui» Calderón de Anselmo. Hubo además un reconocimiento generacional a la familia Tapia.",
-    "En música fueron distinguidos Félix Baliente, Eduardo Paillacán y Agustín Cristiani; en artesanías, Helmut Thumann. Entre las instituciones socioculturales estuvieron el Museo Lituano Olgbrun, el Grupo Joven Ceferino, la Asociación Sirio Libanesa, El Pacheco (Bandi2) y No a la Mina.",
-    "También fueron reconocidos María Marta Novella, Jorge Oriola y Sergio Sepiurka en Literatura e Investigación; Margot Montuenga y José Bastía en Artes Visuales; Daniel García en Artes Escénicas; Guillermo Glass en Audiovisuales; y Néstor Camino y Néstor Martínez por su trayectoria cultural. En Cultura popular se distinguió a la Fiesta del Carrero y a la Junta vecinal de Río Percy."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
