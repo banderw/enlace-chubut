@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "puerto-visser-pueblo-fantasma-historia",
+   "fecha": "2026-12-06T13:07:15-03:00",
+   "sec": "turismo",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Puerto Visser, el pueblo fundado por colonos sudafricanos que quedó despoblado en la costa chubutense",
+   "bajada": "Situado a unos 58 kilómetros de Comodoro Rivadavia, llegó a tener escuela, hotel y embarcadero propio antes de desaparecer de los mapas cotidianos.",
+   "cuerpo": [
+    "La historia de Puerto Visser comenzó a principios del siglo XX de la mano del inmigrante sudafricano Conrado Visser, dueño de la estancia Voorspred, que impulsó una colonia junto al mar Argentino. Las primeras familias bóeres llegaron al sudeste de Chubut en 1902, seguidas por nuevas oleadas entre 1904 y 1908.",
+    "Pese a la aridez y la falta de agua, los colonos encontraron similitudes entre la meseta patagónica y la región sudafricana del Karoo, lo que facilitó su arraigo. Hacia mediados de la década de 1920 el poblado tenía casi 200 habitantes y unas 25 viviendas, con correo, hotel, registro civil, destacamento policial, escuela y varios comercios.",
+    "Su embarcadero era una escala clave entre Camarones y Punta Borja para sacar fardos de lana en barcazas e ingresar insumos cuando los caminos eran casi intransitables.",
+    "El avance de las rutas terrestres y el descubrimiento de petróleo en Comodoro Rivadavia en 1907 concentraron inversiones y población en la ciudad petrolera. La Escuela N.º 25 casi no tenía alumnos a fines de 1921 y fue trasladada un año después. La localidad terminó de despoblarse en la década de 1940."
+   ],
+   "arte": "mar",
+   "tema": "Historia de Chubut"
+  },
+  {
+   "id": "tenis-de-mesa-patagonico-cierre-2026",
+   "fecha": "2026-12-06T13:07:14-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "El Torneo Patagónico de Tenis de Mesa cerró la temporada 2026 con unos 325 jugadores",
+   "bajada": "La décima fecha definió a los campeones de cada categoría y los organizadores ya proyectan un calendario con más localidades.",
+   "cuerpo": [
+    "El Torneo Patagónico de Tenis de Mesa llegó a su fin con la disputa de la décima fecha, una jornada especial en la que quedaron definidos los campeones de las distintas categorías de la temporada 2026.",
+    "Sebastián Patane, integrante del Club de Tenis de Mesa de Trelew, hizo un balance del año y destacó el crecimiento de la competencia y la importante convocatoria que tuvo el certamen, con jugadores de distintas localidades de la Patagonia y también de otros puntos del país.",
+    "Uno de los datos sobresalientes fue la presencia de unos 325 jugadores a lo largo de las distintas fechas, una cifra que refleja el desarrollo de la disciplina. De cara a la próxima temporada, el circuito proyecta un calendario con más localidades."
+   ],
+   "arte": "cancha",
+   "tema": "Tenis de mesa"
+  },
+  {
    "id": "planta-compresora-alto-rio-senguer",
    "fecha": "2026-12-06T12:07:15-03:00",
    "sec": "politica",
@@ -1281,36 +1312,6 @@
    ],
    "arte": "petroleo",
    "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "ozono-patagonia-radiacion-uv-recomendaciones",
-   "fecha": "2026-12-05T13:08:05-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Agujero de ozono sobre la Patagonia: una dermatóloga de Madryn explica cómo cuidarse de la radiación UV",
-   "bajada": "La especialista Rosario Peralta advirtió por los riesgos en la piel y los ojos y recomendó extremar la fotoprotección.",
-   "cuerpo": [
-    "La presencia del agujero de ozono sobre la Patagonia generó preocupación por los altos niveles de radiación ultravioleta. La dermatóloga de Puerto Madryn Rosario Peralta, especialista en cáncer de piel, explicó que el fenómeno ocurre cuando baja la concentración de ozono y llega más radiación a la superficie.",
-    "Entre las consecuencias mencionó lesiones oculares, posibles daños en la retina y mayor riesgo de cáncer de piel cuando las exposiciones se repiten. La radiación UVB, agregó, puede provocar quemaduras solares agudas y severas.",
-    "Aclaró que tener la piel más oscura no exime del cuidado: todas las personas necesitan protector solar. Para los chicos recomendó remeras con protección UV, que según dijo permiten no usar protector en las zonas cubiertas, y aconsejó evitar la exposición solar entre las 10 y las 16."
-   ],
-   "arte": "playa",
-   "tema": "Radiación UV"
-  },
-  {
-   "id": "atletismo-velocista-esquelense-mejor-u18-2026",
-   "fecha": "2026-12-05T13:06:54-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "Una velocista de Esquel fue elegida la mejor atleta U18 del país en 2026",
-   "bajada": "Ganó la votación del público organizada por la Confederación Argentina de Atletismo, tras un año con récords nacionales en 100 y 400 metros.",
-   "cuerpo": [
-    "Una velocista esquelense del Club Independiente Deportivo fue elegida como la mejor atleta U18 de 2026 en la encuesta popular que realizó la Comisión Técnica de la Confederación Argentina de Atletismo.",
-    "La chubutense reunió el 39,5 por ciento de los votos y superó a una lanzadora y a una marchista de la provincia de Buenos Aires, que obtuvieron el 33,3 y el 27,2 por ciento.",
-    "Durante la temporada estableció los récords argentinos U18 de los 100 metros, con 11.65, y de los 400 metros, con 55.43, una marca que estaba vigente desde 1977. La Federación de Atletismo del Chubut felicitó a la deportista, a su entrenadora, Adriana Garzón, y al club."
-   ],
-   "arte": "cancha",
-   "tema": "Atletismo"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",

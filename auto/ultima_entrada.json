@@ -1,100 +1,50 @@
 {
  "notas": [
   {
-   "id": "chubut-prepara-el-nino-asistencia-rural",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "El Niño",
-   "titulo": "Chubut refuerza la prevención ante El Niño con asistencia rural y trabajos en caminos y cauces",
-   "bajada": "Distintos organismos provinciales asistieron a familias de zonas rurales y trabajaron en caminos y arroyos ante posibles lluvias intensas.",
-   "cuerpo": [
-    "El Gobierno del Chubut continúa con las tareas de prevención ante el fenómeno de El Niño. En las últimas semanas se hicieron operativos de asistencia a pobladores rurales, mantenimiento de caminos, acondicionamiento de cauces y mesas de trabajo para organizar la respuesta ante eventuales emergencias.",
-    "Los operativos incluyeron la entrega de medicamentos, leña, garrafas y módulos alimentarios. En Cushamen se asistió a 18 familias de parajes como Mina del Indio, Napal, Ñorquinco, Tres Cerros, El Platero, La Rinconada y Blancura, con equipos de Seguridad, Salud, la Comuna y vehículos del Servicio Provincial de Manejo del Fuego. También hubo asistencia en Gan Gan (Laguna Fría y Talagapa), Lagunita Salada y Paso de Indios, donde se sumaron rondas sanitarias.",
-    "Junto con Vialidad Provincial se abrió un camino en la zona de Las Víboras, y en Los Altares la Comuna encauzó el arroyo que atraviesa la localidad para mejorar el escurrimiento del agua si llueve fuerte. Trelew, por su parte, realiza relevamientos territoriales y planificación, y el Hospital María Humphreys conformó mesas técnicas."
-   ],
-   "foto": "lluvia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "valle",
-   "origen": "https://www.diariojornada.com.ar/428306/politica/chubut_se_prepara_frente_al_fenomeno_de_el_nino"
-  },
-  {
-   "id": "marcha-orgullo-puerto-madryn-8va",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Marcha del Orgullo",
-   "titulo": "Puerto Madryn vive hoy la 8ª Marcha Provincial del Orgullo LGBTIQ+",
-   "bajada": "La concentración es a las 18 en Domecq García Norte y José Menéndez, con cierre en el Playón Recreativo y festival nocturno.",
-   "cuerpo": [
-    "Puerto Madryn recibe hoy a vecinos, visitantes y delegaciones de toda la provincia en la octava Marcha Provincial del Orgullo LGBTIQ+, para visibilizar identidades, celebrar la diversidad y reclamar igualdad de oportunidades.",
-    "La concentración será a las 18 en Domecq García Norte y José Menéndez. La columna avanzará hacia el centro y la rambla costera, por lo que se recomienda circular con precaución. Habrá una parada frente al Monumento a la Gesta Galesa, donde se leerá el documento de esta edición y se votará qué ciudad será sede de la novena marcha.",
-    "El cierre será en el Playón Recreativo, con feria de emprendedores, intervenciones artísticas y un encuentro de tambores. A las 22 comenzará el Festival del Orgullo, junto al Encuentro de Murgas Patagónicas."
-   ],
-   "foto": "fiesta",
-   "arte": "playa",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-vive-hoy-la-8-marcha-provincial-del-orgullo-lgbtiq-con-recorrido-costero-y-festival-nocturno/"
-  },
-  {
-   "id": "trelew-reconocio-deportistas-entrenadores",
+   "id": "tenis-de-mesa-patagonico-cierre-2026",
    "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Deporte trelewense",
-   "titulo": "Trelew distinguió a 30 deportistas y 13 entrenadores por sus logros regionales y nacionales",
-   "bajada": "El intendente Gerardo Merino encabezó el acto en el auditorio del SEC.",
+   "tema": "Tenis de mesa",
+   "titulo": "El Torneo Patagónico de Tenis de Mesa cerró la temporada 2026 con unos 325 jugadores",
+   "bajada": "La décima fecha definió a los campeones de cada categoría y los organizadores ya proyectan un calendario con más localidades.",
    "cuerpo": [
-    "El Municipio de Trelew reconoció a 30 deportistas y 13 entrenadores por su participación en competencias regionales y nacionales, en un acto encabezado por el intendente Gerardo Merino en el auditorio del Sindicato de Empleados de Comercio.",
-    "Entre los distinguidos estuvieron Axel Galdames, bronce en ciclismo; Luzmila Montesino, Juliana Millapel y Uma Fernández, plata en vóley femenino; y Manuel Pietrobón, oro en fútbol en los Juegos de la Araucanía.",
-    "Merino dijo que “Trelew tiene grandes valores del deporte en todas las disciplinas” y que el compromiso es “generar infraestructura y condiciones” para que los atletas compitan. Mencionó el gimnasio municipal, el albergue deportivo y las tareas en la pista de atletismo."
+    "El Torneo Patagónico de Tenis de Mesa llegó a su fin con la disputa de la décima fecha, una jornada especial en la que quedaron definidos los campeones de las distintas categorías de la temporada 2026.",
+    "Sebastián Patane, integrante del Club de Tenis de Mesa de Trelew, hizo un balance del año y destacó el crecimiento de la competencia y la importante convocatoria que tuvo el certamen, con jugadores de distintas localidades de la Patagonia y también de otros puntos del país.",
+    "Uno de los datos sobresalientes fue la presencia de unos 325 jugadores a lo largo de las distintas fechas, una cifra que refleja el desarrollo de la disciplina. De cara a la próxima temporada, el circuito proyecta un calendario con más localidades."
    ],
-   "foto": "corredores",
+   "foto": "tenis",
    "arte": "cancha",
-   "origen": "https://canal12web.com/merino-reconocio-a-30-deportistas-y-13-entrenadores-por-sus-logros-en-competencias-regionales-y-nacionales/"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
+   "origen": "https://canal12web.com/el-tenis-de-mesa-patagonico-cerro-la-temporada-2026-y-ya-proyecta-un-calendario-con-mas-localidades/"
   },
   {
-   "id": "proyecto-ley-ejercicio-rehabilitacion-oncologica",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Salud",
-   "titulo": "Presentaron en la Legislatura un proyecto de ejercicio físico y rehabilitación oncológica",
-   "bajada": "La iniciativa del diputado Emanuel Coliñir ya ingresó a la Comisión de Salud.",
+   "id": "puerto-visser-pueblo-fantasma-historia",
+   "sec": "turismo",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Historia de Chubut",
+   "titulo": "Puerto Visser, el pueblo fundado por colonos sudafricanos que quedó despoblado en la costa chubutense",
+   "bajada": "Situado a unos 58 kilómetros de Comodoro Rivadavia, llegó a tener escuela, hotel y embarcadero propio antes de desaparecer de los mapas cotidianos.",
    "cuerpo": [
-    "Se presentó en la Legislatura el proyecto de ley que crea el Programa Provincial de Ejercicio Físico y Rehabilitación Oncológica, impulsado por el diputado Emanuel Coliñir. Ya ingresó a la Comisión de Salud.",
-    "Busca garantizar acceso gratuito y equitativo al ejercicio físico terapéutico a todas las personas con diagnóstico de cáncer que residan en Chubut, sin distinción de edad, situación socioeconómica ni cobertura. El programa funcionaría en la Secretaría de Salud, junto con Deportes y Educación.",
-    "La directora de la Asociación Madrynense de Arte y Salud (AMAS), Patricia Gebhart, celebró el paso y dijo esperar novedades pronto sobre su tratamiento parlamentario."
+    "La historia de Puerto Visser comenzó a principios del siglo XX de la mano del inmigrante sudafricano Conrado Visser, dueño de la estancia Voorspred, que impulsó una colonia junto al mar Argentino. Las primeras familias bóeres llegaron al sudeste de Chubut en 1902, seguidas por nuevas oleadas entre 1904 y 1908.",
+    "Pese a la aridez y la falta de agua, los colonos encontraron similitudes entre la meseta patagónica y la región sudafricana del Karoo, lo que facilitó su arraigo. Hacia mediados de la década de 1920 el poblado tenía casi 200 habitantes y unas 25 viviendas, con correo, hotel, registro civil, destacamento policial, escuela y varios comercios.",
+    "Su embarcadero era una escala clave entre Camarones y Punta Borja para sacar fardos de lana en barcazas e ingresar insumos cuando los caminos eran casi intransitables.",
+    "El avance de las rutas terrestres y el descubrimiento de petróleo en Comodoro Rivadavia en 1907 concentraron inversiones y población en la ciudad petrolera. La Escuela N.º 25 casi no tenía alumnos a fines de 1921 y fue trasladada un año después. La localidad terminó de despoblarse en la década de 1940."
    ],
-   "foto": "legislatura",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-5-20-9-0-se-presento-en-la-legislatura-el-proyecto-de-ley-del-programa-provincial-de-ejercicio-fisico-y-rehabilitacion-oncologica"
-  },
-  {
-   "id": "planta-compresora-alto-rio-senguer",
-   "sec": "politica",
-   "ciudad": "Alto Río Senguer",
-   "tema": "Gas",
-   "titulo": "Torres inauguró la Planta Compresora de Alto Río Senguer para ampliar el gas en la Cordillera",
-   "bajada": "La obra completa la repotenciación del gasoducto cordillerano y permitirá sumar más de 12.500 usuarios.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres inauguró la Planta Compresora de Alto Río Senguer, parte de la repotenciación del Sistema de Gasoductos Cordillerano Patagónico. La obra fue financiada por Chubut, Río Negro y Neuquén y permitirá abastecer a más de 12.500 familias.",
-    "Torres dijo que con esta planta “finalizamos tres obras fundamentales para darle gas a más de 12.500 familias”, en el marco del Plan de Obra Pública Gobernador Galina y el convenio de compensación de deuda con Nación.",
-    "La planta, a 30 kilómetros de la localidad, tiene dos motocompresores Caterpillar de 1.750 HP que comprimen el gas del Gasoducto San Martín para llevarlo a Gobernador Costa y Esquel, y tres motogeneradores que le dan autonomía energética, con equipos de respaldo."
-   ],
-   "foto": "obra",
-   "arte": "petroleo",
-   "gacetilla": true,
-   "foto_url": "https://noticias.chubut.gob.ar/uploads/179656650813f150c3-946b-42c4-b462-4ebd7099b2a6.jpeg",
-   "origen": "https://noticias.chubut.gob.ar/gacetilla/5952"
+   "foto": null,
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/el-pueblo-fantasma-de-chubut-la-increible-historia-de-puerto-visser.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428302/magazine/bomberos_se_capacitaron_en_auxilios_emocionales",
-  "https://www.diariojornada.com.ar/428307/magazine/volvia_del_trabajo_y_filmo_un_ovni_sobre_trelew",
-  "https://www.diariojornada.com.ar/428305/magazine/crearon_una_app_para_los_profesores_de_artes_marciales",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-5-20-6-0-la-secretaria-de-turismo-continua-capacitando-en-herramientas-tecnologicas",
-  "https://canal12web.com/tragedia-en-la-ruta-40-tres-personas-murieron-en-un-accidente-cerca-de-san-martin-de-los-andes/",
-  "https://canal12web.com/formula-1-colapinto-termino-undecimo-en-abu-dhabi-y-cerro-la-temporada-2026-con-una-buena-actuacion/",
-  "https://canal12web.com/puerto-visser-el-pueblo-costero-de-inmigrantes-boeres-en-chubut-que-llego-a-tener-200-habitantes/",
-  "https://cholilaonline.ar/2026/12/consumo-en-vilo-ventas-minoristas-cayeron-12-pero-repuntan-mes-a-mes.html",
-  "https://cholilaonline.ar/2026/12/que-paso-franco-colapinto-largada-gp-abu-dabi-falla-potencia-alpine.html",
-  "https://cholilaonline.ar/2026/12/se-viene-un-partidazo-boca-jugaria-nueva-copa-frente-a-nacional.html",
-  "https://cholilaonline.ar/2026/12/dolar-hoy-dolar-blue-hoy-cotizan-domingo-6-diciembre.html"
+  "https://www.diariojornada.com.ar/428308/magazine/alerta_amarilla_por_lluvias_para_este_lunes",
+  "https://www.diariojornada.com.ar/428304/deportes/colapinto_termino_11_y_verstappen_no_perdono_en_abu_dhabi",
+  "https://www.diariojornada.com.ar/428299/sapiens/historico_seguimiento_de_tres_ballenas_francas_por_los_mares",
+  "https://www.diariojornada.com.ar/428309/internacional/iran_reporto_cinco_petroleros_en_llamas_en_ormuz",
+  "https://canal12web.com/intensifican-la-busqueda-de-una-turista-desaparecida-en-el-calafate-sumaran-un-helicoptero-al-operativo/",
+  "https://cholilaonline.ar/2026/12/salud-rural-aldea-epulef-parajes-chubut.html",
+  "https://cholilaonline.ar/2026/12/presa-nacimiento-rio-senguer-avance-chubut.html",
+  "https://cholilaonline.ar/2026/12/atrapados-sin-salida-se-disparan-los-desalojos-por-no-poder-mudarse.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5955"
  ]
 }
