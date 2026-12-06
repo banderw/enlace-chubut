@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "juicio-farmacia-trelew-testimonio-dueno",
+   "fecha": "2026-12-05T22:06:51-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Juicio por el asalto a la Farmacia Gutiérrez: el dueño contó que se llevaron 45 mil dólares",
+   "bajada": "Fernando Gutiérrez declaró ante el jurado y dijo que un familiar habría aportado información del local para el robo ocurrido el 4 de febrero de 2024.",
+   "cuerpo": [
+    "Fernando Gutiérrez, uno de los cinco hermanos dueños de la histórica farmacia de Trelew, declaró ante el tribunal popular en el juicio por el asalto del 4 de febrero de 2024. Aseguró que un sobrino habría sacado fotografías y pasado datos del local para facilitar el golpe.",
+    "El comerciante relató que estaba en un campamento religioso en Gaiman cuando una empleada lo llamó desesperada y que volvió de urgencia. Al llegar encontró el operativo policial y la caja fuerte abierta. Según dijo, se llevaron 45 mil dólares, ahorros de cinco años que servían para cubrir el verano, la peor época del año.",
+    "\"Perdimos todo, nos violentaron y casi matan a un empleado\", afirmó. Contó que recién este año terminó de saldar las deudas que dejó el robo y que la farmacia, que atiende las 24 horas, sostiene a 17 familias.",
+    "Entre los indicios de una filtración interna mencionó la balanza corrida para tapar la entrada, los candados violentados en los lockers de sus hermanos y el ataque directo al buzón del mostrador donde se guardaban los sobres. El domingo los jurados deberán definir si los dos acusados integraron la banda."
+   ],
+   "arte": "banco",
+   "tema": "Juicio Farmacia Gutiérrez"
+  },
+  {
+   "id": "presupuesto-2027-poder-judicial-sueldos",
+   "fecha": "2026-12-05T22:06:50-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "El Poder Judicial pidió $381.828 millones para 2027, el 90% para salarios",
+   "bajada": "El proyecto presentado en la Legislatura contempla 2.451 cargos. Los sueldos más altos, de los jefes de los ministerios públicos, rondan los $27 millones mensuales.",
+   "cuerpo": [
+    "El Poder Judicial del Chubut presentó ante la Legislatura su proyecto de Presupuesto 2027 (Proyecto de Ley 138/26), firmado por el presidente del Superior Tribunal de Justicia, Andrés Giacomone. Prevé erogaciones por $381.828 millones y una dotación de 2.451 cargos, y los salarios absorberían cerca del 90% del total.",
+    "La Judicatura concentra $225.371 millones (59,02%), el Ministerio Público Fiscal $82.490 millones (21,60%) y la Defensa Pública $73.966 millones (19,37%).",
+    "Según las planillas de recursos humanos, el costo mensual promedio de los cargos más altos ronda entre $26 millones y $27,5 millones. El Procurador General, Jorge Miquelarena, tendría el mayor monto: $27.562.848 al mes. Sus dos adjuntos, Marcos Germán Fink y Matías Carlos Froment, $21.027.615 cada uno, y los 11 fiscales jefes un promedio de $20.543.722.",
+    "En la Defensa Pública, el Defensor General Sebastián Daroca tiene asignados $26.496.015 mensuales y el Defensor General Alterno, Jorge Benesperi, $25.474.627. Las cifras incluyen haberes, adicionales, aguinaldo y cargas patronales."
+   ],
+   "arte": "banco",
+   "tema": "Presupuesto 2027"
+  },
+  {
    "id": "defensora-denuncia-perito-falso-testimonio-farmacia",
    "fecha": "2026-12-05T21:06:50-03:00",
    "sec": "policiales",
@@ -1281,36 +1313,6 @@
    ],
    "arte": "escenario",
    "tema": "Comercio y sindicatos"
-  },
-  {
-   "id": "enre-proyecto-director-ejecutivo",
-   "fecha": "2026-12-05T01:07:02-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "El Gobierno propone eliminar el Directorio del Ente Regulador de Servicios Públicos",
-   "bajada": "Un proyecto de ley enviado a la Legislatura reemplaza la conducción colegiada del ENRE por un Director Ejecutivo.",
-   "cuerpo": [
-    "El Gobierno del Chubut envió a la Legislatura el proyecto de ley 146/26, firmado por el gobernador Ignacio Torres y el ministro de Gobierno, Victoriano Eraso Parodi, que ingresó el 2 de diciembre. Propone reemplazar la Ley I Nro 196 y reorganizar el Ente Regulador de Servicios Públicos, que fiscaliza energía eléctrica, agua potable y desagües cloacales.",
-    "El cambio central es eliminar el Directorio y las dos vocalías para dejar una conducción unipersonal a cargo de un Director Ejecutivo. Según los fundamentos, se busca simplificar la estructura y reducir gastos de remuneraciones y viáticos, con recursos que podrían destinarse a otras prioridades.",
-    "El ente seguirá siendo autárquico y se vinculará con el Ejecutivo a través de la Subsecretaría de Servicios Públicos. Conservaría la tarea de hacer cumplir los marcos regulatorios, controlar los contratos de concesión e intervenir en cuestiones tarifarias."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicios públicos"
-  },
-  {
-   "id": "credito-producir-invertir-chubut",
-   "fecha": "2026-12-05T01:07:01-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Torres presentó más de 20 líneas de crédito para la producción chubutense",
-   "bajada": "El gobernador encabezó en Casa de Gobierno una mesa con el Banco Nación, el CFI, el Banco del Chubut, intendentes y cámaras empresarias.",
-   "cuerpo": [
-    "El gobernador Nacho Torres encabezó el lunes, junto al presidente del Banco Nación, Darío Wasserman, y al secretario general del CFI, Ignacio Lamothe, la jornada “Crédito para Producir e Invertir en Chubut”, en el Salón de los Constituyentes de Casa de Gobierno. Participaron intendentes, productores y representantes de cámaras empresarias.",
-    "Se presentaron nuevas líneas de financiamiento articuladas entre la Provincia, el Banco Nación, el CFI y el Banco del Chubut, pensadas para todos los sectores productivos. “Algo fundamental para poder dinamizar la economía es el acceso al crédito”, sostuvo Torres.",
-    "El mandatario se refirió a la línea para renovar la flota y destacó que, con la Ley de Fomento a la Industria Naval, “hoy Chubut tiene el astillero más importante de toda la Patagonia”. Dijo que la idea es que en la provincia se construyan los barcos de la Flota Amarilla y los pesqueros colorados."
-   ],
-   "arte": "banco",
-   "tema": "Financiamiento productivo"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",
