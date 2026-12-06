@@ -1,49 +1,5 @@
-{
- "notas": [
-  {
-   "id": "presupuesto-2027-poder-judicial-sueldos",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Presupuesto 2027",
-   "titulo": "El Poder Judicial pidió $381.828 millones para 2027, el 90% para salarios",
-   "bajada": "El proyecto presentado en la Legislatura contempla 2.451 cargos. Los sueldos más altos, de los jefes de los ministerios públicos, rondan los $27 millones mensuales.",
-   "cuerpo": [
-    "El Poder Judicial del Chubut presentó ante la Legislatura su proyecto de Presupuesto 2027 (Proyecto de Ley 138/26), firmado por el presidente del Superior Tribunal de Justicia, Andrés Giacomone. Prevé erogaciones por $381.828 millones y una dotación de 2.451 cargos, y los salarios absorberían cerca del 90% del total.",
-    "La Judicatura concentra $225.371 millones (59,02%), el Ministerio Público Fiscal $82.490 millones (21,60%) y la Defensa Pública $73.966 millones (19,37%).",
-    "Según las planillas de recursos humanos, el costo mensual promedio de los cargos más altos ronda entre $26 millones y $27,5 millones. El Procurador General, Jorge Miquelarena, tendría el mayor monto: $27.562.848 al mes. Sus dos adjuntos, Marcos Germán Fink y Matías Carlos Froment, $21.027.615 cada uno, y los 11 fiscales jefes un promedio de $20.543.722.",
-    "En la Defensa Pública, el Defensor General Sebastián Daroca tiene asignados $26.496.015 mensuales y el Defensor General Alterno, Jorge Benesperi, $25.474.627. Las cifras incluyen haberes, adicionales, aguinaldo y cargas patronales."
-   ],
-   "foto": "justicia",
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/428267/politica/uno_por_uno_los_sueldos_de_la_cupula_judicial_de_chubut"
-  },
-  {
-   "id": "juicio-farmacia-trelew-testimonio-dueno",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Juicio Farmacia Gutiérrez",
-   "titulo": "Juicio por el asalto a la Farmacia Gutiérrez: el dueño contó que se llevaron 45 mil dólares",
-   "bajada": "Fernando Gutiérrez declaró ante el jurado y dijo que un familiar habría aportado información del local para el robo ocurrido el 4 de febrero de 2024.",
-   "cuerpo": [
-    "Fernando Gutiérrez, uno de los cinco hermanos dueños de la histórica farmacia de Trelew, declaró ante el tribunal popular en el juicio por el asalto del 4 de febrero de 2024. Aseguró que un sobrino habría sacado fotografías y pasado datos del local para facilitar el golpe.",
-    "El comerciante relató que estaba en un campamento religioso en Gaiman cuando una empleada lo llamó desesperada y que volvió de urgencia. Al llegar encontró el operativo policial y la caja fuerte abierta. Según dijo, se llevaron 45 mil dólares, ahorros de cinco años que servían para cubrir el verano, la peor época del año.",
-    "\"Perdimos todo, nos violentaron y casi matan a un empleado\", afirmó. Contó que recién este año terminó de saldar las deudas que dejó el robo y que la farmacia, que atiende las 24 horas, sostiene a 17 familias.",
-    "Entre los indicios de una filtración interna mencionó la balanza corrida para tapar la entrada, los candados violentados en los lockers de sus hermanos y el ataque directo al buzón del mostrador donde se guardaban los sobres. El domingo los jurados deberán definir si los dos acusados integraron la banda."
-   ],
-   "foto": "justicia",
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/juicio-por-robo-a-farmacia-gutierrez-en-trelew.html"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428252/politica/editorial__rompe_todo",
-  "https://www.diariojornada.com.ar/428286/politica/la_presa_nacimiento_rio_senguer_entra_en_su_etapa_final",
-  "https://www.diariojornada.com.ar/428284/politica/nuevo_aumento_para_los_senadores_pasaran_a_cobrar__13_millones_a_partir_de_2027",
-  "https://www.adnsur.com.ar/ambiente-y-salud-/el-agujero-de-ozono-se-extiende-sobre-chubut-y-advierten-por-mayor-exposicion-a-la-radiacion-uv-en-la-patagonia_a6b12ba76fb2f2a8cca48a92c",
-  "https://cholilaonline.ar/2026/12/comodoro-rivadavia-pecom-difundio-mediciones-preliminares-ph-costa-faltan-estudios-laboratorio.html",
-  "https://cholilaonline.ar/2026/12/comodoro-rivadavia-investigan-incendio-pecom-intencional-causa-contaminacion-mar.html",
-  "https://cholilaonline.ar/2026/12/formula-1-abu-dhabi-colapinto-largara-13-cierre-temporada-hadjar-pole.html"
- ]
-}
+{"notas":[
+{"id":"juicio-farmacia-vecino-bonorino-persecucion","sec":"policiales","ciudad":"Trelew","tema":"Juicio Farmacia Gutiérrez","titulo":"Juicio por el golpe a la farmacia: declaró el vecino que persiguió a la banda en Bonorino","bajada":"Hugo Jofré contó ante el jurado cómo frustró un intento de asalto en su casa de Trelew en febrero de 2024 y siguió a los ladrones en su auto.","cuerpo":["En una nueva jornada del juicio por jurados, declaró Hugo Jofré, el vecino del barrio Bonorino de Trelew que persiguió a la banda que el 20 de febrero de 2024 intentó asaltar su casa. El hecho se investiga junto con el golpe comando a la Farmacia Gutiérrez.","Jofré relató que esa noche volvió antes de un asado con amigos porque se sentía mal y le llamó la atención un Toyota Yaris rojo estacionado sobre la vereda de su domicilio. Poco después vio un Ford Fiesta negro y, de pronto, cuatro hombres saltaron del predio y escaparon en los dos vehículos.","Decidió perseguirlos: “Fue inconsciente”, dijo. Siguió al Yaris varios kilómetros y lo tocó desde atrás; el auto terminó contra un árbol y sus ocupantes huyeron corriendo. El Ford apareció abandonado. Explicó que nunca les vio la cara porque llevaban gorras y cuellitos.","Al volver a su casa comprobó que habían forzado con una barreta la puerta del garaje. Contó que tiene paredón alto, cámaras, portón y rejas, y le dijo al jurado: “Da mucha impotencia y bronca y espero que esto sirva para algo”."],"foto":"justicia","arte":"ciudad","origen":"https://www.diariojornada.com.ar/428291/policiales/declaro_el_vecino_de_bonorino_que_persiguio_a_la_banda"},
+{"id":"germinal-rawson-yaniez-reelecto-iluminacion","sec":"deportes","ciudad":"Rawson","tema":"Club Germinal","titulo":"Germinal de Rawson reeligió a Alejandro Yaniez e inauguró las luces de su predio","bajada":"El club ratificó a su presidente por dos años más y estrenó las torres de iluminación del predio Jano Camp con una jornada abierta a las familias.","cuerpo":["Durante su asamblea de renovación de autoridades, realizada en el gimnasio “Don Luis González”, Germinal de Rawson ratificó a Alejandro Yaniez como presidente por dos años más. Yaniez conduce la institución desde el 16 de noviembre de 2023.","La vicepresidencia quedará en manos del Dr. Joaquín Epele, en reemplazo de Mariano Accardo.","En paralelo, el club inauguró las torres de iluminación de su predio “Jano Camp” con una fiesta verdiblanca para familias y amigos. Hubo torneos de fútbol femenino y masculino, exposición de autos antiguos, paseo gastronómico, patio cervecero, música en vivo con bandas locales y sorteos."],"foto":"futbol","arte":"cancha","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://cholilaonline.ar/2026/12/alejandro-yaniez-en-germinal-de-rawson-jano-camp.html"},
+{"id":"milei-rosario-congreso-juventud-lla","sec":"nacionales","ciudad":"Rosario","tema":"Milei","titulo":"Milei cerró en Rosario el congreso de la juventud libertaria y cargó contra el kirchnerismo","bajada":"Ante miles de jóvenes, el Presidente definió a la inflación como “el peor de los impuestos” y planteó polarizar con el peronismo de cara a las elecciones de 2027.","cuerpo":["El presidente Javier Milei encabezó este sábado en el Parque de España, en Rosario, el cierre del congreso nacional de la Juventud de La Libertad Avanza. Los organizadores estimaron unos 5.500 asistentes, el 85% menores de 35 años. Antes hablaron la diputada Romina Diez y Karina Milei, titular del partido.","En su discurso cuestionó el déficit fiscal y el financiamiento del gasto público de gobiernos anteriores: “De eso se trataba la política, una gran fiesta cuya cuenta debían pagar los que aún no habían nacido”. También apuntó contra Cristina Fernández de Kirchner y se sumó a un cántico de los jóvenes contra Néstor y Cristina Kirchner.","El mandatario buscó marcar una polarización electoral y descartó un regreso político del peronismo. El encuentro completa el ciclo de congresos realizados en los 24 distritos del país y se dio un día después de la cumbre del Mercosur, donde Argentina recibió la presidencia pro tempore del bloque para el primer semestre de 2027."],"foto":null,"arte":"ciudad","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","origen":"https://cholilaonline.ar/2026/12/criticas-de-milei-al-kirchnerismo-en-rosario.html"}
+],"descartadas":["https://www.diariojornada.com.ar/428289/deportes/madryn_va_por_una_nueva_final","https://www.diariojornada.com.ar/428275/deportes/river_e_independiente_definen_al_primer_finalista_del_torneo_clausura","https://www.diariojornada.com.ar/428276/deportes/boca_que_va_por_todo_visita_a_rosario_central_por_un_lugar_en_la_final","https://cholilaonline.ar/2026/12/la-juventud-de-lla-se-reune-en-rosario.html","https://cholilaonline.ar/2026/12/rosario-javier-milei-encabeza-parque-espana-cierre-congreso-juventud-la-libertad-avanza.html"]}
