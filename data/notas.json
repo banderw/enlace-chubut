@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "madryn-colon-final-reducido",
+   "fecha": "2026-12-07T00:06:52-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn definirá el ascenso ante Colón de Santa Fe en la final del Reducido",
+   "bajada": "El Aurinegro ya tiene rival para la final de la Primera Nacional: Colón, que igualó 1 a 1 con Tristán Suárez y se impuso 2 a 1 en el global.",
+   "cuerpo": [
+    "Deportivo Madryn conoció a su rival para la final del Reducido de la Primera Nacional. Será Colón de Santa Fe, que empató 1 a 1 con Tristán Suárez en Ezeiza y, con el 1 a 0 de la ida, cerró la serie 2 a 1 en el global.",
+    "El equipo de Luis García había asegurado su lugar horas antes, al igualar 1 a 1 con Atlanta en Villa Crespo y cerrar su serie con un global de 3 a 2.",
+    "Madryn y Colón ya se enfrentaron dos veces en esta temporada y en ambas ganó el Sabalero por 2 a 1: en Santa Fe, en la primera fecha, y el 5 de julio en el Abel Sastre.",
+    "La final se jugará a dos partidos. El primero será en Santa Fe el próximo domingo, con horario a confirmar, y la revancha en el estadio Abel Sastre de Puerto Madryn, donde el Aurinegro podrá definir el ascenso ante su gente, como el año pasado."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
    "id": "torres-proyecto-reforma-ente-regulador",
    "fecha": "2026-12-06T23:07:06-03:00",
    "sec": "politica",
@@ -1350,22 +1366,6 @@
    ],
    "arte": "valle",
    "tema": "Obras hídricas"
-  },
-  {
-   "id": "parques-nacionales-patagonia-emergencia-ignea",
-   "fecha": "2026-12-04T22:06:50-03:00",
-   "sec": "nacionales",
-   "ciudad": "Patagonia",
-   "titulo": "Parques Nacionales declaró la emergencia ígnea en la Patagonia hasta abril de 2027 y prohíbe hacer fuego",
-   "bajada": "La medida alcanza a los parques y reservas nacionales de toda la región y prevé denuncia penal y sanciones máximas para quien la incumpla.",
-   "cuerpo": [
-    "La Administración de Parques Nacionales prohibió encender fuego en los parques y reservas nacionales de toda la Patagonia mientras dure la emergencia ígnea, que se extenderá hasta abril de 2027. La única excepción son las instalaciones expresamente habilitadas para cocinar en campamentos organizados por prestadores turísticos autorizados, pobladores, propiedades privadas y otros emprendimientos turísticos.",
-    "Además, cualquier uso del fuego en el resto de las áreas protegidas, fuera de los espacios habilitados, requerirá el aval previo de la Dirección de Lucha contra Incendios Forestales y Emergencias.",
-    "El endurecimiento responde a los pronósticos del Servicio Meteorológico Nacional, que advierte sobre fenómenos intensos ligados a El Niño durante el verano 2026-2027, lluvias por debajo de lo normal y temperaturas superiores a los registros históricos, una combinación que eleva el peligro de incendios forestales.",
-    "Ante cualquier infracción en el uso del fuego dentro de las áreas protegidas se radicará la denuncia penal y se aplicarán las sanciones máximas previstas durante todo el período de emergencia."
-   ],
-   "arte": "humo",
-   "tema": "Incendios forestales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

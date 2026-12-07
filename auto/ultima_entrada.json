@@ -1,51 +1,35 @@
 {
  "notas": [
   {
-   "id": "esquel-terreno-sede-fiscal-nacion",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Esquel",
-   "titulo": "Esquel: el intendente propone ceder un terreno para la futura sede del Ministerio Público Fiscal de la Nación",
-   "bajada": "Matías Taccetta envió al Concejo Deliberante un proyecto de ordenanza para ceder un lote municipal de más de 2.000 metros cuadrados en el barrio Jardín de Aves.",
+   "id": "madryn-colon-final-reducido",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Deportivo Madryn definirá el ascenso ante Colón de Santa Fe en la final del Reducido",
+   "bajada": "El Aurinegro ya tiene rival para la final de la Primera Nacional: Colón, que igualó 1 a 1 con Tristán Suárez y se impuso 2 a 1 en el global.",
    "cuerpo": [
-    "El intendente de Esquel, Matías Taccetta, elevó al Concejo Deliberante un proyecto de ordenanza para ceder un terreno municipal destinado a la construcción de un nuevo edificio público nacional. El inmueble sería asignado al Ministerio Público Fiscal de la Nación.",
-    "El lote está en el barrio Jardín de Aves, sobre la calle Mary Ann Thomas, y tiene una superficie superior a los 2.000 metros cuadrados. Años atrás había sido donado a otra institución, pero como la obra prevista nunca se concretó, ahora tendría este nuevo destino.",
-    "Desde el Municipio explicaron que la iniciativa forma parte de las gestiones para fortalecer la presencia de organismos nacionales en la ciudad y mejorar las condiciones de funcionamiento de las instituciones vinculadas al servicio de justicia."
+    "Deportivo Madryn conoció a su rival para la final del Reducido de la Primera Nacional. Será Colón de Santa Fe, que empató 1 a 1 con Tristán Suárez en Ezeiza y, con el 1 a 0 de la ida, cerró la serie 2 a 1 en el global.",
+    "El equipo de Luis García había asegurado su lugar horas antes, al igualar 1 a 1 con Atlanta en Villa Crespo y cerrar su serie con un global de 3 a 2.",
+    "Madryn y Colón ya se enfrentaron dos veces en esta temporada y en ambas ganó el Sabalero por 2 a 1: en Santa Fe, en la primera fecha, y el 5 de julio en el Abel Sastre.",
+    "La final se jugará a dos partidos. El primero será en Santa Fe el próximo domingo, con horario a confirmar, y la revancha en el estadio Abel Sastre de Puerto Madryn, donde el Aurinegro podrá definir el ascenso ante su gente, como el año pasado."
    ],
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "foto": "esquel",
-   "arte": "cordillera",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-5-21-58-0-taccetta-elevo-al-concejo-el-proyecto-de-ceder-un-terreno-para-construir-la-sede-del-ministerio-publico-fiscal-de-nacion"
-  },
-  {
-   "id": "torres-proyecto-reforma-ente-regulador",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Ente regulador",
-   "titulo": "Torres envió a la Legislatura un proyecto para reorganizar el ente regulador de servicios públicos",
-   "bajada": "La iniciativa reemplaza la conducción colegiada por un único director ejecutivo designado por el Poder Ejecutivo y deroga la actual Ley I Nº 196.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres y el ministro de Gobierno, Victoriano Eraso Parodi, enviaron a la Legislatura un proyecto de ley para modificar la estructura del organismo que controla los servicios públicos en la provincia. No se crea un ente nuevo: se reorganiza el actual EPRESP, cuya norma, la Ley I Nº 196, se propone derogar y reemplazar.",
-    "El cambio central es la conducción. Hoy el organismo funciona con un Directorio colegiado; el proyecto lo elimina y concentra la administración en un único Director Ejecutivo, con lo que desaparecerían las dos vocalías. El argumento oficial es simplificar el funcionamiento y reducir gastos en sueldos, viáticos y otros costos.",
-    "El director sería designado directamente por el Poder Ejecutivo, con mandato de cuatro años, título universitario, al menos seis años de experiencia en servicios públicos y cuatro de residencia en Chubut. También podría ser removido por decreto por justa causa, como grave incumplimiento, mal desempeño o delitos dolosos.",
-    "El ente seguiría reuniendo la regulación y fiscalización de energía eléctrica, agua potable y desagües cloacales: controlaría contratos de concesión, tarifas e instalaciones, intervendría en conflictos y podría aplicar sanciones."
-   ],
-   "foto": "legislatura",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428270/politica/de_boca_en_boca_y_satirita"
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.diariojornada.com.ar/428336/deportes/madryn_ya_conoce_a_su_rival_colon_sera_el_ultimo_escollo_en_busca_del_ascenso"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428333/policiales/un_jurado_absolvio_a_cornejo_y_a_segura_por_el_asalto_a_farmacia_gutierrez",
-  "https://www.diariojornada.com.ar/428275/deportes/river_demolio_al_rojo_y_se_metio_en_la_final",
-  "https://www.diariojornada.com.ar/428332/deportes/madryn_lo_hizo_otra_vez_esta_en_la_final_y_va_por_el_sueno_de_primera",
-  "https://www.elchubut.com.ar/regionales/2026-12-6-15-24-0-chubut-se-prepara-con-acciones-de-prevencion-y-planificacion-frente-al-fenomeno-de-el-nino",
-  "https://www.elchubut.com.ar/regionales/2026-12-5-22-46-0-parques-nacionales-declaro-la-emergencia-ignea-en-la-patagonia-hasta-abril-de-2027",
-  "https://www.elchubut.com.ar/regionales/2026-12-5-22-25-0-felicitaciones-emily",
-  "https://www.madrynahora.com/puerto-madryn/deportivo-madryn-esta-a-un-paso-del-ascenso-elimino-a-atlanta-y-jugara-la-final/",
-  "https://cholilaonline.ar/2026/12/deportivo-madryn-1-1-atlanta-villa-crespo-final-reducido.html",
-  "https://cholilaonline.ar/2026/12/likud-netanyahu-acuso-gadi-eisenkot-enemigos-estado-israel.html",
-  "https://cholilaonline.ar/2026/12/cautela-gobierno-avance-gadi-eisenkot-israel-netanyahu.html",
-  "https://cholilaonline.ar/2026/12/radiografia-a-3-anos-de-milei-que-paso-con-inflacion-dolar-y-empleo.html"
+  "https://www.diariojornada.com.ar/428276/deportes/central_freno_a_boca_y_jugara_la_final_ante_river",
+  "https://www.diariojornada.com.ar/428332/deportes/madryn_lo_hizo_otra_vez_y_va_por_el_sueno_de_primera",
+  "https://www.diariojornada.com.ar/428327/deportes/palermo_dejo_de_ser_el_tecnico_de_platense",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-6-22-51-0-la-hija-de-natalie-weber-y-mauro-zarate-tuvo-su-fiesta-de-15",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-21-6-0-de-puno-y-letra-el-incendio-de-pecom-sacudio-la-escena-politica-y-sera-motivo-de-nuevas-disputas",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-21-4-0-provincia-completo-la-repotenciacion-del-gasoducto-cordillerano-con-la-planta-compresora-de-alto-rio-senguer",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-21-3-0-vecinos-de-comodoro-reclaman-respuestas-por-el-derrame-quimico-tras-el-incendio-en-pecom",
+  "https://cholilaonline.ar/2026/12/manantiales-behr-pecom-incendio-comodoro-rivadavia-jorge-lopez-kessler.html",
+  "https://cholilaonline.ar/2026/12/penal-rosario-central-boca-var-copetti-angel-di-maria.html",
+  "https://cholilaonline.ar/2026/12/pro-acuerdo-la-libertad-avanza-caba-reeleccion-jorge-macri.html",
+  "https://cholilaonline.ar/2026/12/alerta-en-la-industria-textil-cayo-186-y-las-importaciones-baten-record.html"
  ]
 }
