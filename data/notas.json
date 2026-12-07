@@ -77,6 +77,50 @@
  ],
  "notas": [
   {
+   "id": "jurado-absolvio-asalto-farmacia-trelew",
+   "fecha": "2026-12-06T21:06:46-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Un jurado popular declaró no culpables a los dos acusados del asalto a una farmacia de Trelew",
+   "bajada": "El fallo fue unánime y los imputados quedaron libres de inmediato, tras varias jornadas de juicio.",
+   "cuerpo": [
+    "Por unanimidad, un jurado popular declaró no culpables a los dos hombres imputados por el violento asalto a la Farmacia Gutiérrez de Trelew, ocurrido el 4 de febrero de 2024. Uno de ellos también estaba acusado por un intento de robo en una vivienda del barrio Bonorino, en la misma ciudad y en el mismo mes.",
+    "La decisión llegó luego de extensas jornadas de juicio en la sede trelewense de la Asociación de Magistrados y Funcionarios Judiciales, y se conoció este domingo, tras los alegatos de las partes. Ambos enjuiciados recuperaron la libertad de inmediato."
+   ],
+   "arte": "ciudad",
+   "tema": "Juicio por jurados"
+  },
+  {
+   "id": "desarrollo-emprendedor-2026-reconocimientos",
+   "fecha": "2026-12-06T21:06:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Educación entregó premios a estudiantes y docentes de Desarrollo Emprendedor 2026",
+   "bajada": "Las escuelas distinguidas en la instancia provincial recibieron sus premios y certificaciones; Ambiente reconoció además a tres proyectos sustentables.",
+   "cuerpo": [
+    "Estudiantes y docentes de las instituciones reconocidas en la instancia provincial de Desarrollo Emprendedor 2026 recibieron sus premios y certificaciones, en reconocimiento a la creatividad, el trabajo y el compromiso de sus comunidades educativas.",
+    "La Secretaría de Ambiente y Control del Desarrollo Sustentable otorgó distinciones especiales a Cauchflex (Escuela N.º 1718 de Comodoro Rivadavia), La madera del Dragón (Escuela N.º 531 de Trevelin) y Comunidad Colmena (Escuela N.º 738 de Comodoro Rivadavia), por sus aportes a la sustentabilidad.",
+    "La instancia provincial distinguió a Deleite-Catering (CFP N.º 660), Raíces Patagonia (Escuela N.º 7730), ComposTabs (Escuela N.º 738) y VITIS-PREBIO (Escuela N.º 781). También hubo menciones especiales para NatureWrap (Escuela N.º 778) y La madera del Dragón, y un reconocimiento a la Escuela N.º 781 por sus iniciativas de innovación y triple impacto."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "deportivo-madryn-final-reducido-atlanta",
+   "fecha": "2026-12-06T21:06:44-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn empató con Atlanta y es finalista del Reducido de la Primera Nacional",
+   "bajada": "El Aurinegro igualó 1 a 1 en Villa Crespo y, por el 2 a 1 de la ida, avanzó a la final por el ascenso a la Liga Profesional.",
+   "cuerpo": [
+    "Deportivo Madryn consiguió un empate 1 a 1 como visitante ante Atlanta, en el estadio Don León Kolbowski, por la vuelta de las semifinales del Reducido de la Primera Nacional. Con el 2 a 1 que había logrado en la ida, accedió a la definición por el ascenso a la Liga Profesional.",
+    "Atlanta tenía ventaja deportiva, por lo que cualquier resultado favorable le alcanzaba para avanzar. Aun así, el Aurinegro salió a buscar el partido y se puso en ventaja a los 28 minutos del primer tiempo con un remate de Nazareno Solís desde unos 30 metros.",
+    "A los 16 minutos del complemento, Christian Bernardi igualó para el Bohemio. Los madrynenses supieron sostener el resultado hasta el final y aseguraron el boleto a la final, con el equipo dirigido por Luis García."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
    "id": "pesca-octubre-madryn-70-por-ciento",
    "fecha": "2026-12-06T20:09:10-03:00",
    "sec": "politica",
@@ -1272,50 +1316,6 @@
    ],
    "arte": "valle",
    "tema": "Obras hídricas"
-  },
-  {
-   "id": "chubut-en-movimiento-tiro-federal",
-   "fecha": "2026-12-05T20:07:03-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Chubut en Movimiento: corrida infantil en el barrio Tiro Federal de Trelew",
-   "bajada": "Se realizó la segunda fecha de la prueba de atletismo para chicos de 2 a 17 años, organizada por Eventos Deportivos Trelew.",
-   "cuerpo": [
-    "Se disputó la segunda fecha de Chubut en Movimiento, una prueba de atletismo reservada para niñas, niños y adolescentes de 2 a 17 años que organiza Eventos Deportivos Trelew. La primera se había realizado en el barrio Etchepare, con gran concurrencia.",
-    "Al terminar la corrida hubo un tercer tiempo para compartir en familia. Los organizadores destacaron la respuesta de los pequeños, de sus familiares y amigos, que los acompañan y alientan en cada fecha."
-   ],
-   "arte": "ciudad",
-   "tema": "Atletismo"
-  },
-  {
-   "id": "punto-limpio-area-13-rawson",
-   "fecha": "2026-12-05T20:07:02-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson suma un nuevo Punto Limpio en el Área 13, hecho con material reciclado",
-   "bajada": "Fue donado por una empresa y tiene unidades separadas para plásticos y metales; se inauguró en el Día Mundial del Suelo.",
-   "cuerpo": [
-    "La Secretaría de Ambiente y Desarrollo Sustentable de Rawson, junto con Rawson Ambiental S.A. (RASA), puso en funcionamiento un nuevo Punto Limpio en el Área 13, sobre la avenida Pueblos Chubutenses, en el marco del Día Mundial del Suelo.",
-    "Cuenta con dos unidades, una para plásticos y otra para metales, que permitirán reducir el volumen de residuos urbanos y recuperar materiales reutilizables como aluminio, vidrio, plástico y cartón. Fue construido íntegramente con material reciclado por la empresa Reciclados Patagónicos.",
-    "La gerente de RASA Ambiental, Adriana Sanz, explicó que la colocación de estos puntos forma parte de los programas de responsabilidad social ambiental de la empresa y que, junto con el Municipio, se gestiona el retiro de los residuos para su reciclado."
-   ],
-   "arte": "ciudad",
-   "tema": "Ambiente"
-  },
-  {
-   "id": "mundialito-franca-austral-madryn",
-   "fecha": "2026-12-05T20:07:01-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn recibe por primera vez el Mundialito de fútbol infantil \"Franca Austral\"",
-   "bajada": "El torneo comenzó este sábado y se juega hasta el 8 de diciembre con equipos de distintos puntos del país, entre ellos River y Vélez.",
-   "cuerpo": [
-    "Puerto Madryn es por primera vez sede del Mundialito de Fútbol Infantil \"Franca Austral\", que arrancó este sábado y se extenderá hasta el 8 de diciembre. Participan chicos y chicas de distintos lugares del país en las categorías 2013 a 2020, con modalidades de fútbol 5, fútbol 8 y fútbol 11.",
-    "Los partidos se disputan en cuatro escenarios de la ciudad: los clubes Guillermo Brown, Deportivo Madryn, J.J. Moreno y Alianza Fontana Oeste. Entre las instituciones participantes figuran River Plate y Vélez Sarsfield.",
-    "Del acto de apertura participaron el presidente de Chubut Deportes, Milton Reyes; el intendente Gustavo Sastre; el secretario de Infraestructura, Hernán Tórtola; el organizador, Leandro Moreno, y representantes de los clubes. Además de la competencia, el certamen propone espacios de integración y convivencia, y mueve a delegaciones y familias durante varios días."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol infantil"
   },
   {
    "id": "parques-nacionales-patagonia-emergencia-ignea",

@@ -1,63 +1,16 @@
-{
- "notas": [
-  {
-   "id": "luque-gonzalez-comercio-beliz",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Elecciones 2027",
-   "titulo": "Luque se reunió con José González y cuestionó el acercamiento de Béliz a Torres",
-   "bajada": "El diputado nacional por Chubut se juntó con el secretario general de Empleados de Comercio de Comodoro y dijo que \"nadie que defienda a los trabajadores puede ser funcional a Milei\".",
-   "cuerpo": [
-    "El diputado nacional Juan Pablo Luque se reunió con José González, secretario general del Centro de Empleados de Comercio de Comodoro Rivadavia, en medio de los movimientos del sindicalismo mercantil y de la incorporación de Alfredo Béliz al espacio del gobernador Ignacio Torres.",
-    "Sin nombrar a Béliz, Luque marcó una diferencia entre ambos dirigentes. Destacó a González como referente nacional del sector y lo definió como \"un dirigente coherente, que nunca antepuso intereses personales a los de sus compañeros\". Según señaló, más de 2.500 empleados de comercio de Chubut perdieron su trabajo en los últimos dos años.",
-    "\"En tiempos tan duros, nadie que defienda a los trabajadores puede ser funcional a Milei ni a sus cómplices en la provincia\", sostuvo el legislador."
-   ],
-   "foto": "politica",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-6-19-51-0-luque-se-reunio-con-gonzalez-tras-el-acercamiento-de-beliz-a-torres-nadie-que-defienda-a-los-trabajadores-puede-ser-funcional-a-milei"
-  },
-  {
-   "id": "roca-campeon-veteranos-rawson",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Fútbol de Rawson",
-   "titulo": "Roca se consagró campeón invicto +50 de la Liga de Veteranos de Rawson",
-   "bajada": "El equipo dirigido por Ramiro Soler venció 2 a 0 a Malvinas en la final, con dos goles de Claudio Dos Santos.",
-   "cuerpo": [
-    "Los veteranos del Club Social y Deportivo Roca se quedaron con el título de la categoría +50 de la Liga de Fútbol Veteranos de Rawson, al ganarle por 2 a 0 a Malvinas en la final.",
-    "Claudio Dos Santos fue la gran figura: marcó los dos goles del partido. El equipo, conducido por Ramiro Soler, llegó a la definición y se consagró sin conocer la derrota durante el torneo.",
-    "De esta manera, los veteranos cierran el año con festejos para la institución."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-6-19-22-0-roca-se-consagro-campeon-50-de-la-liga-de-veteranos"
-  },
-  {
-   "id": "pesca-octubre-madryn-70-por-ciento",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Pesca",
-   "titulo": "Puerto Madryn descargó 3.875 toneladas en octubre y concentró el 70% de la pesca de Chubut",
-   "bajada": "El puerto madrynense creció 89% interanual y empujó una suba de 29% en el total provincial, mientras Comodoro cayó 55,9%.",
-   "cuerpo": [
-    "Según las tablas oficiales de desembarques, en Puerto Madryn se descargaron 3.875,6 toneladas en octubre de 2026, frente a 2.050,5 en igual mes de 2025: un salto interanual del 89%. En el total de los puertos chubutenses se descargaron 5.535,9 toneladas, un 29% más, y Madryn concentró el 70% del volumen.",
-    "En Comodoro Rivadavia, en cambio, las descargas bajaron 55,9%: pasaron de 2.081,6 toneladas a 918,3. El resto de los puertos de la provincia sumó 742 toneladas.",
-    "A nivel nacional, el INDEC informó que la producción pesquera cayó 43,5% interanual en octubre, aunque el acumulado de los primeros diez meses del año mantiene una variación positiva de 18,8%. Los dos indicadores miden cosas distintas: el del INDEC es un índice de producción y el portuario cuenta toneladas descargadas en cada muelle."
-   ],
-   "foto": "pesca",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.png",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-sostuvo-la-pesca-de-chubut-en-octubre-descargo-3-875-toneladas-y-concentro-el-70-de-la-provincia/"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/nota/2026-12-6-19-28-0-martin-palermo-dejo-de-ser-el-entrenador-de-platense",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-19-8-0-gran-convocatoria-en-la-8-marcha-provincial-del-orgullo",
-  "https://www.madrynahora.com/chubut/puerto-piramides-busca-convertirse-en-el-tercer-pueblo-de-chubut-reconocido-por-onu-turismo/",
-  "https://cholilaonline.ar/2026/12/puerto-piramides-best-tourism-villages-2026-onu-turismo-chubut.html",
-  "https://cholilaonline.ar/2026/12/gol-angel-correa-asistencia-tobias-andrada-river-2-0-independiente-clausura.html",
-  "https://cholilaonline.ar/2026/12/gol-sebastian-driussi-river-1-0-independiente-final-clausura.html",
-  "https://cholilaonline.ar/2026/12/turista-desaparecida-el-calafate-helicoptero-busqueda.html"
- ]
-}
+{"notas":[
+{"id":"deportivo-madryn-final-reducido-atlanta","sec":"deportes","ciudad":"Puerto Madryn","tema":"Deportivo Madryn","titulo":"Deportivo Madryn empató con Atlanta y es finalista del Reducido de la Primera Nacional","bajada":"El Aurinegro igualó 1 a 1 en Villa Crespo y, por el 2 a 1 de la ida, avanzó a la final por el ascenso a la Liga Profesional.","cuerpo":["Deportivo Madryn consiguió un empate 1 a 1 como visitante ante Atlanta, en el estadio Don León Kolbowski, por la vuelta de las semifinales del Reducido de la Primera Nacional. Con el 2 a 1 que había logrado en la ida, accedió a la definición por el ascenso a la Liga Profesional.","Atlanta tenía ventaja deportiva, por lo que cualquier resultado favorable le alcanzaba para avanzar. Aun así, el Aurinegro salió a buscar el partido y se puso en ventaja a los 28 minutos del primer tiempo con un remate de Nazareno Solís desde unos 30 metros.","A los 16 minutos del complemento, Christian Bernardi igualó para el Bohemio. Los madrynenses supieron sostener el resultado hasta el final y aseguraron el boleto a la final, con el equipo dirigido por Luis García."],"foto":"futbol","arte":"cancha","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","origen":"https://www.elchubut.com.ar/nota/2026-12-6-21-5-0-deportivo-madryn-elimino-a-atlanta-y-se-metio-en-la-final-del-reducido"},
+{"id":"desarrollo-emprendedor-2026-reconocimientos","sec":"ultimas","ciudad":"Provincia","tema":"Educación","titulo":"Educación entregó premios a estudiantes y docentes de Desarrollo Emprendedor 2026","bajada":"Las escuelas distinguidas en la instancia provincial recibieron sus premios y certificaciones; Ambiente reconoció además a tres proyectos sustentables.","cuerpo":["Estudiantes y docentes de las instituciones reconocidas en la instancia provincial de Desarrollo Emprendedor 2026 recibieron sus premios y certificaciones, en reconocimiento a la creatividad, el trabajo y el compromiso de sus comunidades educativas.","La Secretaría de Ambiente y Control del Desarrollo Sustentable otorgó distinciones especiales a Cauchflex (Escuela N.º 1718 de Comodoro Rivadavia), La madera del Dragón (Escuela N.º 531 de Trevelin) y Comunidad Colmena (Escuela N.º 738 de Comodoro Rivadavia), por sus aportes a la sustentabilidad.","La instancia provincial distinguió a Deleite-Catering (CFP N.º 660), Raíces Patagonia (Escuela N.º 7730), ComposTabs (Escuela N.º 738) y VITIS-PREBIO (Escuela N.º 781). También hubo menciones especiales para NatureWrap (Escuela N.º 778) y La madera del Dragón, y un reconocimiento a la Escuela N.º 781 por sus iniciativas de innovación y triple impacto."],"foto":"escuela","arte":"escuela","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://www.elchubut.com.ar/regionales/2026-12-6-20-15-0-educacion-reconocio-a-estudiantes-y-docentes"},
+{"id":"jurado-absolvio-asalto-farmacia-trelew","sec":"policiales","ciudad":"Trelew","tema":"Juicio por jurados","titulo":"Un jurado popular declaró no culpables a los dos acusados del asalto a una farmacia de Trelew","bajada":"El fallo fue unánime y los imputados quedaron libres de inmediato, tras varias jornadas de juicio.","cuerpo":["Por unanimidad, un jurado popular declaró no culpables a los dos hombres imputados por el violento asalto a la Farmacia Gutiérrez de Trelew, ocurrido el 4 de febrero de 2024. Uno de ellos también estaba acusado por un intento de robo en una vivienda del barrio Bonorino, en la misma ciudad y en el mismo mes.","La decisión llegó luego de extensas jornadas de juicio en la sede trelewense de la Asociación de Magistrados y Funcionarios Judiciales, y se conoció este domingo, tras los alegatos de las partes. Ambos enjuiciados recuperaron la libertad de inmediato."],"foto":"justicia","arte":"ciudad","origen":"https://www.diariojornada.com.ar/428333/policiales/un_jurado_absolvio_a_cornejo_y_a_segura"}
+],"descartadas":[
+"https://www.diariojornada.com.ar/428275/deportes/river_demolio_a_independiente_y_se_metio_en_la_final",
+"https://www.diariojornada.com.ar/428332/deportes/madryn_y_atlanta_igualan_en_villa_crespo",
+"https://www.diariojornada.com.ar/428331/deportes/marcos_paves_y_roxana_vallejos_ganaron_el_triatlon_susana_bonet",
+"https://www.elchubut.com.ar/nota/2026-12-6-20-53-0-river-aplasto-a-independiente-y-es-finalista-del-clausura",
+"https://www.elchubut.com.ar/nota/2026-12-6-20-42-0-arsenal-definira-el-reducido-de-la-b-metro-con-camioneros",
+"https://canal12web.com/river-goleo-a-independiente-y-es-finalista-del-torneo-clausura/",
+"https://cholilaonline.ar/2026/12/doblete-angel-correa-river-3-0-independiente-semifinal-clausura.html",
+"https://cholilaonline.ar/2026/12/gol-santiago-montiel-independiente-3-1-river-semifinal-clausura.html",
+"https://cholilaonline.ar/2026/12/tragedia-ruta-40-tres-muertos-san-martin-andes.html",
+"https://cholilaonline.ar/2026/12/anses-calendario-pagos-diciembre-2026-aguinaldo-jubilados.html"
+]}
