@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "arbe-maraton-valencia-40",
+   "fecha": "2026-12-07T05:07:07-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Joaquín Arbe fue 40º en el Maratón de Valencia y el mejor sudamericano",
+   "bajada": "El esquelense completó los 42 kilómetros en 2:10:26, en una carrera marcada por la lluvia.",
+   "cuerpo": [
+    "El atleta esquelense Joaquín Arbe terminó 40º en el Maratón de Valencia con una marca de 2:10:26, la mejor entre todos los participantes sudamericanos. Corrió en una ciudad donde hace cinco años había logrado su récord argentino de 2:09:36.",
+    "Más de 36 mil corredores participaron de la 46ª edición, con unos 400 en la zona de elite. La lluvia condicionó a la mayoría, que no pudo alcanzar su mejor nivel. Arbe pasó por los 10 km en 30:40, por la media maratón en 1:04:07 y por los 30 km en 1:31:25.",
+    "Los ganadores fueron el etíope Tesfaye Deriba (2:03:11) y la keniana Agnes Ngetich, que debutó en la distancia con 2:15:31. La mejor sudamericana fue la ecuatoriana Silvia Patricia Ortiz, 19ª con 2:24:54."
+   ],
+   "arte": "ruta",
+   "tema": "Atletismo"
+  },
+  {
+   "id": "germinal-luminarias-jano-camp",
+   "fecha": "2026-12-07T05:07:06-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Torres y Biss inauguraron la nueva iluminación del predio Jano Camp de Germinal",
+   "bajada": "El gobernador y el intendente de Rawson pusieron en funcionamiento las luminarias de la cancha auxiliar del club, que usan cientos de niños y jóvenes.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres y el intendente de Rawson, Damián Biss, inauguraron el nuevo sistema de iluminación del predio Jano Camp del Club Germinal, una obra que mejora las condiciones de entrenamiento de los chicos y jóvenes que concurren a la institución. Antes del acto, Torres jugó un partido de fútbol con autoridades y chicos del club.",
+    "Torres destacó el crecimiento deportivo de Germinal y la articulación entre el Gobierno provincial, el Municipio y el club. «Cuando se administra bien, con austeridad y con vocación de que las cosas lleguen a donde tienen que llegar, las cosas suceden», dijo, y señaló que se aprovechó maquinaria ociosa de Vialidad Provincial, lo que permitió ahorrar en el movimiento de suelo.",
+    "El mandatario recordó que el club recibe a cientos de familias y tiene más de 500 socios, y repasó otras mejoras, como el nuevo piso del gimnasio. Además, anticipó: «No tengo dudas de que también durante esta gestión vamos a tener la cancha de césped sintético que tanto piden los más chicos».",
+    "Por último, valoró el trabajo de Chubut Deportes, a cargo de Milton Reyes, y la importancia del deporte como herramienta de inclusión y contención social."
+   ],
+   "arte": "cancha",
+   "tema": "Club Germinal"
+  },
+  {
    "id": "ima-rawson-puertas-abiertas-nivel-inicial",
    "fecha": "2026-12-07T04:06:50-03:00",
    "sec": "ultimas",
@@ -1332,38 +1363,6 @@
    ],
    "arte": "cancha",
    "tema": "Básquet ABECh"
-  },
-  {
-   "id": "pecom-comodoro-galpon-nuevo-foco-incendio",
-   "fecha": "2026-12-06T00:06:52-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: se reactivó un foco de fuego en un galpón de PECOM y la empresa lo controló con su propio personal",
-   "bajada": "Bomberos pidieron intervención policial, pero según el relato un empleado de seguridad impidió el ingreso. A las 7.50 el foco ya estaba controlado y no hubo heridos.",
-   "cuerpo": [
-    "Un foco de incendio se reactivó el sábado por la mañana en uno de los galpones de PECOM, en el predio de avenida del Progreso al 6700, en el Parque Industrial de Comodoro Rivadavia, a pocos días de la explosión que causó importantes daños en el lugar.",
-    "Bomberos solicitaron la presencia de la Policía ante la reaparición de las llamas. Al llegar, el personal de la Unidad Operativa Zona Sur constató el fuego, pero un empleado de seguridad les informó que tenía instrucciones de impedir el acceso y que la intervención quedaría a cargo de los brigadistas de la empresa.",
-    "Desde PECOM indicaron que se trataba de un incidente menor y que contaban con los equipos necesarios para controlarlo. Sus brigadistas sofocaron el foco y, según el parte policial, a las 7.50 se informó que estaba controlado, por lo que se levantaron los retenes preventivos dispuestos en los alrededores. No se reportaron heridos ni nuevos daños materiales.",
-    "La repetición de focos después de la explosión vuelve a instalar interrogantes sobre los protocolos de prevención y las condiciones de seguridad en el establecimiento."
-   ],
-   "arte": "humo",
-   "tema": "PECOM"
-  },
-  {
-   "id": "unpsjb-torres-formacion-universitaria-hibrida-interior",
-   "fecha": "2026-12-06T00:06:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Torres y el rector de la UNPSJB analizan carreras universitarias híbridas para el interior de Chubut",
-   "bajada": "El gobernador se reunió en Casa de Gobierno con Rubén Fleitas y con el ministro de Educación para avanzar en una oferta de formación a distancia apoyada en Conectar Futuro.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres mantuvo una reunión de trabajo en Casa de Gobierno, en Rawson, con el rector de la Universidad Nacional de la Patagonia San Juan Bosco, Rubén Gustavo Fleitas, y el ministro de Educación, José Luis Punta. El objetivo fue definir una agenda de colaboración entre la Provincia y la universidad en distintas áreas estratégicas.",
-    "Uno de los ejes fue la posibilidad de un programa que permita a quienes viven en localidades del interior cursar carreras universitarias en modalidad híbrida, aprovechando la infraestructura de conectividad del programa provincial Conectar Futuro.",
-    "Torres sostuvo que el lugar donde una persona nace o elige vivir no puede determinar sus posibilidades de acceder a la educación superior. «Queremos que estudiar una carrera universitaria no implique necesariamente tener que dejar el pueblo donde uno elige vivir», afirmó.",
-    "Además, el gobernador y el rector avanzaron en líneas de trabajo orientadas a fortalecer las alternativas educativas y productivas, generar oportunidades de inserción sociolaboral y promover instancias de formación vinculadas con las necesidades de la provincia."
-   ],
-   "arte": "escuela",
-   "tema": "Educación superior"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
