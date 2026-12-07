@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "esquel-reservas-medicamentos-el-nino",
+   "fecha": "2026-12-07T11:08:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel arma reservas de hasta tres meses de medicación para pacientes crónicos del interior",
+   "bajada": "Es parte de las medidas de prevención del Gobierno provincial ante los posibles efectos del fenómeno de El Niño.",
+   "cuerpo": [
+    "El Hospital y el Área Programática de Esquel trabajan en el acopio de medicamentos para que los pacientes crónicos de localidades y parajes rurales del interior tengan reservas de hasta tres meses. La idea es anticiparse a posibles problemas de conectividad, traslado y distribución por el clima.",
+    "El plan provincial incluye además asistencia a familias rurales. En Cushamen se atendió a 18 familias de Mina del Indio, Reserva Napal, Ñorquinco, Tres Cerros, El Platero, La Rinconada y Blancura; también hubo tareas en Gan Gan y en Paso de Indios, junto con las rondas sanitarias.",
+    "En materia de infraestructura se abrió un camino en la zona de Las Víboras y se encauzó el arroyo que atraviesa Los Altares para mejorar el escurrimiento del agua. En esa localidad se formó además una mesa de trabajo del Comité de Crisis para coordinar la respuesta ante una eventual emergencia."
+   ],
+   "arte": "cordillera",
+   "tema": "El Niño"
+  },
+  {
    "id": "esquel-disparos-centro-adolescente-detenido",
    "fecha": "2026-12-07T11:07:00-03:00",
    "sec": "policiales",
@@ -1352,21 +1367,6 @@
    ],
    "arte": "mar",
    "tema": "Conflicto estibadores"
-  },
-  {
-   "id": "charla-eclipse-anular-puerto-madryn",
-   "fecha": "2026-12-06T08:06:55-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn tendrá una charla abierta sobre el eclipse solar anular de 2027",
-   "bajada": "Será el martes 8 de diciembre, en el ciclo de divulgación científica del Gobierno del Chubut.",
-   "cuerpo": [
-    "De cara al eclipse anular de Sol del 6 de febrero de 2027, la Secretaría de Ciencia y Tecnología y el Ministerio de Turismo y Áreas Protegidas llegan a Puerto Madryn con una nueva fecha del ciclo \"Eclipse en Carnaval\". La propuesta continúa la agenda que ya se hizo en Trelew.",
-    "La charla es abierta a la comunidad y se hará en articulación con Patagonia Sky Astroturismo, en Corvi RestoBar, en Roque Sáenz Peña 15.",
-    "Se explicarán los procesos astronómicos que dan origen al fenómeno, las condiciones geográficas privilegiadas de Chubut para verlo y las medidas de seguridad necesarias para observar el Sol sin riesgos para la vista."
-   ],
-   "arte": "noche",
-   "tema": "Eclipse 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
