@@ -1,27 +1,77 @@
 {
  "notas": [
   {
-   "id": "boxeadoras-chubutenses-torneo-nacional-femenino",
+   "id": "mundialito-franca-austral-puerto-madryn",
    "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Boxeo",
-   "titulo": "Cuatro boxeadoras chubutenses compiten en el Torneo Nacional Femenino en Buenos Aires",
-   "bajada": "Nazarena Roca y las hermanas Morena y Rebeca Chiquichano viajaron a la capital del país para el certamen de la Federación Argentina de Box, que se disputa del 7 al 12 de diciembre.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Fútbol infantil",
+   "titulo": "Puerto Madryn es sede por primera vez del Mundialito de Fútbol Infantil «Franca Austral»",
+   "bajada": "El torneo comenzó el sábado y se disputará hasta el 8 de diciembre en cuatro sedes de la ciudad, con equipos de distintos puntos del país.",
    "cuerpo": [
-    "Las boxeadoras de Rawson Nazarena Roca y Morena y Rebeca Chiquichano viajaron a Buenos Aires para participar del Torneo Nacional Femenino de Boxeo, organizado por la Federación Argentina de Box (FAB). La competencia se desarrollará entre el 7 y el 12 de diciembre.",
-    "Viajaron acompañadas por sus entrenadores, Gabriel Arévalo y Paulo Corro.",
-    "En Buenos Aires se encontrarán con Yuliana González, representante de la Escuela Municipal de Boxeo Awkache, de Esquel, que también integra la delegación chubutense en el certamen."
+    "El Mundialito de Fútbol Infantil «Franca Austral» arrancó el sábado en Puerto Madryn, que es sede del certamen por primera vez. La competencia se extenderá hasta el 8 de diciembre y reúne a equipos de diferentes puntos del país.",
+    "En el acto de inicio estuvieron el presidente de Chubut Deportes, Milton Reyes; el intendente Gustavo Sastre; el secretario de Infraestructura, Hernán Tórtola; el organizador, Leandro Moreno, y autoridades de varios clubes.",
+    "Participan las categorías 2013 a 2020, con fútbol 5, fútbol 8 y fútbol 11. Los partidos se juegan en las instalaciones de Guillermo Brown, Deportivo Madryn, J.J. Moreno y Alianza Fontana Oeste, y también hay clubes como River Plate y Vélez Sarsfield.",
+    "Sastre dijo que «celebramos poder cumplir este sueño, ya que trabajamos durante mucho tiempo para poder ser sede de esta competencia tan convocante». Chubut Deportes acompaña esta primera edición junto con el Municipio."
    ],
-   "foto": "boxeo",
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
    "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-19-59-0-por-primera-vez-madryn-recibe-el-mundialito-franca-austral"
+  },
+  {
+   "id": "colector-cloacal-av-juan-muzio-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Obras en Madryn",
+   "titulo": "Renuevan por etapas el colector cloacal de la avenida Juan Muzio en Puerto Madryn",
+   "bajada": "La Cooperativa explicó que las instalaciones cumplieron su vida útil y deben ser reemplazadas.",
+   "cuerpo": [
+    "La Cooperativa de Puerto Madryn lleva adelante una obra de renovación del colector cloacal sobre la avenida Juan Muzio. La tarea se hará por etapas, porque las instalaciones cumplieron su vida útil.",
+    "En ese punto el colector está a 4 metros de profundidad y por la traza pasa infraestructura de otros servicios esenciales, por lo que la intervención exige una planificación minuciosa y los informes de interferencias correspondientes.",
+    "El presidente de la Cooperativa, Jorge Ferrari, explicó que hay colectores en la ciudad que ya cumplieron su vida útil y que muchos siguen funcionando gracias al mantenimiento del personal de agua y saneamiento.",
+    "Desde la entidad remarcaron que el sistema debe funcionar las 24 horas, por lo que cualquier obra requiere un plan de trabajo que contemple todos los aspectos. Los proyectos y la ejecución están a cargo de la Gerencia de Agua y Saneamiento."
+   ],
+   "foto": "obras",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-19-58-0-importante-obra-sobre-el-sistema-cloacal-en-av-juan-muzio"
+  },
+  {
+   "id": "castracion-pioneros-del-sur-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Zoonosis",
+   "titulo": "Barrio Pioneros del Sur tuvo su primera jornada de castración de mascotas",
+   "bajada": "Personal de Zoonosis municipal atendió 25 turnos y se realizó también una campaña de vacunación.",
+   "cuerpo": [
+    "En el barrio Pioneros del Sur de Puerto Madryn se realizó por primera vez una jornada de castración de mascotas, con la presencia del personal del área de Zoonosis de la Municipalidad.",
+    "Se dieron 25 turnos, atendidos desde las 7.30 en la calle Meira Lloyd 653. La jornada estuvo destinada a perros y gatos, machos y hembras, mayores de 5 meses, y sumó una campaña de vacunación.",
+    "Desde la junta vecinal agradecieron al equipo municipal, a los vecinos que se acercaron y a Alejandro Carrizo, «que siempre pone su gimnasio a disposición de la vecinal»."
+   ],
+   "foto": "veterinaria",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-6-20-5-0-cuatro-boxeadoras-chubutenses-competiran-en-el-torneo-nacional"
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-20-0-0-pioneros-del-sur-tuvo-su-primera-jornada-de-castracion"
+  },
+  {
+   "id": "feria-damas-rosadas-hospital-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Solidaridad",
+   "titulo": "Damas Rosadas hará una feria de ropa y calzado el sábado 12 en el Hospital Ísola",
+   "bajada": "La agrupación de voluntarias abrirá su sede de 18 a 21 para reunir fondos destinados a su labor solidaria.",
+   "cuerpo": [
+    "La agrupación de voluntarias Damas Rosadas realizará una nueva edición de su Feria de Ropa y Calzado el sábado 12 de diciembre, de 18 a 21, en Puerto Madryn.",
+    "La actividad será en la sede de la agrupación, dentro del complejo del Hospital Zonal Dr. Andrés Ísola, con ingreso por la calle Roberto Gómez, para facilitar el acceso sin interferir con la atención del hospital.",
+    "La propuesta combina precios accesibles con un fin solidario: lo recaudado sostiene el trabajo de las voluntarias en el nosocomio."
+   ],
+   "foto": "hospital",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-19-56-0-damas-rosadas-realiza-una-feria-de-ropa-y-calzado-en-el-hospital-isola"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-12-6-20-8-0-esquel-es-sede-del-5-torneo-nacional-de-newcom",
-  "https://www.elchubut.com.ar/deportes/2026-12-6-20-6-0-germinal-y-puerto-madryn-rc-campeones-del-oficial-de-hockey",
-  "https://www.elchubut.com.ar/deportes/2026-12-6-20-4-0-chubut-deportes-continua-acompanando-el-crecimiento-de-aguas-abiertas",
-  "https://canal12web.com/rosario-central-elimino-a-boca-y-jugara-la-final-del-clausura-ante-river/"
+  "https://canal12web.com/colon-elimino-a-tristan-suarez-y-sera-el-rival-de-madryn-en-la-final-por-el-ascenso/"
  ]
 }

@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "feria-damas-rosadas-hospital-madryn",
+   "fecha": "2026-12-07T07:06:23-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Damas Rosadas hará una feria de ropa y calzado el sábado 12 en el Hospital Ísola",
+   "bajada": "La agrupación de voluntarias abrirá su sede de 18 a 21 para reunir fondos destinados a su labor solidaria.",
+   "cuerpo": [
+    "La agrupación de voluntarias Damas Rosadas realizará una nueva edición de su Feria de Ropa y Calzado el sábado 12 de diciembre, de 18 a 21, en Puerto Madryn.",
+    "La actividad será en la sede de la agrupación, dentro del complejo del Hospital Zonal Dr. Andrés Ísola, con ingreso por la calle Roberto Gómez, para facilitar el acceso sin interferir con la atención del hospital.",
+    "La propuesta combina precios accesibles con un fin solidario: lo recaudado sostiene el trabajo de las voluntarias en el nosocomio."
+   ],
+   "arte": "ciudad",
+   "tema": "Solidaridad"
+  },
+  {
+   "id": "castracion-pioneros-del-sur-madryn",
+   "fecha": "2026-12-07T07:06:22-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Barrio Pioneros del Sur tuvo su primera jornada de castración de mascotas",
+   "bajada": "Personal de Zoonosis municipal atendió 25 turnos y se realizó también una campaña de vacunación.",
+   "cuerpo": [
+    "En el barrio Pioneros del Sur de Puerto Madryn se realizó por primera vez una jornada de castración de mascotas, con la presencia del personal del área de Zoonosis de la Municipalidad.",
+    "Se dieron 25 turnos, atendidos desde las 7.30 en la calle Meira Lloyd 653. La jornada estuvo destinada a perros y gatos, machos y hembras, mayores de 5 meses, y sumó una campaña de vacunación.",
+    "Desde la junta vecinal agradecieron al equipo municipal, a los vecinos que se acercaron y a Alejandro Carrizo, «que siempre pone su gimnasio a disposición de la vecinal»."
+   ],
+   "arte": "ciudad",
+   "tema": "Zoonosis"
+  },
+  {
+   "id": "colector-cloacal-av-juan-muzio-madryn",
+   "fecha": "2026-12-07T07:06:21-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Renuevan por etapas el colector cloacal de la avenida Juan Muzio en Puerto Madryn",
+   "bajada": "La Cooperativa explicó que las instalaciones cumplieron su vida útil y deben ser reemplazadas.",
+   "cuerpo": [
+    "La Cooperativa de Puerto Madryn lleva adelante una obra de renovación del colector cloacal sobre la avenida Juan Muzio. La tarea se hará por etapas, porque las instalaciones cumplieron su vida útil.",
+    "En ese punto el colector está a 4 metros de profundidad y por la traza pasa infraestructura de otros servicios esenciales, por lo que la intervención exige una planificación minuciosa y los informes de interferencias correspondientes.",
+    "El presidente de la Cooperativa, Jorge Ferrari, explicó que hay colectores en la ciudad que ya cumplieron su vida útil y que muchos siguen funcionando gracias al mantenimiento del personal de agua y saneamiento.",
+    "Desde la entidad remarcaron que el sistema debe funcionar las 24 horas, por lo que cualquier obra requiere un plan de trabajo que contemple todos los aspectos. Los proyectos y la ejecución están a cargo de la Gerencia de Agua y Saneamiento."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Madryn"
+  },
+  {
+   "id": "mundialito-franca-austral-puerto-madryn",
+   "fecha": "2026-12-07T07:06:20-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn es sede por primera vez del Mundialito de Fútbol Infantil «Franca Austral»",
+   "bajada": "El torneo comenzó el sábado y se disputará hasta el 8 de diciembre en cuatro sedes de la ciudad, con equipos de distintos puntos del país.",
+   "cuerpo": [
+    "El Mundialito de Fútbol Infantil «Franca Austral» arrancó el sábado en Puerto Madryn, que es sede del certamen por primera vez. La competencia se extenderá hasta el 8 de diciembre y reúne a equipos de diferentes puntos del país.",
+    "En el acto de inicio estuvieron el presidente de Chubut Deportes, Milton Reyes; el intendente Gustavo Sastre; el secretario de Infraestructura, Hernán Tórtola; el organizador, Leandro Moreno, y autoridades de varios clubes.",
+    "Participan las categorías 2013 a 2020, con fútbol 5, fútbol 8 y fútbol 11. Los partidos se juegan en las instalaciones de Guillermo Brown, Deportivo Madryn, J.J. Moreno y Alianza Fontana Oeste, y también hay clubes como River Plate y Vélez Sarsfield.",
+    "Sastre dijo que «celebramos poder cumplir este sueño, ya que trabajamos durante mucho tiempo para poder ser sede de esta competencia tan convocante». Chubut Deportes acompaña esta primera edición junto con el Municipio."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol infantil"
+  },
+  {
    "id": "boxeadoras-chubutenses-torneo-nacional-femenino",
    "fecha": "2026-12-07T06:06:14-03:00",
    "sec": "deportes",
@@ -1301,68 +1363,6 @@
    ],
    "arte": "playa",
    "tema": "Temporada de verano"
-  },
-  {
-   "id": "magagna-vecinos-titulos-propiedad",
-   "fecha": "2026-12-06T02:06:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Vecinos de Magagna buscan regularizar los títulos de propiedad de sus viviendas",
-   "bajada": "Habitantes de cuatro barrios planean reunirse con el intendente Damián Biss el 17 o 18 de diciembre.",
-   "cuerpo": [
-    "Vecinos de Playa Bonita, El Faro, Cangrejales I y II, en Magagna, se reunieron para organizar un pedido de audiencia al intendente Damián Biss con el objetivo de regularizar los títulos de propiedad, una situación que arrastran desde hace años.",
-    "Según explicó el vecino César Galdámez, el grupo invirtió en agua e iluminación y busca llegar a un arreglo con la apoderada de las tierras. Los vecinos se harían cargo de los trámites en escribanía y se están asesorando.",
-    "Se trata de un complejo de viviendas con más de 50 años de antigüedad. Hace dos se formó un consorcio de vecinos; varios ya obtuvieron su título y otros esperan hacerlo en los próximos días.",
-    "Galdámez informó que esperan reunirse «el 17 o 18 de diciembre» con el intendente y el secretario de Planificación, Pablo Villalobos, para destrabar el conflicto."
-   ],
-   "arte": "playa",
-   "tema": "Magagna"
-  },
-  {
-   "id": "encuentro-patagonico-ganaderia-comodoro",
-   "fecha": "2026-12-06T02:06:23-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro fue sede de un encuentro patagónico sobre sanidad animal y producción ganadera",
-   "bajada": "Autoridades de Chubut, Río Negro y Santa Cruz acordaron avanzar en una Mesa Patagónica de Sanidad Animal.",
-   "cuerpo": [
-    "El Ministerio de Producción del Chubut fue anfitrión de una reunión convocada por la Secretaría de Agricultura, Ganadería y Pesca de la Nación, que se hizo en la Sociedad Rural de Comodoro Rivadavia. Participaron funcionarios de las tres provincias patagónicas, representantes regionales del Senasa y entidades de productores.",
-    "El encuentro fue encabezado por el subsecretario de Agricultura y Ganadería de la Nación, Manuel Chiappe, con el ministro de Producción chubutense, Julio Kresteff, como anfitrión. Se analizaron la sanidad animal, con foco en la erradicación de la sarna ovina, el piojo y el melófago, y el impacto de los depredadores sobre la actividad.",
-    "Como resultado, se acordó avanzar en la conformación de una Mesa Patagónica de Sanidad Animal, con representantes de las provincias, organismos nacionales, el Senasa, productores y colegios veterinarios, para articular el trabajo de las comisiones provinciales de sanidad animal.",
-    "Santa Cruz presentó además los avances de su plan de aprovechamiento del guanaco, y Chubut y Río Negro plantearon avanzar en relevamientos y censos propios de la especie, con criterios técnicos coordinados entre las jurisdicciones."
-   ],
-   "arte": "meseta",
-   "tema": "Ganadería"
-  },
-  {
-   "id": "vecinales-comodoro-conferencia-derrame-pecom",
-   "fecha": "2026-12-06T01:07:01-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Vecinales de Comodoro convocan a una conferencia por el impacto ambiental del derrame de PECOM",
-   "bajada": "La Vecinal de Stella Maris invitó a las comisiones de Zona Norte, Centro y Sur a un reclamo conjunto este lunes 7 de diciembre a las 11.",
-   "cuerpo": [
-    "La Asociación Vecinal del barrio Stella Maris convocó a presidentes e integrantes de las comisiones directivas de las vecinales de Zona Norte, Centro y Sur de Comodoro Rivadavia a una conferencia de prensa conjunta por el impacto ambiental del derrame registrado tras el incendio en PECOM, que alcanzó el arroyo La Mata y la zona costera. El encuentro será este lunes 7 de diciembre a las 11, en la sede vecinal de Florencio Peinipil y Saavedra Lamas.",
-    "El planteo se organiza en tres ejes: exigir documentación técnica oficial, los resultados de los análisis, el detalle de las sustancias involucradas, sus posibles consecuencias y las tareas de remediación en marcha; pedir una audiencia formal con el gobernador para conocer las medidas previstas para proteger el frente costero; y abrir la convocatoria al resto de la ciudad.",
-    "«Este no es un reclamo individual ni exclusivo del barrio Stella Maris. Es una preocupación que involucra a Comodoro Rivadavia», remarcaron desde la entidad, que busca avanzar sin banderas políticas para esclarecer el hecho, determinar responsabilidades y proteger la salud de los vecinos."
-   ],
-   "arte": "mar",
-   "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "rada-tilly-temporada-derrame-pecom",
-   "fecha": "2026-12-06T01:07:00-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly mantiene la prohibición de entrar al mar y la temporada de verano quedó en duda",
-   "bajada": "El Municipio sostiene la recomendación de no ingresar al agua ni hacer actividades náuticas hasta conocer los estudios sobre el derrame que llegó al mar tras el incendio en PECOM.",
-   "cuerpo": [
-    "La concejal de Despierta Chubut Jimena Villarreal explicó que la temporada de verano de Rada Tilly quedó condicionada por los líquidos contaminantes que llegaron al mar luego del incendio en instalaciones de PECOM. El siniestro ocurrió pocas horas después de que la localidad inaugurara oficialmente la temporada, con una agenda de actividades que ahora deberá revisarse según cómo evolucione la contingencia ambiental.",
-    "Por el momento, las restricciones alcanzan al ingreso al mar y a las actividades náuticas, mientras que las propuestas previstas en otros espacios de la ciudad continúan. «Tomamos esa determinación en equipo de no ingreso porque no sabemos a ciencia cierta todavía, porque no están los estudios técnicos correspondientes», sostuvo la edil.",
-    "Villarreal indicó que todavía no hay elementos para saber cuán nocivo puede ser el derrame para la salud. Aclaró que, aunque el arroyo La Mata pertenece al ejido de Comodoro Rivadavia, su desembocadura y las corrientes marinas pueden incidir sobre las costas de Rada Tilly, y por eso el Municipio adoptó medidas preventivas pese a que el origen del episodio está fuera de su jurisdicción."
-   ],
-   "arte": "playa",
-   "tema": "Incendio en PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
