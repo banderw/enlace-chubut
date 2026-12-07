@@ -1,35 +1,65 @@
 {
  "notas": [
   {
-   "id": "madryn-colon-final-reducido",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn definirá el ascenso ante Colón de Santa Fe en la final del Reducido",
-   "bajada": "El Aurinegro ya tiene rival para la final de la Primera Nacional: Colón, que igualó 1 a 1 con Tristán Suárez y se impuso 2 a 1 en el global.",
+   "id": "bowen-licencia-dolavon-reuque-interino",
+   "sec": "politica",
+   "ciudad": "Dolavon",
+   "tema": "Elecciones 2027",
+   "titulo": "Bowen dejará la intendencia de Dolavon el 11 de diciembre y Reuque asumirá como interino",
+   "bajada": "La licencia del intendente se extenderá hasta el 3 de abril de 2027 y le permitirá dedicarse a su candidatura a gobernador.",
    "cuerpo": [
-    "Deportivo Madryn conoció a su rival para la final del Reducido de la Primera Nacional. Será Colón de Santa Fe, que empató 1 a 1 con Tristán Suárez en Ezeiza y, con el 1 a 0 de la ida, cerró la serie 2 a 1 en el global.",
-    "El equipo de Luis García había asegurado su lugar horas antes, al igualar 1 a 1 con Atlanta en Villa Crespo y cerrar su serie con un global de 3 a 2.",
-    "Madryn y Colón ya se enfrentaron dos veces en esta temporada y en ambas ganó el Sabalero por 2 a 1: en Santa Fe, en la primera fecha, y el 5 de julio en el Abel Sastre.",
-    "La final se jugará a dos partidos. El primero será en Santa Fe el próximo domingo, con horario a confirmar, y la revancha en el estadio Abel Sastre de Puerto Madryn, donde el Aurinegro podrá definir el ascenso ante su gente, como el año pasado."
+    "El intendente de Dolavon, Dante Bowen, confirmó que tomará licencia en el cargo para dedicarse de lleno a la construcción de su candidatura a gobernador de Chubut. El anuncio lo hizo mediante un video en sus redes sociales.",
+    "El traspaso de mando se hará el viernes 11 de diciembre y Bowen convocó a toda la comunidad a participar del acto, que definió como \"The last dance\".",
+    "Según la Resolución 014/2026 del Concejo Deliberante, la licencia reglamentaria se extenderá hasta el 3 de abril de 2027. En ese período quedará a cargo del Ejecutivo, como intendente interino, Leonardo Emanuel Reuque, nacido en Dolavon y con trayectoria en distintas áreas de la gestión municipal."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
+   "foto": "elecciones",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-6-21-2-0-bowen-dejo-la-intendencia-de-dolavon-hasta-el-3-de-abril-para-hacer-campana"
+  },
+  {
+   "id": "senderos-memoria-esquel",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Derechos Humanos",
+   "titulo": "Presentaron en Esquel los «Senderos de la Memoria», dos circuitos urbanos señalizados",
+   "bajada": "Organismos de derechos humanos pidieron además que el Concejo Deliberante trate la ordenanza que formalice el recorrido.",
+   "cuerpo": [
+    "La Red por la Identidad, la APDH Esquel-Trevelin y la Liga Argentina por los Derechos Humanos presentaron los Senderos de la Memoria en el Jardín de la Memoria, en Cámpora y avenida Ameghino, junto al puente de ingreso a la ciudad.",
+    "La propuesta incluye dos circuitos señalizados. El de dictadura y derechos humanos reúne el monumento a Eduardo Colella, bibliotecas escolares, la señalización en honor a Norberto Félix Amaturi, un banco por Nora Cortiñas en la plaza San Martín y el registro sobre Juan Carlos Avena. El de pueblos originarios comprende la plazoleta Osvaldo Bayer, una placa en la comunidad Nahuelpan por el desalojo de 1937 y recordatorios de Santiago Maldonado y Rafael Nahuel.",
+    "Las organizaciones presentaron un proyecto de ordenanza en el Concejo Deliberante para garantizar la preservación y difusión de estos espacios mediante una comisión mixta, y siguen reclamando que se trate."
+   ],
+   "foto": "plaza",
+   "arte": "cordillera",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/428336/deportes/madryn_ya_conoce_a_su_rival_colon_sera_el_ultimo_escollo_en_busca_del_ascenso"
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-6-20-59-0-organizaciones-de-derechos-humanos-presentaron-los-senderos-de-la-memoria"
+  },
+  {
+   "id": "textil-cae-18-6-importaciones-record",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "Industria textil",
+   "titulo": "La actividad textil cae 18,6% en lo que va del año y 6 de cada 10 máquinas están paradas",
+   "bajada": "Un informe de la Fundación ProTejer advierte una fuerte contracción productiva, pérdida de empleo y más importaciones de ropa.",
+   "cuerpo": [
+    "Según el último informe de coyuntura de la Fundación ProTejer, la cadena textil e indumentaria atraviesa una caída sostenida: en los primeros nueve meses de 2026 la actividad textil retrocedió 18,6% interanual y la confección de prendas, cuero y calzado, 13,4%. El calzado fue el más golpeado, con una baja de 22,6%.",
+    "El uso de la capacidad instalada del sector textil promedió 41% entre enero y septiembre, el nivel más bajo para ese período de toda la serie, salvo 2020. En términos concretos, 6 de cada 10 máquinas permanecen paradas.",
+    "Entre diciembre de 2023 y agosto de 2026 el sector perdió 24,6% de sus puestos registrados: 29.690 de los 92.505 empleos formales que se perdieron en toda la industria manufacturera. Además, la importación de maquinaria cayó a US$50 millones entre enero y octubre, uno de los registros más bajos de la historia."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.diariojornada.com.ar/428320/economia/el_sector_textil_cae_un_186_en_el_ano_y_las_importaciones_de_ropa_alcanzan_un_record"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428276/deportes/central_freno_a_boca_y_jugara_la_final_ante_river",
-  "https://www.diariojornada.com.ar/428332/deportes/madryn_lo_hizo_otra_vez_y_va_por_el_sueno_de_primera",
-  "https://www.diariojornada.com.ar/428327/deportes/palermo_dejo_de_ser_el_tecnico_de_platense",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-6-22-51-0-la-hija-de-natalie-weber-y-mauro-zarate-tuvo-su-fiesta-de-15",
-  "https://www.elchubut.com.ar/regionales/2026-12-6-21-6-0-de-puno-y-letra-el-incendio-de-pecom-sacudio-la-escena-politica-y-sera-motivo-de-nuevas-disputas",
-  "https://www.elchubut.com.ar/regionales/2026-12-6-21-4-0-provincia-completo-la-repotenciacion-del-gasoducto-cordillerano-con-la-planta-compresora-de-alto-rio-senguer",
-  "https://www.elchubut.com.ar/regionales/2026-12-6-21-3-0-vecinos-de-comodoro-reclaman-respuestas-por-el-derrame-quimico-tras-el-incendio-en-pecom",
-  "https://cholilaonline.ar/2026/12/manantiales-behr-pecom-incendio-comodoro-rivadavia-jorge-lopez-kessler.html",
-  "https://cholilaonline.ar/2026/12/penal-rosario-central-boca-var-copetti-angel-di-maria.html",
-  "https://cholilaonline.ar/2026/12/pro-acuerdo-la-libertad-avanza-caba-reeleccion-jorge-macri.html",
-  "https://cholilaonline.ar/2026/12/alerta-en-la-industria-textil-cayo-186-y-las-importaciones-baten-record.html"
+  "https://www.diariojornada.com.ar/428330/deportes/alianza_cutral_co_goleo_a_escorpion_en_rio_gallegos",
+  "https://www.diariojornada.com.ar/428335/internacional/fin_de_la_era_netanyahu_gadi_eisenkot_esta_a_un_paso_de_ser_primer_ministro",
+  "https://www.diariojornada.com.ar/428324/economia/rige_el_20_de_descuento_por_el_pago_anticipado_de_impuestos",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-6-23-51-0-maria-susini-firmo-contrato-con-telefe",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-21-1-0-chusoto-y-frente-renovador-ratificaron-su-alianza-para-las-elecciones-de-marzo",
+  "https://cholilaonline.ar/2026/12/clima-comodoro-rivadavia-lunes-alerta-amarilla-lluvias.html",
+  "https://cholilaonline.ar/2026/12/river-rosario-central-final-torneo-clausura-copa-libertadores-2027.html",
+  "https://cholilaonline.ar/2026/12/javier-milei-carta-profesores-uca-informes-pobreza-agustin-salvia.html",
+  "https://cholilaonline.ar/2026/12/ultimatum-del-pro-a-lla-exigen-reeleccion-de-jorge-macri-en-caba.html"
  ]
 }
