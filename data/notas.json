@@ -77,7 +77,6 @@
  ],
  "notas": [
   {
-<<<<<<< Updated upstream
    "id": "jurado-absolvio-asalto-farmacia-trelew",
    "fecha": "2026-12-06T21:06:46-03:00",
    "sec": "policiales",
@@ -119,23 +118,8 @@
     "A los 16 minutos del complemento, Christian Bernardi igualó para el Bohemio. Los madrynenses supieron sostener el resultado hasta el final y aseguraron el boleto a la final, con el equipo dirigido por Luis García."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn"
-=======
-   "id": "deportivo-madryn-atlanta-vuelta-semifinal-reducido",
-   "fecha": "2026-12-06T21:08:03-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn empató con Atlanta en Villa Crespo y es finalista del Reducido",
-   "bajada": "El aurinegro igualó 1 a 1, ganó la serie 3 a 2 en el global y jugará la final por el segundo ascenso a la Liga Profesional.",
-   "cuerpo": [
-    "Deportivo Madryn está en la final del Torneo Reducido de la Primera Nacional. Este domingo empató 1 a 1 con Atlanta en el estadio Don León Kolbowski, de Villa Crespo, y se quedó con la semifinal por 3 a 2 en el marcador global.",
-    "Nazareno Solís abrió la cuenta para el equipo chubutense en el primer tiempo y Christian Bernardi marcó el empate del local, que quedó a un gol de igualar la serie. En la ida, jugada en Puerto Madryn, el aurinegro se había impuesto 2 a 1.",
-    "El rival en la definición saldrá de la otra semifinal, entre Colón de Santa Fe y Tristán Suárez. El ganador del Reducido obtendrá el segundo ascenso a la Liga Profesional."
-   ],
-   "arte": "cancha",
    "tema": "Deportivo Madryn",
    "lugar": "lead"
->>>>>>> Stashed changes
   },
   {
    "id": "pesca-octubre-madryn-70-por-ciento",
@@ -519,6 +503,22 @@
    ],
    "arte": "escuela",
    "tema": "Salud"
+  },
+  {
+   "id": "deportivo-madryn-atlanta-vuelta-semifinal-reducido",
+   "fecha": "2026-12-06T15:07:21-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn define en Villa Crespo el pase a la final del Reducido, tras una noche de bombas frente al hotel",
+   "bajada": "El conjunto aurinegro visita a Atlanta desde las 19 con ventaja de 2 a 1 y denunció incidentes en la previa del partido.",
+   "cuerpo": [
+    "Deportivo Madryn juega este domingo desde las 19 la revancha ante Atlanta, en el estadio Don León Kolbowski de Villa Crespo, por las semifinales del Torneo Reducido de la Primera Nacional, que otorga el segundo ascenso a la Liga Profesional.",
+    "El equipo chubutense llega con ventaja: ganó 2 a 1 en la ida disputada en Puerto Madryn, con goles de Juan Peinipil y Nazareno Solís. Aquel encuentro quedó marcado por la polémica en torno a un penal sancionado a su favor por el árbitro Pablo Giménez.",
+    "En la previa, el club denunció que desconocidos arrojaron pirotecnia frente al hotel donde descansaba el plantel e intentaron vandalizar el colectivo que traslada al equipo. \"Nosotros elegimos vivir el fútbol con pasión, pero sin sobrepasar límites\", expresó la institución en sus redes oficiales.",
+    "En la otra llave, Colón de Santa Fe y Tristán Suárez también definen su pasaje. En esta instancia ya no rige la ventaja deportiva por posición en la tabla general."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "pescadores-comodoro-derrame-pecom-reclamo",
