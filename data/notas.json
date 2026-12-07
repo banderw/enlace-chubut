@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "clima-chubut-semana-7-13-diciembre",
+   "fecha": "2026-12-07T08:07:25-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Semana inestable en Chubut: lluvias y viento al inicio, y hasta 28 °C el miércoles y jueves",
+   "bajada": "El pronóstico anticipa un comienzo con chaparrones y ráfagas cercanas a los 60 km/h, una mejora a mitad de semana y nueva inestabilidad el viernes.",
+   "cuerpo": [
+    "La semana del lunes 7 al domingo 13 de diciembre tendrá un comportamiento cambiante en Chubut, con nubosidad, lluvias intermitentes y viento en distintas regiones. El inicio estará marcado por la inestabilidad: en el Valle y la Costa se esperan chaparrones, tormentas aisladas y ráfagas que podrían acercarse a los 60 kilómetros por hora.",
+    "En la cordillera, Esquel y Trevelin tendrán lluvias aisladas y viento del oeste, con máximas de unos 18 °C. En Comodoro Rivadavia y la zona sur el cielo estará parcialmente nublado, con posibles precipitaciones y máximas de entre 17 y 19 °C.",
+    "Entre el miércoles 9 y el jueves 10 subirán las temperaturas, sobre todo en el noreste: Trelew podría llegar a 27 °C el miércoles y 28 °C el jueves, con valores similares en Puerto Madryn. El viernes volverían las condiciones inestables."
+   ],
+   "arte": "meseta",
+   "tema": "Clima"
+  },
+  {
+   "id": "esquel-congreso-binacional-paisajismo",
+   "fecha": "2026-12-07T08:07:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Más de 130 personas participaron del Congreso Binacional de Paisajismo en Esquel",
+   "bajada": "La segunda edición reunió a participantes de Argentina, Chile y Uruguay y a expositores de Holanda, Chile y Argentina.",
+   "cuerpo": [
+    "La Municipalidad de Esquel realizó el segundo Congreso Binacional de Paisajismo, organizado por la Subsecretaría de Espacios Verdes que conduce Carolina Lemir. Asistieron más de 130 personas de Argentina, Chile y Uruguay, además de grupos de jardinería, viveristas y equipos de gestión pública de Futaleufú, Gualjaina y Trevelin.",
+    "Durante las dos jornadas hubo exposiciones sobre cómo intervenir el paisaje patagónico de manera sostenible, integrando el cuidado del ambiente, la planificación de los espacios verdes y el desarrollo de actividades turísticas.",
+    "El intendente Matías Taccetta, que estuvo presente, destacó: «Esquel tiene un enorme potencial paisajístico y natural. Tenemos que seguir trabajando para poner en valor nuestro entorno, cuidar el ambiente y generar propuestas que también fortalezcan el turismo y la economía local»."
+   ],
+   "arte": "cordillera",
+   "tema": "Paisajismo"
+  },
+  {
+   "id": "ferro-madryn-primera-final-basquet-femenino",
+   "fecha": "2026-12-07T08:07:23-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Ferro ganó 93 a 65 la primera final del básquet femenino ante Deportivo Madryn",
+   "bajada": "El múltiple campeón se puso 1 a 0 en la serie con 40 puntos de Catalina Giovanoli en el estadio Mariano Riquelme.",
+   "cuerpo": [
+    "Ferro superó sin inconvenientes a Deportivo Madryn por 93 a 65 en el primer partido de la final del básquet femenino y quedó arriba 1 a 0 en la serie.",
+    "Catalina Giovanoli fue la máxima anotadora con 40 puntos, seguida por Paloma Hernández, con 19, y Zoe Romero, con 18. En Deportivo Madryn, Florencia Nahuel convirtió 22.",
+    "La serie se traslada ahora al estadio Luján Barrientos. Si Ferro vuelve a ganar, volverá a festejar el título de primera división femenina, como viene ocurriendo en los últimos años. Madryn está obligado a ganar para estirar la definición a un tercer partido."
+   ],
+   "arte": "cancha",
+   "tema": "Básquet femenino"
+  },
+  {
    "id": "feria-damas-rosadas-hospital-madryn",
    "fecha": "2026-12-07T07:06:23-03:00",
    "sec": "ultimas",
@@ -1320,49 +1365,6 @@
    "arte": "banco",
    "tema": "Competitividad Financiera",
    "sinFoto": true
-  },
-  {
-   "id": "escuela-773-28-de-julio-motoguadania-motosierra",
-   "fecha": "2026-12-06T03:06:45-03:00",
-   "sec": "ultimas",
-   "ciudad": "28 de Julio",
-   "titulo": "La Escuela 773 de 28 de Julio recibió una motoguadaña y una motosierra",
-   "bajada": "Las herramientas, aportadas por Lotería del Chubut, servirán para el mantenimiento del establecimiento.",
-   "cuerpo": [
-    "La Escuela 773 de la localidad de 28 de Julio recibió una motoguadaña y una motosierra destinadas al mantenimiento de la institución.",
-    "Las herramientas fueron entregadas por personal municipal y el aporte fue realizado por Lotería del Chubut."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "trelew-gala-aerobica-cierre-de-ano-gimnasio-municipal",
-   "fecha": "2026-12-06T03:06:44-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew cerró el año de gimnasia aeróbica y ritmos con una gala en el Gimnasio Municipal",
-   "bajada": "Los grupos de actividades saludables que dictan las profesoras municipales se despidieron de la temporada con una muestra llena de color y ritmo.",
-   "cuerpo": [
-    "El Gimnasio Municipal de Trelew fue escenario del cierre anual de los grupos de gimnasia aeróbica y de ritmos. Hubo color, baile, ejercicio aeróbico y una nutrida participación de mujeres que asisten a las clases con las profesoras del staff municipal.",
-    "Las clases se ofrecen en centros de jubilados, escuelas, sedes barriales y otras entidades. El encuentro fue organizado por las instructoras Miriam, Ethel, Claudia, Iris y otras docentes."
-   ],
-   "arte": "cancha",
-   "tema": "Deporte trelewense"
-  },
-  {
-   "id": "camarones-apertura-temporada-sendero-mar-de-historias",
-   "fecha": "2026-12-06T03:06:43-03:00",
-   "sec": "turismo",
-   "ciudad": "Camarones",
-   "titulo": "Camarones inaugura el sendero interpretativo «Mar de Historias» en la apertura de la temporada",
-   "bajada": "La segunda jornada de «Camarones del Mar» incluye actividades para chicos, buceo, una excursión a Cabo Dos Bahías y la habilitación de un nuevo paseo costero.",
-   "cuerpo": [
-    "La Municipalidad de Camarones invitó a vecinos y visitantes a la segunda jornada de «Camarones del Mar», la propuesta con la que arranca la temporada de verano 2026-2027. Durante la mañana y las primeras horas de la tarde habrá actividades del Club del Mar para chicos, propuestas de buceo, alquiler de bicicletas y kayaks, y una excursión al Área Natural Protegida Cabo Dos Bahías.",
-    "La agenda suma una actividad artística en la que se pintarán remeras inspiradas en las Especies Monumento Natural, para unir creatividad e identidad ambiental.",
-    "El momento central será a las 18, cuando se inaugure, junto con la Administración de Parques Nacionales, el Sendero Interpretativo «Mar de Historias-Dr. Nicolás Ortiz», que se incorpora al Paseo Costero. El acto tendrá corte de cinta, recorrido guiado, música en vivo con Irina Sandoval, gastronomía y la participación de emprendedores locales."
-   ],
-   "arte": "playa",
-   "tema": "Temporada de verano"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
