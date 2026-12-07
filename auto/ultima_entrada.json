@@ -1,126 +1,129 @@
 {
  "notas": [
   {
-   "id": "pecom-diques-contencion-lluvias-comodoro",
+   "id": "viking-jupiter-primera-recalada-madryn",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cruceros",
+   "titulo": "Llegó a Puerto Madryn el Viking Jupiter, con 1.368 personas a bordo",
+   "bajada": "El crucero concretó este lunes la primera de las seis recaladas que tiene programadas en Chubut durante la temporada 2026-2027.",
+   "cuerpo": [
+    "El buque de pasajeros Viking Jupiter amarró este lunes, minutos antes de las 7, en el lado norte del Muelle Comandante Luis Piedra Buena de Puerto Madryn. Llegó desde Montevideo con 901 pasajeros y 467 tripulantes.",
+    "Es la primera de las seis escalas que la embarcación tiene previstas en la provincia esta temporada. La visita genera movimiento para prestadores turísticos, agencias de viajes, transportistas, comercios y locales gastronómicos, además de las empresas de servicios portuarios.",
+    "El crucero tiene programado zarpar a las 17 rumbo a las Islas Malvinas. Su próximo arribo a Puerto Madryn está previsto para el 31 de diciembre."
+   ],
+   "foto": "puerto",
+   "foto_archivo": "auto/fotos_candidatas/cand-53.jpg",
+   "arte": "mar",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-recibio-al-viking-jupiter-con-mas-de-1-300-personas-a-bordo/"
+  },
+  {
+   "id": "liquido-desconocido-barrio-stella-maris",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Ambiente",
+   "titulo": "Comodoro: alertan por un líquido desconocido que sale de una boca de registro en Stella Maris",
+   "bajada": "La Asociación Vecinal pidió no acercarse al lugar, junto a la capilla del barrio, hasta que las áreas técnicas determinen de qué sustancia se trata.",
+   "cuerpo": [
+    "Vecinos del barrio Stella Maris, en la zona sur de Comodoro Rivadavia, detectaron una sustancia de origen y composición desconocidos que sale de una boca de registro ubicada al lado de la capilla.",
+    "La Asociación Vecinal difundió un aviso preventivo, dirigido en especial a quienes viven en las manzanas cercanas a la calle Hugo Manson, entre James Massini y Eustaquio Molina. Pidió evitar la circulación por el punto afectado y mantener resguardados a chicos y mascotas.",
+    "La entidad solicitó la intervención de personal especializado de áreas municipales y provinciales para inspeccionar y tomar muestras. La procedencia del líquido deberá establecerse con análisis oficiales.",
+    "Ante cualquier síntoma o emanación, los vecinos pueden comunicarse con Defensa Civil al 103."
+   ],
+   "foto": "barrio",
+   "foto_archivo": "auto/fotos_candidatas/cand-61.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428350/magazine/alerta_por_un_liquido_desconocido_en_un_barrio_de_comodoro"
+  },
+  {
+   "id": "vecinales-comodoro-estudios-ambientales-pecom",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
    "tema": "Incendio en PECOM",
-   "lugar": "lead",
-   "titulo": "PECOM refuerza diques de contención en cinco zonas ante el pronóstico de lluvias",
-   "bajada": "La empresa informó que sigue con la extracción y remediación en Comodoro Rivadavia y que sumará piletas para acopiar líquidos.",
+   "titulo": "Vecinales de Comodoro exigen estudios ambientales por el incendio en PECOM",
+   "bajada": "Convocaron a una conferencia este lunes a las 11 para pedir información sobre las sustancias afectadas y las tareas de remediación.",
    "cuerpo": [
-    "PECOM informó que continúa con las tareas de contención y saneamiento en cinco zonas de Comodoro Rivadavia y que reforzó sus defensas ante las precipitaciones previstas. En el predio se fortaleció el dique de la salida sureste, se limpiaron canaletas y cámaras de desagüe y se distribuyó material absorbente.",
-    "En la desembocadura se desagotó por completo la laguna, el suelo afectado se retiró en bateas para su tratamiento y se puso en marcha una bomba de extracción preventiva. En la zona del puente y en la cancha La Mata se recuperaron líquidos que serán tratados por operadores habilitados.",
-    "Además, se construyó un dique provisorio para desviar el agua limpia y evitar que se mezcle con la zona de trabajo.",
-    "Según la compañía, la medición de calidad del aire hecha con dron el 4 de diciembre, que incluyó un punto en Rada Tilly, se mantuvo dentro de los rangos de referencia. También señaló que el pH de las muestras de agua tomadas en la orilla y mar adentro dio dentro de los parámetros, aunque todavía faltan los resultados del resto de los análisis."
+    "Asociaciones vecinales de Comodoro Rivadavia, encabezadas por la del barrio Stella Maris, convocaron para este lunes a las 11 una conferencia en la sede de Florencio Peinipil y Saavedra Lamas.",
+    "Buscan impulsar un pedido colectivo de información pública sobre el siniestro que afectó al arroyo La Mata y al sector costero. Quieren saber qué materiales se quemaron, qué resultados arrojaron los estudios ambientales, qué medidas de contención se aplicaron y cuál es el destino de los residuos.",
+    "Además, adelantaron que pedirán una reunión con el gobernador Ignacio Torres. La iniciativa cuenta con el apoyo de al menos nueve vecinales: Don Bosco, Palazzo, Standard Norte, Laprida, Bella Vista Sur, Cerro de la Cruz, Rodríguez Peña, San Isidro y Malvinas Argentinas.",
+    "\"Este no es un reclamo individual ni exclusivo del barrio Stella Maris. Es una preocupación que involucra a Comodoro Rivadavia\", señalaron."
    ],
-   "foto": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-32.jpg",
-   "arte": "petroleo",
-   "origen": "https://cholilaonline.ar/2026/12/operativo-pecom-comodoro-rivadavia-refuerzan-diques-lluvias.html"
+   "foto": "protesta",
+   "foto_archivo": "auto/fotos_candidatas/cand-55.jpg",
+   "arte": "humo",
+   "origen": "https://cholilaonline.ar/2026/12/incendio-pecom-vecinales-comodoro-rivadavia-estudios-ambientales.html"
   },
   {
-   "id": "chubut-coparticipacion-noviembre-101755-millones",
+   "id": "menna-cruzo-a-luque-por-incendio-pecom",
    "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Coparticipación",
-   "lugar": "lado",
-   "titulo": "Chubut recibió $101.755 millones de coparticipación en noviembre, un 4,1% menos en términos reales",
-   "bajada": "Los envíos nacionales crecieron 27,2% frente a noviembre de 2025, por debajo de una inflación interanual estimada en 32,6%.",
-   "cuerpo": [
-    "Chubut recibió en noviembre $101.755 millones por coparticipación federal de impuestos, contra $80.008 millones del mismo mes de 2025. Son $21.747 millones más en términos nominales, pero con una pérdida real estimada del 4,1%, de acuerdo con un análisis de datos publicados por el Ministerio de Economía de la Nación.",
-    "Entre enero y noviembre, las transferencias automáticas a la provincia sumaron $1.101.950 millones, un 32,5% más en pesos que un año antes, frente a una inflación promedio del 33,2%.",
-    "La caída alcanzó a todas las jurisdicciones. En el conjunto de las provincias y la Ciudad de Buenos Aires, los giros de noviembre llegaron a $6,66 billones, con una baja real estimada del 4,4%."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-41.jpg",
-   "arte": "banco",
-   "origen": "https://www.eldiarioweb.com/2026/12/chubut-recibio-101-755-millones-de-coparticipacion-en-noviembre/"
-  },
-  {
-   "id": "empleo-asalariado-comodoro-rada-tilly-cae-108",
-   "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Empleo",
-   "lugar": "lado",
-   "titulo": "El empleo asalariado cayó 10,8% en Comodoro y Rada Tilly desde 2023",
-   "bajada": "Un informe del Observatorio de Economía de la UNPSJB calcula 9.293 puestos menos, con el mayor impacto entre las mujeres.",
+   "tema": "Incendio en PECOM",
+   "titulo": "Menna cruzó a Luque por las críticas al Gobierno tras el incendio en PECOM",
+   "bajada": "El vicegobernador recordó episodios ambientales de 2015 y 2016 en Comodoro y aseguró que la Provincia será querellante en la causa por contaminación.",
    "cuerpo": [
-    "El empleo asalariado en Comodoro Rivadavia y Rada Tilly cayó 10,8% desde 2023, lo que representa 9.293 puestos menos, según un informe del Observatorio de Economía de la Universidad Nacional de la Patagonia San Juan Bosco elaborado con datos de la Encuesta Permanente de Hogares del INDEC.",
-    "Entre 2023 y 2026, el trabajo asalariado de las mujeres retrocedió 21,1% y el de los varones, 4,2%. En números absolutos, se perdieron 7.076 puestos ocupados por mujeres y 2.217 por varones.",
-    "En el sector público, la baja desde el máximo de 2023 llegó al 25,5%. El sector privado, en cambio, se mantuvo casi estable entre 2022 y 2026, con una variación positiva del 0,5%.",
-    "En cuanto a la informalidad, el servicio doméstico encabeza el registro, con el 76,9%."
+    "El vicegobernador Gustavo Menna cuestionó en sus redes sociales las críticas de Juan Pablo Luque al Gobierno provincial por el incendio en la planta de PECOM.",
+    "Recordó el derrame de más de 2.000 metros cúbicos de crudo por el colapso de un tanque en una planta de YPF en Km. 9, en agosto de 2015, cuando Luque era concejal. También mencionó el escape de gases tóxicos de julio de 2016 en la misma planta, cuando Luque era viceintendente. \"Nada pasó\", afirmó.",
+    "Sobre el hecho actual, sostuvo que el Gobierno provincial \"activó todas sus áreas y asumirá el rol de querellante en la causa penal por contaminación\".",
+    "Menna defendió además la presencia del gobernador Ignacio Torres y criticó a quienes, según dijo, intentan usar una situación grave \"para hacer política barata\"."
    ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-46.jpg",
+   "foto": "gobierno",
+   "foto_archivo": "auto/fotos_candidatas/cand-73.jpg",
+   "arte": "petroleo",
+   "origen": "https://cholilaonline.ar/2026/12/incendio-pecom-comodoro-rivadavia-gustavo-menna-cruzo-juan-pablo-luque.html"
+  },
+  {
+   "id": "ventas-minoristas-pyme-noviembre-2026",
+   "sec": "nacionales",
+   "ciudad": "Argentina",
+   "tema": "Consumo",
+   "titulo": "Las ventas minoristas de las pymes cayeron 1,2% en noviembre",
+   "bajada": "En la comparación desestacionalizada con octubre hubo una mejora de 0,8%, pero en los once meses del año el sector acumula una baja de 1,9%.",
+   "cuerpo": [
+    "Las ventas de los comercios minoristas pyme bajaron 1,2% en términos reales durante noviembre. Frente a octubre, sin factores estacionales, la actividad creció 0,8%, aunque el acumulado del año quedó 1,9% en rojo.",
+    "El consumo se mantuvo cauteloso: las familias acotaron el gasto cotidiano y reservaron dinero para las fiestas. La demanda se concentró en productos esenciales y compras de bajo monto, mientras que los límites de las tarjetas postergaron las adquisiciones más grandes.",
+    "El 52,1% de los comerciantes consultados dijo que su situación no cambió respecto de un año atrás, el 39,7% que empeoró y el 8,2% que mejoró.",
+    "De cara a los próximos 12 meses, un 44,3% espera seguir igual y otro 44,3% prevé una mejora. El 53,8% considera que no es un buen momento para invertir."
+   ],
+   "foto": "comercio",
+   "foto_archivo": "auto/fotos_candidatas/cand-65.jpg",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-rada-tilly-perdieron-empleos-asalariados-2023-unpsjb.html"
+   "origen": "https://www.eldiarioweb.com/2026/12/las-ventas-minoristas-pyme-siguen-en-caida-libre/"
   },
   {
-   "id": "luque-pj-acuerdo-diciembre-sin-interna",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Luque pidió un acuerdo en el PJ durante diciembre y avisó que no irá a una interna",
-   "bajada": "El diputado nacional y precandidato a gobernador sostuvo que una disputa partidaria le restaría tiempo y organización al peronismo.",
+   "id": "esquel-disparos-centro-adolescente-detenido",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "tema": "Armas de fuego",
+   "titulo": "Esquel: detienen a un adolescente de 16 años por disparar un revólver en pleno centro",
+   "bajada": "El episodio ocurrió el domingo a la noche en Ameghino y Sarmiento. El otro joven involucrado, de 17 años, no resultó herido.",
    "cuerpo": [
-    "El diputado nacional y precandidato a gobernador Juan Pablo Luque planteó que el Partido Justicialista debe llegar a un acuerdo político en diciembre para definir su propuesta de cara a las elecciones provinciales del 21 de marzo de 2027.",
-    "Luque rechazó la posibilidad de competir en una elección interna, porque consideró que le quitaría tiempo y capacidad de organización frente al oficialismo. “Si vamos a interna es que ya perdimos la elección, así que seguramente no van a contar conmigo porque no voy a ser parte de eso”, afirmó."
+    "Una pelea entre adolescentes terminó a los tiros el domingo, cerca de las 21:30, en la esquina de las avenidas Ameghino y Sarmiento, en el centro de Esquel.",
+    "Un chico de 17 años denunció que otro, de 16, sacó un revólver, le apuntó y disparó sin alcanzarlo. Según su relato, en un forcejeo logró quitarle el arma.",
+    "Una sargento que estaba de franco advirtió la situación y pidió apoyo. Los policías encontraron el revólver en la vía pública y lo secuestraron.",
+    "La fiscal de turno dispuso que el adolescente de 16 años permaneciera detenido hasta la audiencia de control. La causa se encuadró en principio como abuso de armas y portación ilegítima de arma de fuego."
    ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-35.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2026/12/luque-se-bajaria-si-hay-interna/"
-  },
-  {
-   "id": "presupuesto-2027-obras-puerto-madryn-4570-millones",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Presupuesto 2027",
-   "titulo": "El Presupuesto 2027 prevé $4.570 millones en obras para Puerto Madryn",
-   "bajada": "Las escuelas y las viviendas concentran cerca del 86% de la inversión proyectada. La circunvalación tiene asignados $20 millones.",
-   "cuerpo": [
-    "El proyecto de Presupuesto provincial 2027 asigna $4.570 millones para obras públicas en Puerto Madryn. Cerca del 86% se concentra en edificios escolares y soluciones habitacionales.",
-    "Para escuelas se prevén $1.979 millones, que incluyen $1.324 millones para ampliar la Escuela 7733 y $654 millones para trabajos en la Escuela 741. En vivienda figuran $1.948 millones, con tres fuentes de financiamiento distintas.",
-    "En materia vial, el proyecto incluye $622 millones para la conservación de rutas de la zona noreste, mientras que la circunvalación de la ciudad y sus obras complementarias cuentan con $20 millones."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-36.jpg",
-   "arte": "ruta",
-   "origen": "https://cholilaonline.ar/2026/12/lluvia-de-millones-en-madryn-destinan-4-570m-con-foco-en-escuelas.html"
-  },
-  {
-   "id": "flota-amarilla-rawson-piso-langostino-cuotificacion",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Pesca",
-   "titulo": "La flota amarilla advierte que Rawson necesita al menos 85.000 toneladas de langostino al año",
-   "bajada": "El titular de la cámara del sector marcó ese piso para sostener el empleo y las plantas, mientras se analiza la cuotificación.",
-   "cuerpo": [
-    "El presidente de la Cámara de la Flota Amarilla (CAFACh), Gustavo González, advirtió que Chubut necesita un piso de entre 85.000 y 90.000 toneladas anuales de langostino para sostener el empleo, las plantas y la industria instalada en Rawson. El planteo llega mientras el Consejo Federal Pesquero analiza la cuotificación de la especie.",
-    "González explicó que la temporada empezó con demoras por las prospecciones, pero que la aparición de una importante concentración de langostino frente a Rawson permitió recuperar el ritmo. Si se mantienen las condiciones, estimó que las capturas podrían superar las 90.000 toneladas e incluso acercarse a las 100.000. El año pasado fueron 102.000.",
-    "Hoy la mayoría de los barcos completa la carga en una sola marea, lo que además reduce el consumo de combustible."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-38.jpg",
-   "arte": "mar",
-   "origen": "https://canal12web.com/cuotificacion-rawson-necesita-al-menos-90-mil-toneladas-de-langostino-para-sostener-la-estructura/"
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-68.jpg",
+   "arte": "noche",
+   "origen": "https://canal12web.com/esquel-detuvieron-a-un-adolescente-de-16-anos-acusado-de-dispararle-con-un-revolver-a-otro-joven/"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-7-9-16-0-pronostican-fuertes-lluvias-en-chubut-que-zonas-seran-afectadas-este-lunes",
-  "https://www.elchubut.com.ar/policiales/2026-12-7-9-34-0-esquel-le-dispararon-a-un-adolescente-en-pleno-centro-y-hay-otro-joven-detenido",
-  "https://www.elchubut.com.ar/regionales/2026-12-6-21-1-0-la-ucr-evalua-presentar-candidatos-para-intendencias-donde-no-es-gobierno",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-7-9-6-0-mirtha-legrand-vuelve-a-la-television",
-  "https://www.eldiarioweb.com/2026/12/milei-viajara-a-estados-unidos-al-cumplirse-su-tercer-ano-de-gestion/",
-  "https://www.eldiarioweb.com/2026/12/cae-186-el-sector-textil-mientras-crecen-las-importaciones-de-indumentaria/",
-  "https://www.madrynahora.com/chubut/trelew-detuvieron-a-un-hombre-acusado-de-agredir-a-su-expareja-y-robarle-el-celular/",
-  "https://www.madrynahora.com/chubut/buscan-a-un-adolescente-de-14-anos-que-fue-visto-por-ultima-vez-en-trelew/",
-  "https://www.madrynahora.com/chubut/el-smn-emitio-una-alerta-amarilla-por-lluvias-para-distintos-sectores-de-chubut/",
-  "https://www.madrynahora.com/argentina/fatal-accidente-en-neuquen-tres-personas-perdieron-la-vida-sobre-la-ruta-40/",
-  "https://canal12web.com/el-crucero-viking-jupiter-llego-a-puerto-madryn-con-mas-de-900-pasajeros/",
-  "https://canal12web.com/chubut-bajo-alerta-amarilla-por-fuertes-lluvias-este-lunes-que-zonas-seran-afectadas/",
-  "https://canal12web.com/gaiman-se-prepara-para-la-fiesta-de-la-cereza-2027-con-dos-jornadas-de-celebracion/",
-  "https://cholilaonline.ar/2026/12/operativo-ambiental-en-marcha-pecom-refuerza-contenciones-en-5-zonas.html"
+  "https://www.diariojornada.com.ar/428345/policiales/un_nino_y_su_madre_quedaron_atrapados_en_medio_de_una_pelea",
+  "https://www.diariojornada.com.ar/428349/policiales/la_esposa_de_rudnev_denuncio_tormentos_en_la_u6_de_rawson",
+  "https://www.diariojornada.com.ar/428348/policiales/golpeo_a_su_expareja_le_robo_y_huyo",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-7-10-12-0-netflix-lanzo-el-trailer-del-drama-irlandes-la-familia-y-otros-lios",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-20-36-0-el-sec-cerro-el-ano-con-una-jornada-que-reunio-a-mas-de-700-personas-y-puso-en-valor-su-rol-social",
+  "https://www.elchubut.com.ar/deportes/2026-12-6-20-3-0-germinal-inauguro-las-luces-del-predio-jano-camp",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-19-56-0-comenzo-una-nueva-temporada-de-seguimiento-satelital-de-ballenas-francas",
+  "https://www.eldiarioweb.com/2026/12/el-viking-jupiter-arribo-a-puerto-madryn-en-su-primera-visita-de-la-temporada/",
+  "https://www.eldiarioweb.com/2026/12/nueva-temporada-de-seguimiento-satelital-de-ballenas-francas-australes/",
+  "https://www.eldiarioweb.com/2026/12/boca-cayo-por-2-0-ante-rosario-central/",
+  "https://canal12web.com/quien-era-el-joven-de-21-anos-que-encontraron-muerto-en-el-rio-tecka/",
+  "https://canal12web.com/el-nino-en-chubut-esquel-prepara-reservas-de-medicamentos-para-pacientes-del-interior-provincial/",
+  "https://canal12web.com/argentina-y-espana-se-enfrentan-en-un-atractivo-cruce-por-los-cuartos-de-final-del-mundial-sub-17/",
+  "https://cholilaonline.ar/2026/12/feriados-7-8-diciembre-servicio-colectivos-expreso-rada-tilly.html",
+  "https://cholilaonline.ar/2026/12/tablero-al-rojo-vivo-crece-la-tension-electoral-en-chubut.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5959"
  ]
 }

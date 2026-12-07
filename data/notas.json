@@ -77,6 +77,101 @@
  ],
  "notas": [
   {
+   "id": "esquel-disparos-centro-adolescente-detenido",
+   "fecha": "2026-12-07T11:07:00-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: detienen a un adolescente de 16 años por disparar un revólver en pleno centro",
+   "bajada": "El episodio ocurrió el domingo a la noche en Ameghino y Sarmiento. El otro joven involucrado, de 17 años, no resultó herido.",
+   "cuerpo": [
+    "Una pelea entre adolescentes terminó a los tiros el domingo, cerca de las 21:30, en la esquina de las avenidas Ameghino y Sarmiento, en el centro de Esquel.",
+    "Un chico de 17 años denunció que otro, de 16, sacó un revólver, le apuntó y disparó sin alcanzarlo. Según su relato, en un forcejeo logró quitarle el arma.",
+    "Una sargento que estaba de franco advirtió la situación y pidió apoyo. Los policías encontraron el revólver en la vía pública y lo secuestraron.",
+    "La fiscal de turno dispuso que el adolescente de 16 años permaneciera detenido hasta la audiencia de control. La causa se encuadró en principio como abuso de armas y portación ilegítima de arma de fuego."
+   ],
+   "arte": "noche",
+   "tema": "Armas de fuego"
+  },
+  {
+   "id": "ventas-minoristas-pyme-noviembre-2026",
+   "fecha": "2026-12-07T11:06:59-03:00",
+   "sec": "nacionales",
+   "ciudad": "Argentina",
+   "titulo": "Las ventas minoristas de las pymes cayeron 1,2% en noviembre",
+   "bajada": "En la comparación desestacionalizada con octubre hubo una mejora de 0,8%, pero en los once meses del año el sector acumula una baja de 1,9%.",
+   "cuerpo": [
+    "Las ventas de los comercios minoristas pyme bajaron 1,2% en términos reales durante noviembre. Frente a octubre, sin factores estacionales, la actividad creció 0,8%, aunque el acumulado del año quedó 1,9% en rojo.",
+    "El consumo se mantuvo cauteloso: las familias acotaron el gasto cotidiano y reservaron dinero para las fiestas. La demanda se concentró en productos esenciales y compras de bajo monto, mientras que los límites de las tarjetas postergaron las adquisiciones más grandes.",
+    "El 52,1% de los comerciantes consultados dijo que su situación no cambió respecto de un año atrás, el 39,7% que empeoró y el 8,2% que mejoró.",
+    "De cara a los próximos 12 meses, un 44,3% espera seguir igual y otro 44,3% prevé una mejora. El 53,8% considera que no es un buen momento para invertir."
+   ],
+   "arte": "ciudad",
+   "tema": "Consumo"
+  },
+  {
+   "id": "menna-cruzo-a-luque-por-incendio-pecom",
+   "fecha": "2026-12-07T11:06:58-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Menna cruzó a Luque por las críticas al Gobierno tras el incendio en PECOM",
+   "bajada": "El vicegobernador recordó episodios ambientales de 2015 y 2016 en Comodoro y aseguró que la Provincia será querellante en la causa por contaminación.",
+   "cuerpo": [
+    "El vicegobernador Gustavo Menna cuestionó en sus redes sociales las críticas de Juan Pablo Luque al Gobierno provincial por el incendio en la planta de PECOM.",
+    "Recordó el derrame de más de 2.000 metros cúbicos de crudo por el colapso de un tanque en una planta de YPF en Km. 9, en agosto de 2015, cuando Luque era concejal. También mencionó el escape de gases tóxicos de julio de 2016 en la misma planta, cuando Luque era viceintendente. \"Nada pasó\", afirmó.",
+    "Sobre el hecho actual, sostuvo que el Gobierno provincial \"activó todas sus áreas y asumirá el rol de querellante en la causa penal por contaminación\".",
+    "Menna defendió además la presencia del gobernador Ignacio Torres y criticó a quienes, según dijo, intentan usar una situación grave \"para hacer política barata\"."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio en PECOM"
+  },
+  {
+   "id": "vecinales-comodoro-estudios-ambientales-pecom",
+   "fecha": "2026-12-07T11:06:57-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Vecinales de Comodoro exigen estudios ambientales por el incendio en PECOM",
+   "bajada": "Convocaron a una conferencia este lunes a las 11 para pedir información sobre las sustancias afectadas y las tareas de remediación.",
+   "cuerpo": [
+    "Asociaciones vecinales de Comodoro Rivadavia, encabezadas por la del barrio Stella Maris, convocaron para este lunes a las 11 una conferencia en la sede de Florencio Peinipil y Saavedra Lamas.",
+    "Buscan impulsar un pedido colectivo de información pública sobre el siniestro que afectó al arroyo La Mata y al sector costero. Quieren saber qué materiales se quemaron, qué resultados arrojaron los estudios ambientales, qué medidas de contención se aplicaron y cuál es el destino de los residuos.",
+    "Además, adelantaron que pedirán una reunión con el gobernador Ignacio Torres. La iniciativa cuenta con el apoyo de al menos nueve vecinales: Don Bosco, Palazzo, Standard Norte, Laprida, Bella Vista Sur, Cerro de la Cruz, Rodríguez Peña, San Isidro y Malvinas Argentinas.",
+    "\"Este no es un reclamo individual ni exclusivo del barrio Stella Maris. Es una preocupación que involucra a Comodoro Rivadavia\", señalaron."
+   ],
+   "arte": "humo",
+   "tema": "Incendio en PECOM"
+  },
+  {
+   "id": "liquido-desconocido-barrio-stella-maris",
+   "fecha": "2026-12-07T11:06:56-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: alertan por un líquido desconocido que sale de una boca de registro en Stella Maris",
+   "bajada": "La Asociación Vecinal pidió no acercarse al lugar, junto a la capilla del barrio, hasta que las áreas técnicas determinen de qué sustancia se trata.",
+   "cuerpo": [
+    "Vecinos del barrio Stella Maris, en la zona sur de Comodoro Rivadavia, detectaron una sustancia de origen y composición desconocidos que sale de una boca de registro ubicada al lado de la capilla.",
+    "La Asociación Vecinal difundió un aviso preventivo, dirigido en especial a quienes viven en las manzanas cercanas a la calle Hugo Manson, entre James Massini y Eustaquio Molina. Pidió evitar la circulación por el punto afectado y mantener resguardados a chicos y mascotas.",
+    "La entidad solicitó la intervención de personal especializado de áreas municipales y provinciales para inspeccionar y tomar muestras. La procedencia del líquido deberá establecerse con análisis oficiales.",
+    "Ante cualquier síntoma o emanación, los vecinos pueden comunicarse con Defensa Civil al 103."
+   ],
+   "arte": "ciudad",
+   "tema": "Ambiente"
+  },
+  {
+   "id": "viking-jupiter-primera-recalada-madryn",
+   "fecha": "2026-12-07T11:06:55-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Llegó a Puerto Madryn el Viking Jupiter, con 1.368 personas a bordo",
+   "bajada": "El crucero concretó este lunes la primera de las seis recaladas que tiene programadas en Chubut durante la temporada 2026-2027.",
+   "cuerpo": [
+    "El buque de pasajeros Viking Jupiter amarró este lunes, minutos antes de las 7, en el lado norte del Muelle Comandante Luis Piedra Buena de Puerto Madryn. Llegó desde Montevideo con 901 pasajeros y 467 tripulantes.",
+    "Es la primera de las seis escalas que la embarcación tiene previstas en la provincia esta temporada. La visita genera movimiento para prestadores turísticos, agencias de viajes, transportistas, comercios y locales gastronómicos, además de las empresas de servicios portuarios.",
+    "El crucero tiene programado zarpar a las 17 rumbo a las Islas Malvinas. Su próximo arribo a Puerto Madryn está previsto para el 31 de diciembre."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros"
+  },
+  {
    "id": "flota-amarilla-rawson-piso-langostino-cuotificacion",
    "fecha": "2026-12-07T10:06:26-03:00",
    "sec": "ultimas",
@@ -1272,96 +1367,6 @@
    ],
    "arte": "noche",
    "tema": "Eclipse 2027"
-  },
-  {
-   "id": "futbol-7-sec-trelew-cuarta-fecha",
-   "fecha": "2026-12-06T08:06:54-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Torneo de fútbol 7 del SEC: Easy 146 y La 016 lideran sus zonas",
-   "bajada": "Se jugó la cuarta fecha del certamen de categoría libres que organiza el Sindicato de Empleados de Comercio de Trelew.",
-   "cuerpo": [
-    "El torneo se disputa en dos zonas. En la Zona 1 lidera Easy 146 con 10 puntos, seguido por 70/30 con 8. En la Zona 2 el puntero es La 016, con 12 unidades.",
-    "Entre los resultados de la fecha, Easy 146 le ganó 1 a 0 a Buenas Compras, Moskito FC y Shopping igualaron 4 a 4, y 70/30 y Roas Beef empataron 5 a 5. En la otra zona, Perrén y Cía venció 2 a 0 a Yaguar, La 016 se impuso 3 a 2 a Lácteos del Sur y Amecys FC igualó 2 a 2 con Maxiconsumo.",
-    "El goleador del certamen hasta el momento es Cristian Millanao, con 9 goles."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol 7"
-  },
-  {
-   "id": "ranking-regional-pesca-ultima-fecha-banuls",
-   "fecha": "2026-12-06T08:06:53-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Playa Bañuls recibe la última fecha del Ranking Regional de Pesca",
-   "bajada": "Este domingo se define el certamen que organizan el Club El Golfo de Puerto Madryn y el Club de Pesca, Náutica y Caza Submarina de Trelew.",
-   "cuerpo": [
-    "La competencia se desarrollará entre las 17 y las 21 en Playa Bañuls, en Puerto Madryn. El sorteo de estacas será a las 16.30.",
-    "La inscripción a la fecha cuesta 10.000 pesos y la secretaría, 5.000. Al terminar la jornada se hará la premiación y después los participantes compartirán un asado para despedir el ranking.",
-    "Los organizadores esperan una buena cantidad de cañófilos, como ocurrió en cada una de las fechas anteriores."
-   ],
-   "arte": "playa",
-   "tema": "Pesca deportiva"
-  },
-  {
-   "id": "playa-union-rescate-auto-choque-bomberos",
-   "fecha": "2026-12-06T07:06:31-03:00",
-   "sec": "policiales",
-   "ciudad": "Playa Unión",
-   "titulo": "Bomberos rescataron a una conductora tras un choque en Playa Unión",
-   "bajada": "El accidente ocurrió cerca de las 3:30 del sábado en la avenida José Hernández. La mujer sufrió lesiones y fue llevada al Hospital Santa Teresita.",
-   "cuerpo": [
-    "Un Chevrolet chocó contra un Nissan que estaba estacionado sobre la avenida José Hernández, a la altura del 750 aproximadamente, en Playa Unión. Las causas están en investigación.",
-    "El impacto fue tan fuerte que el primer vehículo quedó montado sobre el segundo y la conductora no pudo salir por sus propios medios. Intervinieron efectivos policiales y siete bomberos voluntarios de Rawson, coordinados por el subcomandante Mariano Izquierdo, que realizaron las maniobras para liberarla.",
-    "La mujer fue asistida y trasladada en ambulancia al Hospital Santa Teresita. Al terminar el operativo, personal de Criminalística realizó las pericias para determinar cómo se produjo el choque."
-   ],
-   "arte": "noche",
-   "tema": "Siniestros viales"
-  },
-  {
-   "id": "valdes-seguimiento-satelital-ballenas-2026",
-   "fecha": "2026-12-06T06:06:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Península Valdés",
-   "titulo": "Península Valdés: colocan 30 dispositivos satelitales para seguir a las ballenas francas",
-   "bajada": "El proyecto «Siguiendo Ballenas» inició una nueva temporada de monitoreo tras documentar por primera vez tres migraciones completas.",
-   "cuerpo": [
-    "El proyecto «Siguiendo Ballenas» puso en marcha una nueva temporada de seguimiento satelital en Península Valdés. En septiembre se instalaron transmisores en 30 ejemplares de ballena franca austral, lo que permite seguir sus travesías hacia el Atlántico sur y detectar áreas marinas vitales para la especie.",
-    "Los dispositivos se colocan desde embarcaciones, con trabajo conjunto de investigadores de distintas instituciones y países, priorizando la salud de los animales. Cada aparato tiene un código único y, tras funcionar durante días o meses, se desprende de forma natural sin lastimar al animal.",
-    "El ciclo anterior documentó por primera vez tres recorridos migratorios completos entre las zonas de cría y de alimentación. Los datos se cruzan con el catálogo de fotoidentificación del Instituto de Conservación de Ballenas y Ocean Alliance, que reúne cerca de 6.000 individuos registrados desde 1971. Para esta temporada los ejemplares llevan nombres de «La Odisea», como Penélope, Sparta, Troy, Naussica, Hermés y Ulises."
-   ],
-   "arte": "mar",
-   "tema": "Ballenas"
-  },
-  {
-   "id": "chubut-ciclo-lectivo-2027-fechas",
-   "fecha": "2026-12-06T06:06:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut fijó el inicio de clases 2027: el 22 de febrero en escuelas de período común",
-   "bajada": "Las de período especial arrancarán antes, el 25 de enero. La provincia proyecta 186 días efectivos de clases.",
-   "cuerpo": [
-    "Las autoridades educativas de Chubut aprobaron el calendario del ciclo lectivo 2027. Las escuelas de período común empezarán el 22 de febrero y las de período especial lo harán el 25 de enero.",
-    "Con ese esquema, la cartera educativa busca alcanzar 186 días efectivos de clases a lo largo del año.",
-    "Chubut adelanta así el regreso a las aulas respecto de buena parte del país: según se informó, la mayoría de las jurisdicciones prevé volver el 1° de marzo y, hasta ahora, solo siete distritos publicaron oficialmente su cronograma."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "esquel-feria-navidena-barrio-malvinas",
-   "fecha": "2026-12-06T06:06:37-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: el barrio Malvinas Argentinas hace su primera Feria Navideña Artesanal",
-   "bajada": "Será este lunes 7 y martes 8 de diciembre, de 20 a 23.30, sobre calle Vuelta de Obligado, con unos 65 feriantes.",
-   "cuerpo": [
-    "Un grupo de vecinos del barrio Malvinas Argentinas de Esquel organiza su primera Feria Navideña Artesanal, con el acompañamiento de la junta vecinal y del municipio. Se hará este lunes 7 y martes 8 de diciembre, de 20 a 23.30, sobre calle Vuelta de Obligado, entre avenida Alvear y Sáenz Peña.",
-    "Participarán unos 65 feriantes, entre artesanos, manualeros y emprendedores, con una oferta pensada para regalos y adornos navideños. Además de los puestos habrá propuestas gastronómicas, espectáculos musicales y sorteos.",
-    "La presidenta de la junta vecinal, Marta Barrera, destacó que la iniciativa surgió de los propios vecinos. María González, por su parte, explicó que el objetivo es generar un espacio de encuentro para la comunidad y una oportunidad para quienes desarrollan emprendimientos y actividades artesanales."
-   ],
-   "arte": "ciudad",
-   "tema": "Ferias navideñas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
