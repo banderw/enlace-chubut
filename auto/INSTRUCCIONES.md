@@ -57,6 +57,7 @@ Python: `python3 -X utf8`. No hace falta instalar nada: si Pillow no anda, `agre
    - `foto`: además, siempre poné el **tema** del banco que mejor encaje (por ejemplo `"policia"`, `"bomberos"`, `"escuela"`, `"futbol"`, `"tenis"`) como respaldo, por si la foto real no se puede bajar; el script elige la variante menos usada. Si ningún tema encaja, `null` (se usa una ilustración).
    - `arte`: ilustración de respaldo, una de: meseta, valle, mar, playa, cordillera, ciudad, petroleo, tren, puma, ruta, escenario, escuela, banco, molino, faro, noche, humo, cancha, rugby.
    - `lugar`: solo si corresponde. `"lead"` cuando es claramente la noticia provincial más importante del momento; como máximo una por hora y no reemplaces una principal de hace menos de 3 horas salvo que la nueva sea más importante. `"lado"` para una segunda destacada. Si no, omitilo.
+     **Renovación de la portada cada 3 horas (pedido del usuario del 07/12/2026)**: antes de armar `auto/nuevas.json`, mirá la `fecha` de las notas que hoy tienen `lugar` en `data/notas.json`. Si la `"lead"` tiene 3 horas o más y en esta corrida hay notas nuevas, **es obligatorio** poner como `"lead"` la más importante de ellas, aunque sea menos importante que la anterior. Del mismo modo, cada nota `"lado"` con 3 horas o más se reemplaza por otra nota nueva (hasta dos), si alcanzan las de esta corrida.
    - `origen`: la URL original (no se muestra; sirve para no repetirla).
 
 5. **Guardar** `auto/nuevas.json` (UTF-8):
