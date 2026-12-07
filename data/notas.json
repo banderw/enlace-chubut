@@ -77,6 +77,70 @@
  ],
  "notas": [
   {
+   "id": "caleta-olivia-desalinizadora-cierre-preventivo",
+   "fecha": "2026-12-07T20:06:53-03:00",
+   "sec": "cuenca",
+   "ciudad": "Caleta Olivia",
+   "titulo": "Una oceanógrafa recomienda el cierre preventivo de la desalinizadora de Caleta Olivia",
+   "bajada": "Adriana Medina pidió muestreos en distintas profundidades del Golfo San Jorge ante la mancha detectada tras el incendio.",
+   "cuerpo": [
+    "La oceanógrafa Adriana Medina recomendó un cierre preventivo de la planta desalinizadora de Caleta Olivia hasta contar con más controles en el Golfo San Jorge. Explicó que los filtros convencionales y la ósmosis inversa tienen límites frente a compuestos químicos o partículas muy pequeñas.",
+    "Aunque no está confirmado que la mancha detectada a fines de la semana pasada, vista por última vez a la altura de La Herradura, haya llegado a la costa de Santa Cruz, sostuvo que el riesgo exige controles exhaustivos.",
+    "Reclamó mediciones mar adentro y propuso tomar muestras en superficie, a 20 y 50 centímetros, a 1, 5 y 10 metros y luego cada 10 metros hasta el fondo, en varias líneas entre el norte de Comodoro Rivadavia y Caleta Olivia.",
+    "Si hicieran falta equipos adicionales, dijo que los costos deben recaer en las empresas involucradas y no en la provincia."
+   ],
+   "arte": "mar",
+   "tema": "Incendio PECOM"
+  },
+  {
+   "id": "gaiman-feria-navidena-20-diciembre",
+   "fecha": "2026-12-07T20:06:52-03:00",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman prepara su Feria Navideña con artesanos, espectáculos y Papá Noel",
+   "bajada": "Será el domingo 20 de diciembre, de 12 a 20, en la Plaza de Gaiman y con entrada libre.",
+   "cuerpo": [
+    "Gaiman realizará una nueva edición de su Feria Navideña el domingo 20 de diciembre, de 12 a 20 horas, en la Plaza de Gaiman. La entrada es libre y gratuita.",
+    "Está organizada por la Comisión de Artesanos Feria de la Plaza, con el acompañamiento de la Dirección de Turismo municipal. Habrá stands de artesanos y productores locales con opciones para regalos de Navidad.",
+    "La programación artística empieza a las 16 con cocina navideña, seguida por el Ballet Duende Peñero (16:30), Tachuelita (17), Las Voces de Gaiman (17:30) y Viento Sureño (18). A las 19 llegará Papá Noel para un encuentro con los más chicos.",
+    "Los organizadores invitan a ir con reposeras y equipo de mate."
+   ],
+   "arte": "valle",
+   "tema": "Fiestas"
+  },
+  {
+   "id": "madryn-recibimiento-hinchas-final-reducido",
+   "fecha": "2026-12-07T20:06:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn fue recibido por una multitud tras clasificar a la final del Reducido",
+   "bajada": "El plantel aurinegro regresó a Puerto Madryn y cientos de hinchas lo esperaron con caravanas, banderas y autógrafos.",
+   "cuerpo": [
+    "Deportivo Madryn volvió este lunes a Puerto Madryn después de clasificarse a la final del Reducido de la Primera Nacional. Pasadas las 17 el plantel llegó a la ciudad y fue recibido por cientos de simpatizantes.",
+    "El equipo dirigido por Luis García había ganado 2 a 1 la ida y empató 1 a 1 en la revancha en Villa Crespo, con un golazo de Nazareno Solís, para cerrar la serie ante Atlanta con un global de 3 a 2.",
+    "Desde temprano los hinchas se concentraron cerca del Cerámica San Lorenzo, donde se formó una caravana que acompañó al micro hasta el predio del club. Allí los futbolistas compartieron unos minutos con los simpatizantes, con fotos, abrazos y autógrafos."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "policia-chubut-69-aniversario-esquel",
+   "fecha": "2026-12-07T20:06:50-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Torres encabezó en Esquel el acto por el 69° aniversario de la Policía del Chubut",
+   "bajada": "El gobernador anunció que en 2027 habrá más de 350 viviendas para familias policiales y cuestionó las liberaciones rápidas de detenidos por parte de la Justicia.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres presidió este lunes en Esquel el acto central por los 69 años de la Policía del Chubut, una conmemoración que volvía a la ciudad cordillerana después de 22 años. Lo acompañaron el intendente Matías Taccetta, el ministro de Seguridad y Justicia, Héctor Iturrioz, y el jefe de la fuerza, comisario general Andrés García.",
+    "Durante la ceremonia hubo entrega de sables a nuevos oficiales, reconocimientos por actuaciones destacadas, la condecoración y despedida de un can que terminó su servicio activo y un desfile con cadetes, grupos especiales, unidades montadas y la División de Motos.",
+    "Torres sostuvo que \"hoy podemos decir, con orgullo, que tenemos una de las mejores policías de la República Argentina\" y recordó que, tras la entrega de 68 viviendas en Trelew, el plan habitacional para el personal policial apunta a superar las 350 soluciones.",
+    "En su discurso también apuntó al Poder Judicial: \"Ver el excelente trabajo a la hora de detener a un delincuente y ver que a los pocos meses está suelto es una frustración que vivimos todos los ciudadanos\", expresó.",
+    "El programa había comenzado el domingo con una Expo Policial abierta a la comunidad y el egreso de 55 nuevos agentes."
+   ],
+   "arte": "ciudad",
+   "tema": "Policía del Chubut"
+  },
+  {
    "id": "rawson-hospital-santa-teresita-equipo-mapa",
    "fecha": "2026-12-07T19:07:29-03:00",
    "sec": "ultimas",
@@ -1298,66 +1362,6 @@
    ],
    "arte": "cancha",
    "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "pesca-octubre-madryn-70-por-ciento",
-   "fecha": "2026-12-06T20:09:10-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn descargó 3.875 toneladas en octubre y concentró el 70% de la pesca de Chubut",
-   "bajada": "El puerto madrynense creció 89% interanual y empujó una suba de 29% en el total provincial, mientras Comodoro cayó 55,9%.",
-   "cuerpo": [
-    "Según las tablas oficiales de desembarques, en Puerto Madryn se descargaron 3.875,6 toneladas en octubre de 2026, frente a 2.050,5 en igual mes de 2025: un salto interanual del 89%. En el total de los puertos chubutenses se descargaron 5.535,9 toneladas, un 29% más, y Madryn concentró el 70% del volumen.",
-    "En Comodoro Rivadavia, en cambio, las descargas bajaron 55,9%: pasaron de 2.081,6 toneladas a 918,3. El resto de los puertos de la provincia sumó 742 toneladas.",
-    "A nivel nacional, el INDEC informó que la producción pesquera cayó 43,5% interanual en octubre, aunque el acumulado de los primeros diez meses del año mantiene una variación positiva de 18,8%. Los dos indicadores miden cosas distintas: el del INDEC es un índice de producción y el portuario cuenta toneladas descargadas en cada muelle."
-   ],
-   "arte": "mar",
-   "tema": "Pesca"
-  },
-  {
-   "id": "roca-campeon-veteranos-rawson",
-   "fecha": "2026-12-06T20:09:09-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Roca se consagró campeón invicto +50 de la Liga de Veteranos de Rawson",
-   "bajada": "El equipo dirigido por Ramiro Soler venció 2 a 0 a Malvinas en la final, con dos goles de Claudio Dos Santos.",
-   "cuerpo": [
-    "Los veteranos del Club Social y Deportivo Roca se quedaron con el título de la categoría +50 de la Liga de Fútbol Veteranos de Rawson, al ganarle por 2 a 0 a Malvinas en la final.",
-    "Claudio Dos Santos fue la gran figura: marcó los dos goles del partido. El equipo, conducido por Ramiro Soler, llegó a la definición y se consagró sin conocer la derrota durante el torneo.",
-    "De esta manera, los veteranos cierran el año con festejos para la institución."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol de Rawson"
-  },
-  {
-   "id": "luque-gonzalez-comercio-beliz",
-   "fecha": "2026-12-06T20:09:08-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Luque se reunió con José González y cuestionó el acercamiento de Béliz a Torres",
-   "bajada": "El diputado nacional por Chubut se juntó con el secretario general de Empleados de Comercio de Comodoro y dijo que \"nadie que defienda a los trabajadores puede ser funcional a Milei\".",
-   "cuerpo": [
-    "El diputado nacional Juan Pablo Luque se reunió con José González, secretario general del Centro de Empleados de Comercio de Comodoro Rivadavia, en medio de los movimientos del sindicalismo mercantil y de la incorporación de Alfredo Béliz al espacio del gobernador Ignacio Torres.",
-    "Sin nombrar a Béliz, Luque marcó una diferencia entre ambos dirigentes. Destacó a González como referente nacional del sector y lo definió como \"un dirigente coherente, que nunca antepuso intereses personales a los de sus compañeros\". Según señaló, más de 2.500 empleados de comercio de Chubut perdieron su trabajo en los últimos dos años.",
-    "\"En tiempos tan duros, nadie que defienda a los trabajadores puede ser funcional a Milei ni a sus cómplices en la provincia\", sostuvo el legislador."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "dolavon-diplomatura-empleados-municipales",
-   "fecha": "2026-12-06T19:07:26-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "titulo": "Empleados municipales de Dolavon recibieron sus diplomas de una capacitación de la UTN",
-   "bajada": "La diplomatura sobre gestión pública se dictó a pedido del Municipio y cerró con la entrega de certificados y proyectos para mejorar la administración local.",
-   "cuerpo": [
-    "Con una ceremonia en Dolavon, el intendente interino Leonardo Reuque entregó los certificados al personal municipal que completó una diplomatura de la Facultad Regional Chubut de la UTN. Participaron el secretario de Extensión y Vinculación Tecnológica, Mariano Bariffuzza, el subsecretario Emanuel Rodríguez y el coordinador del programa, Leandro García Pasik.",
-    "La propuesta, surgida a pedido del Municipio, abordó planificación estratégica, conducción de equipos, diseño de políticas públicas, comunicación interna y toma de decisiones en el Estado. Los cursantes presentaron iniciativas pensadas desde la realidad de sus áreas.",
-    "Bariffuzza sostuvo que \"la capacitación cobra sentido cuando lo aprendido puede convertirse en herramientas concretas para mejorar la gestión pública\". También señaló que la Facultad Regional Chubut tiene la responsabilidad de trabajar en toda la provincia y de generar vínculos con municipios y comunas."
-   ],
-   "arte": "escuela",
-   "tema": "Capacitación"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
