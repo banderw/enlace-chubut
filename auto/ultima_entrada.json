@@ -1,65 +1,63 @@
 {
  "notas": [
   {
-   "id": "bowen-licencia-dolavon-reuque-interino",
-   "sec": "politica",
-   "ciudad": "Dolavon",
-   "tema": "Elecciones 2027",
-   "titulo": "Bowen dejará la intendencia de Dolavon el 11 de diciembre y Reuque asumirá como interino",
-   "bajada": "La licencia del intendente se extenderá hasta el 3 de abril de 2027 y le permitirá dedicarse a su candidatura a gobernador.",
+   "id": "simposio-literatura-trelew-ilch",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Literatura",
+   "titulo": "Trelew fue sede por primera vez del Simposio Internacional de Literatura",
+   "bajada": "Escritores e investigadores de seis países y de varias provincias argentinas participaron el 2 y 3 de diciembre de ponencias, presentaciones de libros y mesas de poetas.",
    "cuerpo": [
-    "El intendente de Dolavon, Dante Bowen, confirmó que tomará licencia en el cargo para dedicarse de lleno a la construcción de su candidatura a gobernador de Chubut. El anuncio lo hizo mediante un video en sus redes sociales.",
-    "El traspaso de mando se hará el viernes 11 de diciembre y Bowen convocó a toda la comunidad a participar del acto, que definió como \"The last dance\".",
-    "Según la Resolución 014/2026 del Concejo Deliberante, la licencia reglamentaria se extenderá hasta el 3 de abril de 2027. En ese período quedará a cargo del Ejecutivo, como intendente interino, Leonardo Emanuel Reuque, nacido en Dolavon y con trayectoria en distintas áreas de la gestión municipal."
+    "Trelew recibió por primera vez el Simposio Literario organizado por el Instituto Literario y Cultural Hispánico (ILCH), que reunió a autores de Canadá, Estados Unidos, Costa Rica, Perú, Brasil y Chile, además de representantes de distintas provincias argentinas y de la Ciudad Autónoma de Buenos Aires.",
+    "El primer día hubo cinco bloques de ponencias en el Hotel Aguada, con temas como la historia y la identidad patagónica, la tradición galesa, la literatura infantil y juvenil, la poesía y el pensamiento latinoamericano. En paralelo, la Asociación San David alojó tres bloques de presentaciones de libros y una muestra de publicaciones de escritores chubutenses.",
+    "La jornada inicial cerró en la Biblioteca Popular Agustín Álvarez con un encuentro artístico de canto, poesía y literatura, donde se recitaron obras de Borges, Marechal, Benedetti y autores regionales. El jueves 3 se sumaron una conferencia magistral, más ponencias y nuevas presentaciones de libros."
    ],
-   "foto": "elecciones",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-6-21-2-0-bowen-dejo-la-intendencia-de-dolavon-hasta-el-3-de-abril-para-hacer-campana"
+   "foto": "libros",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428334/espectaculos/dos_dias_de_literatura_sin_fronteras_en_trelew",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg"
   },
   {
-   "id": "senderos-memoria-esquel",
+   "id": "libro-meteorologia-gestion-fuego-esquel",
    "sec": "ultimas",
    "ciudad": "Esquel",
-   "tema": "Derechos Humanos",
-   "titulo": "Presentaron en Esquel los «Senderos de la Memoria», dos circuitos urbanos señalizados",
-   "bajada": "Organismos de derechos humanos pidieron además que el Concejo Deliberante trate la ordenanza que formalice el recorrido.",
+   "tema": "Universidad",
+   "titulo": "Presentarán en Esquel el libro «La Meteorología en la Gestión del Fuego»",
+   "bajada": "La obra de María del Carmen Dentoni y Marinés Campos se presentará el jueves a las 11 en el Ciefap, con foco en el manejo del fuego en la región.",
    "cuerpo": [
-    "La Red por la Identidad, la APDH Esquel-Trevelin y la Liga Argentina por los Derechos Humanos presentaron los Senderos de la Memoria en el Jardín de la Memoria, en Cámpora y avenida Ameghino, junto al puente de ingreso a la ciudad.",
-    "La propuesta incluye dos circuitos señalizados. El de dictadura y derechos humanos reúne el monumento a Eduardo Colella, bibliotecas escolares, la señalización en honor a Norberto Félix Amaturi, un banco por Nora Cortiñas en la plaza San Martín y el registro sobre Juan Carlos Avena. El de pueblos originarios comprende la plazoleta Osvaldo Bayer, una placa en la comunidad Nahuelpan por el desalojo de 1937 y recordatorios de Santiago Maldonado y Rafael Nahuel.",
-    "Las organizaciones presentaron un proyecto de ordenanza en el Concejo Deliberante para garantizar la preservación y difusión de estos espacios mediante una comisión mixta, y siguen reclamando que se trate."
+    "Las cátedras de Meteorología y Fenología y de Protección Forestal del Departamento de Ingeniería Forestal de la UNPSJB, sede Esquel, organizan la presentación del libro «La Meteorología en la Gestión del Fuego», escrito por María del Carmen Dentoni y Marinés Campos.",
+    "La actividad será presencial el jueves a las 11 en el Salón del Parque Científico y Tecnológico Agroforestal del Ciefap, sobre la Ruta Nacional 259, km 17,64. Está dirigida a docentes, estudiantes, investigadores, personal técnico e instituciones vinculadas al ámbito forestal y al manejo del fuego.",
+    "El encuentro cuenta con el acompañamiento del Ciefap y de la Agencia Federal de Emergencias, a través del Servicio Nacional de Manejo del Fuego."
    ],
-   "foto": "plaza",
+   "foto": "bosque",
    "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-6-20-59-0-organizaciones-de-derechos-humanos-presentaron-los-senderos-de-la-memoria"
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-6-20-59-0-presentan-el-libro-la-meteorologia-en-la-gestion-del-fuego"
   },
   {
-   "id": "textil-cae-18-6-importaciones-record",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "tema": "Industria textil",
-   "titulo": "La actividad textil cae 18,6% en lo que va del año y 6 de cada 10 máquinas están paradas",
-   "bajada": "Un informe de la Fundación ProTejer advierte una fuerte contracción productiva, pérdida de empleo y más importaciones de ropa.",
+   "id": "torres-alto-rio-senguer-obras-sum-escuela-716",
+   "sec": "politica",
+   "ciudad": "Alto Río Senguer",
+   "tema": "Plan Galina",
+   "titulo": "Torres inauguró obras por más de $1.000 millones en Alto Río Senguer y anunció otras siete",
+   "bajada": "El gobernador habilitó la primera etapa del Paseo Costero, viviendas tuteladas y obras en la Escuela N° 716, y confirmó intervenciones por más de $1.800 millones.",
    "cuerpo": [
-    "Según el último informe de coyuntura de la Fundación ProTejer, la cadena textil e indumentaria atraviesa una caída sostenida: en los primeros nueve meses de 2026 la actividad textil retrocedió 18,6% interanual y la confección de prendas, cuero y calzado, 13,4%. El calzado fue el más golpeado, con una baja de 22,6%.",
-    "El uso de la capacidad instalada del sector textil promedió 41% entre enero y septiembre, el nivel más bajo para ese período de toda la serie, salvo 2020. En términos concretos, 6 de cada 10 máquinas permanecen paradas.",
-    "Entre diciembre de 2023 y agosto de 2026 el sector perdió 24,6% de sus puestos registrados: 29.690 de los 92.505 empleos formales que se perdieron en toda la industria manufacturera. Además, la importación de maquinaria cayó a US$50 millones entre enero y octubre, uno de los registros más bajos de la historia."
+    "En el marco del Plan Galina, el gobernador Ignacio Torres visitó Alto Río Senguer, donde dejó inauguradas obras que demandaron una inversión superior a los $1.000 millones: la primera etapa del Paseo Costero, viviendas tuteladas para adultos mayores y el playón deportivo, el cerco perimetral y tres núcleos húmedos de la Escuela N° 716 «Casimiro Szlápelis». Lo acompañaron el intendente Miguel Mongilardi, el ministro de Educación José Luis Punta y jefes comunales de otras localidades.",
+    "Torres confirmó además otras siete intervenciones por más de $1.800 millones, entre ellas el gimnasio de la Escuela N° 716, la segunda etapa del Paseo Costero, redes domiciliarias de gas y soluciones habitacionales para trabajadores esenciales. También se anunció el Salón de Usos Múltiples para esa escuela, uno de los pedidos más esperados por la comunidad educativa.",
+    "«Estamos llevando adelante el Plan Galina: un plan de infraestructura que llega a cada rincón de Chubut», sostuvo el mandatario. Sobre las viviendas tuteladas, dijo que «reivindican a los más grandes, que trabajaron y aportaron toda su vida para tener una vejez digna»."
    ],
-   "foto": null,
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.diariojornada.com.ar/428320/economia/el_sector_textil_cae_un_186_en_el_ano_y_las_importaciones_de_ropa_alcanzan_un_record"
+   "foto": "obra",
+   "arte": "valle",
+   "origen": "https://cholilaonline.ar/2026/12/inversion-historica-torres-inauguro-obras-y-anuncio-el-ansiado-sum.html",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428330/deportes/alianza_cutral_co_goleo_a_escorpion_en_rio_gallegos",
-  "https://www.diariojornada.com.ar/428335/internacional/fin_de_la_era_netanyahu_gadi_eisenkot_esta_a_un_paso_de_ser_primer_ministro",
-  "https://www.diariojornada.com.ar/428324/economia/rige_el_20_de_descuento_por_el_pago_anticipado_de_impuestos",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-6-23-51-0-maria-susini-firmo-contrato-con-telefe",
-  "https://www.elchubut.com.ar/regionales/2026-12-6-21-1-0-chusoto-y-frente-renovador-ratificaron-su-alianza-para-las-elecciones-de-marzo",
-  "https://cholilaonline.ar/2026/12/clima-comodoro-rivadavia-lunes-alerta-amarilla-lluvias.html",
-  "https://cholilaonline.ar/2026/12/river-rosario-central-final-torneo-clausura-copa-libertadores-2027.html",
-  "https://cholilaonline.ar/2026/12/javier-milei-carta-profesores-uca-informes-pobreza-agustin-salvia.html",
-  "https://cholilaonline.ar/2026/12/ultimatum-del-pro-a-lla-exigen-reeleccion-de-jorge-macri-en-caba.html"
+  "https://www.diariojornada.com.ar/428329/magazine/puerto_piramides_participa_del_concurso_mejores_pueblos_turisticos",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-20-58-0-miguel-gomez-rescato-a-un-perro-que-habia-caido-al-mar-pero-el-animal-le-arranco-un-pedazo-de-oreja",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-20-57-0-profesionales-de-distintas-disciplinas-participaron-del-conversatorio-sobre-prevencion-del-suicidio",
+  "https://www.elchubut.com.ar/regionales/2026-12-6-20-38-0-chubut-se-prepara-con-acciones-de-prevencion-y-planificacion-frente-al-fenomeno-de-el-nino",
+  "https://cholilaonline.ar/2026/12/chubut-smn-alerta-amarilla-lluvias-20-milimetros-noche-lunes-7-diciembre.html",
+  "https://cholilaonline.ar/2026/12/boom-del-agro-y-mineria-sumaran-2-100-camiones-por-dia-a-las-rutas.html",
+  "https://cholilaonline.ar/2026/12/river-independiente-final-clausura-copa-libertadores.html"
  ]
 }
