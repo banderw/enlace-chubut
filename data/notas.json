@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "ballet-amor-y-danza-la-tierra-nos-nombra",
+   "fecha": "2026-12-07T12:08:40-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El ballet Amor y Danza presenta \"La tierra nos nombra\" en Puerto Madryn el 10 de diciembre",
+   "bajada": "La función será a las 22 en el Cine Teatro Auditorium e incluirá coreografías que el grupo llevará en enero al Pre Cosquín.",
+   "cuerpo": [
+    "El ballet Amor y Danza presentará \"La tierra nos nombra\" el jueves 10 de diciembre, a las 22, en el Cine Teatro Auditorium de Puerto Madryn. El espectáculo tendrá ocho cuadros, una duración aproximada de una hora y repasará el trabajo del año de los distintos grupos, desde los más pequeños hasta los adultos.",
+    "La profesora Wanda Durán contó que la propuesta recorrerá del folclore más tradicional a uno más moderno: habrá un cuadro nuevo de los chicos, danzas del norte argentino, una coreografía dedicada a la Pachamama y otra inspirada en \"Tierra Santa\", tema de Trueno. También incluirá coreografías que el ballet llevará en enero al Pre Cosquín.",
+    "Amor y Danza tiene 28 años de trayectoria en la ciudad. Nació como un proyecto familiar de Jesica Odriozola e Iván Durán, que hoy lo dirigen. Las entradas anticipadas están agotadas y quedan localidades para comprar en la puerta."
+   ],
+   "arte": "escenario",
+   "tema": "Folclore"
+  },
+  {
+   "id": "uber-puerto-madryn-choferes-duplicaron",
+   "fecha": "2026-12-07T12:08:39-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: estiman entre 700 y 800 choferes de Uber desde la regulación",
+   "bajada": "Un conductor de la aplicación calculó que la cifra casi se duplicó: antes de regularse el servicio eran unos 400.",
+   "cuerpo": [
+    "La cantidad de conductores que trabajan con Uber en Puerto Madryn habría crecido de forma considerable desde la regulación del servicio. Un chofer consultado por una radio local estimó que hoy hay entre 700 y 800 personas que usan la aplicación en la ciudad. \"Cuando no estábamos regulados había 400, ahora se duplicó\", afirmó, aunque aclaró que no existe un registro exacto.",
+    "Según explicó, entre quienes se suman hay gente que tiene otro empleo y busca ingresos extra, y también personas sin trabajo. Contó que recibe muchas consultas de interesados que tienen algunas horas libres y quieren empezar, y que suelen explicarles cómo usar la plataforma, cómo cobrar y cómo dar un buen servicio. También se sumaron taxistas y remiseros que hacen viajes con la aplicación.",
+    "El chofer señaló que la actividad aumenta los fines de semana y los feriados, sobre todo de noche, y con la llegada de cruceros. Agregó que muchas personas usan el servicio para no manejar después de consumir alcohol."
+   ],
+   "arte": "ciudad",
+   "tema": "Uber"
+  },
+  {
+   "id": "choque-trevelin-auto-incendiado",
+   "fecha": "2026-12-07T12:08:38-03:00",
+   "sec": "policiales",
+   "ciudad": "Trevelin",
+   "titulo": "Choque en Trevelin: dos conductores hospitalizados y un auto terminó incendiado",
+   "bajada": "El accidente ocurrió cerca de las 9 de este lunes en la avenida Independencia y la Costanera. Ambos conductores estarían fuera de peligro.",
+   "cuerpo": [
+    "Dos vehículos chocaron cerca de las 9 de este lunes en la intersección de la avenida Independencia y la Costanera Dr. Raúl Alfonsín, en Trevelin. Un Volkswagen Gol y una Ford EcoSport Titanium protagonizaron el siniestro.",
+    "Tras el impacto, el Gol salió de la calzada, cayó hacia el sector de la Costanera y se prendió fuego. Su conductor fue llevado al hospital de Trevelin y luego derivado a Esquel. El conductor de la EcoSport, de unos 73 años, también fue trasladado al hospital local por un cuadro de shock. Según los primeros datos, ambos estarían fuera de peligro.",
+    "Intervino personal de la Comisaría de Trevelin y luego efectivos de Criminalística de la Unidad Regional Esquel, que realizaron las pericias para establecer cómo ocurrió el choque. Los vehículos permanecieron en el lugar, con custodia policial y calles cortadas, mientras se esperaba información oficial sobre las circunstancias."
+   ],
+   "arte": "ruta",
+   "tema": "Siniestros viales"
+  },
+  {
+   "id": "registro-civil-movil-camarones-10-diciembre",
+   "fecha": "2026-12-07T12:08:37-03:00",
+   "sec": "ultimas",
+   "ciudad": "Camarones",
+   "titulo": "El Registro Civil móvil atenderá en Camarones el jueves 10 de diciembre",
+   "bajada": "La unidad móvil del Gobierno del Chubut estará de 10 a 17 horas frente al Registro Civil local para hacer trámites de DNI y pasaporte.",
+   "cuerpo": [
+    "El Gobierno del Chubut llevará una nueva jornada de atención de la Unidad Móvil del Registro Civil a Camarones. El operativo, impulsado por el Ministerio de Gobierno, será el jueves 10 de diciembre, de 10 a 17 horas.",
+    "La unidad se instalará en la intersección de las calles 9 de Julio y Julio A. Roca, frente al Registro Civil de la localidad. Los vecinos podrán tramitar el Documento Nacional de Identidad (DNI) y el Pasaporte.",
+    "La iniciativa forma parte del trabajo territorial del Registro Civil provincial, que busca acercar los servicios del Estado a las localidades y parajes del Chubut y evitar traslados a otros centros urbanos."
+   ],
+   "arte": "mar",
+   "tema": "Registro Civil"
+  },
+  {
    "id": "esquel-reservas-medicamentos-el-nino",
    "fecha": "2026-12-07T11:08:11-03:00",
    "sec": "ultimas",
@@ -1305,68 +1365,6 @@
    ],
    "arte": "ciudad",
    "tema": "Emergencia económica"
-  },
-  {
-   "id": "aldea-epulef-visitas-sanitarias-campos",
-   "fecha": "2026-12-06T10:07:23-03:00",
-   "sec": "ultimas",
-   "ciudad": "Aldea Epulef",
-   "titulo": "Trabajadores del puesto sanitario de Aldea Epulef recorrieron los campos de la zona",
-   "bajada": "El equipo de salud visitó a pobladores de parajes rurales para llevar prevención, información y atención sanitaria.",
-   "cuerpo": [
-    "Trabajadores del Puesto Sanitario de Aldea Epulef realizaron un recorrido por los campos de la zona rural, donde visitaron a pobladores de Lonco Trapial, Los Huncales, Sierra Fría y la Reserva. La salida se hizo el jueves.",
-    "La trabajadora comunitaria de salud Adriana Llanos explicó que el equipo no cuenta con movilidad propia y que \"de alguna u otra manera se sale\". Agradeció a quienes colaboraron con una camioneta, el chofer, la realización de hachado de leña y el acompañamiento de Acción Social de la Tercera Edad.",
-    "Durante las visitas se entregó el calendario de desparasitación canina, se tomaron muestras de agua, se controló la presión arterial y se brindaron otras atenciones de salud. El equipo también agradeció a los pobladores por abrirles las puertas de sus hogares."
-   ],
-   "arte": "meseta",
-   "tema": "Salud rural"
-  },
-  {
-   "id": "comodoro-detenido-pedido-captura-ameghino",
-   "fecha": "2026-12-06T09:07:26-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: detuvieron a un hombre de 30 años con pedido de captura durante un control en el centro",
-   "bajada": "El pedido de captura había sido dispuesto el 4 de diciembre. Fue identificado a pie en calle Ameghino.",
-   "cuerpo": [
-    "Un hombre de 30 años fue detenido el sábado por la tarde en Comodoro Rivadavia, luego de que la Policía comprobara que tenía un pedido de captura vigente durante un control de identificación.",
-    "El hecho ocurrió alrededor de las 13.15, cuando personal de la Comisaría Seccional Segunda, de la Unidad Regional Comodoro Rivadavia, realizaba controles de personas y vehículos sobre calle Ameghino, entre Alsina y Saavedra. Al consultar sus datos en el sistema policial, los efectivos constataron que el hombre era requerido por la Justicia desde el 4 de diciembre, por orden de la jueza penal Raquel Susana Tassello.",
-    "Ante ello, procedieron a su detención."
-   ],
-   "arte": "noche",
-   "tema": "Operativos policiales"
-  },
-  {
-   "id": "parque-de-la-ciudad-madryn-licitacion",
-   "fecha": "2026-12-06T09:07:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn licita el Parque de la Ciudad: el presupuesto oficial ronda los $533 millones",
-   "bajada": "Las ofertas se abrirán el 21 de diciembre en el Teatro del Muelle. La primera etapa incluye senderos, bicisendas y un anfiteatro circular.",
-   "cuerpo": [
-    "La Municipalidad de Puerto Madryn llamó a licitación pública N° 6 para el proyecto del Parque de la Ciudad. La apertura de sobres está prevista para el 21 de diciembre a las 11 en el Teatro del Muelle, y el presupuesto oficial ronda los 533 millones de pesos.",
-    "En una primera instancia se intervendrá el sector comprendido entre las calles San Martín, Villarino, Gobernador Maíz, la continuidad de Alem y Alvear. Las ofertas pueden presentarse hasta el mismo día en la Mesa de Entradas y Salidas del municipio, en Belgrano 250, de 7.30 a 10.30. Una comisión integrada por las secretarías de Hacienda, de Gobierno y de Obras Públicas y Desarrollo Urbano analizará la preadjudicación.",
-    "El proyecto prevé senderos peatonales, bicisendas y calles de servicio, además de espacios de descanso con bancos, un sector infantil con juegos integradores, uno saludable y otro para la tercera edad. También se construirá un anfiteatro circular con escenario y gradas para recitales y eventos gastronómicos, sobre la calle Villarino. El plazo de obra es de 150 días corridos."
-   ],
-   "arte": "ciudad",
-   "tema": "Obras Madryn",
-   "sinFoto": true
-  },
-  {
-   "id": "supa-responde-conarpesa-paritaria-pesca",
-   "fecha": "2026-12-06T09:07:24-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "El SUPA acató la conciliación en Rawson y pidió una nueva paritaria para todo el sector pesquero",
-   "bajada": "El gremio de estibadores respondió al presidente de Conarpesa, rechazó que se atribuya la salida del conflicto y recordó que el acuerdo cuestionado se logró con intervención del gobernador Torres.",
-   "cuerpo": [
-    "Tras acatar la conciliación obligatoria en una audiencia en Rawson, el Sindicato Unidos Portuarios Argentinos (SUPA) salió al cruce de Fernando Álvarez Castellano, presidente de Conarpesa, quien había celebrado la vuelta a las tareas. En un comunicado, el gremio rechazó que el empresario se atribuya la salida del conflicto.",
-    "El conflicto se desató el viernes 27 de noviembre en los muelles privados de la margen sur de Puerto Rawson, cuando el SUPA dejó de proveer estibadores a Agropez, firma del grupo Conarpesa, y a Cañadón del Puerto. Ambas prestadoras no firmaron el acta acuerdo impulsada por el gremio, que incluye aportes a una mutual. La Secretaría de Trabajo dictó la conciliación obligatoria, pero las descargas no se normalizaron y las empresas recurrieron a la Justicia: la jueza Amorina Testino ordenó restablecer el servicio el lunes 30 para Cañadón del Puerto y el martes 1 de diciembre para Agropez.",
-    "El sindicato que conduce Alexis Gutiérrez sostuvo que el entendimiento que ahora se cuestiona se alcanzó con intervención del gobernador Ignacio Torres, la CAFACh y representantes empresariales de la estiba, y que permitió comenzar la temporada con paz social. Según el gremio, los estibadores aceptaron no trasladar a la tarifa del fresco la recomposición que reclamaban: “Las concesiones y las contrapartidas del acuerdo formaban un todo indivisible”.",
-    "Además, el SUPA pidió convocar a todo el sector a una nueva paritaria y planteó que “los chubutenses no necesitamos pedirle permiso” a la empresa para acordar el futuro de la actividad pesquera."
-   ],
-   "arte": "mar",
-   "tema": "Conflicto estibadores"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

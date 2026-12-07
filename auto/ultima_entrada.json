@@ -1,43 +1,92 @@
 {
  "notas": [
   {
-   "id": "esquel-reservas-medicamentos-el-nino",
+   "id": "registro-civil-movil-camarones-10-diciembre",
    "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "El Niño",
-   "titulo": "Esquel arma reservas de hasta tres meses de medicación para pacientes crónicos del interior",
-   "bajada": "Es parte de las medidas de prevención del Gobierno provincial ante los posibles efectos del fenómeno de El Niño.",
+   "ciudad": "Camarones",
+   "tema": "Registro Civil",
+   "titulo": "El Registro Civil móvil atenderá en Camarones el jueves 10 de diciembre",
+   "bajada": "La unidad móvil del Gobierno del Chubut estará de 10 a 17 horas frente al Registro Civil local para hacer trámites de DNI y pasaporte.",
    "cuerpo": [
-    "El Hospital y el Área Programática de Esquel trabajan en el acopio de medicamentos para que los pacientes crónicos de localidades y parajes rurales del interior tengan reservas de hasta tres meses. La idea es anticiparse a posibles problemas de conectividad, traslado y distribución por el clima.",
-    "El plan provincial incluye además asistencia a familias rurales. En Cushamen se atendió a 18 familias de Mina del Indio, Reserva Napal, Ñorquinco, Tres Cerros, El Platero, La Rinconada y Blancura; también hubo tareas en Gan Gan y en Paso de Indios, junto con las rondas sanitarias.",
-    "En materia de infraestructura se abrió un camino en la zona de Las Víboras y se encauzó el arroyo que atraviesa Los Altares para mejorar el escurrimiento del agua. En esa localidad se formó además una mesa de trabajo del Comité de Crisis para coordinar la respuesta ante una eventual emergencia."
+    "El Gobierno del Chubut llevará una nueva jornada de atención de la Unidad Móvil del Registro Civil a Camarones. El operativo, impulsado por el Ministerio de Gobierno, será el jueves 10 de diciembre, de 10 a 17 horas.",
+    "La unidad se instalará en la intersección de las calles 9 de Julio y Julio A. Roca, frente al Registro Civil de la localidad. Los vecinos podrán tramitar el Documento Nacional de Identidad (DNI) y el Pasaporte.",
+    "La iniciativa forma parte del trabajo territorial del Registro Civil provincial, que busca acercar los servicios del Estado a las localidades y parajes del Chubut y evitar traslados a otros centros urbanos."
    ],
-   "foto": "hospital",
-   "arte": "cordillera",
-   "origen": "https://canal12web.com/el-nino-en-chubut-esquel-prepara-reservas-de-medicamentos-para-pacientes-del-interior-provincial/"
+   "foto": "costa",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://www.diariojornada.com.ar/428360/magazine/el_registro_civil_movil_estara_esta_semana_en_camarones"
+  },
+  {
+   "id": "choque-trevelin-auto-incendiado",
+   "sec": "policiales",
+   "ciudad": "Trevelin",
+   "tema": "Siniestros viales",
+   "titulo": "Choque en Trevelin: dos conductores hospitalizados y un auto terminó incendiado",
+   "bajada": "El accidente ocurrió cerca de las 9 de este lunes en la avenida Independencia y la Costanera. Ambos conductores estarían fuera de peligro.",
+   "cuerpo": [
+    "Dos vehículos chocaron cerca de las 9 de este lunes en la intersección de la avenida Independencia y la Costanera Dr. Raúl Alfonsín, en Trevelin. Un Volkswagen Gol y una Ford EcoSport Titanium protagonizaron el siniestro.",
+    "Tras el impacto, el Gol salió de la calzada, cayó hacia el sector de la Costanera y se prendió fuego. Su conductor fue llevado al hospital de Trevelin y luego derivado a Esquel. El conductor de la EcoSport, de unos 73 años, también fue trasladado al hospital local por un cuadro de shock. Según los primeros datos, ambos estarían fuera de peligro.",
+    "Intervino personal de la Comisaría de Trevelin y luego efectivos de Criminalística de la Unidad Regional Esquel, que realizaron las pericias para establecer cómo ocurrió el choque. Los vehículos permanecieron en el lugar, con custodia policial y calles cortadas, mientras se esperaba información oficial sobre las circunstancias."
+   ],
+   "foto": "accidente",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-7-11-32-0-fuerte-choque-en-trevelin-dos-conductores-hospitalizados-y-uno-de-los-autos-se-prendio-fuego"
+  },
+  {
+   "id": "uber-puerto-madryn-choferes-duplicaron",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Uber",
+   "titulo": "Puerto Madryn: estiman entre 700 y 800 choferes de Uber desde la regulación",
+   "bajada": "Un conductor de la aplicación calculó que la cifra casi se duplicó: antes de regularse el servicio eran unos 400.",
+   "cuerpo": [
+    "La cantidad de conductores que trabajan con Uber en Puerto Madryn habría crecido de forma considerable desde la regulación del servicio. Un chofer consultado por una radio local estimó que hoy hay entre 700 y 800 personas que usan la aplicación en la ciudad. \"Cuando no estábamos regulados había 400, ahora se duplicó\", afirmó, aunque aclaró que no existe un registro exacto.",
+    "Según explicó, entre quienes se suman hay gente que tiene otro empleo y busca ingresos extra, y también personas sin trabajo. Contó que recibe muchas consultas de interesados que tienen algunas horas libres y quieren empezar, y que suelen explicarles cómo usar la plataforma, cómo cobrar y cómo dar un buen servicio. También se sumaron taxistas y remiseros que hacen viajes con la aplicación.",
+    "El chofer señaló que la actividad aumenta los fines de semana y los feriados, sobre todo de noche, y con la llegada de cruceros. Agregó que muchas personas usan el servicio para no manejar después de consumir alcohol."
+   ],
+   "foto": "transito",
+   "arte": "ciudad",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-estiman-que-hay-entre-700-y-800-choferes-de-uber-y-aseguran-que-la-cifra-se-duplico/"
+  },
+  {
+   "id": "ballet-amor-y-danza-la-tierra-nos-nombra",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Folclore",
+   "titulo": "El ballet Amor y Danza presenta \"La tierra nos nombra\" en Puerto Madryn el 10 de diciembre",
+   "bajada": "La función será a las 22 en el Cine Teatro Auditorium e incluirá coreografías que el grupo llevará en enero al Pre Cosquín.",
+   "cuerpo": [
+    "El ballet Amor y Danza presentará \"La tierra nos nombra\" el jueves 10 de diciembre, a las 22, en el Cine Teatro Auditorium de Puerto Madryn. El espectáculo tendrá ocho cuadros, una duración aproximada de una hora y repasará el trabajo del año de los distintos grupos, desde los más pequeños hasta los adultos.",
+    "La profesora Wanda Durán contó que la propuesta recorrerá del folclore más tradicional a uno más moderno: habrá un cuadro nuevo de los chicos, danzas del norte argentino, una coreografía dedicada a la Pachamama y otra inspirada en \"Tierra Santa\", tema de Trueno. También incluirá coreografías que el ballet llevará en enero al Pre Cosquín.",
+    "Amor y Danza tiene 28 años de trayectoria en la ciudad. Nació como un proyecto familiar de Jesica Odriozola e Iván Durán, que hoy lo dirigen. Las entradas anticipadas están agotadas y quedan localidades para comprar en la puerta."
+   ],
+   "foto": "folclore",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/el-ballet-amor-y-danza-presenta-la-tierra-nos-nombra-en-puerto-madryn-antes-de-viajar-al-pre-cosquin/"
   }
  ],
  "descartadas": [
-  "https://www.eldiarioweb.com/2026/12/el-viking-jupiter-arribo-a-puerto-madryn-en-su-primera-visita-de-la-temporada/",
-  "https://cholilaonline.ar/2026/12/incendio-pecom-vecinales-comodoro-rivadavia-estudios-ambientales.html",
-  "https://canal12web.com/esquel-detuvieron-a-un-adolescente-de-16-anos-acusado-de-dispararle-con-un-revolver-a-otro-joven/",
-  "https://www.diariojornada.com.ar/428350/magazine/alerta_por_un_liquido_desconocido_en_un_barrio_de_comodoro",
-  "https://www.eldiarioweb.com/2026/12/las-ventas-minoristas-pyme-siguen-en-caida-libre/",
-  "https://www.diariojornada.com.ar/428349/policiales/la_esposa_de_rudnev_denuncio_tormentos_en_la_u6_de_rawson",
-  "https://www.diariojornada.com.ar/428348/policiales/golpeo_a_su_expareja_le_robo_y_huyo",
-  "https://www.diariojornada.com.ar/428342/policiales/por_culpa_de_un_sahumerio_se_le_quemo_la_casa",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-7-10-12-0-netflix-lanzo-el-trailer-del-drama-irlandes-la-familia-y-otros-lios",
-  "https://www.elchubut.com.ar/regionales/2026-12-6-20-36-0-el-sec-cerro-el-ano-con-una-jornada-que-reunio-a-mas-de-700-personas-y-puso-en-valor-su-rol-social",
-  "https://www.elchubut.com.ar/deportes/2026-12-6-20-3-0-germinal-inauguro-las-luces-del-predio-jano-camp",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-19-56-0-comenzo-una-nueva-temporada-de-seguimiento-satelital-de-ballenas-francas",
-  "https://www.eldiarioweb.com/2026/12/nueva-temporada-de-seguimiento-satelital-de-ballenas-francas-australes/",
-  "https://www.eldiarioweb.com/2026/12/boca-cayo-por-2-0-ante-rosario-central/",
-  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-recibio-al-viking-jupiter-con-mas-de-1-300-personas-a-bordo/",
-  "https://canal12web.com/quien-era-el-joven-de-21-anos-que-encontraron-muerto-en-el-rio-tecka/",
-  "https://canal12web.com/argentina-y-espana-se-enfrentan-en-un-atractivo-cruce-por-los-cuartos-de-final-del-mundial-sub-17/",
-  "https://cholilaonline.ar/2026/12/feriados-7-8-diciembre-servicio-colectivos-expreso-rada-tilly.html",
-  "https://cholilaonline.ar/2026/12/incendio-pecom-comodoro-rivadavia-gustavo-menna-cruzo-juan-pablo-luque.html",
-  "https://cholilaonline.ar/2026/12/tablero-al-rojo-vivo-crece-la-tension-electoral-en-chubut.html",
-  "https://noticias.chubut.gob.ar/gacetilla/5959"
+  "https://www.diariojornada.com.ar/428361/genero/altisimas_cifras_de_violencia_contra_personas_con_discapacidad",
+  "https://www.adnsur.com.ar/nam/cuando-la-heladera-esta-casi-vacia--berenjenas-y-judias-salteadas-en-20-minutos_a6b000d6bb96a482cac641e74",
+  "https://www.opisantacruz.com.ar/2026/12/07/parques-de-santa-cruz-tienen-prohibido-el-fuego-todo-el-verano/",
+  "https://www.opisantacruz.com.ar/2026/12/07/liberaron-en-esquel-al-policia-imputado-por-matar-a-un-hombre-en-tecka/",
+  "https://www.opisantacruz.com.ar/2026/12/07/lula-da-silva-brasil-cancer-piel/",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-7-11-29-0-llego-el-viking-jupiter-en-la-primera-de-sus-seis-recaladas-de-la-temporada",
+  "https://www.elchubut.com.ar/regionales/2026-12-7-10-39-0-violenta-pelea-en-una-cancha-de-sarmiento-una-madre-y-su-hijo-quedaron-en-el-medio",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-6-19-7-0-hoy-se-hara-la-fiesta-de-la-italianidad-al-aire-libre",
+  "https://www.eldiarioweb.com/2026/12/evaluan-la-formula-milei-milei/",
+  "https://www.eldiarioweb.com/2026/12/la-cgt-respaldo-el-informe-de-pobreza-de-la-uca-y-cuestiono-al-gobierno/",
+  "https://www.eldiarioweb.com/2026/12/river-goleo-6-1-a-independiente-y-es-finalista-del-torneo-clausura/",
+  "https://www.eldiarioweb.com/2026/12/puerto-piramides-busca-convertirse-en-el-tercer-pueblo-de-chubut-reconocido-por-onu-turismo/",
+  "https://www.madrynahora.com/argentina/un-bebe-de-11-meses-fue-internado-por-intoxicacion-con-cocaina-en-tucuman/",
+  "https://canal12web.com/playa-union-guardavidas-retiraron-cajones-de-pesca-de-la-costa/",
+  "https://canal12web.com/tras-el-incendio-en-pecom-siguen-los-trabajos-de-remediacion-en-cinco-sectores-con-controles-ambientales/",
+  "https://canal12web.com/sin-educacion-sin-trabajo-y-sin-libertad-la-realidad-de-las-mujeres-en-afganistan/",
+  "https://cholilaonline.ar/2026/12/operativo-en-playa-union-guardavidas-sacaron-cajones-de-la-costa.html",
+  "https://cholilaonline.ar/2026/12/puerto-madryn-vibro-multitudinaria-marcha-del-orgullo-lgbtiq.html",
+  "https://cholilaonline.ar/2026/12/terror-en-esquel-le-disparo-en-pleno-centro-y-le-sacaron-el-arma.html",
+  "https://cholilaonline.ar/2026/12/blindaje-total-en-chubut-esquel-acopia-remedios-y-asisten-parajes.html"
  ]
 }
