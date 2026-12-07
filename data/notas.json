@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "ima-rawson-puertas-abiertas-nivel-inicial",
+   "fecha": "2026-12-07T04:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Instituto María Auxiliadora de Rawson abrió sus puertas a los futuros alumnos del Nivel Inicial",
+   "bajada": "Durante el fin de semana, los más pequeños conocieron los espacios del jardín y participaron de actividades de Educación Física, Inglés y Música.",
+   "cuerpo": [
+    "El Instituto María Auxiliadora (IMA) de Rawson realizó este fin de semana una Jornada de Puertas Abiertas del Nivel Inicial para recibir a quienes serán sus futuros estudiantes. Los chicos recorrieron los espacios y conocieron las dinámicas del jardín.",
+    "Durante la jornada participaron de propuestas de Educación Física, Inglés y Música, que fueron su primer acercamiento a la vida institucional del IMA.",
+    "La directora general, Raquel Zataraín, destacó que «todos los años el instituto se prepara para recibir a nuevas familias que se suman al IMA esperándolas con propuestas lúdicas para los más pequeños»."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "bomberos-rawson-capacitacion-rcp-dea-11-diciembre",
+   "fecha": "2026-12-07T04:06:49-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Bomberos de Rawson dará el 11 de diciembre la última capacitación del año en RCP y uso del DEA",
+   "bajada": "La jornada es abierta a la comunidad, no requiere conocimientos previos y tiene cupo para 30 personas.",
+   "cuerpo": [
+    "Los Bomberos Voluntarios de Rawson realizarán el viernes 11 de diciembre, a las 15, una nueva jornada de capacitación en Reanimación Cardiopulmonar (RCP) y uso del Desfibrilador Externo Automático (DEA). Será en el cuartel y se trata de la última del año sobre estas prácticas.",
+    "El instructor será el Suboficial Mayor Iván Sánchez. Los asistentes podrán aprender y actualizar las maniobras de RCP, el manejo correcto del DEA y los números de emergencia. Los cupos son limitados: 30 participantes.",
+    "Desde la institución informaron que la inscripción se hace mediante el código QR que difunden en sus redes sociales, y que se entregarán certificados de participación a quienes completen la capacitación. La propuesta busca que más vecinos sepan cómo actuar ante una emergencia, ya que una intervención rápida puede ser determinante para salvar una vida."
+   ],
+   "arte": "ciudad",
+   "tema": "Bomberos"
+  },
+  {
    "id": "miradas-que-conectan-casa-del-chubut",
    "fecha": "2026-12-07T03:06:24-03:00",
    "sec": "ultimas",
@@ -1334,36 +1364,6 @@
    ],
    "arte": "escuela",
    "tema": "Educación superior"
-  },
-  {
-   "id": "milei-rosario-congreso-juventud-lla",
-   "fecha": "2026-12-05T23:06:36-03:00",
-   "sec": "nacionales",
-   "ciudad": "Rosario",
-   "titulo": "Milei cerró en Rosario el congreso de la juventud libertaria y cargó contra el kirchnerismo",
-   "bajada": "Ante miles de jóvenes, el Presidente definió a la inflación como “el peor de los impuestos” y planteó polarizar con el peronismo de cara a las elecciones de 2027.",
-   "cuerpo": [
-    "El presidente Javier Milei encabezó este sábado en el Parque de España, en Rosario, el cierre del congreso nacional de la Juventud de La Libertad Avanza. Los organizadores estimaron unos 5.500 asistentes, el 85% menores de 35 años. Antes hablaron la diputada Romina Diez y Karina Milei, titular del partido.",
-    "En su discurso cuestionó el déficit fiscal y el financiamiento del gasto público de gobiernos anteriores: “De eso se trataba la política, una gran fiesta cuya cuenta debían pagar los que aún no habían nacido”. También apuntó contra Cristina Fernández de Kirchner y se sumó a un cántico de los jóvenes contra Néstor y Cristina Kirchner.",
-    "El mandatario buscó marcar una polarización electoral y descartó un regreso político del peronismo. El encuentro completa el ciclo de congresos realizados en los 24 distritos del país y se dio un día después de la cumbre del Mercosur, donde Argentina recibió la presidencia pro tempore del bloque para el primer semestre de 2027."
-   ],
-   "arte": "ciudad",
-   "tema": "Milei"
-  },
-  {
-   "id": "germinal-rawson-yaniez-reelecto-iluminacion",
-   "fecha": "2026-12-05T23:06:35-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Germinal de Rawson reeligió a Alejandro Yaniez e inauguró las luces de su predio",
-   "bajada": "El club ratificó a su presidente por dos años más y estrenó las torres de iluminación del predio Jano Camp con una jornada abierta a las familias.",
-   "cuerpo": [
-    "Durante su asamblea de renovación de autoridades, realizada en el gimnasio “Don Luis González”, Germinal de Rawson ratificó a Alejandro Yaniez como presidente por dos años más. Yaniez conduce la institución desde el 16 de noviembre de 2023.",
-    "La vicepresidencia quedará en manos del Dr. Joaquín Epele, en reemplazo de Mariano Accardo.",
-    "En paralelo, el club inauguró las torres de iluminación de su predio “Jano Camp” con una fiesta verdiblanca para familias y amigos. Hubo torneos de fútbol femenino y masculino, exposición de autos antiguos, paseo gastronómico, patio cervecero, música en vivo con bandas locales y sorteos."
-   ],
-   "arte": "cancha",
-   "tema": "Club Germinal"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
