@@ -1,43 +1,27 @@
 {
  "notas": [
   {
-   "id": "germinal-luminarias-jano-camp",
+   "id": "boxeadoras-chubutenses-torneo-nacional-femenino",
    "sec": "deportes",
    "ciudad": "Rawson",
-   "tema": "Club Germinal",
-   "titulo": "Torres y Biss inauguraron la nueva iluminación del predio Jano Camp de Germinal",
-   "bajada": "El gobernador y el intendente de Rawson pusieron en funcionamiento las luminarias de la cancha auxiliar del club, que usan cientos de niños y jóvenes.",
+   "tema": "Boxeo",
+   "titulo": "Cuatro boxeadoras chubutenses compiten en el Torneo Nacional Femenino en Buenos Aires",
+   "bajada": "Nazarena Roca y las hermanas Morena y Rebeca Chiquichano viajaron a la capital del país para el certamen de la Federación Argentina de Box, que se disputa del 7 al 12 de diciembre.",
    "cuerpo": [
-    "El gobernador Ignacio Torres y el intendente de Rawson, Damián Biss, inauguraron el nuevo sistema de iluminación del predio Jano Camp del Club Germinal, una obra que mejora las condiciones de entrenamiento de los chicos y jóvenes que concurren a la institución. Antes del acto, Torres jugó un partido de fútbol con autoridades y chicos del club.",
-    "Torres destacó el crecimiento deportivo de Germinal y la articulación entre el Gobierno provincial, el Municipio y el club. «Cuando se administra bien, con austeridad y con vocación de que las cosas lleguen a donde tienen que llegar, las cosas suceden», dijo, y señaló que se aprovechó maquinaria ociosa de Vialidad Provincial, lo que permitió ahorrar en el movimiento de suelo.",
-    "El mandatario recordó que el club recibe a cientos de familias y tiene más de 500 socios, y repasó otras mejoras, como el nuevo piso del gimnasio. Además, anticipó: «No tengo dudas de que también durante esta gestión vamos a tener la cancha de césped sintético que tanto piden los más chicos».",
-    "Por último, valoró el trabajo de Chubut Deportes, a cargo de Milton Reyes, y la importancia del deporte como herramienta de inclusión y contención social."
+    "Las boxeadoras de Rawson Nazarena Roca y Morena y Rebeca Chiquichano viajaron a Buenos Aires para participar del Torneo Nacional Femenino de Boxeo, organizado por la Federación Argentina de Box (FAB). La competencia se desarrollará entre el 7 y el 12 de diciembre.",
+    "Viajaron acompañadas por sus entrenadores, Gabriel Arévalo y Paulo Corro.",
+    "En Buenos Aires se encontrarán con Yuliana González, representante de la Escuela Municipal de Boxeo Awkache, de Esquel, que también integra la delegación chubutense en el certamen."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "foto": "boxeo",
    "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-6-20-24-0-torres-y-biss-inauguraron-nuevas-luminarias-en-el-predio-jano-camp-del-club-germinal"
-  },
-  {
-   "id": "arbe-maraton-valencia-40",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "tema": "Atletismo",
-   "titulo": "Joaquín Arbe fue 40º en el Maratón de Valencia y el mejor sudamericano",
-   "bajada": "El esquelense completó los 42 kilómetros en 2:10:26, en una carrera marcada por la lluvia.",
-   "cuerpo": [
-    "El atleta esquelense Joaquín Arbe terminó 40º en el Maratón de Valencia con una marca de 2:10:26, la mejor entre todos los participantes sudamericanos. Corrió en una ciudad donde hace cinco años había logrado su récord argentino de 2:09:36.",
-    "Más de 36 mil corredores participaron de la 46ª edición, con unos 400 en la zona de elite. La lluvia condicionó a la mayoría, que no pudo alcanzar su mejor nivel. Arbe pasó por los 10 km en 30:40, por la media maratón en 1:04:07 y por los 30 km en 1:31:25.",
-    "Los ganadores fueron el etíope Tesfaye Deriba (2:03:11) y la keniana Agnes Ngetich, que debutó en la distancia con 2:15:31. La mejor sudamericana fue la ecuatoriana Silvia Patricia Ortiz, 19ª con 2:24:54."
-   ],
-   "foto": "atletismo",
-   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-6-20-9-0-joaquin-arbe-tuvo-una-destacada-actuacion-en-el-maraton-de-valencia"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-6-20-5-0-cuatro-boxeadoras-chubutenses-competiran-en-el-torneo-nacional"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-12-6-20-11-0-me-costo-volver-a-competir",
-  "https://www.elchubut.com.ar/deportes/2026-12-6-20-10-0-fue-una-competencia-espectacular"
+  "https://www.elchubut.com.ar/deportes/2026-12-6-20-8-0-esquel-es-sede-del-5-torneo-nacional-de-newcom",
+  "https://www.elchubut.com.ar/deportes/2026-12-6-20-6-0-germinal-y-puerto-madryn-rc-campeones-del-oficial-de-hockey",
+  "https://www.elchubut.com.ar/deportes/2026-12-6-20-4-0-chubut-deportes-continua-acompanando-el-crecimiento-de-aguas-abiertas",
+  "https://canal12web.com/rosario-central-elimino-a-boca-y-jugara-la-final-del-clausura-ante-river/"
  ]
 }
