@@ -77,6 +77,86 @@
  ],
  "notas": [
   {
+   "id": "rawson-hospital-santa-teresita-equipo-mapa",
+   "fecha": "2026-12-07T19:07:29-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Hospital Santa Teresita de Rawson incorporó un equipo para medir la presión arterial, comprado por la Cooperadora",
+   "bajada": "El dispositivo MAPA servirá a Cardiología y a la Unidad de Pie Diabético; antes los pacientes debían derivarse al sector privado.",
+   "cuerpo": [
+    "El Hospital Santa Teresita de Rawson sumó un equipo de Monitoreo Ambulatorio de la Presión Arterial (MAPA) para el servicio de Cardiología y la Unidad de Pie Diabético. La compra fue posible con fondos de la Cooperadora, generados en la tradicional Super Feria.",
+    "La jefa del Departamento Médico, Cecilia Patriarca, explicó que era una necesidad histórica: hasta ahora los pacientes debían ser derivados al sector privado para hacerse este estudio.",
+    "Patriarca adelantó que en el corto plazo se esperan cuatro equipos cardiológicos más: dos para pruebas de esfuerzo (ergometría) y dos Holter de ritmo para el seguimiento de arritmias."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "virch-cosecha-cerezas-retraso-clima",
+   "fecha": "2026-12-07T19:07:28-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Arrancó la cosecha de cerezas en el Valle Inferior del Chubut, con retraso por el clima",
+   "bajada": "El ministro de Producción, Julio Kresteff, dijo que la fruta tiene buen tamaño, azúcar y sabor.",
+   "cuerpo": [
+    "Comenzó formalmente la temporada de cosecha de cerezas de exportación en el Valle Inferior del Río Chubut (VIRCh), con movimiento en las plantas de empaque y recolección en los primeros cuadros.",
+    "Julio Kresteff, productor frutícola y ministro de Producción de Chubut, explicó que hay un retraso considerable respecto del ciclo anterior, cuando hacia el 23 de noviembre la cosecha ya estaba plenamente activa. Las bajas temperaturas de las semanas previas provocaron una maduración más lenta y despareja.",
+    "Aun así, aseguró: \"La fruta está bien, tiene buen tamaño, buen azúcar y muy buen sabor\". Kresteff remarcó que la prioridad de los productores es cuidar la superficie existente, con inversiones en cobertura contra lluvia y granizo, antes que ampliar hectáreas."
+   ],
+   "arte": "valle",
+   "tema": "Producción"
+  },
+  {
+   "id": "ajedrez-juan-cruz-arias-campeon-argentino-blitz",
+   "fecha": "2026-12-07T19:07:27-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Juan Cruz Arias, de Puerto Madryn, se consagró campeón argentino de ajedrez relámpago",
+   "bajada": "Es la primera vez que un representante de la Patagonia gana el título nacional, disputado en La Plata.",
+   "cuerpo": [
+    "Juan Cruz Arias, del Círculo de Ajedrez Peones del Sur de Puerto Madryn, se quedó con el primer puesto en solitario del Campeonato Argentino de ajedrez relámpago, jugado el fin de semana en La Plata. Por primera vez, un jugador patagónico logra este título.",
+    "El certamen reunió a más de 120 ajedrecistas, entre ellos diez grandes maestros. Arias sumó 9,5 puntos en 11 rondas, con nueve victorias, un empate y una derrota, y superó a figuras como el ocho veces campeón argentino Diego Flores y el ex campeón mundial juvenil Pablo Zarnicki. También venció a los ex campeones argentinos Hugo Spangenberg y Federico Pérez Ponsa.",
+    "Nacido en el ajedrez de Ushuaia, Arias eligió hace una década al Círculo Peones del Sur y a Puerto Madryn como su lugar. Desde entonces es uno de los referentes del club, como capitán y primer tablero de equipos que lograron títulos provinciales."
+   ],
+   "arte": "escuela",
+   "tema": "Ajedrez",
+   "lugar": "lado"
+  },
+  {
+   "id": "esquel-convenio-10-cuadras-asfalto",
+   "fecha": "2026-12-07T19:07:26-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Torres y Taccetta firmaron un convenio para pavimentar 10 cuadras en Esquel",
+   "bajada": "El acuerdo incluye calles del barrio Sargento Cabral y aprovechará la futura planta de asfalto de la ciudad.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres y el intendente de Esquel, Matías Taccetta, firmaron este lunes un convenio para pavimentar 10 cuadras en distintos sectores de la ciudad. Entre las arterias incluidas están las calles Tello y Hermanos Paredes, en el barrio Sargento Cabral.",
+    "Además, con la instalación de la planta de asfalto en Esquel se prevé pavimentar la calle Avellaneda, en el tramo entre Perón y Libertad.",
+    "Taccetta sostuvo que el convenio \"nos permite seguir avanzando con obras que mejoran la calidad de vida de los vecinos\" y que tener la planta en la ciudad \"nos va a permitir planificar y concretar más cuadras de pavimento\"."
+   ],
+   "arte": "ruta",
+   "tema": "Obras públicas",
+   "lugar": "lado"
+  },
+  {
+   "id": "regimen-formacion-pesquera-5000-puestos",
+   "fecha": "2026-12-07T19:07:25-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Torres presentó un proyecto de ley para formar trabajadores y generar 5.000 puestos en la industria pesquera",
+   "bajada": "El gobernador presentó en Pesquera Mediterráneo del Sur, en la Zona Franca de Trelew, el régimen de formación profesional y desarrollo productivo pesquero. La Legislatura lo tratará este jueves.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres presentó este lunes, junto a sindicatos y cámaras empresariales, el proyecto de ley que crea el Régimen Provincial de Formación Profesional, Inserción Laboral y Desarrollo Productivo Pesquero. El acto fue en Pesquera Mediterráneo del Sur, la primera planta pesquera instalada en la Zona Franca de Trelew.",
+    "La iniciativa apunta a capacitar trabajadores, generar empleo formal, diversificar las especies que se procesan y sumar valor agregado en origen. Se apoya en la recuperación del precio de la merluza y en la incorporación de diez nuevos buques poteros, que amplían la capacidad de captura. Según el anuncio, abriría unos 5.000 puestos de trabajo en el procesamiento de merluza y calamar en Trelew, Madryn, Camarones, Rawson y Comodoro.",
+    "El proyecto contempla un instituto provincial de formación y capacitación, prácticas profesionalizantes en las plantas y herramientas para facilitar el acceso al empleo de los egresados, aprovechando la capacidad industrial instalada en la provincia.",
+    "Participaron del acto el vicegobernador Gustavo Menna, el intendente de Trelew, Gerardo Merino, ministros provinciales y representantes del sindicato de la alimentación (STIA), de la flota amarilla y de las cámaras de la industria pesquera. El proyecto será tratado este jueves en la Legislatura."
+   ],
+   "arte": "mar",
+   "gacetilla": true,
+   "tema": "Pesca",
+   "lugar": "lead"
+  },
+  {
    "id": "boxeo-capacitacion-rawson-federacion",
    "fecha": "2026-12-07T18:07:07-03:00",
    "sec": "deportes",
@@ -286,8 +366,7 @@
     "La selección del jurado tuvo contratiempos: un prolongado corte de energía interrumpió el proceso y asistió solo la mitad de los hombres citados, por lo que el tribunal quedó con ocho mujeres y cuatro hombres. Tras el fallo, Sepúlveda cuestionó la investigación y dijo que, desde el comienzo, no veía elementos suficientes para responsabilizar a su defendido."
    ],
    "arte": "noche",
-   "tema": "Juicio por jurados",
-   "lugar": "lado"
+   "tema": "Juicio por jurados"
   },
   {
    "id": "comodoro-paritaria-municipal-12-por-ciento",
@@ -302,8 +381,7 @@
     "Mrla sostuvo que el acuerdo \"representa una mejora por encima de los puntos que están estimados y calculados de inflación anual\". Por su parte, Unquén valoró el cierre de la pauta 2026 y señaló que el 12% sumado al 19% da un acumulado del 34%. También destacó que el bono por el Día del Empleado Municipal fue de 950.000 pesos y el de fin de año de 500.000."
    ],
    "arte": "ciudad",
-   "tema": "Paritarias",
-   "lugar": "lado"
+   "tema": "Paritarias"
   },
   {
    "id": "cuatro-hospitales-chubut-calidad",
@@ -319,8 +397,7 @@
     "El logro se enmarca en el plan de jerarquización del sistema sanitario público que impulsa el Gobierno del Chubut a través de la Secretaría de Salud."
    ],
    "arte": "ciudad",
-   "tema": "Salud pública",
-   "lugar": "lead"
+   "tema": "Salud pública"
   },
   {
    "id": "madryn-muestra-puertas-y-ventanas",
@@ -1281,82 +1358,6 @@
    ],
    "arte": "escuela",
    "tema": "Capacitación"
-  },
-  {
-   "id": "madryn-luminarias-led-escuelas",
-   "fecha": "2026-12-06T19:07:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn instala luminarias led en corredores escolares, plazas y avenidas",
-   "bajada": "El Plan de Modernización de Alumbrado prioriza escuelas, paradas de colectivos y taxis y puestos de control policial.",
-   "cuerpo": [
-    "El personal de Alumbrado de Puerto Madryn trabaja en la calle Entre Ríos, en el barrio Gobernador Fontana, dentro de un operativo que se realiza en simultáneo en distintos sectores de la ciudad y que alcanza también plazas, espacios comunitarios y avenidas principales.",
-    "El Plan de Modernización de Alumbrado se ejecuta de manera coordinada entre el Municipio, la Cooperativa y las fuerzas de seguridad. Entre los lugares priorizados figuran paradas de colectivos y taxis y puestos de control policial, y las escuelas ocupan un lugar central: ya se colocaron nuevas luminarias en el corredor escolar de la Escuela Municipal N°1 \"Víctor Morón\", en la zona norte.",
-    "Desde el área técnica señalaron que los nuevos equipos ofrecen mejor calidad e intensidad de luz que las antiguas lámparas de sodio, mayor durabilidad y un consumo energético más eficiente para toda la red."
-   ],
-   "arte": "noche",
-   "tema": "Alumbrado público"
-  },
-  {
-   "id": "madryn-familia-incendio-pide-ayuda",
-   "fecha": "2026-12-06T19:07:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: una familia perdió su habitación en un incendio y pide ayuda para reconstruirla",
-   "bajada": "Una pareja de adultos mayores necesita materiales y artículos de limpieza para volver a vivir en su casa tras un cortocircuito.",
-   "cuerpo": [
-    "Una pareja de 80 y 69 años perdió por completo una habitación de su casa en Puerto Madryn por un incendio que, según contó su hija Roxana Belén González, se originó hacia las 14:30 por un cortocircuito eléctrico. El resto de la vivienda quedó muy afectado por el humo y el hollín, y también hubo daños en parte del cielorraso y del techo.",
-    "La familia busca ahora materiales para reconstruir la pieza: pintura, lijas, machimbre, vidrios y elementos de limpieza, además de alimentos no perecederos y ropa. \"Lo que más necesitamos hoy es pintura, lijas y machimbre para volver a hacer la pieza de mi mamá\", explicó Belén. Contó que recibieron ofrecimientos de materiales, pero no tienen movilidad para retirarlos.",
-    "La mujer, de 69 años, sufrió quemaduras en la espalda y una lesión en un hombro; estuvo tres días internada y ya recibió el alta. Está alojada transitoriamente en la casa de una amiga. Su esposo se encuentra afectado anímicamente. La hija destacó la rápida ayuda de los vecinos, que acudieron con baldes de agua durante el incendio."
-   ],
-   "arte": "humo",
-   "tema": "Solidaridad"
-  },
-  {
-   "id": "triatlon-patagonico-segunda-fecha-trelew",
-   "fecha": "2026-12-06T19:07:23-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Vallejos y Paves ganaron la segunda fecha del Patagónico de Triatlón en Trelew",
-   "bajada": "La campeona defensora volvió tras una lesión y se impuso en damas; entre los varones ganó el madrynense Marcos Paves, que comparte la punta con Agustín Arro.",
-   "cuerpo": [
-    "Se disputó en Trelew la segunda fecha del Campeonato Patagónico de Triatlón, organizada por la Federación de Pruebas Combinadas de Chubut y el gimnasio Acuarium de Comodoro Rivadavia. La trelewense Roxana Vallejos, que defiende el título, regresó tras superar una lesión y ganó con un tiempo de 1h 52'26'', por delante de Pamela Domínguez y Yanina Silva.",
-    "En caballeros se impuso Marcos Paves, de Puerto Madryn, con 1h 36'59''. Fue segundo su coterráneo Agustín Arro, ganador de la primera fecha, y tercero el trelewense Arturo Novelli. Con este resultado, Arro y Paves lideran juntos las posiciones.",
-    "La competencia tuvo como escenario el Puente Hendre y la organización fue elogiada por su funcionamiento. La tercera fecha se correrá el 10 de enero en Rada Tilly."
-   ],
-   "arte": "cancha",
-   "tema": "Triatlón"
-  },
-  {
-   "id": "puerto-piramides-best-tourism-villages-onu",
-   "fecha": "2026-12-06T19:07:22-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Pirámides",
-   "titulo": "Puerto Pirámides compite por el reconocimiento Best Tourism Villages de ONU Turismo",
-   "bajada": "El 10 de diciembre se conocerá si la localidad de Península Valdés fue elegida entre las ocho candidatas argentinas de la edición 2026.",
-   "cuerpo": [
-    "Puerto Pirámides es una de las ocho localidades argentinas que compiten por el programa Best Tourism Villages de ONU Turismo, que distingue a pueblos rurales por preservar su patrimonio natural y cultural y por impulsar un turismo sostenible. La postulación cuenta con el acompañamiento del Ministerio de Turismo y Áreas Protegidas del Gobierno del Chubut.",
-    "Entre las otras candidatas figuran Villa Sanagasta (La Rioja), Mar de las Pampas (Buenos Aires), Cachi (Salta), El Trapiche (San Luis), Villa General Belgrano (Córdoba), Tafí del Valle (Tucumán) y Zenón Pereyra (Santa Fe). Si resulta elegida, Puerto Pirámides se sumará a Gaiman y Trevelin, distinguidas en 2024.",
-    "Los pueblos premiados se darán a conocer el 10 de diciembre, en la ceremonia de la 2ª Conferencia sobre Turismo para el Desarrollo Rural. Chubut tendrá presencia con Puerto Pirámides, Gaiman, Trevelin y Gualjaina, que además fue seleccionada por la Nación para el Programa de Mejora Best Tourism Villages Argentina, pensado para acompañar a los destinos en las mejoras necesarias para futuras postulaciones."
-   ],
-   "arte": "playa",
-   "tema": "Turismo"
-  },
-  {
-   "id": "madryn-cierre-land-farming-residuos-pesqueros",
-   "fecha": "2026-12-06T18:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn cierra el Land Farming y reorganiza el tratamiento de residuos pesqueros",
-   "bajada": "La empresa GP Inversiones ya retiró sus instalaciones y busca reinstalarse en jurisdicción de Trelew; mientras tanto, los residuos van al Centro Ambiental de la Ruta 4.",
-   "cuerpo": [
-    "Puerto Madryn avanza hacia el cierre definitivo del predio de Land Farming. La empresa ya retiró todas sus instalaciones y solo permanece en el lugar la contratista que termina las tareas de saneamiento.",
-    "Tras el cese de las operaciones, las pesqueras canalizan sus residuos sólidos y líquidos a través del Centro Ambiental Patagónico de Investigación y Desarrollo Pesquero (CAPIDP), sobre la Ruta Provincial 4.",
-    "GP Inversiones busca reinstalar su actividad fuera del ejido de Madryn, en jurisdicción de Trelew, para lo cual debe completar las obras y obtener las habilitaciones ambientales provinciales. Se estima que la puesta en funcionamiento demandaría al menos seis meses.",
-    "La salida responde a la rescisión del comodato municipal, vinculada a las advertencias de la ANAC por el riesgo aviario cerca del aeropuerto y a los reclamos de vecinos por los olores del tratamiento de residuos pesqueros."
-   ],
-   "arte": "mar",
-   "tema": "Residuos pesqueros"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
