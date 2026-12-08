@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "rem-bcra-dolar-2028-fines-2027",
+   "fecha": "2026-12-08T02:06:56-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "El REM proyecta un dólar mayorista de $2.028 a fines de 2027 y una inflación de 23,4%",
+   "bajada": "Los analistas consultados por el Banco Central esperan un tipo de cambio por encima de la inflación en un año electoral.",
+   "cuerpo": [
+    "Según el Relevamiento de Expectativas de Mercado (REM) del Banco Central, que reúne las estimaciones de más de 40 consultoras y entidades financieras, el dólar mayorista superaría los $2.000 hacia noviembre de 2027 y llegaría a $2.028 en diciembre, un alza anual de 25,5%. Para fines de este año, lo ubican en torno a $1.616.",
+    "En materia de precios, el consenso anticipa que la inflación de 2026 cerrará cerca del 31% y que bajará a 23,4% acumulado en 2027, con registros mensuales de entre 1,6% y 1,8% al menos durante el primer semestre.",
+    "Sobre la actividad, los analistas estiman que el PBI terminará 2026 con una suba marginal de 0,6%, luego de dos trimestres consecutivos de retroceso técnico, y proyectan una mejora de 0,9% en el primer trimestre de 2027. Para todo 2027, la mediana prevé una expansión de 1,7%, casi la mitad del 3,5% que calculan el Gobierno nacional y el FMI."
+   ],
+   "arte": "banco",
+   "tema": "Economía"
+  },
+  {
+   "id": "anses-cronograma-diciembre-aguinaldo-bono",
+   "fecha": "2026-12-08T02:06:55-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "ANSES paga en diciembre con aguinaldo y bono: los pagos arrancan el 9 y terminan el 23",
+   "bajada": "El cronograma para jubilados y pensionados comienza el miércoles 9 de diciembre, tras el fin de semana largo, e incluye el medio aguinaldo y el refuerzo.",
+   "cuerpo": [
+    "ANSES confirmó el cronograma de diciembre de 2026: las acreditaciones comenzarán el miércoles 9 de diciembre, después del fin de semana largo por el día no laborable del lunes 7 y el feriado nacional del martes 8, y finalizarán el miércoles 23.",
+    "Los pagos se organizan en tres grupos. En el caso de las Pensiones No Contributivas (invalidez, vejez y madres de siete hijos) que no superan el haber mínimo, el ingreso total de diciembre llega a $750.695,03, que surge del haber actualizado de $453.796,69, el refuerzo extraordinario de hasta $70.000 y el medio aguinaldo.",
+    "Para quienes superan el haber mínimo, el tope máximo fijado para este mes es de $3.053.622,05. Las fechas exactas dependen de la terminación del DNI."
+   ],
+   "arte": "banco",
+   "tema": "ANSES"
+  },
+  {
+   "id": "mongilardi-no-ira-reeleccion-alto-rio-senguer",
+   "fecha": "2026-12-08T02:06:54-03:00",
+   "sec": "politica",
+   "ciudad": "Alto Río Senguer",
+   "titulo": "Mongilardi confirmó que no buscará la reelección en Alto Río Senguer",
+   "bajada": "El intendente dijo que no competirá en las municipales del 21 de marzo y que en los próximos días se conocerá quién será su sucesor.",
+   "cuerpo": [
+    "El intendente de Alto Río Senguer, Miguel Mongilardi, confirmó que no se presentará a la reelección en las elecciones municipales del 21 de marzo. Aclaró que seguirá acompañando al equipo de gestión, tanto en el ámbito municipal como en el provincial.",
+    "Entre los motivos de su decisión mencionó el desgaste que implica el cargo y la dificultad de compatibilizarlo con la vida familiar, ya que su familia vive en Rawson y él debe viajar de manera permanente. «Es todos los días y quizás a veces genera también un poco de alejamiento con respecto a la familia», señaló.",
+    "Mongilardi recordó que al asumir había planteado un proyecto personal de cuatro años, dentro de una planificación de largo plazo para la localidad, con la mirada puesta en los próximos 10 o 15 años. Destacó las iniciativas de crecimiento turístico y productivo para diversificar la economía local y reducir la dependencia del empleo estatal.",
+    "Sobre su sucesor, indicó que hay varios nombres en evaluación, que saldrá de su gabinete y que la definición se conocería durante esta semana. La propuesta local estará alineada con el espacio del gobernador Ignacio Torres, Despierta Chubut: «Estamos poniendo el proyecto de Senguer por delante de todo lo que es lo ideológico y lo partidario», expresó."
+   ],
+   "arte": "cordillera",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
    "id": "gaiman-elecciones-ferrero-expectativas",
    "fecha": "2026-12-08T01:06:52-03:00",
    "sec": "politica",
@@ -400,8 +447,7 @@
     "Nacido en el ajedrez de Ushuaia, Arias eligió hace una década al Círculo Peones del Sur y a Puerto Madryn como su lugar. Desde entonces es uno de los referentes del club, como capitán y primer tablero de equipos que lograron títulos provinciales."
    ],
    "arte": "escuela",
-   "tema": "Ajedrez",
-   "lugar": "lado"
+   "tema": "Ajedrez"
   },
   {
    "id": "esquel-convenio-10-cuadras-asfalto",
@@ -1319,52 +1365,6 @@
    ],
    "arte": "cancha",
    "tema": "Boxeo"
-  },
-  {
-   "id": "arbe-maraton-valencia-40",
-   "fecha": "2026-12-07T05:07:07-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "Joaquín Arbe fue 40º en el Maratón de Valencia y el mejor sudamericano",
-   "bajada": "El esquelense completó los 42 kilómetros en 2:10:26, en una carrera marcada por la lluvia.",
-   "cuerpo": [
-    "El atleta esquelense Joaquín Arbe terminó 40º en el Maratón de Valencia con una marca de 2:10:26, la mejor entre todos los participantes sudamericanos. Corrió en una ciudad donde hace cinco años había logrado su récord argentino de 2:09:36.",
-    "Más de 36 mil corredores participaron de la 46ª edición, con unos 400 en la zona de elite. La lluvia condicionó a la mayoría, que no pudo alcanzar su mejor nivel. Arbe pasó por los 10 km en 30:40, por la media maratón en 1:04:07 y por los 30 km en 1:31:25.",
-    "Los ganadores fueron el etíope Tesfaye Deriba (2:03:11) y la keniana Agnes Ngetich, que debutó en la distancia con 2:15:31. La mejor sudamericana fue la ecuatoriana Silvia Patricia Ortiz, 19ª con 2:24:54."
-   ],
-   "arte": "ruta",
-   "tema": "Atletismo"
-  },
-  {
-   "id": "germinal-luminarias-jano-camp",
-   "fecha": "2026-12-07T05:07:06-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Torres y Biss inauguraron la nueva iluminación del predio Jano Camp de Germinal",
-   "bajada": "El gobernador y el intendente de Rawson pusieron en funcionamiento las luminarias de la cancha auxiliar del club, que usan cientos de niños y jóvenes.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres y el intendente de Rawson, Damián Biss, inauguraron el nuevo sistema de iluminación del predio Jano Camp del Club Germinal, una obra que mejora las condiciones de entrenamiento de los chicos y jóvenes que concurren a la institución. Antes del acto, Torres jugó un partido de fútbol con autoridades y chicos del club.",
-    "Torres destacó el crecimiento deportivo de Germinal y la articulación entre el Gobierno provincial, el Municipio y el club. «Cuando se administra bien, con austeridad y con vocación de que las cosas lleguen a donde tienen que llegar, las cosas suceden», dijo, y señaló que se aprovechó maquinaria ociosa de Vialidad Provincial, lo que permitió ahorrar en el movimiento de suelo.",
-    "El mandatario recordó que el club recibe a cientos de familias y tiene más de 500 socios, y repasó otras mejoras, como el nuevo piso del gimnasio. Además, anticipó: «No tengo dudas de que también durante esta gestión vamos a tener la cancha de césped sintético que tanto piden los más chicos».",
-    "Por último, valoró el trabajo de Chubut Deportes, a cargo de Milton Reyes, y la importancia del deporte como herramienta de inclusión y contención social."
-   ],
-   "arte": "cancha",
-   "tema": "Club Germinal"
-  },
-  {
-   "id": "ima-rawson-puertas-abiertas-nivel-inicial",
-   "fecha": "2026-12-07T04:06:50-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "El Instituto María Auxiliadora de Rawson abrió sus puertas a los futuros alumnos del Nivel Inicial",
-   "bajada": "Durante el fin de semana, los más pequeños conocieron los espacios del jardín y participaron de actividades de Educación Física, Inglés y Música.",
-   "cuerpo": [
-    "El Instituto María Auxiliadora (IMA) de Rawson realizó este fin de semana una Jornada de Puertas Abiertas del Nivel Inicial para recibir a quienes serán sus futuros estudiantes. Los chicos recorrieron los espacios y conocieron las dinámicas del jardín.",
-    "Durante la jornada participaron de propuestas de Educación Física, Inglés y Música, que fueron su primer acercamiento a la vida institucional del IMA.",
-    "La directora general, Raquel Zataraín, destacó que «todos los años el instituto se prepara para recibir a nuevas familias que se suman al IMA esperándolas con propuestas lúdicas para los más pequeños»."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
