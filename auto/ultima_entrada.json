@@ -1,99 +1,58 @@
 {
  "notas": [
   {
-   "id": "emergencia-igneas-parques-patagonia",
-   "sec": "turismo",
-   "ciudad": "Provincia",
-   "tema": "Emergencia ígnea",
-   "titulo": "Parques Nacionales declaró la emergencia ígnea en la Patagonia: multas y denuncia penal por hacer fuego",
-   "bajada": "La medida rige desde el 4 de diciembre hasta el 30 de abril de 2027 e incluye a los parques Lago Puelo y Los Alerces, en Chubut.",
-   "cuerpo": [
-    "La Administración de Parques Nacionales declaró la emergencia ígnea en las áreas protegidas de la Patagonia y fijó fuertes restricciones para el uso del fuego durante la temporada de verano 2026-2027. La disposición está vigente desde el 4 de diciembre y se extenderá hasta el 30 de abril de 2027.",
-    "Durante la emergencia se aplicarán las sanciones máximas previstas por la normativa. Las multas pueden superar los 2 millones de pesos, aunque no hay un monto único para todas las infracciones, y según la gravedad del caso también puede haber denuncia penal.",
-    "La prohibición alcanza a playas, costas de lagos y ríos, senderos, montañas, áreas recreativas y sitios de acampe sin instalaciones habilitadas, y también a las fogatas improvisadas. Solo se puede hacer fuego para cocinar en instalaciones expresamente habilitadas de campamentos organizados, espacios para pobladores y propiedades privadas autorizadas.",
-    "En Chubut, la medida comprende a los parques nacionales Lago Puelo y Los Alerces. Que un camping esté abierto no implica que esté permitido encender fuego: antes de hacerlo, los visitantes deben consultar si el lugar cuenta con autorización."
-   ],
-   "foto": "incendioforestal",
-   "arte": "humo",
-   "origen": "https://www.diariojornada.com.ar/428403/magazine/mas_de__2_millones_de_multa_y_denuncia_penal_por_hacer_fuego"
-  },
-  {
-   "id": "triatlon-patagonico-segunda-fecha-trelew",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Triatlón",
-   "titulo": "Vallejos y Paves ganaron la segunda fecha del Campeonato Patagónico de Triatlón en Trelew",
-   "bajada": "La prueba se disputó en el Puente Hendre con el río Chubut en un nivel muy bajo; la tercera fecha será el 10 de enero en Rada Tilly.",
-   "cuerpo": [
-    "Trelew fue sede de la segunda fecha del Campeonato Patagónico de Triatlón, con epicentro en el Puente Hendre y organización de la Federación de Pruebas Combinadas de Chubut junto al gimnasio Acuarium de Comodoro Rivadavia.",
-    "En damas, la trelewense Roxana Vallejos, actual campeona, volvió a competir tras superar una lesión y se impuso con claridad con un tiempo de 1h 52'26''. Pamela Domínguez fue segunda y Yanina Silva, tercera. En varones, el madrynense Marcos Paves se quedó con la victoria y relegó a su coterráneo Agustín Arro, ganador de la fecha inicial.",
-    "El río Chubut mostró muy poca agua entre los puentes Stephen James y Hendre, por lo que los organizadores debieron modificar la largada de la natación. Además, el viento complicó el tramo de ciclismo y el calor se sintió en el pedestrismo.",
-    "La organización, encabezada por Mario Sosa, titular de la Federación, se mostró conforme con la jornada. La tercera fecha del calendario se correrá el 10 de enero en Rada Tilly."
-   ],
-   "foto": "ciclismo",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-7-20-7-0-lo-que-dejo-la-segunda-fecha-del-triatlon-patagonico"
-  },
-  {
-   "id": "licitacion-barrio-peron-madryn-red-electrica",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Obras Madryn",
-   "titulo": "Madryn abrirá el 18 de diciembre los sobres para la red eléctrica y el alumbrado del barrio Perón",
-   "bajada": "El presupuesto oficial es de $1.580 millones y la obra tendrá un plazo de ejecución de 180 días corridos.",
-   "cuerpo": [
-    "El viernes 18 de diciembre se abrirán los sobres de la licitación de la obra de red eléctrica de baja y media tensión y alumbrado público del barrio Perón, de Puerto Madryn. Las ofertas deberán presentarse ese día entre las 7.30 y las 10.30 en la Mesa de Entradas y Salidas de la Municipalidad.",
-    "El presupuesto oficial es de 1.580 millones de pesos, con una garantía de oferta de 15 millones, y el plazo de ejecución es de 180 días corridos. Los trabajos se harán entre las calles 9 de Julio, Mario Rossi, Albarracín y Pablo Furio.",
-    "El llamado fue posible a partir del convenio firmado en octubre entre la Provincia y el Municipio, ratificado por el Concejo Deliberante. Las empresas interesadas pueden consultar el pliego en la Secretaría de Obras Públicas y adquirirlo en la Dirección de Licitaciones, en Belgrano 250, primer piso.",
-    "La Comisión Asesora de Preadjudicación estará integrada por las secretarías de Hacienda, Gobierno y Obras Públicas."
-   ],
-   "foto": "electricidad",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-7-19-26-0-la-licitacion-por-la-obra-de-media-tension-y-alumbrado-publico-del-barrio-peron-se-realizara-la-proxima-semana"
-  },
-  {
-   "id": "jinetes-chubut-jesus-maria-2027-delegacion",
-   "sec": "ultimas",
-   "ciudad": "Río Mayo",
-   "tema": "Jesús María 2027",
-   "titulo": "Quedó conformada la delegación de Chubut para el Festival de Jesús María 2027",
-   "bajada": "Se definió en Río Mayo, en la última fecha doble del campeonato de jineteadas clasificatorio, con 36 jinetes de toda la provincia.",
-   "cuerpo": [
-    "Río Mayo recibió la última fecha doble del Campeonato de Jineteadas Clasificatorio para Jesús María 2027, con la participación de 36 jinetes de distintas zonas de Chubut.",
-    "Resultaron ganadores Alex Javier Giménez, de Trelew, con 17,75 puntos en Clina Limpia; Jeremías Michalik, de El Hoyo, con 23,5 puntos en Gurupa Surera; y Werner Jesús Marín, de Sarmiento, con 22,05 puntos en Bastos con Encimera. También fueron elegidos como suplentes Adán Quiroz y Sebastián Paladino.",
-    "Con ellos quedó conformada la Delegación Oficial del Chubut que representará a la Provincia en el Festival Nacional de Doma y Folclore de Jesús María. Las actividades contaron con la presencia del subsecretario de Asuntos Municipales, Víctor Candia, y del director de Promoción y Formación Artística de la Subsecretaría de Cultura, Marcelo Avallar."
-   ],
-   "foto": "folclore",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "escenario",
-   "origen": "https://www.eldiarioweb.com/2026/12/jesus-maria-2027-quedo-conformada-la-delegacion-oficial-que-representara-a-chubut/"
-  },
-  {
-   "id": "frente-renovador-chusoto-alianza-2027",
+   "id": "priscila-santos-candidata-rio-mayo",
    "sec": "politica",
-   "ciudad": "Provincia",
+   "ciudad": "Río Mayo",
    "tema": "Elecciones 2027",
-   "titulo": "El Frente Renovador ratificó su alianza con Chubut Somos Todos para las elecciones del 21 de marzo",
-   "bajada": "Los dos espacios evalúan presentar candidato a gobernador y no se descarta una interna.",
+   "lugar": "lead",
+   "titulo": "Priscila Santos ratificó su candidatura a intendenta de Río Mayo y no teme a una interna en Despierta Chubut",
+   "bajada": "La presidenta de la UCR local y vicepresidenta del partido en la provincia dijo que no se bajará de la competencia y que está dispuesta a disputar la representación del frente.",
    "cuerpo": [
-    "El Frente Renovador Chubut ratificó su alianza con Chubut Somos Todos (ChuSoTo) de cara a las elecciones del 21 de marzo. Ambos partidos estarían evaluando presentar candidato a la gobernación, por lo que no se descarta una interna para elegir al representante que competirá en la contienda.",
-    "Los aliados buscan armar un frente electoral más amplio, como alternativa al oficialismo provincial, que ya suma apoyos en distintos puntos de la provincia. En ese marco, el Frente Renovador estaría convocando a una mesa de debate para promover el diálogo con los distintos sectores opositores."
+    "Priscila Santos, presidenta del comité de la UCR de Río Mayo y vicepresidenta del partido en Chubut, confirmó que será candidata a intendenta en 2027. Aseguró que está dispuesta a competir en una interna dentro de Despierta Chubut, ya sea contra el actual intendente, Gustavo Loyaute, o contra quien este designe para sucederlo.",
+    "«Yo no tengo miedo a la interna, estamos muy convencidos, estamos trabajando para esto y que sea lo que tenga que ser», afirmó. Explicó que Loyaute llegó a la intendencia por el justicialismo y luego se sumó al espacio del gobernador Ignacio Torres, y que entiende que el jefe comunal no buscaría otro mandato y podría dejar a alguien de su sector, aunque aclaró que eso todavía no está definido.",
+    "Santos participó de la reunión virtual convocada por el presidente de la UCR Chubut, Gerardo Merino, con los titulares de los comités departamentales, donde se analizaron los tiempos y la estrategia electoral. Allí se mencionó el 10 de enero como fecha estimativa para posibles internas, aunque todavía no hay un cronograma oficial.",
+    "La dirigente consideró que el adelantamiento de las elecciones obliga a acelerar las definiciones y sostuvo que Despierta Chubut permite integrar a distintos sectores. Dijo además que su equipo trabaja con recursos limitados y apuesta al contacto directo con los vecinos, y recordó que en la elección anterior su espacio ganó en Río Mayo por apenas un voto."
    ],
    "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2026/12/frente-renovador-suma-aliados-para-2027/"
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "meseta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-7-20-48-0-priscila-santos-ratifico-su-candidatura-en-rio-mayo-y-no-descarta-una-interna-en-despierta-chubut"
+  },
+  {
+   "id": "lago-puelo-el-bolson-temporada-verano-2027",
+   "sec": "turismo",
+   "ciudad": "Lago Puelo",
+   "tema": "Temporada de verano",
+   "lugar": "lado",
+   "titulo": "Lago Puelo y El Bolsón lanzaron juntos la Temporada de Verano 2027 desde el Cerro Amigo",
+   "bajada": "La presentación reunió a prestadores, prensa y vecinos, con la cordillera como marco y una cerveza premium elaborada entre tres empresas locales.",
+   "cuerpo": [
+    "Desde el balcón sur del Cerro Amigo se realizó el lanzamiento de la temporada turística de El Bolsón para el verano 2027, junto a la Municipalidad de Lago Puelo. El objetivo fue presentar a la prensa, los prestadores y la comunidad la propuesta de actividades, servicios y experiencias que ofrecerá la Comarca Andina.",
+    "Participaron empresas productivas locales: Helados Jauja, La Alazana Whisky y Cervecería Artesanal AWKA. Uno de los momentos destacados fue la presentación de Barrel Collaboration Series, una cerveza premium elaborada en conjunto por las tres firmas.",
+    "Después del acto, el agasajo a la prensa se hizo en GEN Restó & Drink, y los invitados recorrieron los tres espacios productivos participantes. La jornada cerró por la tarde en Don Terruño, Parrilla & Restobar, con degustación de cocina local.",
+    "Con esta acción, El Bolsón y Lago Puelo, junto a los demás municipios de la Comarca Andina, se posicionan como destino para el verano, con una oferta que combina naturaleza, producción local, gastronomía y bienestar."
+   ],
+   "foto": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "cordillera",
+   "origen": "https://www.eldiarioweb.com/2026/12/lago-puelo-y-el-bolson-lanzaron-juntos-la-temporada-de-verano-2027/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428347/sapiens/alerta_por_las_altas_temperaturas_como_evitar_el_agotamiento_y_golpes_de_calor",
-  "https://www.diariojornada.com.ar/428368/sapiens/ric_sadin_advierte_que_la_ia_amenaza_a_los_escritores",
-  "https://www.elchubut.com.ar/nacionales/2026-12-8-8-43-0-por-que-se-arma-el-arbol-de-navidad-el-8-de-diciembre",
-  "https://www.elchubut.com.ar/rawson/2026-12-7-20-20-0-un-piano-de-la-familia-real-sueca-se-incorpora-al-patrimonio-cultural",
-  "https://www.eldiarioweb.com/2026/12/abren-ofertas-para-explorar-diez-areas-de-gas-en-neuquen/",
-  "https://www.eldiarioweb.com/2026/12/se-busca-candidato/",
-  "https://www.madrynahora.com/puerto-madryn/deportivo-madryn-y-colon-ya-tienen-dias-y-horarios-confirmados-para-las-finales-por-el-ascenso/",
-  "https://canal12web.com/river-y-rosario-central-jugaran-la-final-del-torneo-clausura-este-sabado-a-las-19/",
-  "https://canal12web.com/deportivo-madryn-y-colon-definiran-el-ascenso-en-dos-finales-dias-y-horarios-confirmados/"
+  "https://www.elchubut.com.ar/regionales/2026-12-8-9-51-0-clima-en-chubut-como-estara-el-tiempo-este-feriado-8-de-diciembre",
+  "https://www.elchubut.com.ar/regionales/2026-12-8-9-29-0-emergencia-ignea-en-la-patagonia-las-multas-por-hacer-fuego-en-los-parques-nacionales-superan-los-2-millones",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-8-8-22-0-llega-a-netflix-la-pelicula-documental-sobre-el-redactor-de-discursos-de-martin-luther-king-jr",
+  "https://www.eldiarioweb.com/2026/12/el-ultimo-fin-de-semana-largo-del-ano-movilizo-399-290-millones/",
+  "https://www.madrynahora.com/chubut/fatal-vuelco-en-comodoro-un-joven-perdio-la-vida-en-el-camino-alternativo-roque-gonzalez/",
+  "https://www.madrynahora.com/argentina/river-y-rosario-central-ya-tienen-fecha-y-horario-para-la-final-del-torneo-clausura/",
+  "https://canal12web.com/el-gobernador-torres-participo-de-la-conmemoracion-del-dia-de-la-policia-en-esquel/",
+  "https://canal12web.com/como-se-presentara-el-clima-este-martes-feriado-en-chubut/",
+  "https://canal12web.com/temporal-con-lluvia-y-granizo-afecto-a-varias-provincias/",
+  "https://canal12web.com/barcelona-manchester-city-el-gran-duelo-de-una-jornada-cargada-de-champions-league/",
+  "https://cholilaonline.ar/2026/12/esquel-nacho-torres-y-taccetta-anunciaron-la-extension-de-la-red-de-agua-potable-en-valle-chico-y-baden-3.html",
+  "https://cholilaonline.ar/2026/12/69-aniversario-policia-del-chubut-ignacio-torres-esquel.html",
+  "https://cholilaonline.ar/2026/12/emergencia-ignea-patagonia-multas-fuego-parques-nacionales.html",
+  "https://cholilaonline.ar/2026/12/proyectan-una-brusca-caida-en-la-rentabilidad-de-las-aerolineas-para-2027-por-el-aumento-de-costos-y-combustible.html"
  ]
 }
