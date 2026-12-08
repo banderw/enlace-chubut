@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "km8-jornada-recreativa-chicos",
+   "fecha": "2026-12-08T13:07:22-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro garantizó el traslado gratuito de 80 chicos de Kilómetro 8 a una jornada recreativa",
+   "bajada": "Niños y adolescentes del barrio COMIPA viajaron en colectivo urbano hasta una chacra sobre la ruta 26, en el festejo de fin de año de una mutual barrial.",
+   "cuerpo": [
+    "La Secretaría de Servicios Públicos y Control de Concesiones de Comodoro Rivadavia, junto con la empresa del servicio urbano de pasajeros, garantizó el traslado gratuito de 80 chicos del barrio COMIPA, en Kilómetro 8, hasta una chacra sobre la ruta nacional 26.",
+    "La salida formó parte del festejo de cierre de año de la Asociación Mutual \"Con los Pies en el Barrio\", una entidad que ofrece espacios de contención, deporte y recreación a las infancias de la zona norte de la ciudad.",
+    "La secretaria de Servicios Públicos, Cintia Juárez, dijo que \"la conectividad urbana no solo une distintos sectores de Comodoro, sino que también acerca oportunidades\" y valoró el trabajo conjunto entre el Estado local, el sector privado y las organizaciones sociales."
+   ],
+   "arte": "ciudad",
+   "tema": "Inclusión"
+  },
+  {
+   "id": "madryn-ordena-uso-costero",
+   "fecha": "2026-12-08T13:07:21-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn proyecta ordenar el uso de la costa para cuidar las playas en verano",
+   "bajada": "El Municipio prepara esquemas de convivencia y presencia estatal en la franja costera ante la llegada de más visitantes. El intendente aclaró que no se busca restringir el acceso.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn proyecta esquemas de convivencia y presencia estatal en la costa ante la llegada de más público en los meses cálidos. El plan alcanza tanto a vecinos como a turistas que realizan actividades en las zonas recreativas habilitadas.",
+    "El intendente Gustavo Sastre aclaró que la meta no es limitar el acceso a las playas: \"Queremos que quienes elijan nuestras playas encuentren espacios cuidados, con reglas claras y condiciones adecuadas para disfrutar\". También llamó a los vecinos a sumarse al cuidado del litoral pensando en las próximas generaciones.",
+    "El objetivo es proteger la seguridad, la limpieza y la convivencia en áreas de alta concurrencia. En puntos como Playa Paraná y Kaiser conviven distintas formas de recreación con entornos naturales sensibles, por lo que el Municipio pidió respetar la normativa vigente, usar los lugares autorizados y colaborar con el cuidado ambiental."
+   ],
+   "arte": "playa",
+   "tema": "Temporada 2027"
+  },
+  {
+   "id": "duki-comodoro-14-marzo",
+   "fecha": "2026-12-08T13:07:20-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Duki tocará en Comodoro Rivadavia el 14 de marzo como parte de su gira por las 23 provincias",
+   "bajada": "El recital será en el Predio Ferial y es la única fecha en Chubut de \"Otra Noche en Argentina\", el recorrido federal del artista.",
+   "cuerpo": [
+    "Duki confirmó que llevará su gira nacional \"Otra Noche en Argentina\" a Comodoro Rivadavia. El espectáculo se realizará el 14 de marzo en el Predio Ferial y será la parada del artista en territorio chubutense.",
+    "La gira contempla una presentación en cada una de las 23 provincias. Según el cronograma difundido, las primeras fechas incluyen Ushuaia, Río Gallegos y Comodoro Rivadavia, y luego el recorrido seguirá por Bariloche, Neuquén, Santa Rosa, Palpalá, Salta, Tucumán y Santiago del Estero, entre otras ciudades.",
+    "La llegada del cantante representa una oportunidad para el movimiento cultural y turístico de la ciudad, ya que podría recibir público de distintas localidades de Chubut y de provincias cercanas. Los detalles de la venta de entradas se informarán por los canales oficiales de la gira y del artista."
+   ],
+   "arte": "escenario",
+   "tema": "Espectáculos",
+   "lugar": "lead"
+  },
+  {
+   "id": "ia-en-accion-cierre-esquel",
+   "fecha": "2026-12-08T13:07:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "\"IA en Acción\" cerró en Esquel un año de formación docente sobre inteligencia artificial",
+   "bajada": "El Ministerio de Educación realizó en la Universidad del Chubut el encuentro final del trayecto que, a lo largo del año, alcanzó a más de 500 docentes de toda la provincia.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través del Ministerio de Educación, realizó en Esquel el encuentro presencial de cierre de \"IA en Acción\", una propuesta de formación desarrollada junto a la especialista Melina Masnatta. La jornada se hizo en el auditorio de la Universidad del Chubut y reunió a docentes de Esquel y de otras localidades de la Comarca.",
+    "Participaron el subsecretario de Planeamiento y Políticas Educativas, Martín Larmeu, y el director de Tecnología Educativa, Ricardo Pavez. El trayecto contó con el apoyo de Aluar y combinó instancias virtuales y presenciales para todos los niveles y modalidades.",
+    "\"Este encuentro concluye esta etapa de formaciones que se fueron desarrollando a lo largo del año en todas las regiones de la provincia\", señaló Larmeu. Explicó que el objetivo es \"llegar a cada rincón de la provincia y a cada uno de los docentes\" con herramientas para usar las nuevas tecnologías, en especial la inteligencia artificial, tanto en la enseñanza como en el aprendizaje."
+   ],
+   "arte": "escuela",
+   "tema": "Educación",
+   "lugar": "lado"
+  },
+  {
    "id": "fin-de-semana-largo-chubut-turismo",
    "fecha": "2026-12-08T12:07:45-03:00",
    "sec": "turismo",
@@ -233,8 +295,7 @@
     "La dirigente consideró que el adelantamiento de las elecciones obliga a acelerar las definiciones y sostuvo que Despierta Chubut permite integrar a distintos sectores. Dijo además que su equipo trabaja con recursos limitados y apuesta al contacto directo con los vecinos, y recordó que en la elección anterior su espacio ganó en Río Mayo por apenas un voto."
    ],
    "arte": "meseta",
-   "tema": "Elecciones 2027",
-   "lugar": "lead"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "frente-renovador-chusoto-alianza-2027",
@@ -371,8 +432,7 @@
     "Desde el Ejecutivo destacaron que la llegada de visitantes internacionales mueve a prestadores turísticos, agencias de viajes, transportistas, comercios, locales gastronómicos y empresas de servicios portuarios, y que se trabaja para consolidar a Chubut dentro de los itinerarios internacionales de cruceros."
    ],
    "arte": "mar",
-   "tema": "Cruceros",
-   "lugar": "lado"
+   "tema": "Cruceros"
   },
   {
    "id": "velada-gala-ballet-municipal-madryn-20-anios",
@@ -1312,68 +1372,6 @@
    ],
    "arte": "ciudad",
    "tema": "Policía del Chubut"
-  },
-  {
-   "id": "orcas-madryn-cinco-medallas-mundial-salvamento",
-   "fecha": "2026-12-07T15:07:23-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Dos deportistas de Puerto Madryn ganaron cinco medallas en el Mundial de Salvamento Deportivo",
-   "bajada": "Laura Horacio y Adrián Escalante, del Club Orcas, lograron dos de oro y tres de plata en la categoría Máster en Sudáfrica.",
-   "cuerpo": [
-    "Laura Verónica Horacio y Eduardo Adrián Escalante, deportistas del Club Social y Deportivo Orcas de Puerto Madryn, tuvieron una destacada actuación en el Campeonato Mundial de Salvamento Deportivo de Sudáfrica 2026.",
-    "Entre los dos ganaron cinco medallas Máster, en las modalidades Indoor y Outdoor: dos de oro y tres de plata. Participaron en 31 pruebas de piscina, mar y arena y sumaron unos 298 puntos para la Federación Argentina de Salvamento Acuático.",
-    "Con esos resultados, los deportistas patagónicos llevaron los colores de Puerto Madryn, Chubut y Argentina al escenario mundial."
-   ],
-   "arte": "playa",
-   "tema": "Salvamento deportivo"
-  },
-  {
-   "id": "pecom-monitoreos-expediente-miercoles",
-   "fecha": "2026-12-07T15:07:22-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: el Municipio pondrá a disposición el expediente de monitoreos el miércoles",
-   "bajada": "Una funcionaria municipal admitió fallas de comunicación y dijo que el aire se mantuvo por debajo de los valores preventivos, mientras el arroyo La Mata registra pH bajo.",
-   "cuerpo": [
-    "La funcionaria municipal Mrla reconoció fallas en la comunicación oficial durante la emergencia y anunció que las actas, informes y monitoreos vinculados al siniestro estarán impresos, certificados y a disposición de la comunidad en un expediente administrativo el miércoles.",
-    "Según los datos preliminares de las mediciones del 3 y 4 de diciembre, la calidad del aire quedó por debajo de los valores preventivos. Las muestras marinas mostraron niveles de pH dentro de lo esperado, aunque los análisis completos de agua y suelo concluirán en los próximos días. Rada Tilly tomó siete muestras en sus playas.",
-    "En el arroyo La Mata se detectaron valores de pH bajos, bajo seguimiento técnico, en un cauce con antecedentes de contaminación por cromo de casi 40 años. Las intimaciones y los requisitos técnicos ya fueron notificados a las partes vinculadas con el control y la contingencia.",
-    "En el plano judicial, el intendente Othar anunció que el Municipio presentará una denuncia contra la empresa y actuará como querellante en la causa."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "pecom-demanda-ambiental-arroyo-la-mata",
-   "fecha": "2026-12-07T15:07:21-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Presentan una demanda ambiental contra PECOM por el incendio y el arroyo La Mata",
-   "bajada": "Un vecino de Rada Tilly pidió medidas urgentes para evitar que se agrave la contaminación y reclamó que la empresa entregue documentación en cinco días.",
-   "cuerpo": [
-    "Un vecino de Rada Tilly, Acevedo, presentó una demanda ambiental ordinaria contra PECOM por el incendio ocurrido entre la noche del 2 y la madrugada del 3 de diciembre y por el impacto en el arroyo La Mata y la zona costera. El escrito pide medidas urgentes, incluso antes de que se corra traslado de la demanda.",
-    "El planteo exige que la empresa entregue en cinco días información sobre las causas del siniestro, las sustancias almacenadas y los efluentes que salieron del predio, la comunicación formal del incidente, el plan de contingencia y las habilitaciones, las medidas de mitigación y muestreos realizados, y el seguro ambiental obligatorio.",
-    "Si la recomposición física resultara técnicamente imposible, la demanda propone una indemnización sustitutiva destinada al Fondo de Compensación Ambiental. También pide informes semanales de monitoreos de agua, sedimentos y aire, la preservación de bitácoras, alarmas y cámaras, y un reconocimiento judicial del arroyo.",
-    "El demandante invoca su condición de vecino de Rada Tilly desde hace más de 20 años, afectado por la recomendación municipal de no ingresar al mar al comienzo de la temporada de verano, y solicita que el trámite sea gratuito."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "comodoro-almar-comodis-sahumerios",
-   "fecha": "2026-12-07T14:07:42-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Almar Comodis: el emprendimiento de sahumerios del Centro de Día de Comodoro",
-   "bajada": "Nació en un taller de reciclado, ya superó los 4.000 sahumerios y busca mejorar la autonomía y la inserción laboral de sus nueve participantes.",
-   "cuerpo": [
-    "\"Almar Comodis\" es un microemprendimiento que nació en el Centro de Día de la Dirección General de Promoción de Derechos para Personas con Discapacidad, de la Secretaría de Desarrollo Humano del Municipio de Comodoro. Empezó como un ejercicio en un taller de reciclado, con bombitas de humo de lavanda y romero, y ya superó los 4.000 sahumerios.",
-    "El taller, dirigido por la tallerista Susana Domínguez, reúne a nueve participantes que producen en forma semanal. El proceso es artesanal: se amasa la mezcla, se trabaja cada varilla, se deja secar dos días y luego se sumerge en esencias como citronela, lavanda o sándalo antes de empacar. Cada integrante colabora según sus posibilidades, ya sea elaborando, perfumando, empaquetando o vendiendo.",
-    "\"Este espacio les permite explotar las habilidades que ellos tienen, trabajar la autonomía y la seguridad laboral\", dijo la profesora de arteterapia Vanesa Henning. La directora del área, la trabajadora social Luciana Bordón, contó que el año pasado hubo una prueba piloto y que este año el grupo está más afianzado. En mayo el emprendimiento superó la fiscalización de la Secretaría de Cultura e ingresó al registro municipal de artesanos."
-   ],
-   "arte": "ciudad",
-   "tema": "Inclusión"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
