@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "tortola-frente-madryn-despierta-chubut",
+   "fecha": "2026-12-08T08:06:41-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Tórtola: Despierta Chubut trabaja en un frente amplio para discutir el desarrollo de Madryn",
+   "bajada": "El secretario de Planificación dijo que dialogan con sectores del radicalismo, el PRO y algunos libertarios, y que no se discuten candidaturas.",
+   "cuerpo": [
+    "El secretario de Planificación de Chubut, Hernán Tórtola, habló del armado de un frente que encabeza Despierta Chubut junto a distintos espacios políticos de Puerto Madryn. No mencionó candidaturas, pero aseguró que su vocación está firme y que acompañará desde el rol que le toque.",
+    "«Queremos armar un frente lo más homogéneo posible», explicó, y detalló que conversan con el sector del sastrismo, los radicales, el PRO y algunos libertarios. La idea, dijo, es salir de la discusión pendular entre peronismo y antiperonismo o radicalismo y antirradicalismo, y debatir cómo crecer entre todos.",
+    "Su nombre suena desde hace semanas como posible candidato a viceintendente o primer concejal, aunque son especulaciones a pocas semanas del cierre de listas. Tórtola afirmó que si su figura sirve la acompañará y que, si surge otra más convocante por consenso del frente, también la apoyará: la definición, sostuvo, se resuelve por quién mide mejor y cuenta con el respaldo del conjunto."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "madryn-agencias-cruceristas-pool",
+   "fecha": "2026-12-08T08:06:40-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Cambia la atención a cruceristas en Madryn: varias agencias se retiraron del Pool y tendrán mostrador propio",
+   "bajada": "El Pool de Agencias sigue con 16 integrantes y unas ocho empresas ofrecerán sus servicios por separado; el cambio se verá el viernes con el Majestic Princess.",
+   "cuerpo": [
+    "Se modificó la recepción de cruceristas en el Playón Recreativo de Puerto Madryn. Hasta ahora todas las agencias habilitadas se presentaban en conjunto; ahora unas ocho empresas ofrecen sus servicios de manera particular.",
+    "Saúl Cruz, prestador turístico de Cuyuncó, explicó que el Pool sigue funcionando con 16 integrantes y que las agencias que se fueron deben tener su propio mostrador: habrá alrededor de 11, con dos personas por agencia y sin poder moverse del lugar. El Pool, en tanto, trabaja con ocho personas arriba y abajo del puerto.",
+    "Según Cruz, la decisión llegó días antes del primer crucero, por lo que la Municipalidad tuvo que dictar rápido una nueva disposición. El movimiento se hará visible el viernes 11 con la llegada del Majestic Princess, que traerá a más de 4.000 personas, y el prestador anticipó que el esquema volverá a modificarse el año próximo."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros"
+  },
+  {
+   "id": "madryn-luminarias-led-barrios",
+   "fecha": "2026-12-08T08:06:39-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn avanza con el recambio a luminarias led en distintos barrios",
+   "bajada": "El equipo de Alumbrado trabaja en simultáneo en varios sectores de la ciudad; los nuevos artefactos dan más luz y duran más que los de sodio.",
+   "cuerpo": [
+    "En la calle Entre Ríos del barrio Gobernador Fontana, el equipo de Alumbrado instala nuevas luminarias led. La tarea se realiza al mismo tiempo en distintos barrios y también alcanza plazas, espacios comunes y las principales arterias.",
+    "El Plan de Modernización de Alumbrado se articula entre la Municipalidad, la Cooperativa y las fuerzas de seguridad. Las prioridades son los puestos de control policial y las paradas de taxis y colectivos, además de las instituciones educativas: ya se colocaron unidades en el corredor escolar de la Escuela Municipal N°1 «Víctor Morón», en la zona norte.",
+    "Los nuevos artefactos aportan mayor potencia lumínica que los de sodio, tienen una vida útil más larga y mejoran la eficiencia energética del sistema."
+   ],
+   "arte": "ciudad",
+   "tema": "Alumbrado Madryn"
+  },
+  {
+   "id": "viking-jupiter-primera-recalada-madryn",
+   "fecha": "2026-12-08T08:06:38-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Viking Jupiter inauguró en Puerto Madryn la temporada de cruceros con 1.368 personas a bordo",
+   "bajada": "El buque llegó desde Montevideo y concretó la primera de sus seis recaladas previstas en la provincia durante la temporada 2026-2027.",
+   "cuerpo": [
+    "El buque de pasajeros Viking Jupiter amarró este lunes minutos antes de las 7 en el lado norte del Muelle Comandante Luis Piedra Buena, en Puerto Madryn. Venía de Montevideo, Uruguay, con 901 pasajeros y 467 tripulantes, un total de 1.368 personas.",
+    "La recalada fue la primera de las seis que la embarcación tiene programadas en Chubut durante la Temporada de Cruceros 2026-2027 y fue recibida por la Administración Portuaria de Puerto Madryn (APPM), dependiente del Gobierno provincial.",
+    "Desde el Ejecutivo destacaron que la llegada de visitantes internacionales mueve a prestadores turísticos, agencias de viajes, transportistas, comercios, locales gastronómicos y empresas de servicios portuarios, y que se trabaja para consolidar a Chubut dentro de los itinerarios internacionales de cruceros."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros",
+   "lugar": "lado"
+  },
+  {
    "id": "velada-gala-ballet-municipal-madryn-20-anios",
    "fecha": "2026-12-08T07:07:00-03:00",
    "sec": "ultimas",
@@ -215,8 +276,7 @@
     "Durante todo el verano, el anfiteatro tendrá artistas locales los viernes, sábados y domingos, de 20 a 1.30. Tamame explicó que los horarios respetan las ordenanzas vigentes y facilitan el regreso de los asistentes con las empresas de transporte."
    ],
    "arte": "playa",
-   "tema": "Temporada 2027",
-   "lugar": "lado"
+   "tema": "Temporada 2027"
   },
   {
    "id": "trevelin-choque-costanera-auto-incendiado",
@@ -1306,70 +1366,6 @@
    ],
    "arte": "cordillera",
    "tema": "El Niño"
-  },
-  {
-   "id": "esquel-disparos-centro-adolescente-detenido",
-   "fecha": "2026-12-07T11:07:00-03:00",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: detienen a un adolescente de 16 años por disparar un revólver en pleno centro",
-   "bajada": "El episodio ocurrió el domingo a la noche en Ameghino y Sarmiento. El otro joven involucrado, de 17 años, no resultó herido.",
-   "cuerpo": [
-    "Una pelea entre adolescentes terminó a los tiros el domingo, cerca de las 21:30, en la esquina de las avenidas Ameghino y Sarmiento, en el centro de Esquel.",
-    "Un chico de 17 años denunció que otro, de 16, sacó un revólver, le apuntó y disparó sin alcanzarlo. Según su relato, en un forcejeo logró quitarle el arma.",
-    "Una sargento que estaba de franco advirtió la situación y pidió apoyo. Los policías encontraron el revólver en la vía pública y lo secuestraron.",
-    "La fiscal de turno dispuso que el adolescente de 16 años permaneciera detenido hasta la audiencia de control. La causa se encuadró en principio como abuso de armas y portación ilegítima de arma de fuego."
-   ],
-   "arte": "noche",
-   "tema": "Armas de fuego"
-  },
-  {
-   "id": "ventas-minoristas-pyme-noviembre-2026",
-   "fecha": "2026-12-07T11:06:59-03:00",
-   "sec": "nacionales",
-   "ciudad": "Argentina",
-   "titulo": "Las ventas minoristas de las pymes cayeron 1,2% en noviembre",
-   "bajada": "En la comparación desestacionalizada con octubre hubo una mejora de 0,8%, pero en los once meses del año el sector acumula una baja de 1,9%.",
-   "cuerpo": [
-    "Las ventas de los comercios minoristas pyme bajaron 1,2% en términos reales durante noviembre. Frente a octubre, sin factores estacionales, la actividad creció 0,8%, aunque el acumulado del año quedó 1,9% en rojo.",
-    "El consumo se mantuvo cauteloso: las familias acotaron el gasto cotidiano y reservaron dinero para las fiestas. La demanda se concentró en productos esenciales y compras de bajo monto, mientras que los límites de las tarjetas postergaron las adquisiciones más grandes.",
-    "El 52,1% de los comerciantes consultados dijo que su situación no cambió respecto de un año atrás, el 39,7% que empeoró y el 8,2% que mejoró.",
-    "De cara a los próximos 12 meses, un 44,3% espera seguir igual y otro 44,3% prevé una mejora. El 53,8% considera que no es un buen momento para invertir."
-   ],
-   "arte": "ciudad",
-   "tema": "Consumo"
-  },
-  {
-   "id": "menna-cruzo-a-luque-por-incendio-pecom",
-   "fecha": "2026-12-07T11:06:58-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Menna cruzó a Luque por las críticas al Gobierno tras el incendio en PECOM",
-   "bajada": "El vicegobernador recordó episodios ambientales de 2015 y 2016 en Comodoro y aseguró que la Provincia será querellante en la causa por contaminación.",
-   "cuerpo": [
-    "El vicegobernador Gustavo Menna cuestionó en sus redes sociales las críticas de Juan Pablo Luque al Gobierno provincial por el incendio en la planta de PECOM.",
-    "Recordó el derrame de más de 2.000 metros cúbicos de crudo por el colapso de un tanque en una planta de YPF en Km. 9, en agosto de 2015, cuando Luque era concejal. También mencionó el escape de gases tóxicos de julio de 2016 en la misma planta, cuando Luque era viceintendente. \"Nada pasó\", afirmó.",
-    "Sobre el hecho actual, sostuvo que el Gobierno provincial \"activó todas sus áreas y asumirá el rol de querellante en la causa penal por contaminación\".",
-    "Menna defendió además la presencia del gobernador Ignacio Torres y criticó a quienes, según dijo, intentan usar una situación grave \"para hacer política barata\"."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "vecinales-comodoro-estudios-ambientales-pecom",
-   "fecha": "2026-12-07T11:06:57-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Vecinales de Comodoro exigen estudios ambientales por el incendio en PECOM",
-   "bajada": "Convocaron a una conferencia este lunes a las 11 para pedir información sobre las sustancias afectadas y las tareas de remediación.",
-   "cuerpo": [
-    "Asociaciones vecinales de Comodoro Rivadavia, encabezadas por la del barrio Stella Maris, convocaron para este lunes a las 11 una conferencia en la sede de Florencio Peinipil y Saavedra Lamas.",
-    "Buscan impulsar un pedido colectivo de información pública sobre el siniestro que afectó al arroyo La Mata y al sector costero. Quieren saber qué materiales se quemaron, qué resultados arrojaron los estudios ambientales, qué medidas de contención se aplicaron y cuál es el destino de los residuos.",
-    "Además, adelantaron que pedirán una reunión con el gobernador Ignacio Torres. La iniciativa cuenta con el apoyo de al menos nueve vecinales: Don Bosco, Palazzo, Standard Norte, Laprida, Bella Vista Sur, Cerro de la Cruz, Rodríguez Peña, San Isidro y Malvinas Argentinas.",
-    "\"Este no es un reclamo individual ni exclusivo del barrio Stella Maris. Es una preocupación que involucra a Comodoro Rivadavia\", señalaron."
-   ],
-   "arte": "humo",
-   "tema": "Incendio en PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
