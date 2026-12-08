@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "gaiman-elecciones-ferrero-expectativas",
+   "fecha": "2026-12-08T01:06:52-03:00",
+   "sec": "politica",
+   "ciudad": "Gaiman",
+   "titulo": "Ferrero espera buena participación en las elecciones del domingo en Gaiman y no confirmó si competirá en marzo",
+   "bajada": "El intendente y candidato de Despierta Chubut dijo que su postulación es un compromiso por un año y que aún no definió si buscará un nuevo mandato el 21 de marzo.",
+   "cuerpo": [
+    "Raúl Ferrero, intendente de Gaiman y candidato de Despierta Chubut, habló de las elecciones municipales del domingo 13 de diciembre, en las que se elegirá a quien complete el mandato en la localidad. Dijo que percibe una respuesta favorable de los vecinos y estimó que la participación podría alcanzar al menos el 71% de la última elección municipal. \"Yo prefería que lo primero fuera que la gente concurra a votar; después, por quién vota\", expresó.",
+    "Ferrero contó que inicialmente no pensaba ser candidato y que había asumido la conducción del Ejecutivo según la Carta Orgánica, y que luego aceptó la postulación por el pedido de vecinos y familiares del exintendente. Sobre el 21 de marzo, cuando Gaiman elegirá intendente por cuatro años, aclaró que no tiene definida su participación: \"Mi compromiso fue por un año\".",
+    "También defendió adherir al calendario electoral provincial del 21 de marzo, una iniciativa que deberá tratar el Concejo Deliberante, para evitar una convocatoria municipal por separado y reducir costos.",
+    "Entre sus prioridades para completar el mandato mencionó la infraestructura y los servicios: las obras de gas y cloacas previstas para Bryn Gwyn, el adoquinado del barrio Docente, una obra provincial de unos 2.000 millones de pesos, y las gestiones por el puente sobre el río Chubut, aunque reconoció que su ejecución excedería el plazo de un año."
+   ],
+   "arte": "valle",
+   "tema": "Elecciones Gaiman",
+   "lugar": "lado"
+  },
+  {
+   "id": "madryn-colon-final-fechas-var",
+   "fecha": "2026-12-08T01:06:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn y Colón ya tienen fecha y hora para la final del Reducido: habrá VAR en los dos partidos",
+   "bajada": "La ida será el domingo 13 a las 20 en Santa Fe y la vuelta el sábado 19, también a las 20, en el estadio Abel Sastre de Puerto Madryn.",
+   "cuerpo": [
+    "Quedaron confirmados los días y horarios de la final del Reducido de la Primera Nacional, que otorga el segundo ascenso a la Liga Profesional. Deportivo Madryn visitará a Colón de Santa Fe el domingo 13 de diciembre desde las 20 en el estadio Brigadier López, conocido como el \"Cementerio de los Elefantes\".",
+    "La revancha se jugará el sábado 19 a las 20 en el Abel Sastre, de Puerto Madryn, porque el Aurinegro terminó mejor ubicado en la fase regular. A diferencia de la final que el club jugó el año pasado ante Estudiantes de Río Cuarto, esta vez habrá VAR en los dos encuentros.",
+    "La serie no otorga ventaja deportiva por la posición ni cuenta el gol de visitante: si el global termina igualado, el ascenso se definirá por penales. El ganador se sumará a Godoy Cruz en la Liga Profesional. La terna arbitral para el partido de Santa Fe se conocerá el miércoles."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lead"
+  },
+  {
    "id": "media-maraton-pueblo-de-luis-trelew",
    "fecha": "2026-12-08T00:06:26-03:00",
    "sec": "deportes",
@@ -383,8 +416,7 @@
     "Taccetta sostuvo que el convenio \"nos permite seguir avanzando con obras que mejoran la calidad de vida de los vecinos\" y que tener la planta en la ciudad \"nos va a permitir planificar y concretar más cuadras de pavimento\"."
    ],
    "arte": "ruta",
-   "tema": "Obras públicas",
-   "lugar": "lado"
+   "tema": "Obras públicas"
   },
   {
    "id": "regimen-formacion-pesquera-5000-puestos",
@@ -401,8 +433,7 @@
    ],
    "arte": "mar",
    "gacetilla": true,
-   "tema": "Pesca",
-   "lugar": "lead"
+   "tema": "Pesca"
   },
   {
    "id": "boxeo-capacitacion-rawson-federacion",
@@ -1334,37 +1365,6 @@
    ],
    "arte": "escuela",
    "tema": "Educación"
-  },
-  {
-   "id": "bomberos-rawson-capacitacion-rcp-dea-11-diciembre",
-   "fecha": "2026-12-07T04:06:49-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Bomberos de Rawson dará el 11 de diciembre la última capacitación del año en RCP y uso del DEA",
-   "bajada": "La jornada es abierta a la comunidad, no requiere conocimientos previos y tiene cupo para 30 personas.",
-   "cuerpo": [
-    "Los Bomberos Voluntarios de Rawson realizarán el viernes 11 de diciembre, a las 15, una nueva jornada de capacitación en Reanimación Cardiopulmonar (RCP) y uso del Desfibrilador Externo Automático (DEA). Será en el cuartel y se trata de la última del año sobre estas prácticas.",
-    "El instructor será el Suboficial Mayor Iván Sánchez. Los asistentes podrán aprender y actualizar las maniobras de RCP, el manejo correcto del DEA y los números de emergencia. Los cupos son limitados: 30 participantes.",
-    "Desde la institución informaron que la inscripción se hace mediante el código QR que difunden en sus redes sociales, y que se entregarán certificados de participación a quienes completen la capacitación. La propuesta busca que más vecinos sepan cómo actuar ante una emergencia, ya que una intervención rápida puede ser determinante para salvar una vida."
-   ],
-   "arte": "ciudad",
-   "tema": "Bomberos"
-  },
-  {
-   "id": "miradas-que-conectan-casa-del-chubut",
-   "fecha": "2026-12-07T03:06:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "«Miradas que Conectan»: la muestra del Centro de Día Nicadpi llegó a la Casa del Chubut",
-   "bajada": "La exposición, realizada junto a seis artistas plásticos chubutenses, promueve la inclusión de personas con discapacidad a través del arte y puede visitarse todo diciembre.",
-   "cuerpo": [
-    "En la Casa del Chubut, en Buenos Aires, se inauguró «Miradas que Conectan», una muestra desarrollada por el Centro de Día Nicadpi, de Trelew, junto a seis artistas plásticos de la provincia: Celia Gómez, Diego Iberlucea, Karen Nasuti, Olga Cretón, Ezequiel Domínguez (U MUDA) y Diego Corso Muscia.",
-    "La propuesta colectiva busca promover la inclusión, la participación comunitaria y la expresión cultural de las personas con discapacidad. Puede visitarse durante todo diciembre, de lunes a viernes de 9 a 17, con entrada libre y gratuita, en Sarmiento 1172, a metros del Obelisco.",
-    "La directora de Nicadpi, Liliana Sauter, destacó la importancia de generar espacios de expresión y sostuvo que «visibilizar es necesario, pero no suficiente»: reclamó políticas públicas sostenidas, recursos adecuados y continuidad de apoyos para las personas con discapacidad y sus familias.",
-    "Sauter agradeció al equipo y a los concurrentes de Nicadpi, a las familias, a la comisión directiva, a la Casa del Chubut y su director, Federico Puratich, y al Centro Cultural Provincial por hacer posible llevar la muestra hasta Buenos Aires."
-   ],
-   "arte": "escenario",
-   "tema": "Discapacidad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

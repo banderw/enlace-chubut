@@ -1,30 +1,53 @@
 {
  "notas": [
   {
-   "id": "media-maraton-pueblo-de-luis-trelew",
+   "id": "madryn-colon-final-fechas-var",
    "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Atletismo",
-   "titulo": "Trelew cierra el año deportivo con la Media Maratón del Pueblo de Luis el 20 de diciembre",
-   "bajada": "La prueba de ruta tendrá un circuito principal de 21 kilómetros y distancias alternativas de 10K, 5K y una caminata de 2K.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "lugar": "lead",
+   "titulo": "Madryn y Colón ya tienen fecha y hora para la final del Reducido: habrá VAR en los dos partidos",
+   "bajada": "La ida será el domingo 13 a las 20 en Santa Fe y la vuelta el sábado 19, también a las 20, en el estadio Abel Sastre de Puerto Madryn.",
    "cuerpo": [
-    "El domingo 20 de diciembre las calles de Trelew recibirán una nueva edición de la tradicional Media Maratón del Pueblo de Luis, que cerrará las actividades deportivas del año en la ciudad.",
-    "La competencia se disputará en modalidad de ruta y su atractivo central será el recorrido de 21 kilómetros. Para sumar a corredores de distintos niveles, habrá además circuitos de 10K y 5K, y una caminata participativa de 2 kilómetros.",
-    "La organización está a cargo de Eventos Deportivos Trelew, con el respaldo de la Municipalidad de Trelew a través de su Coordinación de Deportes. La prueba suele reunir a atletas de distintos puntos de la Patagonia."
+    "Quedaron confirmados los días y horarios de la final del Reducido de la Primera Nacional, que otorga el segundo ascenso a la Liga Profesional. Deportivo Madryn visitará a Colón de Santa Fe el domingo 13 de diciembre desde las 20 en el estadio Brigadier López, conocido como el \"Cementerio de los Elefantes\".",
+    "La revancha se jugará el sábado 19 a las 20 en el Abel Sastre, de Puerto Madryn, porque el Aurinegro terminó mejor ubicado en la fase regular. A diferencia de la final que el club jugó el año pasado ante Estudiantes de Río Cuarto, esta vez habrá VAR en los dos encuentros.",
+    "La serie no otorga ventaja deportiva por la posición ni cuenta el gol de visitante: si el global termina igualado, el ascenso se definirá por penales. El ganador se sumará a Godoy Cruz en la Liga Profesional. La terna arbitral para el partido de Santa Fe se conocerá el miércoles."
    ],
-   "foto": "corredores",
+   "foto": "futbol",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "cancha",
-   "origen": "https://cholilaonline.ar/2026/12/media-maraton-del-pueblo-de-luis-en-trelew.html"
+   "origen": "https://www.diariojornada.com.ar/428402/deportes/confirmado_dia_y_horario_de_las_finales"
+  },
+  {
+   "id": "gaiman-elecciones-ferrero-expectativas",
+   "sec": "politica",
+   "ciudad": "Gaiman",
+   "tema": "Elecciones Gaiman",
+   "titulo": "Ferrero espera buena participación en las elecciones del domingo en Gaiman y no confirmó si competirá en marzo",
+   "bajada": "El intendente y candidato de Despierta Chubut dijo que su postulación es un compromiso por un año y que aún no definió si buscará un nuevo mandato el 21 de marzo.",
+   "cuerpo": [
+    "Raúl Ferrero, intendente de Gaiman y candidato de Despierta Chubut, habló de las elecciones municipales del domingo 13 de diciembre, en las que se elegirá a quien complete el mandato en la localidad. Dijo que percibe una respuesta favorable de los vecinos y estimó que la participación podría alcanzar al menos el 71% de la última elección municipal. \"Yo prefería que lo primero fuera que la gente concurra a votar; después, por quién vota\", expresó.",
+    "Ferrero contó que inicialmente no pensaba ser candidato y que había asumido la conducción del Ejecutivo según la Carta Orgánica, y que luego aceptó la postulación por el pedido de vecinos y familiares del exintendente. Sobre el 21 de marzo, cuando Gaiman elegirá intendente por cuatro años, aclaró que no tiene definida su participación: \"Mi compromiso fue por un año\".",
+    "También defendió adherir al calendario electoral provincial del 21 de marzo, una iniciativa que deberá tratar el Concejo Deliberante, para evitar una convocatoria municipal por separado y reducir costos.",
+    "Entre sus prioridades para completar el mandato mencionó la infraestructura y los servicios: las obras de gas y cloacas previstas para Bryn Gwyn, el adoquinado del barrio Docente, una obra provincial de unos 2.000 millones de pesos, y las gestiones por el puente sobre el río Chubut, aunque reconoció que su ejecución excedería el plazo de un año."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "valle",
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-7-20-50-0-ferrero-espera-una-buena-participacion-en-las-elecciones-del-domingo-en-gaiman-y-no-confirmo-si-sera-candidato-en-marzo"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-7-20-56-0-torres-presento-un-proyecto-para-fortalecer-la-industria-pesquera-mediante-la-capacitacion-de-trabajadores",
-  "https://www.elchubut.com.ar/regionales/2026-12-7-20-55-0-biss-firmo-la-adhesion-de-rawson-a-las-elecciones-del-21-de-marzo",
-  "https://www.elchubut.com.ar/regionales/2026-12-7-20-53-0-torres-inauguro-la-red-de-agua-en-esquel-para-500-familias",
-  "https://www.elchubut.com.ar/regionales/2026-12-7-20-52-0-municipio-de-trelew-continua-con-la-construccion-de-cordones-cuneta-en-el-barrio-corradi",
-  "https://cholilaonline.ar/2026/12/clima-comodoro-rada-tilly-24c-8-diciembre.html",
-  "https://cholilaonline.ar/2026/12/otra-noche-en-argentina-duki-gira-23-provincias-comodoro.html",
-  "https://cholilaonline.ar/2026/12/alarma-liquido-desconocido-en-comodoro-rivadavia.html"
+  "https://www.diariojornada.com.ar/428395/deportes/boca_y_talleres_se_miden_por_la_final_del_clausura_de_reserva",
+  "https://www.diariojornada.com.ar/428400/magazine/donan_un_piano_que_pertenecio_a_un_principe_sueco",
+  "https://www.diariojornada.com.ar/428389/magazine/chubut_ya_tiene_representantes_para_jesus_maria_2027",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-8-0-42-0-salio-el-trailer-de-la-nueva-pelicula-de-los-simpsons-con-un-guino-a-los-vengadores",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-8-0-18-0-angel-de-brito-develo-quienes-serian-los-invitados-del-ultimo-programa-de-mirtha-legrand",
+  "https://www.elchubut.com.ar/regionales/2026-12-7-20-51-0-cuatro-hospitales-de-chubut-obtuvieron-el-reconocimiento-de-establecimiento-de-salud-comprometido-con-la-calidad",
+  "https://cholilaonline.ar/2026/12/detienen-en-chile-taxista-trafico-ketamina-argentina.html",
+  "https://cholilaonline.ar/2026/12/brutal-choque-en-trevelin-auto-incendio-costanera.html",
+  "https://cholilaonline.ar/2026/12/destino-aguinaldo-deudas-vacaciones-compra-dolares.html",
+  "https://cholilaonline.ar/2026/12/destino-del-aguinaldo-deudas-vacaciones-dolares.html"
  ]
 }
