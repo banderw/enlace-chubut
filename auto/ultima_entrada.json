@@ -1,47 +1,85 @@
 {
  "notas": [
   {
-   "id": "cambios-jefaturas-policia-unidad-regional-trelew",
+   "id": "trevelin-choque-costanera-auto-incendiado",
    "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policía del Chubut",
-   "lugar": "lado",
-   "titulo": "Cambios en la Policía de Trelew: Calfuquir será subjefe de la Unidad Regional y Liñán asume la Comisaría Primera",
-   "bajada": "La Jefatura de Policía oficializó una nueva distribución de jefes en dependencias de la Unidad Regional de Trelew y otras comisarías de la zona.",
+   "ciudad": "Trevelin",
+   "tema": "Tránsito Trevelin",
+   "titulo": "Trevelin: un choque en avenida Independencia dejó dos heridos y un auto incendiado",
+   "bajada": "El impacto ocurrió cerca de las 9 de este lunes en la esquina con la Costanera Dr. Raúl Alfonsín. Los dos conductores estarían fuera de peligro.",
    "cuerpo": [
-    "Se confirmaron los cambios en las jefaturas de distintas dependencias policiales de la jurisdicción de la Unidad Regional de Trelew. El comisario mayor Ulises Calfuquir será segundo jefe de la Regional, junto a la comisaria mayor Silvana Evans, designada recientemente al frente de la unidad. La comisaria Noelia Liñán será la nueva titular de la Comisaría Primera.",
-    "El comisario Franco Capone pasará a conducir la sección Operaciones de la Regional y dejará la Comisaría Cuarta, que ocupará el comisario Donaldo Correa, hasta ahora jefe de la Segunda. En la Segunda irá el comisario Leonardo Miñán, que venía de la Primera. Néstor Pinilla continúa en la Comisaría Tercera y Mario Galván en la Alcaidía.",
-    "A Drogas Peligrosas y Leyes Especiales de Trelew llegará desde Comodoro Rivadavia el comisario Nelson Devis. En Gaiman sigue el comisario Guillermo Lacanette; el comisario Oscar Gauna pasará de Paso de Indios a ser segundo jefe de la Cuarta, y Jonatan Javier Flores dejará la comisaría de Dolavon para encabezar la de Las Plumas.",
-    "Además, la subcomisaria Hilen Denise Dlugapolsky pasará de la comisaría de Dique Florentino Ameghino a la de 28 de Julio, la principal Mónica Quijón será la nueva jefa de la Comisaría de la Mujer de Trelew y la oficial principal Ariadna Maliqueo conducirá la División Búsqueda de Personas."
+    "Un Volkswagen Gol y una Ford EcoSport colisionaron este lunes por la mañana en la intersección de la avenida Independencia y la calle Costanera Dr. Raúl Alfonsín, en Trevelin.",
+    "Tras el impacto, el Gol perdió su trayectoria, salió de la calzada, cayó hacia el sector de la Costanera y se incendió.",
+    "Su conductor fue trasladado primero al hospital de Trevelin y luego derivado a Esquel para recibir atención. El conductor de la EcoSport, un hombre de unos 73 años, fue llevado también al hospital local por el estado de shock que presentaba.",
+    "Según los primeros datos, ambos conductores estarían fuera de peligro."
    ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-7-20-37-0-calfuquir-sera-el-subjefe-de-la-ur-trelew-y-la-comisario-linan-comandara-la-comisaria-1"
+   "foto": "accidente",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-7-20-36-0-fuerte-choque-con-dos-heridos-y-un-vehiculo-prendido-fuego"
   },
   {
-   "id": "esquel-disparo-adolescentes-revolver-secuestrado",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "tema": "Policiales Esquel",
-   "titulo": "Esquel: un adolescente de 16 años quedó detenido tras un disparo en el centro y la Policía secuestró un revólver",
-   "bajada": "El hecho ocurrió el domingo a la noche en Ameghino y Sarmiento; no hubo heridos y la fiscalía investiga abuso de armas y portación ilegítima.",
+   "id": "playa-union-temporada-verano-2027-artistas",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Temporada 2027",
+   "lugar": "lado",
+   "titulo": "Playa Unión presentó su temporada de verano con Ráfaga, Turf, Angela Leiva, Emanero y Luck Ra",
+   "bajada": "La Municipalidad de Rawson dio a conocer la agenda 2026/2027, que arranca el 12 de diciembre y cierra el 13 de febrero con un recital de Luck Ra.",
    "cuerpo": [
-    "Un enfrentamiento entre adolescentes en pleno centro de Esquel terminó con un joven de 16 años detenido y un revólver secuestrado. Ocurrió el domingo alrededor de las 21:30, en la esquina de la avenida Ameghino y Sarmiento.",
-    "Según la denuncia de un adolescente de 17 años, el otro joven lo apuntó con un arma y efectuó un disparo que no lo alcanzó. Después hubo un forcejeo en el que el denunciante logró quitarle el revólver. Una sargento que estaba fuera de servicio advirtió la pelea y pidió la intervención de otros efectivos, que hallaron el arma sobre la calzada y preservaron el lugar para el trabajo de Policía Científica.",
-    "La fiscal de turno dispuso que el joven de 16 años siguiera detenido hasta la audiencia de control de detención. El caso fue encuadrado inicialmente como abuso de armas y portación ilegítima de arma de fuego, y continúan las actuaciones."
+    "La Municipalidad de Rawson presentó oficialmente la temporada de verano 2026/2027 en el foyer del Cine Teatro, con espectáculos musicales, fiestas populares y actividades deportivas en Playa Unión. El secretario de Cultura, Daniel Tamame, detalló el cronograma.",
+    "Las actividades comenzarán el 12 de diciembre con la cuarta edición de la Fiesta de la Hamburguesa. El domingo 20, a las 19, será la inauguración oficial en el anfiteatro de Playa Unión. El 23 llegará el Telebingo Navideño al Centro Cultural José Hernández, con la presentación de Candu Domínguez, y el 1 de enero habrá fuegos artificiales insonoros y un show de drones, además de la inauguración del tramo de luminarias entre el puente y Playa Magagna.",
+    "En enero se realizará la Fiesta Nacional del Atlántico Sur, con Ráfaga el día 9, y el 23 la Fiesta del Langostino, con Falsa Cubana y Turf. En febrero, la Fiesta del Río el 6 y 7 tendrá a Angela Leiva y Emanero, y el cierre será el 13 con Luck Ra.",
+    "Durante todo el verano, el anfiteatro tendrá artistas locales los viernes, sábados y domingos, de 20 a 1.30. Tamame explicó que los horarios respetan las ordenanzas vigentes y facilitan el regreso de los asistentes con las empresas de transporte."
    ],
-   "foto": "esquel",
-   "arte": "cordillera",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-7-20-36-0-un-adolescente-denuncio-que-le-dispararon-en-el-centro-de-esquel"
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "playa",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-7-20-21-0-playa-union-presento-su-temporada-de-verano-con-la-llegada-de-grandes-artistas-de-la-escena-musical"
+  },
+  {
+   "id": "udc-encuentro-programa-puentes-la-plata",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Universidad del Chubut",
+   "titulo": "La Universidad del Chubut participó del 4º Encuentro del Programa Puentes en La Plata",
+   "bajada": "El vicerrector Fernando Menchi representó a la institución en una jornada sobre universidad y desarrollo que reunió a más de 400 personas.",
+   "cuerpo": [
+    "La Universidad del Chubut (UDC) participó del 4º Encuentro Provincial del Programa Puentes, realizado en el Teatro Argentino de La Plata bajo el lema \"Universidad y Desarrollo\". Asistieron más de 400 personas, entre autoridades provinciales, intendentes y representantes de universidades nacionales y provinciales.",
+    "El vicerrector, Fernando Menchi, explicó que el programa propone proyectos conjuntos con la participación de entre cinco y siete universidades. \"Las universidades estamos acostumbradas a competir por recursos, matrícula y prestigio. El Programa Puentes nos propone pensarnos de manera conjunta\", señaló.",
+    "Menchi sostuvo que para universidades como la UDC el encuentro es una inversión estratégica para pensar un modelo de desarrollo en el que las provincias no queden como simples proveedoras de recursos naturales.",
+    "La jornada incluyó paneles, mesas de trabajo y reuniones, y se presentó la Red Provincial de Microcredenciales, una iniciativa para acreditar conocimientos y formaciones específicas mediante certificaciones digitales."
+   ],
+   "foto": "universidad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "escuela",
+   "origen": "https://cholilaonline.ar/2026/12/universidad-del-chubut-encuentro-programa-puentes-desarrollo-territorial.html"
+  },
+  {
+   "id": "trelew-jurado-absolvio-robo-farmacia",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Juicio por jurados",
+   "titulo": "Un jurado popular declaró no culpables a dos acusados por el robo a una farmacia de Trelew",
+   "bajada": "El juicio, que comenzó el 1 de diciembre y terminó el domingo, trataba un robo ocurrido el 4 de febrero de 2024.",
+   "cuerpo": [
+    "Un jurado popular declaró no culpables a dos hombres acusados de participar en el robo a la farmacia Gutiérrez, ocurrido el 4 de febrero de 2024 en Trelew, y de otro hecho en grado de tentativa registrado ese mismo mes.",
+    "La fiscalía los consideraba coautores de un robo doblemente agravado por haberse cometido en poblado y en banda, y con arma de fuego apta para disparo. El debate comenzó el martes 1 de diciembre y terminó el domingo, pasadas las 20, con las declaraciones de los acusados, los alegatos y la deliberación del jurado.",
+    "El juicio estuvo a cargo del juez Ariel Quiroga, de la jurisdicción de Sarmiento. La acusación fue sostenida por la fiscal general Julieta Gamarra y la procuradora de fiscalía Verónica Fabbris, y las defensas por Gladys Olavarría y Danilo Sepúlveda."
+   ],
+   "foto": "justicia",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-7-20-35-0-jurado-popular-absolvio-a-dos-hombres-imputados-por-robo-en-farmacia-gutierrez"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428387/magazine/puerto_madryn_refuerza_el_ordenamiento_de_sus_playas_para_el_verano",
-  "https://www.elchubut.com.ar/policiales/2026-12-7-20-38-0-fue-expulsado-de-un-local-bailable-y-detenido-al-intentar-entrar-en-un-resto",
-  "https://www.elchubut.com.ar/policiales/2026-12-7-20-38-0-mujer-golpeo-a-un-hombre-para-robarle-el-telefono-a-la-salida-del-boliche",
-  "https://cholilaonline.ar/2026/12/posible-salida-de-netanyahu-2.html",
-  "https://cholilaonline.ar/2026/12/milei-medio-oriente.html",
-  "https://cholilaonline.ar/2026/12/bomba-en-andis-calvete-vuelve-a-declarar-por-coimas-a-spagnuolo.html",
-  "https://cholilaonline.ar/2026/12/cuatro-hospitales-del-chubut-obtuvieron-el-reconocimiento-de-establecimiento-de-salud-comprometido-con-la-calidad.html"
+  "https://www.diariojornada.com.ar/428353/internacional/eisenkot_logro_acuerdo_para_formar_gobierno_en_israel",
+  "https://www.diariojornada.com.ar/428378/internacional/grecia_reabrieron_el_antiguo_museo_de_la_acropolis",
+  "https://www.diariojornada.com.ar/428373/internacional/el_ejercito_de_estados_unidos_derribo_por_error_un_f16_propio",
+  "https://www.diariojornada.com.ar/428346/economia/las_importaciones_de_indumentaria_son_record_historico",
+  "https://www.elchubut.com.ar/regionales/2026-12-7-20-22-0-en-el-69-aniversario-de-la-policia-del-chubut-torres-reafirmo-acompanamiento-a-la-fuerza-y-a-sus-familias",
+  "https://cholilaonline.ar/2026/12/israel-hamas-posible-apertura-gadi-eisenkot-investidura.html",
+  "https://cholilaonline.ar/2026/12/milei-contacto-feijoo-definiciones-vox-espana.html",
+  "https://cholilaonline.ar/2026/12/furia-de-caputo-contra-salvia-acusa-a-la-uca-de-perder.html"
  ]
 }
