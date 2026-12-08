@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "velada-gala-ballet-municipal-madryn-20-anios",
+   "fecha": "2026-12-08T07:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Ballet Estable Juvenil Municipal de Madryn celebró sus 20 años con una Velada de Gala",
+   "bajada": "La función en el Cine Teatro Auditorium cerró la temporada 2026 y estuvo acompañada por un reconocimiento municipal al elenco.",
+   "cuerpo": [
+    "El Ballet Estable Juvenil Municipal de Puerto Madryn realizó el domingo por la noche su tradicional Velada de Gala en el Cine Teatro Auditorium, en una presentación especial por los 20 años de trayectoria del elenco y el cierre de la temporada artística 2026.",
+    "La función, que comenzó a las 20, tuvo como eje la obra del repertorio clásico La Fille mal gardée (La niña mal cuidada), estrenada en Burdeos en 1789 con coreografía de Jean Dauberval.",
+    "El subsecretario de Cultura municipal, Herman Müller, entregó al elenco un reconocimiento por sus dos décadas de actividad, en una noche que reunió el aniversario, el espectáculo y la trayectoria en la formación y difusión de la danza."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura",
+   "lugar": "lado"
+  },
+  {
+   "id": "boxeo-capacitaciones-rawson-fab-velez",
+   "fecha": "2026-12-08T07:06:59-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Rawson recibe capacitaciones de la Federación Argentina de Boxeo y el Club Vélez Sarsfield",
+   "bajada": "Durante tres jornadas, dirigentes y capacitadores de ambas instituciones brindan formación en gestión institucional y desarrollo del deporte, con un encuentro abierto a toda la provincia.",
+   "cuerpo": [
+    "El intendente de Rawson, Damián Biss, encabezó el acto de apertura de las Jornadas de Capacitación organizadas por la Federación Argentina de Boxeo y el Departamento Social del Club Atlético Vélez Sarsfield, que se extienden por tres días en la capital provincial. El Concejo Deliberante local declaró el encuentro de Interés Municipal, Deportivo, Educativo y Social.",
+    "Participaron del inicio concejales de Rawson y Trelew, el gerente general de Chubut Deportes, Mariano Ferro, el director general de Deportes de Rawson, Andrés Maidana, y referentes deportivos. Entre los disertantes están Mariano Soraire, Fabián Daiello, Daniel Dotti y Daniel Sánchez por la Federación, y Natalia Vilar y Camila Miño por Vélez.",
+    "Maidana valoró que Rawson sea sede de un espacio de formación abierto a vecinos de toda la provincia: \"Rawson es la capital de la provincia y es de todos los vecinos de Chubut\", expresó.",
+    "Soraire explicó que el objetivo es recorrer las provincias para dar a conocer el nuevo reglamento y sus modificaciones desde enero de 2026, a fin de unificar criterios."
+   ],
+   "arte": "cancha",
+   "tema": "Boxeo",
+   "lugar": "lead"
+  },
+  {
    "id": "facultad-ciencias-juridicas-esquel-equipamiento",
    "fecha": "2026-12-08T06:07:19-03:00",
    "sec": "ultimas",
@@ -230,8 +263,7 @@
     "Además, la subcomisaria Hilen Denise Dlugapolsky pasará de la comisaría de Dique Florentino Ameghino a la de 28 de Julio, la principal Mónica Quijón será la nueva jefa de la Comisaría de la Mujer de Trelew y la oficial principal Ariadna Maliqueo conducirá la División Búsqueda de Personas."
    ],
    "arte": "ciudad",
-   "tema": "Policía del Chubut",
-   "lugar": "lado"
+   "tema": "Policía del Chubut"
   },
   {
    "id": "madryn-pena-solidaria-festival-malambo",
@@ -294,8 +326,7 @@
     "El inicio de los trabajos coincidirá con la temporada de verano, de alta circulación vehicular. Por eso, Tránsito deberá reorganizar sus cuadrillas para las tareas preventivas, como posibles cortes de calle o interrupciones del tránsito durante la obra."
    ],
    "arte": "ciudad",
-   "tema": "Tránsito Madryn",
-   "lugar": "lead"
+   "tema": "Tránsito Madryn"
   },
   {
    "id": "rem-bcra-dolar-2028-fines-2027",
@@ -1339,37 +1370,6 @@
    ],
    "arte": "humo",
    "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "liquido-desconocido-barrio-stella-maris",
-   "fecha": "2026-12-07T11:06:56-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: alertan por un líquido desconocido que sale de una boca de registro en Stella Maris",
-   "bajada": "La Asociación Vecinal pidió no acercarse al lugar, junto a la capilla del barrio, hasta que las áreas técnicas determinen de qué sustancia se trata.",
-   "cuerpo": [
-    "Vecinos del barrio Stella Maris, en la zona sur de Comodoro Rivadavia, detectaron una sustancia de origen y composición desconocidos que sale de una boca de registro ubicada al lado de la capilla.",
-    "La Asociación Vecinal difundió un aviso preventivo, dirigido en especial a quienes viven en las manzanas cercanas a la calle Hugo Manson, entre James Massini y Eustaquio Molina. Pidió evitar la circulación por el punto afectado y mantener resguardados a chicos y mascotas.",
-    "La entidad solicitó la intervención de personal especializado de áreas municipales y provinciales para inspeccionar y tomar muestras. La procedencia del líquido deberá establecerse con análisis oficiales.",
-    "Ante cualquier síntoma o emanación, los vecinos pueden comunicarse con Defensa Civil al 103."
-   ],
-   "arte": "ciudad",
-   "tema": "Ambiente"
-  },
-  {
-   "id": "viking-jupiter-primera-recalada-madryn",
-   "fecha": "2026-12-07T11:06:55-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Llegó a Puerto Madryn el Viking Jupiter, con 1.368 personas a bordo",
-   "bajada": "El crucero concretó este lunes la primera de las seis recaladas que tiene programadas en Chubut durante la temporada 2026-2027.",
-   "cuerpo": [
-    "El buque de pasajeros Viking Jupiter amarró este lunes, minutos antes de las 7, en el lado norte del Muelle Comandante Luis Piedra Buena de Puerto Madryn. Llegó desde Montevideo con 901 pasajeros y 467 tripulantes.",
-    "Es la primera de las seis escalas que la embarcación tiene previstas en la provincia esta temporada. La visita genera movimiento para prestadores turísticos, agencias de viajes, transportistas, comercios y locales gastronómicos, además de las empresas de servicios portuarios.",
-    "El crucero tiene programado zarpar a las 17 rumbo a las Islas Malvinas. Su próximo arribo a Puerto Madryn está previsto para el 31 de diciembre."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
