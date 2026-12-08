@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "esquel-disparo-adolescentes-revolver-secuestrado",
+   "fecha": "2026-12-08T04:07:07-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: un adolescente de 16 años quedó detenido tras un disparo en el centro y la Policía secuestró un revólver",
+   "bajada": "El hecho ocurrió el domingo a la noche en Ameghino y Sarmiento; no hubo heridos y la fiscalía investiga abuso de armas y portación ilegítima.",
+   "cuerpo": [
+    "Un enfrentamiento entre adolescentes en pleno centro de Esquel terminó con un joven de 16 años detenido y un revólver secuestrado. Ocurrió el domingo alrededor de las 21:30, en la esquina de la avenida Ameghino y Sarmiento.",
+    "Según la denuncia de un adolescente de 17 años, el otro joven lo apuntó con un arma y efectuó un disparo que no lo alcanzó. Después hubo un forcejeo en el que el denunciante logró quitarle el revólver. Una sargento que estaba fuera de servicio advirtió la pelea y pidió la intervención de otros efectivos, que hallaron el arma sobre la calzada y preservaron el lugar para el trabajo de Policía Científica.",
+    "La fiscal de turno dispuso que el joven de 16 años siguiera detenido hasta la audiencia de control de detención. El caso fue encuadrado inicialmente como abuso de armas y portación ilegítima de arma de fuego, y continúan las actuaciones."
+   ],
+   "arte": "cordillera",
+   "tema": "Policiales Esquel"
+  },
+  {
+   "id": "cambios-jefaturas-policia-unidad-regional-trelew",
+   "fecha": "2026-12-08T04:07:06-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Cambios en la Policía de Trelew: Calfuquir será subjefe de la Unidad Regional y Liñán asume la Comisaría Primera",
+   "bajada": "La Jefatura de Policía oficializó una nueva distribución de jefes en dependencias de la Unidad Regional de Trelew y otras comisarías de la zona.",
+   "cuerpo": [
+    "Se confirmaron los cambios en las jefaturas de distintas dependencias policiales de la jurisdicción de la Unidad Regional de Trelew. El comisario mayor Ulises Calfuquir será segundo jefe de la Regional, junto a la comisaria mayor Silvana Evans, designada recientemente al frente de la unidad. La comisaria Noelia Liñán será la nueva titular de la Comisaría Primera.",
+    "El comisario Franco Capone pasará a conducir la sección Operaciones de la Regional y dejará la Comisaría Cuarta, que ocupará el comisario Donaldo Correa, hasta ahora jefe de la Segunda. En la Segunda irá el comisario Leonardo Miñán, que venía de la Primera. Néstor Pinilla continúa en la Comisaría Tercera y Mario Galván en la Alcaidía.",
+    "A Drogas Peligrosas y Leyes Especiales de Trelew llegará desde Comodoro Rivadavia el comisario Nelson Devis. En Gaiman sigue el comisario Guillermo Lacanette; el comisario Oscar Gauna pasará de Paso de Indios a ser segundo jefe de la Cuarta, y Jonatan Javier Flores dejará la comisaría de Dolavon para encabezar la de Las Plumas.",
+    "Además, la subcomisaria Hilen Denise Dlugapolsky pasará de la comisaría de Dique Florentino Ameghino a la de 28 de Julio, la principal Mónica Quijón será la nueva jefa de la Comisaría de la Mujer de Trelew y la oficial principal Ariadna Maliqueo conducirá la División Búsqueda de Personas."
+   ],
+   "arte": "ciudad",
+   "tema": "Policía del Chubut",
+   "lugar": "lado"
+  },
+  {
    "id": "madryn-pena-solidaria-festival-malambo",
    "fecha": "2026-12-08T03:07:16-03:00",
    "sec": "ultimas",
@@ -201,8 +233,7 @@
     "Entre sus prioridades para completar el mandato mencionó la infraestructura y los servicios: las obras de gas y cloacas previstas para Bryn Gwyn, el adoquinado del barrio Docente, una obra provincial de unos 2.000 millones de pesos, y las gestiones por el puente sobre el río Chubut, aunque reconoció que su ejecución excedería el plazo de un año."
    ],
    "arte": "valle",
-   "tema": "Elecciones Gaiman",
-   "lugar": "lado"
+   "tema": "Elecciones Gaiman"
   },
   {
    "id": "madryn-colon-final-fechas-var",
@@ -1336,36 +1367,6 @@
    ],
    "arte": "cordillera",
    "tema": "Paisajismo"
-  },
-  {
-   "id": "ferro-madryn-primera-final-basquet-femenino",
-   "fecha": "2026-12-07T08:07:23-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Ferro ganó 93 a 65 la primera final del básquet femenino ante Deportivo Madryn",
-   "bajada": "El múltiple campeón se puso 1 a 0 en la serie con 40 puntos de Catalina Giovanoli en el estadio Mariano Riquelme.",
-   "cuerpo": [
-    "Ferro superó sin inconvenientes a Deportivo Madryn por 93 a 65 en el primer partido de la final del básquet femenino y quedó arriba 1 a 0 en la serie.",
-    "Catalina Giovanoli fue la máxima anotadora con 40 puntos, seguida por Paloma Hernández, con 19, y Zoe Romero, con 18. En Deportivo Madryn, Florencia Nahuel convirtió 22.",
-    "La serie se traslada ahora al estadio Luján Barrientos. Si Ferro vuelve a ganar, volverá a festejar el título de primera división femenina, como viene ocurriendo en los últimos años. Madryn está obligado a ganar para estirar la definición a un tercer partido."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet femenino"
-  },
-  {
-   "id": "feria-damas-rosadas-hospital-madryn",
-   "fecha": "2026-12-07T07:06:23-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Damas Rosadas hará una feria de ropa y calzado el sábado 12 en el Hospital Ísola",
-   "bajada": "La agrupación de voluntarias abrirá su sede de 18 a 21 para reunir fondos destinados a su labor solidaria.",
-   "cuerpo": [
-    "La agrupación de voluntarias Damas Rosadas realizará una nueva edición de su Feria de Ropa y Calzado el sábado 12 de diciembre, de 18 a 21, en Puerto Madryn.",
-    "La actividad será en la sede de la agrupación, dentro del complejo del Hospital Zonal Dr. Andrés Ísola, con ingreso por la calle Roberto Gómez, para facilitar el acceso sin interferir con la atención del hospital.",
-    "La propuesta combina precios accesibles con un fin solidario: lo recaudado sostiene el trabajo de las voluntarias en el nosocomio."
-   ],
-   "arte": "ciudad",
-   "tema": "Solidaridad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
