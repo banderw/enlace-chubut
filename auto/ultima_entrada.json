@@ -1,121 +1,118 @@
 {
  "notas": [
   {
-   "id": "jornada-salud-vih-barrio-moreira-trelew",
+   "id": "veto-articulos-ley-pesca-deportiva-playas",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Pesca deportiva",
+   "titulo": "El Gobierno vetó los artículos de la Ley de Pesca Deportiva que restringían el acceso a playas",
+   "bajada": "Mediante el Decreto 2004 se vetaron los artículos 12 y 52 del proyecto aprobado por la Legislatura el 26 de noviembre. La Asociación de Libre Acceso a las Playas celebró la decisión.",
+   "cuerpo": [
+    "El Poder Ejecutivo provincial vetó los artículos 12 y 52 del proyecto de Ley N° 134/26, que establecía un nuevo régimen legal para la pesca deportiva en aguas continentales y que la Legislatura del Chubut había aprobado el 26 de noviembre. La decisión se formalizó a través del Decreto N° 2004.",
+    "El artículo 12 disponía que el paso por caminos o inmuebles privados solo procedería con convenio previo con sus titulares. El artículo 52, por su parte, derogaba la Ley XVII N° 8, que garantiza la servidumbre de paso gratuita, y el Decreto 622/74 en lo referido a la pesca continental deportiva.",
+    "Integrantes de la Asociación de Libre Acceso a las Playas celebraron el veto: \"El gobierno cambió de opinión y mantiene la legislación que garantiza el paso a la costa de mar y lagos\", señalaron. Según advirtieron, ambos artículos abrían la puerta a la privatización del recurso costero y al cobro de peajes para llegar al agua.",
+    "Desde la entidad aseguraron que seguirán atentos a la defensa del libre acceso a las playas."
+   ],
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "playa",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-8-13-33-0-se-vetaron-los-articulos-del-proyecto-de-ley-de-pesca-deportiva-que-restringia-el-acceso-a-playas"
+  },
+  {
+   "id": "ferro-gano-primer-final-clausura-femenino-abech",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Básquet femenino",
+   "titulo": "Ferro ganó el primer juego de la final del Clausura femenino y está a un triunfo del título",
+   "bajada": "Ferrocarril Patagónico venció 93 a 65 a Deportivo Madryn en el Mariano Riquelme, con 40 puntos de Catalina Giovanoli.",
+   "cuerpo": [
+    "Ferrocarril Patagónico se quedó con el primer partido de la final del torneo Clausura femenino de la ABECh al derrotar a Deportivo Madryn por 93 a 65 en el gimnasio Mariano Riquelme. La Maquinita tendrá el miércoles la chance de consagrarse campeón por undécima vez consecutiva.",
+    "El equipo dirigido por Ignacio Aguiló tuvo como figura a Catalina Giovanoli, que fue la máxima anotadora con 40 puntos. Paloma Hernández aportó 19 y Zoe Romero sumó otros 18.",
+    "El primer tiempo fue parejo: Ferro ganó el primer cuarto 27-22 y se fue al descanso 44-37 arriba. En la segunda mitad estiró diferencias con parciales de 26-14 en el tercer cuarto y 23-14 en el último.",
+    "La serie, que se define al mejor de tres encuentros, continuará el miércoles en el gimnasio Luján Barrientos."
+   ],
+   "foto": "basquet",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-7-19-20-0-ferro-dio-el-primer-paso-y-quedo-a-un-triunfo-de-otro-titulo"
+  },
+  {
+   "id": "corte-agua-comodoro-8-9-diciembre-scpl",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Corte de agua",
+   "titulo": "Comodoro tendrá cortes de agua de 12 horas por sector entre el martes y el miércoles",
+   "bajada": "La SCPL programó la interrupción del servicio para recuperar los niveles de reserva de Puesto La Mata.",
+   "cuerpo": [
+    "La Sociedad Cooperativa Popular Limitada (SCPL) anunció un nuevo corte programado de agua potable en Comodoro Rivadavia para recuperar los niveles de reserva de Puesto La Mata. La medida se aplicará en dos etapas entre este martes 8 y el miércoles 9 de diciembre, y cada sector estará 12 horas sin servicio.",
+    "En la Zona Norte, el corte comienza el martes 8 a las 18:00 y se extiende hasta las 06:00 del miércoles 9. En las zonas Sur y Central, empezará el miércoles 9 a las 18:00 y terminará a las 06:00 del jueves 10.",
+    "Desde la prestataria pidieron a los vecinos hacer un uso racional del recurso y cuidar las reservas domiciliarias mientras se realizan las maniobras de recuperación del sistema."
+   ],
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/nuevo-corte-agua-comodoro-scpl-12-horas-zona-norte-sur-central.html"
+  },
+  {
+   "id": "trelew-ampliacion-natatorio-pileta-inclusiva",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Salud",
-   "titulo": "Jornada de prevención y testeos gratuitos de VIH y sífilis en el barrio Moreira de Trelew",
-   "bajada": "La Secretaría de Salud, junto al municipio y al Hospital Zonal, instaló una carpa sanitaria en el marco del Día Mundial de Respuesta al VIH.",
+   "tema": "Obras en Trelew",
+   "titulo": "Avanza la ampliación del Natatorio Municipal de Trelew, que tendrá una pileta inclusiva",
+   "bajada": "La obra, de 600 millones de pesos con fondos propios del Municipio, suma una pileta climatizada y nuevos espacios en el CEYDDET.",
    "cuerpo": [
-    "El Gobierno del Chubut, a través de la Secretaría de Salud, realizó en el barrio Moreira de Trelew una Jornada de Prevención y Promoción de la Salud, organizada junto a la Municipalidad y al Hospital Zonal “Dr. Adolfo Margara”.",
-    "Participaron la secretaria General de Gobierno, Macarena Acuipil; el subsecretario de Salud Pública, Sergio Bartels; la directora de Salud Digital, Geraldine El Khazen, y funcionarios del área de Salud municipal, además de trabajadoras comunitarias de salud e integrantes de las vecinales de Moreira, Inta y Amaya.",
-    "En la carpa se brindó información y asesoramiento sobre infecciones de transmisión sexual, y los equipos realizaron testeos de VIH y sífilis voluntarios, gratuitos y confidenciales, con resultados en el momento.",
-    "Según se informó, la propuesta se replicará en otros barrios y localidades de la provincia."
+    "La ampliación del Natatorio Municipal y del Centro de Entrenamiento y Desarrollo Deportivo de Trelew (CEYDDET) sigue en marcha. Tras la platea de hormigón, ya se levantan las paredes de ladrillo y se completa el relleno de las columnas de los nuevos sectores.",
+    "El Municipio financia con recursos propios una inversión de 600 millones de pesos. El componente principal será una pileta climatizada de 9 por 5 metros, pensada con criterios de accesibilidad para personas con discapacidad, adultos mayores y vecinos con movilidad reducida.",
+    "El proyecto incluye además nuevos vestuarios, sanitarios, secretaría, sala de espera, enfermería y circulaciones accesibles, junto con la ampliación del gimnasio, sectores de entrenamiento deportivo y el reacondicionamiento de espacios existentes."
    ],
-   "foto": "salud",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-8-13-28-0-provincia-realizo-en-trelew-una-jornada-de-prevencion-y-promocion-de-la-salud"
-  },
-  {
-   "id": "esquel-convenio-asfalto-10-cuadras",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Obras Esquel",
-   "titulo": "Torres y Taccetta firmaron un convenio para pavimentar 10 cuadras en Esquel",
-   "bajada": "El acuerdo contempla calles del barrio Sargento Cabral y un tramo de la calle Avellaneda, aprovechando la futura planta de asfalto.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres y el intendente de Esquel, Matías Taccetta, firmaron este lunes un convenio para avanzar con la pavimentación de 10 cuadras en distintos sectores de la ciudad.",
-    "Entre las arterias incluidas están las calles Tello y Hermanos Paredes, en el barrio Sargento Cabral. También se prevé pavimentar la calle Avellaneda, entre Perón y Libertad, aprovechando la instalación de la planta de asfalto en la ciudad.",
-    "Taccetta destacó que “el asfalto es una infraestructura muy importante, porque mejora la circulación, la seguridad y transforma la realidad de cada barrio”, y valoró que la planta permitirá “planificar y concretar más cuadras de pavimento”."
-   ],
-   "foto": "obras",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-7-20-19-0-taccetta-firmo-con-torres-un-convenio-para-ejecutar-10-cuadras-de-asfalto"
-  },
-  {
-   "id": "bahia-solis-los-alerces-temporada-2027",
-   "sec": "turismo",
-   "ciudad": "Esquel",
-   "tema": "Temporada 2027",
-   "titulo": "Bahía Solis, la bahía mansa del Parque Nacional Los Alerces, abre con novedades para el verano",
-   "bajada": "El camping, a 90 km de Esquel y a orillas del lago Rivadavia, suma botes a pedal y canoas de cristal.",
-   "cuerpo": [
-    "En el sector norte del Parque Nacional Los Alerces, a 90 kilómetros de Esquel, el camping Bahía Solis recibe visitantes en una bahía de aguas mansas y cristalinas que parece una pileta al aire libre.",
-    "El predio tiene 60 parcelas, juegos para niños, baños con duchas de agua caliente, alquiler de kayaks y gastronomía elaborada en el momento. Para esta temporada incorpora alquiler de botes a pedal y de canoas de cristal.",
-    "Javier Sarsa, concesionario del lugar, explicó que se trata de un camping muy familiar y seguro para los chicos: “es casi una pileta y va descendiendo de forma muy suave”. Está a orillas del lago Rivadavia, a mitad de camino entre Esquel y El Bolsón."
-   ],
-   "foto": "lago",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.eldiarioweb.com/2026/12/bahia-solis-la-pileta-al-aire-libre-del-parque-nacional-los-alerces/"
-  },
-  {
-   "id": "pecom-marcha-juzgado-federal-comodoro",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Derrame PECOM",
-   "titulo": "Incendio en PECOM: convocan a una marcha al Juzgado Federal de Comodoro",
-   "bajada": "La protesta coincidirá con la puesta a disposición del expediente administrativo con actas, informes y monitoreos que realizará el municipio.",
-   "cuerpo": [
-    "Una organización convocó a marchar al Juzgado Federal de Comodoro por el incendio en la planta de tratamiento químico de PECOM. En su convocatoria sostuvo que “tierra, aire, agua y seres vivos hemos sido afectados y ningún responsable ha brindado información certera y suficiente”.",
-    "La marcha coincidirá con la jornada en que la Municipalidad pondrá a disposición el expediente administrativo con actas, informes y resultados de monitoreos.",
-    "La explosión y el incendio en el Parque Industrial ocurrieron entre la noche del 2 y la madrugada del 3 de diciembre, sin heridos. Luego, líquidos anaranjados escurrieron hacia el arroyo La Mata y llegaron al mar frente a Rada Tilly, donde el municipio recomendó evitar el ingreso al agua.",
-    "El fiscal jefe Cristian Olazábal confirmó que se investiga la hipótesis de un incendio intencional y dispuso el allanamiento de la base de la firma. El Municipio y el Gobierno del Chubut anunciaron que se presentarán como querellantes, mientras PECOM sostuvo que sus mediciones de aire y agua están dentro de valores habituales."
-   ],
-   "foto": "petroleo",
-   "arte": "humo",
-   "lugar": "lado",
+   "foto": "obra",
    "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-marchan-juzgado-federal-quimicos-derramados-incendio-pecom.html"
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/trelew-ampliacion-natatorio-municipal-pileta-inclusiva-mayor-capacidad.html"
   },
   {
-   "id": "comodoro-biblioteca-km5-plaza-km8",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Obras Comodoro",
-   "titulo": "Othar recorrió la biblioteca de Km 5 y la nueva plaza de Km 8, que se habilitarán este verano",
-   "bajada": "Ambas obras se hicieron con fondos municipales; la plaza se inauguraría en unos diez días y la biblioteca, en febrero.",
+   "id": "ccp-rawson-cierra-calendario-exposiciones-2026",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Cultura",
+   "titulo": "El Centro Cultural Provincial de Rawson cierra su calendario de exposiciones con dos muestras",
+   "bajada": "Se inauguraron \"Monupetrel: lo que aún resiste\" y \"Patrimonio Artístico Provincial\", que despiden el ciclo 2026.",
    "cuerpo": [
-    "El intendente Othar Macharashvili recorrió junto a su gabinete la zona norte de Comodoro para supervisar el avance final de la biblioteca de Km 5 y la construcción de una plaza en Km 8, dos proyectos ejecutados con fondos municipales.",
-    "La biblioteca de Km 5 estaría terminada en febrero. Una segunda etapa contempla recuperar la antigua parada del tren, parte del patrimonio histórico del barrio.",
-    "La plaza de Km 8 responde a un pedido de la comunidad y de las escuelas del sector. El secretario de Infraestructura, Marcelo Solohaga, indicó que está prácticamente concluida y que se inauguraría en unos diez días. Tendrá juegos sobre piso de caucho, mesas y bancos, un playón para fútbol y básquet y dos canchas de fútbol tenis.",
-    "“Son espacios para todos y están hechos con los fondos de cada uno de los vecinos. Tenemos que apropiarnos de ellos y cuidarlos”, sostuvo el intendente."
+    "La Subsecretaría de Cultura del Gobierno del Chubut inauguró dos muestras en el Centro Cultural Provincial (CCP) de Rawson, con las que se cierra el Calendario Anual de Exposiciones 2026.",
+    "En el Salón de las Industrias Culturales se presenta \"Monupetrel: lo que aún resiste\", serie pictórica de Gilda Sandiano dedicada al Petrel Gigante del Sur, ave declarada Monumento Natural provincial. La artista trabajó con óleo, dibujo, grafito y grabado para reflexionar sobre la supervivencia de la especie y los riesgos que enfrenta su hábitat. La apertura incluyó música en vivo de Canto Rodado, grupo liderado por Gustavo Imusa que mezcla sonidos patagónicos con pop rock argentino.",
+    "En el Salón de Artes Visuales, en tanto, quedó abierta \"Patrimonio Artístico Provincial\", una selección de 22 obras de artistas chubutenses que forman parte de la Pinacoteca Provincial y fue curada por el Departamento de Artes Visuales."
    ],
-   "foto": "obras",
-   "arte": "ciudad",
+   "foto": "museo",
    "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/othar-destaco-la-recuperacion-de-espacios-de-encuentro-en-km-5-y-km-8.html"
+   "arte": "escenario",
+   "origen": "https://cholilaonline.ar/2026/12/el-centro-cultural-provincial-cierra-su-calendario-anual-de-exposiciones-con-dos-muestras.html"
   },
   {
-   "id": "trelew-rotaciones-comisarias-interior",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policía del Chubut",
-   "titulo": "Cambios de jefes en comisarías de Trelew y del Valle: quiénes asumen desde este miércoles",
-   "bajada": "El comisario mayor Eduardo Calfuquir, nuevo segundo jefe de la Unidad Regional, detalló las rotaciones.",
+   "id": "dolavon-cross-ano-nuevo-26-diciembre",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "tema": "Running",
+   "titulo": "Dolavon organiza el Cross de Año Nuevo el sábado 26 de diciembre",
+   "bajada": "La carrera, con distancias de 4 y 7 kilómetros, cerrará el calendario deportivo municipal 2026.",
    "cuerpo": [
-    "Calfuquir confirmó las rotaciones en las comisarías de Trelew. En la Primera quedará a cargo la comisario Noelia Liñan, hasta ahora en Asuntos Internos; Leonardo Miñan pasa a la Segunda y Diego Correa, a la Cuarta. La Tercera y la Subcomisaría Inta continúan sin cambios.",
-    "En el interior, Damián Lacanette sigue al frente en Gaiman; en Dolavon fue designado Maximiliano Montesino; en 28 de Julio asume la comisario Duglaposki; en Las Plumas, Jonathan Flores, y en Paso de Indios, el subcomisario Guerrero.",
-    "Calfuquir adelantó que durante las últimas semanas del año se incrementarán los operativos policiales, porque en las fiestas aumenta la actividad y la circulación de personas."
+    "La Municipalidad de Dolavon, a través del Área de Deportes, realizará el sábado 26 de diciembre el Cross de Año Nuevo, una propuesta de running que cierra el calendario deportivo municipal de 2026.",
+    "Habrá dos distancias, de 4 y 7 kilómetros, con un circuito que combina lomas, bardas y tramos urbanos. La largada será a las 20:00 desde el Paseo de Artesanos y la entrega de premios, a las 21:30.",
+    "Los participantes recibirán medalla finisher, habrá medallones por categoría y sorteos, y al llegar se entregarán agua y fruta. Quedan 70 remeras disponibles.",
+    "Las inscripciones y consultas se canalizan por el Área de Deportes, en el Gimnasio Municipal, o al celular 280 4530786."
    ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428416/policiales/quienes_estaran_a_cargo_de_las_comisarias_desde_este_miercoles"
+   "foto": "corredores",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-7-20-6-0-dolavon-se-prepara-para-el-cross-de-ano-nuevo"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428415/magazine/loteria_entrego_premios_por_mas_de_20_millones_en_la_cordillera",
-  "https://www.diariojornada.com.ar/428425/magazine/este_martes_habra_procesion_y_misa_en_la_catedral_de_trelew",
-  "https://www.diariojornada.com.ar/428424/magazine/se_realizo_en_trelew_una_jornada_de_prevencion_y_promocion_de_la_salud",
-  "https://www.elchubut.com.ar/trelew/2026-12-8-12-50-0-dia-de-la-inmaculada-concepcion-de-maria-habra-procesion-misa-y-un-encuentro-comunitario-en-la-catedral",
-  "https://www.elchubut.com.ar/regionales/2026-12-7-20-39-0-jinetes-de-sarmiento-el-hoyo-y-trelew-representaran-a-chubut-en-jesus-maria",
-  "https://www.madrynahora.com/chubut/una-mujer-fue-interceptada-con-un-telefono-sustraido-tras-una-pelea-en-el-centro-de-trelew/",
-  "https://www.madrynahora.com/chubut/chubut-realizo-una-jornada-de-prevencion-y-testeos-de-vih-y-sifilis-en-trelew/",
-  "https://www.madrynahora.com/chubut/mas-de-500-docentes-participaron-de-las-capacitaciones-sobre-inteligencia-artificial-en-chubut/",
-  "https://cholilaonline.ar/2026/12/trelew-jornada-prevencion-testeos-gratuitos-vih-sifilis-barrio-moreira.html",
-  "https://cholilaonline.ar/2026/12/mural-maradona-playa-union-santiago-mansilla-trelew.html"
+  "https://www.diariojornada.com.ar/428408/magazine/el_dinosaurio_de_la_laguna_convertido_en_un_personaje_de_toy_story",
+  "https://www.diariojornada.com.ar/428418/magazine/pecom_vacio_las_sustancias_quimicas_del_dique_de_contencion",
+  "https://www.diariojornada.com.ar/428421/politica/denunciaron_a_lla_por_un_video_en_el_que_simulan_un_secuestro",
+  "https://www.diariojornada.com.ar/428419/deportes/messi_sobre_la_muerte_de_su_padre_vengo_de_pasar_seis_meses_muy_dificiles",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-7-19-22-0-el-ballet-estable-juvenil-municipal-maravillo-al-publico-en-su-velada-de-gala",
+  "https://www.madrynahora.com/chubut/dos-nuevas-exposiciones-despiden-el-ano-cultural-en-rawson/",
+  "https://cholilaonline.ar/2026/12/duki-comodoro-marzo-2027-predio-ferial-preventa-entradas.html"
  ]
 }
