@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "merendero-madryn-campana-navidena",
+   "fecha": "2026-12-08T19:06:52-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Un merendero de Puerto Madryn pide pan dulces y budines para que 50 familias tengan Navidad",
+   "bajada": "El espacio asiste a diario a medio centenar de familias y busca juntar alimentos navideños, sobre todo para los chicos.",
+   "cuerpo": [
+    "Desde un merendero de Puerto Madryn lanzaron una campaña para reunir alimentos navideños. Angela Eseisa contó que asisten a unas cincuenta familias, a las que dan la merienda y, cuando ingresan alimentos no perecederos, los entregan para que cocinen en sus casas.",
+    "\"No pedimos una caja sino una cosa para cada uno\", explicó: un pan dulce, un budín, un turrón o golosinas para cada familia o cada chico. La idea es que todos tengan un presente en las fiestas.",
+    "Quienes quieran colaborar pueden acercar donaciones al merendero."
+   ],
+   "arte": "ciudad",
+   "tema": "Solidaridad"
+  },
+  {
+   "id": "emal-rawson-acto-egreso",
+   "fecha": "2026-12-08T19:06:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "La EMAL de Rawson realizó su acto de egreso en el Centro Cultural José Hernández",
+   "bajada": "La Escuela Municipal de Aprendizaje Laboral N.º 2702 despidió a sus egresados con una ceremonia junto a docentes y familias.",
+   "cuerpo": [
+    "La Escuela Municipal de Aprendizaje Laboral (EMAL) N.º 2702 realizó su acto de egreso en el Centro Cultural José Hernández, con alumnos, docentes, no docentes, auxiliares, personal administrativo y familias. Participaron por la Municipalidad el secretario de Educación, Cultura y Recreación, Daniel Tamame, y la directora general de Acción Educativa, Gabriela Locaso.",
+    "El director, Luis Walker, agradeció el acompañamiento de las áreas municipales y provinciales y alentó a los egresados: \"A pesar de las dificultades, tienen que perseverar en el estudio porque formarse y capacitarse es la única forma de salir adelante\"."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "registro-civil-movil-4500-tramites",
+   "fecha": "2026-12-08T19:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "El Registro Civil Móvil hizo más de 4.500 trámites en 29 localidades de Chubut",
+   "bajada": "Entre enero y noviembre, la unidad móvil realizó 108 jornadas y recorrió más de 20.000 kilómetros por la provincia.",
+   "cuerpo": [
+    "El Gobierno del Chubut informó que la Unidad Móvil del Registro Civil completó este año 4.583 trámites de DNI y pasaporte en 29 localidades y parajes, con 108 jornadas de atención y más de 20.000 kilómetros recorridos.",
+    "Comodoro Rivadavia, Trelew y Puerto Madryn concentraron la mayor cantidad de jornadas, con 31, 19 y 15 respectivamente, pero cuatro de cada diez operativos se hicieron fuera de esas ciudades. Entre las localidades del interior visitadas figuran El Hoyo, Gastre, Gan Gan, Lagunita Salada, Gualjaina, Paso del Sapo y Aldea Epulef.",
+    "El objetivo es que los vecinos de comunas rurales y parajes no tengan que viajar a otros centros urbanos para tramitar su documentación."
+   ],
+   "arte": "ruta",
+   "tema": "Registro Civil"
+  },
+  {
+   "id": "aldea-apeleg-gas-glp-primera-vez",
+   "fecha": "2026-12-08T19:06:49-03:00",
+   "sec": "politica",
+   "ciudad": "Aldea Apeleg",
+   "titulo": "Aldea Apeleg tendrá gas por primera vez en sus 104 años de historia",
+   "bajada": "El gobernador Ignacio Torres firmó el convenio para una planta de almacenamiento y vaporización de GLP, obra que ya fue licitada y adjudicada.",
+   "cuerpo": [
+    "En el acto por el 104° aniversario de la localidad, el gobernador Ignacio Torres firmó el convenio para construir una Planta de Almacenamiento y Vaporización de Gas Licuado de Petróleo. Los vecinos, que hoy calefaccionan sus hogares con leña, podrán acceder al gas por primera vez.",
+    "Torres explicó que, por la distancia que separa a Aldea Apeleg del gasoducto troncal, hizo falta una alternativa para abastecer a la comunidad. \"Voy a estar acá el aniversario que viene, mirándolos a la cara y asumiendo ese compromiso\", aseguró, y agregó que rápidamente se hará la mensura y se instalará el servicio.",
+    "Además, el mandatario entregó tres viviendas y nueve lotes urbanos, anunció becas para que los jóvenes estudien carreras universitarias a distancia aprovechando la conectividad satelital de Conectar Futuro, y firmó acuerdos para tres mejoramientos habitacionales, la recuperación del playón deportivo y una cancha de fútbol 5 de césped sintético con iluminación y cerramiento."
+   ],
+   "arte": "meseta",
+   "gacetilla": true,
+   "tema": "Aldea Apeleg"
+  },
+  {
    "id": "madryn-canasta-basica-noviembre-1-8",
    "fecha": "2026-12-08T18:07:42-03:00",
    "sec": "ultimas",
@@ -1310,69 +1370,6 @@
    ],
    "arte": "valle",
    "tema": "Vitivinicultura"
-  },
-  {
-   "id": "tenis-de-mesa-patagonico-trelew-cagliari-tricampeon",
-   "fecha": "2026-12-07T21:07:57-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Gino Romero Cagliari se consagró tricampeón del Torneo Patagónico de tenis de mesa",
-   "bajada": "La décima y última fecha del año se jugó en Trelew con unos 60 competidores de Chubut y Santa Cruz.",
-   "cuerpo": [
-    "El Club Tenis de Mesa Trelew fue sede de la décima y última fecha del Torneo Patagónico 2026, en el SUM de la Escuela Nº 730, con unos 60 jugadores de Trelew, Playa Unión, Gaiman, Puerto Madryn y Caleta Olivia.",
-    "Gino Romero Cagliari fue campeón anual de Primera por tercer año consecutivo y se aseguró el título sin necesidad de disputar la última fecha. En esa jornada ganaron Darío Miyagi en Primera, Pedro Moreno en Segunda, Francisco Brunskole en Tercera y Tiago Sanz en Promocionales.",
-    "Al terminar, la organización entregó distinciones a los deportistas con mayor evolución del año, hizo sorteos y compartió una cena de fin de año."
-   ],
-   "arte": "cancha",
-   "tema": "Tenis de mesa"
-  },
-  {
-   "id": "deportivo-madryn-colon-final-primos-peinipil",
-   "fecha": "2026-12-07T21:07:56-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Final por el ascenso: Juan Peinipil, de Madryn, se enfrentará a su primo Mauro, de Colón",
-   "bajada": "La serie por el segundo ascenso a la Liga Profesional comienza el domingo, en principio a las 20, y tiene un condimento familiar.",
-   "cuerpo": [
-    "Deportivo Madryn y Colón de Santa Fe disputarán desde el próximo domingo, en principio a las 20, la serie final por el segundo ascenso a la Liga Profesional. El duelo incluye una historia familiar: el delantero aurinegro Juan Peinipil se medirá con su primo Mauro, que defiende al Sabalero.",
-    "Mauro es surgido en Deportivo Madryn, donde jugó en el Federal A y en la Primera Nacional, y luego pasó por Barracas Central e Independiente Rivadavia. Juan, por su parte, tuvo un paso por Arsenal de Sarandí antes de volver al Aurinegro. Será la cuarta vez que se enfrenten y en el torneo actual ya se cruzaron dos veces, con victoria de Colón en ambas.",
-    "\"Es para lo que uno se prepara todo el año, para ascender. Nos falta un paso, pero vamos a dejar todo\", dijo Juan. Sobre su primo agregó: \"Siempre es especial porque es familia, se disfruta y, por más que seamos rivales, obviamente le deseo lo mejor\".",
-    "El delantero recordó además que el año pasado fue duro por una lesión y que hasta mitad de este año no sabía qué sería de él, hasta que el entrenador le dio confianza para volver a jugar."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "deportivo-madryn-campeon-basquet-clausura-2026",
-   "fecha": "2026-12-07T21:07:55-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn se consagró campeón del Clausura 2026 de básquet tras ganarle a Brown en el quinto juego",
-   "bajada": "El Aurinegro ganó 70 a 67 la serie final y volvió a festejar en el certamen local después de dos años y medio.",
-   "cuerpo": [
-    "Deportivo Madryn se quedó con el Torneo Clausura 2026 del básquet local al superar por 70 a 67 a Guillermo Brown en el quinto y decisivo partido de la serie final, disputada con mucha paridad e intensidad.",
-    "El capitán Carlos \"Pocho\" Pérez contó que el equipo había sacado ventaja, pero Brown se le vino encima y los dejó sin piernas: \"Sacamos corazón, huevo y pudimos ganarlo\", dijo. Reconoció además el desgaste de jugar cinco partidos con muy poco descanso entre uno y otro.",
-    "El camino no fue sencillo: el club afrontó el torneo con salidas importantes en su estructura, entre ellas la de Cirilo García como entrenador a mitad de temporada, y asumió en su lugar Fabio Sanz. También hubo cambios en el plantel.",
-    "\"Es muy importante porque hace dos años y medio no ganábamos nada\", valoró Pérez, que este año lleva la cinta de capitán."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "caleta-olivia-desalinizadora-cierre-preventivo",
-   "fecha": "2026-12-07T20:06:53-03:00",
-   "sec": "cuenca",
-   "ciudad": "Caleta Olivia",
-   "titulo": "Una oceanógrafa recomienda el cierre preventivo de la desalinizadora de Caleta Olivia",
-   "bajada": "Adriana Medina pidió muestreos en distintas profundidades del Golfo San Jorge ante la mancha detectada tras el incendio.",
-   "cuerpo": [
-    "La oceanógrafa Adriana Medina recomendó un cierre preventivo de la planta desalinizadora de Caleta Olivia hasta contar con más controles en el Golfo San Jorge. Explicó que los filtros convencionales y la ósmosis inversa tienen límites frente a compuestos químicos o partículas muy pequeñas.",
-    "Aunque no está confirmado que la mancha detectada a fines de la semana pasada, vista por última vez a la altura de La Herradura, haya llegado a la costa de Santa Cruz, sostuvo que el riesgo exige controles exhaustivos.",
-    "Reclamó mediciones mar adentro y propuso tomar muestras en superficie, a 20 y 50 centímetros, a 1, 5 y 10 metros y luego cada 10 metros hasta el fondo, en varias líneas entre el norte de Comodoro Rivadavia y Caleta Olivia.",
-    "Si hicieran falta equipos adicionales, dijo que los costos deben recaer en las empresas involucradas y no en la provincia."
-   ],
-   "arte": "mar",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
