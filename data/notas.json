@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "media-maraton-pueblo-de-luis-trelew",
+   "fecha": "2026-12-08T00:06:26-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Trelew cierra el año deportivo con la Media Maratón del Pueblo de Luis el 20 de diciembre",
+   "bajada": "La prueba de ruta tendrá un circuito principal de 21 kilómetros y distancias alternativas de 10K, 5K y una caminata de 2K.",
+   "cuerpo": [
+    "El domingo 20 de diciembre las calles de Trelew recibirán una nueva edición de la tradicional Media Maratón del Pueblo de Luis, que cerrará las actividades deportivas del año en la ciudad.",
+    "La competencia se disputará en modalidad de ruta y su atractivo central será el recorrido de 21 kilómetros. Para sumar a corredores de distintos niveles, habrá además circuitos de 10K y 5K, y una caminata participativa de 2 kilómetros.",
+    "La organización está a cargo de Eventos Deportivos Trelew, con el respaldo de la Municipalidad de Trelew a través de su Coordinación de Deportes. La prueba suele reunir a atletas de distintos puntos de la Patagonia."
+   ],
+   "arte": "cancha",
+   "tema": "Atletismo"
+  },
+  {
    "id": "milei-acto-nueva-carta-organica-bcra",
    "fecha": "2026-12-07T23:06:26-03:00",
    "sec": "nacionales",
@@ -1350,21 +1365,6 @@
    ],
    "arte": "escenario",
    "tema": "Discapacidad"
-  },
-  {
-   "id": "torres-alto-rio-senguer-obras-sum-escuela-716",
-   "fecha": "2026-12-07T02:06:51-03:00",
-   "sec": "politica",
-   "ciudad": "Alto Río Senguer",
-   "titulo": "Torres inauguró obras por más de $1.000 millones en Alto Río Senguer y anunció otras siete",
-   "bajada": "El gobernador habilitó la primera etapa del Paseo Costero, viviendas tuteladas y obras en la Escuela N° 716, y confirmó intervenciones por más de $1.800 millones.",
-   "cuerpo": [
-    "En el marco del Plan Galina, el gobernador Ignacio Torres visitó Alto Río Senguer, donde dejó inauguradas obras que demandaron una inversión superior a los $1.000 millones: la primera etapa del Paseo Costero, viviendas tuteladas para adultos mayores y el playón deportivo, el cerco perimetral y tres núcleos húmedos de la Escuela N° 716 «Casimiro Szlápelis». Lo acompañaron el intendente Miguel Mongilardi, el ministro de Educación José Luis Punta y jefes comunales de otras localidades.",
-    "Torres confirmó además otras siete intervenciones por más de $1.800 millones, entre ellas el gimnasio de la Escuela N° 716, la segunda etapa del Paseo Costero, redes domiciliarias de gas y soluciones habitacionales para trabajadores esenciales. También se anunció el Salón de Usos Múltiples para esa escuela, uno de los pedidos más esperados por la comunidad educativa.",
-    "«Estamos llevando adelante el Plan Galina: un plan de infraestructura que llega a cada rincón de Chubut», sostuvo el mandatario. Sobre las viviendas tuteladas, dijo que «reivindican a los más grandes, que trabajaron y aportaron toda su vida para tener una vejez digna»."
-   ],
-   "arte": "valle",
-   "tema": "Plan Galina"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,28 +1,30 @@
 {
  "notas": [
   {
-   "id": "milei-acto-nueva-carta-organica-bcra",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Carta Orgánica BCRA",
-   "titulo": "Milei encabezará un acto en el Banco Central por la nueva Carta Orgánica",
-   "bajada": "El presidente participará junto a Luis Caputo y Santiago Bausili de la celebración de la reforma, que fija como única misión del BCRA preservar el valor de la moneda.",
+   "id": "media-maraton-pueblo-de-luis-trelew",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Atletismo",
+   "titulo": "Trelew cierra el año deportivo con la Media Maratón del Pueblo de Luis el 20 de diciembre",
+   "bajada": "La prueba de ruta tendrá un circuito principal de 21 kilómetros y distancias alternativas de 10K, 5K y una caminata de 2K.",
    "cuerpo": [
-    "Javier Milei encabezará un acto en el Banco Central junto al ministro de Economía, Luis Caputo, y el titular de la entidad, Santiago Bausili, para celebrar la nueva Carta Orgánica. Allí se colocará una placa que reemplaza el texto vigente desde 2012, que mencionaba la estabilidad monetaria y financiera, el empleo y el desarrollo económico con equidad social, por el mandato de preservar el valor de la moneda.",
-    "La reforma fue aprobada en el Congreso el 26 de noviembre, tras el aval previo del Senado. Prohíbe al BCRA otorgar préstamos al Estado nacional, las provincias, la Ciudad de Buenos Aires y los municipios, elimina los adelantos transitorios al Tesoro y restringe la compra de títulos públicos en el mercado primario. Además, solo podrán transferirse al Tesoro utilidades efectivamente realizadas y las reservas internacionales pasan a ser inembargables.",
-    "En lo institucional, el ministro de Economía deja de participar con voz en las reuniones del Directorio. Las autoridades siguen siendo propuestas por el Poder Ejecutivo, pero su designación o remoción requiere 37 votos en el Senado. Caputo calificó la norma como \"un paso enorme en lo institucional y económico\"."
+    "El domingo 20 de diciembre las calles de Trelew recibirán una nueva edición de la tradicional Media Maratón del Pueblo de Luis, que cerrará las actividades deportivas del año en la ciudad.",
+    "La competencia se disputará en modalidad de ruta y su atractivo central será el recorrido de 21 kilómetros. Para sumar a corredores de distintos niveles, habrá además circuitos de 10K y 5K, y una caminata participativa de 2 kilómetros.",
+    "La organización está a cargo de Eventos Deportivos Trelew, con el respaldo de la Municipalidad de Trelew a través de su Coordinación de Deportes. La prueba suele reunir a atletas de distintos puntos de la Patagonia."
    ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "banco",
-   "origen": "https://cholilaonline.ar/2026/12/acto-bcra-milei-caputo-placa-nueva-carta-organica.html"
+   "foto": "corredores",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cancha",
+   "origen": "https://cholilaonline.ar/2026/12/media-maraton-del-pueblo-de-luis-en-trelew.html"
   }
  ],
  "descartadas": [
-  "https://www.madrynahora.com/puerto-madryn/sastre-queremos-que-nuestras-playas-esten-ordenadas-y-preparadas-para-recibir-a-vecinos-y-turistas/",
-  "https://www.madrynahora.com/chubut/5000-nuevos-puestos-de-trabajo-para-el-procesamiento-de-merluza-y-calamar-en-trelew-madryn-camarones-rawson-y-comodoro-los-alcances-del-regimen-de-formacion-profesional-y-desarrollo-productivo-pesquero/",
-  "https://cholilaonline.ar/2026/12/reino-unido-ley-soberania-malvinas-tribunal-del-mar.html",
-  "https://cholilaonline.ar/2026/12/peronismo-cumbre-votar-paso-diputados.html",
-  "https://cholilaonline.ar/2026/12/quirno-rechazo-la-lectura-britanica-por-malvinas.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-7-20-56-0-torres-presento-un-proyecto-para-fortalecer-la-industria-pesquera-mediante-la-capacitacion-de-trabajadores",
+  "https://www.elchubut.com.ar/regionales/2026-12-7-20-55-0-biss-firmo-la-adhesion-de-rawson-a-las-elecciones-del-21-de-marzo",
+  "https://www.elchubut.com.ar/regionales/2026-12-7-20-53-0-torres-inauguro-la-red-de-agua-en-esquel-para-500-familias",
+  "https://www.elchubut.com.ar/regionales/2026-12-7-20-52-0-municipio-de-trelew-continua-con-la-construccion-de-cordones-cuneta-en-el-barrio-corradi",
+  "https://cholilaonline.ar/2026/12/clima-comodoro-rada-tilly-24c-8-diciembre.html",
+  "https://cholilaonline.ar/2026/12/otra-noche-en-argentina-duki-gira-23-provincias-comodoro.html",
+  "https://cholilaonline.ar/2026/12/alarma-liquido-desconocido-en-comodoro-rivadavia.html"
  ]
 }
