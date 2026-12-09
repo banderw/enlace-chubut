@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "muestra-anual-talleres-barrio-corradi",
+   "fecha": "2026-12-09T02:06:56-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Baile, murga y certificados en la muestra anual de talleres del barrio Corradi",
+   "bajada": "Vecinos de todas las edades cerraron el año de talleres en el Gimnasio Municipal 3.",
+   "cuerpo": [
+    "Quienes participaron durante el año de los talleres de la sede vecinal del barrio Corradi y de las bibliotecas populares «Ceferino» y «Gonzalo Delfino», del barrio Progreso, se reunieron en la Muestra Anual realizada en el Gimnasio Municipal 3.",
+    "Hubo baile, la murga de los adultos mayores, danzas folklóricas, muestras deportivas y exhibiciones de talleres de cosmetología y de bolsos materos, además de la visita de Papá Noel.",
+    "Los participantes recibieron sus certificados de manos de las autoridades de la Vecinal y de los facilitadores. La Vecinal de Corradi es una de las más activas en propuestas de talleres para vecinos de ese y otros barrios."
+   ],
+   "arte": "ciudad",
+   "tema": "Talleres barriales",
+   "lugar": "lado"
+  },
+  {
+   "id": "punto-limpio-movil-girsu-gaiman-madryn-trelew",
+   "fecha": "2026-12-09T02:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "El Punto Limpio Móvil del Girsu recorre Gaiman, Playa Unión, Madryn y Trelew esta semana",
+   "bajada": "Recibe plásticos, metales, vidrio, papel, cartón, residuos electrónicos y pilas, y entrega bolsas de compost a cambio.",
+   "cuerpo": [
+    "El Consorcio Girsu Virch-Valdés informó el cronograma del Punto Limpio Móvil: hoy de 16 a 20 en la Plaza Roca de Gaiman y mañana de 15 a 19 en la avenida Juan Manuel de Rosas al 200, en Playa Unión. El viernes, de 15 a 19, estará en la Bajada Nro 3 de Puerto Madryn, en Boulevard Brown 1050, frente al parador. El sábado 12 llegará a Trelew, de 9 a 13, a la intersección de 9 de Julio y Ramón y Cajal.",
+    "Se piden plásticos, metales, vidrios, papel, cartón y envases tipo Tetra Brik limpios y secos. También se reciben residuos de aparatos eléctricos y electrónicos (RAEE) y pilas.",
+    "Como incentivo, quienes participen recibirán bolsas de compost para parques y jardines, elaborado con material orgánico procesado en las plantas del Girsu de Trelew y Puerto Madryn."
+   ],
+   "arte": "valle",
+   "tema": "Reciclaje",
+   "lugar": "lado"
+  },
+  {
+   "id": "aero-club-trelew-104-egresados",
+   "fecha": "2026-12-09T02:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "El Aero Club Trelew entregó diplomas a 104 nuevos profesionales aeronáuticos",
+   "bajada": "El acto de colación de grados se hizo en el Teatro Español de Trelew. Las inscripciones para 2027 ya están abiertas.",
+   "cuerpo": [
+    "El Centro de Instrucción Aeronáutica Civil del Aero Club Trelew realizó el lunes el acto de colación de grados de 104 nuevos profesionales, en el Teatro Español de la ciudad. Familiares de los egresados, llegados de distintos puntos, acompañaron la ceremonia.",
+    "Los títulos corresponden a las carreras de señalero de aeródromo, tripulante de cabina de pasajeros, piloto privado, piloto comercial check in, operador de rampa y supervisor de rampa.",
+    "Desde la institución indicaron que ya están abiertas las inscripciones a todas las carreras del ciclo lectivo 2027. Las consultas se pueden hacer por las redes del Aero Club, en forma presencial de 15 a 20 horas o al 280-487-4149."
+   ],
+   "arte": "escuela",
+   "tema": "Aeronáutica",
+   "lugar": "lead"
+  },
+  {
    "id": "trigo-cosecha-25-millones-toneladas",
    "fecha": "2026-12-09T01:06:45-03:00",
    "sec": "nacionales",
@@ -215,8 +263,7 @@
     "Las congregaciones acompañaron la peregrinación con sus imágenes, en una expresión colectiva de fe que volvió a reunir a la comunidad madrynense."
    ],
    "arte": "playa",
-   "tema": "Inmaculada Concepción",
-   "lugar": "lado"
+   "tema": "Inmaculada Concepción"
   },
   {
    "id": "media-maraton-pueblo-de-luis-trelew",
@@ -231,8 +278,7 @@
     "La organiza Eventos Deportivos Trelew, con el apoyo de la Municipalidad a través de la Coordinación de Deportes."
    ],
    "arte": "ciudad",
-   "tema": "Atletismo",
-   "lugar": "lado"
+   "tema": "Atletismo"
   },
   {
    "id": "odriozola-subcampeon-argentino-tiro-con-arco",
@@ -248,8 +294,7 @@
     "El torneo se jugó en el Complejo Deportivo de la Asociación Mutual del Personal BP, con organización del Club Arqueros del Comahue, y los resultados quedaron cargados en el sistema de la Federación Argentina de Tiro con Arco."
    ],
    "arte": "cancha",
-   "tema": "Tiro con arco",
-   "lugar": "lead"
+   "tema": "Tiro con arco"
   },
   {
    "id": "trelew-dos-ataques-heridos-internados",
@@ -1323,54 +1368,6 @@
    ],
    "arte": "ciudad",
    "tema": "Juicio por jurados"
-  },
-  {
-   "id": "udc-encuentro-programa-puentes-la-plata",
-   "fecha": "2026-12-08T05:07:01-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "La Universidad del Chubut participó del 4º Encuentro del Programa Puentes en La Plata",
-   "bajada": "El vicerrector Fernando Menchi representó a la institución en una jornada sobre universidad y desarrollo que reunió a más de 400 personas.",
-   "cuerpo": [
-    "La Universidad del Chubut (UDC) participó del 4º Encuentro Provincial del Programa Puentes, realizado en el Teatro Argentino de La Plata bajo el lema \"Universidad y Desarrollo\". Asistieron más de 400 personas, entre autoridades provinciales, intendentes y representantes de universidades nacionales y provinciales.",
-    "El vicerrector, Fernando Menchi, explicó que el programa propone proyectos conjuntos con la participación de entre cinco y siete universidades. \"Las universidades estamos acostumbradas a competir por recursos, matrícula y prestigio. El Programa Puentes nos propone pensarnos de manera conjunta\", señaló.",
-    "Menchi sostuvo que para universidades como la UDC el encuentro es una inversión estratégica para pensar un modelo de desarrollo en el que las provincias no queden como simples proveedoras de recursos naturales.",
-    "La jornada incluyó paneles, mesas de trabajo y reuniones, y se presentó la Red Provincial de Microcredenciales, una iniciativa para acreditar conocimientos y formaciones específicas mediante certificaciones digitales."
-   ],
-   "arte": "escuela",
-   "tema": "Universidad del Chubut"
-  },
-  {
-   "id": "playa-union-temporada-verano-2027-artistas",
-   "fecha": "2026-12-08T05:07:00-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Playa Unión presentó su temporada de verano con Ráfaga, Turf, Angela Leiva, Emanero y Luck Ra",
-   "bajada": "La Municipalidad de Rawson dio a conocer la agenda 2026/2027, que arranca el 12 de diciembre y cierra el 13 de febrero con un recital de Luck Ra.",
-   "cuerpo": [
-    "La Municipalidad de Rawson presentó oficialmente la temporada de verano 2026/2027 en el foyer del Cine Teatro, con espectáculos musicales, fiestas populares y actividades deportivas en Playa Unión. El secretario de Cultura, Daniel Tamame, detalló el cronograma.",
-    "Las actividades comenzarán el 12 de diciembre con la cuarta edición de la Fiesta de la Hamburguesa. El domingo 20, a las 19, será la inauguración oficial en el anfiteatro de Playa Unión. El 23 llegará el Telebingo Navideño al Centro Cultural José Hernández, con la presentación de Candu Domínguez, y el 1 de enero habrá fuegos artificiales insonoros y un show de drones, además de la inauguración del tramo de luminarias entre el puente y Playa Magagna.",
-    "En enero se realizará la Fiesta Nacional del Atlántico Sur, con Ráfaga el día 9, y el 23 la Fiesta del Langostino, con Falsa Cubana y Turf. En febrero, la Fiesta del Río el 6 y 7 tendrá a Angela Leiva y Emanero, y el cierre será el 13 con Luck Ra.",
-    "Durante todo el verano, el anfiteatro tendrá artistas locales los viernes, sábados y domingos, de 20 a 1.30. Tamame explicó que los horarios respetan las ordenanzas vigentes y facilitan el regreso de los asistentes con las empresas de transporte."
-   ],
-   "arte": "playa",
-   "tema": "Temporada 2027"
-  },
-  {
-   "id": "trevelin-choque-costanera-auto-incendiado",
-   "fecha": "2026-12-08T05:06:59-03:00",
-   "sec": "policiales",
-   "ciudad": "Trevelin",
-   "titulo": "Trevelin: un choque en avenida Independencia dejó dos heridos y un auto incendiado",
-   "bajada": "El impacto ocurrió cerca de las 9 de este lunes en la esquina con la Costanera Dr. Raúl Alfonsín. Los dos conductores estarían fuera de peligro.",
-   "cuerpo": [
-    "Un Volkswagen Gol y una Ford EcoSport colisionaron este lunes por la mañana en la intersección de la avenida Independencia y la calle Costanera Dr. Raúl Alfonsín, en Trevelin.",
-    "Tras el impacto, el Gol perdió su trayectoria, salió de la calzada, cayó hacia el sector de la Costanera y se incendió.",
-    "Su conductor fue trasladado primero al hospital de Trevelin y luego derivado a Esquel para recibir atención. El conductor de la EcoSport, un hombre de unos 73 años, fue llevado también al hospital local por el estado de shock que presentaba.",
-    "Según los primeros datos, ambos conductores estarían fuera de peligro."
-   ],
-   "arte": "ruta",
-   "tema": "Tránsito Trevelin"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
