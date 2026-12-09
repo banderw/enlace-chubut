@@ -77,6 +77,102 @@
  ],
  "notas": [
   {
+   "id": "madryn-choque-moto-reconquista-estivariz",
+   "fecha": "2026-12-09T14:07:54-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Dos motociclistas con lesiones graves tras chocar con un auto en Reconquista y Estivariz",
+   "bajada": "Fue durante el fin de semana largo en Puerto Madryn; ambos fueron internados en el Hospital Andrés Ísola.",
+   "cuerpo": [
+    "Un automóvil Nissan Versa y una moto Motomel Skua chocaron en la intersección de Reconquista y Estivariz, en Puerto Madryn. El auto circulaba por Reconquista y la moto por Estivariz, y las causas se investigan.",
+    "Los dos ocupantes de la moto cayeron al asfalto y, tras ser asistidos, fueron trasladados al Hospital Andrés Ísola, donde quedaron internados por lesiones graves. Personal de Tránsito le hizo el test de alcoholemia al conductor del auto, que dio negativo."
+   ],
+   "arte": "ruta",
+   "tema": "Tránsito"
+  },
+  {
+   "id": "rawson-noche-de-los-comercios-2026",
+   "fecha": "2026-12-09T14:07:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson repetirá la Noche de los Comercios, con premios a las mejores vidrieras",
+   "bajada": "La Cámara de Industria y Comercio y el municipio organizan una nueva edición con vouchers de descuento y sorteos; aún falta definir fecha y horario.",
+   "cuerpo": [
+    "Rawson volverá a tener la Noche de los Comercios para impulsar las ventas de fin de año. Lo confirmó el presidente de la Cámara de Industria y Comercio, Aldo Locardi, tras una reunión con el área de Comercio municipal y comerciantes. “Tuvo un buen éxito y el comerciante estuvo bastante conforme”, dijo.",
+    "Todavía falta fijar fecha y horario para no superponerse con otras actividades municipales. Como novedad, se entregarán reconocimientos a las mejores vidrieras. Se mantendrá el sistema de vouchers con descuentos, que el año pasado se usó entre las 21 y las 23, y se sumarán sorteos y posibles espectáculos.",
+    "Cada local definirá sus promociones. La idea es repetir el recorrido de la calle Sarmiento hasta 25 de Mayo y analizar incorporar la zona de Chacho Peñaloza."
+   ],
+   "arte": "ciudad",
+   "tema": "Comercio"
+  },
+  {
+   "id": "evenpa-2027-comex-exportar",
+   "fecha": "2026-12-09T14:07:52-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "EVENPa 2027 sumará EVENPase COMEX, un espacio de asesoramiento para exportar",
+   "bajada": "La próxima edición en Puerto Madryn tendrá más superficie de exposición, capacitaciones y un circuito para que empresas y productores diagnostiquen su potencial exportador.",
+   "cuerpo": [
+    "La edición 2027 de EVENPa, la Exposición y Encuentros de Vinculación Empresaria de la Patagonia, contará con más espacio, nuevas capacitaciones y una herramienta llamada EVENPase COMEX. Lo adelantó Sergio Pérez, prosecretario de CIMA Patagonia e integrante del equipo organizador.",
+    "El espacio funcionará como un circuito de estaciones de asesoramiento dentro de un auditorio, bajo la consigna “Quiero exportar: de Patagonia al mundo”. Los participantes deberán ir con sus propios proyectos para trabajar con profesionales.",
+    "Se abordarán capacidades exportadoras, mercados, requisitos y certificaciones, documentación, logística, formación de precios, financiamiento, medios de pago y búsqueda de compradores, además de la importación de tecnología y equipos. Al final, cada empresa recibirá su EVENPase COMEX con recomendaciones y próximos pasos.",
+    "También habrá un formato en vivo, “De Patagonia al mundo”, donde especialistas analizarán casos empresariales reales. “Lo que pretendemos es que el que participe realmente se lleve algo”, explicó Pérez."
+   ],
+   "arte": "ciudad",
+   "tema": "EVENPa 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "gaiman-onu-turismo-conferencia-rural",
+   "fecha": "2026-12-09T14:07:51-03:00",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman estará en la conferencia de ONU Turismo sobre turismo rural en Buenos Aires",
+   "bajada": "La directora de Turismo, Marcela Plust, expondrá el jueves 10 en el Palacio Libertad junto a la secretaria general del organismo, y un dúo de Gaiman ofrecerá música galesa.",
+   "cuerpo": [
+    "La directora de Turismo de Gaiman, Marcela Plust, fue invitada como expositora a la Segunda Conferencia de ONU Turismo sobre Turismo para el Desarrollo Rural, que se hará el jueves 10 de diciembre en el Palacio Libertad, en Buenos Aires. El encuentro incluye la entrega de las distinciones Best Tourism Villages, que Gaiman obtuvo en 2024.",
+    "Plust integrará el conversatorio “Creando experiencias: turismo, artesanías y patrimonio vivo desde la perspectiva de las alianzas”, junto a la directora ejecutiva de la Asociación de Turismo de Kyoto Miyama (Japón), Waka Takamido, con la conducción de la secretaria general de ONU Turismo, Shaikha Al Nowais.",
+    "Contará cómo las casas de té, la cultura galesa y la producción del citrón se combinan para dar valor agregado a un producto local dentro de la oferta turística.",
+    "A las 14, el dúo Lisa & Helen – Deuawd Patagonia, de Gaiman, presentará un repertorio de música galesa con canto y arpa."
+   ],
+   "arte": "valle",
+   "tema": "Turismo",
+   "lugar": "lado"
+  },
+  {
+   "id": "issys-unpsjb-convenio-pasantias",
+   "fecha": "2026-12-09T14:07:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "El ISSyS y la UNPSJB firmaron un convenio de pasantías para estudiantes de Ciencias Económicas",
+   "bajada": "Los alumnos podrán hacer prácticas supervisadas de entre 2 y 12 meses en distintas áreas del Instituto, con hasta 20 horas semanales.",
+   "cuerpo": [
+    "El Instituto de Seguridad Social y Seguros del Chubut (ISSyS) y la Facultad de Ciencias Económicas de la Universidad Nacional de la Patagonia San Juan Bosco firmaron un convenio para implementar un sistema de pasantías educativas. Lo suscribieron el presidente del organismo, Miguel Ángel Arnaudo, y el decano, Facundo Ramiro Ball.",
+    "Los estudiantes realizarán Prácticas Profesionales Supervisadas en áreas del Instituto vinculadas con su formación. La Universidad hará la preselección y el ISSyS la selección final. Los postulantes deben ser mayores de 18 años y cursar alguna carrera de la Facultad.",
+    "Cada pasante tendrá un docente guía y un tutor del Instituto, que armarán juntos un plan de trabajo. Las prácticas durarán entre dos y doce meses, con hasta 20 horas semanales, y podrán renovarse por seis meses más.",
+    "El convenio tiene una vigencia inicial de dos años, con posibilidad de prórroga, y servirá de marco para firmar acuerdos individuales con las condiciones de cada pasantía."
+   ],
+   "arte": "banco",
+   "tema": "Educación"
+  },
+  {
+   "id": "glinski-reclama-internas-pj-gobernacion",
+   "fecha": "2026-12-09T14:07:49-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Glinski pidió al PJ que defina cómo serán las internas y busca ser candidato a gobernador",
+   "bajada": "El diputado nacional presentó una nota al presidente del partido, Gustavo Fita, para reclamar el mecanismo de selección de candidatos de cara a las elecciones del 21 de marzo de 2027.",
+   "cuerpo": [
+    "El diputado nacional José Glinski empezó a formalizar su postura rumbo a las elecciones provinciales de 2027. Junto con el abogado Federico Ruffa presentó una nota dirigida al titular del PJ de Chubut, Gustavo Fita, en la que plantea que un sector de afiliados quiere impulsar su candidatura a gobernador.",
+    "En el escrito, fechado el 8 de diciembre, piden que el partido informe qué procedimiento se usará para elegir a los candidatos: fecha de las internas, cronograma electoral y reglamento de la convocatoria. Se apoyan en la Ley Orgánica de los Partidos Políticos de Chubut, que fija principios de transparencia, equidad y participación, y reclaman que se garantice la representación de las minorías.",
+    "También solicitan sumar un representante propio a la Junta Electoral Partidaria y participar en la elaboración del reglamento. Advierten además sobre lo ajustado del calendario: las alianzas deben pedir su reconocimiento ante la Secretaría Electoral Permanente hasta el 21 de diciembre y las listas se registran hasta el 15 de enero de 2027.",
+    "La presentación llega mientras distintos sectores del peronismo conversan sobre la unidad partidaria y la definición de las candidaturas."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "escuela-buceo-madryn-cierre-2026",
    "fecha": "2026-12-09T13:07:16-03:00",
    "sec": "ultimas",
@@ -292,8 +388,7 @@
     "Mientras tanto, jubilados que se acercaron a hacer trámites o consultar por su medicación encontraron un cartel que anunciaba la suspensión de la atención. Se les recomienda hacer las consultas por la web de PAMI, y los empleados atendían consultas por una puerta lateral."
    ],
    "arte": "ciudad",
-   "tema": "Pami",
-   "lugar": "lado"
+   "tema": "Pami"
   },
   {
    "id": "rada-tilly-resultados-mar-viernes",
@@ -309,8 +404,7 @@
     "Con los datos en mano, el municipio informará a los vecinos y evaluará si hace falta un plan de saneamiento y remediación."
    ],
    "arte": "mar",
-   "tema": "Incendio PECOM",
-   "lugar": "lado"
+   "tema": "Incendio PECOM"
   },
   {
    "id": "pecom-arroyo-la-mata-50-m3-material",
@@ -326,8 +420,7 @@
     "Para este miércoles se prevé seguir con la limpieza dentro y fuera del predio y profundizar la remoción en otros sectores."
    ],
    "arte": "humo",
-   "tema": "Incendio PECOM",
-   "lugar": "lead"
+   "tema": "Incendio PECOM"
   },
   {
    "id": "marcha-orgullo-chubut-2027-rawson",
@@ -1277,98 +1370,6 @@
    ],
    "arte": "cancha",
    "tema": "Ultramaratón"
-  },
-  {
-   "id": "aldea-apeleg-primera-corrida-atletica",
-   "fecha": "2026-12-08T18:07:37-03:00",
-   "sec": "deportes",
-   "ciudad": "Aldea Apeleg",
-   "titulo": "Aldea Apeleg hizo su primera corrida atlética por el 104° aniversario de la comuna",
-   "bajada": "Hubo pruebas de 6 y 13 kilómetros con corredores de Alto Río Senguer, Gobernador Costa, José de San Martín y de la propia localidad.",
-   "cuerpo": [
-    "Aldea Apeleg vivió el sábado la primera competencia atlética de su historia, como parte de los festejos por los 104 años de la comuna. La corrida la organizó el área de Deportes local con el acompañamiento de Chubut Deportes.",
-    "En los 6 kilómetros ganaron Karen Huentelaf en damas, seguida por Rosa Moreira y Julieta Vargas, y Santiago Ruiz en varones, escoltado por Rafael Morales. En los 13 kilómetros se impusieron Aurora Domine entre las mujeres, con Elena Rivera y Marcia Calfu en el podio, y Fabio Curilaf entre los hombres, seguido por Mario Calistaya.",
-    "En las categorías por edad, Miguel Maliqueo ganó la de 40 a 49 años, con Javier Antiman y Marcelo Calfu en los otros dos puestos, y Galindo Torres fue el primero entre los de 50 a 59.",
-    "Uno de los puntos destacados fue la participación de los chicos de la Escuela de Atletismo que funciona en la comuna, un paso importante para el crecimiento de la disciplina en la localidad."
-   ],
-   "arte": "cancha",
-   "tema": "Atletismo"
-  },
-  {
-   "id": "ciclista-lesionada-puerta-auto-gales-bouchard-madryn",
-   "fecha": "2026-12-08T17:07:03-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Una ciclista resultó herida al chocar con la puerta de un auto abierta en avenida Gales y Bouchard",
-   "bajada": "El accidente ocurrió el martes cerca de las 10 en Puerto Madryn; la mujer fue atendida en el hospital y recibió el alta.",
-   "cuerpo": [
-    "Una mujer de 33 años que circulaba en bicicleta por avenida Gales, en sentido este, chocó contra la puerta de un Ford Fiesta que su conductora, de 30 años, abrió sin advertir su presencia. La ciclista cayó sobre la calzada, se golpeó la cabeza y sufrió un corte superficial en el cuero cabelludo.",
-    "Personal sanitario la trasladó al hospital local, donde le hicieron las primeras curaciones y, al constatarse que las heridas no eran graves, le dieron el alta. A la conductora del auto le hicieron el test de alcoholemia, que dio 0,00 g/l.",
-    "Intervino la Comisaría Seccional Primera y, por disposición del fiscal de turno, Raúl Barroso, se secuestraron de forma preventiva el vehículo y la bicicleta."
-   ],
-   "arte": "ruta",
-   "tema": "Tránsito"
-  },
-  {
-   "id": "madera-y-sonrisas-escuela-gaiman-feria-nacional",
-   "fecha": "2026-12-08T17:07:02-03:00",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "titulo": "\"Madera y Sonrisas\", el proyecto solidario de una escuela de Gaiman, llegó a la instancia nacional de la Feria de Ciencias",
-   "bajada": "La Escuela Técnica N° 733 \"Benito Owen\" fue elegida entre 26 proyectos solidarios de Chubut para representar a la provincia en Villa Giardino, Córdoba.",
-   "cuerpo": [
-    "El proyecto \"Madera y Sonrisas\", de la Escuela Secundaria Técnico Profesional N° 733 \"Benito Owen\" de Gaiman, fue seleccionado para representar a Chubut en la Instancia Nacional de la Feria de Educación, Artes, Ciencia y Tecnología 2026, realizada en Villa Giardino, Córdoba. La delegación estuvo integrada por la profesora Valeria Haberkorn Caria y dos estudiantes.",
-    "La iniciativa nació en 2019 a partir del pedido de un jardín de Trelew. Desde entonces los estudiantes diseñan y fabrican juegos didácticos, juguetes de madera y mobiliario infantil que se destinan a jardines, comedores, centros comunitarios y otras organizaciones sociales, y ponen en práctica carpintería y dibujo técnico.",
-    "El proyecto aprovecha materiales recuperados, retazos y donaciones de empresas locales, y usa acabados ecológicos y no tóxicos, como cera de abejas y aceites vegetales. Fue la única propuesta elegida entre las 26 presentadas en la convocatoria provincial de Proyectos Solidarios."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "comodoro-2027-descuentos-contribuyentes-cumplidores",
-   "fecha": "2026-12-08T17:07:01-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro prevé para 2027 descuentos de hasta 20% a contribuyentes cumplidores y exenciones para jubilados",
-   "bajada": "El secretario de Recaudación, Luis Perea, explicó los lineamientos de la política tributaria tras la audiencia pública realizada en el Concejo Deliberante.",
-   "cuerpo": [
-    "El Municipio de Comodoro Rivadavia proyecta para 2027 una política de recaudación que sostenga los beneficios fiscales para los sectores más vulnerables y reconozca a quienes mantienen al día sus obligaciones. Lo explicó el secretario de Recaudación, Luis Perea, quien valoró la audiencia pública: \"No todos los municipios de nuestra provincia cuentan con este instrumento de participación ciudadana\".",
-    "Se mantendrán las exenciones para jubilados y pensionados, con montos de referencia actualizados. Quienes perciban haberes de hasta 1.220.000 pesos y cumplan los requisitos, entre ellos no tener más de una vivienda, accederán a una exención del 100% del Impuesto Inmobiliario y de la Tasa de Higiene Urbana. Con ingresos previsionales de hasta 1.603.000 pesos habrá una bonificación del 15%.",
-    "Durante 2026 el Municipio otorgó más de 2.900 exenciones del Impuesto Inmobiliario, la Tasa de Higiene Urbana y el Derecho de Ocupante, además de 1.427 vinculadas al Impuesto Automotor. Entre los beneficiarios hubo 1.096 personas con discapacidad. Perea reconoció que el presupuesto limita el alcance: \"Ojalá pudieran ser parámetros superiores\"."
-   ],
-   "arte": "ciudad",
-   "tema": "Tasas municipales"
-  },
-  {
-   "id": "pecom-incendio-stock-quimico-arroyo-la-mata",
-   "fecha": "2026-12-08T17:07:00-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: la empresa detalló qué sector químico se quemó y cómo llegó el derrame al arroyo La Mata",
-   "bajada": "El fuego, que duró ocho horas, se concentró en el depósito de insumos químicos; la firma dice que el rebalse y la pendiente del terreno llevaron parte de los líquidos al arroyo.",
-   "cuerpo": [
-    "La compañía explicó que el incendio se concentró en el sector de almacenamiento químico, donde se guardan insumos para formulaciones de petróleo, agua y gas, como metanol, tolueno, kerosén, desemulsionantes, inhibidores y reductores de fricción. El volumen exacto derramado todavía se releva, porque no todos los recipientes colapsaron durante las ocho horas de fuego.",
-    "Según la empresa, la instalación tenía muro de contención y pileta estanca dentro del predio, pero un rebalse y la pendiente del terreno permitieron que parte de los líquidos llegara al arroyo La Mata. Aseguraron que el mapeo de riesgos estaba actualizado y que el episodio escaló más allá de lo previsto, agravado por el gran caudal de agua usado para enfriar las instalaciones. El plan preventivo contemplaba contención interna y no una barrera en el cauce, un punto que forma parte de las investigaciones administrativas y judiciales.",
-    "El material retirado de los diques, 506.900 kilos, fue enviado a un operador habilitado de residuos peligrosos para evitar el arrastre de remanentes ante pronósticos de lluvia, aunque una fracción del derrame llegó al mar. Para que el agua limpia del arroyo no siguiera entrando al área afectada, la firma montó aguas arriba un dique con bomba que desvía el caudal, primero hacia su planta de Kilómetro 9 y luego con manguerones hacia el mar.",
-    "La sección que fabrica bombas mecánicas de profundidad no sufrió daños por el fuego, aunque permanece detenida por la contingencia. La empresa destacó el trabajo conjunto con autoridades provinciales y municipales de Comodoro y Rada Tilly, bomberos, operadoras, empresas de servicios y comercios locales."
-   ],
-   "arte": "humo",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "camaras-antiincendios-invap-cordillera",
-   "fecha": "2026-12-08T16:07:08-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Chubut sumará ocho cámaras inteligentes para detectar incendios en la Cordillera",
-   "bajada": "El sistema se instalará junto a INVAP en la zona de Esquel y Trevelin y en la Comarca Andina.",
-   "cuerpo": [
-    "La provincia avanza con la instalación de ocho cámaras inteligentes capaces de identificar columnas de humo a distancia, para detectar focos de incendio de manera temprana. El proyecto se ejecuta con INVAP y los contratos principales ya están firmados.",
-    "Cuatro equipos irán a la zona de Esquel y Trevelin, con emplazamientos confirmados como Río Percy y su área de influencia; también se evalúa sumar Sierra Colorada. Los otros cuatro cubrirán la Comarca Andina.",
-    "El secretario de Bosques, Abel Nievas, precisó que todavía falta formalizar un convenio complementario para cerrar el trámite administrativo y poner el sistema en funcionamiento."
-   ],
-   "arte": "humo",
-   "tema": "Emergencia ígnea"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

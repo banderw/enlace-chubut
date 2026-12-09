@@ -1,120 +1,124 @@
 {
  "notas": [
   {
-   "id": "trelew-vacunacion-antirrabica-murcielago",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Rabia en Trelew",
-   "titulo": "Trelew vacuna casa por casa a perros y gatos cerca de donde apareció el murciélago con rabia",
-   "bajada": "Equipos de Zoonosis municipal y provincial recorren las manzanas próximas al hallazgo para aplicar la vacuna antirrábica sin cargo a las mascotas que no la tengan.",
+   "id": "glinski-reclama-internas-pj-gobernacion",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "lugar": "lead",
+   "titulo": "Glinski pidió al PJ que defina cómo serán las internas y busca ser candidato a gobernador",
+   "bajada": "El diputado nacional presentó una nota al presidente del partido, Gustavo Fita, para reclamar el mecanismo de selección de candidatos de cara a las elecciones del 21 de marzo de 2027.",
    "cuerpo": [
-    "Tras confirmarse un murciélago positivo a rabia en el centro de Trelew, personal de Zoonosis recorre el sector donde el animal fue encontrado hace unas semanas. La tarea consiste en revisar el carné de vacunación de cada mascota y vacunar a los perros y gatos que no tengan la dosis al día. La aplicación es gratuita y obligatoria.",
-    "La coordinadora de Zoonosis municipal, Verena Dietz, explicó que si los dueños no pueden acreditar la vacuna vigente, o hay dudas, se vacuna igual de manera preventiva. El operativo municipal abarca dos manzanas entre las calles Marconi y Pecoraro, y Colombia y Gales; la semana pasada Zoonosis provincial ya había trabajado en otras dos, entre Marconi y Ramón y Cajal.",
-    "Algunos vecinos mostraron la libreta sanitaria de sus mascotas con el esquema completo, mientras que otros nunca habían vacunado a sus animales. En las casas donde no había nadie se dejó un aviso. Los trabajos continuarán este jueves y podrían extenderse hasta el viernes.",
-    "Sobre el gato que tuvo contacto con el murciélago, Dietz indicó que permanece aislado de manera preventiva."
+    "El diputado nacional José Glinski empezó a formalizar su postura rumbo a las elecciones provinciales de 2027. Junto con el abogado Federico Ruffa presentó una nota dirigida al titular del PJ de Chubut, Gustavo Fita, en la que plantea que un sector de afiliados quiere impulsar su candidatura a gobernador.",
+    "En el escrito, fechado el 8 de diciembre, piden que el partido informe qué procedimiento se usará para elegir a los candidatos: fecha de las internas, cronograma electoral y reglamento de la convocatoria. Se apoyan en la Ley Orgánica de los Partidos Políticos de Chubut, que fija principios de transparencia, equidad y participación, y reclaman que se garantice la representación de las minorías.",
+    "También solicitan sumar un representante propio a la Junta Electoral Partidaria y participar en la elaboración del reglamento. Advierten además sobre lo ajustado del calendario: las alianzas deben pedir su reconocimiento ante la Secretaría Electoral Permanente hasta el 21 de diciembre y las listas se registran hasta el 15 de enero de 2027.",
+    "La presentación llega mientras distintos sectores del peronismo conversan sobre la unidad partidaria y la definición de las candidaturas."
    ],
-   "foto": "vacuna",
+   "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428465/magazine/zoonosis_recorre_la_zona_donde_se_encontro_el_murcielago_con_rabia"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428469/politica/glinski_tambien_reclama_internas_en_el_pj"
   },
   {
-   "id": "servocunas-hospital-humphreys-trelew",
+   "id": "issys-unpsjb-convenio-pasantias",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Salud",
-   "titulo": "El Hospital Humphreys de Trelew sumó tres servocunas para neonatología",
-   "bajada": "Los equipos, que requirieron una inversión de más de 126 millones de pesos, fortalecen la Unidad de Cuidados Intensivos Neonatales.",
-   "cuerpo": [
-    "El Gobierno del Chubut incorporó tres servocunas de última generación para el Servicio de Neonatología del Hospital de Alta Complejidad María Humphreys, de Trelew. La inversión de la Secretaría de Salud superó los 126 millones de pesos.",
-    "Los equipos son de la marca Dräger, modelo Babyroo TN300, y mantienen al recién nacido a una temperatura estable mediante dos fuentes de calor combinadas. Además cuentan con soporte respiratorio integrado y cumplen con las directrices de reanimación neonatal.",
-    "Esas funciones permiten asistir al bebé durante las distintas etapas de su internación, facilitan el trabajo de los equipos de salud y promueven el vínculo temprano con las familias.",
-    "La compra forma parte de un convenio entre la Provincia y la Oficina de las Naciones Unidas de Servicios para Proyectos (UNOPS), destinado a equipar áreas críticas, quirófanos de cirugías mayores, urgencias y los servicios de maternidad y neonatología del hospital."
-   ],
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "foto": "hospital",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-9-12-40-0-provincia-incorporo-equipamiento-para-fortalecer-la-atencion-neonatal-en-el-hospital-maria-humphreys"
-  },
-  {
-   "id": "diadema-reclamo-cierre-primer-anio",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
+   "ciudad": "Provincia",
    "tema": "Educación",
-   "titulo": "Familias y docentes de Diadema reclaman por el cierre de una división de primer año",
-   "bajada": "Se movilizaron a la Supervisión de Escuelas para pedir que se garanticen vacantes en el secundario del barrio para 2027.",
+   "titulo": "El ISSyS y la UNPSJB firmaron un convenio de pasantías para estudiantes de Ciencias Económicas",
+   "bajada": "Los alumnos podrán hacer prácticas supervisadas de entre 2 y 12 meses en distintas áreas del Instituto, con hasta 20 horas semanales.",
    "cuerpo": [
-    "Padres, docentes y auxiliares de la escuela secundaria del barrio Diadema Argentina, de Comodoro Rivadavia, se movilizaron hasta la sede de Supervisión de Escuelas para exigir que se revierta el cierre de una división de primer año y que haya vacantes garantizadas para el ciclo lectivo 2027.",
-    "Los representantes de las familias, Rubén Martínez y Darío Martínez, explicaron que el conflicto surgió con la asignación de bancos por el sistema de inscripción digital, que dejó afuera a chicos del propio barrio por una supuesta baja demanda. Denunciaron que la plataforma bloqueó la posibilidad de elegir el establecimiento de Diadema.",
-    "Las alternativas que ofrece Educación quedan a más de 16 kilómetros, con pocas frecuencias de transporte público. Los padres advirtieron sobre el costo para la economía familiar y el riesgo de que chicos de 11 y 12 años viajen solos esas distancias.",
-    "La comunidad educativa remarcó que hay 22 estudiantes anotados en condiciones de cursar y que la escuela cuenta con aulas, bancos, directivos, profesores y personal suficiente."
-   ],
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.diariojornada.com.ar/428471/magazine/padres_y_docentes_reclaman_contra_el_cierre_de_un_1_ano_del_secundario"
-  },
-  {
-   "id": "utn-chubut-placa-50-anos-golpe",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Memoria",
-   "titulo": "La UTN Chubut descubrirá una placa por los 50 años del golpe de Estado",
-   "bajada": "El acto será este jueves 10 de diciembre, a las 18, con la consigna «Nunca Más».",
-   "cuerpo": [
-    "La Facultad Regional Chubut de la Universidad Tecnológica Nacional descubrirá este jueves 10 de diciembre, a las 18, una placa conmemorativa por los 50 años del golpe de Estado del 24 de marzo de 1976, bajo la consigna «Nunca Más».",
-    "La actividad se realiza en el marco del Día Internacional de los Derechos Humanos y del Día de la Restauración de la Democracia. La iniciativa surge del Rectorado de la UTN, que dispuso el envío de una placa a cada una de las 30 facultades regionales del país.",
-    "Desde la institución señalaron que la universidad pública tiene la responsabilidad de generar espacios de reflexión que preserven la memoria histórica y fortalezcan los valores democráticos.",
-    "Durante la jornada se presentará además «Los lápices siguen escribiendo», una intervención artística del Grupo de Teatro Político «Sin Cadenas», guiado por la profesora Vanina Córdoba."
+    "El Instituto de Seguridad Social y Seguros del Chubut (ISSyS) y la Facultad de Ciencias Económicas de la Universidad Nacional de la Patagonia San Juan Bosco firmaron un convenio para implementar un sistema de pasantías educativas. Lo suscribieron el presidente del organismo, Miguel Ángel Arnaudo, y el decano, Facundo Ramiro Ball.",
+    "Los estudiantes realizarán Prácticas Profesionales Supervisadas en áreas del Instituto vinculadas con su formación. La Universidad hará la preselección y el ISSyS la selección final. Los postulantes deben ser mayores de 18 años y cursar alguna carrera de la Facultad.",
+    "Cada pasante tendrá un docente guía y un tutor del Instituto, que armarán juntos un plan de trabajo. Las prácticas durarán entre dos y doce meses, con hasta 20 horas semanales, y podrán renovarse por seis meses más.",
+    "El convenio tiene una vigencia inicial de dos años, con posibilidad de prórroga, y servirá de marco para firmar acuerdos individuales con las condiciones de cada pasantía."
    ],
    "foto": "universidad",
-   "arte": "escuela",
-   "origen": "https://www.madrynahora.com/chubut/utn-chubut-descubrira-una-placa-por-los-50-anos-del-golpe-de-estado-de-1976/"
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-13-20-0-el-issys-y-la-universidad-nacional-de-la-patagonia-firmaron-un-convenio-por-pasantias-educativas"
   },
   {
-   "id": "ciro-y-los-persas-comodoro-16-diciembre",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Recitales",
-   "titulo": "Ciro y Los Persas toca el 16 de diciembre en Comodoro, su único show en Chubut",
-   "bajada": "El recital será en el Predio Ferial y quienes compren entradas tendrán descuentos en experiencias turísticas.",
+   "id": "gaiman-onu-turismo-conferencia-rural",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "tema": "Turismo",
+   "lugar": "lado",
+   "titulo": "Gaiman estará en la conferencia de ONU Turismo sobre turismo rural en Buenos Aires",
+   "bajada": "La directora de Turismo, Marcela Plust, expondrá el jueves 10 en el Palacio Libertad junto a la secretaria general del organismo, y un dúo de Gaiman ofrecerá música galesa.",
    "cuerpo": [
-    "Ciro y Los Persas se presentará el miércoles 16 de diciembre en el Predio Ferial de Comodoro Rivadavia, en la única actuación de la banda en Chubut. Se espera público de distintas localidades de la provincia y del norte de Santa Cruz.",
-    "Desde Comodoro Turismo destacaron el impacto que tendrá en la hotelería, la gastronomía y los servicios. «Quien viene por la música también descubre todo lo que la ciudad tiene para ofrecer», señaló Eduardo Carrasco, gerente ejecutivo del ente.",
-    "Junto con CDM Producciones, Comodoro Turismo impulsa una propuesta que da descuentos en experiencias turísticas a quienes adquieran sus entradas, válida para visitantes y residentes a través de agencias y prestadores locales."
+    "La directora de Turismo de Gaiman, Marcela Plust, fue invitada como expositora a la Segunda Conferencia de ONU Turismo sobre Turismo para el Desarrollo Rural, que se hará el jueves 10 de diciembre en el Palacio Libertad, en Buenos Aires. El encuentro incluye la entrega de las distinciones Best Tourism Villages, que Gaiman obtuvo en 2024.",
+    "Plust integrará el conversatorio “Creando experiencias: turismo, artesanías y patrimonio vivo desde la perspectiva de las alianzas”, junto a la directora ejecutiva de la Asociación de Turismo de Kyoto Miyama (Japón), Waka Takamido, con la conducción de la secretaria general de ONU Turismo, Shaikha Al Nowais.",
+    "Contará cómo las casas de té, la cultura galesa y la producción del citrón se combinan para dar valor agregado a un producto local dentro de la oferta turística.",
+    "A las 14, el dúo Lisa & Helen – Deuawd Patagonia, de Gaiman, presentará un repertorio de música galesa con canto y arpa."
    ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/ciro-y-los-persas-llega-a-comodoro-rivadavia-con-su-unico-show-en-chubut/"
+   "foto": "turistas",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-13-14-0-gaiman-participara-en-una-conferencia-internacional-de-onu-turismo"
   },
   {
-   "id": "escuela-buceo-madryn-cierre-2026",
-   "sec": "ultimas",
+   "id": "evenpa-2027-comex-exportar",
+   "sec": "politica",
    "ciudad": "Puerto Madryn",
-   "tema": "Buceo",
-   "titulo": "La Escuela Municipal de Buceo de Madryn cerró el año con actividades en los barrios",
-   "bajada": "La propuesta gratuita busca que el buceo esté al alcance de familias que no siempre pueden costearlo.",
+   "tema": "EVENPa 2027",
+   "lugar": "lado",
+   "titulo": "EVENPa 2027 sumará EVENPase COMEX, un espacio de asesoramiento para exportar",
+   "bajada": "La próxima edición en Puerto Madryn tendrá más superficie de exposición, capacitaciones y un circuito para que empresas y productores diagnostiquen su potencial exportador.",
    "cuerpo": [
-    "La Escuela Municipal de Buceo Mariano «Malevo» Medina, de Puerto Madryn, cerró un nuevo año de actividades con una propuesta gratuita que acerca esta disciplina a chicos y chicas de distintos barrios.",
-    "Creada en 2021 por la Municipalidad y la Asociación Civil Hermandad Patagónica de Buzos, nació para que el acceso al buceo no dependa de las posibilidades económicas de cada familia.",
-    "Durante el año, los aprendices combinaron formación, confianza y respeto por el entorno natural, y pudieron conocer el mar desde otra perspectiva como parte de la identidad local."
+    "La edición 2027 de EVENPa, la Exposición y Encuentros de Vinculación Empresaria de la Patagonia, contará con más espacio, nuevas capacitaciones y una herramienta llamada EVENPase COMEX. Lo adelantó Sergio Pérez, prosecretario de CIMA Patagonia e integrante del equipo organizador.",
+    "El espacio funcionará como un circuito de estaciones de asesoramiento dentro de un auditorio, bajo la consigna “Quiero exportar: de Patagonia al mundo”. Los participantes deberán ir con sus propios proyectos para trabajar con profesionales.",
+    "Se abordarán capacidades exportadoras, mercados, requisitos y certificaciones, documentación, logística, formación de precios, financiamiento, medios de pago y búsqueda de compradores, además de la importación de tecnología y equipos. Al final, cada empresa recibirá su EVENPase COMEX con recomendaciones y próximos pasos.",
+    "También habrá un formato en vivo, “De Patagonia al mundo”, donde especialistas analizarán casos empresariales reales. “Lo que pretendemos es que el que participe realmente se lleve algo”, explicó Pérez."
    ],
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "foto": "mariscos",
-   "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-9-12-15-0-la-escuela-municipal-de-buceo-cerro-el-ano-con-actividades-que-acercan-el-mar-a-los-barrios"
+   "foto": "reunion",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://canal12web.com/evenpa-prepara-una-edicion-con-mas-espacio-negocios-y-una-herramienta-para-impulsar-exportaciones/"
+  },
+  {
+   "id": "rawson-noche-de-los-comercios-2026",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Comercio",
+   "titulo": "Rawson repetirá la Noche de los Comercios, con premios a las mejores vidrieras",
+   "bajada": "La Cámara de Industria y Comercio y el municipio organizan una nueva edición con vouchers de descuento y sorteos; aún falta definir fecha y horario.",
+   "cuerpo": [
+    "Rawson volverá a tener la Noche de los Comercios para impulsar las ventas de fin de año. Lo confirmó el presidente de la Cámara de Industria y Comercio, Aldo Locardi, tras una reunión con el área de Comercio municipal y comerciantes. “Tuvo un buen éxito y el comerciante estuvo bastante conforme”, dijo.",
+    "Todavía falta fijar fecha y horario para no superponerse con otras actividades municipales. Como novedad, se entregarán reconocimientos a las mejores vidrieras. Se mantendrá el sistema de vouchers con descuentos, que el año pasado se usó entre las 21 y las 23, y se sumarán sorteos y posibles espectáculos.",
+    "Cada local definirá sus promociones. La idea es repetir el recorrido de la calle Sarmiento hasta 25 de Mayo y analizar incorporar la zona de Chacho Peñaloza."
+   ],
+   "foto": "comercio",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-10.jpg",
+   "origen": "https://canal12web.com/rawson-prepara-otra-edicion-de-la-noche-de-los-comercios-con-descuentos-y-premios-a-las-vidrieras/"
+  },
+  {
+   "id": "madryn-choque-moto-reconquista-estivariz",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Tránsito",
+   "titulo": "Dos motociclistas con lesiones graves tras chocar con un auto en Reconquista y Estivariz",
+   "bajada": "Fue durante el fin de semana largo en Puerto Madryn; ambos fueron internados en el Hospital Andrés Ísola.",
+   "cuerpo": [
+    "Un automóvil Nissan Versa y una moto Motomel Skua chocaron en la intersección de Reconquista y Estivariz, en Puerto Madryn. El auto circulaba por Reconquista y la moto por Estivariz, y las causas se investigan.",
+    "Los dos ocupantes de la moto cayeron al asfalto y, tras ser asistidos, fueron trasladados al Hospital Andrés Ísola, donde quedaron internados por lesiones graves. Personal de Tránsito le hizo el test de alcoholemia al conductor del auto, que dio negativo."
+   ],
+   "foto": "accidente",
+   "arte": "ruta",
+   "origen": "https://www.madrynahora.com/puerto-madryn/violento-choque-en-puerto-madryn-dos-motociclistas-sufrieron-lesiones-graves-tras-impactar-contra-un-auto-en-reconquista-y-estivariz/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428462/sapiens/especialista_pide_estudios_de_la_calidad_del_mar",
-  "https://www.diariojornada.com.ar/428460/genero/cuatro_anos_de_prision_a_hellvert_collantes_moran_por_abuso_sexual",
-  "https://www.elchubut.com.ar/trelew/2026-12-9-11-54-0-solicitan-donantes-de-sangre-en-trelew-para-un-paciente-derivado-desde-rio-gallegos",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-9-12-36-0-duky-le-conto-a-pergolini-como-decidio-desintoxicarse-y-tambien-bajar-20-kilos",
-  "https://canal12web.com/caru-santa-lucena-martinez-presenta-oniricos-vuelos-su-album-debut/",
-  "https://canal12web.com/trevelin-representara-a-chubut-en-la-ceremonia-de-los-best-tourism-villages-2026-en-buenos-aires/",
-  "https://canal12web.com/rabia-en-trelew-que-pasa-con-el-gato-que-tuvo-contacto-con-el-murcielago/",
-  "https://cholilaonline.ar/2026/12/provincia-incorporo-equipamiento-para-fortalecer-la-atencion-neonatal-en-el-hospital-maria-humphreys.html",
-  "https://cholilaonline.ar/2026/12/pami-trelew-sin-atencion-presencial-robo-cables-como-hacer-tramites.html",
-  "https://cholilaonline.ar/2026/12/alerta-sanitaria-en-trelew-que-pasa-con-el-gato-y-el-murcielago.html",
-  "https://cholilaonline.ar/2026/12/robo-en-pami-trelew-destrozaron-los-cables-y-dejaron-la-sede-sin-luz.html"
+  "https://www.diariojornada.com.ar/428465/magazine/zoonosis_vacuna_en_la_zona_donde_se_encontro_el_murcielago_con_rabia",
+  "https://www.diariojornada.com.ar/428468/magazine/impactante_caceria_de_una_orca_a_un_lobo_marino",
+  "https://www.diariojornada.com.ar/428476/politica/libra_apelan_fallo_que_rechazo_intervenir_en_la_causa",
+  "https://www.adnsur.com.ar/sociedad/patagonia--un-chulengo-recien-nacido-y-un-pinguino-protagonizaron-un-encuentro-inesperado_a6b1986cb8e7278ef59e94f3a",
+  "https://www.elchubut.com.ar/policiales/2026-12-9-12-48-0-choque-fatal-en-chile-cuatro-argentinos-murieron-y-otro-quedo-grave",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-9-12-12-0-nuevas-propuestas-artisticas-en-el-teatro-del-muelle",
+  "https://www.madrynahora.com/chubut/trelew-incorporaron-tres-nuevas-servocunas-al-hospital-maria-humphreys/",
+  "https://canal12web.com/milei-va-por-un-cambio-de-epoca-en-el-banco-central-que-hara-durante-el-acto/",
+  "https://canal12web.com/temporal-en-paraguay-al-menos-ocho-muertos-y-rafagas-de-viento-de-120-km-h/",
+  "https://cholilaonline.ar/2026/12/playa-union-alerta-por-adicciones-y-suicidio-en-el-verano.html",
+  "https://cholilaonline.ar/2026/12/campana-de-tapitas-en-rawson-escuela-178-garrahan.html",
+  "https://cholilaonline.ar/2026/12/convocan-a-una-familia-de-acogimiento-para-una-nina-de-7-anos.html"
  ]
 }
