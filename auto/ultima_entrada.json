@@ -1,80 +1,81 @@
 {
  "notas": [
   {
-   "id": "torres-respaldo-candidatos-sarmiento",
+   "id": "rada-tilly-recorrida-arroyo-la-mata",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Incendio PECOM",
+   "titulo": "Rada Tilly: la intendenta recorrió el arroyo La Mata mientras esperan los resultados de los estudios ambientales",
+   "bajada": "Mariel Peralta visitó la zona del plan de contingencia junto a funcionarios provinciales y municipales. Hoy se conocerían los análisis tras el incendio y el derrame en la planta de PECOM.",
+   "cuerpo": [
+    "La intendenta de Rada Tilly, Mariel Peralta, volvió a recorrer los tramos del cauce del arroyo La Mata donde se desarrolla parte del Plan de Contingencia Ambiental, por el vertido de líquidos que dejó el incendio del 2 de diciembre en la planta de PECOM, en Comodoro Rivadavia.",
+    "Estuvo acompañada por el secretario de Ambiente de la provincia, Juan José Rivera, y por el secretario de Ambiente municipal, Hernán Marraco. Se reunieron con el gerente de Ambiente de la empresa y con los responsables de cada frente de trabajo.",
+    "A pedido del Municipio, la empresa envió un informe sobre las tareas en marcha, que incluyen muestreos de agua, arena y aire, bombeo, generación de lagunas, muros de contención y otras barreras hídricas, con el objetivo de que los fluidos potencialmente afectados no lleguen al mar.",
+    "Los primeros registros mostraron valores de pH bajos en el arroyo, mientras que las mediciones de calidad del aire quedaron por debajo de los niveles preventivos. Los resultados de los estudios ambientales, que buscan determinar el posible impacto sobre la costa, podrían darse a conocer hoy."
+   ],
+   "foto": "petroleo",
+   "arte": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-8-20-37-0-mientras-se-esperan-resultados-del-derrame-toxico-el-municipio-de-rada-tilly-monitorea-la-situacion"
+  },
+  {
+   "id": "elisaincin-candidatura-trelew-interna-pj",
    "sec": "politica",
-   "ciudad": "Sarmiento",
+   "ciudad": "Trelew",
    "tema": "Elecciones 2027",
-   "titulo": "Torres respaldó a Venter Jenks y Espinel, los candidatos del espacio de Balochi en Sarmiento",
-   "bajada": "El gobernador confirmó su acompañamiento a los dos dirigentes de cara a las elecciones municipales de 2027, aunque aclaró que aún no se definió quién encabezará la fórmula.",
+   "titulo": "Elisaincin ratificó que competirá por la Intendencia de Trelew y reclamó que la unidad del PJ incluya a todos los sectores",
+   "bajada": "La referente del Frente Amplio Trelewense dijo que participará de la interna peronista del 10 de enero y criticó que no la convocaran a las reuniones por la unidad.",
    "cuerpo": [
-    "El gobernador Ignacio Torres expresó su apoyo al viceintendente Emanuel Venter Jenks y al escribano Emanuel Espinel, los dos dirigentes propuestos por el intendente de Sarmiento, Sebastián Balochi, para las elecciones municipales de 2027.",
-    "La definición se dio el domingo durante un encuentro en el Club Social, Cultural y Deportivo Villa Progreso «A», donde el mandatario estuvo acompañado por Balochi, los dos candidatos, funcionarios, representantes de instituciones y vecinos.",
-    "«Venimos trabajando muy bien con Seba y la idea es seguir trabajando muy bien con los \"Emanueles\". No sé quién va a encabezar, quién va segundo, pero eso lo definiremos después. Tenemos que continuar con la misma gestión», sostuvo Torres.",
-    "En la reunión también se escucharon planteos de la Liga de los Barrios, la Liga de Futsal de Sarmiento y el Club 88 Viviendas. Además, se asumió el compromiso de avanzar con obras en Villa Progreso «A», entre ellas la finalización de los baños y la instalación del servicio de gas."
+    "Lorena Elisaincin confirmó que está dispuesta a participar de la interna del Partido Justicialista prevista para el 10 de enero y que mantiene su intención de competir por la Intendencia de Trelew. Cuestionó que no la hayan convocado a las reuniones que mantienen distintos precandidatos para avanzar en un acuerdo de unidad.",
+    "«No me invitaron», respondió al ser consultada. Consideró que no alcanza con que tres o cuatro dirigentes definan una propuesta electoral, y que deben ser escuchados los sindicatos, las organizaciones sociales y los sectores sin candidatos propios. Aclaró que el Frente Amplio Trelewense, que integra, tampoco fue convocado.",
+    "Sobre la posibilidad de resolver las candidaturas en una elección interna, opinó que hoy sería el mecanismo más adecuado. «La unidad por la unidad misma tampoco legitima algo», planteó.",
+    "A nivel provincial, manifestó su preferencia por Juan Pablo Luque para la candidatura a gobernador y dijo que le gustaría una fórmula completada por el intendente de Dolavon, Dante Bowen. Aclaró que cualquier acuerdo debe construirse mediante el diálogo y que aún no está definido si se logrará la unidad."
    ],
-   "foto": null,
+   "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-8-20-38-0-torres-respaldo-a-los-dos-candidatos-de-balochi-para-las-elecciones-de-sarmiento"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-8-20-37-0-elisaincin-ratifico-su-candidatura-a-intendenta-de-trelew-y-cuestiono-que-el-pj-no-la-convocara-en-la-busqueda-de-la-unidad"
   },
   {
-   "id": "cafach-pesca-cinco-a-nueve-meses",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Pesca",
-   "titulo": "La Cafach dice que la formación en oficios pesqueros permitiría extender la actividad de cinco a nueve meses",
-   "bajada": "Su presidente, Gustavo González, destacó el proyecto del Régimen Provincial de Formación Profesional y Desarrollo Productivo Pesquero para diversificar las especies que se procesan.",
+   "id": "merino-perforacion-agua-el-banado",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Producción rural",
+   "titulo": "Merino gestionará financiamiento provincial para una perforación de agua en el establecimiento El Bañado",
+   "bajada": "El intendente de Trelew visitó a una familia ganadera de larga trayectoria y se comprometió a acompañar su proyecto para mejorar el acceso al agua.",
    "cuerpo": [
-    "El presidente de la Cámara de la Flota Amarilla de Chubut (Cafach), Gustavo González, señaló que el Régimen Provincial de Formación Profesional, Inserción Laboral y Desarrollo Productivo Pesquero permitiría extender la actividad de la flota de los actuales cinco meses a entre ocho y nueve meses al año.",
-    "Según explicó, el proyecto surgió de la mesa pesquera impulsada por el Gobierno provincial y apunta a ir más allá de la temporada de langostino, que concentra buena parte de la producción durante unos cuatro meses. «El resto del año son pequeñas mechitas de algún barco haciendo algún cajón de merluza o algo de anchoa, pero tenemos el recurso frente a nuestras costas y no lo estamos pudiendo aprovechar», dijo.",
-    "González indicó que la falta de trabajadores especializados limita el procesamiento de otras especies y mencionó la necesidad de recuperar oficios como el fileteado de merluza y la limpieza y clasificación del calamar.",
-    "La iniciativa contempla una escuela de formación profesional, con participación del STIA en la fiscalización de las capacitaciones."
+    "El intendente de Trelew, Gerardo Merino, visitó el establecimiento El Bañado, donde se reunió con integrantes de una familia vinculada desde hace generaciones a la producción ganadera y con una importante trayectoria en la Sociedad Rural.",
+    "Durante la recorrida se comprometió a gestionar acompañamiento para el proyecto de perforación de agua que impulsa la familia, a través de las líneas de financiamiento del Gobierno provincial. «Vamos a gestionar junto a ellos su proyecto de perforación de agua mediante las líneas de financiamiento Provincial», indicó en sus redes sociales.",
+    "La obra permitiría mejorar la disponibilidad de agua en el establecimiento, un recurso fundamental para sostener las tareas rurales. «El desarrollo productivo necesita respuestas concretas. En el Bañado, el agua es fundamental para seguir produciendo», sostuvo Merino."
    ],
-   "foto": "pesca",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-8-20-39-0-desde-la-cafach-destacaron-el-proyecto-para-diversificar-la-pesca-podemos-pasar-de-trabajar-cinco-meses-a-nueve"
+   "foto": "campo",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-8-20-35-0-merino-gestionara-financiamiento-provincial-para-una-perforacion-de-agua-en-el-establecimiento-el-banado"
   },
   {
-   "id": "premios-pasta-de-campeon-comodoro",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Pasta de Campeón",
-   "titulo": "Esta noche se entregan en Comodoro los Premios Pasta de Campeón, con 25 disciplinas y voto del público",
-   "bajada": "La gala del miércoles 9 de diciembre, desde las 21, reconocerá a deportistas ternados de todas las disciplinas y se podrá seguir por streaming.",
-   "cuerpo": [
-    "Este miércoles 9 de diciembre desde las 21 se entregan en Comodoro Rivadavia los Premios Pasta de Campeón, en una tercera edición que reúne a ternados de 25 disciplinas, entre ellas atletismo, básquet, boxeo, fútbol, futsal, handball, hockey, karate, natación y rugby.",
-    "La gala juntará a deportistas, entrenadores, dirigentes, instituciones y familias para definir a los ganadores de cada categoría, además del Pasta de Campeón de Oro y el Pasta de Campeón de la Gente «Patagones Repuestos».",
-    "La ceremonia se transmitirá por el canal de YouTube de SETA TV y quienes la sigan podrán votar durante la emisión en vivo a sus candidatos para elegir el premio del público."
-   ],
-   "foto": "futbol",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/premios-pasta-de-campeon-comodoro-rivadavia-25-disciplinas-votar-seta-tv.html"
-  },
-  {
-   "id": "cin-espera-oferta-fondos-universitarios",
+   "id": "trigo-cosecha-25-millones-toneladas",
    "sec": "nacionales",
    "ciudad": "Nacional",
-   "tema": "Financiamiento universitario",
-   "titulo": "Los rectores del CIN esperan una oferta del Gobierno por los fondos universitarios antes del dictamen del Presupuesto 2027",
-   "bajada": "El Consejo Interuniversitario Nacional se reúne en Buenos Aires mientras el Senado define el jueves el dictamen; las universidades reclaman 11 billones de pesos.",
+   "tema": "Cosecha de trigo",
+   "titulo": "La Bolsa de Cereales elevó a 25 millones de toneladas la estimación de la cosecha de trigo",
+   "bajada": "La previsión subió 6,8% por la mayor superficie sembrada y los buenos rendimientos de las primeras trillas. La cosecha ya cubre casi el 38% del área.",
    "cuerpo": [
-    "Los rectores del Consejo Interuniversitario Nacional (CIN) se reúnen en Buenos Aires a la espera de una oferta del Gobierno por el financiamiento universitario, en la antesala de la reunión de la Comisión de Presupuesto y Hacienda del Senado, convocada para el jueves 10 de diciembre para avanzar con el dictamen del Presupuesto 2027.",
-    "El CIN, encabezado por el rector de la UNR, Franco Bartolacci, reclama una partida de 11 billones de pesos y el cumplimiento de la Ley de Financiamiento Universitario. Esa cifra fue aprobada en Diputados, que rechazó el dictamen oficialista de 7,35 billones, y las universidades habían desestimado antes una oferta intermedia cercana a los 9 billones.",
-    "El secretario de Hacienda, Carlos Guberman, advirtió ante los senadores que los cambios de Diputados generan un déficit significativo, y el jefe de Gabinete, Diego Santilli, consideró inviable los 11 billones aunque dejó abierta la negociación de otra cifra. Tanto el Gobierno como los rectores buscan evitar un eventual veto parcial del presidente Javier Milei.",
-    "La comisión, presidida por Agustín Monteverde, pasó a cuarto intermedio hasta el jueves a pedido de Patricia Bullrich. El bloque justicialista respalda los cambios de Diputados, mientras que PRO, UCR y Provincias Unidas se ofrecieron como garantes de un acuerdo, pero sostendrán la media sanción si no hay consenso."
+    "La producción de trigo de la campaña 2026/2027 alcanzará los 25 millones de toneladas, según la última actualización del Panorama Agrícola Semanal de la Bolsa de Cereales de Buenos Aires. La revisión suma 1,6 millones de toneladas frente a los 23,4 millones estimados antes, un aumento del 6,8%.",
+    "El ajuste se explica por la ampliación de la superficie implantada, que llegó a 6,7 millones de hectáreas, y por los altos rendimientos de las primeras etapas de la cosecha, que ya cubre el 37,9% del área y avanzó 13 puntos en la última semana. El rinde medio nacional es de 3.300 kilos por hectárea.",
+    "Los mejores resultados se dan en el centro-norte de Santa Fe, que se encamina a marcas récord, y en Córdoba, con rindes entre 200 y 400 kilos por encima de lo proyectado. En el sudoeste bonaerense y el sur de La Pampa se monitorea el posible impacto de las bajas temperaturas recientes sobre el área que falta trillar."
    ],
    "foto": null,
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/financiamiento-universitario-rectores-reunen-oferta-gobierno-dictamen.html"
+   "arte": "valle",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/argentina-cosecha-de-trigo.html"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/espectaculos/2026-12-8-23-55-0-murio-vitico-historico-bajista-de-riff",
-  "https://www.elchubut.com.ar/regionales/2026-12-8-20-40-0-torres-estuvo-en-el-aniversario-de-aldea-apeleg-entrego-viviendas-y-anuncio-la-llegada-de-la-red-de-gas",
-  "https://cholilaonline.ar/2026/12/talleres-gano-1-0-boca-gol-emiliano-chiavassa-campeon-reserva-racing.html",
-  "https://cholilaonline.ar/2026/12/dia-del-hincha-boca-bombonera-horarios-reserva-socios-entradas-12-12.html"
+  "https://www.diariojornada.com.ar/428438/deportes/afa_definio_la_terna_arbitral_para_la_final_entre_river_y_central",
+  "https://www.diariojornada.com.ar/428437/deportes/colapinto_termino_decimo_en_los_ensayos_de_postemporada_en_abu_dhabi",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-9-0-43-0-wanda-nara-celebrara-sus-40-anos-en-el-lugar-donde-se-caso-con-mauro-icardi",
+  "https://cholilaonline.ar/2026/12/desaparecida-en-el-calafate.html",
+  "https://cholilaonline.ar/2026/12/misterio-en-santa-cruz-la-hipotesis-del-juez-por-la-turista-perdida.html",
+  "https://cholilaonline.ar/2026/12/los-adr-argentinos-caen-hasta-60-en-2026.html"
  ]
 }
