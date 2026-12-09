@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "taller-historia-del-agua-madryn",
+   "fecha": "2026-12-09T08:07:06-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Más de 20 expertos participaron del taller “Historia del Agua” en Puerto Madryn",
+   "bajada": "La jornada, realizada en el CCT CENPAT Conicet, reconstruyó la historia del abastecimiento de agua desde sus comienzos hasta la actualidad.",
+   "cuerpo": [
+    "En noviembre se realizó en la sala Península del CCT CENPAT Conicet el taller “Historia del Agua”, organizado por la Cooperativa, la Municipalidad de Puerto Madryn, el Instituto Patagónico de Ciencias Sociales y Humanas y la Facultad de Humanidades y Ciencias Sociales de la UNPSJB.",
+    "Participaron más de 20 científicos, ingenieros y técnicos que repasaron el recorrido del abastecimiento a la comunidad desde sus inicios hasta hoy.",
+    "Es el primer encuentro de una serie del programa interinstitucional “Patrimonio, Historia, Archivo y Memoria”, enmarcada en los 100 años de la primera vez que Madryn tuvo agua potable por red. Desde la Cooperativa destacaron la centralidad del cooperativismo en la zona."
+   ],
+   "arte": "mar",
+   "tema": "Historia del agua"
+  },
+  {
+   "id": "bancos-rosas-madryn-proyecto-ordenanza",
+   "fecha": "2026-12-09T08:07:05-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Proponen un programa de Bancos Rosas en Puerto Madryn para prevenir el cáncer de mama",
+   "bajada": "La vecinal del barrio Luis Piedra Buena presentó un proyecto de ordenanza para pintar de rosa bancos de espacios públicos con mensajes de prevención.",
+   "cuerpo": [
+    "La asociación vecinal del barrio Luis Piedra Buena presentó en el Concejo Deliberante de Puerto Madryn un proyecto de ordenanza para crear el programa municipal “Bancos Rosas por la prevención y concientización del Cáncer de Mama”. Fue elaborado junto con el Centro de Atención Primaria de la Salud Dr. Ramón Carrillo y el centro de diagnóstico por imágenes del Dr. Rodríguez Nielsen.",
+    "La iniciativa busca sostener acciones de concientización durante todo el año y no solo en octubre, mes en que se concentran las actividades sobre el tema.",
+    "Se pintaría de rosa un banco representativo en plazas, parques y paseos, cada uno con una placa, cartel o código QR con mensajes de prevención, recomendaciones de controles periódicos e información sobre centros de salud. Las intervenciones se coordinarían con las juntas vecinales, instituciones, organizaciones o centros de salud interesados, y el Ejecutivo articularía con los CAPS, el Hospital y los centros privados."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "etiquetas-accesibles-braille-qr-madryn",
+   "fecha": "2026-12-09T08:07:04-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Jóvenes de Puerto Madryn crearon etiquetas en braille con código QR para personas con baja visión",
+   "bajada": "Pasantes de la Escuela N° 728 diseñaron etiquetas autoadhesivas impresas en 3D que permiten conocer los datos de un producto desde el celular.",
+   "cuerpo": [
+    "Pasantes de la Escuela N° 728 de Puerto Madryn desarrollaron el proyecto “Cuando las etiquetas importan”: etiquetas accesibles en braille que incluyen un código QR. Al escanearlo con el celular y activar el lector de pantalla, la persona escucha los detalles del producto.",
+    "Rodrigo Aman y Camila Vilches explicaron que la idea es dar más independencia a quienes no ven o tienen baja visión a la hora de hacer las compras. Las etiquetas se diseñaron e imprimieron en 3D y, al ser autoadhesivas, buscan sumarse a productos de locales céntricos y supermercados.",
+    "El proyecto fue probado con la escuela de ciegos y, según Aman, les dijeron que la información se entiende bien, aunque quedan detalles por pulir. Todavía no está en funcionamiento: el plan es cargar productos locales en la página y convocar a empresas y comercios para que sumen los suyos. Una de las marcas que ya se incorporó es Ganash."
+   ],
+   "arte": "escuela",
+   "tema": "Discapacidad",
+   "lugar": "lado"
+  },
+  {
+   "id": "lluvias-rayos-fin-de-semana-chubut",
+   "fecha": "2026-12-09T08:07:03-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Llega un fin de semana con lluvias y actividad eléctrica a toda la provincia",
+   "bajada": "Una ciclogénesis desde el Pacífico traerá precipitaciones desde el viernes hasta el domingo, con tormentas eléctricas y un descenso de la temperatura.",
+   "cuerpo": [
+    "Tras varios días cálidos y húmedos, desde este viernes volverán las lluvias a Chubut y se extenderán durante todo el fin de semana. El mal clima alcanzará a toda la provincia.",
+    "El viernes tendrá las mayores probabilidades de precipitación, del 75%, con acumulados de hasta 8 milímetros durante la tarde, además de actividad eléctrica y viento del ESE a 8 kilómetros por hora.",
+    "El domingo la probabilidad de lluvia será del 52%, también con tormentas eléctricas, y el viento rotará al sur, con una máxima de 21 grados y una mínima de 13."
+   ],
+   "arte": "noche",
+   "tema": "Pronóstico",
+   "lugar": "lead"
+  },
+  {
    "id": "deportivo-roca-recibio-defensores-carrenleufu",
    "fecha": "2026-12-09T07:06:23-03:00",
    "sec": "deportes",
@@ -182,8 +244,7 @@
     "El articulado faculta al Ejecutivo a desafectar hasta el 100% de los fondos con destino específico mientras rija la emergencia, aunque exceptúa expresamente a la Tasa de Justicia. El Consejo de la Magistratura tendría asignados $730 millones."
    ],
    "arte": "banco",
-   "tema": "Presupuesto 2027",
-   "lugar": "lado"
+   "tema": "Presupuesto 2027"
   },
   {
    "id": "trelew-principio-incendio-entretecho-membrana",
@@ -214,8 +275,7 @@
     "El proyecto contempla además un fondo de reserva para sostener las prestaciones ante eventuales dificultades económicas o caídas en la recaudación. El Gobierno considera indispensable que la Nación transfiera los recursos necesarios."
    ],
    "arte": "ciudad",
-   "tema": "Pami",
-   "lugar": "lead"
+   "tema": "Pami"
   },
   {
    "id": "esquel-registro-civil-los-cipreses",
@@ -1305,67 +1365,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "lago-puelo-el-bolson-temporada-verano-2027",
-   "fecha": "2026-12-08T10:07:17-03:00",
-   "sec": "turismo",
-   "ciudad": "Lago Puelo",
-   "titulo": "Lago Puelo y El Bolsón lanzaron juntos la Temporada de Verano 2027 desde el Cerro Amigo",
-   "bajada": "La presentación reunió a prestadores, prensa y vecinos, con la cordillera como marco y una cerveza premium elaborada entre tres empresas locales.",
-   "cuerpo": [
-    "Desde el balcón sur del Cerro Amigo se realizó el lanzamiento de la temporada turística de El Bolsón para el verano 2027, junto a la Municipalidad de Lago Puelo. El objetivo fue presentar a la prensa, los prestadores y la comunidad la propuesta de actividades, servicios y experiencias que ofrecerá la Comarca Andina.",
-    "Participaron empresas productivas locales: Helados Jauja, La Alazana Whisky y Cervecería Artesanal AWKA. Uno de los momentos destacados fue la presentación de Barrel Collaboration Series, una cerveza premium elaborada en conjunto por las tres firmas.",
-    "Después del acto, el agasajo a la prensa se hizo en GEN Restó & Drink, y los invitados recorrieron los tres espacios productivos participantes. La jornada cerró por la tarde en Don Terruño, Parrilla & Restobar, con degustación de cocina local.",
-    "Con esta acción, El Bolsón y Lago Puelo, junto a los demás municipios de la Comarca Andina, se posicionan como destino para el verano, con una oferta que combina naturaleza, producción local, gastronomía y bienestar."
-   ],
-   "arte": "cordillera",
-   "tema": "Temporada de verano"
-  },
-  {
-   "id": "priscila-santos-candidata-rio-mayo",
-   "fecha": "2026-12-08T10:07:16-03:00",
-   "sec": "politica",
-   "ciudad": "Río Mayo",
-   "titulo": "Priscila Santos ratificó su candidatura a intendenta de Río Mayo y no teme a una interna en Despierta Chubut",
-   "bajada": "La presidenta de la UCR local y vicepresidenta del partido en la provincia dijo que no se bajará de la competencia y que está dispuesta a disputar la representación del frente.",
-   "cuerpo": [
-    "Priscila Santos, presidenta del comité de la UCR de Río Mayo y vicepresidenta del partido en Chubut, confirmó que será candidata a intendenta en 2027. Aseguró que está dispuesta a competir en una interna dentro de Despierta Chubut, ya sea contra el actual intendente, Gustavo Loyaute, o contra quien este designe para sucederlo.",
-    "«Yo no tengo miedo a la interna, estamos muy convencidos, estamos trabajando para esto y que sea lo que tenga que ser», afirmó. Explicó que Loyaute llegó a la intendencia por el justicialismo y luego se sumó al espacio del gobernador Ignacio Torres, y que entiende que el jefe comunal no buscaría otro mandato y podría dejar a alguien de su sector, aunque aclaró que eso todavía no está definido.",
-    "Santos participó de la reunión virtual convocada por el presidente de la UCR Chubut, Gerardo Merino, con los titulares de los comités departamentales, donde se analizaron los tiempos y la estrategia electoral. Allí se mencionó el 10 de enero como fecha estimativa para posibles internas, aunque todavía no hay un cronograma oficial.",
-    "La dirigente consideró que el adelantamiento de las elecciones obliga a acelerar las definiciones y sostuvo que Despierta Chubut permite integrar a distintos sectores. Dijo además que su equipo trabaja con recursos limitados y apuesta al contacto directo con los vecinos, y recordó que en la elección anterior su espacio ganó en Río Mayo por apenas un voto."
-   ],
-   "arte": "meseta",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "frente-renovador-chusoto-alianza-2027",
-   "fecha": "2026-12-08T09:07:21-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El Frente Renovador ratificó su alianza con Chubut Somos Todos para las elecciones del 21 de marzo",
-   "bajada": "Los dos espacios evalúan presentar candidato a gobernador y no se descarta una interna.",
-   "cuerpo": [
-    "El Frente Renovador Chubut ratificó su alianza con Chubut Somos Todos (ChuSoTo) de cara a las elecciones del 21 de marzo. Ambos partidos estarían evaluando presentar candidato a la gobernación, por lo que no se descarta una interna para elegir al representante que competirá en la contienda.",
-    "Los aliados buscan armar un frente electoral más amplio, como alternativa al oficialismo provincial, que ya suma apoyos en distintos puntos de la provincia. En ese marco, el Frente Renovador estaría convocando a una mesa de debate para promover el diálogo con los distintos sectores opositores."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "jinetes-chubut-jesus-maria-2027-delegacion",
-   "fecha": "2026-12-08T09:07:20-03:00",
-   "sec": "ultimas",
-   "ciudad": "Río Mayo",
-   "titulo": "Quedó conformada la delegación de Chubut para el Festival de Jesús María 2027",
-   "bajada": "Se definió en Río Mayo, en la última fecha doble del campeonato de jineteadas clasificatorio, con 36 jinetes de toda la provincia.",
-   "cuerpo": [
-    "Río Mayo recibió la última fecha doble del Campeonato de Jineteadas Clasificatorio para Jesús María 2027, con la participación de 36 jinetes de distintas zonas de Chubut.",
-    "Resultaron ganadores Alex Javier Giménez, de Trelew, con 17,75 puntos en Clina Limpia; Jeremías Michalik, de El Hoyo, con 23,5 puntos en Gurupa Surera; y Werner Jesús Marín, de Sarmiento, con 22,05 puntos en Bastos con Encimera. También fueron elegidos como suplentes Adán Quiroz y Sebastián Paladino.",
-    "Con ellos quedó conformada la Delegación Oficial del Chubut que representará a la Provincia en el Festival Nacional de Doma y Folclore de Jesús María. Las actividades contaron con la presencia del subsecretario de Asuntos Municipales, Víctor Candia, y del director de Promoción y Formación Artística de la Subsecretaría de Cultura, Marcelo Avallar."
-   ],
-   "arte": "escenario",
-   "tema": "Jesús María 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,27 +1,79 @@
 {
  "notas": [
   {
-   "id": "deportivo-roca-recibio-defensores-carrenleufu",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Fútbol infantil",
-   "titulo": "Deportivo Roca de Rawson recibió a los infantiles de Defensores de Carrenleufú",
-   "bajada": "Los chicos del club cordillerano jugaron un amistoso, conocieron la costa y seguirán su gira por Trelew y Puerto Madryn.",
+   "id": "lluvias-rayos-fin-de-semana-chubut",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Pronóstico",
+   "lugar": "lead",
+   "titulo": "Llega un fin de semana con lluvias y actividad eléctrica a toda la provincia",
+   "bajada": "Una ciclogénesis desde el Pacífico traerá precipitaciones desde el viernes hasta el domingo, con tormentas eléctricas y un descenso de la temperatura.",
    "cuerpo": [
-    "El Club Social y Deportivo Roca de Rawson recibió este martes por la mañana, por segundo año consecutivo, a Defensores de Carrenleufú. Los dos clubes jugaron un amistoso de fútbol infantil y reforzaron el vínculo que los une.",
-    "La delegación visitante llegó encabezada por su presidente, Jorge Cáceres, junto a un grupo de infantiles y su entrenador. El técnico destacó la oportunidad que significa para los chicos medirse con un club capitalino y conocer la zona: para algunos fue la primera vez que vieron el mar.",
-    "Después del partido almorzaron en el Hotel Deportivo y visitaron Playa Unión. La gira continuará este miércoles en Trelew y Puerto Madryn. El presidente de Deportivo Roca, Diego Soler, agradeció la visita y les deseó el mayor de los éxitos."
+    "Tras varios días cálidos y húmedos, desde este viernes volverán las lluvias a Chubut y se extenderán durante todo el fin de semana. El mal clima alcanzará a toda la provincia.",
+    "El viernes tendrá las mayores probabilidades de precipitación, del 75%, con acumulados de hasta 8 milímetros durante la tarde, además de actividad eléctrica y viento del ESE a 8 kilómetros por hora.",
+    "El domingo la probabilidad de lluvia será del 52%, también con tormentas eléctricas, y el viento rotará al sur, con una máxima de 21 grados y una mínima de 13."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-8-20-11-0-deportivo-roca-recibio-la-visita-de-defensores-de-carrenleufu"
+   "foto": "lluvia",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.diariojornada.com.ar/428439/magazine/llega_un_fin_de_semana_con_mucha_lluvia_y_rayos"
+  },
+  {
+   "id": "etiquetas-accesibles-braille-qr-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Discapacidad",
+   "lugar": "lado",
+   "titulo": "Jóvenes de Puerto Madryn crearon etiquetas en braille con código QR para personas con baja visión",
+   "bajada": "Pasantes de la Escuela N° 728 diseñaron etiquetas autoadhesivas impresas en 3D que permiten conocer los datos de un producto desde el celular.",
+   "cuerpo": [
+    "Pasantes de la Escuela N° 728 de Puerto Madryn desarrollaron el proyecto “Cuando las etiquetas importan”: etiquetas accesibles en braille que incluyen un código QR. Al escanearlo con el celular y activar el lector de pantalla, la persona escucha los detalles del producto.",
+    "Rodrigo Aman y Camila Vilches explicaron que la idea es dar más independencia a quienes no ven o tienen baja visión a la hora de hacer las compras. Las etiquetas se diseñaron e imprimieron en 3D y, al ser autoadhesivas, buscan sumarse a productos de locales céntricos y supermercados.",
+    "El proyecto fue probado con la escuela de ciegos y, según Aman, les dijeron que la información se entiende bien, aunque quedan detalles por pulir. Todavía no está en funcionamiento: el plan es cargar productos locales en la página y convocar a empresas y comercios para que sumen los suyos. Una de las marcas que ya se incorporó es Ganash."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-8-20-5-0-jovenes-madrynenses-crearon-etiquetas-accesibles-para-personas-no-videntes"
+  },
+  {
+   "id": "bancos-rosas-madryn-proyecto-ordenanza",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Salud",
+   "titulo": "Proponen un programa de Bancos Rosas en Puerto Madryn para prevenir el cáncer de mama",
+   "bajada": "La vecinal del barrio Luis Piedra Buena presentó un proyecto de ordenanza para pintar de rosa bancos de espacios públicos con mensajes de prevención.",
+   "cuerpo": [
+    "La asociación vecinal del barrio Luis Piedra Buena presentó en el Concejo Deliberante de Puerto Madryn un proyecto de ordenanza para crear el programa municipal “Bancos Rosas por la prevención y concientización del Cáncer de Mama”. Fue elaborado junto con el Centro de Atención Primaria de la Salud Dr. Ramón Carrillo y el centro de diagnóstico por imágenes del Dr. Rodríguez Nielsen.",
+    "La iniciativa busca sostener acciones de concientización durante todo el año y no solo en octubre, mes en que se concentran las actividades sobre el tema.",
+    "Se pintaría de rosa un banco representativo en plazas, parques y paseos, cada uno con una placa, cartel o código QR con mensajes de prevención, recomendaciones de controles periódicos e información sobre centros de salud. Las intervenciones se coordinarían con las juntas vecinales, instituciones, organizaciones o centros de salud interesados, y el Ejecutivo articularía con los CAPS, el Hospital y los centros privados."
+   ],
+   "foto": "medico",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-8-20-4-0-proponen-crear-un-programa-municipal-para-pintar-bancos-rosas-buscando-concientizar-y-prevenir-sobre-el-cancer-de-mama"
+  },
+  {
+   "id": "taller-historia-del-agua-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Historia del agua",
+   "titulo": "Más de 20 expertos participaron del taller “Historia del Agua” en Puerto Madryn",
+   "bajada": "La jornada, realizada en el CCT CENPAT Conicet, reconstruyó la historia del abastecimiento de agua desde sus comienzos hasta la actualidad.",
+   "cuerpo": [
+    "En noviembre se realizó en la sala Península del CCT CENPAT Conicet el taller “Historia del Agua”, organizado por la Cooperativa, la Municipalidad de Puerto Madryn, el Instituto Patagónico de Ciencias Sociales y Humanas y la Facultad de Humanidades y Ciencias Sociales de la UNPSJB.",
+    "Participaron más de 20 científicos, ingenieros y técnicos que repasaron el recorrido del abastecimiento a la comunidad desde sus inicios hasta hoy.",
+    "Es el primer encuentro de una serie del programa interinstitucional “Patrimonio, Historia, Archivo y Memoria”, enmarcada en los 100 años de la primera vez que Madryn tuvo agua potable por red. Desde la Cooperativa destacaron la centralidad del cooperativismo en la zona."
+   ],
+   "foto": "agua",
+   "arte": "mar",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-8-19-45-0-mas-de-20-cientificos-ingenieros-y-tecnicos-participaron-del-taller-historia-del-agua"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-12-8-20-12-0-cuenta-regresiva-para-el-ultramaraton-solidario",
-  "https://www.elchubut.com.ar/deportes/2026-12-8-20-9-0-aldea-apeleg-vivio-una-jornada-historica-con-su-primera-competencia-atletica",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-8-20-6-0-vetaron-los-articulos-del-proyecto-de-ley-de-pesca-deportiva-que-restringian-el-acceso-a-playas",
-  "https://canal12web.com/comienza-la-venta-de-entradas-para-la-final-del-clausura-precios-y-modalidades-de-compra/",
-  "https://cholilaonline.ar/2026/12/a-46-anos-del-crimen-de-john-lennon-su-legado-eterno-y-tributos-2026.html"
+  "https://www.diariojornada.com.ar/428440/magazine/guardavidas_asistieron_a_dos_personas_por_cortes",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-8-19-46-0-sastre-queremos-que-nuestras-playas-esten-ordenadas-y-preparadas-para-recibir-a-vecinos-y-turistas",
+  "https://canal12web.com/aldea-apeleg-tendra-gas-por-primera-vez-despues-de-104-anos-de-historia/",
+  "https://canal12web.com/cielo-nublado-temperaturas-en-ascenso-y-posibles-chaparrones-asi-estara-el-clima-en-chubut-este-miercoles/",
+  "https://canal12web.com/santa-cruz-la-mineria-proyecta-un-ano-record-en-exportaciones/",
+  "https://canal12web.com/river-celebra-ocho-anos-de-la-historica-consagracion-ante-boca-en-madrid/"
  ]
 }
