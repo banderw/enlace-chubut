@@ -1,74 +1,69 @@
 {
  "notas": [
   {
-   "id": "pecom-25-por-ciento-quimicos-quemados",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio PECOM",
-   "titulo": "Incendio en PECOM: se quemó el 25% de los químicos y se retiraron 506.900 kilos de residuos",
-   "bajada": "El fuego en la planta del barrio Industrial duró ocho horas y destruyó cerca de una cuarta parte de las existencias de productos químicos del predio.",
+   "id": "odriozola-subcampeon-argentino-tiro-con-arco",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Tiro con arco",
+   "lugar": "lead",
+   "titulo": "El madrynense Jonatan Odriozola fue subcampeón argentino de tiro con arco adaptado",
+   "bajada": "El arquero del Club Universitario de Puerto Madryn quedó a un solo punto del campeón en la Final Nacional de Aire Libre disputada en Neuquén.",
    "cuerpo": [
-    "El depósito afectado almacenaba unos 60 insumos para el tratamiento de petróleo, agua y gas, entre ellos metanol, tolueno y kerosén. Según el reporte preliminar de la empresa, las llamas consumieron tanques y tambores y provocaron el derrumbe de un galpón. La fábrica de bombas de profundidad quedó intacta, pero permanece inactiva por precaución, y todavía falta determinar el volumen exacto de sustancias vertidas.",
-    "PECOM reconoció que el predio tenía un muro de contención y una pileta estanca, pero no una barrera permanente sobre el cauce natural. Tras ocho horas de fuego, el gran caudal de agua usado para enfriar las instalaciones generó un rebalse que superó el mapeo de riesgo, bajó por la pendiente hacia el arroyo La Mata y llegó al mar.",
-    "Para contener el pasivo ambiental, la compañía construyó diques aguas abajo y retiró 506.900 kilos de una mezcla de químicos, agua y barro, que se derivó a un operador habilitado para residuos peligrosos. También levantó un dique con una bomba aguas arriba para desviar el agua limpia hacia la planta de Kilómetro 9.",
-    "El listado de compuestos involucrados fue entregado a la Provincia y a la Justicia, que investigan responsabilidades y el cumplimiento de los protocolos de seguridad. La suficiencia del esquema preventivo es el eje de la investigación judicial y del sumario interno de la firma."
+    "Jonatan Odriozola, arquero del Club Universitario de Puerto Madryn, conquistó el subcampeonato argentino en la categoría Arqueros con Deficiencia Funcional, Recurvo Masculino, durante la Final Nacional de Aire Libre que se disputó en Neuquén.",
+    "La definición fue muy ajustada: el madrynense sumó 494 puntos en las 72 flechas reglamentarias, apenas una unidad menos que Elio Lisandro Rodríguez, de Tiro Federal de Tucumán, que se quedó con el título con 495.",
+    "La prueba se resolvió a 70 metros, en dos series. Odriozola hizo 253 puntos en la primera y mejoró su marca en la segunda, con 241, mientras que Rodríguez registró 257 y 238.",
+    "El torneo se jugó en el Complejo Deportivo de la Asociación Mutual del Personal BP, con organización del Club Arqueros del Comahue, y los resultados quedaron cargados en el sistema de la Federación Argentina de Tiro con Arco."
    ],
-   "foto": "incendio",
-   "arte": "humo",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/08/retiraron-506-900-kilos-de-barro-y-quimicos-tras-el-incendio-en-pecom/",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp"
+   "foto": "tiro",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-8-15-4-0-el-madrynense-jonatan-odriozola-fue-subcampeon-argentino-de-tiro-con-arco-en-neuquen"
   },
   {
-   "id": "playa-union-guardavidas-primera-semana",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Temporada de verano",
-   "titulo": "Guardavidas de Playa Unión: balance de la primera semana con dos asistencias por lesiones",
-   "bajada": "El Cuerpo Estable cubre la costa con 25 puestos en cinco sectores y combinó entrenamientos con tareas de acondicionamiento del equipamiento.",
-   "cuerpo": [
-    "A una semana del inicio de la cobertura, el servicio registró mucha concurrencia de visitantes y un balance positivo. Durante el fin de semana largo, los guardavidas intervinieron en dos situaciones en el sector de deportes náuticos, ambas por lesiones ocurridas fuera del agua: un deportista de 50 años que practicaba windfoil se cortó al golpearse con su tabla, y un joven de una escuela de surf se lastimó un pie con una piedra.",
-    "La cobertura abarca desde Abelino Tapas hasta el sector junto a la escollera grande. Los desfibriladores externos y el oxígeno están en los puestos 1 y 19, y el puesto 12, el Galpón Central, cuenta con un UTV con oxígeno. Los puestos 1 y 8 tienen cuatriciclo y el 19, una bicicleta de traslado.",
-    "En la primera semana hubo capacitaciones, prácticas de ingreso al mar y simulacros de primeros auxilios. Se probaron las embarcaciones, se acondicionaron las sillas anfibias, se revisó la señalización y se preparó un nuevo protocolo para la ubicación de los desfibriladores. Con la Cooperativa Eléctrica de Rawson se instaló además una manga de viento en el cuartel central."
-   ],
-   "foto": "playa",
-   "arte": "playa",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-8-18-20-0-el-cuerpo-de-guardavidas-de-playa-union-realizo-tareas-de-prevencion-y-asistencia-durante-su-primera-semana",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg"
-  },
-  {
-   "id": "trelew-dos-ataques-heridos-internados",
-   "sec": "policiales",
+   "id": "media-maraton-pueblo-de-luis-trelew",
+   "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Policiales Trelew",
-   "titulo": "Trelew: dos hombres internados tras ataques con una botella y con un arma en barrio Costanera",
-   "bajada": "Los hechos ocurrieron este martes por la tarde. La Policía demoró a un hombre de entre 25 y 30 años por el segundo episodio.",
+   "tema": "Atletismo",
+   "lugar": "lado",
+   "titulo": "La Media Maratón del Pueblo de Luis cerrará el 20 de diciembre el calendario deportivo de Trelew",
+   "bajada": "La prueba principal será de 21 kilómetros y habrá además recorridos de 10K, 5K y una caminata de 2K.",
    "cuerpo": [
-    "El primer hecho fue pasadas las 13.30, durante una pelea en la zona de la calle Altares. Un hombre mayor de 30 años recibió un botellazo en la espalda y en las costillas del lado izquierdo y quedó internado en el Hospital Zonal de Trelew.",
-    "El segundo ocurrió después de las 16.30 en el barrio Costanera. La víctima estaba con su perro cuando un hombre le disparó; el tiro no lo alcanzó, pero el atacante lo golpeó con la culata del arma. El herido también quedó internado.",
-    "Tras la denuncia de una vecina, la Policía demoró a un hombre de entre 25 y 30 años. En ambos casos intervino la Subcomisaría del barrio INTA."
+    "Trelew será escenario el 20 de diciembre de una nueva edición de la Media Maratón del Pueblo de Luis, una competencia con trayectoria en el calendario atlético local que integrará las últimas actividades deportivas del año.",
+    "La carrera se hará en la modalidad de ruta, con los 21 kilómetros como prueba principal. También habrá circuitos de 10K y 5K, y una caminata participativa de 2 kilómetros para sumar a corredores y aficionados.",
+    "La organiza Eventos Deportivos Trelew, con el apoyo de la Municipalidad a través de la Coordinación de Deportes."
    ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.madrynahora.com/chubut/dos-hombres-quedaron-internados-en-trelew-tras-un-ataque-con-una-botella-y-un-culatazo/"
+   "foto": "running",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-7-17-47-0-trelew-cerrara-su-calendario-deportivo-con-la-media-maraton-del-pueblo-de-luis"
+  },
+  {
+   "id": "procesion-inmaculada-puerto-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Inmaculada Concepción",
+   "lugar": "lado",
+   "titulo": "Puerto Madryn honró a su Patrona con una procesión por tierra",
+   "bajada": "El mal tiempo obligó a suspender la actividad con kayaks, pero la comunidad se reunió igual para celebrar a la Inmaculada Concepción.",
+   "cuerpo": [
+    "Vecinos y representantes de distintas congregaciones participaron este martes de la procesión en honor a la Inmaculada Concepción, Patrona de Puerto Madryn, con una importante presencia de fieles.",
+    "Las condiciones climáticas impidieron realizar la tradicional actividad con kayaks, por lo que la celebración se hizo por tierra. El recorrido partió de la Plaza San Martín, frente a la Parroquia Sagrado Corazón de Jesús, y siguió hasta la fuente ubicada en 28 de Julio y avenida Roca, donde se ofició la misa.",
+    "Las congregaciones acompañaron la peregrinación con sus imágenes, en una expresión colectiva de fe que volvió a reunir a la comunidad madrynense."
+   ],
+   "foto": null,
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.png",
+   "origen": "https://www.madrynahora.com/puerto-madryn/fe-y-devocion-en-las-calles-de-puerto-madryn/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428433/deportes/rally_regional_en_bariloche_omar_kovacevich_campeon_de_la_rc5",
-  "https://www.diariojornada.com.ar/428436/deportes/paredes_explico_la_pelea_que_se_viralizo_nos_faltaron_el_respeto",
-  "https://www.diariojornada.com.ar/428435/deportes/barcelona_le_gano_al_manchester_city_y_es_el_nuevo_lider",
-  "https://www.diariojornada.com.ar/428434/deportes/talleres_supero_a_boca_y_es_campeon_de_la_reserva",
-  "https://www.opisantacruz.com.ar/2026/12/08/educacion-del-chubut-cerro-en-esquel-el-programa-docente-ia-en-accion/",
-  "https://www.elchubut.com.ar/nota/2026-12-8-20-6-0-barcelona-vencio-a-manchester-city-en-un-duelo-de-candidatos",
-  "https://www.elchubut.com.ar/estilo-y-vida-/2026-12-8-19-0-0-horoscopo-semanal-predicciones-para-los-12-signos-del-8-al-14-de-diciembre",
-  "https://www.elchubut.com.ar/nota/2026-12-8-17-30-0-los-jugadores-que-busca-recuperar-central-para-la-final-con-river",
-  "https://www.eldiarioweb.com/2026/12/aplicaran-multas-superiores-a-2-millones-por-hacer-fuego-en-parques-nacionales/",
-  "https://www.eldiarioweb.com/2026/12/encontraron-muerta-a-romina-la-turista-que-habia-desaparecido-en-el-calafate/",
-  "https://www.eldiarioweb.com/2026/12/vuelco-fatal-en-comodoro-rivadavia/",
-  "https://www.eldiarioweb.com/2026/12/la-afa-definio-la-terna-arbitral-para-la-final-entre-river-y-rosario-central/",
-  "https://canal12web.com/barcelona-derroto-al-manchester-city-y-se-subio-a-lo-mas-alto-de-la-champions-league/",
-  "https://cholilaonline.ar/2026/12/planta-bajo-lupa-pecom-fuel-oil-opsur.html",
-  "https://cholilaonline.ar/2026/12/leandro-paredes-version-instagram-pelea-pancho-46-video.html",
-  "https://cholilaonline.ar/2026/12/video-viral-leandro-paredes-pelea-san-martin-descargo.html",
-  "https://cholilaonline.ar/2026/12/pobreza-uca-gobierno-niega-roces-iglesia-informe.html"
+  "https://www.diariojornada.com.ar/428427/deportes/se_vienen_las_finales_en_la_liga_de_veteranos",
+  "https://www.elchubut.com.ar/nota/2026-12-8-16-5-0-deportivo-madryn-enfrentara-a-colon-por-el-ascenso-a-la-liga-profesional",
+  "https://www.elchubut.com.ar/trelew/2026-12-8-15-20-0-avanza-la-obra-de-ampliacion-del-natatorio-municipal-de-trelew",
+  "https://www.eldiarioweb.com/2026/12/madera-y-sonrisas-un-proyecto-solidario-de-chubut-llego-a-la-instancia-nacional-de-la-feria-de-ciencias/",
+  "https://cholilaonline.ar/2026/12/choque-motociclista-trelew-barrio-inta-giro-en-u.html",
+  "https://cholilaonline.ar/2026/12/precios-entradas-river-vs-rosario-central-deportick-arbitro.html",
+  "https://cholilaonline.ar/2026/12/entradas-river-vs-rosario-central-la-plata-precios-deportick.html",
+  "https://cholilaonline.ar/2026/12/huracan-campeon-copa-de-plata-mundialito-puerto-madryn.html"
  ]
 }

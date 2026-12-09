@@ -77,6 +77,55 @@
  ],
  "notas": [
   {
+   "id": "procesion-inmaculada-puerto-madryn",
+   "fecha": "2026-12-08T23:06:36-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn honró a su Patrona con una procesión por tierra",
+   "bajada": "El mal tiempo obligó a suspender la actividad con kayaks, pero la comunidad se reunió igual para celebrar a la Inmaculada Concepción.",
+   "cuerpo": [
+    "Vecinos y representantes de distintas congregaciones participaron este martes de la procesión en honor a la Inmaculada Concepción, Patrona de Puerto Madryn, con una importante presencia de fieles.",
+    "Las condiciones climáticas impidieron realizar la tradicional actividad con kayaks, por lo que la celebración se hizo por tierra. El recorrido partió de la Plaza San Martín, frente a la Parroquia Sagrado Corazón de Jesús, y siguió hasta la fuente ubicada en 28 de Julio y avenida Roca, donde se ofició la misa.",
+    "Las congregaciones acompañaron la peregrinación con sus imágenes, en una expresión colectiva de fe que volvió a reunir a la comunidad madrynense."
+   ],
+   "arte": "playa",
+   "tema": "Inmaculada Concepción",
+   "lugar": "lado"
+  },
+  {
+   "id": "media-maraton-pueblo-de-luis-trelew",
+   "fecha": "2026-12-08T23:06:35-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "La Media Maratón del Pueblo de Luis cerrará el 20 de diciembre el calendario deportivo de Trelew",
+   "bajada": "La prueba principal será de 21 kilómetros y habrá además recorridos de 10K, 5K y una caminata de 2K.",
+   "cuerpo": [
+    "Trelew será escenario el 20 de diciembre de una nueva edición de la Media Maratón del Pueblo de Luis, una competencia con trayectoria en el calendario atlético local que integrará las últimas actividades deportivas del año.",
+    "La carrera se hará en la modalidad de ruta, con los 21 kilómetros como prueba principal. También habrá circuitos de 10K y 5K, y una caminata participativa de 2 kilómetros para sumar a corredores y aficionados.",
+    "La organiza Eventos Deportivos Trelew, con el apoyo de la Municipalidad a través de la Coordinación de Deportes."
+   ],
+   "arte": "ciudad",
+   "tema": "Atletismo",
+   "lugar": "lado"
+  },
+  {
+   "id": "odriozola-subcampeon-argentino-tiro-con-arco",
+   "fecha": "2026-12-08T23:06:34-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El madrynense Jonatan Odriozola fue subcampeón argentino de tiro con arco adaptado",
+   "bajada": "El arquero del Club Universitario de Puerto Madryn quedó a un solo punto del campeón en la Final Nacional de Aire Libre disputada en Neuquén.",
+   "cuerpo": [
+    "Jonatan Odriozola, arquero del Club Universitario de Puerto Madryn, conquistó el subcampeonato argentino en la categoría Arqueros con Deficiencia Funcional, Recurvo Masculino, durante la Final Nacional de Aire Libre que se disputó en Neuquén.",
+    "La definición fue muy ajustada: el madrynense sumó 494 puntos en las 72 flechas reglamentarias, apenas una unidad menos que Elio Lisandro Rodríguez, de Tiro Federal de Tucumán, que se quedó con el título con 495.",
+    "La prueba se resolvió a 70 metros, en dos series. Odriozola hizo 253 puntos en la primera y mejoró su marca en la segunda, con 241, mientras que Rodríguez registró 257 y 238.",
+    "El torneo se jugó en el Complejo Deportivo de la Asociación Mutual del Personal BP, con organización del Club Arqueros del Comahue, y los resultados quedaron cargados en el sistema de la Federación Argentina de Tiro con Arco."
+   ],
+   "arte": "cancha",
+   "tema": "Tiro con arco",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-dos-ataques-heridos-internados",
    "fecha": "2026-12-08T22:06:59-03:00",
    "sec": "policiales",
@@ -135,8 +184,7 @@
     "En paralelo, en Diadema Argentina se hizo enripiado y perfilado en las calles Río Gallegos, Río Grande, Río Lepa, Río Frío, Lago Puelo y Río Hielo."
    ],
    "arte": "ciudad",
-   "tema": "Obras municipales",
-   "lugar": "lado"
+   "tema": "Obras municipales"
   },
   {
    "id": "playa-union-guardavidas-puestos-piedras",
@@ -152,8 +200,7 @@
     "El coordinador, Luis Torres, advirtió que la obra de Protección Costera deja piedras grandes y filosas sueltas en la zona náutica, el sector 4 y la escollera chica, por lo que pidió extremar los cuidados."
    ],
    "arte": "playa",
-   "tema": "Temporada de verano",
-   "lugar": "lead"
+   "tema": "Temporada de verano"
   },
   {
    "id": "encuentro-patagonico-murgas-puerto-madryn",
@@ -168,8 +215,7 @@
     "El encuentro puso de relieve el valor comunitario de la murga como espacio de identidad y expresión popular."
    ],
    "arte": "escenario",
-   "tema": "Cultura",
-   "lugar": "lado"
+   "tema": "Cultura"
   },
   {
    "id": "huracan-madryn-copa-plata-mundialito",
@@ -1323,53 +1369,6 @@
    ],
    "arte": "banco",
    "tema": "ANSES"
-  },
-  {
-   "id": "mongilardi-no-ira-reeleccion-alto-rio-senguer",
-   "fecha": "2026-12-08T02:06:54-03:00",
-   "sec": "politica",
-   "ciudad": "Alto Río Senguer",
-   "titulo": "Mongilardi confirmó que no buscará la reelección en Alto Río Senguer",
-   "bajada": "El intendente dijo que no competirá en las municipales del 21 de marzo y que en los próximos días se conocerá quién será su sucesor.",
-   "cuerpo": [
-    "El intendente de Alto Río Senguer, Miguel Mongilardi, confirmó que no se presentará a la reelección en las elecciones municipales del 21 de marzo. Aclaró que seguirá acompañando al equipo de gestión, tanto en el ámbito municipal como en el provincial.",
-    "Entre los motivos de su decisión mencionó el desgaste que implica el cargo y la dificultad de compatibilizarlo con la vida familiar, ya que su familia vive en Rawson y él debe viajar de manera permanente. «Es todos los días y quizás a veces genera también un poco de alejamiento con respecto a la familia», señaló.",
-    "Mongilardi recordó que al asumir había planteado un proyecto personal de cuatro años, dentro de una planificación de largo plazo para la localidad, con la mirada puesta en los próximos 10 o 15 años. Destacó las iniciativas de crecimiento turístico y productivo para diversificar la economía local y reducir la dependencia del empleo estatal.",
-    "Sobre su sucesor, indicó que hay varios nombres en evaluación, que saldrá de su gabinete y que la definición se conocería durante esta semana. La propuesta local estará alineada con el espacio del gobernador Ignacio Torres, Despierta Chubut: «Estamos poniendo el proyecto de Senguer por delante de todo lo que es lo ideológico y lo partidario», expresó."
-   ],
-   "arte": "cordillera",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "gaiman-elecciones-ferrero-expectativas",
-   "fecha": "2026-12-08T01:06:52-03:00",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "titulo": "Ferrero espera buena participación en las elecciones del domingo en Gaiman y no confirmó si competirá en marzo",
-   "bajada": "El intendente y candidato de Despierta Chubut dijo que su postulación es un compromiso por un año y que aún no definió si buscará un nuevo mandato el 21 de marzo.",
-   "cuerpo": [
-    "Raúl Ferrero, intendente de Gaiman y candidato de Despierta Chubut, habló de las elecciones municipales del domingo 13 de diciembre, en las que se elegirá a quien complete el mandato en la localidad. Dijo que percibe una respuesta favorable de los vecinos y estimó que la participación podría alcanzar al menos el 71% de la última elección municipal. \"Yo prefería que lo primero fuera que la gente concurra a votar; después, por quién vota\", expresó.",
-    "Ferrero contó que inicialmente no pensaba ser candidato y que había asumido la conducción del Ejecutivo según la Carta Orgánica, y que luego aceptó la postulación por el pedido de vecinos y familiares del exintendente. Sobre el 21 de marzo, cuando Gaiman elegirá intendente por cuatro años, aclaró que no tiene definida su participación: \"Mi compromiso fue por un año\".",
-    "También defendió adherir al calendario electoral provincial del 21 de marzo, una iniciativa que deberá tratar el Concejo Deliberante, para evitar una convocatoria municipal por separado y reducir costos.",
-    "Entre sus prioridades para completar el mandato mencionó la infraestructura y los servicios: las obras de gas y cloacas previstas para Bryn Gwyn, el adoquinado del barrio Docente, una obra provincial de unos 2.000 millones de pesos, y las gestiones por el puente sobre el río Chubut, aunque reconoció que su ejecución excedería el plazo de un año."
-   ],
-   "arte": "valle",
-   "tema": "Elecciones Gaiman"
-  },
-  {
-   "id": "madryn-colon-final-fechas-var",
-   "fecha": "2026-12-08T01:06:51-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn y Colón ya tienen fecha y hora para la final del Reducido: habrá VAR en los dos partidos",
-   "bajada": "La ida será el domingo 13 a las 20 en Santa Fe y la vuelta el sábado 19, también a las 20, en el estadio Abel Sastre de Puerto Madryn.",
-   "cuerpo": [
-    "Quedaron confirmados los días y horarios de la final del Reducido de la Primera Nacional, que otorga el segundo ascenso a la Liga Profesional. Deportivo Madryn visitará a Colón de Santa Fe el domingo 13 de diciembre desde las 20 en el estadio Brigadier López, conocido como el \"Cementerio de los Elefantes\".",
-    "La revancha se jugará el sábado 19 a las 20 en el Abel Sastre, de Puerto Madryn, porque el Aurinegro terminó mejor ubicado en la fase regular. A diferencia de la final que el club jugó el año pasado ante Estudiantes de Río Cuarto, esta vez habrá VAR en los dos encuentros.",
-    "La serie no otorga ventaja deportiva por la posición ni cuenta el gol de visitante: si el global termina igualado, el ascenso se definirá por penales. El ganador se sumará a Godoy Cruz en la Liga Profesional. La terna arbitral para el partido de Santa Fe se conocerá el miércoles."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
