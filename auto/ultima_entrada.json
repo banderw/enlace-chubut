@@ -1,48 +1,58 @@
 {
  "notas": [
   {
-   "id": "feria-navidena-artesanal-barrio-malvinas-esquel",
+   "id": "esquel-libro-mi-puente-azul",
    "sec": "ultimas",
    "ciudad": "Esquel",
-   "tema": "Ferias navideñas",
-   "titulo": "Más de 65 puestos en la primera Feria Navideña Artesanal del barrio Malvinas de Esquel",
-   "bajada": "Vecinos emprendedores armaron durante los dos días feriados un paseo navideño con productos artesanales y números musicales.",
+   "tema": "Discapacidad",
+   "titulo": "Laura Liz Ibáñez presentó en Esquel su libro «Mi Puente Azul» sobre la crianza de un hijo con autismo",
+   "bajada": "La obra, presentada en el marco del Día Internacional de las Personas con Discapacidad, relata su experiencia como madre y propone herramientas para acompañar la neurodiversidad.",
    "cuerpo": [
-    "Se realizó en el barrio Malvinas Argentinas de Esquel la primera Feria Navideña Artesanal, impulsada por vecinos emprendedores del sector con el acompañamiento del municipio y la junta vecinal.",
-    "La feria funcionó durante dos jornadas, lunes y martes, aprovechando los feriados, y tuvo buena concurrencia de público que recorrió el paseo, adelantó compras para las fiestas y disfrutó de números musicales.",
-    "Más de 65 puestos se instalaron en calle Vuelta de Obligado, entre avenida Alvear y Sáenz Peña, con regalos y adornos navideños, tejidos, artesanías y repostería casera.",
-    "Para participar, los feriantes debían ofrecer productos artesanales y no ser revendedores: el objetivo fue abrir un espacio para que el emprendedor local muestre lo que elabora y facilite su venta."
+    "En el marco del Día Internacional de las Personas con Discapacidad, la escritora esquelense Laura Liz Ibáñez presentó «Mi Puente Azul: Crónica de un viaje hacia nuestra calma». El libro cuenta su experiencia como madre de un niño con autismo, con los desafíos, aprendizajes y emociones de ese camino.",
+    "La autora plantea herramientas para acompañar la neurodiversidad desde el amor, la información y el respeto por los derechos.",
+    "Ibáñez es referente comunitaria y emprendedora, y trabaja por la inclusión y la accesibilidad de las personas con autismo en Esquel, con iniciativas en ámbitos educativos, comerciales, recreativos y culturales. La obra también busca ser una invitación para otras familias, una fuente de experiencias y recursos y un mensaje esperanzador sobre la importancia de construir apoyos."
    ],
-   "foto": "feria",
+   "foto": "escuela",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-8-20-28-0-se-realizo-con-exito-la-1-feria-navidena-artesanal-del-barrio-malvinas-en-esquel"
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-8-20-24-0-laura-liz-ibanez-presento-su-libro-mi-puente-azul"
   },
   {
-   "id": "club-roca-rawson-cesped-sintetico-movimiento-suelo",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Club Roca",
-   "titulo": "El Club Roca de Rawson retiró los arcos para empezar la obra de la cancha de césped sintético",
-   "bajada": "Los movimientos de suelo están previstos para esta semana y la institución convoca a empresas y comercios a sumar aportes.",
+   "id": "esquel-desfile-mascotas-pirotecnia",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Pirotecnia",
+   "titulo": "Esquel prepara un desfile de mascotas el domingo 13 para concientizar sobre la pirotecnia",
+   "bajada": "La jornada será a las 10.30 en la Plaza San Martín, dentro de la campaña «Más luces, menos ruido».",
    "cuerpo": [
-    "El Club Roca de Rawson avanzó con los preparativos de su cancha de césped sintético: retiró los arcos del campo de juego, paso previo al inicio de los trabajos de movimiento de suelo, previstos para esta semana.",
-    "La institución agradeció especialmente a Transporte Ortiz e Hijos SRL por su colaboración en el retiro de los arcos y destacó su predisposición y compromiso con el club.",
-    "La dirigencia valoró el aporte de las firmas que, con su trabajo y recursos, contribuyen al crecimiento de las instituciones deportivas de la ciudad, y siguió invitando a empresas, comercios y potenciales sponsors a colaborar con el proyecto.",
-    "Según el club, la obra beneficiará tanto a la institución como a la comunidad deportiva de Rawson."
+    "El domingo 13 de diciembre, desde las 10.30, la Plaza General San Martín de Esquel será sede de una jornada comunitaria para promover la empatía y el cumplimiento de la normativa sobre pirotecnia, con un desfile de mascotas abierto a toda la comunidad.",
+    "Patricia Giacobone, directora de Fauna Urbana, explicó que la campaña «Más luces, menos ruido» se organiza junto con Autismo Esquel: «Vamos a hacer el adelanto de que el domingo 13 a las 10:30 de la mañana nos vamos a estar juntando en la Plaza San Martín»."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-8-20-28-0-roca-ya-saco-lo-arcos-para-comenzar-los-movimientos-de-suelo-para-la-colocacion-del-cesped-sintetico"
+   "foto": "perro",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-8-20-24-0-la-ciudad-prepara-desfile-de-mascotas-para-concientizar-sobre-la-pirotecnia"
+  },
+  {
+   "id": "esquel-registro-civil-los-cipreses",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Registro Civil",
+   "titulo": "El Registro Civil de Esquel atiende hoy en Los Cipreses con trámites de DNI y pasaporte",
+   "bajada": "La jornada territorial será de 9 a 13 horas y forma parte de un proyecto provincial para llegar a parajes sin oficina.",
+   "cuerpo": [
+    "El personal del Registro Civil de Esquel realizará hoy una jornada de atención en Los Cipreses, de 9 a 13 horas, para acercar los servicios a parajes que no tienen oficinas permanentes.",
+    "Zulma Eldauhk, titular del organismo, explicó que se harán cambios de domicilio, DNI, pasaportes y otros trámites, con un maletín portátil. Dijo que es una continuidad del proyecto territorial del Ministerio de Gobierno y que la intención es que los vecinos se enteren y se acerquen para «garantizar el derecho de identidad»."
+   ],
+   "foto": "esquel",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-8-20-23-0-registro-civil-realizara-un-operativo-de-documentacion"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-8-20-29-0-centro-cultural-provincial-cierra-su-calendario-anual-de-exposiciones-con-dos-muestras",
-  "https://www.elchubut.com.ar/rawson/2026-12-8-20-27-0-el-operativo-de-fumigacion-avanza-en-sectores-del-puerto-y-curva-de-el-elsa",
-  "https://cholilaonline.ar/2026/12/multas-por-datos-personales.html",
-  "https://cholilaonline.ar/2026/12/capitanich-peronismo-2027-superdomingos-paso-interna.html",
-  "https://cholilaonline.ar/2026/12/retroceso-argentino-en-libertades-civicas.html",
-  "https://cholilaonline.ar/2026/12/peronismo-interna-presidencial.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-8-20-23-0-mujer-aclara-sobre-presunto-robo-de-un-celular-y-golpiza-a-un-hombre",
+  "https://cholilaonline.ar/2026/12/el-registro-civil-movil-de-chubut-ya-realizo-mas-de-4-500-tramites-en-29-localidades-y-parajes-de-la-provincia.html",
+  "https://cholilaonline.ar/2026/12/escenario-electoral-de-2027.html",
+  "https://cholilaonline.ar/2026/12/caputo-cruzo-a-oppenheimer-por-milei.html",
+  "https://cholilaonline.ar/2026/12/quirno-cuestiono-a-lula.html"
  ]
 }
