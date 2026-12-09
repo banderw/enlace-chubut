@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "comodoro-cambios-policia-jefaturas",
+   "fecha": "2026-12-09T12:07:31-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Cambios en la Policía de Comodoro: nuevos jefes en seccionales y divisiones",
+   "bajada": "Cristian Mulero continúa al frente de la Unidad Regional y se reordenaron las jefaturas de las seis seccionales y otras áreas.",
+   "cuerpo": [
+    "La Policía del Chubut reorganizó autoridades en Comodoro Rivadavia. El comisario mayor Cristian David Mulero fue confirmado como jefe de la Unidad Regional, con Andrés Alejandro Ávila como segundo jefe.",
+    "Crhistian Marcelo Salvo, que venía de la Unidad Regional de Esquel, asume en la Seccional Primera; Walter Cornelio pasa a la Quinta, Diego Silva de la Segunda a la Cuarta, Tomás Vázquez conduce la Segunda y Nelson Díaz, que estaba en la Comarca Andina, la Tercera.",
+    "En la División Drogas Peligrosas y Leyes Especiales asume Franco Tranma, la Alcaidía Policial queda a cargo de Néstor Acuña, y la Escuela de Personal Subalterno tendrá como directora a Daniela Millatruz. Gustavo Orellano continúa al frente de Investigaciones."
+   ],
+   "arte": "ciudad",
+   "tema": "Policía del Chubut"
+  },
+  {
+   "id": "comodoro-tierras-desarrollo-urbano-balance",
+   "fecha": "2026-12-09T12:07:30-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: el Municipio repasó sus acciones de acceso a la tierra y desarrollo urbano",
+   "bajada": "El intendente Othar Macharashvili y el área de Ordenamiento Territorial hicieron un balance que incluye el Cordón Forestal y los lotes para familias del cerro Hermitte.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili y el responsable de Ordenamiento Territorial, Bruno Hernández, repasaron lo hecho en los últimos meses en acceso a la tierra, regularización y desarrollo urbano.",
+    "Sobre el Cordón Forestal, se trabaja con la Comisión 4 del Concejo Deliberante en una herramienta legal para regularizar la zona. La ordenanza vigente exige un mínimo de 5.000 metros cuadrados, que la mayoría de los terrenos no cumple, y solo el 20% del sector es municipal. La norma en estudio incluye alternativas para lotes subdivididos y exigencias de cuidado ambiental, como biodigestores.",
+    "En control del suelo, personal municipal actuó ante un aviso a la línea de denuncias por un intento de ocupación en una zona de riesgo por la traza de un gasoducto: dialogó con las familias, que desistieron, y las orientó a postularse a un lote fiscal.",
+    "Para los afectados por el desplazamiento del cerro Hermitte se entregaron 39 lotes con servicios en el barrio René Favaloro, de 250 a 300 metros cuadrados, con agua, electricidad, gas y cloacas. También se completó la entrega de 50 terrenos equipados y viviendas modulares en los barrios Don Bosco y Restinga Alí."
+   ],
+   "arte": "ciudad",
+   "tema": "Tierras"
+  },
+  {
+   "id": "teatro-del-muelle-malportados-tita-y-tula",
+   "fecha": "2026-12-09T12:07:29-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Música en vivo y teatro para chicos este fin de semana en el Teatro del Muelle",
+   "bajada": "“Malportados” se presenta el viernes y sábado, y el domingo cierra el ciclo infantil con la última función de “Tita y Tula”.",
+   "cuerpo": [
+    "La Subsecretaría de Cultura de Puerto Madryn invita a dos propuestas en el Teatro del Muelle, en Avenida Rawson 60. El viernes 11 y el sábado 12 de diciembre, a las 21, Sandra Jaider presenta “Malportados”, un espectáculo musical con distintos cantantes para despedir el año. Las reservas se hacen al 280 419-9177.",
+    "El domingo 13 a las 11, el grupo municipal Comunare ofrecerá la última función de “Tita y Tula”, con entrada libre y gratuita. Con ella termina un ciclo de siete funciones que reunió a más de 400 chicos y chicas.",
+    "La obra, protagonizada por Antonia Acosta y Julia Pérez y dirigida por Elbio Mellado, es una comedia tierna sobre dos amigas ancianas que comparten sus días en un complejo habitacional. Las entradas se retiran hasta el viernes 11, de 9 a 13, en el teatro; hay 80 lugares."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
+   "id": "boxeo-femenino-chubut-cuatro-victorias",
+   "fecha": "2026-12-09T12:07:28-03:00",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "titulo": "Las boxeadoras de Chubut ganaron los cuatro combates en el Torneo Nacional Femenino",
+   "bajada": "La delegación provincial debutó con pleno de triunfos en el certamen de la Federación Argentina de Box.",
+   "cuerpo": [
+    "El equipo de Chubut comenzó de la mejor manera el Torneo Nacional de Boxeo Femenino que organiza la Federación Argentina de Box, con victorias en las cuatro peleas disputadas hasta ahora, en las categorías Juveniles y Mayores.",
+    "El lunes ganó por decisión de los jurados la esquelense Yuliana «Mili» González, ante la cordobesa Miriam Castillo. El martes triunfaron Morena Chiquichano sobre Morena Pérez (CABA), Rebeca Chiquichano sobre la catamarqueña Milagros Quiroga y Nazarena Roca sobre Emili Paniagua, de Salta.",
+    "González volverá al ring este miércoles, cerca de las 22, frente a la bonaerense Yésica Álvarez. Las hermanas Chiquichano y Roca pelearán de nuevo el jueves 10, con rivales por confirmar. Desde Chubut Deportes destacaron el rendimiento del equipo y el acompañamiento del Gobierno provincial."
+   ],
+   "arte": "cancha",
+   "tema": "Boxeo"
+  },
+  {
+   "id": "madryn-vacunacion-castraciones-el-porvenir",
+   "fecha": "2026-12-09T12:07:27-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Vacunación y castraciones gratuitas de mascotas en el barrio El Porvenir de Madryn",
+   "bajada": "La Municipalidad realizará la jornada el sábado 12 de diciembre; las castraciones requieren turno previo hasta el viernes.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn sigue con sus campañas gratuitas de cuidado responsable de animales. El sábado 12 de diciembre le tocará al barrio El Porvenir, con vacunaciones y castraciones, a cargo de las direcciones de Veterinaria y Zoonosis y Asociaciones Vecinales.",
+    "La vacunación será en Juan XXIII y Roberto Gómez desde las 13, por orden de llegada, con 50 dosis para perros y gatos mayores de tres meses en buen estado de salud. Las castraciones comenzarán a las 7:30 en el mismo lugar, para animales mayores de cinco meses; las hembras deben haber terminado el celo. Los turnos se entregan hasta el viernes inclusive al 4473367, de 7 a 17 horas.",
+    "Para la cirugía se pide llevar al animal con ocho horas de ayuno de sólidos, collar isabelino y una manta. Los perros deben ir con collar, correa y bozal, y los gatos en una caja o mochila. Para razas braquicéfalas, como gatos persas, pug, bulldog o shih tzu, se recomienda castrar con un veterinario particular."
+   ],
+   "arte": "ciudad",
+   "tema": "Mascotas"
+  },
+  {
    "id": "rutas-chubut-estado-miercoles-9-diciembre",
    "fecha": "2026-12-09T11:07:40-03:00",
    "sec": "ultimas",
@@ -1290,83 +1366,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "trelew-ampliacion-natatorio-pileta-inclusiva",
-   "fecha": "2026-12-08T15:07:16-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Avanza la ampliación del Natatorio Municipal de Trelew, que tendrá una pileta inclusiva",
-   "bajada": "La obra, de 600 millones de pesos con fondos propios del Municipio, suma una pileta climatizada y nuevos espacios en el CEYDDET.",
-   "cuerpo": [
-    "La ampliación del Natatorio Municipal y del Centro de Entrenamiento y Desarrollo Deportivo de Trelew (CEYDDET) sigue en marcha. Tras la platea de hormigón, ya se levantan las paredes de ladrillo y se completa el relleno de las columnas de los nuevos sectores.",
-    "El Municipio financia con recursos propios una inversión de 600 millones de pesos. El componente principal será una pileta climatizada de 9 por 5 metros, pensada con criterios de accesibilidad para personas con discapacidad, adultos mayores y vecinos con movilidad reducida.",
-    "El proyecto incluye además nuevos vestuarios, sanitarios, secretaría, sala de espera, enfermería y circulaciones accesibles, junto con la ampliación del gimnasio, sectores de entrenamiento deportivo y el reacondicionamiento de espacios existentes."
-   ],
-   "arte": "ciudad",
-   "tema": "Obras en Trelew"
-  },
-  {
-   "id": "corte-agua-comodoro-8-9-diciembre-scpl",
-   "fecha": "2026-12-08T15:07:15-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro tendrá cortes de agua de 12 horas por sector entre el martes y el miércoles",
-   "bajada": "La SCPL programó la interrupción del servicio para recuperar los niveles de reserva de Puesto La Mata.",
-   "cuerpo": [
-    "La Sociedad Cooperativa Popular Limitada (SCPL) anunció un nuevo corte programado de agua potable en Comodoro Rivadavia para recuperar los niveles de reserva de Puesto La Mata. La medida se aplicará en dos etapas entre este martes 8 y el miércoles 9 de diciembre, y cada sector estará 12 horas sin servicio.",
-    "En la Zona Norte, el corte comienza el martes 8 a las 18:00 y se extiende hasta las 06:00 del miércoles 9. En las zonas Sur y Central, empezará el miércoles 9 a las 18:00 y terminará a las 06:00 del jueves 10.",
-    "Desde la prestataria pidieron a los vecinos hacer un uso racional del recurso y cuidar las reservas domiciliarias mientras se realizan las maniobras de recuperación del sistema."
-   ],
-   "arte": "ciudad",
-   "tema": "Corte de agua"
-  },
-  {
-   "id": "ferro-gano-primer-final-clausura-femenino-abech",
-   "fecha": "2026-12-08T15:07:14-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Ferro ganó el primer juego de la final del Clausura femenino y está a un triunfo del título",
-   "bajada": "Ferrocarril Patagónico venció 93 a 65 a Deportivo Madryn en el Mariano Riquelme, con 40 puntos de Catalina Giovanoli.",
-   "cuerpo": [
-    "Ferrocarril Patagónico se quedó con el primer partido de la final del torneo Clausura femenino de la ABECh al derrotar a Deportivo Madryn por 93 a 65 en el gimnasio Mariano Riquelme. La Maquinita tendrá el miércoles la chance de consagrarse campeón por undécima vez consecutiva.",
-    "El equipo dirigido por Ignacio Aguiló tuvo como figura a Catalina Giovanoli, que fue la máxima anotadora con 40 puntos. Paloma Hernández aportó 19 y Zoe Romero sumó otros 18.",
-    "El primer tiempo fue parejo: Ferro ganó el primer cuarto 27-22 y se fue al descanso 44-37 arriba. En la segunda mitad estiró diferencias con parciales de 26-14 en el tercer cuarto y 23-14 en el último.",
-    "La serie, que se define al mejor de tres encuentros, continuará el miércoles en el gimnasio Luján Barrientos."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet femenino"
-  },
-  {
-   "id": "veto-articulos-ley-pesca-deportiva-playas",
-   "fecha": "2026-12-08T15:07:13-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El Gobierno vetó los artículos de la Ley de Pesca Deportiva que restringían el acceso a playas",
-   "bajada": "Mediante el Decreto 2004 se vetaron los artículos 12 y 52 del proyecto aprobado por la Legislatura el 26 de noviembre. La Asociación de Libre Acceso a las Playas celebró la decisión.",
-   "cuerpo": [
-    "El Poder Ejecutivo provincial vetó los artículos 12 y 52 del proyecto de Ley N° 134/26, que establecía un nuevo régimen legal para la pesca deportiva en aguas continentales y que la Legislatura del Chubut había aprobado el 26 de noviembre. La decisión se formalizó a través del Decreto N° 2004.",
-    "El artículo 12 disponía que el paso por caminos o inmuebles privados solo procedería con convenio previo con sus titulares. El artículo 52, por su parte, derogaba la Ley XVII N° 8, que garantiza la servidumbre de paso gratuita, y el Decreto 622/74 en lo referido a la pesca continental deportiva.",
-    "Integrantes de la Asociación de Libre Acceso a las Playas celebraron el veto: \"El gobierno cambió de opinión y mantiene la legislación que garantiza el paso a la costa de mar y lagos\", señalaron. Según advirtieron, ambos artículos abrían la puerta a la privatización del recurso costero y al cobro de peajes para llegar al agua.",
-    "Desde la entidad aseguraron que seguirán atentos a la defensa del libre acceso a las playas."
-   ],
-   "arte": "playa",
-   "tema": "Pesca deportiva"
-  },
-  {
-   "id": "trelew-rotaciones-comisarias-interior",
-   "fecha": "2026-12-08T14:07:16-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Cambios de jefes en comisarías de Trelew y del Valle: quiénes asumen desde este miércoles",
-   "bajada": "El comisario mayor Eduardo Calfuquir, nuevo segundo jefe de la Unidad Regional, detalló las rotaciones.",
-   "cuerpo": [
-    "Calfuquir confirmó las rotaciones en las comisarías de Trelew. En la Primera quedará a cargo la comisario Noelia Liñan, hasta ahora en Asuntos Internos; Leonardo Miñan pasa a la Segunda y Diego Correa, a la Cuarta. La Tercera y la Subcomisaría Inta continúan sin cambios.",
-    "En el interior, Damián Lacanette sigue al frente en Gaiman; en Dolavon fue designado Maximiliano Montesino; en 28 de Julio asume la comisario Duglaposki; en Las Plumas, Jonathan Flores, y en Paso de Indios, el subcomisario Guerrero.",
-    "Calfuquir adelantó que durante las últimas semanas del año se incrementarán los operativos policiales, porque en las fiestas aumenta la actividad y la circulación de personas."
-   ],
-   "arte": "ciudad",
-   "tema": "Policía del Chubut"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
