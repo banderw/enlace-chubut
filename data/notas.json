@@ -77,6 +77,70 @@
  ],
  "notas": [
   {
+   "id": "presupuesto-2027-legislatura-chubut",
+   "fecha": "2026-12-09T05:07:30-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "La Legislatura del Chubut demandaría casi $80.000 millones en 2027",
+   "bajada": "El monto incluye a la Oficina Anticorrupción y a la Secretaría Electoral Permanente, que organizará las elecciones del próximo año.",
+   "cuerpo": [
+    "El presupuesto 2027 prevé $79.965.272.460 para la Legislatura, presentado el 2 de diciembre. Representa cerca del 1,63% del gasto total proyectado para la administración provincial.",
+    "Los gastos corrientes serían de $79.183 millones y los de capital de $782 millones. La actividad central del Poder Legislativo concentraría $66.763 millones.",
+    "La Oficina Anticorrupción recibiría $7.878 millones y la Secretaría Electoral Permanente $5.323 millones para los comicios de 2027. El proyecto llegó con estimaciones oficiales de crecimiento del PBI del 4%, inflación interanual del 18% en diciembre y dólar a $1.847,60."
+   ],
+   "arte": "ciudad",
+   "tema": "Presupuesto 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "presupuesto-2027-poder-judicial-chubut",
+   "fecha": "2026-12-09T05:07:29-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "El Poder Judicial del Chubut tendría un presupuesto de $381.828 millones en 2027",
+   "bajada": "Equivale a cerca del 7,78% del gasto total proyectado por el Ejecutivo para el próximo año, según el expediente enviado a la Legislatura.",
+   "cuerpo": [
+    "El proyecto de Presupuesto 2027 remitido por el Poder Ejecutivo a la Legislatura (expediente 142/26) prevé $381.828.054.395 para el Poder Judicial. Es cerca del 7,78% del gasto consolidado de la administración provincial, de $4.908.744.536.426.",
+    "Los gastos corrientes suman $368.606 millones y los de capital $13.221 millones. El Poder Judicial propiamente dicho tendría $225.371 millones, el Ministerio Público Fiscal $82.490 millones y la Defensa Pública $73.966 millones.",
+    "El articulado faculta al Ejecutivo a desafectar hasta el 100% de los fondos con destino específico mientras rija la emergencia, aunque exceptúa expresamente a la Tasa de Justicia. El Consejo de la Magistratura tendría asignados $730 millones."
+   ],
+   "arte": "banco",
+   "tema": "Presupuesto 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "trelew-principio-incendio-entretecho-membrana",
+   "fecha": "2026-12-09T05:07:28-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: se prendió fuego el entretecho de una casa mientras colocaban una membrana",
+   "bajada": "El principio de incendio ocurrió el martes en la calle Fray Luis Beltrán al 1700, cuando se usaba un soplete para calentar el material.",
+   "cuerpo": [
+    "Una vivienda de la zona sur de Trelew estuvo cerca de sufrir un incendio de mayores dimensiones el martes, minutos antes de las 17, mientras se colocaba una membrana en el techo. Ocurrió en Fray Luis Beltrán al 1700.",
+    "Para calentar el material se utilizaba un soplete y las llamas alcanzaron el entretecho, donde comenzó el principio de incendio.",
+    "El foco fue sofocado rápidamente, incluso antes de la llegada de los bomberos, por lo que no se extendió al resto de la propiedad. La casa sufrió daños parciales en el sector afectado."
+   ],
+   "arte": "humo",
+   "tema": "Incendios"
+  },
+  {
+   "id": "pami-chubut-administrar-prestaciones",
+   "fecha": "2026-12-09T05:07:27-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Chubut insiste en administrar las prestaciones del Pami y negocia con Nación el financiamiento",
+   "bajada": "El secretario de Salud, Sergio Wisky, confirmó que ya hay conversaciones con las nuevas autoridades del organismo para que la Provincia gestione la cobertura de unos 70 mil afiliados durante 2027.",
+   "cuerpo": [
+    "El Gobierno del Chubut mantiene su intención de avanzar en un esquema que le permita administrar las prestaciones médicas del Pami en territorio provincial durante 2027. Así lo confirmó el secretario de Salud, Sergio Wisky, ante la prensa en Esquel.",
+    "La iniciativa alcanzaría a unos 70 mil afiliados. Según los números que maneja el Ejecutivo, el Pami destina cerca de 16.800 millones de pesos por mes a sus afiliados en Chubut, mientras que la Provincia aporta a la Nación alrededor de 22.000 millones mensuales, una diferencia de unos 6.000 millones.",
+    "«Si eso queda acá, nosotros podemos dar mejor financiamiento. La propuesta nuestra era que Nación se hiciera cargo de aquellas provincias que no tienen este financiamiento y que a nosotros nos dieran todos los recursos que se recaudan acá», explicó el funcionario. Agregó que «con los ingresos propios de la provincia nos alcanza y nos sobra para dar una cobertura de calidad al 100%».",
+    "El proyecto contempla además un fondo de reserva para sostener las prestaciones ante eventuales dificultades económicas o caídas en la recaudación. El Gobierno considera indispensable que la Nación transfiera los recursos necesarios."
+   ],
+   "arte": "ciudad",
+   "tema": "Pami",
+   "lugar": "lead"
+  },
+  {
    "id": "esquel-registro-civil-los-cipreses",
    "fecha": "2026-12-09T04:06:45-03:00",
    "sec": "ultimas",
@@ -164,8 +228,7 @@
     "Los participantes recibieron sus certificados de manos de las autoridades de la Vecinal y de los facilitadores. La Vecinal de Corradi es una de las más activas en propuestas de talleres para vecinos de ese y otros barrios."
    ],
    "arte": "ciudad",
-   "tema": "Talleres barriales",
-   "lugar": "lado"
+   "tema": "Talleres barriales"
   },
   {
    "id": "punto-limpio-movil-girsu-gaiman-madryn-trelew",
@@ -180,8 +243,7 @@
     "Como incentivo, quienes participen recibirán bolsas de compost para parques y jardines, elaborado con material orgánico procesado en las plantas del Girsu de Trelew y Puerto Madryn."
    ],
    "arte": "valle",
-   "tema": "Reciclaje",
-   "lugar": "lado"
+   "tema": "Reciclaje"
   },
   {
    "id": "aero-club-trelew-104-egresados",
@@ -196,8 +258,7 @@
     "Desde la institución indicaron que ya están abiertas las inscripciones a todas las carreras del ciclo lectivo 2027. Las consultas se pueden hacer por las redes del Aero Club, en forma presencial de 15 a 20 horas o al 280-487-4149."
    ],
    "arte": "escuela",
-   "tema": "Aeronáutica",
-   "lugar": "lead"
+   "tema": "Aeronáutica"
   },
   {
    "id": "trigo-cosecha-25-millones-toneladas",
@@ -1306,67 +1367,6 @@
    ],
    "arte": "mar",
    "tema": "Cruceros"
-  },
-  {
-   "id": "madryn-luminarias-led-barrios",
-   "fecha": "2026-12-08T08:06:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn avanza con el recambio a luminarias led en distintos barrios",
-   "bajada": "El equipo de Alumbrado trabaja en simultáneo en varios sectores de la ciudad; los nuevos artefactos dan más luz y duran más que los de sodio.",
-   "cuerpo": [
-    "En la calle Entre Ríos del barrio Gobernador Fontana, el equipo de Alumbrado instala nuevas luminarias led. La tarea se realiza al mismo tiempo en distintos barrios y también alcanza plazas, espacios comunes y las principales arterias.",
-    "El Plan de Modernización de Alumbrado se articula entre la Municipalidad, la Cooperativa y las fuerzas de seguridad. Las prioridades son los puestos de control policial y las paradas de taxis y colectivos, además de las instituciones educativas: ya se colocaron unidades en el corredor escolar de la Escuela Municipal N°1 «Víctor Morón», en la zona norte.",
-    "Los nuevos artefactos aportan mayor potencia lumínica que los de sodio, tienen una vida útil más larga y mejoran la eficiencia energética del sistema."
-   ],
-   "arte": "ciudad",
-   "tema": "Alumbrado Madryn"
-  },
-  {
-   "id": "viking-jupiter-primera-recalada-madryn",
-   "fecha": "2026-12-08T08:06:38-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Viking Jupiter inauguró en Puerto Madryn la temporada de cruceros con 1.368 personas a bordo",
-   "bajada": "El buque llegó desde Montevideo y concretó la primera de sus seis recaladas previstas en la provincia durante la temporada 2026-2027.",
-   "cuerpo": [
-    "El buque de pasajeros Viking Jupiter amarró este lunes minutos antes de las 7 en el lado norte del Muelle Comandante Luis Piedra Buena, en Puerto Madryn. Venía de Montevideo, Uruguay, con 901 pasajeros y 467 tripulantes, un total de 1.368 personas.",
-    "La recalada fue la primera de las seis que la embarcación tiene programadas en Chubut durante la Temporada de Cruceros 2026-2027 y fue recibida por la Administración Portuaria de Puerto Madryn (APPM), dependiente del Gobierno provincial.",
-    "Desde el Ejecutivo destacaron que la llegada de visitantes internacionales mueve a prestadores turísticos, agencias de viajes, transportistas, comercios, locales gastronómicos y empresas de servicios portuarios, y que se trabaja para consolidar a Chubut dentro de los itinerarios internacionales de cruceros."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
-  },
-  {
-   "id": "velada-gala-ballet-municipal-madryn-20-anios",
-   "fecha": "2026-12-08T07:07:00-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Ballet Estable Juvenil Municipal de Madryn celebró sus 20 años con una Velada de Gala",
-   "bajada": "La función en el Cine Teatro Auditorium cerró la temporada 2026 y estuvo acompañada por un reconocimiento municipal al elenco.",
-   "cuerpo": [
-    "El Ballet Estable Juvenil Municipal de Puerto Madryn realizó el domingo por la noche su tradicional Velada de Gala en el Cine Teatro Auditorium, en una presentación especial por los 20 años de trayectoria del elenco y el cierre de la temporada artística 2026.",
-    "La función, que comenzó a las 20, tuvo como eje la obra del repertorio clásico La Fille mal gardée (La niña mal cuidada), estrenada en Burdeos en 1789 con coreografía de Jean Dauberval.",
-    "El subsecretario de Cultura municipal, Herman Müller, entregó al elenco un reconocimiento por sus dos décadas de actividad, en una noche que reunió el aniversario, el espectáculo y la trayectoria en la formación y difusión de la danza."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "boxeo-capacitaciones-rawson-fab-velez",
-   "fecha": "2026-12-08T07:06:59-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Rawson recibe capacitaciones de la Federación Argentina de Boxeo y el Club Vélez Sarsfield",
-   "bajada": "Durante tres jornadas, dirigentes y capacitadores de ambas instituciones brindan formación en gestión institucional y desarrollo del deporte, con un encuentro abierto a toda la provincia.",
-   "cuerpo": [
-    "El intendente de Rawson, Damián Biss, encabezó el acto de apertura de las Jornadas de Capacitación organizadas por la Federación Argentina de Boxeo y el Departamento Social del Club Atlético Vélez Sarsfield, que se extienden por tres días en la capital provincial. El Concejo Deliberante local declaró el encuentro de Interés Municipal, Deportivo, Educativo y Social.",
-    "Participaron del inicio concejales de Rawson y Trelew, el gerente general de Chubut Deportes, Mariano Ferro, el director general de Deportes de Rawson, Andrés Maidana, y referentes deportivos. Entre los disertantes están Mariano Soraire, Fabián Daiello, Daniel Dotti y Daniel Sánchez por la Federación, y Natalia Vilar y Camila Miño por Vélez.",
-    "Maidana valoró que Rawson sea sede de un espacio de formación abierto a vecinos de toda la provincia: \"Rawson es la capital de la provincia y es de todos los vecinos de Chubut\", expresó.",
-    "Soraire explicó que el objetivo es recorrer las provincias para dar a conocer el nuevo reglamento y sus modificaciones desde enero de 2026, a fin de unificar criterios."
-   ],
-   "arte": "cancha",
-   "tema": "Boxeo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
