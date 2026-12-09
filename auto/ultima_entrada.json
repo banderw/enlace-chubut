@@ -1,114 +1,74 @@
 {
  "notas": [
   {
-   "id": "telsen-30-anos-virgen-del-valle",
-   "sec": "ultimas",
-   "ciudad": "Telsen",
-   "tema": "Virgen del Valle",
-   "titulo": "Telsen celebró los 30 años de la presencia de la Virgen del Valle con una peregrinación",
-   "bajada": "Un centenar de peregrinos caminó hasta la ermita del cerro en la jornada del 8 de diciembre.",
+   "id": "pecom-25-por-ciento-quimicos-quemados",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio PECOM",
+   "titulo": "Incendio en PECOM: se quemó el 25% de los químicos y se retiraron 506.900 kilos de residuos",
+   "bajada": "El fuego en la planta del barrio Industrial duró ocho horas y destruyó cerca de una cuarta parte de las existencias de productos químicos del predio.",
    "cuerpo": [
-    "La comunidad de Telsen vivió este martes una jornada de fe para recordar los 30 años de la presencia de Nuestra Señora del Valle en la localidad. La Parroquia Nuestra Señora de la Paz, de la Diócesis de Rawson, se reunió bajo el lema “Con María, artesanos de humanidad y paz”.",
-    "Alrededor de cien peregrinos recorrieron el camino hasta la ermita de la Virgen, ubicada en el cerro. A las 12:30 se celebró una misa presidida por el obispo, seguida de un almuerzo compartido entre los fieles y los vecinos.",
-    "A partir de las 17 comenzó el regreso, que cerró una celebración de oración y encuentro."
+    "El depósito afectado almacenaba unos 60 insumos para el tratamiento de petróleo, agua y gas, entre ellos metanol, tolueno y kerosén. Según el reporte preliminar de la empresa, las llamas consumieron tanques y tambores y provocaron el derrumbe de un galpón. La fábrica de bombas de profundidad quedó intacta, pero permanece inactiva por precaución, y todavía falta determinar el volumen exacto de sustancias vertidas.",
+    "PECOM reconoció que el predio tenía un muro de contención y una pileta estanca, pero no una barrera permanente sobre el cauce natural. Tras ocho horas de fuego, el gran caudal de agua usado para enfriar las instalaciones generó un rebalse que superó el mapeo de riesgo, bajó por la pendiente hacia el arroyo La Mata y llegó al mar.",
+    "Para contener el pasivo ambiental, la compañía construyó diques aguas abajo y retiró 506.900 kilos de una mezcla de químicos, agua y barro, que se derivó a un operador habilitado para residuos peligrosos. También levantó un dique con una bomba aguas arriba para desviar el agua limpia hacia la planta de Kilómetro 9.",
+    "El listado de compuestos involucrados fue entregado a la Provincia y a la Justicia, que investigan responsabilidades y el cumplimiento de los protocolos de seguridad. La suficiencia del esquema preventivo es el eje de la investigación judicial y del sumario interno de la firma."
    ],
-   "foto": "iglesia",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428432/magazine/celebraron_los_30_anos_de_la_presencia_de_nuestra_senora_del_valle"
+   "foto": "incendio",
+   "arte": "humo",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/08/retiraron-506-900-kilos-de-barro-y-quimicos-tras-el-incendio-en-pecom/",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.webp"
   },
   {
-   "id": "trelew-motociclista-herida-epuyen-camarones",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Siniestros viales",
-   "titulo": "Una motociclista resultó herida al chocar con una camioneta en el oeste de Trelew",
-   "bajada": "El choque fue en Epuyén y Camarones, cerca de la feria comunitaria del barrio INTA; la mujer fue trasladada al hospital.",
-   "cuerpo": [
-    "Una joven de unos 30 años sufrió lesiones en las piernas al chocar con su moto contra una Peugeot Partner este martes, poco antes de las 18, en la intersección de las calles Epuyén y Camarones, en el oeste de Trelew.",
-    "Según indicó la Policía, la camioneta, conducida por un hombre de entre 40 y 50 años que salió ileso, habría girado en “U” cuando la motociclista, que manejaba una Motomel de 150 cc, se acercaba para sobrepasarla. La mujer fue trasladada en ambulancia al hospital.",
-    "Entre el fin de semana y las últimas horas, cinco motociclistas resultaron heridos en distintos choques en la ciudad."
-   ],
-   "foto": "policia",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-8-19-28-0-una-joven-motociclista-lesionada-tras-chocar-con-un-utilitario-que-hizo-una-mala-maniobra"
-  },
-  {
-   "id": "huracan-madryn-copa-plata-mundialito",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Mundialito infantil",
-   "titulo": "Huracán de Puerto Madryn ganó la Copa de Plata del Mundialito de fútbol infantil",
-   "bajada": "La categoría 2016 del club superó 2 a 1 a Del Campo de Esquel en la final disputada en la cancha de AFO.",
-   "cuerpo": [
-    "La categoría 2016 de Huracán se quedó con la Copa de Plata del primer Mundialito “Franca Austral” de fútbol infantil, que tuvo como epicentro a Puerto Madryn. En la final venció 2 a 1 a Del Campo, de Esquel.",
-    "Los goles fueron de Samir Cáceres y Stefano Santunione. El partido se jugó en la cancha de Alianza Fontana Oeste (AFO) y el equipo está dirigido por Edwin Emerson y Pablo Loyola.",
-    "El plantel, el cuerpo técnico y los familiares celebraron el título con el trofeo."
-   ],
-   "foto": "futbolinfantil",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-8-19-36-0-huracan-conquisto-la-copa-de-plata-del-mundialito-y-festejo-en-el-chubut"
-  },
-  {
-   "id": "encuentro-patagonico-murgas-puerto-madryn",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura",
-   "lugar": "lado",
-   "titulo": "Más de 200 murguistas participaron del Encuentro Patagónico de Murgas en Puerto Madryn",
-   "bajada": "Dieciséis agrupaciones de la región se reunieron en la tercera edición, pese a la lluvia y el frío.",
-   "cuerpo": [
-    "Puerto Madryn fue sede del Tercer Encuentro Patagónico de Murgas, que reunió a más de 200 murguistas y 16 agrupaciones. La lluvia obligó a suspender la primera jornada y el cierre se desarrolló con frío.",
-    "Llegaron delegaciones de Lago Puelo, Bahía Blanca, Bariloche, San Martín de los Andes, Los Menucos, Neuquén y Junín de los Andes, que compartieron escenario con las murgas locales organizadoras.",
-    "El encuentro puso de relieve el valor comunitario de la murga como espacio de identidad y expresión popular."
-   ],
-   "foto": "fiesta",
-   "arte": "escenario",
-   "origen": "https://www.madrynahora.com/puerto-madryn/entre-lluvia-frio-y-redoblantes-la-murga-patagonica-encendio-puerto-madryn/"
-  },
-  {
-   "id": "playa-union-guardavidas-puestos-piedras",
+   "id": "playa-union-guardavidas-primera-semana",
    "sec": "ultimas",
    "ciudad": "Rawson",
    "tema": "Temporada de verano",
-   "lugar": "lead",
-   "titulo": "Playa Unión: 25 puestos de guardavidas y alerta por piedras sueltas de la obra costera",
-   "bajada": "El cuerpo de guardavidas completó su primera semana de trabajo y pidió extremar los cuidados en el sector náutico.",
+   "titulo": "Guardavidas de Playa Unión: balance de la primera semana con dos asistencias por lesiones",
+   "bajada": "El Cuerpo Estable cubre la costa con 25 puestos en cinco sectores y combinó entrenamientos con tareas de acondicionamiento del equipamiento.",
    "cuerpo": [
-    "El Cuerpo de Guardavidas de Playa Unión cubre la temporada 2026/27 con 25 puestos, organizados en cinco sectores, desde Abelino Tapas hasta la escollera grande. Los desfibriladores están en los puestos 1 y 19, y el oxígeno, en esos puestos y en el UTV del puesto 12.",
-    "Durante el fin de semana largo intervinieron en dos asistencias en la zona de deportes náuticos, ambas por lesiones fuera del agua: un deportista de 50 años que se cortó con su tabla de windfoil y un joven de una escuela de surf que se lastimó un pie con una piedra.",
-    "En la primera semana hubo capacitaciones, simulacros, prueba de embarcaciones y se instaló una manga de viento en el cuartel central con apoyo de la Cooperativa Eléctrica de Rawson.",
-    "El coordinador, Luis Torres, advirtió que la obra de Protección Costera deja piedras grandes y filosas sueltas en la zona náutica, el sector 4 y la escollera chica, por lo que pidió extremar los cuidados."
+    "A una semana del inicio de la cobertura, el servicio registró mucha concurrencia de visitantes y un balance positivo. Durante el fin de semana largo, los guardavidas intervinieron en dos situaciones en el sector de deportes náuticos, ambas por lesiones ocurridas fuera del agua: un deportista de 50 años que practicaba windfoil se cortó al golpearse con su tabla, y un joven de una escuela de surf se lastimó un pie con una piedra.",
+    "La cobertura abarca desde Abelino Tapas hasta el sector junto a la escollera grande. Los desfibriladores externos y el oxígeno están en los puestos 1 y 19, y el puesto 12, el Galpón Central, cuenta con un UTV con oxígeno. Los puestos 1 y 8 tienen cuatriciclo y el 19, una bicicleta de traslado.",
+    "En la primera semana hubo capacitaciones, prácticas de ingreso al mar y simulacros de primeros auxilios. Se probaron las embarcaciones, se acondicionaron las sillas anfibias, se revisó la señalización y se preparó un nuevo protocolo para la ubicación de los desfibriladores. Con la Cooperativa Eléctrica de Rawson se instaló además una manga de viento en el cuartel central."
    ],
    "foto": "playa",
    "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/guardavidas-de-playa-union-prevencion-puestos-piedras.html"
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-8-18-20-0-el-cuerpo-de-guardavidas-de-playa-union-realizo-tareas-de-prevencion-y-asistencia-durante-su-primera-semana",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg"
   },
   {
-   "id": "comodoro-calles-las-flores-diadema-argentina",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Obras municipales",
-   "lugar": "lado",
-   "titulo": "Comodoro repara calles de Las Flores y Diadema Argentina",
-   "bajada": "El Municipio hace relleno, perfilado y enripiado para mejorar el acceso de vecinos y servicios de emergencia.",
+   "id": "trelew-dos-ataques-heridos-internados",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Policiales Trelew",
+   "titulo": "Trelew: dos hombres internados tras ataques con una botella y con un arma en barrio Costanera",
+   "bajada": "Los hechos ocurrieron este martes por la tarde. La Policía demoró a un hombre de entre 25 y 30 años por el segundo episodio.",
    "cuerpo": [
-    "El secretario de Infraestructura, Obras y Servicios Públicos, Marcelo Solohaga, recorrió este martes la parte alta del barrio Las Flores junto a la presidenta de la vecinal, Silvia Huineo. Allí, Vialidad Urbana trabajó con relleno en las calles Los Pinos, Los Aromos, Los Nogales, Los Robles y el pasaje Santa María.",
-    "El funcionario explicó que la topografía exige un proyecto integral con cordones cuneta, una obra compleja, y que se evaluará pavimentar el pasaje Santa María, que ya cuenta con cordón cuneta.",
-    "En paralelo, en Diadema Argentina se hizo enripiado y perfilado en las calles Río Gallegos, Río Grande, Río Lepa, Río Frío, Lago Puelo y Río Hielo."
+    "El primer hecho fue pasadas las 13.30, durante una pelea en la zona de la calle Altares. Un hombre mayor de 30 años recibió un botellazo en la espalda y en las costillas del lado izquierdo y quedó internado en el Hospital Zonal de Trelew.",
+    "El segundo ocurrió después de las 16.30 en el barrio Costanera. La víctima estaba con su perro cuando un hombre le disparó; el tiro no lo alcanzó, pero el atacante lo golpeó con la culata del arma. El herido también quedó internado.",
+    "Tras la denuncia de una vecina, la Policía demoró a un hombre de entre 25 y 30 años. En ambos casos intervino la Subcomisaría del barrio INTA."
    ],
-   "foto": "obra",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/recuperacion-calles-las-flores-diadema-argentina.html"
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.madrynahora.com/chubut/dos-hombres-quedaron-internados-en-trelew-tras-un-ataque-con-una-botella-y-un-culatazo/"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/nota/2026-12-8-19-57-0-paredes-explico-la-pelea-que-se-viralizo-en-redes-nos-faltaron-el-respeto",
-  "https://www.elchubut.com.ar/estilo-y-vida-/2026-12-8-19-22-0-arcangeles-y-cuarzos-que-piedra-y-guia-espiritual-acompanan-a-cada-signo-del-zodiaco",
-  "https://canal12web.com/yael-falcon-perez-dirigira-la-final-del-clausura-entre-rosario-central-y-river/",
-  "https://cholilaonline.ar/2026/12/aldea-apeleg-tendra-gas-por-primera-vez-plan-galina.html",
-  "https://cholilaonline.ar/2026/12/mauricio-macri-escuela-de-dirigentes-del-pro.html"
+  "https://www.diariojornada.com.ar/428433/deportes/rally_regional_en_bariloche_omar_kovacevich_campeon_de_la_rc5",
+  "https://www.diariojornada.com.ar/428436/deportes/paredes_explico_la_pelea_que_se_viralizo_nos_faltaron_el_respeto",
+  "https://www.diariojornada.com.ar/428435/deportes/barcelona_le_gano_al_manchester_city_y_es_el_nuevo_lider",
+  "https://www.diariojornada.com.ar/428434/deportes/talleres_supero_a_boca_y_es_campeon_de_la_reserva",
+  "https://www.opisantacruz.com.ar/2026/12/08/educacion-del-chubut-cerro-en-esquel-el-programa-docente-ia-en-accion/",
+  "https://www.elchubut.com.ar/nota/2026-12-8-20-6-0-barcelona-vencio-a-manchester-city-en-un-duelo-de-candidatos",
+  "https://www.elchubut.com.ar/estilo-y-vida-/2026-12-8-19-0-0-horoscopo-semanal-predicciones-para-los-12-signos-del-8-al-14-de-diciembre",
+  "https://www.elchubut.com.ar/nota/2026-12-8-17-30-0-los-jugadores-que-busca-recuperar-central-para-la-final-con-river",
+  "https://www.eldiarioweb.com/2026/12/aplicaran-multas-superiores-a-2-millones-por-hacer-fuego-en-parques-nacionales/",
+  "https://www.eldiarioweb.com/2026/12/encontraron-muerta-a-romina-la-turista-que-habia-desaparecido-en-el-calafate/",
+  "https://www.eldiarioweb.com/2026/12/vuelco-fatal-en-comodoro-rivadavia/",
+  "https://www.eldiarioweb.com/2026/12/la-afa-definio-la-terna-arbitral-para-la-final-entre-river-y-rosario-central/",
+  "https://canal12web.com/barcelona-derroto-al-manchester-city-y-se-subio-a-lo-mas-alto-de-la-champions-league/",
+  "https://cholilaonline.ar/2026/12/planta-bajo-lupa-pecom-fuel-oil-opsur.html",
+  "https://cholilaonline.ar/2026/12/leandro-paredes-version-instagram-pelea-pancho-46-video.html",
+  "https://cholilaonline.ar/2026/12/video-viral-leandro-paredes-pelea-san-martin-descargo.html",
+  "https://cholilaonline.ar/2026/12/pobreza-uca-gobierno-niega-roces-iglesia-informe.html"
  ]
 }
