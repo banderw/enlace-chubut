@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "comodoro-actas-clubes-pirotecnia-futbol",
+   "fecha": "2026-12-09T17:06:55-03:00",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro labró actas a clubes por pirotecnia sonora en partidos de fútbol local",
+   "bajada": "El Municipio y la Policía remitieron al Juzgado de Faltas las actas por el uso de pirotecnia de alto impacto sonoro en el Estadio Municipal y en General Saavedra.",
+   "cuerpo": [
+    "El secretario de Control Urbano y Operativo de Comodoro, Miguel Gómez, confirmó que este miércoles se enviaron al Juzgado de Faltas las actas por el uso de pirotecnia de alto impacto sonoro en encuentros del fútbol local, en instancias decisivas del torneo.",
+    "El primer episodio fue durante el fin de semana en el Estadio Municipal, a pedido de la Policía del Chubut. El Municipio usó el sistema de videovigilancia para documentar la situación y adjuntó el registro al acta policial. El segundo fue el martes por la noche en instalaciones del club General Saavedra, donde los vecinos alertaron con denuncias y videos. Allí también intervino la Policía, por el incumplimiento de la norma y por situaciones de resistencia informadas por la Jefatura de la Unidad Regional.",
+    "Gómez remarcó la responsabilidad de las instituciones, sin importar de dónde provenga cada parcialidad: \"Los clubes ya están debidamente notificados de que son responsables de situaciones como estas\". Explicó que la Subsecretaría de Fiscalización había notificado antes de las finales a los clubes y a la Liga de Fútbol de Comodoro, y que \"tanto el local como el visitante son responsables en igual medida\"."
+   ],
+   "arte": "cancha",
+   "tema": "Pirotecnia sonora"
+  },
+  {
    "id": "chubut-plan-incendios-350-millones-aviones",
    "fecha": "2026-12-09T16:07:34-03:00",
    "sec": "ultimas",
@@ -1360,21 +1375,6 @@
    ],
    "arte": "playa",
    "tema": "Temporada de verano"
-  },
-  {
-   "id": "encuentro-patagonico-murgas-puerto-madryn",
-   "fecha": "2026-12-08T20:06:59-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Más de 200 murguistas participaron del Encuentro Patagónico de Murgas en Puerto Madryn",
-   "bajada": "Dieciséis agrupaciones de la región se reunieron en la tercera edición, pese a la lluvia y el frío.",
-   "cuerpo": [
-    "Puerto Madryn fue sede del Tercer Encuentro Patagónico de Murgas, que reunió a más de 200 murguistas y 16 agrupaciones. La lluvia obligó a suspender la primera jornada y el cierre se desarrolló con frío.",
-    "Llegaron delegaciones de Lago Puelo, Bahía Blanca, Bariloche, San Martín de los Andes, Los Menucos, Neuquén y Junín de los Andes, que compartieron escenario con las murgas locales organizadoras.",
-    "El encuentro puso de relieve el valor comunitario de la murga como espacio de identidad y expresión popular."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
