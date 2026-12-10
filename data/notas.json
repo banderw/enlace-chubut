@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "portico-acceso-norte-trelew",
+   "fecha": "2026-12-10T06:06:18-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Comenzó la construcción del nuevo pórtico de acceso norte a Trelew",
+   "bajada": "La estructura, que podrá incorporar una lectora de patentes y un radar de velocidad, forma parte de la etapa final de la autovía entre Trelew y Puerto Madryn.",
+   "cuerpo": [
+    "Avanza la construcción del nuevo pórtico en el acceso norte de Trelew, sobre la Ruta Nacional 3. Fue proyectado para sumar a futuro una lectora de patentes y un radar de velocidad, herramientas pensadas para identificar vehículos y controlar la circulación.",
+    "Vialidad Nacional aclaró que la instalación y el uso de esos dispositivos dependerán de las autorizaciones correspondientes.",
+    "La obra integra la etapa final de la autovía que une Trelew con Puerto Madryn, donde también se trabaja sobre la calzada, la rotonda y los ingresos a distintos sectores de la ciudad. El nuevo pórtico reemplazará al antiguo portal de hormigón que se retiró en octubre, durante el avance de la autovía."
+   ],
+   "arte": "ruta",
+   "tema": "Autovía Trelew-Madryn"
+  },
+  {
    "id": "milonga-municipal-sarmiento-7",
    "fecha": "2026-12-10T05:06:33-03:00",
    "sec": "turismo",
@@ -1353,21 +1368,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "boxeo-femenino-chubut-cuatro-victorias",
-   "fecha": "2026-12-09T12:07:28-03:00",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "titulo": "Las boxeadoras de Chubut ganaron los cuatro combates en el Torneo Nacional Femenino",
-   "bajada": "La delegación provincial debutó con pleno de triunfos en el certamen de la Federación Argentina de Box.",
-   "cuerpo": [
-    "El equipo de Chubut comenzó de la mejor manera el Torneo Nacional de Boxeo Femenino que organiza la Federación Argentina de Box, con victorias en las cuatro peleas disputadas hasta ahora, en las categorías Juveniles y Mayores.",
-    "El lunes ganó por decisión de los jurados la esquelense Yuliana «Mili» González, ante la cordobesa Miriam Castillo. El martes triunfaron Morena Chiquichano sobre Morena Pérez (CABA), Rebeca Chiquichano sobre la catamarqueña Milagros Quiroga y Nazarena Roca sobre Emili Paniagua, de Salta.",
-    "González volverá al ring este miércoles, cerca de las 22, frente a la bonaerense Yésica Álvarez. Las hermanas Chiquichano y Roca pelearán de nuevo el jueves 10, con rivales por confirmar. Desde Chubut Deportes destacaron el rendimiento del equipo y el acompañamiento del Gobierno provincial."
-   ],
-   "arte": "cancha",
-   "tema": "Boxeo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
