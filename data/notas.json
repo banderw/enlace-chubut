@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "tasa-aeroportuaria-dolarizada-143",
+   "fecha": "2026-12-10T01:06:42-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Rige la dolarización de la tasa aeroportuaria de cabotaje: sube 143%",
+   "bajada": "La Tasa de Uso de Aeroestación pasa de $5.685 a US$9 por pasajero embarcado, según la Resolución 87/2026 publicada en el Boletín Oficial.",
+   "cuerpo": [
+    "El Gobierno nacional oficializó la dolarización de la Tasa de Uso de Aeroestación (TUA) para vuelos de cabotaje. El valor pasa de $5.685, unos US$3,70, a US$9 por pasajero embarcado, un aumento del 143%, y rige en vísperas de la temporada de vacaciones de verano.",
+    "Las nuevas tarifas se aplican a todos los vuelos nacionales con salida programada a partir de las 00:00 de este miércoles 9 de diciembre de 2026. La resolución definió el alcance del nuevo cuadro tarifario tras reuniones entre el ORSNA, Aeropuertos Argentina 2000 y Aerolíneas Argentinas.",
+    "Para resguardar a quienes compraron pasajes antes de la actualización, la norma fijó un criterio de protección de derechos respecto de los billetes ya emitidos."
+   ],
+   "arte": "ciudad",
+   "tema": "Tasa aeroportuaria"
+  },
+  {
+   "id": "choque-auto-moto-puerto-madryn",
+   "fecha": "2026-12-10T01:06:41-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: dos heridos graves tras un choque entre un auto y una moto",
+   "bajada": "El impacto ocurrió en la esquina de Reconquista y Estivariz; los ocupantes de la moto fueron derivados al Hospital Isola.",
+   "cuerpo": [
+    "Un automóvil Nissan Versa y una motocicleta Motomel Skua chocaron en una esquina de Puerto Madryn. El auto circulaba por la calle Reconquista de sur a norte y la moto por Estivariz de oeste a este, y ambos vehículos colisionaron en la intersección.",
+    "Los dos ocupantes de la moto salieron despedidos hacia la calzada y sufrieron lesiones graves. Fueron asistidos en el lugar y trasladados de urgencia al Hospital Isola. Personal de Tránsito le realizó al conductor del auto el test de alcoholemia, que dio negativo."
+   ],
+   "arte": "ruta",
+   "tema": "Seguridad vial"
+  },
+  {
+   "id": "avila-pecom-tregua-90-dias",
+   "fecha": "2026-12-10T01:06:40-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Avila y PECOM acordaron un plazo de 90 días para definir el futuro de la planta incendiada",
+   "bajada": "El líder petrolero Jorge Avila dijo que no descarta que la empresa decida retirarse de la planta del Parque Industrial y que los sindicatos defenderán los puestos de trabajo.",
+   "cuerpo": [
+    "El secretario general del Sindicato del Petróleo y Gas Privado del Chubut, Jorge «Loma» Avila, confirmó que se reunió con directivos de PECOM al día siguiente de la explosión y el incendio en la planta que la empresa tiene en el Parque Industrial de Comodoro Rivadavia. Tras el encuentro acordaron un plazo de 90 días para definir la posición de la compañía sobre el futuro de las instalaciones y su continuidad en la actividad.",
+    "Avila reconoció que existe la posibilidad de que PECOM decida abandonar la planta: «Puede tener la idea. Para eso también estamos los sindicatos, para defender los puestos de trabajo», sostuvo. Señaló que la instalación contaba con condiciones que en principio debían garantizar su funcionamiento, pero que una falla técnica derivó en el incendio, y cuestionó que hubiera equipamiento de esas características dentro del radio urbano.",
+    "La preocupación del gremio no se limita a los trabajadores de la planta, sino a toda la actividad de PECOM en la cuenca. Por otra parte, trascendió que la empresa recurriría a OPSUR, firma que ya trata residuos contaminados de PECOM, para las tareas de remediación ambiental del predio afectado, donde se almacenaban productos químicos y materiales inflamables."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio PECOM"
+  },
+  {
+   "id": "dictamen-presupuesto-2027-legislatura",
+   "fecha": "2026-12-10T01:06:39-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Presupuesto 2027 y régimen laboral pesquero: dictamen favorable en la Legislatura",
+   "bajada": "La Comisión de Presupuesto y Hacienda dio despacho a nueve proyectos de ley, que se tratarán en la sesión ordinaria de este jueves 10 de diciembre.",
+   "cuerpo": [
+    "La Comisión de Presupuesto y Hacienda de la Legislatura del Chubut, presidida por el diputado Sergio Ongarato, se reunió este miércoles y emitió dictamen favorable sobre un paquete de nueve proyectos enviados al Parlamento provincial. Entre ellos están el Presupuesto de la Administración Provincial 2027 (PL 142/26) y el Régimen de Formación Profesional, Inserción Laboral y Desarrollo Productivo para la industria pesquera (PL 139/26).",
+    "Para analizar el cálculo de gastos y recursos del próximo ejercicio, los legisladores recibieron a un equipo técnico del Ministerio de Economía integrado por Francisco Cerra Guza, Nelson Cáceres, Daniel Martínez y Camila Landaeta.",
+    "La comisión también dio despacho al Presupuesto del Poder Judicial 2027 (PL 138/26) y a los proyectos de Ley de Obligaciones Tributarias (PL 143/26) y de reformas al Código Fiscal (PL 149/26), entre otras iniciativas. Con este paso, todos los expedientes quedaron en condiciones de ser tratados en la sesión de este jueves."
+   ],
+   "arte": "ciudad",
+   "tema": "Presupuesto 2027",
+   "lugar": "lado"
+  },
+  {
    "id": "quirno-apertura-comercial-rigi",
    "fecha": "2026-12-10T00:07:04-03:00",
    "sec": "nacionales",
@@ -295,8 +355,7 @@
     "Para esas zonas se prevén acumulados de entre 10 y 20 milímetros, con posibilidad de registros mayores en forma localizada y eventuales tormentas dentro del área de lluvia."
    ],
    "arte": "noche",
-   "tema": "Alerta meteorológica",
-   "lugar": "lado"
+   "tema": "Alerta meteorológica"
   },
   {
    "id": "brian-perez-campeon-ranking-regional-pesca",
@@ -1320,66 +1379,6 @@
    ],
    "arte": "cancha",
    "tema": "Tiro deportivo"
-  },
-  {
-   "id": "madryn-colon-finales-ascenso-fechas",
-   "fecha": "2026-12-09T09:07:04-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn y Colón ya tienen fecha para las finales por el segundo ascenso a Primera",
-   "bajada": "La ida será el domingo 13 de diciembre en Santa Fe y la revancha, el sábado 19 en el estadio Abel Sastre.",
-   "cuerpo": [
-    "Deportivo Madryn y Colón de Santa Fe ya conocen días y horarios de las dos finales del Reducido de la Primera Nacional, que definirán el segundo ascenso a la máxima categoría del fútbol argentino.",
-    "El partido de ida se jugará el domingo 13 de diciembre, a las 20, en Santa Fe. La revancha será el sábado 19, también a las 20, en el estadio Abel Sastre de Puerto Madryn.",
-    "El Aurinegro buscará el primer ascenso de su historia a Primera División, frente a un Colón que pretende volver tras su descenso hace tres temporadas. No habrá ventaja deportiva en el global y, si hay igualdad, el ascenso se resolverá por penales."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "comodoro-moto-robada-av-trevisan",
-   "fecha": "2026-12-09T09:07:03-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: lo frenaron por circular sin casco y la moto tenía pedido de secuestro por hurto",
-   "bajada": "El procedimiento fue el martes 8 de diciembre, alrededor de las 20, sobre la avenida Trevisán. El conductor quedó aprehendido.",
-   "cuerpo": [
-    "Un motociclista fue aprehendido en Comodoro Rivadavia luego de que la Policía comprobara que la moto en la que circulaba tenía un pedido de secuestro vigente por hurto. Ocurrió el martes 8 de diciembre, alrededor de las 20, durante un patrullaje preventivo sobre la avenida José Trevisán.",
-    "Los efectivos de la Unidad Operativa Zona Sur lo vieron circular sin casco y con las luces reglamentarias apagadas, por lo que lo interceptaron. El hombre no tenía los papeles del rodado ni licencia de conducir.",
-    "Los policías informaron a la División Sustracción Automotores el número de motor, el chasis y el dominio de la moto, y esa dependencia confirmó el pedido de secuestro. Se procedió a la aprehensión del conductor y al secuestro de la motocicleta, una Keller."
-   ],
-   "arte": "ruta",
-   "tema": "Policiales"
-  },
-  {
-   "id": "corte-energia-trelew-distribuidor-urquiza",
-   "fecha": "2026-12-09T09:07:02-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: corte de energía el jueves en Codepro, Padre Juan y Villa Italia",
-   "bajada": "La Cooperativa Eléctrica trabajará en el Distribuidor Urquiza entre las 14:30 y las 15:30 del 10 de diciembre.",
-   "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew informó que el jueves 10 de diciembre, entre las 14:30 y las 15:30, habrá un corte de energía en un tramo del Distribuidor Urquiza de 13,2 kV.",
-    "El corte afectará a las subestaciones urbanas de las calles Galina, Moreno, Lloyd Jones, Conesa y Laprida, y alcanzará a los barrios Codepro, Padre Juan y Villa Italia.",
-    "El motivo es el cambio de un seccionador defectuoso en la acometida de un usuario sobre calle Moreno. La cooperativa aclaró que el trabajo queda sujeto a las condiciones climáticas o a causas de fuerza mayor."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicios"
-  },
-  {
-   "id": "micro-madryn-roce-camion-ruta-cordillera",
-   "fecha": "2026-12-09T09:07:01-03:00",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "titulo": "Un micro que viajaba de Bariloche a Madryn rozó un camión de frente y los pasajeros esperaron dos horas y media",
-   "bajada": "El incidente ocurrió el lunes 7 de diciembre, alrededor de las 15. Una pasajera registró el momento en video y destacó la reacción del chofer.",
-   "cuerpo": [
-    "Un colectivo de larga distancia que hacía el trayecto Bariloche–Puerto Madryn, con parada en Esquel, estuvo a punto de chocar de frente con un camión el lunes 7 de diciembre, alrededor de las 15. El video del momento muestra el roce entre ambos vehículos.",
-    "Mónica Williams, que viajaba en el asiento 13, contó que el golpe la despertó. Destacó la reacción del conductor del micro, que mantuvo el rumbo y avanzó un tramo antes de detenerse. «Si se corría, volcábamos», escribió.",
-    "El parabrisas quedó trizado a la altura de la cabina. Según el relato de la pasajera, los viajeros esperaron cerca de dos horas y media hasta recibir auxilio, con lluvia y sin señal de celular. La demora también complicó a quienes debían hacer transbordo en Esquel para seguir hacia Comodoro Rivadavia."
-   ],
-   "arte": "ruta",
-   "tema": "Seguridad vial"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
