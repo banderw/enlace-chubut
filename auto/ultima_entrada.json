@@ -1,105 +1,123 @@
 {
  "notas": [
   {
-   "id": "comodoro-pareja-redujo-intruso-abel-amaya",
-   "sec": "cuenca",
+   "id": "ferro-undecimo-titulo-basquet-femenino",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Básquet",
+   "titulo": "Ferro goleó a Deportivo Madryn y logró su undécimo título consecutivo en el básquet femenino",
+   "bajada": "Ferrocarril Patagónico ganó 74 a 52 la final del Clausura y cerró el torneo invicto, con 14 victorias en 14 partidos.",
+   "cuerpo": [
+    "Ferrocarril Patagónico se consagró campeón del Torneo Clausura de la Asociación de Básquet del Este del Chubut al vencer a Deportivo Madryn por 74 a 52 en el gimnasio Luján Barrientos. Es el undécimo título consecutivo de La Maquinita.",
+    "La serie final había comenzado con un 93 a 65 a favor de Ferro. En el segundo juego, el primer tiempo fue parejo y Deportivo Madryn se fue al descanso arriba por un punto, pero en el tercer cuarto Ferro marcó la diferencia y la sostuvo hasta el final.",
+    "Catalina Giovanoli fue la figura, con 27 puntos y 12 rebotes; Zoe Romero sumó 14 y Paloma Fernández 11. En Deportivo Madryn, Florencia Nahuel anotó 13 y Noemí Detomasi 12.",
+    "La racha comenzó con el torneo Oficial 2021, el primero tras la pandemia. Desde entonces el equipo, dirigido por Ignacio Aguiló, no soltó la corona."
+   ],
+   "foto": "basquet",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/428526/deportes/ferro_sigue_haciendo_historia_en_el_basquet_femenino"
+  },
+  {
+   "id": "pami-trelew-normalizo-atencion",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "PAMI Trelew",
+   "titulo": "La agencia del PAMI en Trelew volvió a atender con normalidad tras el robo de cables",
+   "bajada": "Los afiliados que no pudieron ser atendidos el miércoles pueden presentarse hoy sin sacar un nuevo turno.",
+   "cuerpo": [
+    "La agencia del PAMI de Trelew, en calle Paraguay al 88, recuperó la energía y retomó la atención. Había quedado a oscuras el miércoles porque le arrancaron dos cables de menos de medio metro, lo que dejó sin sistema informático a la dependencia.",
+    "La jefa de la agencia, Marcela Roberts, explicó que los electricistas terminaron temprano la reconexión: \"Estamos operativos nuevamente\". Quienes tenían turno el miércoles pueden acercarse hoy para reprogramar y resolver sus trámites sin pedir una nueva cita.",
+    "El daño fue detectado cerca de las 6:50 por los primeros empleados. Personal de la Cooperativa Eléctrica comprobó que quienes lo hicieron actuaron desde afuera, sin forzar accesos. Roberts lo calificó como un hecho de vandalismo.",
+    "La sede recibe entre 80 y 100 afiliados por día. Durante la jornada sin conexión, los empleados permanecieron en sus puestos para informar a quienes se acercaban."
+   ],
+   "foto": "mayores",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/trelew/2026-12-10-9-12-0-pami-trelew-normalizo-la-atencion-tras-el-robo-de-cables-que-dejo-sin-luz-a-la-agencia"
+  },
+  {
+   "id": "comodoro-detenido-robo-casa-policias-bici",
+   "sec": "policiales",
    "ciudad": "Comodoro Rivadavia",
    "tema": "Policiales",
-   "titulo": "Comodoro: una pareja redujo a un intruso que entró a su patio en el barrio Abel Amaya",
-   "bajada": "El hombre, de 32 años, fue entregado a la Policía tras ser inmovilizado por los dueños de casa en la madrugada.",
+   "titulo": "Comodoro: policías en bicicleta detuvieron a un hombre que acababa de robar en una casa",
+   "bajada": "El sospechoso, de 35 años, llevaba dos computadoras portátiles y otros objetos que la dueña reconoció como propios.",
    "cuerpo": [
-    "Un hombre de 32 años fue aprehendido cerca de las 00:45 en el barrio Abel Amaya de Comodoro Rivadavia, después de meterse en el patio trasero de una vivienda. Los dueños de casa lo redujeron y avisaron a la Policía.",
-    "Según el relato del denunciante, él y su pareja escucharon ruidos desde el fondo de la casa. Al salir a mirar se encontraron con un desconocido que los incitó a pelear, y entre los dos lograron inmovilizarlo hasta que llegaron los efectivos.",
-    "Personal de la Comisaría Seccional Quinta intervino a partir de un llamado del Centro de Monitoreo. El parte policial indica que el aprehendido tenía escoriaciones en el labio inferior, el pómulo derecho, la espalda y ambas rodillas, lesiones que habrían ocurrido durante la reducción por parte de los vecinos."
+    "Cerca de las 21 del miércoles, un hombre de 35 años ingresó a una vivienda de Comodoro Rivadavia mientras sus propietarios no estaban. Dañó la traba de seguridad de un ventanal, entró al comedor y se llevó dos computadoras portátiles, un mouse, auriculares gamer y un parlante.",
+    "Personal de la Sección Bicis de la Policía, que estaba de recorrida, lo demoró en Ameghino y Colombia con los elementos. La dueña de la casa los reconoció como suyos."
    ],
    "foto": "policia",
    "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-10-8-32-0-comodoro-una-pareja-redujo-a-un-hombre-que-ingreso-a-su-patio-y-lo-entrego-a-la-policia"
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://www.diariojornada.com.ar/428524/policiales/ingreso_a_robar_a_una_casa_y_policias_en_bici_lo_detuvieron"
   },
   {
-   "id": "nueve-abogados-juraron-trelew",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Colegio de Abogados",
-   "titulo": "Nueve abogados juraron y se matricularon en el Colegio de Abogados de Trelew",
-   "bajada": "La ceremonia se hizo en la sede de la institución, con la presencia de sus directivos y de las familias de los nuevos profesionales.",
+   "id": "comodoro-ferro-estado-nuevos-vestuarios",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Clubes",
+   "titulo": "Ferrocarril del Estado inauguró nuevos vestuarios en su 97° aniversario",
+   "bajada": "El club del barrio Km 5 celebró sus 97 años con la obra, acompañado por el Municipio de Comodoro.",
    "cuerpo": [
-    "Nueve abogados prestaron juramento este martes en el Colegio de Abogados de Trelew y quedaron matriculados en el foro local. Lo hicieron ante los directivos de la institución y acompañados por sus familias.",
-    "La ceremonia fue presidida por el titular del Colegio, Agustín Baroni, junto a los abogados Javier Stampone, César Ayala y Mónica Moon.",
-    "Los nuevos matriculados son Saddam Naseem Assin Tolaba, Ignacio Bezunartea, Ignacio Maza, Micaela Grizio, Luna Pérez Charques, Marcos Reyes, Máximo Rivero, Leandro Suárez y Ricardo Vargas Olivera."
+    "El Club Deportivo Ferrocarril del Estado, del barrio Km 5 de Comodoro Rivadavia, inauguró nuevos vestuarios en el marco de su 97° aniversario, que se cumplió el 9 de diciembre. Participaron integrantes del gabinete municipal, concejales y dirigentes deportivos.",
+    "En representación del intendente Othar Macharashvili, el secretario de Ordenamiento Territorial, Bruno Hernández, destacó \"la importancia de contar con instalaciones renovadas que brinden mejores condiciones a deportistas de todas las edades\".",
+    "El titular de Comodoro Deportes, Hernán Martínez, valoró el compromiso de los dirigentes de los clubes, y el presidente de Ferro, Gustavo Ortíz, dijo que los vestuarios \"representan un avance importante\" para la institución.",
+    "El club fue fundado en 1929 por trabajadores ferroviarios y se consolidó como espacio de encuentro para varias generaciones de vecinos."
    ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-20-26-0-nueve-abogados-juraron-y-se-matricularon-en-el-foro-local"
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/el-municipio-acompano-la-inauguracion-de-los-nuevos-vestuarios-del-club-ferrocarril-del-estado.html"
   },
   {
-   "id": "corte-energia-trelew-codepro-padre-juan-villa-italia",
+   "id": "cooperativa-rawson-balance-2026",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Servicios",
-   "titulo": "Corte programado de energía este jueves en tres barrios de Trelew",
-   "bajada": "Será entre las 14.30 y las 15.15 por el reemplazo de un seccionador defectuoso.",
+   "ciudad": "Rawson",
+   "tema": "Cooperativa de Rawson",
+   "titulo": "Cooperativa de Rawson: la intervención destaca mejoras en agua, cloacas y alumbrado en 2026",
+   "bajada": "El interventor Juan Ibáñez dijo que salieron de la zona de riesgo de abastecimiento y que la intervención seguirá hasta febrero de 2027.",
    "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew hará hoy, entre las 14.30 y las 15.15, un corte programado por tareas de mantenimiento en la red de distribución.",
-    "La interrupción alcanzará un tramo del Distribuidor Urquiza de 13,2 Kv y dejará sin suministro a las subestaciones ubicadas sobre las calles Galina, Moreno, Lloyd Jones, Conesa y Laprida. Se verán afectados sectores de los barrios Codepro, Padre Juan y Villa Italia.",
-    "Durante ese lapso, el personal reemplazará un seccionador defectuoso en la acometida a La Anónima, sobre la calle Moreno, tarea que exige cortar preventivamente el suministro."
+    "El interventor de la Cooperativa Eléctrica de Rawson, Juan Ibáñez, hizo un balance \"por demás positivo\" de 2026 y señaló avances en agua, cloacas y energía, incluido el alumbrado público. Aseguró que lograron salir de la zona de riesgo de abastecimiento.",
+    "Entre las obras mencionó la iluminación de la Ruta Provincial 26, entre La Ribera y el puente de El Elsa, un \"viejo anhelo de la ciudad\" en un tramo donde hubo accidentes. Dijo que buscan habilitarla lo antes posible.",
+    "También destacó la incorporación de un camión desobstructor para cloacas, que permitirá reducir los tiempos de respuesta y mejorar las condiciones de trabajo del personal, y el recambio de luminarias antiguas por LED con personal propio.",
+    "Ibáñez confirmó que la intervención continuará hasta febrero de 2027, según lo dispuesto por el juzgado federal que supervisa la gestión."
    ],
    "foto": "electricidad",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-20-17-0-corte-de-energia-hoy-afectara-tres-barrios-en-trelew"
+   "origen": "https://canal12web.com/cooperativa-de-rawson-destacan-mejoras-en-los-servicios-y-obras-durante-2026/"
   },
   {
-   "id": "trelew-rabia-vacunacion-zoonosis-puerta-a-puerta",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Rabia",
-   "titulo": "Rabia en Trelew: Zoonosis vacuna a mascotas casa por casa y hoy sigue el operativo",
-   "bajada": "El recorrido se hace en la zona donde semanas atrás se halló un murciélago con rabia. La vacuna es gratuita y obligatoria.",
+   "id": "madryn-taxista-se-nego-alcoholemia",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Controles de tránsito",
+   "titulo": "Puerto Madryn: un taxista se negó al test de alcoholemia y le secuestraron el vehículo",
+   "bajada": "Dejó el taxi a metros de un control y se fue caminando; la negativa implica la multa más alta, de casi 13 millones de pesos.",
    "cuerpo": [
-    "El área de Zoonosis de la Municipalidad de Trelew hizo este miércoles un operativo de vacunación antirrábica puerta a puerta en el sector donde semanas atrás se encontró un murciélago con resultado positivo de rabia. Recorrió las calles Gales, Ecuador y Colombia, desde Edison hasta A. P. Bell, y hoy continúa.",
-    "Los equipos consultaron a los vecinos por sus mascotas y vacunaron a las que no tenían el esquema al día. Algunos mostraron las libretas sanitarias y otros reconocieron que nunca habían vacunado a sus animales. La aplicación es gratuita y obligatoria para perros y gatos sin vacuna antirrábica.",
-    "Desde Zoonosis explicaron que la rabia es una enfermedad que puede transmitirse de animales a personas, por lo que piden a los vecinos permitir que los veterinarios recorran los domicilios. La recepción fue buena y, donde no había nadie, se dejó un aviso."
+    "Durante un control de tránsito la noche del sábado en Puerto Madryn, un taxista estacionó a varios metros del puesto, bajó del vehículo y se alejó caminando. Efectivos policiales lo alcanzaron.",
+    "El conductor se negó a mostrar la documentación del vehículo y la personal, y también a hacer el test de alcoholemia. Por esa negativa corresponde aplicar la multa más alta, de casi 13 millones de pesos, y la Policía secuestró preventivamente el taxi."
    ],
-   "foto": "vacuna",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.madrynahora.com/chubut/alerta-por-rabia-en-trelew-este-jueves-continuara-la-vacunacion-de-perros-y-gatos/"
-  },
-  {
-   "id": "dengue-vigilancia-aedes-sensores-trelew-madryn",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Dengue",
-   "titulo": "Dengue: seis sensores en Trelew y doce en Puerto Madryn vigilan la llegada del mosquito",
-   "bajada": "Hasta ahora los controles dieron negativo: no se detectó el Aedes aegypti. Es la tercera temporada de monitoreo.",
-   "cuerpo": [
-    "La Dirección Provincial de Salud Ambiental sigue la vigilancia del mosquito Aedes aegypti, transmisor del dengue, con dispositivos en Trelew y Puerto Madryn. Buscan detectar de forma temprana su posible llegada, sobre todo en lugares ligados al transporte de mercaderías y personas.",
-    "En Trelew hay cuatro sensores en el Mercado Concentrador y dos en la Terminal de Ómnibus; en Puerto Madryn son doce, entre ellos una estación de servicio en el acceso a la ciudad y el Parque Industrial. El biólogo Pablo Ledesma explicó que el insecto viaja asociado a la carga y al transporte, y que tolera el frío durante los viajes, incluso con aire acondicionado.",
-    "\"Hasta ahora ni en Madryn ni en Trelew se encontró nada\", dijo. Esta es la tercera temporada: la primera fue en 2024, la segunda en 2025 y la actual empezó el 2 de diciembre, con una semana más que la anterior. Los muestreos se hacen entre diciembre y abril.",
-    "Los modelos matemáticos prevén que el mosquito podría llegar a la región en algún momento, aunque no se puede precisar cuándo, ya que las temperaturas máximas se van desplazando hacia el sur."
-   ],
-   "foto": "medico",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/chubut-refuerza-la-vigilancia-del-mosquito-del-dengue-que-resultados-hubo/"
+   "foto": "transito",
+   "arte": "ruta",
+   "origen": "https://www.madrynahora.com/puerto-madryn/se-nego-a-realizar-el-test-de-alcoholemia-y-le-secuestraron-preventivamente-el-taxi/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428521/policiales/una_pareja_golpeo_a_un_hombre_y_le_disparo_al_cuello",
-  "https://www.diariojornada.com.ar/428519/magazine/una_tromba_marina_golpeo_a_un_carguero_en_el_parana",
-  "https://www.diariojornada.com.ar/428520/policiales/se_robaron_a_papa_noel_y_al_muneco_de_nieve_de_un_negocio",
-  "https://www.elchubut.com.ar/nacionales/2026-12-10-8-45-0-navidad-y-ano-nuevo-las-estaciones-de-servicio-cerraran-durante-ocho-horas-en-todo-el-pais",
-  "https://www.eldiarioweb.com/2026/12/advierten-impacto-en-la-salud-de-la-comunidad-tras-el-incendio-de-pecom/",
-  "https://www.eldiarioweb.com/2026/12/expectativa-por-el-anuncio-del-fmi-sobre-la-aprobacion-de-la-tercera-revision/",
-  "https://www.eldiarioweb.com/2026/12/rio-negro-evalua-el-puerto-de-san-antonio-este-para-arenas-de-vaca-muerta/",
-  "https://www.eldiarioweb.com/2026/12/milei-desaprobado-2/",
-  "https://www.madrynahora.com/puerto-madryn/como-estara-el-tiempo-en-puerto-madryn-y-chubut-este-jueves-pronostican-tormentas-aisladas-9804/",
-  "https://canal12web.com/sin-acuerdo-por-el-financiamiento-universitario-el-gobierno-busca-los-votos-para-aprobar-el-presupuesto-2027/",
-  "https://canal12web.com/lanzan-una-campana-de-prevencion-del-suicidio-y-adicciones-para-la-temporada-de-verano/",
-  "https://canal12web.com/portal-energetico-12-12-y-el-poder-de-los-numeros-para-cerrar-ciclos-y-renovar-la-energia/",
-  "https://cholilaonline.ar/2026/12/choque-en-comodoro-rivadavia-abandono-camioneta.html",
-  "https://cholilaonline.ar/2026/12/comodoro-rivadavia-pareja-redujo-intruso-patio.html",
-  "https://cholilaonline.ar/2026/12/clima-en-chubut-hoy-jueves-10-diciembre-tormentas.html",
-  "https://cholilaonline.ar/2026/12/dolar-hoy-oficial-record-1650-blue-1675-10-diciembre.html"
+  "https://www.diariojornada.com.ar/428522/magazine/ahora_una_ballena_sei_sorprendio_a_un_pesquero",
+  "https://www.diariojornada.com.ar/428523/politica/milei_nombro_nuevos_jueces_fiscales_y_defensores_publicos",
+  "https://www.elchubut.com.ar/nacionales/2026-12-10-9-54-0-anses-quienes-cobran-este-jueves-10-de-diciembre-y-cuales-son-los-montos-actualizados",
+  "https://www.elchubut.com.ar/regionales/2026-12-9-20-34-0-provincia-pone-a-disposicion-creditos-del-cfi-para-proyectos-energetico-y-ambiental-en-la-provincia",
+  "https://www.eldiarioweb.com/2026/12/en-2027-comenzaremos-a-exportar-gas-desde-rio-negro-aseguro-weretilneck/",
+  "https://www.eldiarioweb.com/2026/12/el-pj-presiona-para-evitar-la-interna/",
+  "https://www.eldiarioweb.com/2026/12/el-senado-va-por-el-dictamen-del-presupuesto-2027-pero-sin-acuerdo-por-universidades/",
+  "https://www.eldiarioweb.com/2026/12/milei-retiro-la-placa-del-banco-central-instalada-en-2012/",
+  "https://www.madrynahora.com/argentina/navidad-y-ano-nuevo-sin-atencion-en-estaciones-de-servicio-cerraran-durante-ocho-horas/",
+  "https://canal12web.com/gaiman-va-a-las-urnas-este-domingo-para-votar-intendente/",
+  "https://canal12web.com/palmeiras-le-gano-al-toluca-y-esta-a-un-partido-de-enfrentarse-al-psg-en-la-copa-intercontinental/",
+  "https://canal12web.com/a-tres-anos-de-asumir-milei-defiende-su-modelo-y-reconoce-que-la-mejora-economica-aun-no-se-siente/",
+  "https://cholilaonline.ar/2026/12/acuerdo-comercial-con-ee-uu-al-rojo-vivo-el-senado-busca-dictamen.html",
+  "https://cholilaonline.ar/2026/12/tension-en-el-senado-por-el-presupuesto-2027-y-fondos-universitarios.html",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-10-9-48-0-ferro-volvio-a-hacer-historia-undecimo-titulo-consecutivo-para-las-chicas-de-la-maquinita",
+  "https://cholilaonline.ar/2026/12/pami-trelew-robo-cables-normalizo-atencion-turnos.html"
  ]
 }
