@@ -77,6 +77,70 @@
  ],
  "notas": [
   {
+   "id": "cfi-creditos-pymes-eficiencia-energetica-chubut",
+   "fecha": "2026-12-10T08:06:49-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "El CFI y Chubut ofrecen créditos de hasta $500 millones para que las pymes reduzcan costos de energía",
+   "bajada": "El programa combina asistencia técnica gratuita con financiamiento a tasa fija del 16,8% durante los dos primeros años.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través del Ministerio de Producción, convocó a las pequeñas y medianas empresas a sumarse al Programa de Gestión Energética y Ambiental del Consejo Federal de Inversiones (CFI), que ofrece asesoramiento técnico gratuito y financiamiento con tasa bonificada.",
+    "Los préstamos van de $4 millones a $500 millones, con plazo de hasta 60 meses y una tasa fija del 16,8% durante los primeros dos años.",
+    "La iniciativa apunta a proyectos de generación distribuida, energías renovables, optimización del consumo eléctrico y adecuación a exigencias ambientales, con el objetivo de bajar gastos operativos y emisiones en la industria, el turismo y el agro."
+   ],
+   "arte": "petroleo",
+   "tema": "Producción"
+  },
+  {
+   "id": "coro-cantar-de-los-cantares-ceremony-of-carols-madryn",
+   "fecha": "2026-12-10T08:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El coro Cantar de los Cantares presentará una obra de Britten en Puerto Madryn",
+   "bajada": "El domingo 13 de diciembre, a las 21:30, interpretará A Ceremony of Carols junto a la arpista Mara Diniello, con entrada solidaria.",
+   "cuerpo": [
+    "El Coro Femenino Cantar de los Cantares presentará A Ceremony of Carols, del compositor británico Benjamin Britten, una obra para voces femeninas y arpa. El concierto será el domingo 13 de diciembre, a las 21:30, en la Parroquia Sagrado Corazón de Jesús de Puerto Madryn.",
+    "La entrada es libre y gratuita, con la invitación a colaborar llevando un alimento de la canasta navideña para fines solidarios. La arpista Mara Diniello acompañará al conjunto.",
+    "La directora, Fabiana Solana, y la preparadora vocal, Inés Arce, explicaron que se trata de uno de los mayores desafíos artísticos del coro en 2026. La obra fue compuesta en 1942, durante la Segunda Guerra Mundial, y reúne antiguos textos navideños en inglés.",
+    "Las 27 integrantes se prepararon desde mediados de año con entrenamiento vocal, estudio de la partitura y trabajo sobre la pronunciación del inglés de época."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
+   "id": "boxeadoras-chubut-nacional-femenino-arranque",
+   "fecha": "2026-12-10T08:06:47-03:00",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "titulo": "Las boxeadoras de Chubut ganaron sus primeras cuatro peleas en el Nacional Femenino",
+   "bajada": "La delegación provincial tuvo un arranque perfecto en el torneo de la Federación Argentina de Box, que reúne categorías Juveniles y Mayores.",
+   "cuerpo": [
+    "El equipo de Chubut comenzó de la mejor manera su participación en el Torneo Nacional de Boxeo Femenino, organizado por la Federación Argentina de Box (FAB): ganó los cuatro combates que disputó hasta el momento.",
+    "La primera victoria llegó el lunes con una boxeadora de Esquel, que superó por decisión de los jurados a una cordobesa y volvía a subir al ring el miércoles por la noche ante una bonaerense. El martes se completó el pleno con triunfos sobre representantes de la Ciudad de Buenos Aires, Catamarca y Salta.",
+    "Parte de la delegación chubutense volvía a presentarse el miércoles con rivales a confirmar. El certamen se desarrolla en las instalaciones de la propia federación."
+   ],
+   "arte": "cancha",
+   "tema": "Boxeo",
+   "sinFoto": true
+  },
+  {
+   "id": "tiradores-chubutenses-copa-argentina-armas-neumaticas",
+   "fecha": "2026-12-10T08:06:46-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Tiradores de Chubut lograron podios en la Copa Argentina de Armas Neumáticas",
+   "bajada": "Una delegación de Gaiman, Rawson y Trelew compitió en el Tiro Federal Argentino de Buenos Aires, en tres competencias simultáneas.",
+   "cuerpo": [
+    "Una delegación de tiradores chubutenses participó en las instalaciones del Tiro Federal Argentino de Buenos Aires, donde se desarrollaron al mismo tiempo la Copa Argentina de Armas Neumáticas, el Campeonato Nacional de Miras Abiertas y el Match Internacional Argentina-Brasil.",
+    "En la Copa Argentina de Armas Neumáticas hubo una campeona en Pistola Olímpica categoría Junior, de Gaiman, y una subcampeona en Rifle Olímpico Junior, de Rawson, que además quedó quinta en la final general. Un tirador de Trelew se llevó el bronce en Pistola Olímpica, categoría Paradeportiva.",
+    "En el Nacional de Miras Abiertas, un tirador chubutense fue subcampeón en la prueba de 50 metros Rifle Tendido, categoría mini, y un representante de Rawson integró la delegación argentina en el Match Internacional con Brasil.",
+    "El viaje se hizo en forma conjunta entre la Escuela de Tiro Deportivo de Gaiman y el Tiro Federal Conrado Villegas, con Carlos Zorrozua y Franco Ismael como responsables de la delegación."
+   ],
+   "arte": "cancha",
+   "tema": "Tiro deportivo",
+   "sinFoto": true
+  },
+  {
    "id": "viaje-solidario-el-canquel-sierra-mora",
    "fecha": "2026-12-10T07:06:31-03:00",
    "sec": "ultimas",
@@ -1304,69 +1368,6 @@
    ],
    "arte": "escuela",
    "tema": "Memoria"
-  },
-  {
-   "id": "diadema-reclamo-cierre-primer-anio",
-   "fecha": "2026-12-09T13:07:13-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Familias y docentes de Diadema reclaman por el cierre de una división de primer año",
-   "bajada": "Se movilizaron a la Supervisión de Escuelas para pedir que se garanticen vacantes en el secundario del barrio para 2027.",
-   "cuerpo": [
-    "Padres, docentes y auxiliares de la escuela secundaria del barrio Diadema Argentina, de Comodoro Rivadavia, se movilizaron hasta la sede de Supervisión de Escuelas para exigir que se revierta el cierre de una división de primer año y que haya vacantes garantizadas para el ciclo lectivo 2027.",
-    "Los representantes de las familias, Rubén Martínez y Darío Martínez, explicaron que el conflicto surgió con la asignación de bancos por el sistema de inscripción digital, que dejó afuera a chicos del propio barrio por una supuesta baja demanda. Denunciaron que la plataforma bloqueó la posibilidad de elegir el establecimiento de Diadema.",
-    "Las alternativas que ofrece Educación quedan a más de 16 kilómetros, con pocas frecuencias de transporte público. Los padres advirtieron sobre el costo para la economía familiar y el riesgo de que chicos de 11 y 12 años viajen solos esas distancias.",
-    "La comunidad educativa remarcó que hay 22 estudiantes anotados en condiciones de cursar y que la escuela cuenta con aulas, bancos, directivos, profesores y personal suficiente."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "servocunas-hospital-humphreys-trelew",
-   "fecha": "2026-12-09T13:07:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El Hospital Humphreys de Trelew sumó tres servocunas para neonatología",
-   "bajada": "Los equipos, que requirieron una inversión de más de 126 millones de pesos, fortalecen la Unidad de Cuidados Intensivos Neonatales.",
-   "cuerpo": [
-    "El Gobierno del Chubut incorporó tres servocunas de última generación para el Servicio de Neonatología del Hospital de Alta Complejidad María Humphreys, de Trelew. La inversión de la Secretaría de Salud superó los 126 millones de pesos.",
-    "Los equipos son de la marca Dräger, modelo Babyroo TN300, y mantienen al recién nacido a una temperatura estable mediante dos fuentes de calor combinadas. Además cuentan con soporte respiratorio integrado y cumplen con las directrices de reanimación neonatal.",
-    "Esas funciones permiten asistir al bebé durante las distintas etapas de su internación, facilitan el trabajo de los equipos de salud y promueven el vínculo temprano con las familias.",
-    "La compra forma parte de un convenio entre la Provincia y la Oficina de las Naciones Unidas de Servicios para Proyectos (UNOPS), destinado a equipar áreas críticas, quirófanos de cirugías mayores, urgencias y los servicios de maternidad y neonatología del hospital."
-   ],
-   "arte": "escuela",
-   "tema": "Salud"
-  },
-  {
-   "id": "trelew-vacunacion-antirrabica-murcielago",
-   "fecha": "2026-12-09T13:07:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew vacuna casa por casa a perros y gatos cerca de donde apareció el murciélago con rabia",
-   "bajada": "Equipos de Zoonosis municipal y provincial recorren las manzanas próximas al hallazgo para aplicar la vacuna antirrábica sin cargo a las mascotas que no la tengan.",
-   "cuerpo": [
-    "Tras confirmarse un murciélago positivo a rabia en el centro de Trelew, personal de Zoonosis recorre el sector donde el animal fue encontrado hace unas semanas. La tarea consiste en revisar el carné de vacunación de cada mascota y vacunar a los perros y gatos que no tengan la dosis al día. La aplicación es gratuita y obligatoria.",
-    "La coordinadora de Zoonosis municipal, Verena Dietz, explicó que si los dueños no pueden acreditar la vacuna vigente, o hay dudas, se vacuna igual de manera preventiva. El operativo municipal abarca dos manzanas entre las calles Marconi y Pecoraro, y Colombia y Gales; la semana pasada Zoonosis provincial ya había trabajado en otras dos, entre Marconi y Ramón y Cajal.",
-    "Algunos vecinos mostraron la libreta sanitaria de sus mascotas con el esquema completo, mientras que otros nunca habían vacunado a sus animales. En las casas donde no había nadie se dejó un aviso. Los trabajos continuarán este jueves y podrían extenderse hasta el viernes.",
-    "Sobre el gato que tuvo contacto con el murciélago, Dietz indicó que permanece aislado de manera preventiva."
-   ],
-   "arte": "ciudad",
-   "tema": "Rabia en Trelew"
-  },
-  {
-   "id": "comodoro-cambios-policia-jefaturas",
-   "fecha": "2026-12-09T12:07:31-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Cambios en la Policía de Comodoro: nuevos jefes en seccionales y divisiones",
-   "bajada": "Cristian Mulero continúa al frente de la Unidad Regional y se reordenaron las jefaturas de las seis seccionales y otras áreas.",
-   "cuerpo": [
-    "La Policía del Chubut reorganizó autoridades en Comodoro Rivadavia. El comisario mayor Cristian David Mulero fue confirmado como jefe de la Unidad Regional, con Andrés Alejandro Ávila como segundo jefe.",
-    "Crhistian Marcelo Salvo, que venía de la Unidad Regional de Esquel, asume en la Seccional Primera; Walter Cornelio pasa a la Quinta, Diego Silva de la Segunda a la Cuarta, Tomás Vázquez conduce la Segunda y Nelson Díaz, que estaba en la Comarca Andina, la Tercera.",
-    "En la División Drogas Peligrosas y Leyes Especiales asume Franco Tranma, la Alcaidía Policial queda a cargo de Néstor Acuña, y la Escuela de Personal Subalterno tendrá como directora a Daniela Millatruz. Gustavo Orellano continúa al frente de Investigaciones."
-   ],
-   "arte": "ciudad",
-   "tema": "Policía del Chubut"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
