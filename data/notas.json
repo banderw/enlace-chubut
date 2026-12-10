@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "milonga-municipal-sarmiento-7",
+   "fecha": "2026-12-10T05:06:33-03:00",
+   "sec": "turismo",
+   "ciudad": "Sarmiento",
+   "titulo": "La 7.ª Milonga Municipal de Sarmiento reunió a más de 60 personas",
+   "bajada": "Con tango en vivo y exhibiciones de baile, la propuesta acompañó el inicio de la temporada turística.",
+   "cuerpo": [
+    "El domingo 6 de diciembre se realizó la 7.ª edición de la Milonga Municipal en el Centro Cultural «Deborah Jones de Williams», con más de 60 asistentes. Participaron también bailarines llegados de distintos puntos de la región.",
+    "La música en vivo estuvo a cargo de la Orquesta Típica de Caleta Olivia, y hubo exhibiciones de las agrupaciones El Sauco Tango y Patagonia Tango. Luego la pista siguió libre hasta tarde con la musicalización de Javier Colicoy.",
+    "La actividad formó parte del lanzamiento de la temporada de turismo 2026/2027 en Sarmiento."
+   ],
+   "arte": "escenario",
+   "tema": "Temporada 2026/2027"
+  },
+  {
+   "id": "travesia-colhue-huapi-temporada",
+   "fecha": "2026-12-10T05:06:32-03:00",
+   "sec": "turismo",
+   "ciudad": "Sarmiento",
+   "titulo": "Travesía 4x4 en el Lago Colhué Huapi abrió la temporada estival en Sarmiento",
+   "bajada": "Vehículos 4x4, motos y UTV recorrieron las dunas del lago, con acampe y asado comunitario.",
+   "cuerpo": [
+    "En el marco del lanzamiento de la temporada estival 2026/2027, se realizó un circuito de turismo aventura sobre las dunas del Lago Colhué Huapi, con vehículos 4x4, motos y UTV.",
+    "La largada fue frente al edificio de la Municipalidad de Sarmiento, donde el viceintendente Emanuel Venter Jenks y el secretario de Deportes, Gabriel Conde, dieron la bienvenida y acompañaron la charla técnica inicial. Después, la caravana, con participantes de distintas localidades de la región, partió hacia las dunas.",
+    "La propuesta incluyó una noche de acampe y un asado comunitario, y destacó el turismo activo y el aprovechamiento responsable de los atractivos naturales de la zona."
+   ],
+   "arte": "meseta",
+   "tema": "Temporada 2026/2027"
+  },
+  {
+   "id": "pami-trelew-cables-cortados",
+   "fecha": "2026-12-10T05:06:31-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Cortaron los cables de luz de la agencia del Pami en Trelew",
+   "bajada": "El edificio estuvo sin electricidad durante el fin de semana largo; se hizo la denuncia y se investiga el motivo.",
+   "cuerpo": [
+    "Delincuentes dejaron sin luz a la agencia del Pami de Trelew durante todo el fin de semana largo, al cortar un tramo del cable que alimentaba el edificio. La denuncia se radicó este miércoles y el hecho fue calificado como un daño.",
+    "Según la denuncia, el hecho ocurrió entre la noche del viernes 4 y la madrugada del miércoles 9. La responsable administrativa y contable contó que al llegar a las seis de la mañana notaron que no había luz y que eran los únicos de la cuadra sin servicio. Una cuadrilla de la cooperativa eléctrica constató el corte del cable.",
+    "Los investigadores evalúan si el objetivo era robar, aunque por ahora no está claro el motivo. Creen que actuaron aprovechando la oscuridad y las calles casi vacías del centro durante el fin de semana largo."
+   ],
+   "arte": "noche",
+   "tema": "Policiales"
+  },
+  {
+   "id": "aquavida-renovacion-21-anos",
+   "fecha": "2026-12-10T05:06:30-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Aquavida, en Playa Unión, se renueva para celebrar sus 21 años",
+   "bajada": "El Centro de Interpretación de la Biodiversidad Regional tuvo trabajos de pintura y remodelación en el marco de los preparativos de su aniversario.",
+   "cuerpo": [
+    "Este miércoles se realizaron tareas de intervención artística y remodelación en el Centro de Interpretación Aquavida de Playa Unión. Participaron funcionarios municipales, entre ellos el secretario de Educación, Cultura y Recreación, Daniel Tamame, y el de Ambiente y Desarrollo Sustentable, Miguel Larrauri.",
+    "Los trabajos comenzaron con el lijado y rasqueteado de las paredes y la reparación de los sectores que necesitan enduido. Continuarán este jueves y después se avanzará con la pintura y la renovación del frente.",
+    "Las intervenciones forman parte de un acondicionamiento del edificio que se desarrolla desde hace varias semanas con personal de las secretarías de Obras y Servicios Públicos y de Planificación y Desarrollo Urbano. La Secretaría de Ambiente sumará árboles para plantar en el predio."
+   ],
+   "arte": "mar",
+   "tema": "Aquavida"
+  },
+  {
    "id": "nievas-pastizales-secos-incendios",
    "fecha": "2026-12-10T04:06:36-03:00",
    "sec": "ultimas",
@@ -1308,69 +1368,6 @@
    ],
    "arte": "cancha",
    "tema": "Boxeo"
-  },
-  {
-   "id": "madryn-vacunacion-castraciones-el-porvenir",
-   "fecha": "2026-12-09T12:07:27-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Vacunación y castraciones gratuitas de mascotas en el barrio El Porvenir de Madryn",
-   "bajada": "La Municipalidad realizará la jornada el sábado 12 de diciembre; las castraciones requieren turno previo hasta el viernes.",
-   "cuerpo": [
-    "La Municipalidad de Puerto Madryn sigue con sus campañas gratuitas de cuidado responsable de animales. El sábado 12 de diciembre le tocará al barrio El Porvenir, con vacunaciones y castraciones, a cargo de las direcciones de Veterinaria y Zoonosis y Asociaciones Vecinales.",
-    "La vacunación será en Juan XXIII y Roberto Gómez desde las 13, por orden de llegada, con 50 dosis para perros y gatos mayores de tres meses en buen estado de salud. Las castraciones comenzarán a las 7:30 en el mismo lugar, para animales mayores de cinco meses; las hembras deben haber terminado el celo. Los turnos se entregan hasta el viernes inclusive al 4473367, de 7 a 17 horas.",
-    "Para la cirugía se pide llevar al animal con ocho horas de ayuno de sólidos, collar isabelino y una manta. Los perros deben ir con collar, correa y bozal, y los gatos en una caja o mochila. Para razas braquicéfalas, como gatos persas, pug, bulldog o shih tzu, se recomienda castrar con un veterinario particular."
-   ],
-   "arte": "ciudad",
-   "tema": "Mascotas"
-  },
-  {
-   "id": "rutas-chubut-estado-miercoles-9-diciembre",
-   "fecha": "2026-12-09T11:07:40-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Rutas de Chubut: todos los tramos habilitados, con precaución por viento, obras y animales sueltos",
-   "bajada": "Vialidad Nacional difundió el parte del miércoles 9 de diciembre, con datos actualizados a las 9.",
-   "cuerpo": [
-    "Vialidad Nacional informó que todos los tramos relevados de las rutas de Chubut permanecen habilitados este miércoles, aunque en varios sectores se pide circular con precaución por trabajos viales, desvíos, baches y animales sueltos. El viento se repite en casi todos los corredores y el organismo pide respetar las velocidades precautorias y las indicaciones del personal.",
-    "La Ruta Nacional 3 está habilitada en todos sus tramos dentro de la provincia, con sectores en mantenimiento. La Ruta 25, que une Rawson con el oeste, también transita, con irregularidades en la calzada, y la Ruta 26 está habilitada en los dos tramos relevados.",
-    "La Ruta 40 tiene sectores que requieren especial atención por deformaciones, baches y tareas de mantenimiento. Para quienes viajan al paso Futaleufú se recomienda consultar también el estado del paso fronterizo. La Ruta 260, de ripio, está habilitada con material suelto y obras.",
-    "Como las condiciones pueden cambiar durante la jornada, se aconseja consultar las actualizaciones antes de salir de viaje."
-   ],
-   "arte": "ruta",
-   "tema": "Rutas"
-  },
-  {
-   "id": "cenpat-tiburon-gatopardo-edad-crecimiento",
-   "fecha": "2026-12-09T11:07:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Investigadores del CENPAT estimaron el crecimiento y la edad del tiburón gatopardo",
-   "bajada": "El trabajo analizó 15 años de datos de marcado y recaptura en el Atlántico Sudoccidental.",
-   "cuerpo": [
-    "Especialistas del CENPAT aportaron nuevos datos sobre el crecimiento y la edad del tiburón gatopardo (Notorynchus cepedianus), un gran depredador que sufrió fuertes declives poblacionales en el Atlántico Sudoccidental y cuya edad es difícil de estimar por la escasa calcificación de sus vértebras.",
-    "El estudio fue liderado por Jesús Cano Compairé, Gastón Trobbiani y Alejo Irigoyen, del CESIMAR-CONICET, junto a instituciones de Argentina, Uruguay y España. Usaron datos de dos programas de marcado entre enero de 2011 y enero de 2026: uno en Golfo Nuevo, Caleta Valdés, Caleta Malaspina y el estuario de Puerto Deseado, y otro, \"Conservar Tiburones en Argentina\", que desde 2013 involucra a pescadores deportivos.",
-    "Con esa información evaluaron modelos de crecimiento para las hembras de la región. Observaron que al norte del paralelo 41 predominan los ejemplares más pequeños, por lo que sería un área de parición y cría.",
-    "Los resultados permiten conocer mejor la dinámica de crecimiento a largo plazo de la especie, algo clave para su conservación."
-   ],
-   "arte": "mar",
-   "tema": "Ciencia"
-  },
-  {
-   "id": "pami-trelew-sin-atencion-robo-cables",
-   "fecha": "2026-12-09T11:07:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "La agencia de PAMI en Trelew no atiende por un robo que dañó el cableado eléctrico",
-   "bajada": "El hecho ocurrió durante el fin de semana largo. Se espera restablecer el servicio en las primeras horas del jueves.",
-   "cuerpo": [
-    "La agencia de PAMI en Trelew permanece sin atención presencial este miércoles por un robo registrado durante el fin de semana largo, que dañó el cableado eléctrico y dejó sin funcionamiento el sector donde se atiende a los afiliados. También quedó afectado el acceso a los sistemas informáticos necesarios para los trámites.",
-    "La titular de la dependencia, Marcela Roberts, dijo que es la primera vez que atraviesan una situación así. Contó que personal de la Cooperativa Eléctrica arregló parte del suministro en la planta alta, pero no pudo restablecerlo en la planta baja, donde funciona la atención al público. Los delincuentes habrían dado fuertes tirones desde afuera y cortado cables desde adentro.",
-    "Está previsto que un electricista trabaje en el edificio el jueves por la mañana. Roberts espera que la atención se normalice en las primeras horas de ese día.",
-    "Mientras tanto, jubilados que se acercaron a hacer trámites o consultar por su medicación encontraron un cartel que anunciaba la suspensión de la atención. Se les recomienda hacer las consultas por la web de PAMI, y los empleados atendían consultas por una puerta lateral."
-   ],
-   "arte": "ciudad",
-   "tema": "Pami"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
