@@ -1,30 +1,49 @@
 {
  "notas": [
   {
-   "id": "portico-acceso-norte-trelew",
+   "id": "trelew-pago-anual-anticipado-2027",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Autovía Trelew-Madryn",
-   "titulo": "Comenzó la construcción del nuevo pórtico de acceso norte a Trelew",
-   "bajada": "La estructura, que podrá incorporar una lectora de patentes y un radar de velocidad, forma parte de la etapa final de la autovía entre Trelew y Puerto Madryn.",
+   "tema": "Impuestos Trelew",
+   "titulo": "Trelew: alta concurrencia por el Pago Anual Anticipado 2027 con 30% de descuento",
+   "bajada": "El beneficio alcanza a los impuestos Automotor e Inmobiliario y estará vigente hasta el 31 de diciembre.",
    "cuerpo": [
-    "Avanza la construcción del nuevo pórtico en el acceso norte de Trelew, sobre la Ruta Nacional 3. Fue proyectado para sumar a futuro una lectora de patentes y un radar de velocidad, herramientas pensadas para identificar vehículos y controlar la circulación.",
-    "Vialidad Nacional aclaró que la instalación y el uso de esos dispositivos dependerán de las autorizaciones correspondientes.",
-    "La obra integra la etapa final de la autovía que une Trelew con Puerto Madryn, donde también se trabaja sobre la calzada, la rotonda y los ingresos a distintos sectores de la ciudad. El nuevo pórtico reemplazará al antiguo portal de hormigón que se retiró en octubre, durante el avance de la autovía."
+    "El Área de Rentas de la Municipalidad de Trelew recibe una gran cantidad de contribuyentes que eligen el Pago Anual Anticipado 2027, que da un 30% de descuento en los impuestos Automotor e Inmobiliario al abonar todo el período fiscal próximo.",
+    "El beneficio rige hasta el 31 de diciembre. Además, se puede financiar el importe en hasta 12 cuotas sin interés con Patagonia 365 del Banco del Chubut, y también se puede pagar con Mercado Pago ingresando con el DNI desde la aplicación, o por los demás medios habilitados.",
+    "Para acceder, los contribuyentes deben tener al día el impuesto del período fiscal 2026. Quienes tengan cuotas pendientes pueden regularizar su situación antes para acceder al descuento."
    ],
-   "foto": "ruta",
+   "foto": "municipio",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-20-13-0-ya-construyen-el-nuevo-portico-de-acceso-norte-a-trelew"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-20-11-0-gran-concurrencia-de-contribuyentes-en-el-area-de-rentas-por-el-pago-anual-anticipado-en-trelew"
+  },
+  {
+   "id": "viaje-solidario-el-canquel-sierra-mora",
+   "sec": "ultimas",
+   "ciudad": "Los Altares",
+   "tema": "Solidaridad",
+   "titulo": "Un vecino de Trelew llevó ayuda a una familia que vive aislada en Sierra Mora",
+   "bajada": "Nelson Sifuentes viajó a El Canquel, 160 kilómetros al sur de Los Altares, con alimentos, colchones y ropa recolectados en Trelew y la zona.",
+   "cuerpo": [
+    "Nelson Sifuentes, empleado de un supermercado de Trelew, aprovechó su franco para hacer un nuevo viaje solidario al interior de la provincia. Esta vez llegó a El Canquel, en Sierra Mora, a 160 kilómetros al sur de Los Altares, para asistir a la familia Arismendi, cinco hermanos que eligieron seguir viviendo en el campo.",
+    "Llegó con la camioneta de Alejandro Aguilar, de Los Altares, tras casi cuatro horas de viaje por caminos vecinales y huellas. Llevaron alimentos no perecederos, harina, verduras, aceite, fideos, huevos, colchones, golosinas, ropa y calzado. La ayuda se juntó gracias a la Feria Solidaria de Trelew, compañeros de trabajo, amigos y vecinos de Trelew y Gaiman.",
+    "Sifuentes contó que piensa repetir el viaje cada cuatro meses. Antes del invierno, el jefe comunal de Los Altares, Alejandro Sandoval, gestionó un panel solar que se instaló en la casa de la familia: hoy tienen cuatro focos que reemplazan las velas. Para el Día de Reyes, el vecino planea viajar con golosinas y ayuda a Colan Conhué."
+   ],
+   "foto": null,
+   "arte": "meseta",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-20-10-0-nelson-sifuentes-y-un-nuevo-viaje-al-interior-inhospito-de-sierra-mora"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/policiales/2026-12-9-20-17-0-patotean-a-joven-en-confuso-hecho-en-las-mil-viviendas",
-  "https://www.elchubut.com.ar/regionales/2026-12-9-20-16-0-provincia-incorporo-equipamiento-para-fortalecer-la-atencion-neonatal-en-el-hospital-maria-humphreys",
-  "https://www.elchubut.com.ar/regionales/2026-12-9-20-15-0-emplazaron-en-el-barrio-corradi-una-hortensia-de-649-petalos-en-homenaje-a-los-caidos-de-malvinas",
-  "https://cholilaonline.ar/2026/12/la-construccion-cayo.html",
-  "https://cholilaonline.ar/2026/12/exportaciones-a-indonesia.html",
-  "https://cholilaonline.ar/2026/12/economia-subio-el-canon-minero-con-una-inflacion-base-del-331.html",
-  "https://cholilaonline.ar/2026/12/ricardo-sastre-desmintio-pedido-sin-var-colon-deportivo-madryn-tapia.html"
+  "https://www.diariojornada.com.ar/428508/politica/cooperativa_de_trelew_la_unica_verdad_es_la_realidad",
+  "https://www.diariojornada.com.ar/428492/politica/comer_curar_educar",
+  "https://www.opisantacruz.com.ar/2026/12/10/ate-convoco-un-paro-de-48-horas-en-santa-cruz-para-jueves-y-viernes/",
+  "https://www.elchubut.com.ar/regionales/2026-12-9-20-9-0-matias-nicolas-nunez-es-profe-de-letras",
+  "https://www.elchubut.com.ar/deportes/2026-12-9-20-3-0-brian-perez-campeon-del-ranking-regional-2026",
+  "https://canal12web.com/las-leonas-arrancaron-la-pro-league-con-una-victoria-ante-china/",
+  "https://cholilaonline.ar/2026/12/franco-colapinto-despedida-carlos-tevez-cuando-juega-bombonera.html",
+  "https://cholilaonline.ar/2026/12/vevo-cierra-operaciones-youtube-cuando-retiro-que-pasara-videoclips.html",
+  "https://cholilaonline.ar/2026/12/harry-potter-estreno-y-spot-con-messi.html"
  ]
 }
