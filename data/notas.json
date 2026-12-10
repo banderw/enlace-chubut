@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "escuela-178-rawson-tapitas-garrahan",
+   "fecha": "2026-12-10T03:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Alumnos de la Escuela 178 de Rawson juntaron tapitas durante todo el año para el Garrahan",
+   "bajada": "Chicos de 6° grado reunieron tapitas plásticas en un proyecto solidario y las entregaron en la Cooperativa de Rawson, sede central de recepción.",
+   "cuerpo": [
+    "Los alumnos de 6° grado de la Escuela N° 178 de Rawson, junto a su docente Samanta, llevaron adelante durante todo el año una campaña de recolección de tapitas plásticas dentro de un proyecto solidario.",
+    "La Cooperativa de Rawson funciona como sede central de recepción de las tapitas destinadas a la Fundación Garrahan y es punto de recolección para instituciones, escuelas y vecinos que quieran sumarse. Todo el material reunido por los estudiantes fue llevado allí y ya fue enviado para que continúe su camino hacia la fundación.",
+    "Más allá del cuidado del ambiente, la iniciativa promueve valores como la solidaridad, el compromiso y la participación, y muestra que pequeños gestos pueden sumar grandes aportes a una institución que brinda atención pediátrica a niños de todo el país."
+   ],
+   "arte": "escuela",
+   "tema": "Tapitas Garrahan"
+  },
+  {
    "id": "issys-nuevos-vocales-quiroga-gayone",
    "fecha": "2026-12-10T02:07:16-03:00",
    "sec": "politica",
@@ -1357,21 +1372,6 @@
    ],
    "arte": "ciudad",
    "tema": "Marcha del Orgullo"
-  },
-  {
-   "id": "torres-tercero-ranking-imagen-gobernadores",
-   "fecha": "2026-12-09T10:07:24-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Torres quedó tercero en el ranking nacional de imagen positiva de gobernadores",
-   "bajada": "Según CB Global Data, el gobernador chubutense alcanzó 54,3% y desplazó del podio al santafesino Maximiliano Pullaro.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres quedó entre los tres mandatarios provinciales con mejor imagen del país, según el último relevamiento de la consultora CB Global Data. Alcanzó un 54,3% de imagen positiva entre los chubutenses y subió al tercer puesto, detrás de Osvaldo Jaldo y Rolando Figueroa.",
-    "El estudio se realizó entre el 1 y el 4 de diciembre sobre 24.625 casos en todo el país, con muestras de entre 884 y 1.171 entrevistas por provincia y un margen de error de entre 2,9% y 3,3%.",
-    "En el otro extremo quedaron Axel Kicillof, con 42,4%, Ricardo Quintela, con 43,9%, y Alfredo Cornejo, con 44,1%. El que más creció respecto de la medición anterior fue el correntino Juan Pablo Valdés, con 2,2 puntos, y la mayor caída fue la del santacruceño Claudio Vidal, con 3,7 puntos."
-   ],
-   "arte": "ciudad",
-   "tema": "Ignacio Torres"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
