@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "nievas-pastizales-secos-incendios",
+   "fecha": "2026-12-10T04:06:36-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Alerta por pastizales secos: el riesgo de incendios crecerá hacia fin de año",
+   "bajada": "El secretario de Bosques, Abel Nievas, dijo que las lluvias favorecieron a la cordillera, pero el pasto abundante puede propagar el fuego con rapidez.",
+   "cuerpo": [
+    "El secretario de Bosques del Chubut, Abel Nievas, advirtió que, aunque la cordillera comenzó la temporada con más humedad que el verano pasado, el abundante crecimiento de los pastizales es un factor de rápida propagación del fuego hacia fines de diciembre y enero.",
+    "Explicó que la vegetación fina acumulada al costado de las rutas, que en varios tramos supera la altura de los alambrados, se vuelve combustible de ignición veloz apenas empieza a secarse. En los bosques de árboles grandes, en cambio, el escenario más complejo podría llegar recién a fines de enero o febrero, según las precipitaciones.",
+    "En el balance parcial de la temporada, indicó que hubo menos alarmas que en años anteriores y que la superficie afectada ronda las 89 hectáreas, unas 70 de ellas por una quema descontrolada en Río Pico que se contuvo con ayuda de la lluvia. Recordó además que las quemas ya están prohibidas en todo el territorio."
+   ],
+   "arte": "humo",
+   "tema": "Incendios forestales"
+  },
+  {
+   "id": "trelew-procesiones-virgen-maria",
+   "fecha": "2026-12-10T04:06:35-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: procesiones hacia la catedral por el mes de la Virgen María",
+   "bajada": "Los fieles caminaron desde la Capilla Cristo Obrero y la Parroquia San Pedro y San Pablo hasta la catedral María Auxiliadora.",
+   "cuerpo": [
+    "Católicos de Trelew realizaron procesiones en honor a la Virgen María, con las que se dio inicio a las actividades religiosas previstas para este mes. Las columnas partieron de la Capilla Cristo Obrero y de la Parroquia San Pedro y San Pablo y llegaron a la catedral María Auxiliadora.",
+    "La jornada comenzó con el rezo del rosario y la ceremonia fue presidida por el obispo Roberto Alvarez.",
+    "En ese marco se anunció el nombramiento del nuevo administrador parroquial de la Cuasi Parroquia Buen Pastor, a quien se le confió la nueva misión pastoral. En la catedral se cantó además el Akáthistos, conjunto de himnos de alabanza a la Virgen María."
+   ],
+   "arte": "ciudad",
+   "tema": "Trelew"
+  },
+  {
+   "id": "gaiman-elecciones-6784-electores",
+   "fecha": "2026-12-10T04:06:34-03:00",
+   "sec": "politica",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman vota intendente el domingo con 6.784 electores y 20 mesas",
+   "bajada": "La elección municipal se hará con boleta única en cuatro establecimientos educativos y cuatro candidaturas en juego.",
+   "cuerpo": [
+    "Gaiman elegirá este domingo a su intendente con 6.784 electores habilitados, distribuidos en 20 mesas que funcionarán en cuatro establecimientos educativos. Lo confirmó el secretario electoral permanente de Chubut, Alejandro Tullio.",
+    "El funcionario explicó que la logística ya está organizada junto a la Policía, tanto para la distribución de las urnas como para su posterior repliegue. El material electoral llegará a Gaiman el viernes y el domingo será repartido en los lugares de votación.",
+    "Tullio indicó que los presidentes de mesa se presentaron de manera voluntaria y que se aspira a cubrir las 20 mesas con ellos. También habrá una mesa para electores extranjeros, que funcionará en el Concejo Deliberante.",
+    "Se usará el sistema de boleta única: cada vecino deberá identificarse con su DNI, recibir la boleta y marcar una de las cuatro candidaturas en la cabina. El ganador completará el mandato en curso."
+   ],
+   "arte": "valle",
+   "tema": "Elecciones Gaiman"
+  },
+  {
    "id": "escuela-178-rawson-tapitas-garrahan",
    "fecha": "2026-12-10T03:06:50-03:00",
    "sec": "ultimas",
@@ -1325,53 +1371,6 @@
    ],
    "arte": "ciudad",
    "tema": "Pami"
-  },
-  {
-   "id": "rada-tilly-resultados-mar-viernes",
-   "fecha": "2026-12-09T11:07:37-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly espera para el viernes los análisis del mar tras el derrame de PECOM",
-   "bajada": "Mientras tanto sigue vigente la recomendación de no ingresar al agua ni hacer actividades náuticas.",
-   "cuerpo": [
-    "La Municipalidad de Rada Tilly aguarda para este viernes los resultados de los estudios de agua y sedimentos realizados en su costa, tras el vertido de líquidos del incendio del 2 de diciembre en la planta de PECOM, en Comodoro Rivadavia. El derrame llegó al mar por el arroyo La Mata.",
-    "El secretario de Ambiente, Hernán Marraco, explicó que en la madrugada del incidente se tomaron muestras de agua en cuatro estaciones de la playa, además de sedimentos, y que los relevamientos se repiten cada 72 horas. Dijo estar \"casi seguro\" de que los resultados llegarán el viernes, aunque debía volver a consultar con el laboratorio.",
-    "Marraco aclaró que no hay una prohibición formal de entrar al mar, sino una recomendación preventiva por la falta de certezas sobre el estado ambiental. Alcanza a bañistas y a quienes practican actividades náuticas, y seguirá hasta que se conozcan los resultados y el municipio emita un nuevo comunicado.",
-    "Con los datos en mano, el municipio informará a los vecinos y evaluará si hace falta un plan de saneamiento y remediación."
-   ],
-   "arte": "mar",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "pecom-arroyo-la-mata-50-m3-material",
-   "fecha": "2026-12-09T11:07:36-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: retiraron 50 m³ de material en la desembocadura del arroyo La Mata",
-   "bajada": "La empresa informó que ya se completaron dos nuevos diques en el cauce y que los trabajos pasaron a la etapa de limpieza y saneamiento.",
-   "cuerpo": [
-    "Según el reporte de la compañía, el martes se extrajeron unos 50 metros cúbicos de material recuperado en la desembocadura del arroyo La Mata y se terminaron dos nuevos diques intermedios en la Zona 2. Con los mayores volúmenes de líquidos ya retirados, las tareas se concentran ahora en el saneamiento de los sectores afectados.",
-    "En el predio del Parque Industrial Pesado, un equipo especializado en materiales peligrosos comenzó a remover el sector de tambores, mientras siguió la limpieza de veredas y de la avenida del Progreso. En la desembocadura se retiraron diez bateas con material y el resto quedó acopiado en la playa sobre una membrana cubierta.",
-    "En la Zona 5 avanza el montaje de un bypass que llevará el agua limpia directo al mar, para que no interfiera con la remediación del cauce. La empresa agregó que la medición de calidad del aire con dron del 7 de diciembre y los análisis de pH del agua dieron valores dentro de los rangos de referencia.",
-    "Para este miércoles se prevé seguir con la limpieza dentro y fuera del predio y profundizar la remoción en otros sectores."
-   ],
-   "arte": "humo",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "marcha-orgullo-chubut-2027-rawson",
-   "fecha": "2026-12-09T10:07:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "La Marcha Provincial del Orgullo volverá a Rawson en 2027",
-   "bajada": "La capital será sede de la 9.ª edición, seis años después de haber recibido la movilización por primera vez.",
-   "cuerpo": [
-    "Rawson será sede de la 9.ª Marcha Provincial del Orgullo Chubut en 2027, según anunció la organización. La propuesta fue presentada por Dionys Seidel y Paula Delfino, integrantes de la comunidad rawsense, y la capital ya había sido anfitriona en 2021.",
-    "Las primeras convocatorias para conformar la Comisión Organizadora se harán alrededor de marzo de 2027. Desde ese momento se empezarán a coordinar actividades y a sumar apoyos.",
-    "Para los impulsores, marchar en Rawson significa llevar las voces y reclamos de la comunidad LGBTQ+ al centro político e institucional de la provincia. La organización también agradeció a Puerto Madryn por haber recibido la edición anterior."
-   ],
-   "arte": "ciudad",
-   "tema": "Marcha del Orgullo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
