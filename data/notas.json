@@ -77,6 +77,86 @@
  ],
  "notas": [
   {
+   "id": "quirno-apertura-comercial-rigi",
+   "fecha": "2026-12-10T00:07:04-03:00",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "titulo": "Quirno defendió la apertura comercial y destacó las inversiones del RIGI",
+   "bajada": "En su balance de la política exterior, el canciller afirmó que la Cancillería está \"desandando 30 años de desidia comercial\".",
+   "cuerpo": [
+    "El canciller Pablo Quirno hizo un balance de la política exterior y sostuvo que la Cancillería está \"desandando 30 años de desidia comercial\". Destacó los avances en acuerdos internacionales, el flujo de inversiones del RIGI y las acciones diplomáticas y judiciales por la soberanía sobre las Islas Malvinas.",
+    "Según detalló, la cobertura de los acuerdos comerciales argentinos pasó del 10% al 30% del producto mundial, con el objetivo oficial de llegar al 50%. Entre los hitos recientes enumeró la aplicación provisional del acuerdo con la Unión Europea desde mayo, la aprobación del tratado con la EFTA y la entrada en vigor del convenio con Singapur el 1 de enero de 2027.",
+    "También mencionó el acuerdo recíproco con Estados Unidos, que quintuplicó la cuota de carne bovina de 20.000 a 100.000 toneladas."
+   ],
+   "arte": "ciudad",
+   "tema": "Gobierno nacional"
+  },
+  {
+   "id": "petroleros-automatizacion-drones-yacimientos",
+   "fecha": "2026-12-10T00:07:03-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Petroleros defienden los puestos de trabajo frente a la automatización y el uso de drones",
+   "bajada": "El dirigente Carlos Gómez dijo que el gremio esperará las propuestas de las empresas y exigirá que los drones sean operados por personal convencional.",
+   "cuerpo": [
+    "El avance de la automatización en la Cuenca del Golfo San Jorge se perfila como uno de los temas más sensibles de la agenda petrolera. El dirigente Carlos Gómez, del sindicato que conduce Jorge \"Loma\" Ávila, señaló que las compañías vienen incorporando tecnología en distintos sectores, algo que ya se observa en las grandes obras de oleoductos, gasoductos y poliductos.",
+    "Frente a ese escenario, explicó que la estrategia del gremio será esperar las propuestas concretas de las operadoras antes de presentar un proyecto propio, para analizar qué consecuencias podrían tener sobre las fuentes de trabajo.",
+    "Uno de los puntos que más atención concentra es el uso de drones en los yacimientos. \"La pelea en este renglón es que toda la operación de drones se haga cargo de personal convencional\", afirmó Gómez, para evitar que esas tareas queden fuera del encuadramiento gremial."
+   ],
+   "arte": "petroleo",
+   "tema": "Petróleo"
+  },
+  {
+   "id": "esquel-fondos-sueldos-aguinaldos",
+   "fecha": "2026-12-10T00:07:02-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "El municipio de Esquel asegura los fondos para pagar sueldos y aguinaldos",
+   "bajada": "La secretaria de Economía, Florencia Garzonio, indicó que están garantizados los haberes de diciembre y el aguinaldo, aunque los ingresos vienen en baja.",
+   "cuerpo": [
+    "En la Secretaría de Economía de Esquel se realizan las últimas liquidaciones del año para cerrar los números del presupuesto 2026. La contadora Florencia Garzonio explicó que las finanzas están acotadas en esta época y que se trabaja con cuidado en la distribución de los recursos, mientras se espera que el Concejo Deliberante apruebe el presupuesto del año próximo.",
+    "Sobre el pago de los aguinaldos y los haberes de diciembre, indicó que, por la planificación aplicada desde el inicio de la gestión del intendente Matías Taccetta, los fondos para ambas liquidaciones están asegurados.",
+    "La funcionaria agregó que el presupuesto proyecta la masa salarial y que para 2027 prevé alrededor de un 65% de evolución de los sueldos. También recordó que la última acta paritaria estableció la renovación de todos los contratos.",
+    "Garzonio reconoció que los ingresos del municipio, tanto propios como externos, vienen en baja desde hace algunos meses: \"no estamos exentos a la situación económica general\", dijo."
+   ],
+   "arte": "ciudad",
+   "tema": "Finanzas municipales"
+  },
+  {
+   "id": "cuenca-menor-extraccion-petrolera-14-anios",
+   "fecha": "2026-12-10T00:07:01-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "La Cuenca del Golfo San Jorge cerraría 2026 con la menor extracción de petróleo en 14 años",
+   "bajada": "Un informe del Observatorio de Economía de la UNPSJB advierte que la extracción quedaría por debajo de los 10 millones de metros cúbicos.",
+   "cuerpo": [
+    "Un informe del Observatorio de Economía de la Universidad Nacional de la Patagonia San Juan Bosco analiza la evolución de la actividad petrolera en la Cuenca del Golfo San Jorge entre 2013 y 2026 y muestra un balance negativo, con una caída que se profundizó en los últimos dos años.",
+    "El contador César Herrera explicó que el saldo negativo se da sobre todo en la extracción primaria, muy asociada a la perforación de pozos. Aunque reconoció una leve recuperación de la perforación en los últimos meses, dijo que todavía no alcanza para revertir la tendencia.",
+    "\"Vamos a tener una extracción menor a los 10 millones de metros cúbicos, que sería la más baja de ese período. Eso habla del declino de la cuenca\", sostuvo.",
+    "El estudio también señala la creciente incidencia de los métodos de recuperación asistida para sostener la productividad de los yacimientos maduros, en una industria que condiciona el desarrollo económico de toda la región."
+   ],
+   "arte": "petroleo",
+   "tema": "Petróleo",
+   "lugar": "lado"
+  },
+  {
+   "id": "goic-cita-ministro-ponce-incendio-pecom",
+   "fecha": "2026-12-10T00:07:00-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Piden que el ministro Ponce explique en la Legislatura el incendio en la planta de PECOM",
+   "bajada": "La diputada Tatiana Goic presentó un proyecto para citar al ministro de Hidrocarburos, Federico Ponce, por las explosiones y el incendio en Comodoro Rivadavia.",
+   "cuerpo": [
+    "La legisladora Tatiana Goic presentó el Proyecto de Resolución 263/26, que propone la comparecencia formal del ministro de Hidrocarburos, Federico Ponce, para que dé explicaciones sobre las causas, la magnitud de los daños y los controles del Estado tras el siniestro en la planta de PECOM.",
+    "La iniciativa fija la presencia del funcionario para el viernes a las 13 y le encomienda responder un cuestionario de 34 puntos técnicos. Entre otros datos, pide precisar qué sustancias químicas e inflamables había almacenadas, qué habilitaciones ambientales estaban vigentes y qué emisiones se liberaron a la atmósfera.",
+    "El texto también consulta cuántos trabajadores o integrantes de los equipos de emergencia fueron asistidos por exposición a gases tóxicos, a qué hora tomó conocimiento el Gobierno provincial y qué protocolos de contingencia se activaron.",
+    "Además, solicita informes sobre la calidad del aire, el análisis de residuos en cenizas y mediciones del escurrimiento de líquidos hacia el sistema pluvial, el arroyo La Mata y su desembocadura en el mar, junto con el seguimiento epidemiológico de las personas afectadas."
+   ],
+   "arte": "humo",
+   "tema": "Incendio PECOM",
+   "lugar": "lead"
+  },
+  {
    "id": "bcra-cartel-carta-organica-milei",
    "fecha": "2026-12-09T23:07:16-03:00",
    "sec": "nacionales",
@@ -292,8 +372,7 @@
     "Si se aprueba, la Comisión Municipal para el Saneamiento Costero tendrá 30 días para elaborar un programa inicial con intervenciones prioritarias y 90 días para presentar el plan integral, con diagnóstico por cuencas, registro georreferenciado de descargas y cartera de obras. La ordenanza prevé además un sistema público de información que difunda los resultados de los muestreos dentro de las 72 horas y cartelería con códigos QR en los accesos a las playas."
    ],
    "arte": "mar",
-   "tema": "Incendio PECOM",
-   "lugar": "lado"
+   "tema": "Incendio PECOM"
   },
   {
    "id": "herrera-arbitro-colon-deportivo-madryn",
@@ -308,8 +387,7 @@
     "Herrera ya dirigió al Aurinegro en otra definición por el ascenso: fue en noviembre de 2025, en la ida de la final del Reducido frente a Estudiantes de Río Cuarto. La revancha se jugará en Puerto Madryn, donde el equipo dirigido por Luis García buscará hacer valer la localía para dar el último paso hacia la Primera División."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lead"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "comodoro-cierre-trayectorias-escolares",
@@ -1302,81 +1380,6 @@
    ],
    "arte": "ruta",
    "tema": "Seguridad vial"
-  },
-  {
-   "id": "taller-historia-del-agua-madryn",
-   "fecha": "2026-12-09T08:07:06-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Más de 20 expertos participaron del taller “Historia del Agua” en Puerto Madryn",
-   "bajada": "La jornada, realizada en el CCT CENPAT Conicet, reconstruyó la historia del abastecimiento de agua desde sus comienzos hasta la actualidad.",
-   "cuerpo": [
-    "En noviembre se realizó en la sala Península del CCT CENPAT Conicet el taller “Historia del Agua”, organizado por la Cooperativa, la Municipalidad de Puerto Madryn, el Instituto Patagónico de Ciencias Sociales y Humanas y la Facultad de Humanidades y Ciencias Sociales de la UNPSJB.",
-    "Participaron más de 20 científicos, ingenieros y técnicos que repasaron el recorrido del abastecimiento a la comunidad desde sus inicios hasta hoy.",
-    "Es el primer encuentro de una serie del programa interinstitucional “Patrimonio, Historia, Archivo y Memoria”, enmarcada en los 100 años de la primera vez que Madryn tuvo agua potable por red. Desde la Cooperativa destacaron la centralidad del cooperativismo en la zona."
-   ],
-   "arte": "mar",
-   "tema": "Historia del agua"
-  },
-  {
-   "id": "bancos-rosas-madryn-proyecto-ordenanza",
-   "fecha": "2026-12-09T08:07:05-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Proponen un programa de Bancos Rosas en Puerto Madryn para prevenir el cáncer de mama",
-   "bajada": "La vecinal del barrio Luis Piedra Buena presentó un proyecto de ordenanza para pintar de rosa bancos de espacios públicos con mensajes de prevención.",
-   "cuerpo": [
-    "La asociación vecinal del barrio Luis Piedra Buena presentó en el Concejo Deliberante de Puerto Madryn un proyecto de ordenanza para crear el programa municipal “Bancos Rosas por la prevención y concientización del Cáncer de Mama”. Fue elaborado junto con el Centro de Atención Primaria de la Salud Dr. Ramón Carrillo y el centro de diagnóstico por imágenes del Dr. Rodríguez Nielsen.",
-    "La iniciativa busca sostener acciones de concientización durante todo el año y no solo en octubre, mes en que se concentran las actividades sobre el tema.",
-    "Se pintaría de rosa un banco representativo en plazas, parques y paseos, cada uno con una placa, cartel o código QR con mensajes de prevención, recomendaciones de controles periódicos e información sobre centros de salud. Las intervenciones se coordinarían con las juntas vecinales, instituciones, organizaciones o centros de salud interesados, y el Ejecutivo articularía con los CAPS, el Hospital y los centros privados."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "etiquetas-accesibles-braille-qr-madryn",
-   "fecha": "2026-12-09T08:07:04-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Jóvenes de Puerto Madryn crearon etiquetas en braille con código QR para personas con baja visión",
-   "bajada": "Pasantes de la Escuela N° 728 diseñaron etiquetas autoadhesivas impresas en 3D que permiten conocer los datos de un producto desde el celular.",
-   "cuerpo": [
-    "Pasantes de la Escuela N° 728 de Puerto Madryn desarrollaron el proyecto “Cuando las etiquetas importan”: etiquetas accesibles en braille que incluyen un código QR. Al escanearlo con el celular y activar el lector de pantalla, la persona escucha los detalles del producto.",
-    "Rodrigo Aman y Camila Vilches explicaron que la idea es dar más independencia a quienes no ven o tienen baja visión a la hora de hacer las compras. Las etiquetas se diseñaron e imprimieron en 3D y, al ser autoadhesivas, buscan sumarse a productos de locales céntricos y supermercados.",
-    "El proyecto fue probado con la escuela de ciegos y, según Aman, les dijeron que la información se entiende bien, aunque quedan detalles por pulir. Todavía no está en funcionamiento: el plan es cargar productos locales en la página y convocar a empresas y comercios para que sumen los suyos. Una de las marcas que ya se incorporó es Ganash."
-   ],
-   "arte": "escuela",
-   "tema": "Discapacidad"
-  },
-  {
-   "id": "lluvias-rayos-fin-de-semana-chubut",
-   "fecha": "2026-12-09T08:07:03-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Llega un fin de semana con lluvias y actividad eléctrica a toda la provincia",
-   "bajada": "Una ciclogénesis desde el Pacífico traerá precipitaciones desde el viernes hasta el domingo, con tormentas eléctricas y un descenso de la temperatura.",
-   "cuerpo": [
-    "Tras varios días cálidos y húmedos, desde este viernes volverán las lluvias a Chubut y se extenderán durante todo el fin de semana. El mal clima alcanzará a toda la provincia.",
-    "El viernes tendrá las mayores probabilidades de precipitación, del 75%, con acumulados de hasta 8 milímetros durante la tarde, además de actividad eléctrica y viento del ESE a 8 kilómetros por hora.",
-    "El domingo la probabilidad de lluvia será del 52%, también con tormentas eléctricas, y el viento rotará al sur, con una máxima de 21 grados y una mínima de 13."
-   ],
-   "arte": "noche",
-   "tema": "Pronóstico"
-  },
-  {
-   "id": "deportivo-roca-recibio-defensores-carrenleufu",
-   "fecha": "2026-12-09T07:06:23-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Deportivo Roca de Rawson recibió a los infantiles de Defensores de Carrenleufú",
-   "bajada": "Los chicos del club cordillerano jugaron un amistoso, conocieron la costa y seguirán su gira por Trelew y Puerto Madryn.",
-   "cuerpo": [
-    "El Club Social y Deportivo Roca de Rawson recibió este martes por la mañana, por segundo año consecutivo, a Defensores de Carrenleufú. Los dos clubes jugaron un amistoso de fútbol infantil y reforzaron el vínculo que los une.",
-    "La delegación visitante llegó encabezada por su presidente, Jorge Cáceres, junto a un grupo de infantiles y su entrenador. El técnico destacó la oportunidad que significa para los chicos medirse con un club capitalino y conocer la zona: para algunos fue la primera vez que vieron el mar.",
-    "Después del partido almorzaron en el Hotel Deportivo y visitaron Playa Unión. La gira continuará este miércoles en Trelew y Puerto Madryn. El presidente de Deportivo Roca, Diego Soler, agradeció la visita y les deseó el mayor de los éxitos."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol infantil"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
