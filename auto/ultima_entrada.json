@@ -1,72 +1,121 @@
 {
  "notas": [
   {
-   "id": "paro-ate-aeropuertos-esquel-comodoro-fiestas",
-   "sec": "ultimas",
+   "id": "comodoro-choque-colectivo-camioneta-abandonada",
+   "sec": "policiales",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Paro aeronáutico",
-   "titulo": "ATE anunció paros en 24 aeropuertos del país, entre ellos Esquel y Comodoro, del 15 al 31 de diciembre",
-   "bajada": "El gremio planea medidas de fuerza en el personal de la ANAC durante las fiestas, con excepciones para algunos vuelos.",
+   "tema": "Tránsito",
+   "titulo": "Comodoro: una camioneta chocó a un colectivo en San Cayetano y su ocupante se fue del lugar",
+   "bajada": "El choque ocurrió el miércoles por la tarde sobre la calle Ricardo Balbín. La Policía secuestró la Ford Ranger.",
    "cuerpo": [
-    "ATE anunció un cronograma de medidas de fuerza que irá del 15 al 31 de diciembre y alcanzará a 24 aeropuertos argentinos. Entre ellos están los de Esquel y Comodoro Rivadavia, en Chubut. La protesta es del personal de la Administración Nacional de Aviación Civil (ANAC).",
-    "El plan incluye un cese parcial de las tareas operativas, la interrupción total de las actividades administrativas y de instrucción, y asambleas informativas en los lugares de trabajo. El sindicato fijó excepciones para garantizar ciertos servicios, por lo que no todos los vuelos se verían afectados, aunque podrían producirse demoras durante las fiestas.",
-    "El secretario general de ATE, Rodolfo Aguiar, responsabilizó al Gobierno nacional por lo que pueda ocurrir: \"Si en Navidad no hay vuelos, es responsabilidad del gobierno de Milei\", dijo. También cuestionó el uso de las conciliaciones obligatorias, que a su entender se aplican para frenar los paros sin resolver los reclamos salariales y de condiciones de trabajo."
+    "Una Ford Ranger blanca y un colectivo de la empresa SolBus chocaron el miércoles por la tarde en el barrio San Cayetano de Comodoro Rivadavia, sobre la calle Balbín, entre Lorenzo Rey y Código 554.",
+    "El chofer del colectivo contó a la Policía que circulaba por Balbín en sentido descendente cuando, al llegar a Código 554, fue impactado por la camioneta.",
+    "Tras la colisión, una mujer bajó de la Ford Ranger y se retiró a pie, dejando el vehículo en el lugar. Hasta el momento no se pudo determinar su identidad ni si era quien manejaba al momento del choque.",
+    "El personal policial constató que la documentación del colectivo estaba en regla. La camioneta fue secuestrada de manera preventiva y trasladada con una grúa al corralón municipal."
    ],
-   "foto": "avion",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "foto": "policia",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-10-10-27-0-paros-en-aeropuertos-durante-las-fiestas-que-aerodromos-de-chubut-estaran-afectados"
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://www.diariojornada.com.ar/428535/policiales/choco_contra_un_colectivo_y_abandono_su_camioneta"
   },
   {
-   "id": "touriñan-taboada-pj-luque-2027",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Touriñán respondió a Taboada: \"No mueve la aguja\" frente a los 485.052 electores de Chubut",
-   "bajada": "El dirigente camionero había condicionado su apoyo al PJ en 2027 a que Juan Pablo Luque sea el candidato a gobernador.",
-   "cuerpo": [
-    "Jorge Taboada, dirigente camionero, aseguró que su espacio acompañará al Partido Justicialista en 2027 solo si Juan Pablo Luque es el candidato a gobernador. \"Camioneros irá con el PJ\", afirmó, con la \"condición excluyente y determinante\" de que Luque encabece la propuesta.",
-    "El dirigente peronista Javier Touriñán respondió en sus redes sociales y cuestionó el peso electoral de ese sector. Comparó los afiliados de ambos partidos: \"2.476 afiliados contra 46.274 (es decir 20 veces más) que tenía el PJ\" en 2025.",
-    "Touriñán agregó: \"No veo cuál sería el problema para el PJ que Taboada se quede con su partido\" y sostuvo que \"no mueve la aguja\" frente a los 485.052 electores habilitados en la provincia."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-9-20-35-0-tourinan-cuestiono-condiciones-de-taboada-para-sumarse-al-pj-y-afirmo-que-no-mueve-la-aguja"
-  },
-  {
-   "id": "madryn-voleibolista-concentracion-seleccion-cenard",
-   "sec": "deportes",
+   "id": "madryn-colonia-verano-2027-inscripciones",
+   "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Vóley",
-   "titulo": "Una jugadora de la Escuela Madrynense de Vóley fue convocada a entrenar con la Selección Argentina",
-   "bajada": "Durante cuatro jornadas compartirá actividades con jugadoras de todo el país en el CeNARD, en Buenos Aires.",
+   "tema": "Colonia de Verano",
+   "titulo": "Más de mil chicos se anotaron el primer día para la Colonia de Verano de Puerto Madryn",
+   "bajada": "Las inscripciones online siguen abiertas hasta mañana. La Colonia se hará del 4 al 29 de enero.",
    "cuerpo": [
-    "Una joven deportista de la Escuela Madrynense de Vóley fue convocada a una concentración con la Selección Argentina. Durante cuatro jornadas formará parte de las actividades previstas por el cuerpo técnico nacional, junto a jugadoras de distintos puntos del país, en el CeNARD de la ciudad de Buenos Aires.",
-    "Desde la institución celebraron la noticia y expresaron su orgullo. Destacaron que una de sus representantes llegue a una concentración nacional y lleve el nombre de Puerto Madryn a uno de los principales espacios de desarrollo del deporte argentino.",
-    "La escuela le deseó que disfrute de cada entrenamiento con la camiseta celeste y blanca. Para el vóley local, la convocatoria es un motivo de celebración y refleja el camino de formación que viene realizando la jugadora."
+    "Más de mil niñas y niños se inscribieron en el primer día de la Colonia de Verano 2027 de Puerto Madryn. La Subsecretaría de Deportes municipal celebró la respuesta de las familias.",
+    "La propuesta es para chicos de 6 a 12 años, que deben tener 6 cumplidos al 31 de diciembre de 2026. Se desarrollará del 4 al 29 de enero y la inscripción se hace de manera online en madryn.gob.ar hasta mañana.",
+    "Este año las sedes serán los gimnasios municipales 1 y 2, las escuelas 3, 710, 219 y 222, el Punto de Deportes de Playa 1 y el Parador Municipal de la Bajada 9."
    ],
-   "foto": "futbolinfantil",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428529/deportes/una_madrynense_a_la_seleccion_argentina"
+   "foto": "chicos",
+   "arte": "playa",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-10-11-22-0-mas-de-mil-inscriptos-a-la-colonia-de-verano-municipal"
+  },
+  {
+   "id": "madryn-papa-noel-del-turismo-24-diciembre",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Navidad",
+   "titulo": "Puerto Madryn: el Papá Noel del Turismo recorrerá los barrios el 24 de diciembre",
+   "bajada": "La Municipalidad invita a vestir de Navidad vidrieras, fachadas y hogares para acompañar el paso.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn acompaña la iniciativa \"Papá Noel del Turismo\", impulsada por integrantes del sector turístico y comercial, e invita a la comunidad a decorar vidrieras, fachadas y hogares con motivos navideños.",
+    "La actividad busca llevar alegría a los chicos en Nochebuena con la entrega de bolsas navideñas con regalos y productos típicos de estas fiestas.",
+    "La salida está prevista para el jueves 24 de diciembre a las 11 desde el playón del Muelle Luis Piedra Buena. El recorrido pasará por sectores de las zonas norte y oeste, entre ellos los barrios Roca, 21 de Enero, Pujol, Alta Tensión, Perón y San Miguel."
+   ],
+   "foto": "fiesta",
+   "arte": "ciudad",
+   "origen": "https://www.madrynahora.com/puerto-madryn/invitan-a-sumarse-al-recorrido-del-papa-noel-del-turismo/"
+  },
+  {
+   "id": "policia-chubut-inscripcion-instituto-hasta-15-diciembre",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Policía del Chubut",
+   "titulo": "Extienden hasta el 15 de diciembre la inscripción al Instituto de Formación Policial",
+   "bajada": "Quienes quieran ingresar al Instituto N.º 811 \"Crio. Gral. Juan G. Boyd\" tienen unos días más para anotarse.",
+   "cuerpo": [
+    "La Policía del Chubut prorrogó hasta el 15 de diciembre el plazo de inscripción para ingresar al Instituto Superior de Formación Policial N.º 811 \"Crio. Gral. Juan G. Boyd\".",
+    "La ampliación fue comunicada por las autoridades del instituto a través de sus canales oficiales, para que quienes aún no completaron el trámite puedan hacerlo.",
+    "La inscripción se realiza de manera online en www.policia.chubut.gov.ar/inscripciones, donde también figuran los requisitos y la información del ingreso."
+   ],
+   "foto": "policia",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://canal12web.com/extendieron-las-inscripciones-para-ingresar-al-instituto-superior-de-formacion-policial/"
+  },
+  {
+   "id": "rawson-gregorio-mayo-alumbrado-led",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Rawson se Ilumina",
+   "titulo": "Gregorio Mayo, en Rawson, ya tiene todo su alumbrado público con luces LED",
+   "bajada": "La Cooperativa cambió unas 500 luminarias de sodio en el marco del programa \"Rawson se Ilumina\".",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos de Rawson terminó la renovación integral del alumbrado público del barrio Gregorio Mayo, con el recambio de cerca de 500 luminarias de sodio por tecnología LED.",
+    "La obra forma parte del programa \"Rawson se Ilumina\", que busca modernizar la infraestructura lumínica de la ciudad, mejorar el servicio, reducir el consumo de energía y dar más seguridad a quienes circulan de noche.",
+    "Con el cambio, todas las calles del barrio quedaron iluminadas con luz más clara y uniforme, que mejora la visibilidad de peatones y conductores. Las luminarias LED también tienen mayor vida útil y requieren menos mantenimiento.",
+    "Gregorio Mayo se suma a otros sectores de Rawson que ya tienen su alumbrado completamente renovado."
+   ],
+   "foto": "electricidad",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/gregorio-mayo-ya-cuenta-con-el-100-de-su-alumbrado-publico-renovado-con-tecnologia-led.html"
+  },
+  {
+   "id": "comodoro-obras-gas-solohaga-8900-millones",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Obras de gas",
+   "titulo": "Comodoro invirtió más de $8.900 millones propios en obras de gas desde 2024",
+   "bajada": "El secretario de Infraestructura, Marcelo Solohaga, detalló los trabajos y adelantó que el barrio Kilómetro 17 será el próximo.",
+   "cuerpo": [
+    "El secretario de Infraestructura, Obras y Servicios Públicos de Comodoro Rivadavia, Marcelo Solohaga, informó que entre 2024 y lo que va de 2026 el Municipio invirtió $8.928.004.868,65 en obras de gas natural, con recursos propios.",
+    "Según detalló, se colocaron 22.368 metros de cañerías y se benefició a más de 4.000 vecinos, con más de 1.000 nuevos usuarios regularizados. La inversión fue de $5.599 millones en 2024, $2.271 millones en 2025 y $1.056 millones en 2026.",
+    "Hubo obras en la zona norte (Gesta de Malvinas, Restinga Alí, Standart Norte, Don Bosco, René Favaloro, Bella Vista Norte, Saavedra, General Mosconi y 25 de Mayo) y en la zona sur (Acceso Sur, Abel Amaya, Stella Maris, Máximo Abásolo, Isidro Quiroga, Bella Vista Sur, Cordón Forestal y Cañadón La Francesa). En el Cordón Forestal, la red llegó a 77 familias.",
+    "Para lo que viene, el Municipio ya tiene el proyecto definitivo de Camuzzi para el barrio Kilómetro 17: la primera etapa demandará más de $2.000 millones de fondos propios, beneficiará a más de un centenar de vecinos y empezaría antes de fin de año. \"Es un esfuerzo inmenso el que se ha realizado hasta ahora, y estamos comprometidos a llegar a completar la totalidad del plan\", afirmó Solohaga."
+   ],
+   "foto": "obra",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/solohaga-detallo-las-obras-de-gas-del-municipio-mas-de-8-900-millones-invertidos-con-fondos-propios.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428527/policiales/_murio_un_dirigente_de_ate_madryn_en_un_accidente_en_la_pampa",
-  "https://www.diariojornada.com.ar/428531/magazine/hallaron_sin_vida_a_una_monja_y_a_una_nina_en_el_rio_anisacate",
-  "https://www.diariojornada.com.ar/428534/internacional/crece_la_cifra_de_muertos_en_ecuador_por_las_lluvias_provocadas_por_el_nino",
-  "https://www.adnsur.com.ar/nam/pastel-frio-de-salmon-y-pan-de-molde--el-entrante-que-se-arma-sin-horno_a6b12833afb2f2a8cca408922",
-  "https://www.elchubut.com.ar/regionales/2026-12-10-10-58-0-sesiona-la-legislatura-de-chubut",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-10-10-45-0-profundo-pesar-por-la-muerte-de-julio-belascuen-referente-de-ate-en-puerto-madryn",
-  "https://www.eldiarioweb.com/2026/12/las-leonas-le-ganaron-a-china-en-el-debut-de-la-fih-pro-league-2026-2027/",
-  "https://www.madrynahora.com/chubut/pami-trelew-retomo-la-atencion-tras-el-robo-de-cables-que-dejo-sin-luz-a-la-agencia/",
-  "https://www.madrynahora.com/puerto-madryn/un-dirigente-de-ate-salud-de-madryn-murio-en-un-accidente-sobre-la-ruta-22/",
-  "https://canal12web.com/tragedia-en-la-ruta-22-un-reconocido-vecino-de-puerto-madryn-murio-tras-un-violento-choque/",
-  "https://canal12web.com/criptomonedas-como-funciona-el-nuevo-dinero-y-que-hay-que-saber-antes-de-invertir/",
-  "https://canal12web.com/murio-julio-belascuen-el-reconocido-dirigente-de-ate-salud-de-madryn-en-un-choque-fatal-en-la-pampa/",
-  "https://canal12web.com/ajedrez-gran-cosecha-de-resultados-para-uzcudun-y-loskin-en-chile/",
-  "https://cholilaonline.ar/2026/12/tension-entre-milei-y-la-uca-la-cupula-adelanto-una-reunion-clave.html",
-  "https://cholilaonline.ar/2026/12/fuerte-advertencia-de-los-rectores-a-milei-no-discutimos-bajo-extorsion.html",
-  "https://cholilaonline.ar/2026/12/milei-fulmino-a-lula-en-redes-lo-acuso-de-campana-sucia-e-infiltrados.html",
-  "https://cholilaonline.ar/2026/12/universidades-en-alerta-el-cin-nego-oferta-y-exige-cumplir-la-ley.html"
+  "https://www.diariojornada.com.ar/428539/magazine/la_hortensia_de_649_petalos_que_homenajea_a_los_caidos_en_malvinas",
+  "https://www.diariojornada.com.ar/428536/politica/universidades_atentas_al_debate_en_el_senado_del_presupuesto_2027",
+  "https://www.diariojornada.com.ar/428537/magazine/otro_dia_de_alertas_por_tormentas_en_nueve_provincias_agentinas",
+  "https://www.opisantacruz.com.ar/2026/12/10/urgente-maximiliano-adrian-velazquez-kruger-denunciado-y-allanado-en-el-pami-fue-encontrado-muerto-y-se-investigan-las-causas/",
+  "https://www.elchubut.com.ar/regionales/2026-12-10-11-37-0-emitieron-un-alerta-amarilla-por-tormentas-para-este-jueves-en-chubut-que-zonas-seran-afectadas",
+  "https://www.elchubut.com.ar/nacionales/2026-12-10-11-36-0-banda-registrada-pepo-lara-y-jorge-utges-volvieron-a-cantar-juntos-despues-de-16-anos-y-recordaron-su-historia-con-chubut",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-10-11-10-0-corte-de-energia-programado-en-zona-norte-de-la-ciudad",
+  "https://www.madrynahora.com/chubut/alerta-amarilla-por-tormentas-en-chubut-advierten-por-lluvias-intensas-granizo-y-fuertes-rafagas/",
+  "https://canal12web.com/faustino-oro-esta-ante-una-oportunidad-historica-busca-convertirse-en-el-campeon-argentino-mas-joven/",
+  "https://canal12web.com/presentaron-en-chubut-una-guia-para-acompanar-a-victimas-de-hechos-viales-y-violentos/",
+  "https://canal12web.com/el-gobierno-habilito-la-publicacion-de-los-resultados-de-las-pruebas-aprender-escuela-por-escuela/",
+  "https://cholilaonline.ar/2026/12/dolor-en-puerto-madryn-murio-un-enfermero-en-un-choque-en-ruta-22.html"
  ]
 }
