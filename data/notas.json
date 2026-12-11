@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "tetraton-gaiman-20-diciembre",
+   "fecha": "2026-12-10T21:06:42-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "El Tetratlón de Gaiman se corre el domingo 20 con epicentro en el Club Camwy",
+   "bajada": "La competencia combina natación, canotaje, mountain bike y pedestrismo, con categorías Élite y Promocionales.",
+   "cuerpo": [
+    "El domingo 20 de diciembre, desde las 10, se disputará una nueva edición del Tetratlón Gaiman 2026, con epicentro en las instalaciones del Club Camwy Kayak de Gaiman.",
+    "Las pruebas serán 1 kilómetro de natación, 2 o 3 kilómetros de canotaje según la categoría, 15 kilómetros de mountain bike y 4 kilómetros de pedestrismo. Habrá categorías Élite y Promocionales, en ramas masculina, femenina y mixta.",
+    "La inscripción cuesta 20.000 pesos por participante y se abona por transferencia a la cuenta que informa la organización."
+   ],
+   "arte": "valle",
+   "tema": "Tetratlón Gaiman",
+   "sinFoto": true
+  },
+  {
+   "id": "olimpiadas-tercera-edad-madryn-marzo-2027",
+   "fecha": "2026-12-10T21:06:41-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Vuelven las Olimpiadas Nacionales de la Tercera Edad a Puerto Madryn en marzo de 2027",
+   "bajada": "Se realizarán del 7 al 13 de marzo y reunirán a jubilados y pensionados de distintos puntos del país.",
+   "cuerpo": [
+    "El Centro de Jubilados y Pensionados de Puerto Madryn lanzó una nueva edición de las Olimpiadas Nacionales para la Tercera Edad, que se disputarán del 7 al 13 de marzo de 2027.",
+    "El anuncio estuvo a cargo de la presidenta de la institución, Susana Sayhueque, acompañada por el viceintendente Martín Ebene, la directora de la Tercera Edad, Marta Rivas, y el presidente del Consejo Provincial del Adulto Mayor, Oscar Furci, entre otros funcionarios y representantes de centros de jubilados.",
+    "Sayhueque explicó que la propuesta busca reunir a personas de todo el país, generar espacios de integración y demostrar que \"el entusiasmo, la alegría y las ganas de participar no tienen límite de edad\". Aseguró que quieren que sea \"una verdadera celebración de la vida\" y convocó a instituciones y delegaciones a sumarse."
+   ],
+   "arte": "mar",
+   "tema": "Tercera Edad"
+  },
+  {
    "id": "incendio-chacra-131-trelew-quema-basura",
    "fecha": "2026-12-10T20:07:33-03:00",
    "sec": "policiales",
@@ -1333,35 +1364,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "tasa-aeroportuaria-dolarizada-143",
-   "fecha": "2026-12-10T01:06:42-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "Rige la dolarización de la tasa aeroportuaria de cabotaje: sube 143%",
-   "bajada": "La Tasa de Uso de Aeroestación pasa de $5.685 a US$9 por pasajero embarcado, según la Resolución 87/2026 publicada en el Boletín Oficial.",
-   "cuerpo": [
-    "El Gobierno nacional oficializó la dolarización de la Tasa de Uso de Aeroestación (TUA) para vuelos de cabotaje. El valor pasa de $5.685, unos US$3,70, a US$9 por pasajero embarcado, un aumento del 143%, y rige en vísperas de la temporada de vacaciones de verano.",
-    "Las nuevas tarifas se aplican a todos los vuelos nacionales con salida programada a partir de las 00:00 de este miércoles 9 de diciembre de 2026. La resolución definió el alcance del nuevo cuadro tarifario tras reuniones entre el ORSNA, Aeropuertos Argentina 2000 y Aerolíneas Argentinas.",
-    "Para resguardar a quienes compraron pasajes antes de la actualización, la norma fijó un criterio de protección de derechos respecto de los billetes ya emitidos."
-   ],
-   "arte": "ciudad",
-   "tema": "Tasa aeroportuaria"
-  },
-  {
-   "id": "choque-auto-moto-puerto-madryn",
-   "fecha": "2026-12-10T01:06:41-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: dos heridos graves tras un choque entre un auto y una moto",
-   "bajada": "El impacto ocurrió en la esquina de Reconquista y Estivariz; los ocupantes de la moto fueron derivados al Hospital Isola.",
-   "cuerpo": [
-    "Un automóvil Nissan Versa y una motocicleta Motomel Skua chocaron en una esquina de Puerto Madryn. El auto circulaba por la calle Reconquista de sur a norte y la moto por Estivariz de oeste a este, y ambos vehículos colisionaron en la intersección.",
-    "Los dos ocupantes de la moto salieron despedidos hacia la calzada y sufrieron lesiones graves. Fueron asistidos en el lugar y trasladados de urgencia al Hospital Isola. Personal de Tránsito le realizó al conductor del auto el test de alcoholemia, que dio negativo."
-   ],
-   "arte": "ruta",
-   "tema": "Seguridad vial"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
