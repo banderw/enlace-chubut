@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "centro-cultural-provincial-dos-muestras",
+   "fecha": "2026-12-11T03:07:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Centro Cultural Provincial de Rawson cierra el año con dos muestras",
+   "bajada": "Se inauguraron \"Monupetrel: lo que aún resiste\", de Gilda Sandiano, y una exposición con obras de la Pinacoteca Provincial. Se pueden visitar todo diciembre.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través de la Subsecretaría de Cultura, inauguró dos muestras en el Centro Cultural Provincial de Rawson y así cerró el Calendario Anual de Exposiciones 2026.",
+    "En el Salón de las Industrias Culturales quedó abierta la muestra pictórica \"Monupetrel: lo que aún resiste\", de la artista Gilda Sandiano. Con óleo, dibujo, grafito y grabado, la propuesta pone en valor al Petrel Gigante del Sur, ave marina declarada Monumento Natural en Chubut, y reflexiona sobre las amenazas que enfrenta su entorno. En la apertura hubo un show musical de Canto Rodado, conjunto liderado por Gustavo Imusa.",
+    "La otra exposición, \"Patrimonio Artístico Provincial\", reúne obras de la Pinacoteca Provincial seleccionadas por el Departamento de Artes Visuales. El director general del centro, Christian Mistó, explicó que son obras premiadas en distintas ediciones de los Salones Provinciales de Artes Visuales y dijo: \"Esta oportunidad es para poder volver a ver esas obras que por ahí están guardadas bastante tiempo\".",
+    "Mistó adelantó además que en diciembre se lanzará una convocatoria para artistas emergentes. Las muestras están abiertas de lunes a viernes, de 8 a 19, con entrada libre y gratuita."
+   ],
+   "arte": "escenario",
+   "tema": "Arte y cultura"
+  },
+  {
+   "id": "farmacia-mutual-sec-trelew",
+   "fecha": "2026-12-11T03:07:18-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew habilitó una farmacia mutual del gremio de Comercio en Mitre y Gales",
+   "bajada": "La Municipalidad publicó en el Boletín Oficial la excepción a la distancia mínima de 400 metros entre farmacias para que la mutual AMECYS, impulsada por el SEC, abra su local.",
+   "cuerpo": [
+    "La Municipalidad de Trelew publicó en el Boletín Oficial la excepción a la normativa que fija una distancia mínima de 400 metros entre farmacias. La medida permite avanzar con la apertura de una farmacia de la mutual AMECYS, impulsada por el Sindicato de Empleados de Comercio (SEC).",
+    "El local está proyectado en la esquina de Mitre y Gales, donde hoy funciona la mutual del gremio. El objetivo es ofrecer medicamentos a precios más accesibles para los afiliados y para trabajadores de otros gremios que tienen convenio con la entidad.",
+    "La iniciativa había sido analizada semanas atrás en una reunión entre el dirigente sindical Béliz y concejales de Trelew. Allí se explicó que el esquema permitiría conseguir mejores condiciones de compra y aprovechar beneficios impositivos propios de este tipo de entidades. Según las estimaciones del SEC, los medicamentos podrían venderse hasta un 30% más baratos."
+   ],
+   "arte": "ciudad",
+   "tema": "Farmacia mutual",
+   "lugar": "lead"
+  },
+  {
    "id": "cine-ypf-kilometro-3-reabre",
    "fecha": "2026-12-11T02:06:47-03:00",
    "sec": "cuenca",
@@ -231,8 +263,7 @@
     "\"La Patagonia nunca tuvo un equipo en la Liga Profesional, sería un hecho inédito\", señaló Sastre sobre lo que está en juego."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lead"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "clausura-cancha-general-saavedra-pirotecnia",
@@ -1342,36 +1373,6 @@
    ],
    "arte": "meseta",
    "tema": "Solidaridad"
-  },
-  {
-   "id": "trelew-pago-anual-anticipado-2027",
-   "fecha": "2026-12-10T07:06:30-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: alta concurrencia por el Pago Anual Anticipado 2027 con 30% de descuento",
-   "bajada": "El beneficio alcanza a los impuestos Automotor e Inmobiliario y estará vigente hasta el 31 de diciembre.",
-   "cuerpo": [
-    "El Área de Rentas de la Municipalidad de Trelew recibe una gran cantidad de contribuyentes que eligen el Pago Anual Anticipado 2027, que da un 30% de descuento en los impuestos Automotor e Inmobiliario al abonar todo el período fiscal próximo.",
-    "El beneficio rige hasta el 31 de diciembre. Además, se puede financiar el importe en hasta 12 cuotas sin interés con Patagonia 365 del Banco del Chubut, y también se puede pagar con Mercado Pago ingresando con el DNI desde la aplicación, o por los demás medios habilitados.",
-    "Para acceder, los contribuyentes deben tener al día el impuesto del período fiscal 2026. Quienes tengan cuotas pendientes pueden regularizar su situación antes para acceder al descuento."
-   ],
-   "arte": "ciudad",
-   "tema": "Impuestos Trelew"
-  },
-  {
-   "id": "portico-acceso-norte-trelew",
-   "fecha": "2026-12-10T06:06:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Comenzó la construcción del nuevo pórtico de acceso norte a Trelew",
-   "bajada": "La estructura, que podrá incorporar una lectora de patentes y un radar de velocidad, forma parte de la etapa final de la autovía entre Trelew y Puerto Madryn.",
-   "cuerpo": [
-    "Avanza la construcción del nuevo pórtico en el acceso norte de Trelew, sobre la Ruta Nacional 3. Fue proyectado para sumar a futuro una lectora de patentes y un radar de velocidad, herramientas pensadas para identificar vehículos y controlar la circulación.",
-    "Vialidad Nacional aclaró que la instalación y el uso de esos dispositivos dependerán de las autorizaciones correspondientes.",
-    "La obra integra la etapa final de la autovía que une Trelew con Puerto Madryn, donde también se trabaja sobre la calzada, la rotonda y los ingresos a distintos sectores de la ciudad. El nuevo pórtico reemplazará al antiguo portal de hormigón que se retiró en octubre, durante el avance de la autovía."
-   ],
-   "arte": "ruta",
-   "tema": "Autovía Trelew-Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
