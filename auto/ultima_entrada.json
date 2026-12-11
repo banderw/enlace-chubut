@@ -1,121 +1,93 @@
 {
  "notas": [
   {
-   "id": "las-plumas-replica-chubutisaurus",
-   "sec": "turismo",
-   "ciudad": "Las Plumas",
-   "tema": "Valle de Gondwana",
-   "gacetilla": true,
-   "titulo": "Las Plumas ya tiene su réplica del Chubutisaurus y suma un atractivo al Corredor Valle de Gondwana",
-   "bajada": "El gobernador Ignacio Torres y el intendente Sergio Bowman acompañaron la incorporación de la escultura del dinosaurio, que busca potenciar el turismo en la Meseta Central.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres, junto al intendente de Las Plumas, Sergio Bowman, acompañó este viernes la incorporación de una réplica del Chubutisaurus insignis, un gran dinosaurio herbívoro cuyos restos fósiles fueron hallados en el centro de la provincia.",
-    "La escultura forma parte de una iniciativa del Ministerio de Turismo que integra los atractivos geológicos, paleontológicos, naturales y culturales del Corredor Turístico Valle de Gondwana. Participa como institución científica de referencia el Museo Paleontológico Egidio Feruglio de Trelew, y el plan prevé más réplicas, señalética, espacios de interpretación y miradores.",
-    "\"Chubut tiene un patrimonio paleontológico de enorme valor científico y turístico que tenemos que seguir potenciando\", dijo Torres, quien planteó que los pueblos del interior se integren a un circuito que invite a recorrer la provincia de costa a cordillera.",
-    "El corredor reúne a Rawson, Trelew, Gaiman, Dolavon, 28 de Julio, Dique Florentino Ameghino, Las Plumas, Los Altares, Paso de Indios, Cerro Cóndor, Paso del Sapo, Gualjaina y Esquel. En julio se había instalado en Los Altares una réplica del Tyrannotitan chubutensis."
-   ],
-   "foto": "arqueologia",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "meseta",
-   "origen": "https://noticias.chubut.gob.ar/gacetilla/5991"
-  },
-  {
-   "id": "senadoras-informe-anual-legislatura",
+   "id": "paso-de-indios-90-anos-torres-parque-solar",
    "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Legislatura",
-   "titulo": "Las senadoras Terenzi y Cristina presentaron su informe anual ante la Legislatura del Chubut",
-   "bajada": "La sesión especial, presidida por el vicegobernador Gustavo Menna, cumple con un mandato de la Constitución provincial recuperado en 2024 tras 28 años.",
+   "gacetilla": true,
+   "ciudad": "Paso de Indios",
+   "tema": "Paso de Indios",
+   "lugar": "lead",
+   "titulo": "Torres encabezó los 90 años de Paso de Indios con viviendas, convenios de obras y el anuncio del parque solar",
+   "bajada": "El gobernador entregó viviendas y aportes a instituciones y firmó convenios para nuevas obras. Confirmó que la semana próxima comienza el parque solar que abastecerá a toda la localidad.",
    "cuerpo": [
-    "La Legislatura del Chubut realizó este viernes una sesión especial para recibir los informes anuales de actuación parlamentaria de las senadoras nacionales Edith Terenzi y Andrea Cristina, en cumplimiento del artículo 135, inciso 24, de la Constitución provincial. La sesión fue presidida por el vicegobernador Gustavo Menna.",
-    "Cristina recordó que esta obligación no se cumplió durante 28 años y sostuvo que, con esta tercera presentación, \"esta rendición de cuentas se ha consolidado como una práctica institucional\". Terenzi, por su parte, pidió darle continuidad: \"No deberíamos discontinuarlo por ninguna razón\".",
-    "El senador nacional Carlos Linares no asistió: envió una nota al vicegobernador en la que anticipó su ausencia."
+    "El gobernador Ignacio Torres presidió este viernes el acto central por el 90° aniversario de Paso de Indios, realizado en el Gimnasio Municipal. Lo acompañaron el intendente Héctor Méndez, ministros y funcionarios provinciales, además de intendentes, jefes comunales, concejales, integrantes de la Policía y de los Bomberos Voluntarios, docentes y vecinos.",
+    "Durante los festejos se entregaron viviendas y aportes a instituciones locales, y se firmaron convenios para ejecutar nuevas obras habitacionales, pavimento y la segunda etapa de ampliación del cuartel de Bomberos Voluntarios.",
+    "Torres confirmó que la próxima semana comenzarán los trabajos del parque solar y sostuvo que Paso de Indios será \"el primer pueblo de toda la Patagonia íntegramente sustentable\", donde no se cortará más la luz. Aseguró que la obra dará empleo a trabajadores de la propia localidad.",
+    "El mandatario también anunció que el pueblo tendrá una réplica de dinosaurio como parte del Corredor Turístico Valle de Gondwana, y que junto con la comunidad, el sector privado y la Fundación Banco del Chubut se hará un museo para la localidad. Además, destacó el convenio con la Universidad del Chubut y la Universidad Siglo 21 para que los egresados del secundario estudien a distancia con becas sin dejar su pueblo."
    ],
-   "foto": "legislatura",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-11-15-29-0-la-legislatura-del-chubut-recibio-el-informe-anual-de-las-senadoras-de-la-provincia"
+   "foto": "viviendas",
+   "arte": "meseta",
+   "foto_url": "https://noticias.chubut.gob.ar/uploads/1797019530WhatsApp%20Image%202026-12-11%20at%2017.01.31.jpeg",
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/5994"
   },
   {
-   "id": "doradillo-servicoop-menos-cortes-agua",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Servicio de agua",
-   "titulo": "El Doradillo tendrá un 60% menos de cortes de agua tras obras de Servicoop",
-   "bajada": "La asociación vecinal y el Consejo de Administración de la cooperativa acordaron conformar mesas de trabajo conjuntas.",
-   "cuerpo": [
-    "Autoridades de la Asociación Vecinal del parque agroecológico El Doradillo se reunieron con el Consejo de Administración de Servicoop para empezar a coordinar gestiones conjuntas y conformar mesas de trabajo entre referentes barriales, consejeros y equipos técnicos.",
-    "La presidenta de la asociación, Roxana Glassie, explicó que las obras de la cooperativa permitirán que el barrio tenga el mismo Plan Verano que el resto de la ciudad: \"tendremos un 60% menos de cortes respecto de años anteriores\". También se informó sobre el plan de contingencia del punto de abastecimiento seguro para el caso de que coincidan un corte de agua y un incendio.",
-    "El presidente de la cooperativa, Jorge Ferrari, dijo que se está \"conformando una red de trabajo conjunto con los distintos referentes barriales\" para abordar los servicios esenciales. Los vecinos pidieron que estos encuentros continúen."
-   ],
-   "foto": "agua",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "mar",
-   "origen": "https://www.diariojornada.com.ar/428615/magazine/el_doradillo_haran_obras_para_reducir_un_60_los_cortes_de_agua"
-  },
-  {
-   "id": "lattanzio-pedido-informes-pecom",
-   "sec": "cuenca",
+   "id": "balearon-hombre-cuello-maximo-abasolo",
+   "sec": "policiales",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "PECOM",
-   "titulo": "Lattanzio pidió informes al Municipio por los controles ambientales sobre PECOM",
-   "bajada": "El concejal planteó que no hay información sobre los análisis realizados y cuestionó qué se hizo para prevenir el incendio y el derrame.",
+   "tema": "Policiales",
+   "lugar": "lado",
+   "titulo": "Comodoro: un hombre de 29 años recibió un disparo en el cuello en el barrio Máximo Abásolo",
+   "bajada": "La herida fue superficial y el hombre está fuera de peligro. Dijo que no quiere iniciar acciones legales, pero la Policía y la Fiscalía siguen investigando.",
    "cuerpo": [
-    "El concejal Lattanzio presentó un pedido de informes, que tuvo respaldo unánime del Concejo Deliberante de Comodoro, para que la Secretaría de Gobierno detalle los controles ambientales realizados en las instalaciones de PECOM antes del incendio y el derrame.",
-    "El texto consulta si la empresa tenía habilitación ambiental vigente, estudio de impacto aprobado y plan de gestión ambiental; si el Municipio sabía del acopio de sustancias químicas al aire libre y de la cantidad de tambores; y si existían obras de contención para evitar que una fuga llegara al sistema pluvial y al mar. También pide datos sobre inspecciones, intimaciones o sanciones previas.",
-    "\"No hay información sobre los análisis que se han hecho y sobre cómo sucedió el hecho\", afirmó el edil, que consideró que no había infraestructura adecuada para contener un derrame. Ahora esperan la respuesta formal del área municipal."
+    "Un hombre de 29 años recibió un disparo en el cuello el miércoles a la noche, alrededor de las 21, en la calle Ignacio Rucci del barrio Máximo Abásolo de Comodoro Rivadavia, frente a la Escuela N° 160.",
+    "Según su relato a la Policía, un hombre y una mujer bajaron de un Peugeot 208 blanco y lo golpearon; la mujer sacó un arma negra y disparó. El herido escapó hasta la casa de un vecino, que lo llevó en su auto al Hospital Regional, donde constataron que la lesión era superficial y no comprometía órganos internos.",
+    "La Comisaría Seccional Séptima intervino con conocimiento del Ministerio Público Fiscal. El damnificado dijo desconocer los motivos del ataque y no tiene intención de iniciar acciones legales, aunque las actuaciones continúan para dar con la pareja del auto blanco. Hasta el momento no hay detenidos."
    ],
-   "foto": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "petroleo",
-   "origen": "https://cholilaonline.ar/2026/12/concejo-comodoro-pedido-informes-lattanzio-controles-ambientales-pecom.html"
+   "foto": "policia",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/11/balearon-en-el-cuello-a-un-hombre-en-comodoro-rivadavia/"
   },
   {
-   "id": "luis-garcia-final-deportivo-madryn-colon",
-   "sec": "deportes",
+   "id": "madryn-demorados-intento-robo-moto-jubilado",
+   "sec": "policiales",
    "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Luis García palpitó la final con Colón: \"Nos preparábamos para llegar a una final y acá estamos\"",
-   "bajada": "El DT de Deportivo Madryn, de 38 años, disputará su segunda final por el ascenso a Primera, con ida en Santa Fe y revancha en Puerto Madryn.",
+   "tema": "Policiales",
+   "titulo": "Madryn: demoraron a dos hombres por intentar robar la moto de un jubilado de 72 años",
+   "bajada": "El Centro de Monitoreo alertó a la Policía de madrugada. Los sospechosos, de 18 y 28 años, fueron interceptados en bicicleta a pocas cuadras.",
    "cuerpo": [
-    "A los 38 años, Luis García afronta uno de los desafíos más importantes de su carrera: dirige a Deportivo Madryn en la final por el segundo ascenso a Primera División ante Colón de Santa Fe, tres temporadas después de la que jugó con Deportivo Maipú de Mendoza. Para la institución chubutense es además una chance de revancha tras las dos definiciones perdidas el año pasado.",
-    "\"La diferencia está en la experiencia. Ese era mi primer año dirigiendo\", dijo. \"Esta institución viene jugando finales, tiene un plantel de jerarquía. Cuando llegué lo dije: nos preparábamos para llegar a una final y acá estamos\".",
-    "Enfrente estará el equipo de Iván Delfino, un rival al que definió como \"muy duro\". La ida se jugará ante más de 30.000 simpatizantes de Colón, algo que García ve como \"un factor más motivacional que negativo\", y la serie se cerrará en casa."
+    "Dos hombres de 18 y 28 años fueron demorados en la madrugada de este viernes en Puerto Madryn, investigados por el intento de robo de la motocicleta de un jubilado de 72 años. A las 3:15, el Centro de Monitoreo advirtió que dos sujetos manipulaban una moto en la calle García Sainz al 1300.",
+    "La Policía encontró una Motomel C110DLX abandonada junto a un carro de madera, con el carenado violentado y los cables de encendido dañados. Tras un rastrillaje, interceptó a los dos hombres que circulaban en bicicleta en García Sainz y Corrientes.",
+    "El dueño contó que había visto la moto por última vez en su patio a la 1 y que a las 3 ya no estaba. Una vecina de 25 años dijo haber visto a dos hombres sobre el rodado intentando ponerlo en marcha. El fiscal dispuso el arresto preventivo de ambos mientras se revisan cámaras de seguridad de la zona."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://cholilaonline.ar/2026/12/luis-garcia-palpito-la-final-de-deportivo-madryn.html"
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.madrynahora.com/puerto-madryn/inseguridad-en-madryn-ahora-la-victima-fue-un-jubilado-de-72-anos-al-que-le-sacaron-la-moto-de-su-propia-casa/"
   },
   {
-   "id": "conesa-subcampeona-sudamericano-u18",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "tema": "Atletismo",
-   "titulo": "Olivia Conesa fue subcampeona de 100 metros en el Sudamericano U18 de Cuenca",
-   "bajada": "La atleta chubutense bajó su marca personal con 11.61 en un histórico 1-2 argentino; Valentino Bonelli, de Rada Tilly, competirá este sábado en los 800 metros.",
+   "id": "registro-civil-operativo-28-de-julio",
+   "sec": "ultimas",
+   "ciudad": "28 de Julio",
+   "tema": "Registro Civil",
+   "titulo": "El Registro Civil hará un operativo de DNI y pasaporte en 28 de Julio el miércoles 16",
+   "bajada": "La jornada será de 9 a 13 en Desarrollo Social de la Municipalidad, para evitar traslados a los vecinos.",
    "cuerpo": [
-    "La chubutense Olivia Conesa, de 16 años, fue subcampeona en los 100 metros llanos del Sudamericano U18 que se disputa en Cuenca, Ecuador. Bajó su marca personal con 11.61 en una prueba que terminó en un histórico 1-2 argentino: ganó la bonaerense Julieta Telias con 11.58, nuevo récord argentino de la categoría, que superó el de 11.65 que tenía la propia Conesa desde septiembre.",
-    "Las argentinas dominaron la prueba por delante de la chilena Roxana Ramírez (11.76). Conesa llega de una temporada formidable y fue elegida la mejor atleta argentina U18 de 2026 en la votación del público impulsada por la CADA.",
-    "El otro chubutense en el torneo es el radatilense Valentino Bonelli, que este sábado a las 11.40 (hora argentina) buscará meterse en la final de los 800 metros, prevista para el domingo."
+    "El Gobierno del Chubut realizará el miércoles 16 de diciembre una jornada de documentación en 28 de Julio, impulsada por el Ministerio de Gobierno a través del Registro Civil provincial.",
+    "Será de 9 a 13 en las instalaciones de Desarrollo Social de la Municipalidad, en la chacra 338, sobre la Ruta Provincial N° 7. Los vecinos podrán tramitar el DNI y el pasaporte.",
+    "La iniciativa busca acercar los servicios de documentación a las localidades y parajes de la provincia, reduciendo tiempos, gastos y traslados para las familias."
    ],
-   "foto": "corredores",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428619/deportes/olivia_conesa_subcampeona_en_cuenca_en_un_historico_12_argentino"
+   "foto": null,
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-11-15-13-0-el-registro-civil-de-chubut-realizara-un-operativo-de-dni-y-pasaporte-en-28-de-julio"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428620/politica/militante_de_lla_con_una_motosierra_amenazo_a_manifestantes",
-  "https://www.diariojornada.com.ar/428618/politica/las_universidades_rechazaron_la_oferta_presupuestaria_del_gobierno_",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-15-34-0-torres-puso-en-valor-el-potencial-turistico-de-la-meseta-central-con-una-nueva-replica-de-dinosaurio-en-las-plumas",
-  "https://www.elchubut.com.ar/nota/2026-12-11-15-33-0-matias-biscay-fue-presentado-como-nuevo-dt-de-huracan",
-  "https://www.elchubut.com.ar/nota/2026-12-11-15-29-0-faustino-oro-se-convirtio-en-el-campeon-argentino-mas-joven-de-la-historia",
-  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-bajo-del-auto-de-su-pareja-y-fue-atropellada-al-dar-marcha-atras/",
-  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-balacera-en-el-barrio-mapu-ngefu-dejo-a-dos-jovenes-baleados-y-operados/",
-  "https://canal12web.com/torres-anuncio-mas-de-950-viviendas-en-chubut-quienes-podran-acceder-y-que-localidades-seran-beneficiadas/",
-  "https://canal12web.com/argentina-ya-conoce-sus-rivales-para-el-mundial-femenino-2027-compartira-grupo-con-espana/",
-  "https://canal12web.com/el-torneo-argentino-del-interior-se-suma-al-calendario-del-futbol-argentino-en-2027/",
-  "https://canal12web.com/las-senadoras-terenzi-y-cristina-presentaron-su-informe-anual-ante-la-legislatura-y-destacaron-la-rendicion-de-cuentas/",
-  "https://cholilaonline.ar/2026/12/desde-el-fondo-del-mar-serie-vida-submarina-llega-a-flow.html",
-  "https://cholilaonline.ar/2026/12/lobo-marino-muerto-barrio-stella-maris-comodoro-causas.html"
+  "https://www.diariojornada.com.ar/428621/magazine/discapacidad_gaiman_realizo_la_prueba_piloto_del_kit_de_accesibilidad_electoral",
+  "https://www.diariojornada.com.ar/428625/politica/senadoras_presentaron_su_informe_anual_a_los_diputados_",
+  "https://www.diariojornada.com.ar/428623/magazine/instalaron_una_nueva_replica_de_dinosaurio_en_las_plumas",
+  "https://www.diariojornada.com.ar/428622/genero/ofrecen_recompensa_de_8_millones_por_una_mujer_desaparecida",
+  "https://www.elchubut.com.ar/regionales/2026-12-11-15-39-0-chubut-y-unicef-distinguieron-a-municipios-y-comunas-por-sus-avances-en-politicas-publicas-de-ninez-y-adolescencia",
+  "https://www.elchubut.com.ar/nota/2026-12-11-15-22-0-las-leonas-golearon-a-gran-bretana-y-pisan-fuerte-en-la-pro-league",
+  "https://www.elchubut.com.ar/nota/2026-12-11-15-12-0-river-y-rosario-central-se-enfrentan-en-la-gran-final-del-torneo-clausura",
+  "https://www.madrynahora.com/chubut/torres-inauguro-una-replica-del-chubutisaurus-en-las-plumas-para-impulsar-el-turismo-en-la-meseta-central/",
+  "https://canal12web.com/milei-a-un-paso-de-evitar-ser-investigado-por-el-caso-libra-casacion-aparto-definitivamente-a-los-querellantes/",
+  "https://canal12web.com/aguinaldo-de-diciembre-2026-en-que-gastaran-los-argentinos-el-dinero-extra/",
+  "https://canal12web.com/se-hacia-llamar-como-un-personaje-de-gta-vi-y-termino-detenido-tras-una-serie-de-robos-y-allanamientos/",
+  "https://canal12web.com/encontraron-sin-vida-a-un-hombre-de-33-anos-que-era-buscado-en-comodoro-rivadavia/",
+  "https://cholilaonline.ar/2026/12/orgullo-en-madryn-17-trabajadores-pesqueros-terminaron-la-primaria.html",
+  "https://cholilaonline.ar/2026/12/vivir-gratis-en-bariloche.html",
+  "https://cholilaonline.ar/2026/12/acciones-argentinas-vuelven-a-atraer-a-inversores.html",
+  "https://cholilaonline.ar/2026/12/provincia-depositara-el-pago-del-medio-aguinaldo-el-proximo-viernes-18-de-diciembre.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5993"
  ]
 }
