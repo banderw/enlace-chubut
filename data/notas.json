@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "paso-de-indios-90-aniversario",
+   "fecha": "2026-12-11T04:06:34-03:00",
+   "sec": "ultimas",
+   "ciudad": "Paso de Indios",
+   "titulo": "Paso de Indios celebra sus 90 años con un acto al que asistirá el gobernador Torres",
+   "bajada": "El pueblo de la meseta festeja su aniversario con asado popular, reconocimientos y homenajes en el Gimnasio Municipal, a partir de las 11.",
+   "cuerpo": [
+    "Paso de Indios celebra este viernes su 90º aniversario con un asado popular, reconocimientos y homenajes. El acto principal comenzará a las 11 en el Gimnasio Municipal de la localidad.",
+    "Según se anunció, el gobernador Ignacio Torres estará presente y acompañará al intendente Héctor Eduardo Méndez. El pueblo está a 350 kilómetros de Trelew.",
+    "A lo largo de su historia tuvo varios nombres: Santa María de los Indios, Manantiales, Paso de los Indios, La Herrería y el actual. Todavía se lo conoce como La Herrería, en recuerdo del pionero Teodoro Strobl, a quien el principal monumento de la localidad, ubicado en el acceso al pueblo e inaugurado en 2013, rinde homenaje.",
+    "Cada año la localidad también homenajea a los peones rurales y, en marzo, realiza la Fiesta Nacional del Peón Rural."
+   ],
+   "arte": "meseta",
+   "tema": "Aniversarios"
+  },
+  {
    "id": "centro-cultural-provincial-dos-muestras",
    "fecha": "2026-12-11T03:07:19-03:00",
    "sec": "ultimas",
@@ -1358,21 +1374,6 @@
    "arte": "cancha",
    "tema": "Tiro deportivo",
    "sinFoto": true
-  },
-  {
-   "id": "viaje-solidario-el-canquel-sierra-mora",
-   "fecha": "2026-12-10T07:06:31-03:00",
-   "sec": "ultimas",
-   "ciudad": "Los Altares",
-   "titulo": "Un vecino de Trelew llevó ayuda a una familia que vive aislada en Sierra Mora",
-   "bajada": "Nelson Sifuentes viajó a El Canquel, 160 kilómetros al sur de Los Altares, con alimentos, colchones y ropa recolectados en Trelew y la zona.",
-   "cuerpo": [
-    "Nelson Sifuentes, empleado de un supermercado de Trelew, aprovechó su franco para hacer un nuevo viaje solidario al interior de la provincia. Esta vez llegó a El Canquel, en Sierra Mora, a 160 kilómetros al sur de Los Altares, para asistir a la familia Arismendi, cinco hermanos que eligieron seguir viviendo en el campo.",
-    "Llegó con la camioneta de Alejandro Aguilar, de Los Altares, tras casi cuatro horas de viaje por caminos vecinales y huellas. Llevaron alimentos no perecederos, harina, verduras, aceite, fideos, huevos, colchones, golosinas, ropa y calzado. La ayuda se juntó gracias a la Feria Solidaria de Trelew, compañeros de trabajo, amigos y vecinos de Trelew y Gaiman.",
-    "Sifuentes contó que piensa repetir el viaje cada cuatro meses. Antes del invierno, el jefe comunal de Los Altares, Alejandro Sandoval, gestionó un panel solar que se instaló en la casa de la familia: hoy tienen cuatro focos que reemplazan las velas. Para el Día de Reyes, el vecino planea viajar con golosinas y ayuda a Colan Conhué."
-   ],
-   "arte": "meseta",
-   "tema": "Solidaridad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
