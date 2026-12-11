@@ -1,120 +1,127 @@
 {
  "notas": [
   {
-   "id": "trelew-presupuesto-2027-aprobado",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Presupuesto 2027",
-   "titulo": "El Concejo de Trelew aprobó el Presupuesto 2027 de unos $132.540 millones",
-   "bajada": "La iniciativa obtuvo siete votos a favor y tres en contra. Además, los concejales prorrogaron las sesiones ordinarias hasta el 23 de diciembre.",
-   "cuerpo": [
-    "El Concejo Deliberante de Trelew aprobó este viernes el Presupuesto Municipal 2027, que contempla recursos estimados en alrededor de $132.540 millones. El proyecto recibió siete votos afirmativos y tres negativos, tras el tratamiento del despacho de la Comisión de Hacienda.",
-    "La presidenta del cuerpo, Claudia Solís, explicó que el cálculo de recursos se armó a partir de las necesidades y proyecciones de cada área municipal. La mayor asignación corresponde a Obras y Ambiente, seguida por Gobierno y Bienestar General. Dijo que durante el análisis se hicieron readecuaciones en algunas partidas junto con la Secretaría de Hacienda.",
-    "La concejal opositora Belén Baskovc acompañó el proyecto al considerar que apunta al ordenamiento fiscal y prevé el pago de salarios municipales en tiempo y forma, además de servicios esenciales como el transporte urbano y la recolección de residuos. Votaron en contra Rubén Cáceres, Juan Aguilar y Alicia Severich.",
-    "En la misma sesión se aprobó prorrogar el período de sesiones ordinarias hasta el 23 de diciembre, para avanzar con expedientes pendientes. Solís estimó que habría una sesión más antes de fin de año."
-   ],
-   "foto": "edificio",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-11-12-26-0-el-concejo-deliberante-de-trelew-aprobo-el-presupuesto-2027"
-  },
-  {
-   "id": "pecom-retiro-liquidos-predio-pic",
+   "id": "centro-medico-la-espanola-km-8-comodoro",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "PECOM",
-   "titulo": "PECOM retiró todos los líquidos del predio PIC y sigue con el saneamiento en Comodoro",
-   "bajada": "La empresa informó avances en cinco zonas de trabajo y prevé instalar una manguera de mayor capacidad, con reducción de calzada en la Ruta 3.",
+   "tema": "Salud en Comodoro",
+   "lugar": "lead",
+   "titulo": "Inauguraron el Centro Médico de La Española en Km 8 para la zona norte de Comodoro",
+   "bajada": "La Asociación Española abrió una nueva sede para descentralizar la atención sanitaria de los vecinos del norte de la ciudad.",
    "cuerpo": [
-    "PECOM informó que completó el retiro de la totalidad de los líquidos del predio PIC de su planta industrial de Comodoro Rivadavia y avanzó con la limpieza, la contención y el saneamiento en los sectores afectados. Las lluvias de la jornada no alteraron los niveles de agua limpia de los diques, que se mantuvieron estables.",
-    "Según el último informe de la compañía, el equilibrio entre el bombeo, el traslado en camiones y la evacuación permitió sostener el plan de respuesta. En el predio PIC se reforzaron las contenciones ante nuevas precipitaciones. En la zona del puente y en la desembocadura continuaron la extracción de líquidos y la limpieza de playa, y en la cancha La Mata siguieron los trabajos de saneamiento. Los materiales retirados se derivan a un operador habilitado.",
-    "También se reanudó el bombeo de agua dulce hacia el mar, después de reparar una falla en el motor de la bomba. Para este jueves está prevista la instalación de una manguera de mayor capacidad como refuerzo ante nuevas lluvias. Esa tarea requerirá maquinaria pesada y habrá reducción de calzada en la Ruta Nacional 3."
+    "El intendente Othar Macharashvili participó este viernes de la inauguración de la nueva sede de la Asociación Española en Km 8, un Centro Médico pensado para dar respuesta a la demanda de salud de quienes viven en la zona norte de Comodoro.",
+    "El centro ofrece Clínica Médica, Pediatría, Cirugía, Ginecología y Obstetricia, Neurología, Gerontología, Reumatología, Traumatología, Urología y Nutrición. Además cuenta con un Centro de Extracción de Laboratorio y servicio de ecografías.",
+    "Macharashvili recordó que “históricamente, los vecinos de ese sector debían trasladarse hasta el centro de Comodoro para acceder a determinadas prestaciones”. Dijo que el lugar será “un eje de atención para los vecinos de Caleta Córdova, los kilómetros y todos los barrios de zona norte” y resaltó el trabajo de los vecinalistas, que plantearon la necesidad de más servicios en el Consejo Económico Social.",
+    "El presidente del Consejo de Administración, Miguel Estrada, destacó los 68 años de historia de la institución y afirmó: “Hoy no inauguramos solamente un edificio, inauguramos un compromiso: estar cerca de la gente, cuidar la salud de las familias y hacerlo con calidad, calidez y respeto”."
    ],
-   "foto": "petroleo",
-   "arte": "petroleo",
+   "foto": "ambulancia",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/centro-medico-la-espanola-km-8-salud-zona-norte.html"
+  },
+  {
+   "id": "fiscalia-policia-trelew-trabajo-conjunto",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Seguridad en Trelew",
+   "lugar": "lado",
+   "titulo": "La Fiscalía y la Policía de Trelew acordaron reuniones periódicas y capacitaciones permanentes",
+   "bajada": "Buscan mejorar la coordinación entre ambas instituciones y la respuesta a las demandas de la comunidad.",
+   "cuerpo": [
+    "La Fiscalía de Trelew y la Policía del Chubut acordaron reforzar el trabajo conjunto con reuniones periódicas y un esquema de capacitaciones permanentes. El encuentro se realizó este viernes por la mañana en la sede policial.",
+    "Participaron el fiscal general jefe, Omar Rodríguez, y la fiscal general Griselda Encina. Por la fuerza estuvieron la nueva jefa de la Unidad Regional Trelew, Silvana Evans, el segundo jefe, comisario Eduardo Calfuquir, y Franco Capone, responsable del área de Operaciones.",
+    "Las autoridades coincidieron en sostener un canal de diálogo permanente entre el Ministerio Público Fiscal y las distintas unidades y comisarías, con una agenda de encuentros regulares que acerque la Fiscalía a las dependencias policiales.",
+    "También plantearon que la formación tenga continuidad y responda a las necesidades del trabajo cotidiano, y que se mejoren los mecanismos de comunicación entre la Policía y la Fiscalía para lograr intervenciones más coordinadas y eficientes."
+   ],
+   "foto": "policia",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://canal12web.com/pecom-avanzo-con-el-saneamiento-de-su-planta-y-retiro-todos-los-liquidos-del-predio-industrial/"
+   "origen": "https://canal12web.com/fiscalia-y-policia-de-trelew-acordaron-reforzar-el-trabajo-conjunto-con-reuniones-y-capacitaciones/"
   },
   {
-   "id": "gaiman-kit-accesibilidad-electoral",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "tema": "Elecciones Gaiman",
-   "titulo": "Gaiman probó un kit de accesibilidad electoral para personas con discapacidad",
-   "bajada": "La prueba piloto se hizo en el Concejo Deliberante, antes de las elecciones municipales del domingo 13 de diciembre.",
-   "cuerpo": [
-    "En el Concejo Deliberante de Gaiman se realizó la prueba piloto del Kit de Accesibilidad Electoral, pensado para evaluar herramientas y recursos que faciliten la participación de personas con discapacidad y su voto autónomo en las elecciones municipales de este domingo 13 de diciembre.",
-    "El kit fue desarrollado en forma conjunta por la Secretaría de Ciencia y Tecnología del Chubut, la Secretaría de Salud, la Secretaría Electoral Permanente y la Municipalidad de Gaiman, a través de su Dirección de Discapacidad. La propuesta surgió en la Mesa de Organismos Gubernamentales, un espacio de articulación coordinado por el área provincial de Discapacidad.",
-    "La subsecretaria de Articulación Científica y Tecnológica, Georgina Davies Sala, destacó la importancia de vincular la ciencia y la tecnología con las necesidades de la comunidad, y señaló que la prueba permitirá evaluar el funcionamiento del kit y hacer los ajustes necesarios para su aplicación."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/gaiman-tendra-un-kit-de-accesibilidad-para-las-elecciones-municipales/"
-  },
-  {
-   "id": "esquel-red-5g-movistar",
-   "sec": "ultimas",
+   "id": "esquel-concejo-criticas-tarifaria-2027",
+   "sec": "politica",
    "ciudad": "Esquel",
-   "tema": "Servicios",
-   "titulo": "Esquel ya tiene red 5G de Movistar y se prevé que se sumen otras operadoras",
-   "bajada": "Por ahora la señal está disponible solo para usuarios de Movistar; la cobertura se ampliaría de manera progresiva a otras empresas.",
+   "tema": "Presupuesto 2027",
+   "lugar": "lado",
+   "titulo": "Esquel: el Concejo prorrogó las sesiones extraordinarias y la oposición criticó la tarifaria 2027",
+   "bajada": "Los bloques aprobaron por unanimidad extender el período hasta el 31 de diciembre; una concejal cuestionó la evolución de tasas e impuestos.",
    "cuerpo": [
-    "Esquel ya cuenta con red 5G. Por el momento la señal está disponible para los usuarios de Movistar y se prevé que, de forma progresiva, la cobertura se amplíe a otras compañías de telefonía móvil.",
-    "Desde la Municipalidad destacaron que la tecnología mejora la infraestructura digital de la ciudad y abre oportunidades para actividades comerciales, productivas, educativas y turísticas, además de facilitar el acceso a servicios digitales.",
-    "El municipio consideró que estos avances acompañan el crecimiento de la ciudad y fortalecen su infraestructura de comunicación y conectividad."
+    "El Concejo Deliberante de Esquel sesionó este viernes en el Centro Cultural Melipal. Por unanimidad, los bloques aprobaron la prórroga del período de sesiones extraordinarias hasta el 31 de diciembre, debido a los temas que siguen sin tratamiento.",
+    "Los micrófonos se colocaron con moños azules, a pedido de la Asociación de Autismo, en el marco del proyecto “más luces menos ruido”, vinculado a las fiestas que se acercan.",
+    "La concejal Silvana Sánchez Albornoz, de Unión por la Patria, hizo observaciones sobre el presupuesto 2027 y la tarifaria. Indicó que el valor del módulo pasó de $340 cuando asumió el intendente Matías Taccetta a $3.450 en enero de 2027.",
+    "Según sus cálculos, el inmobiliario de una vivienda chica pasará de $67.200 anuales en enero de 2024 a $331.200 en enero de 2027, y la patente automotor de $58.800 a $310.500. Estimó que en 2027 cada vecino aportará al municipio más de $5,6 millones."
    ],
-   "foto": "celular",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/esquel-red-5g-movistar-conectividad-operadoras.html"
-  },
-  {
-   "id": "madryn-alerta-amarilla-sabado-12",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Alerta meteorológica",
-   "titulo": "Puerto Madryn tendrá alerta amarilla por tormentas este sábado de 18 a 23.59",
-   "bajada": "El Servicio Meteorológico Nacional advirtió por lluvias abundantes, actividad eléctrica, ráfagas y posible granizo.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional emitió una alerta amarilla por tormentas para Puerto Madryn este sábado 12 de diciembre, vigente entre las 18 y las 23.59, según informó la Municipalidad.",
-    "Los fenómenos podrían incluir precipitaciones abundantes en cortos períodos, actividad eléctrica frecuente, ráfagas fuertes y ocasional caída de granizo. El municipio también señaló que este viernes 11 existe la posibilidad de tormentas en la ciudad.",
-    "Recomendaron evitar permanecer en las playas o ingresar al mar durante la actividad eléctrica. La alerta amarilla indica fenómenos con capacidad de daño y riesgo de interrupción momentánea de las actividades cotidianas."
-   ],
-   "foto": "lluvia",
-   "arte": "mar",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-estara-bajo-alerta-amarilla-por-tormentas-este-sabado/"
-  },
-  {
-   "id": "isola-computadora-amigos-del-hospital",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Salud",
-   "titulo": "Amigos del Hospital donó una computadora de alto rendimiento al Hospital Isola",
-   "bajada": "El equipo, valuado en más de $2,4 millones, fue financiado con aportes de los socios y se destinará al área de Comunicación.",
-   "cuerpo": [
-    "La Asociación Amigos del Hospital donó al Departamento de Comunicación del Hospital Isola, de Puerto Madryn, una computadora de alto rendimiento con teclado y mouse, por un valor de $2.463.263,55. Se financió íntegramente con fondos propios, gracias al aporte de los socios.",
-    "El equipo permitirá seguir trabajando en la difusión de información, las campañas de salud y las novedades del hospital. Se suma al equipamiento entregado durante 2025, que incluyó micrófonos, parlantes y un celular con cámara de alta calidad, y al abono mensual de Canva Profesional, disponible para el área desde octubre.",
-    "La entrega contó con la presencia de Florencia Otegui y Julio Pratesi, por la Asociación, y de la directora del hospital, Lucrecia Motrico, junto a otros directivos y al equipo de Comunicación. Desde la Asociación expresaron: \"Su apoyo es fundamental para que podamos seguir estando presentes y brindando respuestas a las necesidades del Hospital\"."
-   ],
-   "foto": "computadora",
+   "foto": null,
    "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.diariojornada.com.ar/428611/politica/criticas_de_la_oposicion_a_la_tarifaria_para_el_2027"
+  },
+  {
+   "id": "trelew-dia-del-baile-comercial",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Cultura en Trelew",
+   "titulo": "Trelew tendrá su Día del Baile Comercial: será cada segundo sábado de febrero",
+   "bajada": "El Concejo Deliberante aprobó la fecha y los grupos ya preparan un evento para el 13 de febrero de 2027.",
+   "cuerpo": [
+    "El Concejo Deliberante de Trelew aprobó la creación del Día del Baile Comercial, que se celebrará cada segundo sábado de febrero. Integrantes de distintos grupos comercialeros de la ciudad acompañaron la votación.",
+    "Cristian Ríos, del grupo Sin Límite, contó: “Estamos felices porque es algo que nos gusta hacer”. Adelantó que ya organizan una celebración conjunta con artistas invitados, cuya primera edición será el sábado 13 de febrero de 2027; el lugar y los horarios aún deben confirmarse.",
+    "Actualmente hay ocho grupos activos en Trelew, de entre 30 y 60 integrantes cada uno, y se suman nuevas agrupaciones. Practican en barrios y plazas como la Plaza Almirante Brown, la Plaza Alfredo García y la Plaza Independencia, y esperan bailarines de Comodoro, Esquel y Puerto Madryn."
+   ],
+   "foto": "musica",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/trelew/2026-12-11-13-20-0-trelew-tendra-su-dia-del-baile-comercial-sera-cada-segundo-sabado-de-febrero"
+  },
+  {
+   "id": "trelew-285-paradas-colectivos-pintado-garitas",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Transporte en Trelew",
+   "titulo": "Trelew pinta los cordones de sus 285 paradas de colectivos y repara garitas",
+   "bajada": "Las cuadrillas municipales trabajan en las paradas existentes y en las incorporadas con la nueva organización del transporte urbano.",
+   "cuerpo": [
+    "La Municipalidad de Trelew, a través de la Secretaría de Servicios Públicos y Ambiente, realiza un operativo de pintado de cordones cuneta en las 285 paradas de colectivos de la ciudad.",
+    "La semana pasada se completaron los trabajos en el barrio INTA y ahora las tareas continúan sobre la calle Perito Moreno. Incluyen las paradas existentes y las sumadas con la nueva organización del transporte urbano de pasajeros.",
+    "El operativo contempla además la reparación de las garitas de espera y el acondicionamiento de los sectores de ascenso y descenso, con personal municipal."
+   ],
+   "foto": null,
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/trelew-285-paradas-colectivos-pintado-cordones-arreglo-garitas.html"
+  },
+  {
+   "id": "comodoro-robo-lenceria-prendas",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Policiales Comodoro",
+   "titulo": "Comodoro: rompieron la vidriera de una lencería y se llevaron prendas por más de $400 mil",
+   "bajada": "El robo ocurrió en la madrugada del miércoles; la dueña pedirá a la Fiscalía el relevamiento de cámaras de la zona.",
+   "cuerpo": [
+    "Una tienda de indumentaria femenina de Comodoro Rivadavia fue blanco de un robo en la madrugada del miércoles: delincuentes destrozaron el vidrio del frente y se llevaron gran parte de las prendas de los percheros cercanos a la entrada.",
+    "La dueña, Dulce Tacaya, contó que cerca de las 3:30 la llamó una policial de la Comisaría Segunda. “Antes de bajarnos del auto ya me di cuenta de que un montón de mercadería se habían llevado. Manotearon más que nada de los percheros”, relató.",
+    "Valoró el llamado anónimo de los vecinos al escuchar el estallido del vidrio, que ahuyentó a los autores. Estimó el perjuicio entre $400.000 y $450.000, a la espera del inventario final.",
+    "Como todavía no pudo acceder a filmaciones, recurrirá al Ministerio Público Fiscal para pedir el relevamiento oficial de las cámaras de seguridad."
+   ],
+   "foto": null,
+   "arte": "noche",
    "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-11-12-44-0-amigos-del-hospital-dono-una-nueva-computadora-al-hospital-isola"
+   "origen": "https://www.diariojornada.com.ar/428610/policiales/robaron_mas_de__400_mil_en_prendas_de_una_lenceria"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428601/deportes/el_deporte_se_viste_de__gala_en_su_templo_predilecto",
-  "https://www.diariojornada.com.ar/428609/magazine/llego_a_puerto_madryn_el_crucero_mas_grande_de_la_temporada",
-  "https://www.diariojornada.com.ar/428604/magazine/pecom_avanzo_con_las_tareas_de_saneamiento",
-  "https://www.diariojornada.com.ar/428606/politica/insolito_el_pj_chubut_tuvo_que_salir_a_desmentir_una_supuesta_formula_de_unidad",
-  "https://www.adnsur.com.ar/nam/el-budin-de-canela-con-crumble-que-se-convierte-en-la-merienda-de-la-semana_a6b1bbe1864a0ac6dc4d9b630",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-11-12-17-0-el-nado-sincronizado-municipal-cerro-las-actividades-del-ano",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-11-50-0-28-de-julio-realizo-la-ultima-sesion-ordinaria-del-ano",
-  "https://www.eldiarioweb.com/2026/12/chubut-definio-los-clasificados-para-la-final-provincial-de-los-juegos-comunales/",
-  "https://canal12web.com/escribir-para-sanar-y-volver-a-encontrarse-con-uno-mismo-la-invitacion-de-norma-vivian-en-puerto-madryn/",
-  "https://canal12web.com/trelew-aprobo-el-presupuesto-2027-sera-de-132-540-millones-y-tuvo-respaldo-oficialista-y-de-parte-de-la-oposicion/",
-  "https://cholilaonline.ar/2026/12/wahnish-milei-viaje-israel-2027-alianza-eisenkot.html",
-  "https://cholilaonline.ar/2026/12/gaiman-realizo-la-prueba-piloto-de-kit-de-accesibilidad-electoral.html",
-  "https://cholilaonline.ar/2026/12/rio-negro-licitacion-233-millones-bandejas-potes-film-carceles.html"
+  "https://www.diariojornada.com.ar/428599/magazine/con_7_votos_positivos_se_aprobo_el_presupuesto_2027",
+  "https://www.elchubut.com.ar/regionales/2026-12-11-13-27-0-gaiman-realizo-la-prueba-piloto-de-kit-de-accesibilidad-electoral",
+  "https://www.elchubut.com.ar/esquel/2026-12-11-13-10-0-esquel-ya-cuenta-con-tecnologia-5g-y-amplia-sus-posibilidades-de-conectividad",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-10-19-30-0-el-grupo-coral-madryn-ofrecera-su-concierto-de-fin-de-ano-con-una-propuesta-solidaria",
+  "https://www.madrynahora.com/puerto-madryn/papa-noel-del-turismo-llevara-la-magia-de-la-navidad-a-los-barrios-de-puerto-madryn/",
+  "https://www.madrynahora.com/chubut/una-falla-en-una-linea-de-alta-tension-dejo-sin-luz-a-todo-rawson/",
+  "https://canal12web.com/trelew-vive-la-pena-folklorica-de-la-amistad-rumbo-al-pre-cosquin-2027-con-musica-en-vivo/",
+  "https://canal12web.com/rawson-ofrecera-controles-oftalmologicos-gratuitos-y-anteojos-a-bajo-costo-este-viernes/",
+  "https://canal12web.com/pago-anual-anticipado-trelew-ofrece-30-de-descuento-y-extiende-horario-de-rentas/",
+  "https://cholilaonline.ar/2026/12/fiscalia-policia-trelew-reuniones-capacitaciones-trabajo-conjunto.html",
+  "https://cholilaonline.ar/2026/12/puerto-madryn-participo-del-encuentro-patagonico-de-futbol-valorado-en-villa-pehuenia.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5990"
  ]
 }
