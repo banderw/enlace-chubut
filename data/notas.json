@@ -77,6 +77,71 @@
  ],
  "notas": [
   {
+   "id": "clausura-cancha-general-saavedra-pirotecnia",
+   "fecha": "2026-12-10T22:06:55-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Clausuraron la cancha del club General Saavedra de Comodoro por el uso de pirotecnia",
+   "bajada": "La medida llegó tras los hechos en el predio y reabrió el debate sobre el cumplimiento de la ordenanza local.",
+   "cuerpo": [
+    "El Municipio de Comodoro Rivadavia clausuró la cancha del Club Atlético General Saavedra luego de los hechos con pirotecnia registrados en el predio de la institución. La decisión se conoció durante la tarde.",
+    "El episodio volvió a poner en discusión el cumplimiento de las ordenanzas que regulan la pirotecnia en la ciudad, por los riesgos para personas, animales y el entorno, y en medio de reclamos vecinales para que se apliquen sanciones.",
+    "El régimen vigente prevé multas de hasta 95.000 módulos, unos 8 millones de pesos, para quienes usen pirotecnia sonora o no autorizada, con posibilidad de pago voluntario. Para la venta de pirotecnia prohibida, las sanciones son más duras e incluyen el decomiso y la destrucción de la mercadería."
+   ],
+   "arte": "cancha",
+   "tema": "Pirotecnia",
+   "lugar": "lado"
+  },
+  {
+   "id": "rawson-cierre-talleres-municipales-plaza",
+   "fecha": "2026-12-10T22:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Los talleres municipales de Rawson cierran el año con una muestra en la plaza Guillermo Rawson",
+   "bajada": "Será este viernes 11, de 15 a 18, con exposición de trabajos y números de danzas árabes, tango y folclore.",
+   "cuerpo": [
+    "La plaza central Guillermo Rawson será escenario este viernes 11, de 15 a 18 horas, de la jornada de cierre de los talleres culturales, artísticos y deportivos de la Municipalidad. Se reunirán talleristas y alumnos para mostrar a la comunidad lo hecho durante el año.",
+    "Los talleres artesanales expondrán sus trabajos y los alumnos de danzas árabes, tango y danzas folclóricas presentarán distintos números.",
+    "La directora general de Acción Educativa, Formal y No Formal, Gabriela Locaso, destacó el balance positivo de participación en talleres como tapicería, artesanía, amigurumi, crochet y teatro. Contó que comenzaron en marzo y que desde julio se sumaron opciones en los centros comunitarios.",
+    "También terminan las clases de apoyo escolar, aunque algunos docentes seguirán con tutorías para quienes deban rendir exámenes o ingresar a la universidad. El Municipio invita a los vecinos a acercarse."
+   ],
+   "arte": "ciudad",
+   "tema": "Talleres municipales"
+  },
+  {
+   "id": "adultos-mayores-rawson-cierre-anual",
+   "fecha": "2026-12-10T22:06:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Consejo Local de Adultos Mayores de Rawson cerró el año con un encuentro navideño",
+   "bajada": "Hubo almuerzo compartido, bingo con premios, juegos y un brindis en el Centro Comunitario del 490 Sur.",
+   "cuerpo": [
+    "El Consejo Local de Adultos Mayores de Rawson realizó su encuentro de cierre anual en el Centro Comunitario del 490 Sur, de 10 a 18 horas. La jornada incluyó almuerzo compartido, bingo navideño, juegos recreativos y un brindis.",
+    "Participaron integrantes del Consejo, representantes de los distintos concejales y de los centros de jubilados, junto a la coordinadora de la Colonia Recreativa de Personas Mayores de la Municipalidad, Gissella Mansilla.",
+    "Los premios fueron donados por el Municipio, instituciones locales y emprendedores. Mansilla contó que fue \"una jornada muy emotiva de celebración y baile\" y agradeció los vouchers para cortes de pelo, uñas y masajes, además de otros regalos.",
+    "El Municipio destacó el trabajo del Consejo, que promueve espacios de encuentro para compartir y fortalecer vínculos."
+   ],
+   "arte": "ciudad",
+   "tema": "Adultos mayores"
+  },
+  {
+   "id": "pre-federal-basquet-comodoro-madryn-brown",
+   "fecha": "2026-12-10T22:06:52-03:00",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Deportivo Madryn y Guillermo Brown jugarán en Comodoro la definición provincial del Pre Federal",
+   "bajada": "Los dos equipos de la ABECh viajan a Comodoro Rivadavia para el cierre del certamen, que definirá quiénes juegan el próximo Torneo Federal.",
+   "cuerpo": [
+    "Deportivo Madryn y Guillermo Brown representarán a la Asociación de Básquet del Este del Chubut en la instancia decisiva del Pre Federal 2026. Compartirán la definición provincial con otros dos equipos clasificados, en el Gimnasio Diego Simón de Comodoro Rivadavia.",
+    "La actividad arranca este sábado 12 de diciembre. A las 19, Guillermo Brown enfrenta a Gimnasia y Esgrima de Comodoro y, desde las 21:30, Deportivo Madryn se mide con Federación Deportiva.",
+    "El domingo 13 se jugarán el partido por el tercer puesto, a las 17, y la gran final, a las 20, en el mismo escenario. Los dos finalistas obtendrán su lugar en el próximo Torneo Federal.",
+    "Ambos equipos llegan tras haberse enfrentado en la final del Torneo Clausura de la ABECh, en la que el Aurinegro se consagró campeón en un quinto juego."
+   ],
+   "arte": "cancha",
+   "tema": "Básquet",
+   "lugar": "lado"
+  },
+  {
    "id": "tetraton-gaiman-20-diciembre",
    "fecha": "2026-12-10T21:06:42-03:00",
    "sec": "deportes",
@@ -444,8 +509,7 @@
     "El dirigente advirtió además que se perdieron puestos vinculados al fileteado manual. Aseguró que empresas de Chubut tienen cuotas de merluza pero que una parte importante no se procesa en plantas de la provincia, y que algo similar ocurre con el calamar, que se traslada sin procesar a otras provincias e incluso al exterior."
    ],
    "arte": "mar",
-   "tema": "Pesca",
-   "lugar": "lado"
+   "tema": "Pesca"
   },
   {
    "id": "brigadistas-40-vacantes-manejo-del-fuego",
@@ -707,8 +771,7 @@
     "De este modo, los integrantes del tribunal definieron con anticipación la conducción institucional del próximo período."
    ],
    "arte": "ciudad",
-   "tema": "Justicia",
-   "lugar": "lado"
+   "tema": "Justicia"
   },
   {
    "id": "pecom-avances-limpieza-playa-comodoro",
@@ -1304,66 +1367,6 @@
    ],
    "arte": "meseta",
    "tema": "Producción"
-  },
-  {
-   "id": "trelew-presupuesto-2027-cordon-medina",
-   "fecha": "2026-12-10T02:07:14-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Presupuesto 2027 de Trelew: dos secretarias expusieron ante la Comisión de Hacienda del Concejo",
-   "bajada": "El proyecto, de $138.539 millones, está en la etapa final de análisis y se trataría en el recinto en los próximos días.",
-   "cuerpo": [
-    "La Comisión de Hacienda del Concejo Deliberante de Trelew recibió el martes a las secretarias de Desarrollo Humano y Comunitario, Carola Cordón, y de Políticas para el Bienestar Integral, Mariana Medina, que explicaron las previsiones de sus áreas para 2027.",
-    "Las reuniones forman parte del análisis del cálculo de recursos y gastos enviado por el Ejecutivo municipal, que contempla un presupuesto total de $138.539 millones.",
-    "La comisión sigue recibiendo a los responsables de las distintas dependencias para conocer la distribución de las partidas. El tratamiento en el recinto está previsto para los próximos días."
-   ],
-   "arte": "ciudad",
-   "tema": "Presupuesto 2027"
-  },
-  {
-   "id": "madryn-encuentro-patagonico-murgas",
-   "fecha": "2026-12-10T02:07:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Más de 200 murguistas se reunieron en el Tercer Encuentro Patagónico de Murgas en Puerto Madryn",
-   "bajada": "Participaron 16 agrupaciones de la región; la primera fecha debió suspenderse por la lluvia.",
-   "cuerpo": [
-    "Puerto Madryn fue sede del Tercer Encuentro Patagónico de Murgas, que reunió a más de 200 murguistas de 16 agrupaciones. Hubo murgas de Lago Puelo, Bariloche, San Martín de los Andes, Los Menucos, Neuquén y Junín de los Andes, además de las locales, que organizaron la propuesta, y una invitada de Bahía Blanca.",
-    "El clima condicionó las jornadas: la primera fecha se suspendió por lluvia y el cierre, el domingo, se hizo con frío y algunas precipitaciones, aunque continuó igual.",
-    "El encuentro fue autogestivo y contó con el acompañamiento del municipio. El subsecretario de Cultura, Herman Müller, destacó el trabajo de los hacedores culturales locales y valoró la murga como espacio de participación y expresión colectiva."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "madryn-academia-bach-coro-municipal",
-   "fecha": "2026-12-10T02:07:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Academia Bach de Buenos Aires tocó junto al Coro Estable Municipal en Puerto Madryn",
-   "bajada": "El concierto barroco se realizó en la Parroquia Sagrado Corazón de Jesús y los músicos fueron declarados Visitantes Ilustres.",
-   "cuerpo": [
-    "La Parroquia Sagrado Corazón de Jesús recibió el domingo por la noche a la Academia Bach de Buenos Aires, que compartió escenario con el Coro Estable Municipal. El programa estuvo dedicado a Johann Sebastian Bach y al repertorio barroco, con una cantata y obras para solistas y ensamble instrumental.",
-    "Participaron la violinista local Ana María Pomar como invitada y, por primera vez en esta presentación, los solistas Víctor Torres y Soledad de la Rosa.",
-    "Durante la velada, el subsecretario de Cultura municipal, Herman Müller, entregó a los integrantes de la Academia la resolución que los distingue como Visitantes Ilustres de la ciudad. La Academia, fundada en 1983 por Mario Videla, se dedica a difundir la obra de Bach."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "rada-tilly-agenda-cultural-diciembre",
-   "fecha": "2026-12-10T02:07:11-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly propone muestra de arte, tango, música y cine al aire libre hasta el 15 de diciembre",
-   "bajada": "Entre el 10 y el 15 de diciembre la localidad tendrá una agenda cultural gratuita en distintos espacios.",
-   "cuerpo": [
-    "El jueves 10 de diciembre, a las 19, se inaugura en el Centro Cultural la muestra anual del Taller de Arte, \"SOMA: Cuerpo como portador de sentidos\", que seguirá abierta hasta el 18. La exposición aborda el cuerpo como territorio de memoria e identidad a partir de tres dimensiones: ancestral, presente y futuro.",
-    "Ese mismo jueves, desde las 21, habrá una milonga en Refugio Patagonia organizada por el Taller de Tango Municipal, con música en vivo de Nacho Mena.",
-    "El domingo 13, a las 21, el Centro Cultural recibirá con entrada libre y gratuita al dúo de guitarristas chilenos Antonio Restucci y Javier Contreras, que combinan raíces latinoamericanas con guitarra clásica, jazz y flamenco. El martes 15, a las 21:40, continuará el ciclo de cine al aire libre."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
