@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "cine-ypf-kilometro-3-reabre",
+   "fecha": "2026-12-11T02:06:47-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "El histórico Cine YPF de Kilómetro 3 volverá a abrir sus puertas en Comodoro",
+   "bajada": "La sala, ubicada en el Colegio Deán Funes, llevaba más de 30 años sin uso y será la tercera de la empresa Sudestada.",
+   "cuerpo": [
+    "El antiguo Cine YPF de Kilómetro 3, ligado a la historia petrolera de Comodoro Rivadavia, volverá a funcionar como punto de encuentro para los vecinos de la zona norte. El espacio está dentro del Colegio Deán Funes.",
+    "Gastón Ergas, titular de Sudestada SRL, contó que el edificio se incorporará como la tercera sala de la empresa y que se conservará el histórico cartel que lo identificaba. \"Estuvo más de 30 años que nadie de alguna manera ocupara ese lugar\", recordó.",
+    "La propuesta no se limitará a las películas comerciales: incluirá teatro, conferencias, festivales temáticos y encuentros vinculados con la educación y el ambiente, además de funciones de cine solidario y para colegios.",
+    "Entre las primeras actividades hay una proyección prevista para el 12 de diciembre, relacionada con la historia de Comodoro, la salida de YPF y los pasivos ambientales de la explotación petrolera. Ergas también convocó a ex alumnos y empresarios a sumarse al proyecto."
+   ],
+   "arte": "escenario",
+   "tema": "Cine YPF"
+  },
+  {
    "id": "uca-respalda-salvia-libertad-academica-milei",
    "fecha": "2026-12-11T01:07:45-03:00",
    "sec": "nacionales",
@@ -1356,21 +1372,6 @@
    ],
    "arte": "ruta",
    "tema": "Autovía Trelew-Madryn"
-  },
-  {
-   "id": "milonga-municipal-sarmiento-7",
-   "fecha": "2026-12-10T05:06:33-03:00",
-   "sec": "turismo",
-   "ciudad": "Sarmiento",
-   "titulo": "La 7.ª Milonga Municipal de Sarmiento reunió a más de 60 personas",
-   "bajada": "Con tango en vivo y exhibiciones de baile, la propuesta acompañó el inicio de la temporada turística.",
-   "cuerpo": [
-    "El domingo 6 de diciembre se realizó la 7.ª edición de la Milonga Municipal en el Centro Cultural «Deborah Jones de Williams», con más de 60 asistentes. Participaron también bailarines llegados de distintos puntos de la región.",
-    "La música en vivo estuvo a cargo de la Orquesta Típica de Caleta Olivia, y hubo exhibiciones de las agrupaciones El Sauco Tango y Patagonia Tango. Luego la pista siguió libre hasta tarde con la musicalización de Javier Colicoy.",
-    "La actividad formó parte del lanzamiento de la temporada de turismo 2026/2027 en Sarmiento."
-   ],
-   "arte": "escenario",
-   "tema": "Temporada 2026/2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
