@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "sarmiento-denuncia-remisero-amenazas",
+   "fecha": "2026-12-11T09:07:20-03:00",
+   "sec": "policiales",
+   "ciudad": "Sarmiento",
+   "titulo": "Sarmiento: una joven denunció que un remisero la amenazó con atropellarla por una deuda",
+   "bajada": "La mujer, de 26 años, acusó al chofer de insultos e intimidaciones tras un viaje de urgencia a Comodoro. Intervienen la Fiscalía y la DPI.",
+   "cuerpo": [
+    "Una joven de 26 años radicó una denuncia penal en Sarmiento contra un remisero, al que acusó de insultarla y amenazar con atropellarla a ella y a sus hijos por una deuda de un traslado de urgencia a Comodoro Rivadavia.",
+    "Según su relato, el viaje se había pactado con pago posterior. El conductor fue a su casa a exigir el total; ella le entregó 200 mil pesos y pidió un plazo para el resto, y el hombre habría respondido con amenazas. El episodio se repitió este jueves, cuando le dio otros 70 mil pesos.",
+    "Intervinieron el Ministerio Público Fiscal y la División Policial de Investigaciones de Sarmiento, y se evalúan medidas de protección para la denunciante y su familia."
+   ],
+   "arte": "ciudad",
+   "tema": "Denuncias"
+  },
+  {
+   "id": "alerta-amarilla-tormentas-viernes-11",
+   "fecha": "2026-12-11T09:07:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Alerta amarilla por tormentas este viernes en gran parte de Chubut",
+   "bajada": "El SMN prevé lluvias intensas, granizo y ráfagas fuertes para la tarde y noche en diez departamentos.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por tormentas para la tarde y noche de este viernes 11 de diciembre. Alcanza a los departamentos Sarmiento, Gastre, Paso de Indios, Telsen, Mártires, Escalante, Gaiman, Rawson, Meseta de Biedma y Florentino Ameghino.",
+    "Se esperan tormentas aisladas de variada intensidad, con lluvias abundantes en poco tiempo, caída ocasional de granizo, actividad eléctrica frecuente y ráfagas fuertes. Se estiman acumulados de entre 10 y 30 milímetros, que podrían ser superados de forma localizada.",
+    "Protección Ciudadana recomendó a la población mantenerse informada y tomar precauciones. Ante necesidad de asistencia, se puede llamar al 0800-666-2447."
+   ],
+   "arte": "noche",
+   "tema": "Alerta meteorológica"
+  },
+  {
+   "id": "rawson-corte-energia-domingo-13",
+   "fecha": "2026-12-11T09:07:18-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson, Playa Unión y Magagna tendrán un corte general de energía el domingo de 6 a 9",
+   "bajada": "La interrupción responde a tareas de mantenimiento y poda en la línea de 132 kV que abastece a la ciudad desde Trelew.",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos de Rawson informó que este domingo 13 de diciembre, entre las 6 y las 9, habrá un corte general de energía eléctrica en toda la ciudad, en Playa Unión y en Playa Magagna.",
+    "El corte se debe a trabajos de mantenimiento y poda sobre la línea de 132 kV que abastece a Rawson desde Trelew. Las tareas estarán a cargo de la empresa transportista TRANSPA.",
+    "Desde la Cooperativa aclararon que la interrupción es responsabilidad de la empresa transportista y que no está vinculada con trabajos ni maniobras programadas por la entidad."
+   ],
+   "arte": "noche",
+   "tema": "Servicios"
+  },
+  {
+   "id": "puerto-piramides-mejores-pueblos-onu-turismo",
+   "fecha": "2026-12-11T09:07:17-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Pirámides",
+   "titulo": "Puerto Pirámides fue distinguida por ONU Turismo entre los mejores pueblos turísticos del mundo",
+   "bajada": "La localidad de Península Valdés recibió el reconocimiento Best Tourism Villages 2026 y se suma a Gaiman y Trevelin, premiadas en 2024.",
+   "cuerpo": [
+    "Puerto Pirámides fue seleccionada en el programa Best Tourism Villages 2026 de ONU Turismo, que reconoce a pueblos rurales por preservar su patrimonio natural y cultural y por impulsar un turismo sostenible. Fue una de las dos localidades argentinas distinguidas, junto a Trapiche, en San Luis, entre 47 de distintos países.",
+    "El reconocimiento se entregó el 10 de diciembre en Buenos Aires, durante la 2.ª Conferencia sobre Turismo para el Desarrollo Rural. Con esta distinción, Pirámides se suma a Gaiman y Trevelin, que lo habían obtenido en 2024.",
+    "Es el único núcleo urbano del Área Natural Protegida Península Valdés, Patrimonio Mundial de la UNESCO. En su postulación pesaron la presencia de la ballena franca austral y una actividad turística ligada a la conservación ambiental.",
+    "Chubut participa además con Gualjaina, postulada este año e incluida en el Programa de Mejora Best Tourism Villages Argentina, y con acciones de promoción y presentaciones culturales en Buenos Aires."
+   ],
+   "arte": "mar",
+   "tema": "Turismo"
+  },
+  {
+   "id": "segunda-cuota-aguinaldo-18-diciembre",
+   "fecha": "2026-12-11T09:07:16-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "El medio aguinaldo de los estatales y jubilados de Chubut se deposita el 18 de diciembre",
+   "bajada": "El Gobierno provincial confirmó que la segunda cuota del SAC se acreditará el viernes 18 y estará disponible en cajeros desde el sábado 19.",
+   "cuerpo": [
+    "El Gobierno del Chubut informó que el viernes 18 de diciembre se depositará la segunda cuota del Sueldo Anual Complementario para el personal activo y pasivo de la Administración Pública Provincial.",
+    "El dinero estará acreditado y disponible para retirar en los cajeros automáticos del Banco del Chubut desde el sábado 19 de diciembre.",
+    "De esta manera, los trabajadores estatales y los jubilados provinciales podrán contar con los fondos antes de las celebraciones de Navidad y Año Nuevo."
+   ],
+   "arte": "banco",
+   "tema": "Aguinaldo"
+  },
+  {
    "id": "cebollitas-alto-rio-senguer-pequenos-gigantes",
    "fecha": "2026-12-11T08:06:52-03:00",
    "sec": "deportes",
@@ -1293,84 +1369,6 @@
    ],
    "arte": "ruta",
    "tema": "Controles de tránsito"
-  },
-  {
-   "id": "cooperativa-rawson-balance-2026",
-   "fecha": "2026-12-10T10:07:29-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Cooperativa de Rawson: la intervención destaca mejoras en agua, cloacas y alumbrado en 2026",
-   "bajada": "El interventor Juan Ibáñez dijo que salieron de la zona de riesgo de abastecimiento y que la intervención seguirá hasta febrero de 2027.",
-   "cuerpo": [
-    "El interventor de la Cooperativa Eléctrica de Rawson, Juan Ibáñez, hizo un balance \"por demás positivo\" de 2026 y señaló avances en agua, cloacas y energía, incluido el alumbrado público. Aseguró que lograron salir de la zona de riesgo de abastecimiento.",
-    "Entre las obras mencionó la iluminación de la Ruta Provincial 26, entre La Ribera y el puente de El Elsa, un \"viejo anhelo de la ciudad\" en un tramo donde hubo accidentes. Dijo que buscan habilitarla lo antes posible.",
-    "También destacó la incorporación de un camión desobstructor para cloacas, que permitirá reducir los tiempos de respuesta y mejorar las condiciones de trabajo del personal, y el recambio de luminarias antiguas por LED con personal propio.",
-    "Ibáñez confirmó que la intervención continuará hasta febrero de 2027, según lo dispuesto por el juzgado federal que supervisa la gestión."
-   ],
-   "arte": "ciudad",
-   "tema": "Cooperativa de Rawson"
-  },
-  {
-   "id": "comodoro-ferro-estado-nuevos-vestuarios",
-   "fecha": "2026-12-10T10:07:28-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Ferrocarril del Estado inauguró nuevos vestuarios en su 97° aniversario",
-   "bajada": "El club del barrio Km 5 celebró sus 97 años con la obra, acompañado por el Municipio de Comodoro.",
-   "cuerpo": [
-    "El Club Deportivo Ferrocarril del Estado, del barrio Km 5 de Comodoro Rivadavia, inauguró nuevos vestuarios en el marco de su 97° aniversario, que se cumplió el 9 de diciembre. Participaron integrantes del gabinete municipal, concejales y dirigentes deportivos.",
-    "En representación del intendente Othar Macharashvili, el secretario de Ordenamiento Territorial, Bruno Hernández, destacó \"la importancia de contar con instalaciones renovadas que brinden mejores condiciones a deportistas de todas las edades\".",
-    "El titular de Comodoro Deportes, Hernán Martínez, valoró el compromiso de los dirigentes de los clubes, y el presidente de Ferro, Gustavo Ortíz, dijo que los vestuarios \"representan un avance importante\" para la institución.",
-    "El club fue fundado en 1929 por trabajadores ferroviarios y se consolidó como espacio de encuentro para varias generaciones de vecinos."
-   ],
-   "arte": "cancha",
-   "tema": "Clubes"
-  },
-  {
-   "id": "comodoro-detenido-robo-casa-policias-bici",
-   "fecha": "2026-12-10T10:07:27-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: policías en bicicleta detuvieron a un hombre que acababa de robar en una casa",
-   "bajada": "El sospechoso, de 35 años, llevaba dos computadoras portátiles y otros objetos que la dueña reconoció como propios.",
-   "cuerpo": [
-    "Cerca de las 21 del miércoles, un hombre de 35 años ingresó a una vivienda de Comodoro Rivadavia mientras sus propietarios no estaban. Dañó la traba de seguridad de un ventanal, entró al comedor y se llevó dos computadoras portátiles, un mouse, auriculares gamer y un parlante.",
-    "Personal de la Sección Bicis de la Policía, que estaba de recorrida, lo demoró en Ameghino y Colombia con los elementos. La dueña de la casa los reconoció como suyos."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
-  },
-  {
-   "id": "pami-trelew-normalizo-atencion",
-   "fecha": "2026-12-10T10:07:26-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "La agencia del PAMI en Trelew volvió a atender con normalidad tras el robo de cables",
-   "bajada": "Los afiliados que no pudieron ser atendidos el miércoles pueden presentarse hoy sin sacar un nuevo turno.",
-   "cuerpo": [
-    "La agencia del PAMI de Trelew, en calle Paraguay al 88, recuperó la energía y retomó la atención. Había quedado a oscuras el miércoles porque le arrancaron dos cables de menos de medio metro, lo que dejó sin sistema informático a la dependencia.",
-    "La jefa de la agencia, Marcela Roberts, explicó que los electricistas terminaron temprano la reconexión: \"Estamos operativos nuevamente\". Quienes tenían turno el miércoles pueden acercarse hoy para reprogramar y resolver sus trámites sin pedir una nueva cita.",
-    "El daño fue detectado cerca de las 6:50 por los primeros empleados. Personal de la Cooperativa Eléctrica comprobó que quienes lo hicieron actuaron desde afuera, sin forzar accesos. Roberts lo calificó como un hecho de vandalismo.",
-    "La sede recibe entre 80 y 100 afiliados por día. Durante la jornada sin conexión, los empleados permanecieron en sus puestos para informar a quienes se acercaban."
-   ],
-   "arte": "ciudad",
-   "tema": "PAMI Trelew"
-  },
-  {
-   "id": "ferro-undecimo-titulo-basquet-femenino",
-   "fecha": "2026-12-10T10:07:25-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Ferro goleó a Deportivo Madryn y logró su undécimo título consecutivo en el básquet femenino",
-   "bajada": "Ferrocarril Patagónico ganó 74 a 52 la final del Clausura y cerró el torneo invicto, con 14 victorias en 14 partidos.",
-   "cuerpo": [
-    "Ferrocarril Patagónico se consagró campeón del Torneo Clausura de la Asociación de Básquet del Este del Chubut al vencer a Deportivo Madryn por 74 a 52 en el gimnasio Luján Barrientos. Es el undécimo título consecutivo de La Maquinita.",
-    "La serie final había comenzado con un 93 a 65 a favor de Ferro. En el segundo juego, el primer tiempo fue parejo y Deportivo Madryn se fue al descanso arriba por un punto, pero en el tercer cuarto Ferro marcó la diferencia y la sostuvo hasta el final.",
-    "Catalina Giovanoli fue la figura, con 27 puntos y 12 rebotes; Zoe Romero sumó 14 y Paloma Fernández 11. En Deportivo Madryn, Florencia Nahuel anotó 13 y Noemí Detomasi 12.",
-    "La racha comenzó con el torneo Oficial 2021, el primero tras la pandemia. Desde entonces el equipo, dirigido por Ignacio Aguiló, no soltó la corona."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
