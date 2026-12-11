@@ -77,6 +77,83 @@
  ],
  "notas": [
   {
+   "id": "gala-epalc-trelew-mundo-del-manana",
+   "fecha": "2026-12-11T19:06:58-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "La EPALC realiza este sábado su gala de fin de año en Trelew",
+   "bajada": "Unas 60 patinadoras, desde los 3 años hasta adultas, mostrarán lo aprendido en \"El Mundo del Mañana\".",
+   "cuerpo": [
+    "La Escuela de Patín Artístico de Luciana Cavallaro (EPALC) hará este sábado su gala de fin de año, \"El Mundo del Mañana\", en el Gimnasio Municipal Nº 1 de Trelew, desde las 16.",
+    "Participarán unas 60 patinadoras de entre 3 años y adultas. Cada grupo, dividido por niveles y edades, tiene su coreografía, su traje y su música.",
+    "La escuela funciona durante todo el año y cierra cada ciclo con una gala donde se muestra lo aprendido."
+   ],
+   "arte": "cancha",
+   "tema": "Patín artístico"
+  },
+  {
+   "id": "candela-velazquez-selectivo-velocidad",
+   "fecha": "2026-12-11T19:06:57-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "La palista trelewense Candela Velázquez compite en el Selectivo Nacional de Velocidad",
+   "bajada": "Correrá los 500 metros este sábado y los 300 metros el domingo en General Villegas.",
+   "cuerpo": [
+    "Candela Velázquez afrontará este sábado un nuevo desafío en el Selectivo Nacional de Velocidad, que se disputa en General Villegas, provincia de Buenos Aires, con organización de la Confederación Argentina.",
+    "En la categoría Sub 23/Senior correrá la serie desde las 9 y la final de los 500 metros desde las 11:30. El domingo volverá a competir en los mismos horarios, pero en la distancia de 300 metros.",
+    "La acompaña su padre y entrenador, Manolo Velázquez."
+   ],
+   "arte": "valle",
+   "tema": "Canotaje"
+  },
+  {
+   "id": "ajedrez-capablanca-trelew-sudamericano",
+   "fecha": "2026-12-11T19:06:56-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Dos ajedrecistas del Capablanca de Trelew se destacaron en el Sudamericano",
+   "bajada": "Alfonso Uzcudún y Camilo Loskin representaron a Chubut en una cita continental de nivel.",
+   "cuerpo": [
+    "Los jugadores del Club de Ajedrez Capablanca de Trelew Alfonso Uzcudún y Camilo Loskin representaron a la provincia en un certamen continental. Uzcudún, becado por el ente deportivo provincial, aportó su experiencia en torneos internacionales; para Loskin fue el debut fuera del país.",
+    "La competencia principal se jugó a nueve rondas, con 90 minutos más 30 segundos de incremento por jugada.",
+    "En Sub-12, Uzcudún partió como primer preclasificado, con 2235 de ELO, y ganó sus primeras cuatro partidas. Cayó únicamente en la quinta ronda ante quien luego sería campeón."
+   ],
+   "arte": "escuela",
+   "tema": "Ajedrez"
+  },
+  {
+   "id": "transpa-suspendio-corte-rawson-domingo",
+   "fecha": "2026-12-11T19:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Suspendieron el corte general de energía previsto para el domingo en Rawson",
+   "bajada": "La decisión de TRANSPA se tomó por la falla registrada este viernes en la línea de 132 kV que abastece a la ciudad.",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos de Rawson informó que quedó suspendido el corte general de energía que estaba programado para este domingo 13 de diciembre en la capital provincial y sus zonas balnearias.",
+    "Según el comunicado, la medida fue adoptada por la empresa transportista TRANSPA a raíz de la falla ocurrida durante este viernes en la línea de 132 kV que abastece a la ciudad.",
+    "Con esto queda sin efecto la interrupción del suministro anunciada originalmente, y el servicio eléctrico funcionará con normalidad."
+   ],
+   "arte": "noche",
+   "tema": "Servicios",
+   "lugar": "lado"
+  },
+  {
+   "id": "fiesta-hamburguesa-rawson-2026",
+   "fecha": "2026-12-11T19:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson recibe este sábado la cuarta Fiesta Regional de la Hamburguesa",
+   "bajada": "La plaza Guillermo Rawson será sede de la fiesta con entrada libre y gratuita, 27 food trucks y más de 200 feriantes.",
+   "cuerpo": [
+    "La cuarta edición de la Fiesta Regional de la Hamburguesa se hará este sábado 12 de diciembre, de 18 a 1:30, en la plaza central Guillermo Rawson. La entrada es libre y gratuita.",
+    "Habrá 27 food trucks en patios gastronómicos y cerveceros, más de 200 feriantes, artesanos y productores, además de juegos y sorteos para toda la familia.",
+    "La grilla artística arrancará a las 19 con el show de MiniTramp \"Kung Jump\" y la Escuela de Danzas Clásicas \"Odette\". A las 19:30 seguirá Para Populares Circo, con un espectáculo infantil, y a las 20:30 empezará la música en vivo con Chimangos Rock.",
+    "A las 22:30 subirá Brisa Parodi y el cierre musical, previsto para la medianoche, estará a cargo del Grupo Marea."
+   ],
+   "arte": "escenario",
+   "tema": "Fiesta de la Hamburguesa"
+  },
+  {
    "id": "beliz-critico-luque-frente-amplio-trelew",
    "fecha": "2026-12-11T18:07:10-03:00",
    "sec": "politica",
@@ -468,8 +545,7 @@
     "Según sus cálculos, el inmobiliario de una vivienda chica pasará de $67.200 anuales en enero de 2024 a $331.200 en enero de 2027, y la patente automotor de $58.800 a $310.500. Estimó que en 2027 cada vecino aportará al municipio más de $5,6 millones."
    ],
    "arte": "ciudad",
-   "tema": "Presupuesto 2027",
-   "lugar": "lado"
+   "tema": "Presupuesto 2027"
   },
   {
    "id": "fiscalia-policia-trelew-trabajo-conjunto",
@@ -1296,85 +1372,6 @@
    ],
    "arte": "cancha",
    "tema": "Gimnasia en la BCLA"
-  },
-  {
-   "id": "sastre-madryn-colon-vuelo-charter",
-   "fecha": "2026-12-10T23:07:01-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Sastre: Deportivo Madryn viajará en vuelo chárter a Santa Fe para la definición ante Colón",
-   "bajada": "El presidente aurinegro confirmó la logística del viaje y respondió a las críticas antes del partido del domingo a las 20, que puede llevar al club a la Liga Profesional.",
-   "cuerpo": [
-    "Deportivo Madryn visitará a Colón de Santa Fe el domingo desde las 20, con arbitraje de Darío Herrera, en una definición en la que está en juego el ascenso a la Liga Profesional. El presidente del club, Ricardo Sastre, confirmó que la delegación partirá el sábado después del mediodía en un vuelo chárter directo hacia Santa Fe.",
-    "Sastre explicó que el hotel ya está contratado y que consiguieron sponsors y aportes para afrontar los gastos del viaje. También se refirió a la polémica por las entradas de protocolo: Madryn entregará 20 localidades a Colón, en reciprocidad con las que recibirá del club santafesino. \"No tengo por qué darle más entradas de las que ellos nos dieron a nosotros\", sostuvo.",
-    "El dirigente rechazó las versiones según las cuales el club había pedido jugar sin VAR: \"Es una mentira burda, sin sentido\", dijo. Remarcó además que el equipo lleva 50 mil kilómetros recorridos en el torneo y destacó que se trata de un trabajo planificado, con planteles que se sostienen desde hace dos o tres años.",
-    "\"La Patagonia nunca tuvo un equipo en la Liga Profesional, sería un hecho inédito\", señaló Sastre sobre lo que está en juego."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "clausura-cancha-general-saavedra-pirotecnia",
-   "fecha": "2026-12-10T22:06:55-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Clausuraron la cancha del club General Saavedra de Comodoro por el uso de pirotecnia",
-   "bajada": "La medida llegó tras los hechos en el predio y reabrió el debate sobre el cumplimiento de la ordenanza local.",
-   "cuerpo": [
-    "El Municipio de Comodoro Rivadavia clausuró la cancha del Club Atlético General Saavedra luego de los hechos con pirotecnia registrados en el predio de la institución. La decisión se conoció durante la tarde.",
-    "El episodio volvió a poner en discusión el cumplimiento de las ordenanzas que regulan la pirotecnia en la ciudad, por los riesgos para personas, animales y el entorno, y en medio de reclamos vecinales para que se apliquen sanciones.",
-    "El régimen vigente prevé multas de hasta 95.000 módulos, unos 8 millones de pesos, para quienes usen pirotecnia sonora o no autorizada, con posibilidad de pago voluntario. Para la venta de pirotecnia prohibida, las sanciones son más duras e incluyen el decomiso y la destrucción de la mercadería."
-   ],
-   "arte": "cancha",
-   "tema": "Pirotecnia"
-  },
-  {
-   "id": "rawson-cierre-talleres-municipales-plaza",
-   "fecha": "2026-12-10T22:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Los talleres municipales de Rawson cierran el año con una muestra en la plaza Guillermo Rawson",
-   "bajada": "Será este viernes 11, de 15 a 18, con exposición de trabajos y números de danzas árabes, tango y folclore.",
-   "cuerpo": [
-    "La plaza central Guillermo Rawson será escenario este viernes 11, de 15 a 18 horas, de la jornada de cierre de los talleres culturales, artísticos y deportivos de la Municipalidad. Se reunirán talleristas y alumnos para mostrar a la comunidad lo hecho durante el año.",
-    "Los talleres artesanales expondrán sus trabajos y los alumnos de danzas árabes, tango y danzas folclóricas presentarán distintos números.",
-    "La directora general de Acción Educativa, Formal y No Formal, Gabriela Locaso, destacó el balance positivo de participación en talleres como tapicería, artesanía, amigurumi, crochet y teatro. Contó que comenzaron en marzo y que desde julio se sumaron opciones en los centros comunitarios.",
-    "También terminan las clases de apoyo escolar, aunque algunos docentes seguirán con tutorías para quienes deban rendir exámenes o ingresar a la universidad. El Municipio invita a los vecinos a acercarse."
-   ],
-   "arte": "ciudad",
-   "tema": "Talleres municipales"
-  },
-  {
-   "id": "adultos-mayores-rawson-cierre-anual",
-   "fecha": "2026-12-10T22:06:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "El Consejo Local de Adultos Mayores de Rawson cerró el año con un encuentro navideño",
-   "bajada": "Hubo almuerzo compartido, bingo con premios, juegos y un brindis en el Centro Comunitario del 490 Sur.",
-   "cuerpo": [
-    "El Consejo Local de Adultos Mayores de Rawson realizó su encuentro de cierre anual en el Centro Comunitario del 490 Sur, de 10 a 18 horas. La jornada incluyó almuerzo compartido, bingo navideño, juegos recreativos y un brindis.",
-    "Participaron integrantes del Consejo, representantes de los distintos concejales y de los centros de jubilados, junto a la coordinadora de la Colonia Recreativa de Personas Mayores de la Municipalidad, Gissella Mansilla.",
-    "Los premios fueron donados por el Municipio, instituciones locales y emprendedores. Mansilla contó que fue \"una jornada muy emotiva de celebración y baile\" y agradeció los vouchers para cortes de pelo, uñas y masajes, además de otros regalos.",
-    "El Municipio destacó el trabajo del Consejo, que promueve espacios de encuentro para compartir y fortalecer vínculos."
-   ],
-   "arte": "ciudad",
-   "tema": "Adultos mayores"
-  },
-  {
-   "id": "pre-federal-basquet-comodoro-madryn-brown",
-   "fecha": "2026-12-10T22:06:52-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Deportivo Madryn y Guillermo Brown jugarán en Comodoro la definición provincial del Pre Federal",
-   "bajada": "Los dos equipos de la ABECh viajan a Comodoro Rivadavia para el cierre del certamen, que definirá quiénes juegan el próximo Torneo Federal.",
-   "cuerpo": [
-    "Deportivo Madryn y Guillermo Brown representarán a la Asociación de Básquet del Este del Chubut en la instancia decisiva del Pre Federal 2026. Compartirán la definición provincial con otros dos equipos clasificados, en el Gimnasio Diego Simón de Comodoro Rivadavia.",
-    "La actividad arranca este sábado 12 de diciembre. A las 19, Guillermo Brown enfrenta a Gimnasia y Esgrima de Comodoro y, desde las 21:30, Deportivo Madryn se mide con Federación Deportiva.",
-    "El domingo 13 se jugarán el partido por el tercer puesto, a las 17, y la gran final, a las 20, en el mismo escenario. Los dos finalistas obtendrán su lugar en el próximo Torneo Federal.",
-    "Ambos equipos llegan tras haberse enfrentado en la final del Torneo Clausura de la ABECh, en la que el Aurinegro se consagró campeón en un quinto juego."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

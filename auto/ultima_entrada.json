@@ -1,108 +1,101 @@
 {
  "notas": [
   {
-   "id": "madryn-mapu-ngefu-dos-heridos-bala-detenido",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Policiales",
-   "titulo": "Madryn: dos jóvenes heridos de bala en Mapu Ngefu y un hombre de 29 años detenido",
-   "bajada": "Un joven de 18 y otro de 22 años fueron operados y están fuera de peligro. El dueño de la casa desde donde se habría disparado quedó detenido por desobediencia durante un allanamiento.",
+   "id": "fiesta-hamburguesa-rawson-2026",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Fiesta de la Hamburguesa",
+   "titulo": "Rawson recibe este sábado la cuarta Fiesta Regional de la Hamburguesa",
+   "bajada": "La plaza Guillermo Rawson será sede de la fiesta con entrada libre y gratuita, 27 food trucks y más de 200 feriantes.",
    "cuerpo": [
-    "Dos jóvenes de 18 y 22 años resultaron heridos de bala en las piernas y los glúteos durante la madrugada de este viernes en el barrio Mapu Ngefu de Puerto Madryn. Los dos fueron trasladados al Hospital Zonal, donde los operaron, y quedaron fuera de peligro. Según el parte médico, las lesiones fueron causadas por proyectiles calibre .22, con orificio de entrada y salida.",
-    "Los jóvenes, que pidieron ayuda en el acceso al barrio junto a otras dos personas, contaron que un hombre les disparó mientras caminaban. El propietario de la vivienda de la calle Gabriel Luna, en cambio, dijo a la Policía que cuatro personas habían entrado a su patio para robar y que disparó para ahuyentarlas. Otra versión de los damnificados indica que se trataba de un grupo que paseaba galgos y que alguien se había llevado un cachorro, por lo que fueron hasta esa casa.",
-    "Al mediodía la División Policía de Investigaciones allanó el domicilio por orden de la jueza Patricia Ásaro, a pedido del fiscal Ezequiel Castro Albornoz. Secuestraron un cargador de pistola 9 milímetros, 32 municiones, seis vainas servidas, dos cámaras de seguridad y un cachorro galgo; el arma utilizada no apareció.",
-    "El dueño de casa, de 29 años, mostró una actitud hostil y obstaculizó el procedimiento, por lo que fue detenido por desobediencia a la autoridad. La causa fue caratulada como robo agravado y lesiones con arma de fuego, y la Fiscalía analiza el material secuestrado."
+    "La cuarta edición de la Fiesta Regional de la Hamburguesa se hará este sábado 12 de diciembre, de 18 a 1:30, en la plaza central Guillermo Rawson. La entrada es libre y gratuita.",
+    "Habrá 27 food trucks en patios gastronómicos y cerveceros, más de 200 feriantes, artesanos y productores, además de juegos y sorteos para toda la familia.",
+    "La grilla artística arrancará a las 19 con el show de MiniTramp \"Kung Jump\" y la Escuela de Danzas Clásicas \"Odette\". A las 19:30 seguirá Para Populares Circo, con un espectáculo infantil, y a las 20:30 empezará la música en vivo con Chimangos Rock.",
+    "A las 22:30 subirá Brisa Parodi y el cierre musical, previsto para la medianoche, estará a cargo del Grupo Marea."
    ],
-   "foto": "policia",
+   "foto": "fiesta",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "escenario",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-11-18-38-0-este-sabado-llega-la-fiesta-regional-de-la-hamburguesa-en-rawson"
+  },
+  {
+   "id": "transpa-suspendio-corte-rawson-domingo",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Servicios",
+   "titulo": "Suspendieron el corte general de energía previsto para el domingo en Rawson",
+   "bajada": "La decisión de TRANSPA se tomó por la falla registrada este viernes en la línea de 132 kV que abastece a la ciudad.",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos de Rawson informó que quedó suspendido el corte general de energía que estaba programado para este domingo 13 de diciembre en la capital provincial y sus zonas balnearias.",
+    "Según el comunicado, la medida fue adoptada por la empresa transportista TRANSPA a raíz de la falla ocurrida durante este viernes en la línea de 132 kV que abastece a la ciudad.",
+    "Con esto queda sin efecto la interrupción del suministro anunciada originalmente, y el servicio eléctrico funcionará con normalidad."
+   ],
+   "foto": "electricidad",
    "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/428634/policiales/baleo_a_dos_ladrones_lo_allanaron_y_termino_preso"
+   "lugar": "lado",
+   "origen": "https://canal12web.com/transpa-suspendio-el-corte-general-de-energia-previsto-para-este-domingo-en-rawson/"
   },
   {
-   "id": "madryn-conductor-alcoholizado-12-turistas-punta-tombo",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Seguridad vial",
-   "titulo": "Madryn: frenaron a un chofer con 1,25 g/l de alcohol que llevaba 12 turistas a Punta Tombo",
-   "bajada": "Controles preventivos detectaron al conductor de una camioneta turística con test de alcoholemia positivo. Los pasajeros siguieron la excursión en otra unidad.",
+   "id": "ajedrez-capablanca-trelew-sudamericano",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Ajedrez",
+   "titulo": "Dos ajedrecistas del Capablanca de Trelew se destacaron en el Sudamericano",
+   "bajada": "Alfonso Uzcudún y Camilo Loskin representaron a Chubut en una cita continental de nivel.",
    "cuerpo": [
-    "Un conductor de una camioneta Mercedes-Benz Sprinter de una empresa turística de Puerto Madryn dio positivo en el test de alcoholemia, con 1,25 gramos de alcohol por litro de sangre, cuando transportaba a 12 turistas hacia Punta Tombo.",
-    "El hecho lo confirmó el comisario Diego Williams, jefe de la Unidad Regional de Puerto Madryn. Los policías realizaban tareas preventivas, detuvieron la marcha del vehículo y, al pedir la documentación, notaron signos compatibles con el consumo de alcohol. Intervino personal de la Agencia Provincial de Seguridad Vial, que hizo la prueba.",
-    "Se secuestró el vehículo y se dio intervención al Juzgado de Faltas. Los turistas fueron reubicados en otra unidad que llegó hasta el puesto de control y pudieron continuar con la excursión prevista.",
-    "Williams expresó su preocupación por lo ocurrido y remarcó el riesgo de que quien traslada visitantes conduzca bajo los efectos del alcohol. Los controles viales continúan en los accesos a la ciudad, con foco en el transporte de pasajeros."
-   ],
-   "foto": "policia",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/irresponsabilidad-total-manejaba-borracho-con-12-turistas-en-madryn.html"
-  },
-  {
-   "id": "comodoro-othar-palazzo-crisis-empleo",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Crisis del empleo",
-   "titulo": "Othar Macharashvili y Sergio Palazzo analizaron la caída del empleo en la Cuenca",
-   "bajada": "El intendente de Comodoro recibió al titular de la Asociación Bancaria, que visitó la ciudad por la proclamación de la lista única de la seccional local.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, recibió este viernes al secretario general de la Asociación Bancaria y diputado nacional, Sergio Palazzo, que llegó a la ciudad para acompañar la proclamación de la lista única de la seccional Comodoro, que asumirá en enero.",
-    "En el encuentro participaron integrantes del gabinete municipal y dirigentes sindicales locales y nacionales. Analizaron el escenario económico de la Cuenca, con foco en la caída de la actividad, el cuidado de los puestos de trabajo y la articulación entre el Municipio y el movimiento obrero para asistir a las familias.",
-    "\"Estamos atravesando en esta cuenca un momento difícil, con una fuerte caída del empleo y un cambio abrupto de la realidad económica de Comodoro, pero vamos a salir adelante si estamos juntos\", dijo Macharashvili, y pidió a los sindicatos dejar de lado las diferencias para reconvertir el empleo.",
-    "Palazzo ofreció su trabajo legislativo y gremial al Ejecutivo local y habló de la caída de la recaudación, la baja de regalías y el deterioro del poder adquisitivo de los trabajadores."
+    "Los jugadores del Club de Ajedrez Capablanca de Trelew Alfonso Uzcudún y Camilo Loskin representaron a la provincia en un certamen continental. Uzcudún, becado por el ente deportivo provincial, aportó su experiencia en torneos internacionales; para Loskin fue el debut fuera del país.",
+    "La competencia principal se jugó a nueve rondas, con 90 minutos más 30 segundos de incremento por jugada.",
+    "En Sub-12, Uzcudún partió como primer preclasificado, con 2235 de ELO, y ganó sus primeras cuatro partidas. Cayó únicamente en la quinta ronda ante quien luego sería campeón."
    ],
    "foto": "reunion",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/macharashvili-sergio-palazzo-comodoro-crisis-empleo-cuenca.html"
+   "arte": "escuela",
+   "origen": "https://www.diariojornada.com.ar/428626/deportes/alfonso_uzcudun_y_camilo_loskin_se_destacaron_en_el_sudamericano"
   },
   {
-   "id": "comodoro-recupero-lote-km5-nueva-familia",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Tierras",
-   "titulo": "Comodoro recuperó un lote en Km. 5 que nunca se ocupó y lo asignará a otra familia",
-   "bajada": "La Municipalidad dio de baja una adjudicación de hace años: el terreno ni siquiera fue ocupado por quien lo compró después.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia recuperó un lote en Km. 5 que había sido adjudicado hace varios años y nunca tuvo ocupación ni mejoras. El terreno quedará disponible para una nueva familia de la ciudad.",
-    "Tras constatar la falta de ocupación, el Municipio inició el trámite administrativo, notificó a la adjudicataria y dispuso la baja de la adjudicación. Igualmente el lote fue vendido más tarde, pero el comprador tampoco lo ocupó, por lo que volvió a manos municipales.",
-    "El secretario de Ordenamiento Territorial, Bruno Hernández, sostuvo que \"los lotes que se entregan tienen que cumplir una función social real y dar respuesta a quienes necesitan construir su hogar\".",
-    "El funcionario destacó la importancia de hacer un seguimiento de las adjudicaciones para evitar que terrenos públicos queden sin uso."
-   ],
-   "foto": "barrio",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-baja-adjudicacion-falta-ocupacion-lote-km-5.html"
-  },
-  {
-   "id": "beliz-critico-luque-frente-amplio-trelew",
-   "sec": "politica",
+   "id": "candela-velazquez-selectivo-velocidad",
+   "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Elecciones 2027",
-   "titulo": "Beliz cuestionó la conducción de Luque y pidió un frente amplio en Chubut",
-   "bajada": "El dirigente recorrió el barrio Médanos de Trelew, ratificó su apoyo al frente del gobernador Torres y dijo que el empleo y el salario serán sus banderas.",
+   "tema": "Canotaje",
+   "titulo": "La palista trelewense Candela Velázquez compite en el Selectivo Nacional de Velocidad",
+   "bajada": "Correrá los 500 metros este sábado y los 300 metros el domingo en General Villegas.",
    "cuerpo": [
-    "El dirigente Alfredo Beliz cuestionó este jueves la conducción política del diputado nacional Juan Pablo Luque, a quien acusó de impulsar una construcción \"cerrada\" dentro del peronismo chubutense. Lo hizo durante una recorrida por el barrio Médanos de Trelew.",
-    "\"Luque tiene dos peronismos: uno para Comodoro y otro para el Valle\", afirmó, y sostuvo que las derrotas y divisiones se debieron a ambiciones personales. Recordó que en las legislativas de 2025 el peronismo sacó unos 35 mil votos en toda la provincia y unos 11 mil en Trelew, y pidió abrir el debate interno.",
-    "Beliz ratificó además su participación en el frente que impulsa el gobernador Ignacio Torres junto a intendentes y otros sectores. Anticipó que en los próximos meses intensificará las recorridas por la provincia.",
-    "\"El empleo y el salario van a ser nuestras principales banderas de reclamo\", dijo, y convocó a conformar un gran frente provincial con sectores políticos, sindicales y sociales frente a las políticas del presidente Javier Milei."
+    "Candela Velázquez afrontará este sábado un nuevo desafío en el Selectivo Nacional de Velocidad, que se disputa en General Villegas, provincia de Buenos Aires, con organización de la Confederación Argentina.",
+    "En la categoría Sub 23/Senior correrá la serie desde las 9 y la final de los 500 metros desde las 11:30. El domingo volverá a competir en los mismos horarios, pero en la distancia de 300 metros.",
+    "La acompaña su padre y entrenador, Manolo Velázquez."
    ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/beliz-cruzo-a-luque-y-hablo-de-dos-peronismos/"
+   "foto": "corredores",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-11-18-25-0-candela-velazquez-dice-presente-en-el-selectivo-nacional-de-velocidad"
+  },
+  {
+   "id": "gala-epalc-trelew-mundo-del-manana",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Patín artístico",
+   "titulo": "La EPALC realiza este sábado su gala de fin de año en Trelew",
+   "bajada": "Unas 60 patinadoras, desde los 3 años hasta adultas, mostrarán lo aprendido en \"El Mundo del Mañana\".",
+   "cuerpo": [
+    "La Escuela de Patín Artístico de Luciana Cavallaro (EPALC) hará este sábado su gala de fin de año, \"El Mundo del Mañana\", en el Gimnasio Municipal Nº 1 de Trelew, desde las 16.",
+    "Participarán unas 60 patinadoras de entre 3 años y adultas. Cada grupo, dividido por niveles y edades, tiene su coreografía, su traje y su música.",
+    "La escuela funciona durante todo el año y cierra cada ciclo con una gala donde se muestra lo aprendido."
+   ],
+   "foto": "fiesta",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/428632/deportes/la_epalc_realiza_su_gala_de_fin_de_ano_el_mundo_del_manana"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428630/magazine/con_17_anos_gano_una_olimpiada_nacional_de_fisica",
-  "https://www.diariojornada.com.ar/428598/magazine/se_suspendio_el_corte_de_luz_previsto_para_este_domingo",
-  "https://www.diariojornada.com.ar/428631/deportes/colapinto_sorprendio_a_todos_piloteando_un_avion__",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-16-42-0-torres-acompano-el-aniversario-de-paso-de-indios-con-la-entrega-de-viviendas-nuevas-obras-y-el-parque-solar-que-garantizara-energia-para-toda-la-localidad",
-  "https://www.elchubut.com.ar/rawson/2026-12-11-17-14-0-transpa-suspendio-el-corte-de-energia-programado-para-este-domingo-en-rawson",
-  "https://www.elchubut.com.ar/trelew/2026-12-11-17-30-0-lotefest-llega-a-trelew-con-lbc-euge-quevedo-y-premios-de-hasta-10-millones",
-  "https://www.elchubut.com.ar/rawson/2026-12-11-17-59-0-los-talleres-municipales-cerraron-el-ciclo-2026-con-una-muestra-en-la-plaza-guillermo-rawson",
-  "https://www.madrynahora.com/chubut/estatal-y-pasivos-de-chubut-el-medio-aguinaldo-se-depositara-el-viernes-18-y-estara-disponible-el-sabado-19/",
-  "https://www.madrynahora.com/chubut/el-primer-pueblo-sustentable-de-la-patagonia-paso-de-indios-celebro-sus-90-anos-con-el-anuncio-de-su-parque-solar/",
-  "https://www.madrynahora.com/puerto-madryn/tras-el-tiroteo-en-mapu-ngefu-allanaron-la-vivienda-secuestraron-municiones-y-un-cachorro-galgo-y-detuvieron-al-dueno-de-casa/",
-  "https://canal12web.com/un-medico-prestador-de-pami-agredio-con-una-motosierra-a-manifestantes-en-una-protesta-contra-javier-milei/",
-  "https://canal12web.com/dos-jovenes-resultaron-heridos-de-bala-en-un-confuso-episodio-en-puerto-madryn/",
-  "https://canal12web.com/el-bcra-actualizo-los-controles-para-fintech-y-billeteras-virtuales-que-otorgan-creditos/",
-  "https://cholilaonline.ar/2026/12/condena-30-anos-venezuela-gobierno-gestiones-german-giuliani-relaciones.html"
+  "https://www.diariojornada.com.ar/428635/policiales/un_chofer_que_trasladaba_turistas_dio_positivo_de_alcoholemia",
+  "https://www.diariojornada.com.ar/428628/magazine/el_registro_civil_de_chubut_realizara_un_operativo_de_dni_y_pasaporte",
+  "https://www.elchubut.com.ar/nota/2026-12-11-18-53-0-olivia-conesa-consiguio-la-plata-en-los-100-metros-del-sudamericano-u18",
+  "https://www.elchubut.com.ar/nota/2026-12-11-18-40-0-arruabarrena-sigue-con-la-limpieza-y-ya-piensa-en-el-2027-de-boca",
+  "https://www.madrynahora.com/chubut/le-robo-a-una-jubilada-en-trelew-tiro-todo-mientras-corria-y-cayo-a-pocas-cuadras-tiene-14-anos-4104/",
+  "https://canal12web.com/una-locura-al-volante-manejaba-borracho-con-12-pasajeros-rumbo-a-punta-tombo-desde-madryn/",
+  "https://canal12web.com/malvinas-londres-prepara-una-respuesta-contra-la-argentina-y-podria-quedarse-con-bienes-de-argentinos/",
+  "https://canal12web.com/mas-de-mil-chicos-ya-se-anotaron-a-las-colonias-de-verano-2027-en-madryn-cuando-comienzan/",
+  "https://cholilaonline.ar/2026/12/fiesta-regional-hamburguesa-rawson-food-trucks-feriantes-plaza-guillermo-rawson.html",
+  "https://cholilaonline.ar/2026/12/dolar-oficial-dolar-blue-11-diciembre-riesgo-pais.html",
+  "https://cholilaonline.ar/2026/12/casacion-prision-domiciliaria-cfk-regimen-visitas-tobillera-electronica.html",
+  "https://cholilaonline.ar/2026/12/karina-milei-candidato-gobernador-lla-neuquen-faro-energetico.html"
  ]
 }
