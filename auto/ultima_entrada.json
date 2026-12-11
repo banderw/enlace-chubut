@@ -1,34 +1,72 @@
 {
  "notas": [
   {
-   "id": "sastre-madryn-colon-vuelo-charter",
+   "id": "gimnasia-comodoro-champions-americas-paysandu",
    "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "lugar": "lead",
-   "titulo": "Sastre: Deportivo Madryn viajará en vuelo chárter a Santa Fe para la definición ante Colón",
-   "bajada": "El presidente aurinegro confirmó la logística del viaje y respondió a las críticas antes del partido del domingo a las 20, que puede llevar al club a la Liga Profesional.",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Gimnasia en la BCLA",
+   "titulo": "Gimnasia de Comodoro viaja a Uruguay para debutar en la Champions League Américas de básquet",
+   "bajada": "El equipo de Pablo Favarel jugará el 13 y 14 de diciembre en Paysandú frente a Pinheiros y Biguá, por la primera fase del Grupo C.",
    "cuerpo": [
-    "Deportivo Madryn visitará a Colón de Santa Fe el domingo desde las 20, con arbitraje de Darío Herrera, en una definición en la que está en juego el ascenso a la Liga Profesional. El presidente del club, Ricardo Sastre, confirmó que la delegación partirá el sábado después del mediodía en un vuelo chárter directo hacia Santa Fe.",
-    "Sastre explicó que el hotel ya está contratado y que consiguieron sponsors y aportes para afrontar los gastos del viaje. También se refirió a la polémica por las entradas de protocolo: Madryn entregará 20 localidades a Colón, en reciprocidad con las que recibirá del club santafesino. \"No tengo por qué darle más entradas de las que ellos nos dieron a nosotros\", sostuvo.",
-    "El dirigente rechazó las versiones según las cuales el club había pedido jugar sin VAR: \"Es una mentira burda, sin sentido\", dijo. Remarcó además que el equipo lleva 50 mil kilómetros recorridos en el torneo y destacó que se trata de un trabajo planificado, con planteles que se sostienen desde hace dos o tres años.",
-    "\"La Patagonia nunca tuvo un equipo en la Liga Profesional, sería un hecho inédito\", señaló Sastre sobre lo que está en juego."
+    "Gimnasia y Esgrima de Comodoro Rivadavia hizo su última práctica y partió rumbo a Paysandú, Uruguay, donde disputará la primera ventana del Grupo C de la Basketball Champions League Americas (BCLA).",
+    "El conjunto que dirige Pablo Favarel se enfrentará a Pinheiros, de Brasil, el 13 de diciembre, y a Biguá, de Uruguay, el 14, en dos partidos consecutivos.",
+    "El capitán Emiliano Toretta dijo que es \"un orgullo poder representar a Gimnasia en una competencia internacional como es la Champions\" y contó que la semana de trabajo fue muy intensa. Además, señaló que se reincorporó al equipo.",
+    "El base remarcó que todos los rivales son de jerarquía y que, al no haber un día de descanso entre ambos encuentros, el plantel preparó los dos partidos al mismo tiempo."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "foto": "basquet",
    "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428560/deportes/ricardo_sastre_la_patagonia_nunca_tuvo_un_equipo_en_la_liga_profesional_seria_un_hecho_inedito"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428584/deportes/gimnasia_comienza_su_camino_en_la_bcla"
+  },
+  {
+   "id": "las-plumas-replica-chubutisaurus-ruta-25",
+   "sec": "turismo",
+   "ciudad": "Las Plumas",
+   "tema": "Dinosaurios",
+   "titulo": "Las Plumas inauguró una réplica a tamaño real del Chubutisaurus en el acceso al pueblo",
+   "bajada": "La escultura mide 18 metros de largo y 5,5 de alto y quedó junto a la Ruta Nacional 25.",
+   "cuerpo": [
+    "La localidad de Las Plumas inauguró este viernes a las 10 una réplica a tamaño real del Chubutisaurus insignis, ubicada bajo las letras corpóreas de ingreso, a la vera de la Ruta Nacional 25.",
+    "La obra, de 18 metros de largo y 5,5 de alto, es la más grande que realizó hasta ahora el escultor Tomás Schinelli. La hizo en su taller de Trevelin junto a dos colaboradores, en un mes y medio de trabajo.",
+    "Para lograr rigor científico, el artista contó con el asesoramiento de especialistas del Museo Paleontológico Egidio Feruglio (MEF) de Trelew, que aportaron datos sobre la anatomía y los movimientos del animal. La figura tiene una estructura interna pensada para resistir los vientos de la meseta.",
+    "Schinelli ya había instalado en la provincia el dragón de la plaza de Trevelin y la réplica del Asfaltovenator vialidadi en Los Altares."
+   ],
+   "foto": "arqueologia",
+   "arte": "meseta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-10-20-39-0-las-plumas-inaugura-hoy-a-la-replica-a-tamano-real-del-chubutisaurus-en-el-acceso-a-la-localidad"
+  },
+  {
+   "id": "peninsula-valdes-operativo-verano-prevencion",
+   "sec": "turismo",
+   "ciudad": "Puerto Pirámides",
+   "tema": "Península Valdés",
+   "titulo": "Península Valdés se prepara para el verano con un operativo de prevención y seguridad",
+   "bajada": "La Administración coordinó con Policía, Defensa Civil, Seguridad Vial y Guardafaunas las tareas ante la mayor circulación de visitantes.",
+   "cuerpo": [
+    "La Administradora de Península Valdés se reunió con representantes de la Policía, Defensa Civil, la Agencia Provincial de Seguridad Vial, Transporte y el Cuerpo de Guardafaunas para coordinar el operativo de la temporada de verano.",
+    "Entre los temas tratados estuvieron la prevención de incendios, la seguridad vial, el estado de los caminos de ripio, el respeto de las velocidades y la presencia de animales sueltos en las rutas.",
+    "La gerenta del área, María Eugenia Bal, destacó la importancia de anticiparse cuando aumenta la circulación de visitantes, y dijo que se trabaja con los Bomberos Voluntarios de Puerto Pirámides para reforzar sus recursos.",
+    "Desde la Administración renovaron el pedido de precomprar las entradas en www.peninsulavaldes.org.ar, lo que agiliza los controles de acceso. El ticket incluye el beneficio de doble día: permite volver una segunda vez dentro de los siete días posteriores al primer ingreso."
+   ],
+   "foto": "turistas",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.webp",
+   "origen": "https://www.madrynahora.com/chubut/peninsula-valdes-se-prepara-para-la-temporada-de-verano-con-un-operativo-de-prevencion-y-seguridad/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428582/internacional/fuerte_temblor_de_magnitud_49_se_registro_en_en_el_litoral_central",
-  "https://www.diariojornada.com.ar/428577/deportes/madryn_y_brown_disputaran_la_definicion_provincial",
-  "https://www.diariojornada.com.ar/428585/deportes/record_faustino_oro_se_convirtio_en_el_campeon_argentino_mas_joven_de_la_historia",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-10-12-42-0-se-viraliza-una-foto-de-la-mama-de-la-joaqui-que-sorprendio-a-sus-fans",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-10-10-15-0-disney-anuncia-la-nueva-serie-documental-calvin-klein-el-hombre-detras-de-la-moda",
-  "https://cholilaonline.ar/2026/12/temporal-paraguay-papa-leon-xiv-12-fallecidos-equipos-emergencia.html",
-  "https://cholilaonline.ar/2026/12/temblor-4-9-venezuela-caracas-alertas-sismicas-costa-central.html",
-  "https://cholilaonline.ar/2026/12/sorteo-torneo-apertura-2027-afa-fixture-calendario.html",
-  "https://cholilaonline.ar/2026/12/calendario-futbol-argentino-2027-apertura-clausura-sorteo-formato.html"
+  "https://www.diariojornada.com.ar/428586/politica/hacen_pedidos_de_informes_por_contaminacion_de_pecom",
+  "https://www.diariojornada.com.ar/428587/deportes/las_leonas_aplastaron_4_a_1_a_gran_bretana_y_son_lideres",
+  "https://www.diariojornada.com.ar/428555/deportes/en_un_partidazo_los_leones_le_ganaron_a_gran_bretana",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-10-23-43-0-quienes-iran-a-la-noche-de-mirtha-legrand-este-sabado-12",
+  "https://www.elchubut.com.ar/regionales/2026-12-10-20-40-0-torres-entrego-48-viviendas-a-trabajadores-de-trelew-y-confirmo-un-plan-habitacional-de-mas-de-950-unidades",
+  "https://www.elchubut.com.ar/regionales/2026-12-10-20-38-0-con-el-recital-de-eugenia-quevedo-el-domingo-se-realiza-la-lotefest-en-el-club-huracan-de-trelew",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-oplimpiadas-nacionales-de-la-tercera-edad-lanzamiento/",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-caso-eber-estremador-este-viernes-se-reanuda-la-audiencia-preliminar-en-puerto-madryn/",
+  "https://cholilaonline.ar/2026/12/dinosaurios-mef-trelew-muestras-australia-espana-patagotitan.html",
+  "https://cholilaonline.ar/2026/12/javier-milei-campana-bonaerense-pilar-la-libertad-avanza-2027.html",
+  "https://cholilaonline.ar/2026/12/deconfianza-utn-ba-whatsapp-contratar-tecnicos-aire-acondicionado-caba.html",
+  "https://cholilaonline.ar/2026/12/calendario-pagos-anses-viernes-11-diciembre-jubilaciones-auh-pnc.html"
  ]
 }
