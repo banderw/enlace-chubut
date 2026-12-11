@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "sastre-madryn-colon-vuelo-charter",
+   "fecha": "2026-12-10T23:07:01-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Sastre: Deportivo Madryn viajará en vuelo chárter a Santa Fe para la definición ante Colón",
+   "bajada": "El presidente aurinegro confirmó la logística del viaje y respondió a las críticas antes del partido del domingo a las 20, que puede llevar al club a la Liga Profesional.",
+   "cuerpo": [
+    "Deportivo Madryn visitará a Colón de Santa Fe el domingo desde las 20, con arbitraje de Darío Herrera, en una definición en la que está en juego el ascenso a la Liga Profesional. El presidente del club, Ricardo Sastre, confirmó que la delegación partirá el sábado después del mediodía en un vuelo chárter directo hacia Santa Fe.",
+    "Sastre explicó que el hotel ya está contratado y que consiguieron sponsors y aportes para afrontar los gastos del viaje. También se refirió a la polémica por las entradas de protocolo: Madryn entregará 20 localidades a Colón, en reciprocidad con las que recibirá del club santafesino. \"No tengo por qué darle más entradas de las que ellos nos dieron a nosotros\", sostuvo.",
+    "El dirigente rechazó las versiones según las cuales el club había pedido jugar sin VAR: \"Es una mentira burda, sin sentido\", dijo. Remarcó además que el equipo lleva 50 mil kilómetros recorridos en el torneo y destacó que se trata de un trabajo planificado, con planteles que se sostienen desde hace dos o tres años.",
+    "\"La Patagonia nunca tuvo un equipo en la Liga Profesional, sería un hecho inédito\", señaló Sastre sobre lo que está en juego."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lead"
+  },
+  {
    "id": "clausura-cancha-general-saavedra-pirotecnia",
    "fecha": "2026-12-10T22:06:55-03:00",
    "sec": "cuenca",
@@ -261,8 +278,7 @@
    ],
    "arte": "ciudad",
    "gacetilla": true,
-   "tema": "Viviendas",
-   "lugar": "lead"
+   "tema": "Viviendas"
   },
   {
    "id": "comodoro-garitas-los-bretes-70-paradas",
@@ -1352,21 +1368,6 @@
    ],
    "arte": "banco",
    "tema": "ISSyS"
-  },
-  {
-   "id": "chubut-90-focos-sarna-ovina",
-   "fecha": "2026-12-10T02:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut registra 90 focos activos de sarna ovina en siete departamentos",
-   "bajada": "El presidente de la Federación de Sociedades Rurales advirtió también por la sequía y la predación.",
-   "cuerpo": [
-    "El presidente de la Federación de Sociedades Rurales del Chubut, Osvaldo Luján, afirmó que hay 90 focos de sarna activos en siete departamentos. Explicó que algunos se controlan con baños sanitarios, pero aparecen casos nuevos, y que el tratamiento requiere dos aplicaciones con diez días de diferencia, algo difícil para los campos sin instalaciones adecuadas.",
-    "La semana pasada se reunieron las tres federaciones rurales patagónicas, el Gobierno nacional, el Senasa y la Coprosa para coordinar acciones. Se buscan medicamentos inyectables, aunque hoy el baño es la única alternativa.",
-    "Luján estimó que la producción de lana será entre un 15% y un 20% menor por la sequía de 2025, aunque las lluvias de este año mejoran las perspectivas. Sobre la predación, dijo que las pérdidas llegan al 20% o 25% de los stocks en algunos campos, y que en marzo de 2027 se prevé un inventario de guanacos."
-   ],
-   "arte": "meseta",
-   "tema": "Producción"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
