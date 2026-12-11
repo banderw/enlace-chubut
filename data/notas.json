@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "museo-historico-esquel-cierre-barrios-bella-vista-estacion",
+   "fecha": "2026-12-11T05:06:42-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "El Museo Histórico de Esquel cerró el año con vecinos de los barrios Bella Vista y Estación",
+   "bajada": "Con música en vivo, comida y caminatas por el barrio, la institución y el grupo «Bella-Estación» celebraron un año de trabajo sobre la memoria barrial.",
+   "cuerpo": [
+    "El Museo Histórico de Esquel cerró su calendario anual de actividades comunitarias junto a vecinos de los barrios Bella Vista y Estación. El encuentro, con música en vivo y gastronomía, marcó el final de un ciclo de trabajo conjunto con el grupo comunitario «Bella-Estación» para rescatar la memoria del sector.",
+    "Los participantes hicieron caminatas de reconocimiento por las calles del barrio y dinámicas de mapeo colectivo, una herramienta que permitió plasmar en papel las vivencias y la historia cotidiana de la zona.",
+    "Desde el equipo del museo agradecieron al grupo: «Gracias por regalarnos momentos tan gratificantes, que quedan grabados en papel y en nuestros corazones para siempre. Cerramos el año de la mejor manera». También remarcaron que el proyecto tendrá continuidad el próximo año."
+   ],
+   "arte": "ciudad",
+   "tema": "Cultura en Esquel"
+  },
+  {
+   "id": "rawson-cloacas-cruce-doble-trocha-playa-union",
+   "fecha": "2026-12-11T05:06:41-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Avanza la obra cloacal en el cruce de la doble trocha hacia Playa Unión",
+   "bajada": "El personal del Servicio Sanitario de la Cooperativa de Rawson trabaja en el empalme de la red cloacal instalada con tunelera inteligente.",
+   "cuerpo": [
+    "Los operarios del Servicio Sanitario de la Cooperativa de Rawson continúan con la obra del cruce de la doble trocha, a la altura de la estación de servicio, camino a Playa Unión. En esta etapa se vincula la red cloacal instalada con el sistema de tunelera inteligente, una tecnología que permite respetar los niveles y pendientes necesarios para que los efluentes escurran correctamente.",
+    "Por ahora las tareas comprenden el empalme de las cañerías sobre la calle Antártida Argentina, donde más adelante se construirán las bocas de registro.",
+    "Terminada esta primera intervención, se avanzará con trabajos similares para unir la red con la cámara del barrio Luis Vernet, lo que permitirá completar la conexión y dejar operativo el cruce."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Rawson"
+  },
+  {
    "id": "paso-de-indios-90-aniversario",
    "fecha": "2026-12-11T04:06:34-03:00",
    "sec": "ultimas",
@@ -1341,39 +1371,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "boxeadoras-chubut-nacional-femenino-arranque",
-   "fecha": "2026-12-10T08:06:47-03:00",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "titulo": "Las boxeadoras de Chubut ganaron sus primeras cuatro peleas en el Nacional Femenino",
-   "bajada": "La delegación provincial tuvo un arranque perfecto en el torneo de la Federación Argentina de Box, que reúne categorías Juveniles y Mayores.",
-   "cuerpo": [
-    "El equipo de Chubut comenzó de la mejor manera su participación en el Torneo Nacional de Boxeo Femenino, organizado por la Federación Argentina de Box (FAB): ganó los cuatro combates que disputó hasta el momento.",
-    "La primera victoria llegó el lunes con una boxeadora de Esquel, que superó por decisión de los jurados a una cordobesa y volvía a subir al ring el miércoles por la noche ante una bonaerense. El martes se completó el pleno con triunfos sobre representantes de la Ciudad de Buenos Aires, Catamarca y Salta.",
-    "Parte de la delegación chubutense volvía a presentarse el miércoles con rivales a confirmar. El certamen se desarrolla en las instalaciones de la propia federación."
-   ],
-   "arte": "cancha",
-   "tema": "Boxeo",
-   "sinFoto": true
-  },
-  {
-   "id": "tiradores-chubutenses-copa-argentina-armas-neumaticas",
-   "fecha": "2026-12-10T08:06:46-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "Tiradores de Chubut lograron podios en la Copa Argentina de Armas Neumáticas",
-   "bajada": "Una delegación de Gaiman, Rawson y Trelew compitió en el Tiro Federal Argentino de Buenos Aires, en tres competencias simultáneas.",
-   "cuerpo": [
-    "Una delegación de tiradores chubutenses participó en las instalaciones del Tiro Federal Argentino de Buenos Aires, donde se desarrollaron al mismo tiempo la Copa Argentina de Armas Neumáticas, el Campeonato Nacional de Miras Abiertas y el Match Internacional Argentina-Brasil.",
-    "En la Copa Argentina de Armas Neumáticas hubo una campeona en Pistola Olímpica categoría Junior, de Gaiman, y una subcampeona en Rifle Olímpico Junior, de Rawson, que además quedó quinta en la final general. Un tirador de Trelew se llevó el bronce en Pistola Olímpica, categoría Paradeportiva.",
-    "En el Nacional de Miras Abiertas, un tirador chubutense fue subcampeón en la prueba de 50 metros Rifle Tendido, categoría mini, y un representante de Rawson integró la delegación argentina en el Match Internacional con Brasil.",
-    "El viaje se hizo en forma conjunta entre la Escuela de Tiro Deportivo de Gaiman y el Tiro Federal Conrado Villegas, con Carlos Zorrozua y Franco Ismael como responsables de la delegación."
-   ],
-   "arte": "cancha",
-   "tema": "Tiro deportivo",
-   "sinFoto": true
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

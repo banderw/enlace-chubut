@@ -1,31 +1,44 @@
 {
  "notas": [
   {
-   "id": "paso-de-indios-90-aniversario",
+   "id": "rawson-cloacas-cruce-doble-trocha-playa-union",
    "sec": "ultimas",
-   "ciudad": "Paso de Indios",
-   "tema": "Aniversarios",
-   "titulo": "Paso de Indios celebra sus 90 años con un acto al que asistirá el gobernador Torres",
-   "bajada": "El pueblo de la meseta festeja su aniversario con asado popular, reconocimientos y homenajes en el Gimnasio Municipal, a partir de las 11.",
+   "ciudad": "Rawson",
+   "tema": "Obras en Rawson",
+   "titulo": "Avanza la obra cloacal en el cruce de la doble trocha hacia Playa Unión",
+   "bajada": "El personal del Servicio Sanitario de la Cooperativa de Rawson trabaja en el empalme de la red cloacal instalada con tunelera inteligente.",
    "cuerpo": [
-    "Paso de Indios celebra este viernes su 90º aniversario con un asado popular, reconocimientos y homenajes. El acto principal comenzará a las 11 en el Gimnasio Municipal de la localidad.",
-    "Según se anunció, el gobernador Ignacio Torres estará presente y acompañará al intendente Héctor Eduardo Méndez. El pueblo está a 350 kilómetros de Trelew.",
-    "A lo largo de su historia tuvo varios nombres: Santa María de los Indios, Manantiales, Paso de los Indios, La Herrería y el actual. Todavía se lo conoce como La Herrería, en recuerdo del pionero Teodoro Strobl, a quien el principal monumento de la localidad, ubicado en el acceso al pueblo e inaugurado en 2013, rinde homenaje.",
-    "Cada año la localidad también homenajea a los peones rurales y, en marzo, realiza la Fiesta Nacional del Peón Rural."
+    "Los operarios del Servicio Sanitario de la Cooperativa de Rawson continúan con la obra del cruce de la doble trocha, a la altura de la estación de servicio, camino a Playa Unión. En esta etapa se vincula la red cloacal instalada con el sistema de tunelera inteligente, una tecnología que permite respetar los niveles y pendientes necesarios para que los efluentes escurran correctamente.",
+    "Por ahora las tareas comprenden el empalme de las cañerías sobre la calle Antártida Argentina, donde más adelante se construirán las bocas de registro.",
+    "Terminada esta primera intervención, se avanzará con trabajos similares para unir la red con la cámara del barrio Luis Vernet, lo que permitirá completar la conexión y dejar operativo el cruce."
    ],
-   "foto": "campo",
-   "arte": "meseta",
+   "foto": "obra",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-10-20-6-0-paso-de-indios-celebra-hoy-su-90-aniversario"
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-10-20-3-0-avanza-la-obra-cloacal-del-cruce-de-la-doble-trocha-a-playa-union"
+  },
+  {
+   "id": "museo-historico-esquel-cierre-barrios-bella-vista-estacion",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Cultura en Esquel",
+   "titulo": "El Museo Histórico de Esquel cerró el año con vecinos de los barrios Bella Vista y Estación",
+   "bajada": "Con música en vivo, comida y caminatas por el barrio, la institución y el grupo «Bella-Estación» celebraron un año de trabajo sobre la memoria barrial.",
+   "cuerpo": [
+    "El Museo Histórico de Esquel cerró su calendario anual de actividades comunitarias junto a vecinos de los barrios Bella Vista y Estación. El encuentro, con música en vivo y gastronomía, marcó el final de un ciclo de trabajo conjunto con el grupo comunitario «Bella-Estación» para rescatar la memoria del sector.",
+    "Los participantes hicieron caminatas de reconocimiento por las calles del barrio y dinámicas de mapeo colectivo, una herramienta que permitió plasmar en papel las vivencias y la historia cotidiana de la zona.",
+    "Desde el equipo del museo agradecieron al grupo: «Gracias por regalarnos momentos tan gratificantes, que quedan grabados en papel y en nuestros corazones para siempre. Cerramos el año de la mejor manera». También remarcaron que el proyecto tendrá continuidad el próximo año."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-10-20-2-0-museo-historico-cerro-el-ano-junto-a-vecinos-de-dos-barrios"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-10-20-9-0-nueva-profesora-en-trelew",
-  "https://www.elchubut.com.ar/regionales/2026-12-10-20-8-0-una-imponente-obra-de-mosaiquismo-comenzo-a-brillar-en-la-peatonal-gazin",
-  "https://www.elchubut.com.ar/rawson/2026-12-10-20-6-0-biss-firmo-la-resolucion-para-realizar-las-elecciones-municipales-el-21-de-marzo",
-  "https://cholilaonline.ar/2026/12/restucci-contreras-centro-cultural-rada-tilly-show-gratis.html",
-  "https://cholilaonline.ar/2026/12/tetratlon-de-gaiman-2026-fecha-distancias-inscripcion.html",
-  "https://cholilaonline.ar/2026/12/rebote-bitcoin-50000-dolares-decision-reserva-federal.html",
-  "https://cholilaonline.ar/2026/12/riquelme-copa-libertadores-2027-objetivo-boca-arruabarrena.html"
+  "https://www.elchubut.com.ar/rawson/2026-12-10-20-5-0-el-consejo-de-adultos-mayores-cerro-el-ano-con-un-encuentro-navideno",
+  "https://www.elchubut.com.ar/rawson/2026-12-10-20-4-0-hoy-exhiben-en-la-plaza-trabajos-realizados-en-talleres-municipales",
+  "https://cholilaonline.ar/2026/12/river-rosario-central-agotaron-entradas-final-torneo-clausura-2026.html",
+  "https://cholilaonline.ar/2026/12/consumo-agua-electricidad-chatgpt-informe-openai-consulta.html"
  ]
 }
