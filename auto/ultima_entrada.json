@@ -1,30 +1,6 @@
-{
- "notas": [
-  {
-   "id": "trelew-pintado-285-paradas-colectivos",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Transporte urbano",
-   "titulo": "Trelew pinta los cordones de las 285 paradas de colectivos de la ciudad",
-   "bajada": "La Municipalidad avanza con un operativo de pintado de cordones cuneta y reparación de garitas en todas las paradas del transporte urbano.",
-   "cuerpo": [
-    "La Municipalidad de Trelew, a través de la Secretaría de Servicios Públicos y Ambiente, lleva adelante un operativo de pintado de cordones cuneta en las 285 paradas de colectivos distribuidas en toda la ciudad.",
-    "La semana pasada las cuadrillas municipales completaron los trabajos en el barrio INTA. Ahora las tareas continúan sobre la calle Perito Moreno e incluyen tanto las paradas existentes como las incorporadas con la nueva organización del transporte urbano de pasajeros.",
-    "El operativo también contempla la reparación de las garitas de espera, con intervenciones en los sectores de ascenso y descenso y en las estructuras donde aguardan los pasajeros. Los trabajos los realiza personal municipal."
-   ],
-   "foto": "colectivo",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-11-20-52-0-el-municipio-acondiciona-285-paradas-de-colectivos"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-11-20-55-0-mas-egresados-vienen-a-las-puertas-de-el-chubut-a-festejar-con-todo",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-20-53-0-emociones-y-alegria-en-un-nuevo-aniversario-de-paso-de-indios",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-20-51-0-beliz-critico-a-luque-tiene-dos-peronismos-uno-para-comodoro-y-otro-para-el-valle",
-  "https://cholilaonline.ar/2026/12/el-riesgo-pais-cerro-940-puntos-basicos.html",
-  "https://cholilaonline.ar/2026/12/pablo-osvaldo-scocolla-medico-pami-higa-motosierra-mar-del-plata.html",
-  "https://cholilaonline.ar/2026/12/regreso-de-giuliani-desde-venezuela.html",
-  "https://cholilaonline.ar/2026/12/escandalo-en-la-uom-auditoria-detecta-sobrecostos-millonarios.html"
- ]
-}
+{"notas":[
+{"id":"las-plumas-replica-chubutisaurus-torres","sec":"turismo","ciudad":"Las Plumas","tema":"Valle de Gondwana","titulo":"Las Plumas ya tiene su réplica del Chubutisaurus para atraer turistas a la Meseta Central","bajada":"El gobernador Ignacio Torres y el intendente Sergio Bowman acompañaron la incorporación del dinosaurio, parte del Corredor Turístico Valle de Gondwana.","cuerpo":["El gobernador Ignacio Torres, junto al intendente de Las Plumas, Sergio Bowman, acompañó este viernes la incorporación de una réplica del Chubutisaurus insignis, un gran dinosaurio herbívoro cuyos restos fósiles se hallaron en el centro de la provincia.","La escultura integra una iniciativa del Ministerio de Turismo para unir los atractivos paleontológicos, geológicos, naturales y culturales de las localidades del recorrido. Torres sostuvo que Chubut tiene un patrimonio paleontológico de enorme valor científico y turístico, y que se busca sumar a los pueblos del interior a un circuito que invite a recorrer la provincia \"de costa a cordillera\".","El proyecto cuenta con el asesoramiento del Museo Paleontológico Egidio Feruglio de Trelew e incluye la instalación progresiva de réplicas de dinosaurios y otras especies prehistóricas, señalética turística, espacios de interpretación y miradores.","El corredor abarca Rawson, Trelew, Gaiman, Dolavon, 28 de Julio, Dique Florentino Ameghino, Las Plumas, Los Altares, Paso de Indios, Cerro Cóndor, Paso del Sapo, Gualjaina y Esquel. El Chubutisaurus fue un saurópodo herbívoro que vivió en la Patagonia durante el Cretácico."],"foto":"arqueologia","arte":"meseta","lugar":"lead","origen":"https://cholilaonline.ar/2026/12/nuevo-dinosaurio-en-las-plumas-turismo-chubut.html"},
+{"id":"rawson-talleres-municipales-cierre-2026","sec":"ultimas","ciudad":"Rawson","tema":"Talleres municipales","titulo":"Rawson cerró el ciclo 2026 de los talleres municipales con una muestra en la plaza","bajada":"Los participantes exhibieron en la plaza Guillermo Rawson lo trabajado durante el año en propuestas culturales, artísticas y deportivas.","cuerpo":["Este viernes se realizó en la plaza Guillermo Rawson el cierre de los talleres municipales culturales, artísticos y deportivos, con una muestra abierta donde los participantes expusieron parte de lo realizado durante el ciclo 2026.","Se pudo conocer el trabajo de los talleres de amigurumi, porcelana fría, telar mapuche, tapicería, corte y confección y reciclado de ropa, además de la Escuela Municipal de Folclore, danzas árabes, tango, wushu y tai chi.","El secretario de Educación, Cultura y Recreación, Daniel Tamame, recordó que las propuestas son libres y gratuitas y que la mayoría funciona en centros comunitarios de distintos barrios. Destacó el crecimiento del taller de reciclado de ropa, del telar mapuche y de la Escuela de Folclore del barrio San Pablo, que ya supera los 30 alumnos y necesita un espacio más amplio. Señaló además que el taller de corte y confección lleva más de 32 años en la oferta municipal.","El cierre también incluyó las clases de apoyo escolar para primaria y secundaria, con acompañamiento en inglés, matemática, física y química."],"foto":"plaza","arte":"ciudad","lugar":"lado","origen":"https://www.elchubut.com.ar/rawson/2026-12-11-20-47-0-talleres-municipales-cerraron-el-ciclo-2026-con-una-muestra"},
+{"id":"gaiman-escuela-794-acto-egresados","sec":"ultimas","ciudad":"Gaiman","tema":"Egresados 2026","titulo":"La Escuela 794 de Gaiman despide a medio centenar de egresados el martes","bajada":"El acto académico de la escuela \"Horacio Marras\" será a las 19 horas y la comunidad está invitada.","cuerpo":["La Escuela 794 \"Horacio Marras\" de Gaiman realizará este martes, a las 19 horas, el acto académico para despedir y entregar los diplomas a sus egresados 2026.","El establecimiento tiene orientación en Humanidades y Comunicación y este año egresan alrededor de cincuenta estudiantes. La escuela invita a familiares y vecinos a acompañar el acontecimiento."],"foto":"escuela","arte":"escuela","lugar":"lado","origen":"https://www.elchubut.com.ar/regionales/2026-12-11-20-50-0-los-chicos-de-la-escuela-794-se-preparan-para-el-acto-de-egresados"}
+],
+"descartadas":["https://www.elchubut.com.ar/rawson/2026-12-11-20-49-0-dulio-monti-y-familiares-de-manuel-salone-descubrieron-placa-que-lo-recuerda-en-el-faro","https://www.elchubut.com.ar/rawson/2026-12-11-20-48-0-comienza-hoy-la-fiesta-de-la-hamburguesa","https://cholilaonline.ar/2026/12/data-center-en-patagonia.html","https://cholilaonline.ar/2026/12/neuquen-la-libertad-avanza-boleta-corta-figueroa-schlereth-intendente.html","https://cholilaonline.ar/2026/12/kast-redobla-apuesta-y-milei-cambia-embajador.html"]}
