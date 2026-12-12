@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "trelew-detenido-dos-robos-viviendas",
+   "fecha": "2026-12-12T05:06:25-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: detuvieron a un hombre de 35 años acusado de robar en dos viviendas del centro",
+   "bajada": "Dos policías en bicicleta lo interceptaron cuando escapaba con computadoras y otros objetos.",
+   "cuerpo": [
+    "Un hombre de 35 años, conocido en el ámbito delictivo local, fue detenido la noche del miércoles en Trelew, acusado de entrar a dos viviendas del radio céntrico cuando sus moradores no estaban. Los hechos ocurrieron en calle Pellegrini al 700 y en A. P. Bell al 800.",
+    "En la casa de A. P. Bell, la dueña notó al volver que habían ingresado por un ventanal. Minutos después de las denuncias, una pareja de policías en bicicleta lo detuvo en Ameghino Norte y avenida Colombia, cerca de las 22.",
+    "Le secuestraron dos computadoras portátiles, dos mouses inalámbricos, un auricular, un parlante y un mazo de cartas. El caso quedó en jurisdicción de la Seccional Primera."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "crucero-majestic-princess-puerto-madryn",
+   "fecha": "2026-12-12T05:06:24-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El crucero Majestic Princess llegó a Puerto Madryn con más de 3.400 pasajeros",
+   "bajada": "El buque amarró en el Muelle Piedra Buena y es uno de los más grandes de la temporada 2026/2027. Volverá a Chubut el 2 de enero.",
+   "cuerpo": [
+    "El Majestic Princess amarró este viernes a las 9 de la mañana en el lado sur del Muelle Comandante Luis Piedra Buena, en Puerto Madryn. Llegó desde Montevideo con 3.481 pasajeros y 1.290 tripulantes a bordo, y tenía previsto zarpar a las 18 rumbo a las Islas Malvinas.",
+    "Con 330 metros de eslora, es una de las embarcaciones de mayor porte que pasarán por la provincia en la temporada de cruceros 2026/2027. La Administración Portuaria de Puerto Madryn coordinó la recepción.",
+    "Desde el Gobierno provincial remarcaron que estas visitas fortalecen el posicionamiento de Chubut en los itinerarios internacionales y dinamizan el comercio, la gastronomía, el transporte y los servicios turísticos. El buque regresará el 2 de enero de 2027."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros"
+  },
+  {
    "id": "plan-950-viviendas-2027-chubut",
    "fecha": "2026-12-12T04:06:13-03:00",
    "sec": "politica",
@@ -1344,36 +1374,6 @@
    ],
    "arte": "escuela",
    "tema": "Comodoro"
-  },
-  {
-   "id": "clinica-del-valle-nueva-sede-comodoro-200-trabajadores",
-   "fecha": "2026-12-11T10:13:38-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Clínica del Valle abrirá una nueva sede en Comodoro y sumará 200 trabajadores",
-   "bajada": "La nueva clínica polivalente de la avenida Ducós tendrá 130 camas de internación y 11 quirófanos; la apertura de las áreas críticas está prevista para abril de 2027.",
-   "cuerpo": [
-    "La Clínica del Valle inició una convocatoria para incorporar 200 trabajadores en sus sedes de Alsina y Costanera, como parte de los preparativos para la apertura de su nueva clínica polivalente en Comodoro Rivadavia.",
-    "El edificio se construye sobre la avenida Ducós, frente al complejo Las Torres, y tendrá unos 15.000 metros cuadrados distribuidos en una torre de ocho niveles. Contará con 130 camas de internación, 11 quirófanos, diagnóstico por imágenes, hemodinamia, terapia intensiva de adultos, pediatría y neonatología (diez camas en cada área), consultorios externos y guardia las 24 horas.",
-    "Con la nueva sede, la institución proyecta pasar de 100 a 250 camas de internación y estima generar 800 puestos de trabajo directos e indirectos cuando funcione a plena capacidad."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "pj-chubut-luque-bowen-formula-gobernacion",
-   "fecha": "2026-12-11T10:13:37-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El PJ de Chubut se acerca a un acuerdo con Luque y Bowen como fórmula a la Gobernación",
-   "bajada": "Tras semanas de negociaciones internas, el peronismo evitaría una interna y llevaría a Juan Pablo Luque como candidato a gobernador y a Dante Bowen como compañero de fórmula.",
-   "cuerpo": [
-    "El peronismo chubutense avanza hacia un entendimiento que tendría a Juan Pablo Luque como candidato a gobernador y al intendente de Dolavon, Dante Bowen, como acompañante en la fórmula. Las conversaciones entre los distintos sectores continúan en estas horas.",
-    "La conducción partidaria busca evitar una elección interna que profundizaría las diferencias y consumiría un tiempo escaso, luego de que el decreto del gobernador Ignacio Torres fijara los comicios provinciales para el 21 de marzo y obligara a acelerar las definiciones.",
-    "Bowen había advertido públicamente que competiría incluso por fuera del PJ si no se garantizaban mecanismos democráticos para definir las candidaturas. El acuerdo todavía debe resolver el reparto de lugares en las listas."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

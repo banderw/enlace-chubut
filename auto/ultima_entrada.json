@@ -1,31 +1,45 @@
 {
  "notas": [
   {
-   "id": "plan-950-viviendas-2027-chubut",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Viviendas",
-   "titulo": "Torres anunció un plan de más de 950 viviendas para 2027, con cupos para el sector privado",
-   "bajada": "El gobernador lo anunció en Trelew durante la entrega de 48 casas a trabajadores de la Salud. Por primera vez habrá unidades para empleados de comercio y emprendedores.",
+   "id": "crucero-majestic-princess-puerto-madryn",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cruceros",
+   "titulo": "El crucero Majestic Princess llegó a Puerto Madryn con más de 3.400 pasajeros",
+   "bajada": "El buque amarró en el Muelle Piedra Buena y es uno de los más grandes de la temporada 2026/2027. Volverá a Chubut el 2 de enero.",
    "cuerpo": [
-    "El gobernador Ignacio Torres anunció un nuevo plan habitacional de más de 950 viviendas que se pondrá en marcha en 2027. Será el primero de la provincia que incorpora cupos específicos para trabajadores del sector privado.",
-    "El programa se dividirá en dos partes: 700 viviendas para trabajadores de la Salud, la Educación y la Policía, y más de 250 para empleados de comercio, comerciantes y emprendedores. Todavía no se difundió el detalle de las localidades, el cronograma de inscripción ni los requisitos.",
-    "El anuncio se hizo en Trelew, durante la entrega de 48 casas para empleados del sistema público de Salud. Junto al intendente Gerardo Merino, Torres adelantó que en los próximos días se entregarán otras 20 viviendas en la ciudad y que en diciembre se adjudicarán 160 más para policías y personal sanitario y educativo, provenientes de las obras paralizadas del ex Pro.Cre.Ar. que la Provincia terminó con fondos propios a través del IPVyDU.",
-    "Los pagos mensuales de los adjudicatarios irán a un fideicomiso que se reinvertirá en nuevas viviendas. Habrá seis meses de gracia antes de la primera cuota, y el monto mensual será menor al de un alquiler de mercado."
+    "El Majestic Princess amarró este viernes a las 9 de la mañana en el lado sur del Muelle Comandante Luis Piedra Buena, en Puerto Madryn. Llegó desde Montevideo con 3.481 pasajeros y 1.290 tripulantes a bordo, y tenía previsto zarpar a las 18 rumbo a las Islas Malvinas.",
+    "Con 330 metros de eslora, es una de las embarcaciones de mayor porte que pasarán por la provincia en la temporada de cruceros 2026/2027. La Administración Portuaria de Puerto Madryn coordinó la recepción.",
+    "Desde el Gobierno provincial remarcaron que estas visitas fortalecen el posicionamiento de Chubut en los itinerarios internacionales y dinamizan el comercio, la gastronomía, el transporte y los servicios turísticos. El buque regresará el 2 de enero de 2027."
    ],
-   "foto": "obra",
-   "arte": "ciudad",
+   "foto": "puerto",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/950-viviendas-en-chubut.html"
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/crucero-majestic-princess-en-puerto-madryn.html"
+  },
+  {
+   "id": "trelew-detenido-dos-robos-viviendas",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Seguridad",
+   "titulo": "Trelew: detuvieron a un hombre de 35 años acusado de robar en dos viviendas del centro",
+   "bajada": "Dos policías en bicicleta lo interceptaron cuando escapaba con computadoras y otros objetos.",
+   "cuerpo": [
+    "Un hombre de 35 años, conocido en el ámbito delictivo local, fue detenido la noche del miércoles en Trelew, acusado de entrar a dos viviendas del radio céntrico cuando sus moradores no estaban. Los hechos ocurrieron en calle Pellegrini al 700 y en A. P. Bell al 800.",
+    "En la casa de A. P. Bell, la dueña notó al volver que habían ingresado por un ventanal. Minutos después de las denuncias, una pareja de policías en bicicleta lo detuvo en Ameghino Norte y avenida Colombia, cerca de las 22.",
+    "Le secuestraron dos computadoras portátiles, dos mouses inalámbricos, un auricular, un parlante y un mazo de cartas. El caso quedó en jurisdicción de la Seccional Primera."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-11-20-22-0-detienen-con-cosas-robadas-a-ladron-que-habia-entrado-en-dos-viviendas"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/esquel/2026-12-11-20-46-0-esquel-ya-cuenta-con-tecnologia-5g-y-amplia-posibilidades-de-conectividad",
-  "https://www.elchubut.com.ar/esquel/2026-12-11-20-45-0-inminente-comienzo-de-la-repavimentacion-de-la-avenida-ameghino",
-  "https://www.elchubut.com.ar/policiales/2026-12-11-20-44-0-cadena-perpetua-para-una-mujer-por-envenenar-a-hombre-en-esquel",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-20-43-0-representantes-del-ministerio-publico-fiscal-se-reunieron-con-nuevos-jefes-policiales-de-trelew",
-  "https://cholilaonline.ar/2026/12/un-argentino-asumio-como-ministro-de-salud-en-israel.html",
-  "https://cholilaonline.ar/2026/12/paso-de-indios-ignacio-torres-parque-solar.html",
-  "https://cholilaonline.ar/2026/12/paro-de-ate-anac.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-11-20-42-0-un-argentino-asumio-como-ministro-de-salud-de-israel-en-el-nuevo-gobierno-de-gadi-eisenkot",
+  "https://www.elchubut.com.ar/regionales/2026-12-11-20-41-0-hubo-incidentes-afuera-del-acto-del-presidente-milei-en-mar-del-plata",
+  "https://www.elchubut.com.ar/policiales/2026-12-11-20-41-0-incendio-intencional-en-una-vivienda-de-trelew-quema-una-habitacion",
+  "https://cholilaonline.ar/2026/12/navegacion-en-estrecho-de-magallanes.html",
+  "https://cholilaonline.ar/2026/12/argentina-llego-al-millon-de-barriles.html",
+  "https://cholilaonline.ar/2026/12/tension-por-malvinas-reino-unido-prepara-represalias-economicas.html"
  ]
 }
