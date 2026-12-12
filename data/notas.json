@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "andis-lijo-rechazo-sobreseimiento-spagnuolo",
+   "fecha": "2026-12-12T00:06:56-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Lijo rechazó sobreseer a Spagnuolo: la causa ANDIS sigue pese a la invalidez de los audios",
+   "bajada": "El juez sostuvo que el expediente reúne pruebas independientes de las grabaciones. El presidente Milei criticó el caso en redes.",
+   "cuerpo": [
+    "El juez federal Ariel Lijo rechazó el pedido de sobreseimiento de Diego Spagnuolo, extitular de la Agencia Nacional de Discapacidad, y ratificó que la investigación por presuntas irregularidades en el organismo continúa. También desestimó el planteo de la defensa para anular las actuaciones posteriores a los audios.",
+    "La defensa se apoyó en un estudio de Gendarmería Nacional que detectó cortes, fragmentos repetidos y señales compatibles con ediciones o regrabaciones. Los peritos no pudieron confirmar que las voces fueran de Spagnuolo ni si el material fue alterado con inteligencia artificial. Por esa razón, los audios quedaron sin relevancia jurídica, pero el magistrado indicó que hay pruebas autónomas, entre ellas antecedentes periodísticos de 2024 sobre contrataciones.",
+    "El presidente Javier Milei difundió la resolución en X y defendió a su hermana Karina Milei con críticas a la prensa: «Mienten, ensucian, calumnian», escribió."
+   ],
+   "arte": "ciudad",
+   "tema": "Causa ANDIS"
+  },
+  {
+   "id": "trelew-incendio-intencional-vivienda-trabajadores",
+   "fecha": "2026-12-12T00:06:55-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un incendio intencional dañó una vivienda cercana a la Seccional Segunda",
+   "bajada": "Arrojaron un elemento encendido por una ventana cuando no había nadie en la casa; el fuego fue controlado a tiempo.",
+   "cuerpo": [
+    "Un incendio intencional afectó una vivienda de la avenida De los Trabajadores al 600, en Trelew, cerca de la Seccional Segunda. Ocurrió alrededor de las 18:30, cuando no había ocupantes en el interior.",
+    "Según los primeros datos, desde la calle introdujeron un elemento en llamas por una ventana con rejas, que cayó sobre una pila de ropa en una habitación trasera. El fuego se sofocó con rapidez, pero el humo afectó varios ambientes y las llamas destruyeron gran parte de las pertenencias del cuarto donde comenzó.",
+    "Tras constatar que el hecho fue deliberado, las autoridades iniciaron una investigación para identificar a los autores."
+   ],
+   "arte": "humo",
+   "tema": "Incendios",
+   "lugar": "lado"
+  },
+  {
+   "id": "madryn-corte-luz-sabado-subestacion",
+   "fecha": "2026-12-12T00:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: corte de luz este sábado en Nueva Chubut, Pujol y el Parque Industrial",
+   "bajada": "El servicio se interrumpirá desde las 8 y se estima que volvería cerca de las 13, mientras la cooperativa habilita una nueva subestación.",
+   "cuerpo": [
+    "Los barrios Nueva Chubut y Pujol (ex Pujol 2) estarán sin energía eléctrica durante parte de la mañana de este sábado 12 de diciembre. El corte también alcanzará al Parque Industrial Liviano y Agroindustrial, desde la calle Costa Rica hacia el oeste, y al Parque Agroforestal, conocido como El Polígono.",
+    "Servicoop informó que la interrupción comenzará a las 8 y que la luz volvería cerca de las 13. Durante la mañana se pondrá en servicio una nueva subestación junto a la ruta A010.",
+    "Además, las cuadrillas instalarán un equipo de maniobras en el Parque Liviano, harán mantenimiento en las líneas de media tensión y realizarán trabajos preventivos en la estación transformadora Pujol. Las tareas dependen de las condiciones del tiempo.",
+    "La cooperativa recomendó desenchufar los aparatos eléctricos que puedan verse afectados y volver a conectarlos cuando regrese el servicio."
+   ],
+   "arte": "noche",
+   "tema": "Servicios",
+   "lugar": "lead"
+  },
+  {
    "id": "diputados-sesion-16-diciembre-paso-soberania",
    "fecha": "2026-12-11T23:06:27-03:00",
    "sec": "nacionales",
@@ -352,8 +400,7 @@
     "Según se informó, el local emplea a unas 100 personas y suma nuevos servicios."
    ],
    "arte": "ciudad",
-   "tema": "McDonald's",
-   "lugar": "lado"
+   "tema": "McDonald's"
   },
   {
    "id": "paro-ate-anac-aeropuertos-esquel-comodoro",
@@ -369,8 +416,7 @@
     "El preaviso incluye también aeropuertos de Buenos Aires, Córdoba, Salta, Jujuy, Rosario y Río Grande, entre otros."
    ],
    "arte": "ruta",
-   "tema": "Paro aeronáutico",
-   "lugar": "lead"
+   "tema": "Paro aeronáutico"
   },
   {
    "id": "gala-epalc-trelew-mundo-del-manana",
@@ -1327,51 +1373,6 @@
    ],
    "arte": "mar",
    "tema": "Turismo"
-  },
-  {
-   "id": "segunda-cuota-aguinaldo-18-diciembre",
-   "fecha": "2026-12-11T09:07:16-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El medio aguinaldo de los estatales y jubilados de Chubut se deposita el 18 de diciembre",
-   "bajada": "El Gobierno provincial confirmó que la segunda cuota del SAC se acreditará el viernes 18 y estará disponible en cajeros desde el sábado 19.",
-   "cuerpo": [
-    "El Gobierno del Chubut informó que el viernes 18 de diciembre se depositará la segunda cuota del Sueldo Anual Complementario para el personal activo y pasivo de la Administración Pública Provincial.",
-    "El dinero estará acreditado y disponible para retirar en los cajeros automáticos del Banco del Chubut desde el sábado 19 de diciembre.",
-    "De esta manera, los trabajadores estatales y los jubilados provinciales podrán contar con los fondos antes de las celebraciones de Navidad y Año Nuevo."
-   ],
-   "arte": "banco",
-   "tema": "Aguinaldo"
-  },
-  {
-   "id": "cebollitas-alto-rio-senguer-pequenos-gigantes",
-   "fecha": "2026-12-11T08:06:52-03:00",
-   "sec": "deportes",
-   "ciudad": "Río Pico",
-   "titulo": "Los Cebollitas de Alto Río Senguer ganaron la final del torneo Pequeños Gigantes en Río Pico",
-   "bajada": "Con seis jugadores y perdiendo 2 a 0, remontaron y vencieron 3 a 2 a Sarmientito en la categoría 2014/15.",
-   "cuerpo": [
-    "El equipo de Alto Río Senguer se quedó con el título de la categoría 2014/15 de la tercera edición del torneo de fútbol infantil \"Pequeños Gigantes\", que se jugó en el Gimnasio Municipal de Río Pico. En la final superó 3 a 2 a Sarmientito.",
-    "Con apenas seis jugadores en el plantel, dirigidos por Miguel Prane, los Cebollitas llegaron a estar dos goles abajo, pero descontaron antes del descanso y dieron vuelta el partido en el complemento.",
-    "La jornada estuvo marcada por una fuerte tormenta y un corte de luz que obligaron a reprogramar parte del cierre del torneo, ya que varios partidos se jugaban al aire libre."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol infantil"
-  },
-  {
-   "id": "arqueria-ceferino-final-nacional-fatarco",
-   "fecha": "2026-12-11T08:06:51-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Arqueras de Puerto Madryn lograron oros y un récord nacional en la final de aire libre",
-   "bajada": "El equipo Ceferino Namuncurá volvió de Neuquén con varias medallas de la Final Nacional Fatarco 2026.",
-   "cuerpo": [
-    "El equipo de Arquería Ceferino Namuncurá de Puerto Madryn participó de la Final Nacional de Aire Libre \"Fatarco 2026\", que se disputó en el Complejo Deportivo Asociación Mutual del Personal de Neuquén, con organización de la Asociación Arqueros del Comahue, y regresó con medallas y un nuevo récord nacional.",
-    "La juvenil Lara Cheli superó su propio récord y se coronó en Barebow Femenino Sub 18; además, ganó el primer puesto nacional en Barebow Femenino Senior. Por su parte, Giuliana Castelli, en su primera final nacional, fue primera en la clasificación y luego se quedó con el oro individual en Tradicional Femenino Senior, y también fue cuarta en Raso Masculino Senior.",
-    "Estas medallas se suman a la que Cristina Rud consiguió en agosto en Barebow Femenino Senior, en la final nacional indoor. Como entrenadora viajó Claudia Carcacha. Ahora el equipo disfrutará de los logros y pondrá la mira en la pretemporada de 2027."
-   ],
-   "arte": "cancha",
-   "tema": "Arquería"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

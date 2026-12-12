@@ -1,44 +1,65 @@
 {
  "notas": [
   {
-   "id": "fondo-estimulo-trabajadores-ipa",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Instituto del Agua",
-   "titulo": "El Gobierno impulsa un fondo estímulo para los 54 trabajadores del Instituto Provincial del Agua",
-   "bajada": "El Ejecutivo envió un proyecto de ley para crear una gratificación ligada a la recaudación del IPA, con un tope equivalente a la masa salarial mensual.",
+   "id": "madryn-corte-luz-sabado-subestacion",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicios",
+   "lugar": "lead",
+   "titulo": "Puerto Madryn: corte de luz este sábado en Nueva Chubut, Pujol y el Parque Industrial",
+   "bajada": "El servicio se interrumpirá desde las 8 y se estima que volvería cerca de las 13, mientras la cooperativa habilita una nueva subestación.",
    "cuerpo": [
-    "El Gobierno del Chubut presentó un proyecto de ley para crear un fondo estímulo destinado al personal del Instituto Provincial del Agua (IPA). La iniciativa surgió de una gestión de UPCN y busca establecer una gratificación vinculada con la capacidad recaudatoria del organismo y con el desempeño de sus empleados.",
-    "El secretario general de UPCN Chubut, Cristian Salazar, explicó que el beneficio alcanzaría a los 54 trabajadores que integran hoy la planta del instituto. El monto a repartir dependería de lo que recaude el organismo y no podría superar la masa salarial mensual, estimada en unos 115 millones de pesos.",
-    "Salazar recordó que el IPA se rige por el convenio de FENTOS, aunque UPCN tiene representación entre los afiliados y participa de las paritarias. Sostuvo que existen fondos de características similares en otros organismos provinciales vinculados con la recaudación, como Autotransporte, Ambiente, Pesca y Lotería del Chubut, y que la idea es empezar con un esquema que pueda perfeccionarse con el tiempo."
+    "Los barrios Nueva Chubut y Pujol (ex Pujol 2) estarán sin energía eléctrica durante parte de la mañana de este sábado 12 de diciembre. El corte también alcanzará al Parque Industrial Liviano y Agroindustrial, desde la calle Costa Rica hacia el oeste, y al Parque Agroforestal, conocido como El Polígono.",
+    "Servicoop informó que la interrupción comenzará a las 8 y que la luz volvería cerca de las 13. Durante la mañana se pondrá en servicio una nueva subestación junto a la ruta A010.",
+    "Además, las cuadrillas instalarán un equipo de maniobras en el Parque Liviano, harán mantenimiento en las líneas de media tensión y realizarán trabajos preventivos en la estación transformadora Pujol. Las tareas dependen de las condiciones del tiempo.",
+    "La cooperativa recomendó desenchufar los aparatos eléctricos que puedan verse afectados y volver a conectarlos cuando regrese el servicio."
    ],
-   "foto": "agua",
-   "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://canal12web.com/impulsan-un-fondo-estimulo-para-los-trabajadores-del-instituto-provincial-del-agua/"
+   "foto": "electricidad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "noche",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-tendra-un-corte-de-luz-este-sabado-conoce-los-barrios-afectados/"
   },
   {
-   "id": "diputados-sesion-16-diciembre-paso-soberania",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Congreso",
-   "titulo": "Diputados sesionará el miércoles 16 para tratar la eliminación de las PASO, la Ley de Soberanía y biocombustibles",
-   "bajada": "La Cámara baja convocó a una sesión especial para las 12 con la reforma electoral, el proyecto de Soberanía Nacional y el nuevo régimen de biocombustibles.",
+   "id": "trelew-incendio-intencional-vivienda-trabajadores",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Incendios",
+   "lugar": "lado",
+   "titulo": "Trelew: un incendio intencional dañó una vivienda cercana a la Seccional Segunda",
+   "bajada": "Arrojaron un elemento encendido por una ventana cuando no había nadie en la casa; el fuego fue controlado a tiempo.",
    "cuerpo": [
-    "La Cámara de Diputados de la Nación convocó a una sesión especial para el miércoles 16 de diciembre a las 12, a pedido del presidente del bloque de La Libertad Avanza, Gabriel Bornoroni. El temario incluye la reforma electoral, el proyecto de Soberanía Nacional y el régimen de biocombustibles.",
-    "La reforma electoral llega con dictamen de comisión firmado por 39 de los 63 integrantes, tras negociaciones con el PRO, la UCR, el MID y legisladores de Provincias Unidas. Propone suspender las PASO e incorporar la Ficha Limpia, que inhabilita para ser candidatos a quienes tengan condenas penales confirmadas.",
-    "El proyecto de Soberanía Nacional enfrenta objeciones políticas y jurídicas de la oposición y de sectores aliados, entre ellas por el Consejo de Seguridad Nacional que crearía y por las penas a quienes tengan actividades económicas vinculadas con Malvinas. Por su parte, la iniciativa de biocombustibles prorroga el marco regulatorio por 15 años y eleva los cortes obligatorios al 10% en biodiésel y al 15% en bioetanol, aunque una cámara de pymes del sector advirtió que pone en riesgo 25 plantas y unos 9.500 puestos de trabajo."
+    "Un incendio intencional afectó una vivienda de la avenida De los Trabajadores al 600, en Trelew, cerca de la Seccional Segunda. Ocurrió alrededor de las 18:30, cuando no había ocupantes en el interior.",
+    "Según los primeros datos, desde la calle introdujeron un elemento en llamas por una ventana con rejas, que cayó sobre una pila de ropa en una habitación trasera. El fuego se sofocó con rapidez, pero el humo afectó varios ambientes y las llamas destruyeron gran parte de las pertenencias del cuarto donde comenzó.",
+    "Tras constatar que el hecho fue deliberado, las autoridades iniciaron una investigación para identificar a los autores."
    ],
-   "foto": null,
+   "foto": "bomberos",
+   "arte": "humo",
+   "origen": "https://cholilaonline.ar/2026/12/incendio-intencional-en-trelew-vivienda.html"
+  },
+  {
+   "id": "andis-lijo-rechazo-sobreseimiento-spagnuolo",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "Causa ANDIS",
+   "titulo": "Lijo rechazó sobreseer a Spagnuolo: la causa ANDIS sigue pese a la invalidez de los audios",
+   "bajada": "El juez sostuvo que el expediente reúne pruebas independientes de las grabaciones. El presidente Milei criticó el caso en redes.",
+   "cuerpo": [
+    "El juez federal Ariel Lijo rechazó el pedido de sobreseimiento de Diego Spagnuolo, extitular de la Agencia Nacional de Discapacidad, y ratificó que la investigación por presuntas irregularidades en el organismo continúa. También desestimó el planteo de la defensa para anular las actuaciones posteriores a los audios.",
+    "La defensa se apoyó en un estudio de Gendarmería Nacional que detectó cortes, fragmentos repetidos y señales compatibles con ediciones o regrabaciones. Los peritos no pudieron confirmar que las voces fueran de Spagnuolo ni si el material fue alterado con inteligencia artificial. Por esa razón, los audios quedaron sin relevancia jurídica, pero el magistrado indicó que hay pruebas autónomas, entre ellas antecedentes periodísticos de 2024 sobre contrataciones.",
+    "El presidente Javier Milei difundió la resolución en X y defendió a su hermana Karina Milei con críticas a la prensa: «Mienten, ensucian, calumnian», escribió."
+   ],
+   "foto": "justicia",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
-   "origen": "https://cholilaonline.ar/2026/12/diputados-sesiona-el-miercoles.html"
+   "origen": "https://cholilaonline.ar/2026/12/ariel-lijo-rechazo-sobreseimiento-diego-spagnuolo-causa-irregularidades-andis.html"
   }
  ],
  "descartadas": [
-  "https://canal12web.com/habra-corte-general-de-energia-este-domingo-en-rawson-afectara-tambien-a-playa-union-y-magagna/",
-  "https://cholilaonline.ar/2026/12/alpine-franco-colapinto-despidieron-punch-muerte-mono-viral-japon.html",
-  "https://cholilaonline.ar/2026/12/relevo-en-la-fuerza-aerea.html",
-  "https://cholilaonline.ar/2026/12/empleados-del-congreso.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-11-21-8-0-provincia-depositara-el-medio-aguinaldo-el-proximo-viernes",
+  "https://www.elchubut.com.ar/regionales/2026-12-11-21-8-0-torres-acompano-aniversario-de-paso-de-indios-con-entrega-de-viviendas-y-la-construccion-de-un-parque-fotovoltaico",
+  "https://www.elchubut.com.ar/regionales/2026-12-11-21-7-0-el-concejo-deliberante-aprobo-el-presupuesto-2027-de-trelew",
+  "https://www.elchubut.com.ar/regionales/2026-12-11-21-5-0-senadoras-chubutenses-brindaron-su-informe-anual-en-la-legislatura",
+  "https://cholilaonline.ar/2026/12/torneo-clausura-de-handball-en-trelew.html",
+  "https://cholilaonline.ar/2026/12/opereta-sobres-reaccion-javier-milei-audios-caso-andis.html",
+  "https://noticias.chubut.gob.ar/gacetilla/5997"
  ]
 }
