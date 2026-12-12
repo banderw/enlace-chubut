@@ -1,100 +1,101 @@
 {
  "notas": [
   {
-   "id": "candela-velazquez-selectivo-velocidad-500m",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Canotaje",
-   "titulo": "Candela Velázquez ganó los 500 metros del Selectivo de Velocidad y su padre fue subcampeón argentino Máster",
-   "bajada": "La palista trelewense se impuso con amplia ventaja en la final A de 500 metros Senior Absoluto, y Manolo Velázquez logró la plata en Máster.",
+   "id": "rawson-clausura-establecimiento-pesquero-puerto",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Controles bromatológicos",
+   "titulo": "Rawson clausuró un establecimiento pesquero del puerto por falta de habilitación y plagas",
+   "bajada": "Bromatología municipal inspeccionó un local de almacenamiento de productos de mar tras un aviso de la Policía y lo clausuró de forma preventiva.",
    "cuerpo": [
-    "Candela Velázquez, de la Asociación Canoa's Trelew, ganó con mucha diferencia la final A de 500 metros, distancia olímpica, en la categoría Senior Absoluto del Selectivo de Velocidad. El fuerte viento de frente impidió registrar buenos tiempos, pero la trelewense dejó muy atrás a rivales que llegaron de trabajar con la Selección Nacional y de competir hace poco a nivel internacional.",
-    "Su padre y entrenador, Manolo Velázquez, se quedó con la medalla de plata y el subcampeonato argentino en 500 metros categoría Máster. La palista Celestina Benítez, de Concordia, también entrenada por él, fue cuarta en Sub 21.",
-    "El domingo Candela disputará la final A de 300 metros, una prueba más explosiva en la que buscará repetir el triunfo. Manolo correrá la final de 200 metros Máster y Celestina Benítez la de 300 metros."
+    "La Municipalidad de Rawson, a través de la Coordinación de Abasto y Bromatología, inspeccionó este sábado un establecimiento de almacenamiento y procesamiento de productos de mar en calle Comodoro Laserre 2463, en la zona del puerto. El control se hizo a pedido de la Comisaría de Playa Unión, cuyo personal vio un transporte cargando mercadería sin las habilitaciones correspondientes.",
+    "El equipo municipal constató que el vehículo no tenía habilitación, equipo de frío, documentación de la mercadería ni certificado de desinfección. Dentro del local verificó además que no contaba con habilitación comercial, que sus condiciones edilicias e higiénico-sanitarias eran inadecuadas y que había presencia de plagas, por lo que se dispuso la clausura preventiva.",
+    "En el procedimiento también participó la Secretaría de Pesca de la Provincia, que intervino en lo relacionado con el producto y su destino final. La coordinadora de Abasto y Bromatología, Johana Araujo, explicó que estos operativos forman parte de la fiscalización de habilitaciones, condiciones de transporte y requisitos sanitarios en los establecimientos que manipulan y venden alimentos."
    ],
-   "foto": "agua",
+   "foto": "puerto",
+   "arte": "mar",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-12-17-53-0-candela-velazquez-arranco-con-todo-en-el-selectivo-de-velocidad"
+   "origen": "https://www.diariojornada.com.ar/428681/policiales/clausuraron_un_establecimiento_pesquero_en_puerto_rawson"
   },
   {
-   "id": "superliga-infanto-juvenil-cierre-equipamiento",
+   "id": "rawson-colonia-verano-2027-inscripciones",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Colonias de verano",
+   "titulo": "Rawson tiene abiertas las inscripciones para la Colonia Municipal de Verano 2027",
+   "bajada": "Se hará del 4 al 29 de enero en el gimnasio Héroes de Malvinas de Playa Unión, para chicos de 6 a 12 años.",
+   "cuerpo": [
+    "La Dirección General de Deportes de Rawson recordó que siguen abiertas las inscripciones para la Colonia Municipal de Verano 2027, que funcionará de lunes a viernes, de 8 a 12:30, en el gimnasio Héroes de Malvinas de Playa Unión. Está destinada a niñas y niños de 6 a 12 años.",
+    "Las planillas se retiran en la Dirección de Deportes, en las oficinas de Turismo y en las asociaciones vecinales, y deben completarse durante diciembre junto con los controles médicos. El transporte de EMRaTur recorrerá los barrios alrededor de las 7:30, con un esquema rotativo semanal; la primera semana pasará por 490 Viviendas, San Pablo y Área 16. Quienes tengan movilidad propia pueden llevar a los chicos todos los días.",
+    "La propuesta incluye actividades recreativas y deportivas en el gimnasio y en distintos sectores de la costa, además de acciones de salud y de Policía Comunitaria. El director general de Deportes, Andrés Maidana, explicó que hay tres grupos a cargo de profesores de Educación Física y ayudantes. Se servirá desayuno y una vianda al final de cada jornada."
+   ],
+   "foto": "playa",
+   "arte": "playa",
+   "origen": "https://www.diariojornada.com.ar/428682/magazine/inscripciones_abiertas_para_la_colonia_municipal_de_verano_2027"
+  },
+  {
+   "id": "copa-campeones-hockey-primera-jornada-trelew",
    "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Fútbol infantil",
-   "titulo": "Chubut Deportes cerró la Superliga Infanto-Juvenil y entregó equipamiento a 14 clubes",
-   "bajada": "Las finales del Torneo Clausura se jugaron en el Cedetre de Trelew, donde se repartieron kits deportivos a todas las instituciones participantes.",
+   "tema": "Hockey",
+   "titulo": "Copa de Campeones de hockey: Puerto Madryn y CEC ganaron en la primera jornada",
+   "bajada": "El Club Bigornia fue sede del arranque del torneo que reúne a equipos del Valle del Chubut y de la Asociación Austral.",
    "cuerpo": [
-    "La Superliga Infanto-Juvenil cerró su temporada con las finales del Torneo Clausura en el Centro Deportivo de Trelew (Cedetre), con clubes, deportistas y autoridades presentes. En ese marco, Chubut Deportes entregó equipamiento a las 14 instituciones que participaron de la competencia.",
-    "Los kits incluyen elementos para el trabajo diario de los planteles y las prácticas de entrenamiento. Estuvieron en la jornada el presidente del organismo, Milton Reyes, y la directora Alejandra Ibrahim.",
-    "Desde Chubut Deportes señalaron que la iniciativa busca acompañar a los clubes que sostienen el fútbol formativo y cumplen un rol de contención e integración de niños y adolescentes."
+    "La primera edición de la Copa de Campeones de Hockey comenzó este sábado en el Club Bigornia, con veinte equipos del Valle del Chubut y de Austral en diez encuentros repartidos en dos jornadas. Se jugaron las categorías Sub14 y Sub16 (líneas A y B) y Sub19 de damas.",
+    "En Sub14, Náutico de Rada Tilly goleó 9-0 a Puerto Madryn en la Línea B y el CEC superó 5-4 a Chenque en la A. En Sub16, Puerto Madryn ganó 3-1 a Náutico en la A y Chenque venció 15-0 a Puerto Madryn en la B. En Sub19, Puerto Madryn y Náutico igualaron 1-1 y el equipo madrynense ganó 3-0 en los shoot-outs.",
+    "El torneo es una prueba piloto organizada por ambas asociaciones, con la idea de sentar las bases de un futuro certamen de integración entre ellas. Se juega en cuatro cuartos de quince minutos, salvo Mamis y Veteranas, que van con siete jugadoras y cuartos de diez."
    ],
-   "foto": "futbolinfantil",
+   "foto": "futbol",
    "arte": "cancha",
-   "origen": "https://canal12web.com/chubut-deportes-cerro-la-superliga-infanto-juvenil-y-entrego-equipamiento-a-14-clubes/"
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-12-18-53-0-victorias-de-puerto-madryn-y-cec-en-la-copa-de-campeones"
   },
   {
-   "id": "comodoro-titulos-propiedad-tierra-fiscal",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Tierras fiscales",
-   "titulo": "Comodoro entregó títulos de propiedad sobre tierra fiscal a familias de la ciudad",
-   "bajada": "El intendente Othar Macharashvili encabezó el acto y recordó que algunos vecinos esperaron 30 años por su documentación.",
+   "id": "rawson-gregorio-mayo-45-castraciones",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Castración y vacunación",
+   "titulo": "Rawson castró unas 45 mascotas en el barrio Gregorio Mayo",
+   "bajada": "La campaña gratuita de «Ambiente va a tu barrio» se hizo el viernes y el sábado en el Centro Comunitario e incluyó vacunación antirrábica.",
    "cuerpo": [
-    "El intendente Othar Macharashvili encabezó este sábado la entrega de títulos administrativos de propiedad sobre tierra pública fiscal a familias de Comodoro Rivadavia. Participaron el secretario de Ordenamiento Territorial, Bruno Hernández, y otros funcionarios municipales.",
-    "Se destacó el recorrido de cada familia desde que accedió a un lote fiscal, levantó su vivienda y tras años de trabajo obtuvo la documentación que formaliza su derecho sobre el inmueble.",
-    "Macharashvili afirmó que desde el primer día el objetivo fue \"entregar terrenos con servicios y regularizar todo el estado dominial\". Advirtió que recuperar lotes vacíos, a medio hacer o vendidos de manera irregular busca dar respuesta a quienes esperan un terreno, y contó que \"hemos entregado el título a vecinos que esperaron 30 años\"."
+    "La campaña gratuita de castración y vacunación antirrábica del programa municipal «Ambiente va a tu barrio» se desarrolló el viernes y el sábado en el Centro Comunitario del Gregorio Mayo y cerró con aproximadamente 45 mascotas castradas. Un relevamiento previo en el barrio permitió contactar a los vecinos y conocer sus necesidades.",
+    "El director de Veterinaria y Saneamiento, Sergio Villagrán, destacó el trabajo territorial del año y anticipó que este fin de semana inspectores identificados con credencial de la Secretaría de Ambiente recorrerán el sector para relevar caninos y felinos.",
+    "En los próximos días el programa pasará a otro sector de la ciudad, con atención veterinaria, gestión de residuos y mantenimiento urbano."
    ],
-   "foto": "barrio",
+   "foto": "perro",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/othar-esta-documentacion-les-da-seguridad-de-que-la-tierra-es-propiedad-de-la-familia.html"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-12-18-51-0-veterinaria-municipal-realizo-45-castraciones-y-aplico-vacunas-antirrabicas-en-el-barrio-gregorio-mayo"
   },
   {
-   "id": "comodoro-ultima-jornada-salud-integral-2026",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Salud",
-   "titulo": "Comodoro prepara la última jornada de salud integral del año, con atención oftalmológica",
-   "bajada": "Será en el Centro de Veteranos de Guerra de Malvinas, con 30 turnos de oftalmología para adultos mayores con enfermedades crónicas.",
+   "id": "ader-rawson-bioinsumos-huerta-capacitacion",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Huertas",
+   "titulo": "ADER dictó en Rawson una capacitación sobre bioinsumos caseros para la huerta",
+   "bajada": "La parte práctica será el sábado 19 a las 9, cuando los vecinos prepararán insecticidas, fertilizantes y fungicidas.",
    "cuerpo": [
-    "La Secretaría de Salud de Comodoro Rivadavia prepara la última jornada de salud integral de 2026, que se hará en el Centro de Veteranos de Guerra de Malvinas, en Avenida Polonia 1.685. Apunta a facilitar el acceso a controles periódicos, con énfasis en adultos con diabetes o hipertensión.",
-    "Será la última del año con atención oftalmológica: habrá 30 turnos para adultos mayores con esas patologías, para detectar complicaciones de forma temprana. También se ofrecerán clínica médica, odontología, electrocardiogramas, enfermería y vacunas del Calendario Nacional.",
-    "Habrá charlas de nutrición y kinesiología y una instancia de sensibilización sobre reanimación cardiopulmonar (RCP). A las 12 se hará una nueva entrega de lentes del programa municipal \"Mirándonos\"."
+    "La Agencia de Desarrollo Económico de Rawson (ADER) dictó este sábado la capacitación «Bioinsumos para la huerta», dentro del programa «ADER en la Mesa». Estuvo a cargo del ingeniero agrónomo Lucas Cabrera y se centró en preparados caseros para controlar plagas y enfermedades, tanto en huertas familiares como en establecimientos agropecuarios.",
+    "El curso tiene dos encuentros: este sábado fue la parte teórica y el 19, a las 9, los vecinos elaborarán sus propios insecticidas, fertilizantes y fungicidas para aplicar en sus huertas. Cabrera explicó que la idea es usar productos que ya hay en casa, sin gastos extra.",
+    "Entre los materiales mencionó ortigas, polvo de hornear, bolitas de paraíso y arroz partido, y señaló que también pueden reutilizarse residuos domésticos, como colillas de cigarrillos, para preparar insecticidas."
    ],
-   "foto": "medico",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/el-municipio-de-comodoro-invita-a-participar-de-la-ultima-jornada-de-salud-integral-con-atencion-oftalmologica.html"
-  },
-  {
-   "id": "madryn-hurto-auto-dos-aprehendidos",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Seguridad",
-   "titulo": "Puerto Madryn: dos hombres aprehendidos tras robar pertenencias de un auto y recuperaron todo",
-   "bajada": "La dueña del vehículo los siguió a distancia mientras el Centro de Monitoreo daba la alerta; la Guardia de Infantería los atrapó.",
-   "cuerpo": [
-    "Cerca de las 6 de este sábado, dos hombres de 31 y 19 años sacaron pertenencias de un Citroën C4 estacionado sin medidas de seguridad en Juan B. Justo y Gales, en Puerto Madryn. La propietaria lo advirtió y los siguió a distancia mientras el Centro de Monitoreo emitía el alerta.",
-    "La Guardia de Infantería tomó los datos de los sospechosos y montó un operativo cerrojo. En Reconquista al 556 los sorprendió cuando saltaban de un terreno baldío a un patio y los aprehendió.",
-    "Se recuperó todo lo robado, incluida una computadora portátil que habían ocultado entre las ramas de un árbol y una carpeta que uno descartó antes de trepar un paredón."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.madrynahora.com/puerto-madryn/persecucion-aprehension-y-un-hallazgo-entre-los-arboles-tras-un-hurto-en-puerto-madryn/"
+   "foto": "chacra",
+   "arte": "valle",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-12-18-46-0-ader-enseno-a-elaborar-bioinsumos-para-huertas-con-productos-de-uso-domestico"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428680/deportes/incidentes_y_tension_en_la_plata_antes_de_la_final_del_torneo_clausura",
-  "https://www.diariojornada.com.ar/428679/deportes/la_escuela_de_rbitros_de_kilometro_8_celebro_una_nueva_camada_de_egresados",
-  "https://www.diariojornada.com.ar/428678/deportes/en_un_partidazo_el_manchester_city_de_enzo_fernandez_igualo_con_el_chelsea_del_dibu_martinez",
-  "https://www.diariojornada.com.ar/428677/deportes/milito_les_pidio_disculpas_a_los_hinchas_soy_el_maximo_responsable",
-  "https://www.elchubut.com.ar/nota/2026-12-12-17-37-0-cipolletti-y-olimpo-van-por-el-ascenso-a-la-primera-nacional",
-  "https://www.elchubut.com.ar/trelew/2026-12-12-17-32-0-realizan-una-pena-solidaria-para-apoyar-a-representantes-locales-rumbo-al-pre-cosquin-2027",
-  "https://www.elchubut.com.ar/nota/2026-12-12-17-26-0-incidentes-y-tension-en-la-plata-antes-de-la-final-del-torneo-clausura",
-  "https://www.eldiarioweb.com/2026/12/chubut-ya-tiene-una-ley-que-permitira-recuperar-el-procesamiento-de-merluza/",
-  "https://www.madrynahora.com/chubut/presupuesto-2027-en-chubut-habra-un-tercer-aguinaldo-docente-y-70-000-millones-para-recuperar-las-rutas-3-y-25/",
-  "https://canal12web.com/la-legislatura-aprobo-el-presupuesto-2027-educacion-concentrara-el-265-de-los-recursos-y-continuara-el-plan-galina/",
-  "https://cholilaonline.ar/2026/12/deportivo-roca-campus-de-futbol-infanto-juvenil-rawson.html",
-  "https://cholilaonline.ar/2026/12/la-municipalidad-de-comodoro-concreto-la-entrega-de-certificados-de-los-centros-tecnologicos-comunitarios.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6002"
+  "https://www.diariojornada.com.ar/428683/policiales/dos_detenidos_tras_robar_pertenencias_de_un_auto",
+  "https://www.diariojornada.com.ar/428671/economia/provincia_avanza_con_las_obras_en_el_muelle_storni",
+  "https://www.elchubut.com.ar/rawson/2026-12-12-18-3-0-clausuraron-un-establecimiento-pesquero-por-operar-sin-habilitacion-y-presentar-irregularidades-sanitarias-en-el-puerto-de-rawson",
+  "https://www.eldiarioweb.com/2026/12/reuque-el-proximo-capitulo-de-dolavon-va-a-ser-el-de-la-innovacion-y-el-crecimiento/",
+  "https://www.eldiarioweb.com/2026/12/massoni-teje-alianzas/",
+  "https://www.madrynahora.com/chubut/con-foco-en-educacion-y-obra-publica-chubut-sanciono-un-presupuesto-2027-superior-a-los-4-9-billones/",
+  "https://canal12web.com/mamelodi-sundowns-elimino-a-palmeiras-por-penales-y-se-clasifico-a-la-final-de-la-copa-intercontinental/",
+  "https://cholilaonline.ar/2026/12/veterinaria-municipal-de-rawson-realizo-45-castraciones-y-aplico-vacunas-antirrabicas-en-el-barrio-gregorio-mayo.html",
+  "https://cholilaonline.ar/2026/12/clausuraron-un-establecimiento-pesquero-que-operaba-sin-habilitacion-y-con-irregularidades-sanitarias-en-el-puerto-de-rawson.html",
+  "https://cholilaonline.ar/2026/12/taller-ader-rawson-bioinsumos-caseros-huertas-uso-domestico.html",
+  "https://cholilaonline.ar/2026/12/estor-di-pierro-respaldo-leo-rocha-intendencia-comodoro-rivadavia-2027.html"
  ]
 }
