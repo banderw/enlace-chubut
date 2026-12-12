@@ -1,42 +1,67 @@
 {
  "notas": [
   {
-   "id": "alerta-amarilla-tormentas-chubut-sabado",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Alerta por tormentas",
-   "titulo": "Alerta amarilla por tormentas para toda la provincia de Chubut desde la noche del sábado",
-   "bajada": "El Servicio Meteorológico Nacional prevé acumulados de entre 10 y 30 milímetros, con granizo y ráfagas fuertes. La lluvia más intensa llegaría de noche y en la madrugada del domingo.",
+   "id": "combi-turismo-alcoholemia-punta-tombo",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Seguridad vial",
+   "lugar": "lead",
+   "titulo": "Secuestraron una combi de turismo a Punta Tombo: el chofer dio positivo en alcoholemia con 12 pasajeros",
+   "bajada": "El control se hizo en un acceso a Puerto Madryn. Los turistas siguieron su excursión en otra unidad.",
    "cuerpo": [
-    "El Servicio Meteorológico Nacional (SMN) emitió una alerta amarilla por tormentas que alcanza a toda la provincia de Chubut durante la noche de este sábado 12 de diciembre.",
-    "En sectores de la meseta, la precordillera y el sur, las condiciones se extenderán durante la madrugada del domingo 13. Se esperan precipitaciones acumuladas de entre 10 y 30 milímetros, aunque no se descarta que puntualmente se superen esos valores.",
-    "Los fenómenos podrán venir acompañados por chaparrones intensos, caída de granizo, actividad eléctrica y ráfagas fuertes."
+    "Un control de tránsito en uno de los accesos a Puerto Madryn terminó con el secuestro de una combi de turismo cuyo conductor dio positivo en el test de alcoholemia. El hecho ocurrió el jueves por la mañana, cuando el vehículo trasladaba a 12 pasajeros con destino a Punta Tombo.",
+    "Personal policial realizaba controles preventivos en el puesto 211 cuando detuvo una Mercedes-Benz Sprinter de una agencia de turismo con sede en la ciudad. Al pedirle la documentación, los agentes notaron que el conductor presentaba signos compatibles con el consumo de alcohol, por lo que intervino la Agencia Provincial de Seguridad Vial. El test arrojó 1,25 gramos de alcohol por litro de sangre.",
+    "Con el resultado confirmado, las autoridades secuestraron la camioneta y dieron intervención al Juzgado de Faltas local. Mientras se hacían las actuaciones, otra unidad llegó a recoger a los 12 pasajeros, que retomaron el recorrido previsto hacia Punta Tombo sin mayores contratiempos."
    ],
-   "foto": "lluvia",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/428643/magazine/alerta_amarilla_por_fuertes_lluvias_para_este_sabado"
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "foto": "policia",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-11-20-6-0-chofer-de-turismo-dio-alcoholemia-positiva-con-12-pasajeros-rumbo-a-punta-tombo"
   },
   {
-   "id": "unidad-ejecutora-desarrollo-urbano-sur-madryn-directorio",
-   "sec": "politica",
+   "id": "sastre-tortola-premios-lifa-madryn",
+   "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Desarrollo Urbano Sur",
-   "titulo": "Madryn define los integrantes de la Unidad Ejecutora del Desarrollo Urbano Sur",
-   "bajada": "El directorio tendrá cinco miembros titulares y suplentes. Mientras tanto se preparan los pliegos de obras y de adjudicación de lotes.",
+   "tema": "Fútbol infantil",
+   "lugar": "lado",
+   "titulo": "Sastre y Tórtola entregaron los premios de la Liga Infantil de Fútbol Amateur en Madryn",
+   "bajada": "El intendente y el secretario de Infraestructura provincial compartieron la fiesta de cierre en el Gimnasio Municipal N° 1.",
    "cuerpo": [
-    "En las próximas semanas se definirán los nombres de quienes integrarán el directorio de la Unidad Ejecutora para el Desarrollo Urbano Sur, aprobada por el Concejo Deliberante el mes pasado. En paralelo se arman los pliegos de las obras de infraestructura y servicios, y los de adjudicación de los lotes.",
-    "El directorio se compone de cinco miembros: el presidente y el gerente operativo, designados por el Ejecutivo municipal; dos vocales del Consejo de Planeamiento; uno del Concejo Deliberante; y el auditor. El vicepresidente del Concejo, Martín Ebene, explicó que \"aún resta que se configure y quede instituida la comisión directiva\" y que esta semana el intendente resolvería su designado.",
-    "El Consejo de Planeamiento Urbano elegiría a sus representantes la semana próxima, y el Concejo debe definir el suyo en la sesión del jueves 17 de diciembre. Según Ebene, una vez constituido el directorio se resolverán en conjunto los instrumentos para iniciar el proyecto, y los pliegos podrían tratarse en una sesión extraordinaria durante el receso, según por dónde se decida comenzar."
+    "Con el Gimnasio Municipal N° 1 colmado de camisetas, banderines y familias, el intendente Gustavo Sastre y el secretario de Infraestructura de la Provincia, Hernán Tórtola, participaron de la entrega de premios de la Liga Infantil de Fútbol Amateur (LIFA). La liga reúne a miles de chicos de los distintos barrios de Puerto Madryn y su cierre de año tuvo clima de fiesta de barrio.",
+    "Ambas autoridades entregaron trofeos y medallas. \"Les ratificamos nuestro acompañamiento para que puedan continuar creciendo, tal como venimos haciendo desde el primer día de gestión\", señaló Sastre. Tórtola habló de \"una jornada de encuentro y celebración para el fútbol infantil de nuestra ciudad\" y felicitó a los equipos, los profesores y las familias que sostienen la actividad."
    ],
-   "foto": "gobierno",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-11-20-3-0-vecinal-santa-maria-del-mar-convoca-a-participar-de-una-asamblea-proyectando-el-ano-2027"
+  },
+  {
+   "id": "servicoop-vecinal-el-doradillo",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicoop",
+   "lugar": "lado",
+   "titulo": "Servicoop recibió a las nuevas autoridades de la vecinal de El Doradillo",
+   "bajada": "El Consejo de Administración de la cooperativa acordó armar mesas de trabajo con referentes barriales.",
+   "cuerpo": [
+    "El Consejo de Administración de Servicoop se reunió con las nuevas autoridades de la Asociación Vecinal del parque agroecológico El Doradillo. El eje del encuentro fue iniciar una gestión conjunta y conformar mesas de trabajo entre referentes barriales, consejeros y equipos técnicos.",
+    "El presidente de la cooperativa, Jorge Ferrari, explicó que se está \"conformando una red de trabajo conjunto con los distintos referentes barriales\" para abordar los temas vinculados a los servicios esenciales de cada sector. Aseguró que se gestionará todo lo posible y que, cuando no se pueda por razones de fuerza mayor, los vecinos recibirán información sobre la realidad de la ciudad.",
+    "Por la vecinal participó su presidenta, Roxana Glassie, junto a Catalina Centurión, Sabrina García y Santiago Montero."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "foto": "ciudad",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-11-20-8-0-las-instituciones-empiezan-a-definir-los-integrantes-de-la-unidad-ejecutora-mientras-se-avanza-con-los-pliegos-de-obras-y-adjudicacion"
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-11-20-7-0-servicoop-recibio-a-las-nuevas-autoridades-vecinales-de-el-doradillo"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/espectaculos/2026-12-11-15-4-0-almorzando-con-juana-la-nueva-mesaza-que-encabezara-juana-viale-este-domingo",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-11-13-10-0-argentina-de-pelicula-tiene-como-invitada-a-la-sole-para-festejar-sus-dos-anos-al-aire",
-  "https://www.elchubut.com.ar/deportes/2026-12-11-20-9-0-los-juegos-comunales-cerraron-sus-instancias-zonales-y-ya-tienen-clasificados-para-la-final",
-  "https://canal12web.com/el-hockey-chubutense-cierra-la-temporada-con-la-copa-de-campeones/"
+  "https://www.diariojornada.com.ar/428645/policiales/secuestraron_150_kilos_de_carne_en_la_cordillera",
+  "https://www.diariojornada.com.ar/428646/magazine/multaron_a_madres_de_plaza_de_mayo_por_repintar_panuelos_blancos",
+  "https://www.adnsur.com.ar/sociedad/un-hallazgo-inedito-revela-la-ruta-de-las-ballenas-entre-brasil--chubut-y-la-antartida_a6b1bea2a64a0ac6dc4df3109",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-11-19-41-0-sastre-y-tortola-volvieron-a-compartir-agenda-en-la-entrega-de-premios-de-futbol-infantil",
+  "https://www.eldiarioweb.com/2026/12/alerta-amarilla-por-fuertes-lluvias-en-chubut/",
+  "https://www.eldiarioweb.com/2026/12/nuevo-atentado-con-explosivos-en-el-sur-de-colombia-deja-doce-heridos/",
+  "https://canal12web.com/como-estara-el-clima-en-chubut-este-sabado-12-de-diciembre/",
+  "https://canal12web.com/river-y-rosario-central-van-por-el-titulo-en-la-final-del-torneo-clausura/"
  ]
 }

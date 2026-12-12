@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "servicoop-vecinal-el-doradillo",
+   "fecha": "2026-12-12T09:07:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Servicoop recibió a las nuevas autoridades de la vecinal de El Doradillo",
+   "bajada": "El Consejo de Administración de la cooperativa acordó armar mesas de trabajo con referentes barriales.",
+   "cuerpo": [
+    "El Consejo de Administración de Servicoop se reunió con las nuevas autoridades de la Asociación Vecinal del parque agroecológico El Doradillo. El eje del encuentro fue iniciar una gestión conjunta y conformar mesas de trabajo entre referentes barriales, consejeros y equipos técnicos.",
+    "El presidente de la cooperativa, Jorge Ferrari, explicó que se está \"conformando una red de trabajo conjunto con los distintos referentes barriales\" para abordar los temas vinculados a los servicios esenciales de cada sector. Aseguró que se gestionará todo lo posible y que, cuando no se pueda por razones de fuerza mayor, los vecinos recibirán información sobre la realidad de la ciudad.",
+    "Por la vecinal participó su presidenta, Roxana Glassie, junto a Catalina Centurión, Sabrina García y Santiago Montero."
+   ],
+   "arte": "ciudad",
+   "tema": "Servicoop",
+   "lugar": "lado"
+  },
+  {
+   "id": "sastre-tortola-premios-lifa-madryn",
+   "fecha": "2026-12-12T09:07:18-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Sastre y Tórtola entregaron los premios de la Liga Infantil de Fútbol Amateur en Madryn",
+   "bajada": "El intendente y el secretario de Infraestructura provincial compartieron la fiesta de cierre en el Gimnasio Municipal N° 1.",
+   "cuerpo": [
+    "Con el Gimnasio Municipal N° 1 colmado de camisetas, banderines y familias, el intendente Gustavo Sastre y el secretario de Infraestructura de la Provincia, Hernán Tórtola, participaron de la entrega de premios de la Liga Infantil de Fútbol Amateur (LIFA). La liga reúne a miles de chicos de los distintos barrios de Puerto Madryn y su cierre de año tuvo clima de fiesta de barrio.",
+    "Ambas autoridades entregaron trofeos y medallas. \"Les ratificamos nuestro acompañamiento para que puedan continuar creciendo, tal como venimos haciendo desde el primer día de gestión\", señaló Sastre. Tórtola habló de \"una jornada de encuentro y celebración para el fútbol infantil de nuestra ciudad\" y felicitó a los equipos, los profesores y las familias que sostienen la actividad."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol infantil",
+   "lugar": "lado"
+  },
+  {
+   "id": "combi-turismo-alcoholemia-punta-tombo",
+   "fecha": "2026-12-12T09:07:17-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Secuestraron una combi de turismo a Punta Tombo: el chofer dio positivo en alcoholemia con 12 pasajeros",
+   "bajada": "El control se hizo en un acceso a Puerto Madryn. Los turistas siguieron su excursión en otra unidad.",
+   "cuerpo": [
+    "Un control de tránsito en uno de los accesos a Puerto Madryn terminó con el secuestro de una combi de turismo cuyo conductor dio positivo en el test de alcoholemia. El hecho ocurrió el jueves por la mañana, cuando el vehículo trasladaba a 12 pasajeros con destino a Punta Tombo.",
+    "Personal policial realizaba controles preventivos en el puesto 211 cuando detuvo una Mercedes-Benz Sprinter de una agencia de turismo con sede en la ciudad. Al pedirle la documentación, los agentes notaron que el conductor presentaba signos compatibles con el consumo de alcohol, por lo que intervino la Agencia Provincial de Seguridad Vial. El test arrojó 1,25 gramos de alcohol por litro de sangre.",
+    "Con el resultado confirmado, las autoridades secuestraron la camioneta y dieron intervención al Juzgado de Faltas local. Mientras se hacían las actuaciones, otra unidad llegó a recoger a los 12 pasajeros, que retomaron el recorrido previsto hacia Punta Tombo sin mayores contratiempos."
+   ],
+   "arte": "ruta",
+   "tema": "Seguridad vial",
+   "lugar": "lead"
+  },
+  {
    "id": "unidad-ejecutora-desarrollo-urbano-sur-madryn-directorio",
    "fecha": "2026-12-12T08:06:44-03:00",
    "sec": "politica",
@@ -136,8 +183,7 @@
     "El cierre sirvió para poner en valor el recorrido del año: los aprendizajes, el esfuerzo y el compromiso de quienes integran la escuela."
    ],
    "arte": "mar",
-   "tema": "Nado sincronizado",
-   "lugar": "lado"
+   "tema": "Nado sincronizado"
   },
   {
    "id": "copa-campeones-hockey-bigornia",
@@ -152,8 +198,7 @@
     "Los organizadores la presentan como una prueba piloto para sentar las bases de un futuro torneo de integración entre ambas asociaciones. Habrá transmisión en vivo y videos resumen. El domingo se juegan finales como Mamis/Veteranas (Calafate Rugby vs. Mater Black, 10:00), Caballeros Menores (Austral vs. Valle, 11:30) y Primera Caballeros (Náutico de Rada Tilly vs. Germinal, 13:15)."
    ],
    "arte": "cancha",
-   "tema": "Hockey",
-   "lugar": "lado"
+   "tema": "Hockey"
   },
   {
    "id": "trevelin-abigeato-allanamientos-carne",
@@ -168,8 +213,7 @@
     "Se secuestraron unos 150 kilos de carne vacuna, ovina y de jabalí, bolsas con distintos cortes, agendas con anotaciones que podrían aportar datos a la causa, cuchillos y elementos de corte presuntamente usados para la faena, y municiones de distintos calibres."
    ],
    "arte": "valle",
-   "tema": "Abigeato",
-   "lugar": "lead"
+   "tema": "Abigeato"
   },
   {
    "id": "trelew-detenido-dos-robos-viviendas",
@@ -1332,50 +1376,6 @@
    ],
    "arte": "escuela",
    "tema": "Educación"
-  },
-  {
-   "id": "rawson-corte-energia-falla-linea-132kv",
-   "fecha": "2026-12-11T12:07:16-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Una falla en la línea de 132 kV dejó sin luz a toda Rawson",
-   "bajada": "El corte comenzó pasadas las 11 de este viernes y afecta a la capital provincial; la Cooperativa informó que la falla es ajena a la entidad.",
-   "cuerpo": [
-    "Pasadas las 11 de la mañana de este viernes se registró un corte de energía que afecta a toda la ciudad de Rawson.",
-    "Según informó la Cooperativa de Rawson, el corte se debe a una falla en la línea de 132 kV de TRANSPA, ajena a la cooperativa. Esa línea abastece a la capital provincial desde Trelew.",
-    "TRANSPA realizará tareas de mantenimiento y poda sobre esa línea, trabajos que no estarán a cargo de la Cooperativa."
-   ],
-   "arte": "noche",
-   "tema": "Servicios"
-  },
-  {
-   "id": "esquel-perdida-gas-evacuacion-escuelas",
-   "fecha": "2026-12-11T12:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Una pérdida de gas obligó a evacuar a familias y a dos escuelas en Esquel",
-   "bajada": "El escape se registró cerca de las 8 de este viernes en avenida Alvear al 100; se suspendieron las clases del turno mañana en las escuelas cercanas.",
-   "cuerpo": [
-    "Un escape de gas puso en alerta a vecinos de un sector de Esquel. Ocurrió alrededor de las 8 de la mañana de este viernes en avenida Alvear al 100, y debieron ser evacuadas las familias de la zona y dos escuelas: la Politécnica 701 y la Nº 7.722, de barrio Buenos Aires.",
-    "Mientras operarios de la prestadora del servicio hacían las reparaciones, la cooperativa cortó el suministro eléctrico hacia las 10:30 por pedido de la empresa de gas. El corte abarcó desde Sáenz Peña hasta avenida Alvear, entre Pasteur e Irigoyen.",
-    "Las escuelas cercanas suspendieron las clases del turno mañana. El gas se restablecerá cuando terminen las reparaciones y se verifique la normalidad de la entrega en la red domiciliaria, con especial cuidado en el sector donde ocurrió el escape."
-   ],
-   "arte": "ciudad",
-   "tema": "Esquel"
-  },
-  {
-   "id": "ruta-26-rawson-trabajos-alumbrado-precaucion",
-   "fecha": "2026-12-11T11:07:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Piden extremar la precaución en la Ruta Provincial 26 por trabajos de alumbrado en Rawson",
-   "bajada": "La Cooperativa de Rawson trabaja en el tramo entre los puentes Néstor Kirchner y El Elsa y pidió reducir la velocidad.",
-   "cuerpo": [
-    "La Cooperativa de Rawson solicitó a los conductores circular con cuidado por la Ruta Provincial 26, entre los puentes Néstor Kirchner y El Elsa, donde continúa el tendido de la red de media tensión para el nuevo alumbrado público.",
-    "En el sector hay vehículos pesados y personal trabajando sobre la calzada, por lo que se pidió bajar la velocidad y respetar la señalización preventiva, los conos y los carteles."
-   ],
-   "arte": "ruta",
-   "tema": "Alumbrado Rawson"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
