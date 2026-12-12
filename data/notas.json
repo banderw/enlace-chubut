@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "unidad-ejecutora-desarrollo-urbano-sur-madryn-directorio",
+   "fecha": "2026-12-12T08:06:44-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn define los integrantes de la Unidad Ejecutora del Desarrollo Urbano Sur",
+   "bajada": "El directorio tendrá cinco miembros titulares y suplentes. Mientras tanto se preparan los pliegos de obras y de adjudicación de lotes.",
+   "cuerpo": [
+    "En las próximas semanas se definirán los nombres de quienes integrarán el directorio de la Unidad Ejecutora para el Desarrollo Urbano Sur, aprobada por el Concejo Deliberante el mes pasado. En paralelo se arman los pliegos de las obras de infraestructura y servicios, y los de adjudicación de los lotes.",
+    "El directorio se compone de cinco miembros: el presidente y el gerente operativo, designados por el Ejecutivo municipal; dos vocales del Consejo de Planeamiento; uno del Concejo Deliberante; y el auditor. El vice intendente y presidente del Concejo, Martín Ebene, explicó que \"aún resta que se configure y quede instituida la comisión directiva\" y que esta semana el intendente resolvería su designado.",
+    "El Consejo de Planeamiento Urbano elegiría a sus representantes la semana próxima, y el Concejo debe definir el suyo en la sesión del jueves 17 de diciembre. Según Ebene, una vez constituido el directorio se resolverán en conjunto los instrumentos para iniciar el proyecto, y los pliegos podrían tratarse en una sesión extraordinaria durante el receso, según por dónde se decida comenzar."
+   ],
+   "arte": "ciudad",
+   "tema": "Desarrollo Urbano Sur"
+  },
+  {
+   "id": "alerta-amarilla-tormentas-chubut-sabado",
+   "fecha": "2026-12-12T08:06:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Alerta amarilla por tormentas para toda la provincia de Chubut desde la noche del sábado",
+   "bajada": "El Servicio Meteorológico Nacional prevé acumulados de entre 10 y 30 milímetros, con granizo y ráfagas fuertes. La lluvia más intensa llegaría de noche y en la madrugada del domingo.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional (SMN) emitió una alerta amarilla por tormentas que alcanza a toda la provincia de Chubut durante la noche de este sábado 12 de diciembre.",
+    "En sectores de la meseta, la precordillera y el sur, las condiciones se extenderán durante la madrugada del domingo 13. Se esperan precipitaciones acumuladas de entre 10 y 30 milímetros, aunque no se descarta que puntualmente se superen esos valores.",
+    "Los fenómenos podrán venir acompañados por chaparrones intensos, caída de granizo, actividad eléctrica y ráfagas fuertes."
+   ],
+   "arte": "noche",
+   "tema": "Alerta por tormentas"
+  },
+  {
    "id": "ballenas-jorobadas-seguimiento-satelital-camarones",
    "fecha": "2026-12-12T07:06:11-03:00",
    "sec": "ultimas",
@@ -1346,35 +1376,6 @@
    ],
    "arte": "ruta",
    "tema": "Alumbrado Rawson"
-  },
-  {
-   "id": "papa-noel-del-turismo-madryn-24-diciembre",
-   "fecha": "2026-12-11T11:07:37-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Papá Noel del Turismo recorrerá los barrios de Puerto Madryn el 24 de diciembre",
-   "bajada": "La Municipalidad invita a vestir de Navidad vidrieras, fachadas y hogares para acompañar el paso por las zonas norte y oeste.",
-   "cuerpo": [
-    "La Municipalidad de Puerto Madryn acompaña la iniciativa \"Papá Noel del Turismo\", impulsada por integrantes del sector turístico y comercial, e invita a la comunidad a decorar vidrieras, fachadas y hogares. El objetivo es llevar alegría a niños y niñas en Nochebuena con bolsas navideñas con regalos y productos típicos.",
-    "La salida será el jueves 24 de diciembre a las 11 desde el playón del Muelle Luis Piedra Buena. El recorrido pasará por sectores de las zonas norte y oeste, entre ellos los barrios Roca, 21 de Enero, Pujol, Alta Tensión, Perón y San Miguel."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
-  },
-  {
-   "id": "equinoterapia-madryn-cierre-anio",
-   "fecha": "2026-12-11T11:07:36-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Escuela Municipal de Equinoterapia de Madryn cerró un nuevo año de actividades",
-   "bajada": "La propuesta es gratuita y trabaja el desarrollo y la participación de niños y niñas a través del vínculo con los caballos.",
-   "cuerpo": [
-    "La Escuela Municipal de Equinoterapia de Puerto Madryn cerró un nuevo año de actividades. Niños y niñas participan de experiencias que permiten trabajar distintas habilidades junto a profesionales, en un entorno diferente.",
-    "El contacto con los caballos es la parte central de la propuesta: el vínculo con los animales, el espacio y el equipo abre posibilidades de comunicación, confianza y participación, respetando los tiempos de cada participante.",
-    "Al ser gratuita, la escuela busca que el acceso a este tipo de propuestas no dependa de la capacidad económica de las familias."
-   ],
-   "arte": "valle",
-   "tema": "Inclusión"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
