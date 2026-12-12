@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "ballenas-jorobadas-seguimiento-satelital-camarones",
+   "fecha": "2026-12-12T07:06:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Camarones",
+   "titulo": "Un seguimiento satelital reveló la ruta de las ballenas jorobadas entre Brasil, Chubut y la Antártida",
+   "bajada": "Transmisores colocados en enero en el Parque Provincial Patagonia Azul, cerca de Camarones, mostraron que el litoral chubutense es una escala de alimentación en la migración hacia el continente blanco.",
+   "cuerpo": [
+    "Los resultados se presentaron en el South Atlantic Blue Corridors Workshop, realizado en Torres, Río Grande do Sul, Brasil. Lucas Beltramino, del Proyecto Patagonia Azul de la Fundación Rewilding Argentina, expuso el primer seguimiento satelital hecho en el país sobre ballenas jorobadas.",
+    "El trabajo se basó en tres transmisores colocados en enero de 2026 dentro del Parque Provincial Patagonia Azul. El de mayor alcance registró el recorrido de Popa, un ejemplar bautizado por la comunidad local, que nadó más de 2.500 kilómetros en línea recta en apenas tres semanas hasta las islas Orcadas del Sur, donde volvió a alimentarse.",
+    "A eso se suman más de 250 ejemplares fotoidentificados desde 2021. Doce de ellos fueron detectados también en el Atlántico sudoccidental y tres fueron avistados en Brasil, Chubut, el canal Beagle y la península Antártica.",
+    "Beltramino explicó que la presencia estacional de ballenas jorobadas en el litoral chubutense, casi imperceptible hace cinco años, podría responder a la escasez de alimento en la Antártida. Advirtió que \"hoy la sobrepesca de krill está produciendo un desbalance que no sabemos qué efectos va a producir\".",
+    "Entre las amenazas locales señaló las colisiones con embarcaciones y los enmalles en cabos de las trampas de centolla. Para mitigarlas se impulsa limitar la velocidad de los grandes buques al ingresar a zonas portuarias y reemplazar de forma progresiva los cabos por líneas no flotantes."
+   ],
+   "arte": "mar",
+   "tema": "Ballenas jorobadas"
+  },
+  {
    "id": "nado-sincronizado-madryn-cierre",
    "fecha": "2026-12-12T06:06:26-03:00",
    "sec": "deportes",
@@ -1358,22 +1375,6 @@
    ],
    "arte": "valle",
    "tema": "Inclusión"
-  },
-  {
-   "id": "cenpat-vida-submarina-serie-conicet-flow",
-   "fecha": "2026-12-11T11:07:35-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Científicos del CENPAT de Puerto Madryn son protagonistas de \"Vida Submarina\", la serie del CONICET en Flow",
-   "bajada": "El documental de ocho episodios, estrenado el 10 de diciembre, reconstruye la campaña que identificó 57 nuevas especies en el Mar Argentino.",
-   "cuerpo": [
-    "Este jueves 10 de diciembre se estrenó en Flow \"Vida Submarina\", una serie documental de CONICET Documental que reconstruye la campaña Talud Continental IV. Tiene ocho episodios y música original de Gustavo Santaolalla.",
-    "Participan Martín Brogger, Javier Signorelli y Gregorio Bigatti, investigadores del Instituto de Biología de Organismos Marinos (IBIOMAR-CONICET), que integra el CCT CONICET-CENPAT de Puerto Madryn. Los tres formaron parte de la expedición de 2025 a bordo del buque R/V Falkor (too), del Schmidt Ocean Institute.",
-    "Durante la misión se exploraron ecosistemas a profundidades de hasta 3.900 metros. Entre los resultados se destaca la identificación de 57 nuevas especies y cinco géneros; se registraron calamares brillantes, langostas rosas y estrellas de mar.",
-    "En la serie, los científicos cuentan sus motivaciones, la vida a bordo y las preguntas que guiaron el trabajo en las profundidades del Atlántico Sur."
-   ],
-   "arte": "mar",
-   "tema": "Ciencia"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
