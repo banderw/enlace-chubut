@@ -77,6 +77,96 @@
  ],
  "notas": [
   {
+   "id": "herido-de-bala-zona-de-quintas-comodoro",
+   "fecha": "2026-12-12T13:07:01-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: un hombre de 35 años fue herido de un tiro en la pierna en Zona de Quintas",
+   "bajada": "Ocurrió pasada la medianoche del sábado. La víctima dijo que conocía al agresor, quien le reclamó drogas y huyó a pie.",
+   "cuerpo": [
+    "Un hombre de 35 años resultó herido de bala en la pierna derecha durante la madrugada de este sábado, alrededor de las 0:50, en el barrio Zona de Quintas de Comodoro Rivadavia. Personal de la Comisaría Seccional Séptima acudió tras un llamado que alertaba sobre una persona herida por arma de fuego.",
+    "Según relató la propia víctima a los policías, conversaba con un vecino en la vía pública cuando apareció un hombre al que reconoció, que le exigió la devolución de estupefacientes que decía eran suyos. Al no obtener respuesta, sacó un arma negra y le disparó en la pierna.",
+    "Después del ataque, el agresor escapó a pie. La Policía investiga lo ocurrido."
+   ],
+   "arte": "noche",
+   "tema": "Hechos policiales"
+  },
+  {
+   "id": "hilux-incendio-barrio-roca-comodoro",
+   "fecha": "2026-12-12T13:07:00-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: investigan el incendio de una camioneta estacionada en el barrio Roca",
+   "bajada": "El fuego se desató de madrugada sobre calle Sargento Ramírez. El peritaje inicial no detectó acelerantes y se revisan cámaras de seguridad.",
+   "cuerpo": [
+    "Una camioneta Toyota Hilux gris, de un trabajador petrolero de 36 años, se incendió en la madrugada de este sábado mientras estaba estacionada sobre la calle Sargento Ramírez al 2.200, en el barrio Roca de Comodoro Rivadavia. El aviso llegó pasadas las 4 desde el Centro de Monitoreo.",
+    "Personal de la Seccional Tercera acudió al lugar y pidió la intervención de Bomberos Voluntarios, que sofocaron el fuego. Luego, peritos de Criminalística y agentes de la División Policial de Investigaciones realizaron las primeras inspecciones.",
+    "El peritaje inicial no halló rastros de sustancias acelerantes ni elementos concluyentes, por lo que se analizan las cámaras de seguridad de la zona para determinar si fue intencional o accidental."
+   ],
+   "arte": "noche",
+   "tema": "Incendios"
+  },
+  {
+   "id": "colonia-vacaciones-esquel-2027",
+   "fecha": "2026-12-12T13:06:59-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel abrió las inscripciones para la Colonia de Vacaciones 2027",
+   "bajada": "La propuesta comenzará el 4 de enero en el gimnasio municipal y estará destinada a chicos de 5 a 12 años, con sistema de becas.",
+   "cuerpo": [
+    "El subsecretario de Deportes de Esquel, Hernán Maciel, anunció la apertura de la colonia de vacaciones para este verano, que arrancará el 4 de enero en el gimnasio municipal y apunta a un acceso inclusivo para todos los chicos de la ciudad.",
+    "Las inscripciones serán en dos etapas en distintos barrios: del 21 al 23 de diciembre y del 26 al 28. También se podrá hacer de manera presencial en la Secretaría de Deportes desde el 15 de diciembre, en horario de mañana y tarde. Pueden participar chicos de 5 a 12 años.",
+    "Este año habrá un sistema de becas para quienes no puedan pagar la tarifa, y se ofrecerán actividades recreativas gratuitas en seis barrios los martes y jueves, con profesores de educación física."
+   ],
+   "arte": "cancha",
+   "tema": "Colonias de verano"
+  },
+  {
+   "id": "libro-soldados-de-melipal",
+   "fecha": "2026-12-12T13:06:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Un veterano de Malvinas presentó en Puerto Madryn su libro «Soldados de Melipal»",
+   "bajada": "Guillermo Huircapán contó su experiencia en la guerra en un acto con gran participación de público en el Centro de Veteranos de la ciudad.",
+   "cuerpo": [
+    "El veterano de guerra Guillermo Huircapán presentó su libro «Soldados de Melipal» en el Centro de Veteranos de Guerra de Puerto Madryn, ante una gran concurrencia. La obra recupera las sensaciones, los temores y las vivencias de quienes defendieron la soberanía argentina en las islas.",
+    "Antes del acto, el autor explicó que esperan «aportar algo a la memoria» a través de la historia individual de cada veterano, y que él pudo plasmar la suya gracias a su familia.",
+    "Contó además que escribirlo llevó muchos años, con períodos en los que casi lo abandonó, y que en los últimos años decidió terminarlo para dejar algo escrito."
+   ],
+   "arte": "ciudad",
+   "tema": "Malvinas"
+  },
+  {
+   "id": "gato-huina-lago-puelo",
+   "fecha": "2026-12-12T13:06:57-03:00",
+   "sec": "ultimas",
+   "ciudad": "Lago Puelo",
+   "titulo": "Registraron un gato huiña en el Parque Nacional Lago Puelo",
+   "bajada": "Un prestador de servicios náuticos captó al felino más pequeño de América, una especie de alto valor de conservación que habita el bosque andino patagónico.",
+   "cuerpo": [
+    "Un gato huiña (Leopardus guigna) fue registrado recientemente en el Parque Nacional Lago Puelo por un prestador de servicios náuticos. Se trata del felino más pequeño de América y de un habitante esquivo del bosque andino patagónico.",
+    "Su presencia es considerada un indicador de la buena salud del ecosistema cordillerano. Por razones de conservación, y para evitar molestias en su hábitat, se decidió no difundir la ubicación exacta del avistaje.",
+    "Desde el Parque recomiendan que, ante la observación de especies nativas como el huiña, no se las moleste ni se intente interactuar con ellas, y que se dé aviso a los guardaparques. Cada dato ayuda a conocer y proteger mejor la biodiversidad."
+   ],
+   "arte": "cordillera",
+   "tema": "Fauna"
+  },
+  {
+   "id": "ley-formacion-pesquera-torres",
+   "fecha": "2026-12-12T13:06:56-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Torres destacó la ley que busca recuperar el procesamiento de merluza y crear puestos de trabajo",
+   "bajada": "La Legislatura aprobó el Régimen Provincial de Formación Profesional, Inserción Laboral y Desarrollo Productivo Pesquero, elaborado junto a sindicatos y empresarios del sector.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres valoró este sábado la aprobación en la Legislatura de la ley que crea el Régimen Provincial de Formación Profesional, Inserción Laboral y Desarrollo Productivo Pesquero. La norma fue impulsada por el Ejecutivo y elaborada junto a sindicatos y empresarios de la actividad.",
+    "Según se informó, la iniciativa apunta a recuperar el procesamiento de merluza en contratemporada, diversificar las especies procesadas y darles mayor continuidad laboral a los trabajadores de las plantas pesqueras, además de capacitar personal y aumentar el valor agregado en origen.",
+    "El mandatario agradeció el acompañamiento de los diputados de distintos sectores políticos y sostuvo que con la ley «comienza otra etapa en la industria de la pesca» en la provincia, con más puestos de trabajo y mayor competitividad. Estimó que podría generar hasta 5.000 puestos de trabajo."
+   ],
+   "arte": "mar",
+   "tema": "Industria pesquera"
+  },
+  {
    "id": "feria-navidena-con-sabor-a-madryn-bajada-9",
    "fecha": "2026-12-12T12:07:22-03:00",
    "sec": "ultimas",
@@ -1278,101 +1368,6 @@
    "arte": "meseta",
    "gacetilla": true,
    "tema": "Valle de Gondwana"
-  },
-  {
-   "id": "esquel-repavimentacion-avenida-ameghino-malla-632",
-   "fecha": "2026-12-11T15:07:57-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: en los próximos días comienza la repavimentación del ingreso por la avenida Ameghino",
-   "bajada": "La obra incorporará calzada y media para mejorar la seguridad vial, especialmente de los ciclistas.",
-   "cuerpo": [
-    "En los próximos días comenzarán en Esquel los trabajos de repavimentación de uno de los principales accesos a la ciudad, con calzada y media. Uno de los objetivos es dar más seguridad vial a los ciclistas que usan este ingreso a diario.",
-    "El proyecto incluye intervenciones sobre la avenida Ameghino hasta Yrigoyen y desde la Sociedad Rural hasta el cruce con el Lago.",
-    "El intendente Matías Taccetta la definió como \"una obra muy importante para Esquel\" y pidió disculpas por las molestias y los cortes de tránsito que pueda haber durante estos días.",
-    "La obra, denominada Malla 632, forma parte de una intervención más amplia sobre la Ruta Nacional 40."
-   ],
-   "arte": "ruta",
-   "tema": "Obras"
-  },
-  {
-   "id": "euge-quevedo-lotefest-trelew-domingo-13",
-   "fecha": "2026-12-11T15:07:56-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Euge Quevedo se presenta el domingo en Trelew en la LoteFest: entradas y horarios",
-   "bajada": "El show será en el predio del Club Huracán junto a La Banda de Carlitos, con sorteos de premios de hasta $10 millones.",
-   "cuerpo": [
-    "Eugenia Quevedo actuará este domingo 13 de diciembre en Trelew, en una nueva edición de la LoteFest que se realiza junto con el Telebingo Chubutense, en el predio del Club Huracán, sobre la Ruta 7.",
-    "La entrada general cuesta $20.000 y $10.000 para quienes presenten o compren el cartón del Telebingo Navideño. Se consiguen en la página de Lotería del Chubut, nominadas con DNI, y también en el ingreso al predio.",
-    "Las actividades se extenderán de 10 a 23, con apertura de puertas para el show alrededor de las 19.30. Quevedo subirá al escenario a las 22.30. También actuarán La Banda de Carlitos y artistas locales como Brisa Parodi y Francia 98.",
-    "La jornada tendrá además juegos y sorteos con premios de hasta $10 millones, ferias, emprendedores y puestos gastronómicos."
-   ],
-   "arte": "escenario",
-   "tema": "LoteFest"
-  },
-  {
-   "id": "consumo-supermercados-chubut-cayo-cepa",
-   "fecha": "2026-12-11T15:07:55-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El consumo en supermercados de Chubut cayó 11,9% frente a 2023, según un informe del CEPA",
-   "bajada": "Entre enero y septiembre de 2026 las ventas fueron 3,5% menores que un año atrás. El estudio también advierte pérdida de poder adquisitivo de los salarios registrados.",
-   "cuerpo": [
-    "Un informe del Centro de Economía Política Argentina (CEPA), basado en datos del INDEC, indica que las ventas de los supermercados de Chubut acumularon entre enero y septiembre de 2026 una caída real del 3,5% frente a igual período de 2025, del 11,9% respecto de 2023 y del 14,7% frente a 2022.",
-    "En ese lapso las ventas sumaron $697.856 millones a precios de septiembre de 2026, contra $792.066 millones de 2023 y $817.854 millones de 2022. Es decir, $94.210 millones menos de facturación que en 2023. La encuesta nacional abarcó 92 empresas y 3.125 bocas de expendio, 51 de ellas en Chubut.",
-    "En septiembre hubo señales leves de mejora: la media móvil anual subió 0,02% mensual y la serie con estacionalidad creció 0,3% interanual, aunque las ventas siguen 7% por debajo de septiembre de 2023.",
-    "El estudio agrega que, según una medición alternativa de inflación, los salarios registrados acumulan una pérdida de poder adquisitivo del 15,9% desde noviembre de 2023."
-   ],
-   "arte": "ciudad",
-   "tema": "Economía"
-  },
-  {
-   "id": "indice-ciudades-argentinas-cuatro-chubut",
-   "fecha": "2026-12-11T15:07:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Cuatro ciudades de Chubut se destacan en un índice nacional por sus resultados educativos",
-   "bajada": "Puerto Madryn, Trelew, Comodoro Rivadavia y Esquel integran el grupo de diez ciudades con más del 70% de desempeños satisfactorios y avanzados en las pruebas Aprender.",
-   "cuerpo": [
-    "La segunda edición del Índice de Ciudades Argentinas, elaborado por Enclave Consultora con datos de noviembre de 2026, evaluó a 69 ciudades del país a partir de 29 indicadores: seguridad, salud, educación, conectividad, ambiente, vivienda, actividad económica y movilidad, entre otros.",
-    "En el área educativa, las cuatro ciudades chubutenses están entre las diez del país que superan el 70% de desempeños satisfactorios y avanzados en las pruebas Aprender.",
-    "En el puntaje general, Puerto Madryn y Trelew obtuvieron 62,5 puntos: Madryn quedó novena y Trelew décima entre las ciudades medianas. Comodoro Rivadavia sumó 59 puntos y ocupó el puesto 15 entre 41 ciudades medianas. Esquel logró 64 puntos y quedó segunda entre las 20 localidades pequeñas, detrás de San Francisco, Córdoba.",
-    "El intendente de Puerto Madryn, Gustavo Sastre, valoró el resultado y lo atribuyó al trabajo articulado entre el municipio, las instituciones y las universidades de la ciudad."
-   ],
-   "arte": "ciudad",
-   "tema": "Educación"
-  },
-  {
-   "id": "colonia-verano-madryn-mil-inscriptos",
-   "fecha": "2026-12-11T15:07:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Más de mil chicos ya se anotaron en la Colonia de Verano Municipal de Puerto Madryn",
-   "bajada": "Hoy es el último día para inscribirse en forma online. La colonia se desarrollará del 4 al 29 de enero.",
-   "cuerpo": [
-    "Las inscripciones a la Colonia de Verano 2027 de Puerto Madryn superaron los mil anotados en el primer día. Hoy es el último día para inscribirse, y el trámite se hace online desde el sitio oficial de la Municipalidad, madryn.gob.ar.",
-    "La propuesta está destinada a chicos de 6 a 12 años, que deberán tener los 6 cumplidos al 31 de diciembre de 2026. La Subsecretaría de Deportes celebró la gran convocatoria.",
-    "Este año la colonia tendrá sedes en los gimnasios municipales 1 y 2, las escuelas 3, 710, 219 y 222, el Punto de Deportes de Playa 1 y el Parador Municipal de Bajada 9."
-   ],
-   "arte": "playa",
-   "tema": "Colonia de verano"
-  },
-  {
-   "id": "punta-balance-ciclo-lectivo-2026",
-   "fecha": "2026-12-11T15:07:52-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Punta hizo un balance positivo del ciclo lectivo 2026 pero admitió que falta mejorar en matemática",
-   "bajada": "El ministro de Educación destacó que se cumplieron los días y las horas de clase previstos, y reconoció desafíos en infraestructura, salarios y aprendizajes.",
-   "cuerpo": [
-    "Con el cierre del calendario escolar a la vista, el ministro de Educación del Chubut, José Luis Punta, valoró que el año terminó con normalidad en toda la provincia y con acuerdos sindicales vigentes hasta abril. \"Cerramos con la satisfacción de un ciclo que concluye con normalidad, con muchos avances y acuerdos en términos sindicales, pero sobre todo en términos escolares\", afirmó.",
-    "El funcionario explicó que desde hace dos años la planificación provincial fija no solo una cantidad de días de clase sino también un piso mínimo de horas, y que Chubut alcanzó esas metas. Subrayó además el peso de las escuelas con jornada completa o extendida en los niveles inicial y primario.",
-    "Entre los puntos pendientes, Punta señaló el rendimiento en matemática: \"Se mejoró en los aspectos educativos en general, pero nos falta trabajar mucho en matemática\". También mencionó la cuestión edilicia, la discusión salarial y las nuevas demandas sociales que recaen sobre la escuela.",
-    "\"El valor de la escuela radica en esa responsabilidad que todos depositamos en ella\", sostuvo, y remarcó que en muchas localidades es casi la única institución que representa al Estado."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
