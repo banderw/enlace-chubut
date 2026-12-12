@@ -77,6 +77,98 @@
  ],
  "notas": [
   {
+   "id": "pecom-arroyo-la-mata-dique-saneamiento",
+   "fecha": "2026-12-12T16:07:30-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "PECOM construyó un nuevo dique y refuerza el saneamiento en el arroyo La Mata",
+   "bajada": "La empresa informó que el control con dron del 9 de diciembre arrojó mediciones de aire dentro de los rangos de referencia.",
+   "cuerpo": [
+    "PECOM informó que construyó un nuevo dique, reforzó las contenciones y avanza con el saneamiento en el arroyo La Mata. También trabaja en el desvío de agua limpia, con el objetivo de terminar el montaje de una bomba y una manguera de 10 pulgadas ante el riesgo de lluvias más intensas.",
+    "Sobre el monitoreo ambiental, indicó que el relevamiento aéreo con dron del 9 de diciembre arrojó mediciones dentro de los rangos de referencia. En el agua, las muestras evaluadas por INDUSER mostraron valores de pH dentro de esos rangos, a la espera de los análisis completos de los primeros días posteriores al derrame.",
+    "Para el sábado 12 de diciembre estaba previsto sostener la extracción y el tratamiento de líquidos, y la limpieza y remediación de suelos en la desembocadura y aguas arriba. También se preveía terminar una bomba de respaldo y una manguera para ampliar la capacidad de desvío de agua limpia."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio PECOM"
+  },
+  {
+   "id": "club-roca-rawson-campus-futbol-enero",
+   "fecha": "2026-12-12T16:07:29-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "El Club Roca de Rawson hará un campus de fútbol infanto juvenil en enero",
+   "bajada": "Será del 18 al 29 de enero para chicos y chicas desde los 10 años; la inscripción está abierta a toda la comunidad.",
+   "cuerpo": [
+    "El Club Roca de Rawson, junto a AriMaxSoccer, llevará adelante un campus de entrenamiento de fútbol infanto juvenil durante el receso de verano.",
+    "La propuesta es para fútbol masculino y femenino, apunta a niños, niñas y adolescentes desde los 10 años y se desarrollará del 18 al 29 de enero en el predio deportivo del club. Trabajará conceptos específicos de la disciplina para desarrollar las habilidades de los participantes.",
+    "La inscripción está abierta a toda la comunidad, sin necesidad de pertenecer al club. Más información, al 2804872178."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol infantil"
+  },
+  {
+   "id": "trelew-aguinaldo-municipales-18-diciembre",
+   "fecha": "2026-12-12T16:07:28-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Trelew depositará el medio aguinaldo a los municipales el viernes 18 de diciembre",
+   "bajada": "Los fondos estarán acreditados en las cuentas bancarias el sábado 19.",
+   "cuerpo": [
+    "La Municipalidad de Trelew depositará el viernes 18 de diciembre la segunda cuota del Sueldo Anual Complementario de 2026 para los trabajadores municipales.",
+    "El dinero estará acreditado en las cuentas bancarias el sábado 19, lo que permitirá a los agentes disponer de los fondos de inmediato.",
+    "Con este pago, el Municipio cumple con los compromisos asumidos con el personal en los plazos establecidos."
+   ],
+   "arte": "banco",
+   "tema": "Aguinaldo"
+  },
+  {
+   "id": "lotefest-trelew-accesos-estacionamiento",
+   "fecha": "2026-12-12T16:07:27-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "LoteFest en Trelew: operativo de tránsito y sectores de estacionamiento para el domingo",
+   "bajada": "El evento será el domingo 13 en el predio del Club Huracán; el público debe ingresar por la colectora junto al salón La Romana.",
+   "cuerpo": [
+    "La Municipalidad de Trelew implementará un operativo especial de tránsito durante la LoteFest, prevista para este domingo 13 en el predio del Club Huracán.",
+    "El público general deberá ingresar por la calle colectora ubicada entre el predio del club y la avenida Hipólito Yrigoyen, junto al salón de eventos La Romana. Habrá un carril de circulación lenta sobre esa avenida, en sentido Trelew–Rawson, desde calle Bonorino hasta la rotonda del club.",
+    "Para estacionar se habilitarán tres sectores: dos terrenos cerca de la intersección de Bonorino y Yrigoyen y un tercer espacio en el predio del Club Racing. El ingreso de artistas, organizadores y personal acreditado será por la entrada principal de Huracán, con estacionamientos internos para ese grupo.",
+    "Se pide a los conductores respetar la señalización y las indicaciones del personal de tránsito y seguridad."
+   ],
+   "arte": "escenario",
+   "tema": "LoteFest"
+  },
+  {
+   "id": "lago-puelo-adhirio-calendario-electoral",
+   "fecha": "2026-12-12T16:07:26-03:00",
+   "sec": "politica",
+   "ciudad": "Lago Puelo",
+   "titulo": "Lago Puelo adhirió al calendario electoral y votará el 21 de marzo de 2027",
+   "bajada": "El intendente Iván Fernández firmó la adhesión: la localidad elegirá autoridades municipales junto con las provinciales.",
+   "cuerpo": [
+    "El intendente de Lago Puelo, Iván Fernández, adhirió al calendario electoral de la provincia, que fija el domingo 21 de marzo de 2027 como fecha de los comicios.",
+    "Ese día, los vecinos de Lago Puelo votarán para elegir gobernador y diputados provinciales, y también intendente y concejales de la localidad.",
+    "De esta manera, las elecciones municipales se realizarán en la misma fecha que las provinciales."
+   ],
+   "arte": "cordillera",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "gaiman-elige-intendente-domingo-13",
+   "fecha": "2026-12-12T16:07:25-03:00",
+   "sec": "politica",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman elige intendente este domingo entre cuatro candidatos con boleta única de papel",
+   "bajada": "Hay 6.784 electores habilitados en 20 mesas distribuidas en cuatro escuelas, más una mesa para extranjeros.",
+   "cuerpo": [
+    "Este domingo 13 de diciembre los vecinos de Gaiman concurrirán a las urnas para elegir a su próximo intendente. Competirán cuatro candidatos en la boleta única de papel.",
+    "De izquierda a derecha, según el sorteo, la lista 160 de Chubut Somos Todos lleva a Diego Damián Brunt; la 1005 del Partido de Renovación y Desarrollo, a Wanda Marlen Rodríguez; la 502 de Despierta Chubut, a Raúl Omar Ferrero; y la 1006 de Familia Chubutense, a Carlos Eduardo Huentelaf.",
+    "La Secretaría Electoral Permanente informó que hay 6.784 electores habilitados, repartidos en 20 mesas en cuatro escuelas, además de una mesa para extranjeros en el Concejo Deliberante.",
+    "Se estima que los datos provisorios se conocerán el mismo domingo. El recuento definitivo comenzará el martes 15 en el Concejo Deliberante de Gaiman, donde se depositarán las urnas."
+   ],
+   "arte": "valle",
+   "tema": "Elecciones Gaiman"
+  },
+  {
    "id": "frecuencia-360-madryn-20-diciembre",
    "fecha": "2026-12-12T15:06:57-03:00",
    "sec": "ultimas",
@@ -1275,101 +1367,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "comodoro-recupero-lote-km5-nueva-familia",
-   "fecha": "2026-12-11T18:07:09-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro recuperó un lote en Km. 5 que nunca se ocupó y lo asignará a otra familia",
-   "bajada": "La Municipalidad dio de baja una adjudicación de hace años: el terreno ni siquiera fue ocupado por quien lo compró después.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia recuperó un lote en Km. 5 que había sido adjudicado hace varios años y nunca tuvo ocupación ni mejoras. El terreno quedará disponible para una nueva familia de la ciudad.",
-    "Tras constatar la falta de ocupación, el Municipio inició el trámite administrativo, notificó a la adjudicataria y dispuso la baja de la adjudicación. Igualmente el lote fue vendido más tarde, pero el comprador tampoco lo ocupó, por lo que volvió a manos municipales.",
-    "El secretario de Ordenamiento Territorial, Bruno Hernández, sostuvo que \"los lotes que se entregan tienen que cumplir una función social real y dar respuesta a quienes necesitan construir su hogar\".",
-    "El funcionario destacó la importancia de hacer un seguimiento de las adjudicaciones para evitar que terrenos públicos queden sin uso."
-   ],
-   "arte": "ciudad",
-   "tema": "Tierras"
-  },
-  {
-   "id": "comodoro-othar-palazzo-crisis-empleo",
-   "fecha": "2026-12-11T18:07:08-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Othar Macharashvili y Sergio Palazzo analizaron la caída del empleo en la Cuenca",
-   "bajada": "El intendente de Comodoro recibió al titular de la Asociación Bancaria, que visitó la ciudad por la proclamación de la lista única de la seccional local.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, recibió este viernes al secretario general de la Asociación Bancaria y diputado nacional, Sergio Palazzo, que llegó a la ciudad para acompañar la proclamación de la lista única de la seccional Comodoro, que asumirá en enero.",
-    "En el encuentro participaron integrantes del gabinete municipal y dirigentes sindicales locales y nacionales. Analizaron el escenario económico de la Cuenca, con foco en la caída de la actividad, el cuidado de los puestos de trabajo y la articulación entre el Municipio y el movimiento obrero para asistir a las familias.",
-    "\"Estamos atravesando en esta cuenca un momento difícil, con una fuerte caída del empleo y un cambio abrupto de la realidad económica de Comodoro, pero vamos a salir adelante si estamos juntos\", dijo Macharashvili, y pidió a los sindicatos dejar de lado las diferencias para reconvertir el empleo.",
-    "Palazzo ofreció su trabajo legislativo y gremial al Ejecutivo local y habló de la caída de la recaudación, la baja de regalías y el deterioro del poder adquisitivo de los trabajadores."
-   ],
-   "arte": "ciudad",
-   "tema": "Crisis del empleo"
-  },
-  {
-   "id": "madryn-conductor-alcoholizado-12-turistas-punta-tombo",
-   "fecha": "2026-12-11T18:07:07-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn: frenaron a un chofer con 1,25 g/l de alcohol que llevaba 12 turistas a Punta Tombo",
-   "bajada": "Controles preventivos detectaron al conductor de una camioneta turística con test de alcoholemia positivo. Los pasajeros siguieron la excursión en otra unidad.",
-   "cuerpo": [
-    "Un conductor de una camioneta Mercedes-Benz Sprinter de una empresa turística de Puerto Madryn dio positivo en el test de alcoholemia, con 1,25 gramos de alcohol por litro de sangre, cuando transportaba a 12 turistas hacia Punta Tombo.",
-    "El hecho lo confirmó el comisario Diego Williams, jefe de la Unidad Regional de Puerto Madryn. Los policías realizaban tareas preventivas, detuvieron la marcha del vehículo y, al pedir la documentación, notaron signos compatibles con el consumo de alcohol. Intervino personal de la Agencia Provincial de Seguridad Vial, que hizo la prueba.",
-    "Se secuestró el vehículo y se dio intervención al Juzgado de Faltas. Los turistas fueron reubicados en otra unidad que llegó hasta el puesto de control y pudieron continuar con la excursión prevista.",
-    "Williams expresó su preocupación por lo ocurrido y remarcó el riesgo de que quien traslada visitantes conduzca bajo los efectos del alcohol. Los controles viales continúan en los accesos a la ciudad, con foco en el transporte de pasajeros."
-   ],
-   "arte": "ruta",
-   "tema": "Seguridad vial"
-  },
-  {
-   "id": "madryn-mapu-ngefu-dos-heridos-bala-detenido",
-   "fecha": "2026-12-11T18:07:06-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn: dos jóvenes heridos de bala en Mapu Ngefu y un hombre de 29 años detenido",
-   "bajada": "Un joven de 18 y otro de 22 años fueron operados y están fuera de peligro. El dueño de la casa desde donde se habría disparado quedó detenido por desobediencia durante un allanamiento.",
-   "cuerpo": [
-    "Dos jóvenes de 18 y 22 años resultaron heridos de bala en las piernas y los glúteos durante la madrugada de este viernes en el barrio Mapu Ngefu de Puerto Madryn. Los dos fueron trasladados al Hospital Zonal, donde los operaron, y quedaron fuera de peligro. Según el parte médico, las lesiones fueron causadas por proyectiles calibre .22, con orificio de entrada y salida.",
-    "Los jóvenes, que pidieron ayuda en el acceso al barrio junto a otras dos personas, contaron que un hombre les disparó mientras caminaban. El propietario de la vivienda de la calle Gabriel Luna, en cambio, dijo a la Policía que cuatro personas habían entrado a su patio para robar y que disparó para ahuyentarlas. Otra versión de los damnificados indica que se trataba de un grupo que paseaba galgos y que alguien se había llevado un cachorro, por lo que fueron hasta esa casa.",
-    "Al mediodía la División Policía de Investigaciones allanó el domicilio por orden de la jueza Patricia Ásaro, a pedido del fiscal Ezequiel Castro Albornoz. Secuestraron un cargador de pistola 9 milímetros, 32 municiones, seis vainas servidas, dos cámaras de seguridad y un cachorro galgo; el arma utilizada no apareció.",
-    "El dueño de casa, de 29 años, mostró una actitud hostil y obstaculizó el procedimiento, por lo que fue detenido por desobediencia a la autoridad. La causa fue caratulada como robo agravado y lesiones con arma de fuego, y la Fiscalía analiza el material secuestrado."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
-  },
-  {
-   "id": "registro-civil-operativo-28-de-julio",
-   "fecha": "2026-12-11T17:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "28 de Julio",
-   "titulo": "El Registro Civil hará un operativo de DNI y pasaporte en 28 de Julio el miércoles 16",
-   "bajada": "La jornada será de 9 a 13 en Desarrollo Social de la Municipalidad, para evitar traslados a los vecinos.",
-   "cuerpo": [
-    "El Gobierno del Chubut realizará el miércoles 16 de diciembre una jornada de documentación en 28 de Julio, impulsada por el Ministerio de Gobierno a través del Registro Civil provincial.",
-    "Será de 9 a 13 en las instalaciones de Desarrollo Social de la Municipalidad, en la chacra 338, sobre la Ruta Provincial N° 7. Los vecinos podrán tramitar el DNI y el pasaporte.",
-    "La iniciativa busca acercar los servicios de documentación a las localidades y parajes de la provincia, reduciendo tiempos, gastos y traslados para las familias."
-   ],
-   "arte": "valle",
-   "tema": "Registro Civil",
-   "sinFoto": true
-  },
-  {
-   "id": "madryn-demorados-intento-robo-moto-jubilado",
-   "fecha": "2026-12-11T17:07:08-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn: demoraron a dos hombres por intentar robar la moto de un jubilado de 72 años",
-   "bajada": "El Centro de Monitoreo alertó a la Policía de madrugada. Los sospechosos, de 18 y 28 años, fueron interceptados en bicicleta a pocas cuadras.",
-   "cuerpo": [
-    "Dos hombres de 18 y 28 años fueron demorados en la madrugada de este viernes en Puerto Madryn, investigados por el intento de robo de la motocicleta de un jubilado de 72 años. A las 3:15, el Centro de Monitoreo advirtió que dos sujetos manipulaban una moto en la calle García Sainz al 1300.",
-    "La Policía encontró una Motomel C110DLX abandonada junto a un carro de madera, con el carenado violentado y los cables de encendido dañados. Tras un rastrillaje, interceptó a los dos hombres que circulaban en bicicleta en García Sainz y Corrientes.",
-    "El dueño contó que había visto la moto por última vez en su patio a la 1 y que a las 3 ya no estaba. Una vecina de 25 años dijo haber visto a dos hombres sobre el rodado intentando ponerlo en marcha. El fiscal dispuso el arresto preventivo de ambos mientras se revisan cámaras de seguridad de la zona."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
