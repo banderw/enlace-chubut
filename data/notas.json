@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "plan-950-viviendas-2027-chubut",
+   "fecha": "2026-12-12T04:06:13-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Torres anunció un plan de más de 950 viviendas para 2027, con cupos para el sector privado",
+   "bajada": "El gobernador lo anunció en Trelew durante la entrega de 48 casas a trabajadores de la Salud. Por primera vez habrá unidades para empleados de comercio y emprendedores.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres anunció un nuevo plan habitacional de más de 950 viviendas que se pondrá en marcha en 2027. Será el primero de la provincia que incorpora cupos específicos para trabajadores del sector privado.",
+    "El programa se dividirá en dos partes: 700 viviendas para trabajadores de la Salud, la Educación y la Policía, y más de 250 para empleados de comercio, comerciantes y emprendedores. Todavía no se difundió el detalle de las localidades, el cronograma de inscripción ni los requisitos.",
+    "El anuncio se hizo en Trelew, durante la entrega de 48 casas para empleados del sistema público de Salud. Junto al intendente Gerardo Merino, Torres adelantó que en los próximos días se entregarán otras 20 viviendas en la ciudad y que en diciembre se adjudicarán 160 más para policías y personal sanitario y educativo, provenientes de las obras paralizadas del ex Pro.Cre.Ar. que la Provincia terminó con fondos propios a través del IPVyDU.",
+    "Los pagos mensuales de los adjudicatarios irán a un fideicomiso que se reinvertirá en nuevas viviendas. Habrá seis meses de gracia antes de la primera cuota, y el monto mensual será menor al de un alquiler de mercado."
+   ],
+   "arte": "ciudad",
+   "tema": "Viviendas"
+  },
+  {
    "id": "gaiman-escuela-794-acto-egresados",
    "fecha": "2026-12-12T03:07:12-03:00",
    "sec": "ultimas",
@@ -1358,21 +1374,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "majestic-princess-puerto-madryn-crucero",
-   "fecha": "2026-12-11T10:07:50-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Majestic Princess, el crucero más grande de la temporada, llegó a Puerto Madryn con 4.200 personas",
-   "bajada": "El buque de 330 metros de eslora amarró en el muelle Piedra Buena y permanecerá en la ciudad hasta las 18.",
-   "cuerpo": [
-    "El Majestic Princess llegó este viernes a las 9 al muelle Comandante Luis Piedra Buena de Puerto Madryn con unas 4.200 personas a bordo: alrededor de 3.000 pasajeros y 1.200 tripulantes. El buque, de 330 metros de eslora y bandera de Bermudas, zarpó de Montevideo con rumbo a las Islas Malvinas y se queda hasta las 18.",
-    "Es la mayor embarcación de pasajeros prevista para esta temporada. Lo seguirá de cerca el Queen Anne, de 323 metros, que llegará el 17 de febrero.",
-    "La escala se suma a las ya realizadas por el Hondius (3 de noviembre), el AIDAsol (20 de noviembre) y el Viking Jupiter (7 de diciembre). El próximo gran buque en llegar será el Celebrity Equinox, el 16 de diciembre."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
