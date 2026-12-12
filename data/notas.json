@@ -77,6 +77,84 @@
  ],
  "notas": [
   {
+   "id": "trelew-operativo-antirrabico-casa-por-casa",
+   "fecha": "2026-12-12T20:07:13-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: operativo de vacunación antirrábica casa por casa como control de foco",
+   "bajada": "Equipos de Salud visitaron domicilios para vacunar mascotas y hacer controles sanitarios.",
+   "cuerpo": [
+    "La Secretaría de Salud del Gobierno del Chubut realizó en Trelew un operativo territorial de vacunación antirrábica con visitas domiciliarias en distintos sectores de la ciudad.",
+    "Participaron integrantes de la UGD Zona Noreste Trelew: la médica veterinaria Silvana Rojas Zacarías, la supervisora zonal de Trabajadoras Comunitarias de Salud en Terreno Valeria Cayupán y el jefe de Epidemiología José Guevara. Además de vacunar, hicieron controles sanitarios a los animales.",
+    "La acción se enmarca en tareas de prevención y control de foco, y busca promover la tenencia responsable y proteger la salud de la comunidad."
+   ],
+   "arte": "ciudad",
+   "tema": "Castración y vacunación"
+  },
+  {
+   "id": "bomberos-trelew-reentrenamiento-incendios-estructurales",
+   "fecha": "2026-12-12T20:07:12-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Bomberos Voluntarios de Trelew practicaron intervención en incendios estructurales",
+   "bajada": "La jornada de reentrenamiento del Cuerpo Activo incluyó búsqueda y rescate, ventilación y maniobras con chorros 3D.",
+   "cuerpo": [
+    "El Cuerpo Activo de Bomberos Voluntarios de Trelew realizó este sábado una nueva jornada de reentrenamiento en incendios estructurales, dentro de la capacitación permanente de la institución.",
+    "La práctica estuvo a cargo del sargento Talma, quien coordinó ejercicios de búsqueda y rescate de dos personas, ventilación natural, hidráulica, horizontal y vertical, aplicación de chorros 3D y maniobras básicas y complejas de intervención.",
+    "Desde la Jefatura del Cuerpo Activo destacaron el compromiso del personal y la importancia de afianzar procedimientos y la coordinación entre las dotaciones."
+   ],
+   "arte": "humo",
+   "tema": "Bomberos"
+  },
+  {
+   "id": "aberasturi-deja-gaiman-futbol-club",
+   "fecha": "2026-12-12T20:07:11-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Isaías Aberasturi no seguirá como técnico de Gaiman Fútbol Club en 2027",
+   "bajada": "El entrenador no llegó a un acuerdo con la dirigencia tras un ciclo que arrancó en junio y terminó en el noveno puesto del Clausura.",
+   "cuerpo": [
+    "Isaías Aberasturi no será el director técnico del Gaiman Fútbol Club en la temporada 2027. Había asumido el 9 de junio junto a su ayudante Martín Romero, con la intención de pelear arriba en el segundo semestre de la Liga del Valle.",
+    "Tras no alcanzar un acuerdo con la dirigencia, el entrenador marplatense cerró su ciclo con cuatro partidos ganados, cinco empatados y cinco perdidos, y el equipo ocupó el noveno puesto entre los 17 que disputan la primera división.",
+    "Ahora el presidente Guillermo Krebs y la comisión directiva buscarán un nuevo entrenador para la próxima temporada del fútbol zonal."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol del Valle",
+   "lugar": "lado"
+  },
+  {
+   "id": "smn-alerta-lluvias-domingo-13-chubut",
+   "fecha": "2026-12-12T20:07:10-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "El SMN anticipa lluvias intensas y posibles tormentas en Chubut para este domingo",
+   "bajada": "Rige alerta naranja en algunas zonas, con acumulados de entre 20 y 40 milímetros, y amarilla en otras.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta por lluvias para el domingo 13 de diciembre en distintos sectores de la provincia. En las áreas bajo alerta naranja, durante la madrugada podrían registrarse precipitaciones de entre 20 y 40 milímetros, con valores que podrían ser superados de manera localizada.",
+    "En las zonas con alerta amarilla se esperan lluvias entre la madrugada y el mediodía, con acumulados de entre 10 y 20 milímetros. Durante la tarde, los sectores que comienzan en naranja seguirán afectados, aunque pasarán a nivel amarillo por tormentas.",
+    "El organismo recomienda a la población mantenerse informada por los canales oficiales y seguir las actualizaciones de los avisos, ya que podrían darse períodos de lluvias intensas y actividad eléctrica."
+   ],
+   "arte": "noche",
+   "tema": "Alerta meteorológica",
+   "lugar": "lado"
+  },
+  {
+   "id": "aguinaldo-estatales-jubilados-chubut-19-diciembre",
+   "fecha": "2026-12-12T20:07:09-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Estatales y jubilados de Chubut tendrán el aguinaldo disponible desde el sábado 19",
+   "bajada": "El Gobierno provincial depositará el viernes 18 de diciembre la segunda cuota del SAC para trabajadores en actividad y pasivos.",
+   "cuerpo": [
+    "El Gobierno del Chubut confirmó que el viernes 18 de diciembre realizará el depósito de la segunda cuota del Sueldo Anual Complementario correspondiente al segundo semestre. Alcanza tanto al personal estatal en actividad como a los jubilados de la Administración Pública Provincial.",
+    "Los fondos podrán retirarse desde el sábado 19 de diciembre en los cajeros automáticos del Banco del Chubut, que serán el canal de la operatoria.",
+    "Desde el Ejecutivo señalaron que el cronograma permite que trabajadores y jubilados cuenten con el medio aguinaldo depositado antes de las celebraciones de fin de año. El comunicado oficial no precisa el monto total que se destinará al pago."
+   ],
+   "arte": "ciudad",
+   "tema": "Aguinaldo",
+   "lugar": "lead"
+  },
+  {
    "id": "ader-rawson-bioinsumos-huerta-capacitacion",
    "fecha": "2026-12-12T19:07:07-03:00",
    "sec": "ultimas",
@@ -285,8 +363,7 @@
     "Torres sostuvo que \"un presupuesto tiene que reflejar con claridad cuáles son las prioridades de un gobierno\" y que ordenar las cuentas públicas permitió transformar el esfuerzo de los contribuyentes en obras."
    ],
    "arte": "ciudad",
-   "tema": "Presupuesto 2027",
-   "lugar": "lead"
+   "tema": "Presupuesto 2027"
   },
   {
    "id": "pecom-arroyo-la-mata-dique-saneamiento",
@@ -425,8 +502,7 @@
     "\"Queridos estudiantes, ustedes y nosotros sabemos todo lo que nos costó\", expresaron las autoridades, y aseguraron que el año próximo volverán a desarrollar la actividad con el mismo compromiso."
    ],
    "arte": "escuela",
-   "tema": "Escuelas",
-   "lugar": "lado"
+   "tema": "Escuelas"
   },
   {
    "id": "taxis-madryn-crisis-parada-patagonia",
@@ -442,8 +518,7 @@
     "Sandanella indicó que el proyecto está en la Secretaría de Hacienda y que no recibieron respuesta. \"Nos da bronca que presentamos un pequeño subsidio que es insignificante y no te contestan\", sostuvo."
    ],
    "arte": "ciudad",
-   "tema": "Taxis",
-   "lugar": "lado"
+   "tema": "Taxis"
   },
   {
    "id": "trelew-presupuesto-2027-138540-millones",
@@ -1285,82 +1360,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "karting-valle-ultima-fecha-albertella",
-   "fecha": "2026-12-11T22:07:10-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El karting del Valle cierra la temporada 2026 este fin de semana en el kartódromo Juan Albertella",
-   "bajada": "Habrá entrenamientos y clasificación el sábado, y series y finales el domingo para cinco categorías.",
-   "cuerpo": [
-    "Este fin de semana se corre en el kartódromo \"Juan Albertella\" de Trelew la última fecha del campeonato 2026 para las categorías Mini B, 110 cc Menores, 150 cc Kayak, 150 cc Varillero Master y 150 cc Varillero Senior, además de la escuelita.",
-    "El sábado la actividad empieza a las 10 con la primera de tres tandas de entrenamientos, y a las 14:45 se largan las clasificaciones para las series del domingo. El domingo será el turno de los tanques llenos, las series y las finales en todas las divisionales.",
-    "Los organizadores destacaron que el karting cierra el año con crecimiento y buenas expectativas para 2027."
-   ],
-   "arte": "cancha",
-   "tema": "Karting"
-  },
-  {
-   "id": "hospital-alvear-esterilizacion-reactivada",
-   "fecha": "2026-12-11T22:07:09-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Reactivaron tras seis años el área de Esterilización del Hospital Alvear con una inversión de $213 millones",
-   "bajada": "El gobernador Ignacio Torres inauguró el sector refaccionado en el marco del Plan Galina. Estaba fuera de funcionamiento desde hacía seis años.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres inauguró este viernes por la tarde las instalaciones refaccionadas del área de Esterilización del Hospital Zonal \"Presidente Alvear\" de Comodoro Rivadavia, un sector clave para el funcionamiento del hospital que había permanecido inactivo durante seis años.",
-    "La obra se realizó dentro del Plan Galina, con una inversión total de $213.112.557. El sector fue refaccionado por completo y adecuado a las normas técnicas vigentes. Ahora puede funcionar el autoclave y la estufa, equipamiento de alta complejidad que ya había sido comprado pero no tenía un espacio apto para instalarse.",
-    "Acompañaron al mandatario el secretario de Salud, Sergio Wisky, la directora del hospital, Maite Muñóz, funcionarios del Gabinete provincial y concejales. \"Este es un hospital emblema, con un equipo médico y no médico ejemplar\", afirmó Torres, quien anticipó que la Provincia incorporará nuevo equipamiento para seguir mejorando el centro de salud.",
-    "Con el área operativa, el hospital recupera autonomía y capacidad para atender a los vecinos de Comodoro Rivadavia y de toda la zona sur de la provincia."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "llevo-todo-conmigo-teatro-madryn",
-   "fecha": "2026-12-11T21:07:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "\"Llevo todo conmigo\" se presenta este sábado en el Teatro El Galpón de Puerto Madryn",
-   "bajada": "La obra coproducida por La Escalera y Teatro del Bardo explora la identidad, los cuerpos y el lenguaje con humor e ironía.",
-   "cuerpo": [
-    "El teatro independiente tendrá una cita este sábado 12 de diciembre, a las 21, en el Teatro El Galpón de La Escalera, con la obra \"Llevo todo conmigo\". Es una coproducción del Grupo La Escalera, de Puerto Madryn, y Teatro del Bardo, de Paraná, Entre Ríos.",
-    "Actúan Maribel Bordenave y Eze Canosa, con dirección de Valeria Folini, quien comparte la dramaturgia con los intérpretes. La estructura no lineal, hecha de saltos, recortes y olvidos, plantea un recorrido poético y filosófico sobre aquello que nos construye como personas.",
-    "Estrenada en junio de 2021, la obra superó las 135 funciones en diez provincias y pasó por festivales nacionales e internacionales como Bahía Teatro, Cruzo Desvío, Pirologías, Teatrazo, Festival Estival y FITEC."
-   ],
-   "arte": "escenario",
-   "tema": "Teatro"
-  },
-  {
-   "id": "handball-valle-finales-clausura-trelew",
-   "fecha": "2026-12-11T21:07:37-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El Torneo Clausura de handball del Valle define a sus campeones este fin de semana en Trelew",
-   "bajada": "El sábado se juegan los terceros y cuartos puestos y el domingo las ocho finales en el Santuario del barrio San Martín.",
-   "cuerpo": [
-    "La Asociación de Handball del Valle vivirá un fin de semana de definiciones en el Torneo Clausura 2026. El sábado, en el Santuario de Trelew, se jugarán los partidos por el tercer y cuarto puesto desde las 12:30, con Cadetes Masculino entre Austral e Independiente, y luego Menores Masculino, Cadetes Femenino, Juveniles Masculino y Mayores Femenino (Grilli e Independiente, a las 17:50).",
-    "El domingo habrá ocho finales, todas en el Santuario: Menores Femenino (Kaizen-APEF, 9:20), Menores Masculino (Cumehue-Kaizen), Cadetes Femenino (Kaizen-Austral), Cadetes Masculino (Kaizen-Cumehue), Juveniles Femenino (Kaizen-Independiente), Juveniles Masculino (Cumehue-Austral), Mayores Femenino (Cumehue-Kaizen, 17:50) y Mayores Masculino (Cumehue-Grilli, 19:30).",
-    "El tercer puesto de Mayores Masculino, entre Independiente y Orcas, se jugará el domingo desde las 12:30 en la Escuela 720."
-   ],
-   "arte": "cancha",
-   "tema": "Handball"
-  },
-  {
-   "id": "rawson-ambiente-barrio-gregorio-mayo",
-   "fecha": "2026-12-11T21:07:36-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: sigue este sábado la campaña de castración y vacunación antirrábica en Gregorio Mayo",
-   "bajada": "El programa \"Ambiente va a tu barrio\" tuvo su primera jornada, que se vio afectada por un corte de luz.",
-   "cuerpo": [
-    "Este viernes comenzó una nueva edición de \"Ambiente va a tu barrio\" con la primera jornada de la campaña gratuita de castración y vacunación antirrábica. El operativo continúa este sábado 12 de diciembre, de 8 a 15, en el Centro Comunitario del barrio Gregorio Mayo, con los turnos ya asignados.",
-    "La intervención está a cargo de la Secretaría de Ambiente y Desarrollo Sustentable y la Dirección de Veterinaria y Saneamiento de Rawson. Incluye atención veterinaria en el quirófano móvil municipal, limpieza, barrido, forestación, fumigación y volquetes para residuos.",
-    "El director de Veterinaria y Saneamiento, Sergio Villagrán, explicó que cerca del mediodía un corte de energía frenó el ritmo de trabajo y hubo que reprogramar turnos. La vacunación antirrábica está abierta a las mascotas de todos los vecinos, sin turno previo, mientras que la castración gratuita requiere turno y es solo para vecinos del sector."
-   ],
-   "arte": "ciudad",
-   "tema": "Mascotas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
