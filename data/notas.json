@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "nado-sincronizado-madryn-cierre",
+   "fecha": "2026-12-12T06:06:26-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "La Escuela Municipal de Nado Sincronizado de Puerto Madryn cerró su año de actividades",
+   "bajada": "Es un espacio gratuito de formación deportiva y expresión artística para niñas y jóvenes de la ciudad.",
+   "cuerpo": [
+    "La Escuela Municipal de Nado Sincronizado de Puerto Madryn cerró un nuevo año, consolidándose como un espacio de formación deportiva para niñas y jóvenes. La disciplina combina destreza física, coordinación, creatividad y expresión artística, y exige trabajo en equipo.",
+    "Desde el municipio destacaron que la propuesta amplía el acceso a deportes que requieren formación específica y que forma parte de una política pública que ve al deporte como herramienta de desarrollo personal y colectivo.",
+    "El cierre sirvió para poner en valor el recorrido del año: los aprendizajes, el esfuerzo y el compromiso de quienes integran la escuela."
+   ],
+   "arte": "mar",
+   "tema": "Nado sincronizado",
+   "lugar": "lado"
+  },
+  {
+   "id": "copa-campeones-hockey-bigornia",
+   "fecha": "2026-12-12T06:06:25-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Comienza en el Club Bigornia la primera Copa de Campeones de hockey",
+   "bajada": "Veinte equipos del Valle del Chubut y de Austral se miden este sábado y domingo en diez encuentros.",
+   "cuerpo": [
+    "La Asociación de Hockey del Valle del Chubut y la Asociación Austral de Hockey organizan la primera edición de la Copa de Campeones 2026, que se juega este fin de semana en el Club Bigornia, en las categorías Juveniles y Mayores.",
+    "El formato enfrenta a los equipos que ganaron los torneos oficiales de cada asociación; donde no hay equivalencia directa, participa el segundo puesto de la categoría. Se disputarán siete contra siete, en cuatro cuartos de diez minutos.",
+    "Los organizadores la presentan como una prueba piloto para sentar las bases de un futuro torneo de integración entre ambas asociaciones. Habrá transmisión en vivo y videos resumen. El domingo se juegan finales como Mamis/Veteranas (Calafate Rugby vs. Mater Black, 10:00), Caballeros Menores (Austral vs. Valle, 11:30) y Primera Caballeros (Náutico de Rada Tilly vs. Germinal, 13:15)."
+   ],
+   "arte": "cancha",
+   "tema": "Hockey",
+   "lugar": "lado"
+  },
+  {
+   "id": "trevelin-abigeato-allanamientos-carne",
+   "fecha": "2026-12-12T06:06:24-03:00",
+   "sec": "policiales",
+   "ciudad": "Trevelin",
+   "titulo": "Seis allanamientos por abigeato en Trevelin y la zona rural: secuestraron unos 150 kilos de carne",
+   "bajada": "La Policía del Chubut incautó carne vacuna, ovina y de jabalí, cuchillos y municiones en un operativo por faena clandestina.",
+   "cuerpo": [
+    "La investigación comenzó con una denuncia por abigeato en la Estancia Río Frío, donde personas desconocidas habrían faenado un animal bovino para luego despostarlo. Las tareas investigativas permitieron vincular el hecho con un hombre mayor de edad, imputado por el robo de ganado, a quien detectaron transportando carne del ilícito.",
+    "Con esos datos, los efectivos realizaron seis allanamientos simultáneos desde las 6 de la mañana: tres en el ejido urbano de Trevelin y los demás en Los Cipreses, Aldea Escolar y un establecimiento rural. Estuvieron a cargo de la División de Investigaciones Rurales, bajo la supervisión del comisario mayor Jorge Calderero, con apoyo de la División Policial de Investigaciones y de la Comisaría Distrito Trevelin.",
+    "Se secuestraron unos 150 kilos de carne vacuna, ovina y de jabalí, bolsas con distintos cortes, agendas con anotaciones que podrían aportar datos a la causa, cuchillos y elementos de corte presuntamente usados para la faena, y municiones de distintos calibres."
+   ],
+   "arte": "valle",
+   "tema": "Abigeato",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-detenido-dos-robos-viviendas",
    "fecha": "2026-12-12T05:06:25-03:00",
    "sec": "policiales",
@@ -134,8 +182,7 @@
     "El establecimiento tiene orientación en Humanidades y Comunicación y este año egresan alrededor de cincuenta estudiantes. La escuela invita a familiares y vecinos a acompañar el acontecimiento."
    ],
    "arte": "escuela",
-   "tema": "Egresados 2026",
-   "lugar": "lado"
+   "tema": "Egresados 2026"
   },
   {
    "id": "rawson-talleres-municipales-cierre-2026",
@@ -151,8 +198,7 @@
     "El cierre también incluyó las clases de apoyo escolar para primaria y secundaria, con acompañamiento en inglés, matemática, física y química."
    ],
    "arte": "ciudad",
-   "tema": "Talleres municipales",
-   "lugar": "lado"
+   "tema": "Talleres municipales"
   },
   {
    "id": "las-plumas-replica-chubutisaurus-torres",
@@ -168,8 +214,7 @@
     "El corredor abarca Rawson, Trelew, Gaiman, Dolavon, 28 de Julio, Dique Florentino Ameghino, Las Plumas, Los Altares, Paso de Indios, Cerro Cóndor, Paso del Sapo, Gualjaina y Esquel. El Chubutisaurus fue un saurópodo herbívoro que vivió en la Patagonia durante el Cretácico."
    ],
    "arte": "meseta",
-   "tema": "Valle de Gondwana",
-   "lugar": "lead"
+   "tema": "Valle de Gondwana"
   },
   {
    "id": "trelew-pintado-285-paradas-colectivos",
@@ -1329,51 +1374,6 @@
    ],
    "arte": "mar",
    "tema": "Ciencia"
-  },
-  {
-   "id": "bomberos-comodoro-boleto-gratuito-transporte",
-   "fecha": "2026-12-11T11:07:34-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Los Bomberos Voluntarios de Comodoro viajarán gratis en el transporte público",
-   "bajada": "El Concejo Deliberante aprobó por unanimidad el pase libre para los integrantes del cuerpo activo, válido todos los días y a toda hora.",
-   "cuerpo": [
-    "Los miembros del cuerpo activo de los Bomberos Voluntarios de Comodoro Rivadavia podrán usar sin costo el transporte público de pasajeros en toda la ciudad. El Concejo Deliberante aprobó por unanimidad la iniciativa en la sesión ordinaria de este jueves.",
-    "El proyecto fue presentado por el presidente del bloque Arriba Chubut, Marcos Panquilto. La exención alcanza a todos los integrantes del cuerpo activo y rige los siete días de la semana, sin límites ni franjas horarias.",
-    "\"No es un privilegio. Esto es un reconocimiento, es poner en valor a aquellos que muchas veces se juegan la vida por la vida de los demás\", expresó el concejal en el recinto."
-   ],
-   "arte": "humo",
-   "tema": "Bomberos"
-  },
-  {
-   "id": "gaiman-veda-electoral-domingo-13-intendente",
-   "fecha": "2026-12-11T11:07:33-03:00",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "titulo": "Gaiman en veda electoral: el domingo 13 votan unos 6.800 vecinos para elegir intendente",
-   "bajada": "Desde las 8 de este viernes rige el período de reflexión previo a los comicios extraordinarios que definirán quién completa el mandato hasta diciembre de 2027.",
-   "cuerpo": [
-    "El domingo 13 de diciembre Gaiman elegirá a su intendente en elecciones extraordinarias. Según informó el secretario electoral permanente de la provincia, Alejandro Tullio, hay unos 6.800 electores habilitados y el organismo está en la recta final de la organización y del traslado del material electoral a la localidad.",
-    "Funcionarán 20 mesas distribuidas en cuatro establecimientos educativos, más una mesa adicional para extranjeros en el Concejo Deliberante. \"Es una elección muy simple: lo que se elige en esta oportunidad es únicamente la categoría intendente\", remarcó Tullio.",
-    "Los candidatos, en el orden de la boleta, son Diego Brunt (Chubut Somos Todos), Wanda Marlen Rodríguez (Renovación y Desarrollo), Raúl Ferrero (Despierta Chubut) y Carlos Huentelaf (Familia Chubutense). Cada votante deberá marcar con una cruz el recuadro de su preferencia, doblar la boleta, depositarla en la urna y firmar el padrón.",
-    "Tullio destacó además que estos comicios son una experiencia importante de cara a las elecciones de marzo, con el nuevo Código Electoral de Chubut."
-   ],
-   "arte": "valle",
-   "tema": "Elecciones Gaiman"
-  },
-  {
-   "id": "macharashvili-cierre-patio-abierto-casa-salesiana",
-   "fecha": "2026-12-11T10:13:39-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Macharashvili participó del cierre de año de Patio Abierto en la Casa Salesiana",
-   "bajada": "La iniciativa acompaña desde hace 17 años a niños y jóvenes de distintos barrios de Comodoro con actividades educativas y recreativas.",
-   "cuerpo": [
-    "El intendente Othar Macharashvili participó este jueves del acto de cierre de Patio Abierto, que funciona en la Casa Salesiana Domingo Savio. El encuentro reunió a participantes, familias, educadores y voluntarios, y se realizó una muestra de los talleres desarrollados durante el año.",
-    "Macharashvili felicitó a docentes y voluntarios: \"Lo que hacen acá lo hacen con el corazón, y eso merece nuestro reconocimiento y agradecimiento\", expresó, y reafirmó el compromiso del Municipio de seguir articulando políticas que fortalezcan estos espacios comunitarios."
-   ],
-   "arte": "escuela",
-   "tema": "Comodoro"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
