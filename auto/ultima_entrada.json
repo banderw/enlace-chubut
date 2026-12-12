@@ -1,65 +1,14 @@
-{
- "notas": [
-  {
-   "id": "madryn-corte-luz-sabado-subestacion",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Servicios",
-   "lugar": "lead",
-   "titulo": "Puerto Madryn: corte de luz este sábado en Nueva Chubut, Pujol y el Parque Industrial",
-   "bajada": "El servicio se interrumpirá desde las 8 y se estima que volvería cerca de las 13, mientras la cooperativa habilita una nueva subestación.",
-   "cuerpo": [
-    "Los barrios Nueva Chubut y Pujol (ex Pujol 2) estarán sin energía eléctrica durante parte de la mañana de este sábado 12 de diciembre. El corte también alcanzará al Parque Industrial Liviano y Agroindustrial, desde la calle Costa Rica hacia el oeste, y al Parque Agroforestal, conocido como El Polígono.",
-    "Servicoop informó que la interrupción comenzará a las 8 y que la luz volvería cerca de las 13. Durante la mañana se pondrá en servicio una nueva subestación junto a la ruta A010.",
-    "Además, las cuadrillas instalarán un equipo de maniobras en el Parque Liviano, harán mantenimiento en las líneas de media tensión y realizarán trabajos preventivos en la estación transformadora Pujol. Las tareas dependen de las condiciones del tiempo.",
-    "La cooperativa recomendó desenchufar los aparatos eléctricos que puedan verse afectados y volver a conectarlos cuando regrese el servicio."
-   ],
-   "foto": "electricidad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "noche",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-tendra-un-corte-de-luz-este-sabado-conoce-los-barrios-afectados/"
-  },
-  {
-   "id": "trelew-incendio-intencional-vivienda-trabajadores",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Incendios",
-   "lugar": "lado",
-   "titulo": "Trelew: un incendio intencional dañó una vivienda cercana a la Seccional Segunda",
-   "bajada": "Arrojaron un elemento encendido por una ventana cuando no había nadie en la casa; el fuego fue controlado a tiempo.",
-   "cuerpo": [
-    "Un incendio intencional afectó una vivienda de la avenida De los Trabajadores al 600, en Trelew, cerca de la Seccional Segunda. Ocurrió alrededor de las 18:30, cuando no había ocupantes en el interior.",
-    "Según los primeros datos, desde la calle introdujeron un elemento en llamas por una ventana con rejas, que cayó sobre una pila de ropa en una habitación trasera. El fuego se sofocó con rapidez, pero el humo afectó varios ambientes y las llamas destruyeron gran parte de las pertenencias del cuarto donde comenzó.",
-    "Tras constatar que el hecho fue deliberado, las autoridades iniciaron una investigación para identificar a los autores."
-   ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "origen": "https://cholilaonline.ar/2026/12/incendio-intencional-en-trelew-vivienda.html"
-  },
-  {
-   "id": "andis-lijo-rechazo-sobreseimiento-spagnuolo",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "tema": "Causa ANDIS",
-   "titulo": "Lijo rechazó sobreseer a Spagnuolo: la causa ANDIS sigue pese a la invalidez de los audios",
-   "bajada": "El juez sostuvo que el expediente reúne pruebas independientes de las grabaciones. El presidente Milei criticó el caso en redes.",
-   "cuerpo": [
-    "El juez federal Ariel Lijo rechazó el pedido de sobreseimiento de Diego Spagnuolo, extitular de la Agencia Nacional de Discapacidad, y ratificó que la investigación por presuntas irregularidades en el organismo continúa. También desestimó el planteo de la defensa para anular las actuaciones posteriores a los audios.",
-    "La defensa se apoyó en un estudio de Gendarmería Nacional que detectó cortes, fragmentos repetidos y señales compatibles con ediciones o regrabaciones. Los peritos no pudieron confirmar que las voces fueran de Spagnuolo ni si el material fue alterado con inteligencia artificial. Por esa razón, los audios quedaron sin relevancia jurídica, pero el magistrado indicó que hay pruebas autónomas, entre ellas antecedentes periodísticos de 2024 sobre contrataciones.",
-    "El presidente Javier Milei difundió la resolución en X y defendió a su hermana Karina Milei con críticas a la prensa: «Mienten, ensucian, calumnian», escribió."
-   ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/ariel-lijo-rechazo-sobreseimiento-diego-spagnuolo-causa-irregularidades-andis.html"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-11-21-8-0-provincia-depositara-el-medio-aguinaldo-el-proximo-viernes",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-21-8-0-torres-acompano-aniversario-de-paso-de-indios-con-entrega-de-viviendas-y-la-construccion-de-un-parque-fotovoltaico",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-21-7-0-el-concejo-deliberante-aprobo-el-presupuesto-2027-de-trelew",
-  "https://www.elchubut.com.ar/regionales/2026-12-11-21-5-0-senadoras-chubutenses-brindaron-su-informe-anual-en-la-legislatura",
-  "https://cholilaonline.ar/2026/12/torneo-clausura-de-handball-en-trelew.html",
-  "https://cholilaonline.ar/2026/12/opereta-sobres-reaccion-javier-milei-audios-caso-andis.html",
-  "https://noticias.chubut.gob.ar/gacetilla/5997"
- ]
-}
+{"notas":[
+{"id":"pj-chubut-placa-apocrifa-luque-bowen","sec":"politica","ciudad":"Provincia","tema":"Elecciones 2027","titulo":"El PJ de Chubut desmintió una placa que anunciaba la fórmula Luque-Bowen","bajada":"La Mesa Ejecutiva del partido aseguró que el material que circuló en redes es apócrifo y que las conversaciones con los precandidatos siguen abiertas.","cuerpo":["La conducción provincial del Partido Justicialista de Chubut aclaró que una placa difundida este viernes en redes sociales, que anunciaba una fórmula con Juan Pablo Luque como candidato a gobernador y Dante Bowen como vice, es apócrifa. Según el partido, no fue elaborada ni emitida por la organización.","La imagen, encabezada con la frase «La unidad está cada vez más cerca», decía que Bowen declinaba su aspiración a la Gobernación a favor del comodorense Luque en el marco de una lista de unidad.","En un comunicado, la Mesa Ejecutiva remarcó que las conversaciones con los precandidatos continúan y que todavía no hay una definición sobre la representación electoral del espacio con vistas a 2027. «Seguimos manteniendo conversaciones con los precandidatos, transitando el camino del diálogo para construir nuestra representación», señalaron.","El documento también cuestionó la intención de la difusión: «Estamos convencidos de que esta operación busca romper ese diálogo. ¿Será que tienen miedo?»."],"foto":"elecciones","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-11-21-4-0-el-pj-desmintio-supuesta-formula-de-luque-y-bowen-para-2027"},
+{"id":"macharashvili-pecom-analisis-paciencia","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Incendio PECOM","titulo":"Macharashvili pidió paciencia hasta tener los resultados de los análisis por el incendio en PECOM","bajada":"El intendente confirmó que ya se tomaron muestras del derrame que llegó al mar por el arroyo La Mata y que los estudios llevan tiempo.","cuerpo":["El intendente de Comodoro Rivadavia, Othar Macharashvili, pidió prudencia y paciencia mientras avanzan los estudios para determinar las consecuencias ambientales del derrame de sustancias químicas que llegó al mar a través del arroyo La Mata, tras el incendio en la planta de PECOM.","El jefe comunal explicó que ya se realizaron las tomas de muestras y que se esperan los resultados de laboratorio y las contrapruebas. «Se tiene ya mucha información, falta mucha otra», dijo, y agregó que los tiempos de análisis requieren la intervención de especialistas y de distintas instituciones.","Macharashvili reconoció la preocupación de los vecinos por tener datos inmediatos, pero sostuvo que el trabajo debe hacerse «en forma seria y profesional» y pidió responsabilidad al difundir información. El Municipio, además, se presentó como querellante y promovió una denuncia penal por el derrame.","La inquietud creció este viernes por el hallazgo de un lobo marino sin vida frente al Centro de Salud del barrio Stella Maris. Intervinieron Defensa Civil, Veterinaria y Guardia Ambiental, y personal de Veterinaria retiró el cuerpo; se solicitó un informe sobre el caso."],"foto_archivo":"auto/fotos_candidatas/cand-1.jpg","foto":"lobomarino","arte":"mar","origen":"https://www.elchubut.com.ar/regionales/2026-12-11-21-1-0-macharashvili-pidio-paciencia-mientras-esperan-los-resultados-de-los-analisis-por-el-incendio-de-pecom"},
+{"id":"olimpiada-fisica-estudiante-rada-tilly","sec":"ultimas","ciudad":"Rada Tilly","tema":"Educación","titulo":"Un estudiante de Rada Tilly se destacó en la Olimpíada Nacional de Física","bajada":"El joven de 17 años, alumno del Colegio Salesiano Dean Funes de Comodoro, integró la delegación chubutense junto a un estudiante de Esquel.","cuerpo":["Un estudiante de 17 años de Rada Tilly, que cursa la especialidad de Técnico Electromecánico en el Colegio Salesiano Dean Funes de Comodoro Rivadavia, brilló en la Olimpíada Nacional de Física. Representó a Chubut junto a un estudiante de Esquel.","Su camino comenzó cuando su docente de Física, Patricio Ángel, detectó sus aptitudes y le propuso entrenar fuera del horario de clases. «Empezamos a trabajar por fuera de las clases, con temas que normalmente no se llegan a ver», contó el alumno, que el año pasado había logrado el octavo puesto en la instancia nacional.","La final, prevista de manera presencial en Córdoba, volvió a ser virtual por inconvenientes organizativos y de financiamiento. La prueba, de 20 preguntas, abarcó dinámica, mecánica, termodinámica, óptica y electromagnetismo, con un nivel cercano al universitario pero con bases matemáticas accesibles para secundarios.","El joven planea estudiar ingeniería y en 2027 cursará su último año del secundario."],"foto":"escuela","arte":"escuela","origen":"https://cholilaonline.ar/2026/12/olimpiada-nacional-de-fisica-chubut-laureano-ivanoff.html"},
+{"id":"faurie-desplazado-embajada-chile","sec":"nacionales","ciudad":"Buenos Aires","tema":"Argentina y Chile","titulo":"Milei desplazó al embajador Jorge Faurie en Chile tras la polémica por un buque a Malvinas","bajada":"El canciller Pablo Quirno le comunicó por teléfono que debe regresar al país; el Gobierno prevé designar a un representante de perfil político.","cuerpo":["El presidente Javier Milei decidió reemplazar al embajador argentino en Chile, Jorge Faurie. La decisión fue comunicada por teléfono por el canciller Pablo Quirno, que instruyó al diplomático para que regrese al país. Según trascendió, la notificación fue cordial, aunque sin precisiones sobre los pasos siguientes.","El relevo se conoció pocas horas después de que el canciller chileno, Francisco Pérez Mackenna, reivindicara la soberanía de su país sobre el estrecho de Magallanes y afirmara que, según los tratados, «ninguna embarcación requiere permiso para navegar» por ese paso.","Las declaraciones se refieren al buque carguero Danstar, de la naviera Easter Island, que zarpará en los próximos días desde Punta Arenas rumbo a las islas Malvinas. El Gobierno argentino sostiene que la empresa debe pedir autorización formal; la naviera respondió que solo notificará la ruta, con el objetivo de reactivar una conexión comercial interrumpida hace 15 años para abastecer al archipiélago.","En lugar de Faurie, de 74 años, el Gobierno prevé designar a un representante de perfil «político»."],"foto":"gobierno","arte":"ciudad","origen":"https://cholilaonline.ar/2026/12/javier-milei-desplaza-jorge-faurie-perfil-politico-chile-malvinas.html"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/428642/deportes/susto_en_el_canalla_jorge_almiron_sufrio_un_bajon_de_presion",
+"https://www.diariojornada.com.ar/428641/deportes/murio_carlos_pantera_rodriguez_historico_arquero_que_fue_campeon_con_maradona",
+"https://www.elchubut.com.ar/regionales/2026-12-11-21-3-0-gaiman-realizo-prueba-del-kit-de-accesibilidad-electoral",
+"https://www.elchubut.com.ar/regionales/2026-12-11-21-0-0-la-libertad-avanza-no-presentara-candidato-a-gobernador-en-neuquen-e-ira-con-lista-corta",
+"https://cholilaonline.ar/2026/12/argentina-vencimientos-de-deuda.html",
+"https://cholilaonline.ar/2026/12/deuda-pesos-economia-renovo-91-vencimientos-libero-billones-2029.html"
+]}
