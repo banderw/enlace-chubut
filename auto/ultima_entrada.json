@@ -1,115 +1,71 @@
 {
  "notas": [
   {
-   "id": "ley-formacion-pesquera-torres",
+   "id": "madryn-viaja-final-colon",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Deportivo Madryn viajó a Santa Fe para jugar la ida de la final del Reducido ante Colón",
+   "bajada": "El Aurinegro visita a Colón este domingo desde las 20 en el estadio Brigadier López, con la chance de ser el primer equipo chubutense en Primera.",
+   "cuerpo": [
+    "Deportivo Madryn viajó este sábado en un vuelo chárter rumbo a Santa Fe para disputar el partido de ida de la final del Reducido ante Colón. El encuentro será este domingo, desde las 20, en el estadio Brigadier López. El árbitro será Darío Herrera.",
+    "El plantel trabajó toda la semana en su predio y Luis García apostaría por el mismo equipo que superó cada instancia eliminatoria. El Aurinegro llega con una campaña muy regular: perdió apenas dos de sus últimos 17 partidos y se mantiene invicto en el Reducido, donde eliminó a Deportivo Maipú, Gimnasia y Esgrima de Jujuy y Atlanta.",
+    "Si logra el ascenso, Madryn sería el primer equipo de Chubut en jugar en la máxima categoría del fútbol argentino. Como visitante jugó 20 partidos en el campeonato, con seis victorias y ocho empates, y ninguna de sus seis derrotas fue por más de un gol.",
+    "Del otro lado estará un Colón que llegó a la final tras 12 partidos sin derrotas bajo la conducción de Iván Delfino, quien reemplazó a Ezequiel Medrán después de la fecha 23."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.diariojornada.com.ar/428661/deportes/a_180_minutos_de_la_historia_madryn_comienza_la_final_ante_colon"
+  },
+  {
+   "id": "legislatura-formacion-pesquera-fondo-ipa",
    "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Industria pesquera",
-   "titulo": "Torres destacó la ley que busca recuperar el procesamiento de merluza y crear puestos de trabajo",
-   "bajada": "La Legislatura aprobó el Régimen Provincial de Formación Profesional, Inserción Laboral y Desarrollo Productivo Pesquero, elaborado junto a sindicatos y empresarios del sector.",
+   "ciudad": "Rawson",
+   "tema": "Legislatura",
+   "titulo": "La Legislatura aprobó el instituto de capacitación pesquera y el fondo de incentivo para el IPA",
+   "bajada": "Los dos proyectos del Ejecutivo habían quedado sin tratamiento en la sesión frustrada del jueves y fueron aprobados este sábado.",
    "cuerpo": [
-    "El gobernador Ignacio Torres valoró este sábado la aprobación en la Legislatura de la ley que crea el Régimen Provincial de Formación Profesional, Inserción Laboral y Desarrollo Productivo Pesquero. La norma fue impulsada por el Ejecutivo y elaborada junto a sindicatos y empresarios de la actividad.",
-    "Según se informó, la iniciativa apunta a recuperar el procesamiento de merluza en contratemporada, diversificar las especies procesadas y darles mayor continuidad laboral a los trabajadores de las plantas pesqueras, además de capacitar personal y aumentar el valor agregado en origen.",
-    "El mandatario agradeció el acompañamiento de los diputados de distintos sectores políticos y sostuvo que con la ley «comienza otra etapa en la industria de la pesca» en la provincia, con más puestos de trabajo y mayor competitividad. Estimó que podría generar hasta 5.000 puestos de trabajo."
+    "La Legislatura del Chubut aprobó este sábado dos proyectos del Poder Ejecutivo: el Régimen Provincial de Formación Profesional, Inserción Laboral y Desarrollo Productivo de la Industria Pesquera, y el Fondo de Incentivo a la Gestión Hídrica para el Instituto Provincial del Agua (IPA). Ambos tenían dictamen favorable de comisiones.",
+    "El primero crea el Instituto Provincial de Formación y Capacitación para la Industria Pesquera, que dependerá de la Secretaría de Trabajo y formará mano de obra para las plantas de procesamiento. Los cursos estarán orientados a fileteado, clasificación, limpieza, conservación, envasado e higiene y seguridad laboral.",
+    "El diputado Sergio González explicó que el instituto diseñará los programas, llevará el registro de aspirantes, supervisará las prácticas y otorgará certificaciones. La diputada Sandra Willatowski destacó el mejor precio internacional de la merluza y el compromiso de diez nuevos buques poteros de procesar en tierra el 20% de sus capturas.",
+    "La norma fue elaborada junto con el Gobierno, las cámaras empresarias y los sindicatos del sector. El segundo proyecto busca fortalecer la autarquía financiera del IPA, según planteó la diputada Sonia Cavagnini."
    ],
-   "foto": "puerto",
+   "foto": "pesca",
    "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-12-44-0-torres-destaco-la-aprobacion-de-la-ley-que-permitira-recuperar-el-procesamiento-de-merluza-y-generar-nuevos-puestos-de-trabajo-en-chubut",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://canal12web.com/la-legislatura-aprobo-una-ley-para-capacitar-trabajadores-de-la-pesca-y-creo-un-fondo-de-incentivos-para-el-ipa/"
   },
   {
-   "id": "gato-huina-lago-puelo",
-   "sec": "ultimas",
-   "ciudad": "Lago Puelo",
-   "tema": "Fauna",
-   "titulo": "Registraron un gato huiña en el Parque Nacional Lago Puelo",
-   "bajada": "Un prestador de servicios náuticos captó al felino más pequeño de América, una especie de alto valor de conservación que habita el bosque andino patagónico.",
-   "cuerpo": [
-    "Un gato huiña (Leopardus guigna) fue registrado recientemente en el Parque Nacional Lago Puelo por un prestador de servicios náuticos. Se trata del felino más pequeño de América y de un habitante esquivo del bosque andino patagónico.",
-    "Su presencia es considerada un indicador de la buena salud del ecosistema cordillerano. Por razones de conservación, y para evitar molestias en su hábitat, se decidió no difundir la ubicación exacta del avistaje.",
-    "Desde el Parque recomiendan que, ante la observación de especies nativas como el huiña, no se las moleste ni se intente interactuar con ellas, y que se dé aviso a los guardaparques. Cada dato ayuda a conocer y proteger mejor la biodiversidad."
-   ],
-   "foto": "bosque",
-   "arte": "cordillera",
-   "origen": "https://www.diariojornada.com.ar/428659/sapiens/avistaron_un_gato_huina_el_fantasma_del_bosque",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg"
-  },
-  {
-   "id": "libro-soldados-de-melipal",
+   "id": "servicoop-obras-zona-norte-madryn",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Malvinas",
-   "titulo": "Un veterano de Malvinas presentó en Puerto Madryn su libro «Soldados de Melipal»",
-   "bajada": "Guillermo Huircapán contó su experiencia en la guerra en un acto con gran participación de público en el Centro de Veteranos de la ciudad.",
+   "tema": "Servicoop",
+   "titulo": "Servicoop terminó las obras de energía en la zona norte de Puerto Madryn",
+   "bajada": "Se instaló una nueva subestación transformadora y el servicio quedó restablecido a las 12:10.",
    "cuerpo": [
-    "El veterano de guerra Guillermo Huircapán presentó su libro «Soldados de Melipal» en el Centro de Veteranos de Guerra de Puerto Madryn, ante una gran concurrencia. La obra recupera las sensaciones, los temores y las vivencias de quienes defendieron la soberanía argentina en las islas.",
-    "Antes del acto, el autor explicó que esperan «aportar algo a la memoria» a través de la historia individual de cada veterano, y que él pudo plasmar la suya gracias a su familia.",
-    "Contó además que escribirlo llevó muchos años, con períodos en los que casi lo abandonó, y que en los últimos años decidió terminarlo para dejar algo escrito."
+    "Cuadrillas de Servicoop completaron las intervenciones previstas en el sector norte de Puerto Madryn. Durante la mañana se instaló un nuevo equipo de maniobras en las redes de media tensión cerca del Parque Liviano y se incorporó una nueva Subestación Transformadora en la avenida Pasajes Chubutenses.",
+    "También se hizo mantenimiento preventivo en el transformador y en los componentes de vinculación de la E. T. Pujol. Los trabajos avanzaron según el cronograma y el servicio se restituyó por completo a las 12:10.",
+    "Desde la cooperativa indicaron que las mejoras darán más maniobrabilidad y estabilidad a la red, y permitirán sectorizar áreas para reducir el alcance de eventuales fallas."
    ],
-   "foto": "malvinas",
+   "foto": "electricidad",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-12-1-0-se-presento-el-libro-soldados-de-melipal-de-guillermo-huircapan",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg"
-  },
-  {
-   "id": "colonia-vacaciones-esquel-2027",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Colonias de verano",
-   "titulo": "Esquel abrió las inscripciones para la Colonia de Vacaciones 2027",
-   "bajada": "La propuesta comenzará el 4 de enero en el gimnasio municipal y estará destinada a chicos de 5 a 12 años, con sistema de becas.",
-   "cuerpo": [
-    "El subsecretario de Deportes de Esquel, Hernán Maciel, anunció la apertura de la colonia de vacaciones para este verano, que arrancará el 4 de enero en el gimnasio municipal y apunta a un acceso inclusivo para todos los chicos de la ciudad.",
-    "Las inscripciones serán en dos etapas en distintos barrios: del 21 al 23 de diciembre y del 26 al 28. También se podrá hacer de manera presencial en la Secretaría de Deportes desde el 15 de diciembre, en horario de mañana y tarde. Pueden participar chicos de 5 a 12 años.",
-    "Este año habrá un sistema de becas para quienes no puedan pagar la tarifa, y se ofrecerán actividades recreativas gratuitas en seis barrios los martes y jueves, con profesores de educación física."
-   ],
-   "foto": "chicos",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-11-20-46-0-ya-abrieron-inscripciones-para-la-colonia-de-vacaciones-2027",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg"
-  },
-  {
-   "id": "hilux-incendio-barrio-roca-comodoro",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendios",
-   "titulo": "Comodoro: investigan el incendio de una camioneta estacionada en el barrio Roca",
-   "bajada": "El fuego se desató de madrugada sobre calle Sargento Ramírez. El peritaje inicial no detectó acelerantes y se revisan cámaras de seguridad.",
-   "cuerpo": [
-    "Una camioneta Toyota Hilux gris, de un trabajador petrolero de 36 años, se incendió en la madrugada de este sábado mientras estaba estacionada sobre la calle Sargento Ramírez al 2.200, en el barrio Roca de Comodoro Rivadavia. El aviso llegó pasadas las 4 desde el Centro de Monitoreo.",
-    "Personal de la Seccional Tercera acudió al lugar y pidió la intervención de Bomberos Voluntarios, que sofocaron el fuego. Luego, peritos de Criminalística y agentes de la División Policial de Investigaciones realizaron las primeras inspecciones.",
-    "El peritaje inicial no halló rastros de sustancias acelerantes ni elementos concluyentes, por lo que se analizan las cámaras de seguridad de la zona para determinar si fue intencional o accidental."
-   ],
-   "foto": "bomberos",
-   "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/misterio-en-comodoro-una-toyota-hilux-ardio-en-llamas-de-madrugada.html",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg"
-  },
-  {
-   "id": "herido-de-bala-zona-de-quintas-comodoro",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Hechos policiales",
-   "titulo": "Comodoro: un hombre de 35 años fue herido de un tiro en la pierna en Zona de Quintas",
-   "bajada": "Ocurrió pasada la medianoche del sábado. La víctima dijo que conocía al agresor, quien le reclamó drogas y huyó a pie.",
-   "cuerpo": [
-    "Un hombre de 35 años resultó herido de bala en la pierna derecha durante la madrugada de este sábado, alrededor de las 0:50, en el barrio Zona de Quintas de Comodoro Rivadavia. Personal de la Comisaría Seccional Séptima acudió tras un llamado que alertaba sobre una persona herida por arma de fuego.",
-    "Según relató la propia víctima a los policías, conversaba con un vecino en la vía pública cuando apareció un hombre al que reconoció, que le exigió la devolución de estupefacientes que decía eran suyos. Al no obtener respuesta, sacó un arma negra y le disparó en la pierna.",
-    "Después del ataque, el agresor escapó a pie. La Policía investiga lo ocurrido."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/428660/policiales/le_reclamo_drogas_de_su_propiedad_y_le_pego_un_tiro_en_la_pierna"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/servicoop-finalizo-obras-energia-zona-norte-puerto-madryn-subestacion-transformadora-normalizo-servicio.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428654/magazine/hallaron_un_lobo_marino_muerto_en_pleno_barrio",
-  "https://www.opisantacruz.com.ar/2026/12/12/condenaron-a-cuatro-anos-de-prision-a-un-profesor-de-teatro-en-chubut/",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-13-0-0-finalizaron-las-obras-de-energia-en-la-zona-norte",
-  "https://canal12web.com/torres-afirmo-que-la-nueva-ley-de-formacion-pesquera-permitira-crear-hasta-5-000-puestos-de-trabajo-en-chubut/",
-  "https://canal12web.com/olivia-conesa-es-subcampeona-sudamericana-u18-y-sigue-haciendo-historia-en-el-atletismo/",
-  "https://cholilaonline.ar/2026/12/ataque-a-tiros-en-puerto-madryn-robo-cachorro.html",
-  "https://cholilaonline.ar/2026/12/obras-en-el-muelle-storni-puerto-madryn-avance-70.html",
-  "https://cholilaonline.ar/2026/12/caera-a-la-mitad-la-importacion-de-gas-en-2027.html"
+  "https://www.diariojornada.com.ar/428660/policiales/le_reclamo_drogas_y_le_pego_un_tiro_en_la_pierna",
+  "https://www.diariojornada.com.ar/428665/politica/torres_destaco_la_ley_para_recuperar_el_procesamiento_de_merluza",
+  "https://www.diariojornada.com.ar/428663/magazine/preocupacion_por_el_cierre_de_un_jardin_y_una_escuela_",
+  "https://www.opisantacruz.com.ar/2026/12/12/la-ex-aires-del-sur-dejo-de-fabricar-placas-y-peligran-35-empleos/",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-13-36-0-se-secuestraron-municiones-y-un-perro-robado-en-un-allanamiento",
+  "https://www.elchubut.com.ar/regionales/2026-12-12-13-58-0-salvador-artero-presidira-la-sac-en-puerto-madryn-rawson-y-trelew",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-11-14-20-0-prime-video-da-un-adelanto-de-su-nueva-serie-original-bloodaxe-del-creador-de-vikings",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-11-12-18-0-disney-anuncio-la-fecha-de-estreno-de-un-nuevo-thriller-the-spot",
+  "https://cholilaonline.ar/2026/12/alerta-por-el-dia-de-la-salud-universal-no-alcanza-solo-con-ir-al-medico.html",
+  "https://cholilaonline.ar/2026/12/deportado-argentina-enrique-santiago-javier-milei-pedido-informes-congreso.html",
+  "https://cholilaonline.ar/2026/12/pedro-pesatti-se-lanzo-a-la-gobernacion-de-rio-negro.html",
+  "https://noticias.chubut.gob.ar/gacetilla/6000"
  ]
 }
