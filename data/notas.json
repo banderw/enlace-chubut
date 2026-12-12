@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "esquel-reconocimiento-unicef-muna",
+   "fecha": "2026-12-12T17:07:17-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel recibió un reconocimiento de UNICEF por sus políticas de protección de la niñez",
+   "bajada": "La distinción se entregó en el marco del programa MUNA, en una jornada con equipos de municipios de toda la provincia.",
+   "cuerpo": [
+    "El municipio de Esquel recibió un reconocimiento de UNICEF por el trabajo en protección de niñas, niños y adolescentes, en el marco del programa MUNA. La secretaria de Desarrollo Humano, Salud y Hábitat, Fabiana Vázquez, representó a la ciudad.",
+    "La actividad reunió a equipos de distintos municipios de la provincia para compartir experiencias, fortalecer capacidades y unificar criterios de intervención en las políticas para infancias y adolescencias.",
+    "Desde la Municipalidad destacaron que el acompañamiento de MUNA-UNICEF permitió fortalecer los equipos locales y sumar herramientas, y agradecieron a la ministra de Desarrollo Humano, Florencia Papaianni, y al gobernador Ignacio Torres por impulsar estos espacios."
+   ],
+   "arte": "cordillera",
+   "tema": "Infancias"
+  },
+  {
+   "id": "aniversario-barrio-astra-114-anos",
+   "fecha": "2026-12-12T17:07:16-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Barrio Astra celebró sus 114 años con un acto en la plaza San Martín",
+   "bajada": "El intendente Othar Macharashvili encabezó la ceremonia y destacó el valor del patrimonio histórico y de las instituciones del barrio.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili encabezó este sábado el acto por el 114° aniversario de barrio Astra, en la plaza San Martín. Participaron integrantes del gabinete municipal, concejales, el titular de la vecinal, César Gómez, y representantes de instituciones.",
+    "Macharashvili destacó la importancia de preservar el patrimonio histórico de Astra y de acompañar su crecimiento, y valoró el rol del club, la biblioteca y la vecinal. Aseguró que el Municipio seguirá impulsando acciones \"para mejorar la urbanización y la calidad de vida de los vecinos\".",
+    "Gómez agradeció el acompañamiento de las autoridades y las mejoras hechas en la sede vecinal, y pidió que se siga atendiendo a un sector alejado de otros barrios de la ciudad."
+   ],
+   "arte": "petroleo",
+   "tema": "Comodoro"
+  },
+  {
+   "id": "linea-137-convenio-chubut-nacion",
+   "fecha": "2026-12-12T17:07:15-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Chubut y Nación renovaron tras nueve años el convenio para fortalecer la Línea 137",
+   "bajada": "El acuerdo entre el Ministerio de Desarrollo Humano y el Ministerio de Justicia de la Nación apunta a mejorar la atención y el acompañamiento de víctimas.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través del Ministerio de Desarrollo Humano, firmó un convenio de cooperación con el Ministerio de Justicia de la Nación para sostener y fortalecer la Línea 137. El compromiso se renovó después de nueve años.",
+    "El acuerdo lo rubricaron la ministra de Desarrollo Humano, Florencia Papaiani, y la subsecretaria de Acceso a la Justicia de la Nación, Jimena Belén Capece, en la Sala de Capacitación de Vialidad Provincial. Permitirá mejorar los canales de comunicación, la articulación institucional y la formación permanente de los equipos que atienden a víctimas.",
+    "Tras la firma se dictó la capacitación \"Abordaje Integral de Personas Víctimas de Delitos y Violencias\", dirigida a equipos técnicos, profesionales y agentes que intervienen en estas situaciones. Desde la cartera provincial destacaron la tarea de los operadores de la línea, que funciona las 24 horas, los 365 días del año."
+   ],
+   "arte": "ciudad",
+   "tema": "Violencia de género"
+  },
+  {
+   "id": "presupuesto-2027-chubut-legislatura",
+   "fecha": "2026-12-12T17:07:14-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "La Legislatura aprobó el Presupuesto 2027 de Chubut: más de una cuarta parte irá a Educación",
+   "bajada": "El cálculo de gastos supera los $4,9 billones y fija como prioridades la Educación, el Plan Galina y la recuperación de rutas.",
+   "cuerpo": [
+    "La Legislatura del Chubut aprobó este sábado el Presupuesto General de la Administración Provincial para 2027, enviado por el Ejecutivo del gobernador Ignacio Torres. Las erogaciones previstas suman $4.908.744.536.426.",
+    "La ley marca tres ejes de inversión: la Educación, la infraestructura pública a través del Plan Galina y la recuperación de la red vial. La función Educación representa el 26,50% del total e incluye el pago de un tercer aguinaldo para docentes y auxiliares.",
+    "Además, prevé la continuidad de más de 200 obras del Plan Galina y una inversión provincial estimada en $70.000 millones para recuperar más de 115 kilómetros de rutas nacionales, en el marco de un acuerdo de compensación que permitió cancelar deuda con Nación mediante obras.",
+    "Torres sostuvo que \"un presupuesto tiene que reflejar con claridad cuáles son las prioridades de un gobierno\" y que ordenar las cuentas públicas permitió transformar el esfuerzo de los contribuyentes en obras."
+   ],
+   "arte": "ciudad",
+   "tema": "Presupuesto 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "pecom-arroyo-la-mata-dique-saneamiento",
    "fecha": "2026-12-12T16:07:30-03:00",
    "sec": "cuenca",
@@ -247,8 +309,7 @@
     "En la misma sesión se aprobó extender el período ordinario hasta el 23 de diciembre para seguir con los expedientes pendientes. Solís estimó que habrá al menos una sesión más antes de fin de año, sin descartar nuevas prórrogas o sesiones extraordinarias, y adelantó que antes de que termine el año se elegirán las autoridades del Concejo."
    ],
    "arte": "ciudad",
-   "tema": "Presupuesto Trelew",
-   "lugar": "lead"
+   "tema": "Presupuesto Trelew"
   },
   {
    "id": "servicoop-obras-zona-norte-madryn",
@@ -1305,68 +1366,6 @@
    ],
    "arte": "valle",
    "tema": "Canotaje"
-  },
-  {
-   "id": "ajedrez-capablanca-trelew-sudamericano",
-   "fecha": "2026-12-11T19:06:56-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Dos ajedrecistas del Capablanca de Trelew se destacaron en el Sudamericano",
-   "bajada": "Alfonso Uzcudún y Camilo Loskin representaron a Chubut en una cita continental de nivel.",
-   "cuerpo": [
-    "Los jugadores del Club de Ajedrez Capablanca de Trelew Alfonso Uzcudún y Camilo Loskin representaron a la provincia en un certamen continental. Uzcudún, becado por el ente deportivo provincial, aportó su experiencia en torneos internacionales; para Loskin fue el debut fuera del país.",
-    "La competencia principal se jugó a nueve rondas, con 90 minutos más 30 segundos de incremento por jugada.",
-    "En Sub-12, Uzcudún partió como primer preclasificado, con 2235 de ELO, y ganó sus primeras cuatro partidas. Cayó únicamente en la quinta ronda ante quien luego sería campeón."
-   ],
-   "arte": "escuela",
-   "tema": "Ajedrez"
-  },
-  {
-   "id": "transpa-suspendio-corte-rawson-domingo",
-   "fecha": "2026-12-11T19:06:55-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Suspendieron el corte general de energía previsto para el domingo en Rawson",
-   "bajada": "La decisión de TRANSPA se tomó por la falla registrada este viernes en la línea de 132 kV que abastece a la ciudad.",
-   "cuerpo": [
-    "La Cooperativa de Servicios Públicos de Rawson informó que quedó suspendido el corte general de energía que estaba programado para este domingo 13 de diciembre en la capital provincial y sus zonas balnearias.",
-    "Según el comunicado, la medida fue adoptada por la empresa transportista TRANSPA a raíz de la falla ocurrida durante este viernes en la línea de 132 kV que abastece a la ciudad.",
-    "Con esto queda sin efecto la interrupción del suministro anunciada originalmente, y el servicio eléctrico funcionará con normalidad."
-   ],
-   "arte": "noche",
-   "tema": "Servicios"
-  },
-  {
-   "id": "fiesta-hamburguesa-rawson-2026",
-   "fecha": "2026-12-11T19:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson recibe este sábado la cuarta Fiesta Regional de la Hamburguesa",
-   "bajada": "La plaza Guillermo Rawson será sede de la fiesta con entrada libre y gratuita, 27 food trucks y más de 200 feriantes.",
-   "cuerpo": [
-    "La cuarta edición de la Fiesta Regional de la Hamburguesa se hará este sábado 12 de diciembre, de 18 a 1:30, en la plaza central Guillermo Rawson. La entrada es libre y gratuita.",
-    "Habrá 27 food trucks en patios gastronómicos y cerveceros, más de 200 feriantes, artesanos y productores, además de juegos y sorteos para toda la familia.",
-    "La grilla artística arrancará a las 19 con el show de MiniTramp \"Kung Jump\" y la Escuela de Danzas Clásicas \"Odette\". A las 19:30 seguirá Para Populares Circo, con un espectáculo infantil, y a las 20:30 empezará la música en vivo con Chimangos Rock.",
-    "A las 22:30 subirá Brisa Parodi y el cierre musical, previsto para la medianoche, estará a cargo del Grupo Marea."
-   ],
-   "arte": "escenario",
-   "tema": "Fiesta de la Hamburguesa"
-  },
-  {
-   "id": "beliz-critico-luque-frente-amplio-trelew",
-   "fecha": "2026-12-11T18:07:10-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Beliz cuestionó la conducción de Luque y pidió un frente amplio en Chubut",
-   "bajada": "El dirigente recorrió el barrio Médanos de Trelew, ratificó su apoyo al frente del gobernador Torres y dijo que el empleo y el salario serán sus banderas.",
-   "cuerpo": [
-    "El dirigente Alfredo Beliz cuestionó este jueves la conducción política del diputado nacional Juan Pablo Luque, a quien acusó de impulsar una construcción \"cerrada\" dentro del peronismo chubutense. Lo hizo durante una recorrida por el barrio Médanos de Trelew.",
-    "\"Luque tiene dos peronismos: uno para Comodoro y otro para el Valle\", afirmó, y sostuvo que las derrotas y divisiones se debieron a ambiciones personales. Recordó que en las legislativas de 2025 el peronismo sacó unos 35 mil votos en toda la provincia y unos 11 mil en Trelew, y pidió abrir el debate interno.",
-    "Beliz ratificó además su participación en el frente que impulsa el gobernador Ignacio Torres junto a intendentes y otros sectores. Anticipó que en los próximos meses intensificará las recorridas por la provincia.",
-    "\"El empleo y el salario van a ser nuestras principales banderas de reclamo\", dijo, y convocó a conformar un gran frente provincial con sectores políticos, sindicales y sociales frente a las políticas del presidente Javier Milei."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
