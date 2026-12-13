@@ -1,95 +1,66 @@
 {
  "notas": [
   {
-   "id": "torres-candidatos-vice-comodoro",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "lugar": "lado",
-   "titulo": "Torres ya definió quién lo acompañará en la fórmula y quién competirá por Comodoro",
-   "bajada": "El gobernador confirmó que tiene elegidos a su compañero o compañera de fórmula y al candidato a intendente de Comodoro Rivadavia, pero reservó los nombres por ahora.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres aseguró que su espacio ya tomó la decisión sobre quién lo acompañará en la fórmula para la Gobernación y quién será el postulante de Despierta Chubut a la intendencia de Comodoro Rivadavia, de cara a las elecciones del 21 de marzo. Los nombres se mantendrán en reserva por el momento.",
-    "Aclaró que ninguna de las dos personas proviene de la política tradicional y las describió como «profundamente comprometidas con su ciudad» y con ganas de lograr «un cambio real». También detalló que se trata de un hombre y una mujer, y que más adelante se comunicará quién competirá por la vicegobernación y quién por la intendencia.",
-    "Torres explicó que eligió esos perfiles por la necesidad de transformar la dinámica política de Comodoro, a la que definió como históricamente «vehemente y hostil» para quienes intentan involucrarse. Sostuvo que la ciudad atraviesa un cambio de paradigma y que Despierta Chubut buscará responder a esa demanda social de cambio."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-23-8-0-torres-confirmo-que-tiene-definido-quien-lo-acompanara-como-candidato-a-vicegobernador-el-21-de-marzo"
-  },
-  {
-   "id": "pecom-allanamiento-incendio-arroyo-la-mata",
-   "sec": "policiales",
+   "id": "pecom-resultados-estudios-ambientales-lunes",
+   "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
    "tema": "Incendio PECOM",
-   "lugar": "lado",
-   "titulo": "Allanaron una planta de PECOM e investigan si el incendio fue intencional",
-   "bajada": "El fiscal jefe de Comodoro, Cristian Olazábal, confirmó que una de las hipótesis es que el fuego haya sido provocado y que avanza una causa ambiental por el derrame al arroyo La Mata.",
+   "titulo": "Torres anticipó que el lunes se conocerán los estudios ambientales por el incendio en PECOM",
+   "bajada": "El gobernador dijo que los informes sobre la calidad del agua de mar y del aire estarán listos mañana. La Provincia es querellante y promovió un amparo de remediación ambiental.",
    "cuerpo": [
-    "La Justicia realizó un allanamiento en una planta de PECOM y recolectó elementos para determinar cómo se inició el incendio ocurrido días atrás. El fiscal jefe de Comodoro Rivadavia, Cristian Olazábal, explicó que una de las hipótesis bajo análisis es que el siniestro haya sido intencional.",
-    "Según detalló, hay dos líneas de investigación en paralelo: una en la Justicia ordinaria, para establecer el origen del fuego, y otra a cargo de la Unidad Fiscal de Delitos contra el Ambiente y Maltrato Animal, que busca determinar las consecuencias ambientales y las eventuales responsabilidades de la empresa. Esta última se inició de oficio al saberse que los líquidos usados para apagar el incendio escurrieron por el arroyo La Mata hasta llegar al mar.",
-    "Se tomaron muestras con intervención de los municipios de Comodoro y Rada Tilly, y con colaboración de Prefectura Naval Argentina. Olazábal agregó que la Fiscalía pidió documentación a PECOM y espera los resultados de las pericias químicas para conocer la composición de los líquidos. Por ahora no se pudo establecer el origen del fuego ni qué sustancias estuvieron involucradas, y se analizan registros fílmicos para evaluar si hubo intencionalidad."
+    "El gobernador Ignacio Torres confirmó que este lunes estarán los resultados de los estudios ambientales hechos tras la explosión y el incendio en la planta de PECOM, en el Parque Industrial de Comodoro Rivadavia. Los informes incluyen un análisis de la calidad del agua de mar y del aire.",
+    "Torres explicó que se espera un informe completo sobre el estado del agua, en especial en el sector marítimo, y también los resultados del análisis del aire.",
+    "En paralelo, la Provincia se presentó como querellante y, además de la denuncia penal, promovió un amparo de remediación ambiental. El mandatario indicó que la investigación judicial deberá determinar cómo se originó el incendio y si fue intencional o un accidente, y que el fiscal avanzará en esa línea para identificar a los posibles responsables.",
+    "«Nadie puede quedar exento de una situación que podría haberle costado la vida a familias y a trabajadores», sostuvo. Y agregó que los impactos ambientales tienen consecuencias: «Cuando hay un impacto ambiental, eso tiene un costo, eso tiene una multa, eso tiene una sanción», afirmó, al señalar que las sanciones dependerán de los estudios técnicos y de la causa penal."
    ],
    "foto": "petroleo",
-   "arte": "petroleo",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-23-7-0-allanaron-instalaciones-de-pecom-y-buscan-determinar-si-el-incendio-fue-intencional"
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-23-6-0-manana-estaran-los-resultados-de-los-estudios-ambientales-por-incendio-en-pecom"
   },
   {
-   "id": "ruta-4-intransitable-telsen",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Estado de rutas",
-   "titulo": "La Ruta Provincial 4 está intransitable entre Puerto Madryn, Sierra Chata y Telsen",
-   "bajada": "Protección Ciudadana informó que hay agua y barro sobre la calzada y que la restricción rige para todo tipo de vehículos hasta nuevo aviso.",
+   "id": "bowen-deja-intendencia-dolavon-provincia",
+   "sec": "politica",
+   "ciudad": "Dolavon",
+   "tema": "Elecciones 2027",
+   "titulo": "Bowen dejó la intendencia de Dolavon tras diez años y dijo que se va «a la provincia»",
+   "bajada": "Leonardo Reuque quedó como intendente interino en un acto frente al Concejo Deliberante. Bowen habló de «refundar la provincia».",
    "cuerpo": [
-    "La Subsecretaría de Protección Ciudadana del Chubut informó el sábado 12 de diciembre, a las 21:15, que la Ruta Provincial 4 se encuentra intransitable para todo tipo de vehículos por la acumulación de agua sobre la calzada y sectores con barro.",
-    "Los tramos afectados son Sierra Chata-Telsen y Puerto Madryn-Telsen, y la medida seguirá vigente hasta nuevo aviso. Para consultas, el organismo habilitó el 0800-666-2447."
+    "Dante Bowen formalizó el traspaso de mando y Leonardo Reuque asumió como intendente interino de Dolavon, en un acto realizado el viernes frente al Concejo Deliberante, con autoridades, representantes de instituciones, trabajadores municipales y vecinos.",
+    "Bowen se despidió después de diez años al frente del municipio: «Hoy ha sido un día de mucha emoción porque son diez años dedicados al pueblo de Dolavon. Después de diez años podemos decir que cumplimos con el 95% de los objetivos».",
+    "Gran parte de su discurso estuvo dedicada a su futuro político. Planteó la necesidad de discutir un modelo de desarrollo para Chubut que transforme los recursos naturales en empleo y oportunidades para las localidades. «Me voy a la Provincia porque hay que refundar la provincia, donde no haya pueblo chico ni grande», remarcó.",
+    "Entre los logros de su gestión mencionó la entrega de 51 viviendas, la proyección de otras 25 con recursos propios, los talleres deportivos y culturales gratuitos, las obras de infraestructura y el posicionamiento de Dolavon como polo gastronómico y turístico."
    ],
-   "foto": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.png",
-   "arte": "ruta",
-   "origen": "https://www.madrynahora.com/puerto-madryn/la-ruta-provincial-n-4-se-encuentra-intransitable-por-acumulacion-de-agua-y-barro/"
-  },
-  {
-   "id": "deportivo-madryn-federal-basquet-final",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Básquet",
-   "titulo": "Deportivo Madryn venció a Federación Deportiva y ambos finalistas ya jugarán el Federal de básquet",
-   "bajada": "Madryn ganó 63-52 y Gimnasia de Comodoro superó a Brown: los dos aseguraron su lugar en el próximo Federal y se medirán por el título el domingo.",
-   "cuerpo": [
-    "En el cuadrangular entre los mejores equipos de Comodoro Rivadavia y Puerto Madryn, Deportivo Madryn derrotó a Federación Deportiva por 63 a 52. Jonathan Basualdo anotó 19 puntos y Nicolás Rodríguez 18 para el campeón de ABECh; en el local se destacó Juan Ignacio Cárdenas, con 16.",
-    "En el primer turno Gimnasia de Comodoro había vencido a Brown por 97 a 93. Con estos resultados, los dos ganadores acceden a la final y ya lograron la clasificación al próximo Federal de Básquet, de tercera categoría.",
-    "El domingo, desde las 17, los perdedores jugarán el tercer y cuarto puesto, y a las 21 se disputará la final, también en la cancha de Federación Deportiva."
-   ],
-   "foto": "basquet",
-   "arte": "cancha",
-   "origen": "https://canal12web.com/deportivo-madryn-y-gimnasia-de-comodoro-clasificaron-al-proximo-federal-de-basquet/"
-  },
-  {
-   "id": "esquel-manipulacion-alimentos-nueva-fecha",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Esquel",
-   "titulo": "Unos 240 vecinos se capacitaron en manipulación de alimentos en Esquel y habrá una nueva fecha",
-   "bajada": "El curso se dictó en el Centro Cultural Melipal y se repetirá antes de fin de año, mientras el Municipio actualiza la normativa local.",
-   "cuerpo": [
-    "Alrededor de 240 personas participaron en Esquel de una capacitación sobre manipulación segura de alimentos en el salón Walter Cristiani del Centro Cultural Melipal, que incluyó un examen. Ya está confirmada una nueva edición, abierta a toda la comunidad, antes de fin de año.",
-    "La propuesta estuvo dirigida a trabajadores de comercios, emprendimientos y locales gastronómicos, y también a quienes buscan empleo en el rubro, donde acreditar conocimientos de higiene y bromatología es indispensable.",
-    "En paralelo, la Municipalidad de Esquel revisa y actualiza la normativa local sobre manipulación de alimentos, con el objetivo de modernizar las disposiciones, agilizar los trámites y reforzar los controles bromatológicos."
-   ],
-   "foto": "esquel",
+   "foto": "elecciones",
+   "arte": "valle",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-22-59-0-bowen-dejo-la-intendencia-de-dolavon-y-dijo-que-se-va-a-la-provincia"
+  },
+  {
+   "id": "milei-g20-miami-agenda",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "G20",
+   "titulo": "Milei viaja a Miami para el G20: tres exposiciones y una posible reunión con Trump",
+   "bajada": "El Presidente despega este domingo a las 10:00 y aterrizará a las 19:00. La cumbre se hace el lunes y el martes en el Trump National Doral.",
+   "cuerpo": [
+    "Javier Milei viaja este domingo a Miami para participar de la cumbre del G20. Según el cronograma oficial, despegará a las 10:00 y aterrizará a las 19:00 en el Aeropuerto Internacional de Miami, donde lo recibirán el embajador argentino, Alejandro Oxenford, y el cónsul general, Marcelo Gilardoni.",
+    "Durante la cumbre, que se desarrolla el lunes y el martes en el complejo Trump National Doral, el Presidente hará tres exposiciones: sobre crecimiento y desregulación, energía e innovación. También asistirá a una recepción y cena que ofrecen Donald Trump y Melania Trump en Mar-a-Lago.",
+    "La agenda del lunes prevé una franja de dos horas para reuniones bilaterales, pero un encuentro con Trump todavía no está confirmado. Tampoco hay una reunión prevista con el primer ministro británico, Andy Burnham, con quien coincidirá en las sesiones y en el traspaso de la presidencia del G20 al Reino Unido, en medio de las diferencias por la explotación de hidrocarburos en Malvinas.",
+    "Después del cierre de la cumbre, Milei seguirá en Florida hasta el viernes 18 de diciembre, con dos distinciones y su participación en el America Business Forum. Karina Milei se queda en Buenos Aires al frente de la mesa política."
+   ],
+   "foto": null,
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/manipulacion-de-alimentos-en-esquel-nueva-fecha-curso-melipal.html"
+   "origen": "https://cholilaonline.ar/2026/12/cesar-treffinger-chubut-karina-milei-pacto-ignacio-torres-candidatura.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428692/deportes/todo_definido_los_equipos_argentinos_clasificado_a_la_libertadores_y_la_sudamericana_2027",
-  "https://www.elchubut.com.ar/regionales/2026-12-12-23-11-0-diputados-aprobaron-el-presupuesto-2027-que-destina-mas-de-una-cuarta-parte-de-sus-recursos-a-educacion",
-  "https://www.elchubut.com.ar/regionales/2026-12-12-23-10-0-torres-destaco-la-aprobacion-de-la-ley-que-permitira-recuperar-el-procesamiento-de-merluza-y-generar-nuevos-puestos-de-trabajo",
-  "https://cholilaonline.ar/2026/12/lotefest-en-trelew-accesos-operativo-transito-club-huracan.html",
-  "https://cholilaonline.ar/2026/12/utn-chubut-placa-conmemorativa-50-anos-golpe-1976.html",
-  "https://cholilaonline.ar/2026/12/dia-del-hincha-boca-bombonera-asistentes-tres-copas-2026.html"
+  "https://www.diariojornada.com.ar/428689/deportes/madryn_gano_y_aseguro_una_plaza_para_la_liga_federal",
+  "https://www.diariojornada.com.ar/428693/deportes/di_carlo_confirmo_a_ponzio_como_dt_obviamente_que_sigue",
+  "https://www.elchubut.com.ar/regionales/2026-12-12-23-5-0-se-rompio-el-dique-de-contencion-del-arroyo-la-mata-y-crece-la-preocupacion-por-los-residuos-toxicos",
+  "https://www.elchubut.com.ar/regionales/2026-12-12-23-1-0-luque-y-bowen-habrian-alcanzado-un-acuerdo-y-anunciarian-una-alianza-en-los-proximos-dias",
+  "https://cholilaonline.ar/2026/12/g20-miami-javier-milei-donald-trump-reino-unido-malvinas.html",
+  "https://cholilaonline.ar/2026/12/cumbre-del-g20-en-miami-milei-viaja-para-ver-a-trump-y-dar-tres-discursos.html",
+  "https://cholilaonline.ar/2026/12/karina-milei-buenos-aires-g20-miami-mesa-politica-reforma-electoral.html"
  ]
 }
