@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "hinchas-trelew-river-final-sin-ingresar",
+   "fecha": "2026-12-12T23:06:34-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Un hincha de Trelew viajó a La Plata con su hijo para ver la final de River y no pudo entrar",
+   "bajada": "Un padre y su hijo de 12 años viajaron desde Trelew al estadio Único, pero quedaron afuera pese a tener entradas, cuando se cerraron los accesos por capacidad colmada.",
+   "cuerpo": [
+    "Cientos de hinchas de River se quedaron sin ingresar al estadio Único Diego Armando Maradona, de La Plata, este sábado 12 de diciembre, a pesar de tener su entrada, antes de la final del Clausura ante Rosario Central. Entre ellos había un chico de 12 años de Trelew, que había viajado con su padre para ver por primera vez a su equipo en una final.",
+    "\"Me da pena porque le llevó mucho esfuerzo a mi viejo y no puedo pasar\", contó el nene, que dijo que era la primera vez que iba a ver a River.",
+    "Según relataron los hinchas, la apertura de puertas se demoró casi una hora respecto de lo previsto, se acumuló gente en los ingresos y hubo empujones y vallados caídos. Cuando se alcanzó la capacidad habilitada, los accesos se cerraron y hubo nuevos incidentes con la Policía Bonaerense.",
+    "Los afectados denunciaron fallas en los controles y cuestionaron la organización y el operativo de seguridad. Mientras se jugaba la final, cientos de personas seguían en los alrededores con su entrada en la mano."
+   ],
+   "arte": "cancha",
+   "tema": "Final de River",
+   "lugar": "lead"
+  },
+  {
    "id": "karting-valle-ultima-fecha-trelew",
    "fecha": "2026-12-12T22:06:48-03:00",
    "sec": "deportes",
@@ -286,8 +303,7 @@
     "Desde el Ejecutivo señalaron que el cronograma permite que trabajadores y jubilados cuenten con el medio aguinaldo depositado antes de las celebraciones de fin de año. El comunicado oficial no precisa el monto total que se destinará al pago."
    ],
    "arte": "ciudad",
-   "tema": "Aguinaldo",
-   "lugar": "lead"
+   "tema": "Aguinaldo"
   },
   {
    "id": "ader-rawson-bioinsumos-huerta-capacitacion",
@@ -1341,22 +1357,6 @@
    ],
    "arte": "mar",
    "tema": "Incendio PECOM"
-  },
-  {
-   "id": "pj-chubut-placa-apocrifa-luque-bowen",
-   "fecha": "2026-12-12T01:06:54-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El PJ de Chubut desmintió una placa que anunciaba la fórmula Luque-Bowen",
-   "bajada": "La Mesa Ejecutiva del partido aseguró que el material que circuló en redes es apócrifo y que las conversaciones con los precandidatos siguen abiertas.",
-   "cuerpo": [
-    "La conducción provincial del Partido Justicialista de Chubut aclaró que una placa difundida este viernes en redes sociales, que anunciaba una fórmula con Juan Pablo Luque como candidato a gobernador y Dante Bowen como vice, es apócrifa. Según el partido, no fue elaborada ni emitida por la organización.",
-    "La imagen, encabezada con la frase «La unidad está cada vez más cerca», decía que Bowen declinaba su aspiración a la Gobernación a favor del comodorense Luque en el marco de una lista de unidad.",
-    "En un comunicado, la Mesa Ejecutiva remarcó que las conversaciones con los precandidatos continúan y que todavía no hay una definición sobre la representación electoral del espacio con vistas a 2027. «Seguimos manteniendo conversaciones con los precandidatos, transitando el camino del diálogo para construir nuestra representación», señalaron.",
-    "El documento también cuestionó la intención de la difusión: «Estamos convencidos de que esta operación busca romper ese diálogo. ¿Será que tienen miedo?»."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

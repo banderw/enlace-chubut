@@ -1,81 +1,35 @@
 {
  "notas": [
   {
-   "id": "cerro-hermitte-cedio-aterrazamiento-medanos",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Cerro Hermitte",
-   "titulo": "Cedió parte del aterrazamiento del cerro Hermitte junto al barrio Médanos",
-   "bajada": "Un movimiento en la ladera hizo ceder un sector de la obra de estabilización. Los vecinos esperan precisiones técnicas de los responsables.",
-   "cuerpo": [
-    "Un movimiento en el cerro Hermitte provocó este sábado que cediera parte de la obra de aterrazamiento ubicada junto al barrio Médanos, en Comodoro Rivadavia.",
-    "El episodio se da dos meses después de que el Municipio informara que la segunda etapa del proyecto de estabilización había alcanzado un 70% de avance en las tareas de movimiento de suelo, realizadas con maquinaria aportada por las operadoras petroleras. Según había explicado la Secretaría de Infraestructura, Obras y Servicios Públicos, al terminar esa fase estaban previstas nuevas simulaciones técnicas para medir la estabilidad de la ladera.",
-    "Vecinos del barrio, con vista directa a la zona, contaron que no observan un desmoronamiento como tal, pero sí movimientos y asentamientos del terreno, que todavía no está compactado. \"Estamos aguardando una comunicación oficial de los responsables técnicos para conocer con mayor precisión qué está ocurriendo\", indicaron."
-   ],
-   "foto": "obra",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/movimiento-cerro-hermitte-aterrazamiento-barrio-medanos.html"
-  },
-  {
-   "id": "gimnasia-gana-a-brown-pre-federal",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Básquet",
-   "titulo": "Gimnasia de Comodoro superó 97-93 a Guillermo Brown y llegó a la final del Pre Federal",
-   "bajada": "En una semifinal muy pareja en el gimnasio Diego Simón, el equipo comodorense se impuso en el tramo decisivo. Brown jugará por el tercer puesto.",
-   "cuerpo": [
-    "Guillermo Brown cayó 97 a 93 ante Gimnasia de Comodoro Rivadavia en las semifinales del Pre Federal, que se disputa en el gimnasio Diego Simón de Puerto Madryn. Con el resultado, Gimnasia aseguró su lugar en la final.",
-    "Gimnasia empezó mejor y mantuvo la iniciativa en la primera mitad, con Brown siempre cerca. En el tercer cuarto el equipo portuario ajustó su juego y pasó al frente, y llegó a los minutos finales con una ventaja de cuatro o cinco puntos. Sin embargo, en el tramo decisivo el conjunto comodorense fue más preciso y revirtió el marcador.",
-    "El máximo anotador fue Arturo Centeno Morales, de Gimnasia, con 27 puntos; Yoscar Dinza Barrientos sumó 19 y 11 rebotes. En Brown, Augusto Rossi marcó 24, Fabián Sahdi 22 y Joaquín Otier 18.",
-    "La final se juega este domingo a las 20 horas, y Brown disputará el tercer puesto desde las 17."
-   ],
-   "foto": "basquet",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428689/deportes/brown_no_pudo_ante_gimnasia_y_ahora_madryn_va_por_un_lugar_en_la_final"
-  },
-  {
-   "id": "eros-turchin-campeon-abierto-republica",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "tema": "Tenis de mesa",
-   "titulo": "El chubutense Eros Turchin fue campeón en el Abierto de la República de tenis de mesa",
-   "bajada": "Se consagró en Todo Competidor – Llave B y fue subcampeón en Senior +24 en el torneo disputado en la Ciudad de Buenos Aires.",
-   "cuerpo": [
-    "El chubutense Eros Turchin completó una destacada actuación en el Abierto de la República 2026, que se jugó del 5 al 8 de diciembre en la Ciudad de Buenos Aires con 572 jugadores nacionales y extranjeros. Ganó Todo Competidor – Llave B y fue segundo en Senior +24.",
-    "Turchin se mudó a la Capital para estudiar y hoy, ya recibido, combina su profesión con su rol de profesor en Ferro Carril Oeste, además de seguir compitiendo para sumar puntos en el ranking nacional.",
-    "En total acumuló 10 victorias y 2 derrotas, con 39 games a favor y 9 en contra. En Todo Competidor superó en el camino al título a Agustín Baldasarri, Agustín Sierra, Fernando Tassara, Sebastián Bonanni y Federico Monti. En Senior +24 cayó en la final ante Ezequiel López Marquez."
-   ],
-   "foto": null,
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-12-17-15-0-eros-turchin-se-destaco-en-el-abierto-de-la-republica"
-  },
-  {
-   "id": "karting-valle-ultima-fecha-trelew",
+   "id": "hinchas-trelew-river-final-sin-ingresar",
    "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Karting",
-   "titulo": "El karting del valle cierra el año con la última fecha en Trelew",
-   "bajada": "Este domingo se corre la novena fecha en el kartódromo Ingeniero Juan Albertella y se definen cuatro de las cinco categorías.",
+   "tema": "Final de River",
+   "lugar": "lead",
+   "titulo": "Un hincha de Trelew viajó a La Plata con su hijo para ver la final de River y no pudo entrar",
+   "bajada": "Un padre y su hijo de 12 años viajaron desde Trelew al estadio Único, pero quedaron afuera pese a tener entradas, cuando se cerraron los accesos por capacidad colmada.",
    "cuerpo": [
-    "Este domingo se disputará la novena y última fecha del calendario del karting del valle en el kartódromo \"Ingeniero Juan Albertella\", de la Asociación Mar y Valle, bajo la fiscalización de la Federación Chubutense de Automovilismo.",
-    "Participan las cinco categorías: Mini, 110 4T, Kayak 150, Varilleros 150 Master y Varilleros 150 Senior. Se conocerán los campeones de cuatro de ellas: Mateo Godoy ya aseguró el título en Kayak 150 y es el único piloto con el campeonato definido. La fecha otorga puntaje y medio, un factor que puede ser clave.",
-    "En 110 cc lidera Tiziano González con 165 puntos, seguido por Santino Taurelli (143) y Kevin Albarracín (124)."
+    "Cientos de hinchas de River se quedaron sin ingresar al estadio Único Diego Armando Maradona, de La Plata, este sábado 12 de diciembre, a pesar de tener su entrada, antes de la final del Clausura ante Rosario Central. Entre ellos había un chico de 12 años de Trelew, que había viajado con su padre para ver por primera vez a su equipo en una final.",
+    "\"Me da pena porque le llevó mucho esfuerzo a mi viejo y no puedo pasar\", contó el nene, que dijo que era la primera vez que iba a ver a River.",
+    "Según relataron los hinchas, la apertura de puertas se demoró casi una hora respecto de lo previsto, se acumuló gente en los ingresos y hubo empujones y vallados caídos. Cuando se alcanzó la capacidad habilitada, los accesos se cerraron y hubo nuevos incidentes con la Policía Bonaerense.",
+    "Los afectados denunciaron fallas en los controles y cuestionaron la organización y el operativo de seguridad. Mientras se jugaba la final, cientos de personas seguían en los alrededores con su entrada en la mano."
    ],
-   "foto": null,
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
    "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-12-18-8-0-el-karting-del-valle-busca-a-sus-campeones"
+   "origen": "https://www.diariojornada.com.ar/428691/deportes/chubutenses_hinchas_de_river_se_quedaron_afuera_con_la_entrada_en_la_mano"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428686/deportes/river_se_consagro_campeon_del_torneo_clausura",
-  "https://www.diariojornada.com.ar/428690/deportes/ahora_toca_disfrutar_el_dia_a_dia",
-  "https://www.diariojornada.com.ar/428657/politica/editorial__cooperativa_cronica_de_una_asfixia_politica",
-  "https://www.elchubut.com.ar/rawson/2026-12-12-18-10-0-inscripciones-abiertas-para-la-colonia-municipal-del-verano-2027",
-  "https://www.elchubut.com.ar/esquel/2026-12-12-16-20-0-esquel-recibio-un-reconocimiento-de-unicef-por-el-fortalecimiento-del-sistema-de-proteccion-de-ninos-ninas-y-adolescentes",
-  "https://cholilaonline.ar/2026/12/bomberos-de-trelew-reentrenamiento-incendios-estructurales.html",
-  "https://cholilaonline.ar/2026/12/suba-alimentos-diciembre-segunda-semana-lcg-indec.html",
-  "https://cholilaonline.ar/2026/12/alerta-naranja-en-chubut-lluvias-tormentas-domingo-13-diciembre.html"
+  "https://www.diariojornada.com.ar/428629/politica/gaiman_elige_intendente_por_un_ano",
+  "https://www.elchubut.com.ar/nota/2026-12-12-22-28-0-river-le-gano-a-central-por-penales-y-se-consagro-campeon-del-clausura",
+  "https://www.elchubut.com.ar/esquel/2026-12-12-16-11-0-taccetta-gestiona-la-construccion-de-una-ciclovia-en-la-ruta-259",
+  "https://www.elchubut.com.ar/nota/2026-12-12-15-14-0-boca-se-consagro-campeon-del-clausura-femenino",
+  "https://www.madrynahora.com/argentina/river-se-consagro-campeon-del-torneo-clausura-2026-tras-vencer-a-rosario-central-por-penales/",
+  "https://canal12web.com/river-gano-por-penales-ante-central-y-es-el-nuevo-campeon-del-futbol-argentino/",
+  "https://cholilaonline.ar/2026/12/copa-libertadores-sudamericana-2027-clasificados-argentinos-titulo-river.html",
+  "https://cholilaonline.ar/2026/12/agenda-river-torneo-clausura-2026-belgrano-cordoba-trofeo-campeones.html",
+  "https://cholilaonline.ar/2026/12/river-belgrano-trofeo-campeones-2026-dia-sede.html",
+  "https://cholilaonline.ar/2026/12/river-campeon-torneo-clausura-2026-penales-rosario-central-copa-libertadores.html"
  ]
 }
