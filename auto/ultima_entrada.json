@@ -1,30 +1,46 @@
 {
  "notas": [
   {
-   "id": "tasa-aeroportuaria-dolarizada-chubut",
+   "id": "linea-137-convenio-chubut-nacion",
    "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Aeropuertos",
-   "lugar": "lado",
-   "titulo": "La tasa aeroportuaria de cabotaje pasó a dólares y encarece los vuelos desde Madryn, Comodoro y Esquel",
-   "bajada": "Desde el 9 de diciembre, quienes embarcan en esos tres aeropuertos pagan 9 dólares por tramo. Trelew, concesionado a otra empresa, quedó fuera del esquema.",
+   "ciudad": "Rawson",
+   "tema": "Línea 137",
+   "titulo": "Chubut y Nación renovaron tras nueve años el convenio para fortalecer la Línea 137",
+   "bajada": "La ministra de Desarrollo Humano, Florencia Papaiani, firmó el acuerdo con la subsecretaria de Acceso a la Justicia de la Nación, Jimena Capece.",
    "cuerpo": [
-    "El Gobierno nacional dispuso que la Tasa de Uso de Aeroestación (TUA) de los vuelos de cabotaje deje de estar expresada en pesos y pase a fijarse en dólares. La medida fue establecida por el Organismo Regulador del Sistema Nacional de Aeropuertos (ORSNA) y rige desde el 9 de diciembre.",
-    "Alcanza a las terminales de Puerto Madryn, Comodoro Rivadavia y Esquel: los pasajeros que embarquen allí deberán pagar 9 dólares por tramo, un cargo que se suma al precio final del pasaje. Con una cotización de referencia de $1.650 por dólar, equivale a $14.850 por persona.",
-    "En Puerto Madryn, por ejemplo, la tasa pasa de $3.963 a ese equivalente de $14.850. El aeropuerto de Trelew, en cambio, está concesionado a London Supply y quedó excluido de la dolarización; aun así, su tasa es de $16.676, más cara que la dolarizada de las otras tres terminales chubutenses."
+    "El Ministerio de Desarrollo Humano del Chubut y el Ministerio de Justicia de la Nación renovaron, después de nueve años, el convenio de cooperación para sostener y fortalecer la Línea 137, el servicio de atención a víctimas de violencia. La firma se realizó en la Sala de Capacitación de Vialidad Provincial.",
+    "El acuerdo prevé mejorar la comunicación directa, la articulación entre instituciones y la formación permanente de los equipos que atienden y acompañan a las víctimas. Participaron funcionarios nacionales del área de asistencia a las justicias provinciales y de atención a víctimas, además de una representante de la Ciudad de Buenos Aires.",
+    "Desde la cartera provincial destacaron la necesidad de sostener las herramientas existentes y de coordinar los distintos niveles del Estado para evitar la revictimización. También valoraron la tarea de los operadores de la línea, que brindan escucha y orientación las 24 horas, los 365 días del año.",
+    "Tras la firma se dictó la capacitación «Abordaje Integral de Personas Víctimas de Delitos y Violencias», destinada a equipos técnicos, profesionales y agentes que intervienen en la atención de víctimas, con la participación de una fiscal del Ministerio Público Fiscal del Chubut."
    ],
-   "foto": "avion",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-22-41-0-nacion-dolarizo-la-tasa-aeroportuaria-y-encarecio-vuelos-en-aeropuertos-de-chubut"
+   "foto": "mujeres",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-22-31-0-chubut-y-nacion-renovaron-despues-de-nueve-anos-el-convenio-de-cooperacion-para-el-fortalecimiento-de-la-linea-137"
+  },
+  {
+   "id": "mural-memoria-escuela-792-trelew",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Educación",
+   "titulo": "Egresados de la Escuela 792 de Trelew se despidieron con un mural de la memoria",
+   "bajada": "La obra fue inaugurada el jueves 10, Día de la Restauración de la Democracia y de los Derechos Humanos.",
+   "cuerpo": [
+    "Estudiantes de 6.º año 2.ª división de la Escuela 792 del barrio San Martín, de Trelew, dejaron un mural en las paredes del establecimiento como recuerdo de su paso por el secundario.",
+    "El mural fue inaugurado el jueves 10, en el marco de la conmemoración del Día de la Restauración de la Democracia y del Día Internacional de los Derechos Humanos. Es una producción que invita a reflexionar sobre la historia, la memoria colectiva y el compromiso con la defensa de los derechos humanos.",
+    "En el descubrimiento participaron representantes del Centro Cultural por la Memoria y se destacó el aporte de la Municipalidad de Trelew para concretar la obra."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-22-28-0-encuentro-de-legionarias-en-la-parroquia"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-12-22-43-0-figueroa-eligio-a-una-mujer-para-que-lo-acompane-en-la-formula-de-reeleccion-en-neuquen",
-  "https://www.elchubut.com.ar/regionales/2026-12-12-22-43-0-lago-puelo-adhirio-al-calendario-electoral-de-chubut-y-elegira-intendente-el-21-de-marzo",
-  "https://www.elchubut.com.ar/regionales/2026-12-12-22-42-0-municipales-de-trelew-cobran-el-sabado-el-aguinaldo",
-  "https://cholilaonline.ar/2026/12/riesgos-elecciones-presidenciales-de-2027-martin-redrado.html",
-  "https://cholilaonline.ar/2026/12/santiago-caputo-muerte-en-el-pami-santa-cruz.html",
-  "https://cholilaonline.ar/2026/12/cobertura-de-la-visita-del-papa.html",
-  "https://cholilaonline.ar/2026/12/fuerte-respaldo-regional-correa-y-evo-morales-apoyan-a-cristina-kirchner.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-12-22-29-0-comenzo-taller-de-elaboracion-de-pan-dulce",
+  "https://www.elchubut.com.ar/regionales/2026-12-12-22-26-0-pintaron-un-mural-para-despedirse-de-la-escuela",
+  "https://cholilaonline.ar/2026/12/elecciones-neuquen-figueroa-julieta-corroza-vicegobernadora-ortiz-luna-diputados-ousset-senado.html",
+  "https://cholilaonline.ar/2026/12/karina-milei-respaldo-a-gabriel-bornoroni.html",
+  "https://cholilaonline.ar/2026/12/javier-milei-los-argentinos-no-son-tontos.html",
+  "https://cholilaonline.ar/2026/12/cristina-kirchner-recibio-el-respaldo.html"
  ]
 }

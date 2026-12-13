@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "mural-memoria-escuela-792-trelew",
+   "fecha": "2026-12-13T04:06:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Egresados de la Escuela 792 de Trelew se despidieron con un mural de la memoria",
+   "bajada": "La obra fue inaugurada el jueves 10, Día de la Restauración de la Democracia y de los Derechos Humanos.",
+   "cuerpo": [
+    "Estudiantes de 6.º año 2.ª división de la Escuela 792 del barrio San Martín, de Trelew, dejaron un mural en las paredes del establecimiento como recuerdo de su paso por el secundario.",
+    "El mural fue inaugurado el jueves 10, en el marco de la conmemoración del Día de la Restauración de la Democracia y del Día Internacional de los Derechos Humanos. Es una producción que invita a reflexionar sobre la historia, la memoria colectiva y el compromiso con la defensa de los derechos humanos.",
+    "En el descubrimiento participaron representantes del Centro Cultural por la Memoria y se destacó el aporte de la Municipalidad de Trelew para concretar la obra."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "linea-137-convenio-chubut-nacion-2",
+   "fecha": "2026-12-13T04:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Chubut y Nación renovaron tras nueve años el convenio para fortalecer la Línea 137",
+   "bajada": "La ministra de Desarrollo Humano, Florencia Papaiani, firmó el acuerdo con la subsecretaria de Acceso a la Justicia de la Nación, Jimena Capece.",
+   "cuerpo": [
+    "El Ministerio de Desarrollo Humano del Chubut y el Ministerio de Justicia de la Nación renovaron, después de nueve años, el convenio de cooperación para sostener y fortalecer la Línea 137, el servicio de atención a víctimas de violencia. La firma se realizó en la Sala de Capacitación de Vialidad Provincial.",
+    "El acuerdo prevé mejorar la comunicación directa, la articulación entre instituciones y la formación permanente de los equipos que atienden y acompañan a las víctimas. Participaron funcionarios nacionales del área de asistencia a las justicias provinciales y de atención a víctimas, además de una representante de la Ciudad de Buenos Aires.",
+    "Desde la cartera provincial destacaron la necesidad de sostener las herramientas existentes y de coordinar los distintos niveles del Estado para evitar la revictimización. También valoraron la tarea de los operadores de la línea, que brindan escucha y orientación las 24 horas, los 365 días del año.",
+    "Tras la firma se dictó la capacitación «Abordaje Integral de Personas Víctimas de Delitos y Violencias», destinada a equipos técnicos, profesionales y agentes que intervienen en la atención de víctimas, con la participación de una fiscal del Ministerio Público Fiscal del Chubut."
+   ],
+   "arte": "ciudad",
+   "tema": "Línea 137"
+  },
+  {
    "id": "tasa-aeroportuaria-dolarizada-chubut",
    "fecha": "2026-12-13T03:06:53-03:00",
    "sec": "ultimas",
@@ -1324,38 +1355,6 @@
    ],
    "arte": "noche",
    "tema": "Alerta por tormentas"
-  },
-  {
-   "id": "ballenas-jorobadas-seguimiento-satelital-camarones",
-   "fecha": "2026-12-12T07:06:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Camarones",
-   "titulo": "Un seguimiento satelital reveló la ruta de las ballenas jorobadas entre Brasil, Chubut y la Antártida",
-   "bajada": "Transmisores colocados en enero en el Parque Provincial Patagonia Azul, cerca de Camarones, mostraron que el litoral chubutense es una escala de alimentación en la migración hacia el continente blanco.",
-   "cuerpo": [
-    "Los resultados se presentaron en el South Atlantic Blue Corridors Workshop, realizado en Torres, Río Grande do Sul, Brasil. Lucas Beltramino, del Proyecto Patagonia Azul de la Fundación Rewilding Argentina, expuso el primer seguimiento satelital hecho en el país sobre ballenas jorobadas.",
-    "El trabajo se basó en tres transmisores colocados en enero de 2026 dentro del Parque Provincial Patagonia Azul. El de mayor alcance registró el recorrido de Popa, un ejemplar bautizado por la comunidad local, que nadó más de 2.500 kilómetros en línea recta en apenas tres semanas hasta las islas Orcadas del Sur, donde volvió a alimentarse.",
-    "A eso se suman más de 250 ejemplares fotoidentificados desde 2021. Doce de ellos fueron detectados también en el Atlántico sudoccidental y tres fueron avistados en Brasil, Chubut, el canal Beagle y la península Antártica.",
-    "Beltramino explicó que la presencia estacional de ballenas jorobadas en el litoral chubutense, casi imperceptible hace cinco años, podría responder a la escasez de alimento en la Antártida. Advirtió que \"hoy la sobrepesca de krill está produciendo un desbalance que no sabemos qué efectos va a producir\".",
-    "Entre las amenazas locales señaló las colisiones con embarcaciones y los enmalles en cabos de las trampas de centolla. Para mitigarlas se impulsa limitar la velocidad de los grandes buques al ingresar a zonas portuarias y reemplazar de forma progresiva los cabos por líneas no flotantes."
-   ],
-   "arte": "mar",
-   "tema": "Ballenas jorobadas"
-  },
-  {
-   "id": "nado-sincronizado-madryn-cierre",
-   "fecha": "2026-12-12T06:06:26-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Escuela Municipal de Nado Sincronizado de Puerto Madryn cerró su año de actividades",
-   "bajada": "Es un espacio gratuito de formación deportiva y expresión artística para niñas y jóvenes de la ciudad.",
-   "cuerpo": [
-    "La Escuela Municipal de Nado Sincronizado de Puerto Madryn cerró un nuevo año, consolidándose como un espacio de formación deportiva para niñas y jóvenes. La disciplina combina destreza física, coordinación, creatividad y expresión artística, y exige trabajo en equipo.",
-    "Desde el municipio destacaron que la propuesta amplía el acceso a deportes que requieren formación específica y que forma parte de una política pública que ve al deporte como herramienta de desarrollo personal y colectivo.",
-    "El cierre sirvió para poner en valor el recorrido del año: los aprendizajes, el esfuerzo y el compromiso de quienes integran la escuela."
-   ],
-   "arte": "mar",
-   "tema": "Nado sincronizado"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
