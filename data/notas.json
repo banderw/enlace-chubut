@@ -77,6 +77,56 @@
  ],
  "notas": [
   {
+   "id": "luque-evitar-interna-pj-chubut",
+   "fecha": "2026-12-13T09:06:44-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Luque insiste en que el PJ evite las internas y conforme un frente electoral de cara a marzo",
+   "bajada": "El intendente de Comodoro sostuvo que ir a elecciones internas va en detrimento del proyecto político del peronismo chubutense.",
+   "cuerpo": [
+    "En medio de las negociaciones entre los referentes del peronismo chubutense para definir candidaturas para las elecciones del 21 de marzo, Juan Pablo Luque volvió a plantear que el PJ debe evitar las internas. Advirtió la necesidad de conformar un frente electoral junto a dirigentes como Dante Bowen y José Glinski.",
+    "\"Tenemos la responsabilidad de permitir sacar a Chubut del desastre al que nos ha llevado Ignacio Torres. La provincia no necesita nombres y listas, sino un proyecto\", afirmó.",
+    "Sobre las internas, Luque dijo que es un tema que ya hablaron muchas veces y en el que se pusieron de acuerdo: la unidad requiere evitarlas, porque eso, según planteó, solo le conviene a quien quiere dividir un proyecto político que empieza a tomar forma."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "madryn-fotomultas-instalacion-fin-de-diciembre",
+   "fecha": "2026-12-13T09:06:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Fotomultas en Madryn: las cámaras estarían instaladas a fin de mes y funcionarán tras su homologación",
+   "bajada": "El juez de Faltas, Sergio Segovia, explicó que son unos 35 equipos y que el personal del Tribunal ya se capacita para operarlos.",
+   "cuerpo": [
+    "La instalación de los cerca de 35 radares y cámaras de fotomultas en Puerto Madryn terminaría hacia fines de diciembre, y el sistema empezará a funcionar en cuanto los equipos obtengan las homologaciones necesarias. Lo explicó el juez de Faltas municipal, Sergio Segovia, quien aclaró que ya se colocaron algunos dispositivos, pero que ninguno está todavía en funcionamiento.",
+    "Los 14 empleados del Tribunal de Faltas ya tuvieron una capacitación virtual y completarán la formación de manera presencial a mediados de enero. Los equipos controlarán excesos de velocidad, cruces de semáforo en rojo, uso del celular al volante y falta de cinturón, con multas de entre 100 y 1.000 módulos según la gravedad de la infracción.",
+    "Antes del inicio habrá campañas de difusión para que los vecinos sepan dónde estarán la cartelería y los equipos. \"Habrá campañas de difusión previa, para informar a la ciudadanía dónde está la cartelería y dónde van a estar ubicados los artefactos\", dijo Segovia.",
+    "El magistrado también hizo un balance del año: se acerca a las 5.000 sentencias firmadas, con el tránsito como principal motivo de intervención."
+   ],
+   "arte": "ciudad",
+   "tema": "Fotomultas Madryn",
+   "lugar": "lado"
+  },
+  {
+   "id": "puerto-piramides-best-tourism-villages-2026",
+   "fecha": "2026-12-13T09:06:42-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Pirámides",
+   "titulo": "Puerto Pirámides fue distinguida por ONU Turismo entre los mejores pueblos turísticos del mundo",
+   "bajada": "La localidad de Península Valdés fue elegida en el programa Best Tourism Villages 2026 y se suma a Gaiman y Trevelin, reconocidas en 2024.",
+   "cuerpo": [
+    "Puerto Pirámides recibió el reconocimiento internacional Best Tourism Villages 2026 de ONU Turismo, un programa que premia a pueblos rurales de todo el mundo por cuidar su patrimonio natural y cultural y por impulsar un turismo sostenible. Fue una de las dos localidades argentinas elegidas, junto a Trapiche, en San Luis, entre 47 destinos de distintos países.",
+    "La distinción se anunció oficialmente el 10 de diciembre, durante una ceremonia en Buenos Aires realizada en el marco de la 2.ª Conferencia sobre Turismo para el Desarrollo Rural. Con este premio, Pirámides se suma a Gaiman y Trevelin, que ya habían sido reconocidas en 2024.",
+    "La villa es el único núcleo urbano del Área Natural Protegida Península Valdés, Patrimonio Mundial de la UNESCO. Su postulación se apoyó en el patrimonio natural, la presencia de la ballena franca austral y una actividad turística muy ligada a la conservación ambiental.",
+    "Chubut tuvo en las jornadas del 10 y 11 de diciembre una participación destacada, con cuatro localidades representadas: además de las tres distinguidas, Gualjaina, que participó como postulada este año y fue seleccionada para el Programa de Mejora Best Tourism Villages Argentina."
+   ],
+   "arte": "meseta",
+   "tema": "Turismo rural",
+   "lugar": "lead"
+  },
+  {
    "id": "epade-2027-pruebas-lago-puelo-esquel",
    "fecha": "2026-12-13T08:06:30-03:00",
    "sec": "deportes",
@@ -135,8 +185,7 @@
     "Se reconoció al mejor compañero, al mejor promedio y a los mejores lectores, y hubo cambio de abanderados de las banderas nacional, provincial y mapuche-tehuelche."
    ],
    "arte": "escuela",
-   "tema": "Egresados 2026",
-   "lugar": "lado"
+   "tema": "Egresados 2026"
   },
   {
    "id": "trelew-demorados-patrullero-cascotazos",
@@ -151,8 +200,7 @@
     "Finalmente ambos fueron demorados."
    ],
    "arte": "noche",
-   "tema": "Seguridad",
-   "lugar": "lado"
+   "tema": "Seguridad"
   },
   {
    "id": "expensas-morosidad-chubut-23-por-ciento",
@@ -167,8 +215,7 @@
     "A nivel nacional, el ranking de deudores lo encabeza San Luis con 44,16%, seguida por Catamarca con 29,41%."
    ],
    "arte": "ciudad",
-   "tema": "Economía familiar",
-   "lugar": "lead"
+   "tema": "Economía familiar"
   },
   {
    "id": "esquel-oficialismo-campana-del-miedo-tarifaria",
@@ -1313,50 +1360,6 @@
    ],
    "arte": "meseta",
    "tema": "Salud"
-  },
-  {
-   "id": "tercer-p3c-orion-trelew-en-vuelo",
-   "fecha": "2026-12-12T11:07:10-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El tercer P-3C Orion para la Base Almirante Zar de Trelew ya está en vuelo",
-   "bajada": "La aeronave fue fotografiada en Puerto Rico y participará en maniobras con la Marina de los Estados Unidos antes de emprender el regreso al país.",
-   "cuerpo": [
-    "El tercer Lockheed P-3C Orion destinado a la Escuadrilla Aeronaval de Exploración de la Base Almirante Zar de Trelew fue fotografiado en Puerto Rico. La aeronave lleva la característica 6-P-59.",
-    "Antes de viajar a la Argentina, el avión participará en maniobras con la Marina de los Estados Unidos. Después emprenderá el vuelo hacia el país para reunirse con los otros dos P-3C Orion que ya están en funciones.",
-    "Todavía falta incorporar el cuarto y último de estos aparatos de vigilancia marina."
-   ],
-   "arte": "mar",
-   "tema": "Aviones P-3C Orion"
-  },
-  {
-   "id": "creaciones-mirasol-marroquineria-madryn",
-   "fecha": "2026-12-12T10:06:55-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Creaciones Mirasol: marroquinería hecha en Puerto Madryn por una emprendedora local",
-   "bajada": "Ana María Landaburo creó carteras, mochilas y accesorios a partir de una necesidad cotidiana y hoy proyecta su emprendimiento.",
-   "cuerpo": [
-    "Con un año y medio de vida, Creaciones Mirasol se consolida como un emprendimiento de marroquinería de Puerto Madryn. Detrás está Ana María Landaburo, que encontró en la costura y el diseño una forma de convertir una inquietud personal en un proyecto propio. \"Me enorgullece decir marroquinería madrynense\", contó.",
-    "Todo comenzó con la necesidad de tener un bolso cómodo y a la moda para ir a la playa: de ahí surgieron los bolsitos tornasolados y, después, las mochilas de cuerina. Los comentarios de quienes conocieron sus primeros trabajos la animaron a probar nuevos modelos y materiales.",
-    "Ana María sigue capacitándose y suma materiales y diseños. \"Con Mirasol trato de hacer que la moda esté al alcance de la mano de todas\", explicó. Entre sus modelos hay líneas inspiradas en las mujeres más importantes de su vida, como la línea Maru, en homenaje a su mamá."
-   ],
-   "arte": "ciudad",
-   "tema": "Emprendedores"
-  },
-  {
-   "id": "controles-barrios-trelew-213-personas",
-   "fecha": "2026-12-12T10:06:54-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Controles en cinco barrios de Trelew: 213 personas identificadas, una detención y cuatro motos secuestradas",
-   "bajada": "El operativo se realizó el viernes a la noche con la Policía del Chubut y Tránsito Municipal.",
-   "cuerpo": [
-    "La Policía del Chubut, junto con personal de Tránsito Municipal, realizó el viernes 11 de diciembre, desde las 21, controles vehiculares en los barrios Corradi, Moreira, INTA, Amaya y Pensamientos de Trelew. Participaron efectivos de la Comisaría Seccional Tercera, el GRIM, la Subcomisaría del barrio INTA y la División Sustracción de Automotores.",
-    "Se identificaron 184 vehículos y 213 personas, y se labraron 18 actas de infracción. Una persona fue detenida por tener un pedido de captura vigente y se secuestraron cuatro motocicletas."
-   ],
-   "arte": "ciudad",
-   "tema": "Seguridad en Trelew"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
