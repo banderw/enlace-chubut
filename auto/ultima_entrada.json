@@ -1,66 +1,21 @@
-{
- "notas": [
-  {
-   "id": "pecom-resultados-estudios-ambientales-lunes",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio PECOM",
-   "titulo": "Torres anticipó que el lunes se conocerán los estudios ambientales por el incendio en PECOM",
-   "bajada": "El gobernador dijo que los informes sobre la calidad del agua de mar y del aire estarán listos mañana. La Provincia es querellante y promovió un amparo de remediación ambiental.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres confirmó que este lunes estarán los resultados de los estudios ambientales hechos tras la explosión y el incendio en la planta de PECOM, en el Parque Industrial de Comodoro Rivadavia. Los informes incluyen un análisis de la calidad del agua de mar y del aire.",
-    "Torres explicó que se espera un informe completo sobre el estado del agua, en especial en el sector marítimo, y también los resultados del análisis del aire.",
-    "En paralelo, la Provincia se presentó como querellante y, además de la denuncia penal, promovió un amparo de remediación ambiental. El mandatario indicó que la investigación judicial deberá determinar cómo se originó el incendio y si fue intencional o un accidente, y que el fiscal avanzará en esa línea para identificar a los posibles responsables.",
-    "«Nadie puede quedar exento de una situación que podría haberle costado la vida a familias y a trabajadores», sostuvo. Y agregó que los impactos ambientales tienen consecuencias: «Cuando hay un impacto ambiental, eso tiene un costo, eso tiene una multa, eso tiene una sanción», afirmó, al señalar que las sanciones dependerán de los estudios técnicos y de la causa penal."
-   ],
-   "foto": "petroleo",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-23-6-0-manana-estaran-los-resultados-de-los-estudios-ambientales-por-incendio-en-pecom"
-  },
-  {
-   "id": "bowen-deja-intendencia-dolavon-provincia",
-   "sec": "politica",
-   "ciudad": "Dolavon",
-   "tema": "Elecciones 2027",
-   "titulo": "Bowen dejó la intendencia de Dolavon tras diez años y dijo que se va «a la provincia»",
-   "bajada": "Leonardo Reuque quedó como intendente interino en un acto frente al Concejo Deliberante. Bowen habló de «refundar la provincia».",
-   "cuerpo": [
-    "Dante Bowen formalizó el traspaso de mando y Leonardo Reuque asumió como intendente interino de Dolavon, en un acto realizado el viernes frente al Concejo Deliberante, con autoridades, representantes de instituciones, trabajadores municipales y vecinos.",
-    "Bowen se despidió después de diez años al frente del municipio: «Hoy ha sido un día de mucha emoción porque son diez años dedicados al pueblo de Dolavon. Después de diez años podemos decir que cumplimos con el 95% de los objetivos».",
-    "Gran parte de su discurso estuvo dedicada a su futuro político. Planteó la necesidad de discutir un modelo de desarrollo para Chubut que transforme los recursos naturales en empleo y oportunidades para las localidades. «Me voy a la Provincia porque hay que refundar la provincia, donde no haya pueblo chico ni grande», remarcó.",
-    "Entre los logros de su gestión mencionó la entrega de 51 viviendas, la proyección de otras 25 con recursos propios, los talleres deportivos y culturales gratuitos, las obras de infraestructura y el posicionamiento de Dolavon como polo gastronómico y turístico."
-   ],
-   "foto": "elecciones",
-   "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-22-59-0-bowen-dejo-la-intendencia-de-dolavon-y-dijo-que-se-va-a-la-provincia"
-  },
-  {
-   "id": "milei-g20-miami-agenda",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "tema": "G20",
-   "titulo": "Milei viaja a Miami para el G20: tres exposiciones y una posible reunión con Trump",
-   "bajada": "El Presidente despega este domingo a las 10:00 y aterrizará a las 19:00. La cumbre se hace el lunes y el martes en el Trump National Doral.",
-   "cuerpo": [
-    "Javier Milei viaja este domingo a Miami para participar de la cumbre del G20. Según el cronograma oficial, despegará a las 10:00 y aterrizará a las 19:00 en el Aeropuerto Internacional de Miami, donde lo recibirán el embajador argentino, Alejandro Oxenford, y el cónsul general, Marcelo Gilardoni.",
-    "Durante la cumbre, que se desarrolla el lunes y el martes en el complejo Trump National Doral, el Presidente hará tres exposiciones: sobre crecimiento y desregulación, energía e innovación. También asistirá a una recepción y cena que ofrecen Donald Trump y Melania Trump en Mar-a-Lago.",
-    "La agenda del lunes prevé una franja de dos horas para reuniones bilaterales, pero un encuentro con Trump todavía no está confirmado. Tampoco hay una reunión prevista con el primer ministro británico, Andy Burnham, con quien coincidirá en las sesiones y en el traspaso de la presidencia del G20 al Reino Unido, en medio de las diferencias por la explotación de hidrocarburos en Malvinas.",
-    "Después del cierre de la cumbre, Milei seguirá en Florida hasta el viernes 18 de diciembre, con dos distinciones y su participación en el America Business Forum. Karina Milei se queda en Buenos Aires al frente de la mesa política."
-   ],
-   "foto": null,
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/cesar-treffinger-chubut-karina-milei-pacto-ignacio-torres-candidatura.html"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428689/deportes/madryn_gano_y_aseguro_una_plaza_para_la_liga_federal",
-  "https://www.diariojornada.com.ar/428693/deportes/di_carlo_confirmo_a_ponzio_como_dt_obviamente_que_sigue",
-  "https://www.elchubut.com.ar/regionales/2026-12-12-23-5-0-se-rompio-el-dique-de-contencion-del-arroyo-la-mata-y-crece-la-preocupacion-por-los-residuos-toxicos",
-  "https://www.elchubut.com.ar/regionales/2026-12-12-23-1-0-luque-y-bowen-habrian-alcanzado-un-acuerdo-y-anunciarian-una-alianza-en-los-proximos-dias",
-  "https://cholilaonline.ar/2026/12/g20-miami-javier-milei-donald-trump-reino-unido-malvinas.html",
-  "https://cholilaonline.ar/2026/12/cumbre-del-g20-en-miami-milei-viaja-para-ver-a-trump-y-dar-tres-discursos.html",
-  "https://cholilaonline.ar/2026/12/karina-milei-buenos-aires-g20-miami-mesa-politica-reforma-electoral.html"
- ]
-}
+{"notas": [
+{"id":"lla-pactos-karina-milei-chubut-treffinger","sec":"politica","ciudad":"Provincia","tema":"Elecciones 2027","lugar":"lead",
+"titulo":"Tensión en La Libertad Avanza por los acuerdos con gobernadores: la mirada se traslada a Chubut",
+"bajada":"Tras la decisión de no presentar candidato propio en Neuquén, crece la inquietud en el partido libertario por un posible entendimiento con Ignacio Torres que dejaría sin respaldo nacional a César Treffinger.",
+"cuerpo":["La estrategia electoral de Karina Milei para 2027 abrió un frente de tensión interna en La Libertad Avanza. La secretaria general de la Presidencia resolvió no competir con candidato propio a gobernador en Neuquén, para priorizar la relación con Rolando Figueroa, y con eso frustró a último momento las aspiraciones de la senadora Nadia Márquez.","El caso neuquino encendió alarmas entre los dirigentes provinciales que vienen armando estructuras locales, y la atención ahora pasa a Chubut. Allí el gobernador Ignacio Torres adelantó las elecciones provinciales al 21 de marzo y el plazo para inscribir alianzas vence el 21 de diciembre.","Un eventual acuerdo entre la Casa Rosada y el mandatario del PRO dejaría sin margen la candidatura a gobernador del diputado nacional César Treffinger, cuyo entorno ya manifestó en reserva su malestar ante la posibilidad de perder el apoyo nacional.","Desde la conducción libertaria insisten en que cada distrito se resuelve caso por caso, mientras se negocian esquemas conjuntos con gobernadores aliados de varias provincias."],
+"foto":"gobierno","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","arte":"ciudad",
+"origen":"https://cholilaonline.ar/2026/12/alarma-en-lla-por-los-pactos-de-karina-milei-ahora-miran-chubut.html"},
+{"id":"massoni-camioneros-trelew-frente","sec":"politica","ciudad":"Trelew","tema":"Elecciones 2027",
+"titulo":"Massoni se reunió con Camioneros de Trelew y no descartó que el GEN integre un frente electoral",
+"bajada":"El candidato a intendente de Trelew por el GEN dialogó con trabajadores y dirigentes del gremio y con referentes del partido CET.",
+"cuerpo":["Federico Massoni, candidato a intendente de Trelew por el GEN, mantuvo un encuentro con trabajadores y dirigentes del Sindicato de Camioneros, seccional Trelew, y con referentes del Partido de la Cultura, la Educación y el Trabajo (CET), dentro de una serie de conversaciones sobre la realidad laboral y política de la ciudad.","Massoni calificó la reunión como «extremadamente importante» y destacó la posibilidad de intercambiar opiniones directamente con los trabajadores: «Creo que es el punto más grave que está sufriendo hoy la ciudad de Trelew», expresó. También dijo que habla con el titular del gremio, Jorge Taboada, para buscar coincidencias.","En el plano electoral, no descartó que el GEN participe de un frente político para los comicios de 2027. Valoró los movimientos dentro del justicialismo y mencionó al exintendente de Comodoro Rivadavia Juan Pablo Luque como posible candidato a gobernador."],
+"foto":"reunion","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","arte":"ciudad",
+"origen":"https://www.elchubut.com.ar/regionales/2026-12-12-22-47-0-massoni-se-reunio-con-trabajadores-de-camioneros-y-abrio-la-puerta-a-un-frente-electoral"},
+{"id":"pj-rawson-cinco-precandidatos-unidad","sec":"politica","ciudad":"Rawson","tema":"Elecciones 2027",
+"titulo":"Los cinco precandidatos del PJ a la intendencia de Rawson buscan una candidatura de unidad",
+"bajada":"Se reunieron en el Consejo de Localidad y plantearon agotar el diálogo de cara a las municipales del 21 de marzo de 2027.",
+"cuerpo":["Pablo Muñoz, Natalia Tejada, Marcelo Griffiths, Juan López y José Banuera, precandidatos a la intendencia de Rawson, participaron de un encuentro en el Consejo de Localidad del PJ. Allí expusieron sus propuestas y analizaron la posibilidad de construir una candidatura de consenso para las elecciones municipales del 21 de marzo de 2027.","Cada aspirante presentó los lineamientos de su propuesta y su visión de gobierno. También destacaron el trabajo del Consejo de Localidad en la elaboración de los primeros lineamientos de un proyecto de gobierno municipal, que servirá de base para una alternativa política para la ciudad.","Al cierre, plantearon la necesidad de agotar las instancias de diálogo, priorizar los objetivos colectivos por sobre las aspiraciones individuales y ampliar la participación de los distintos sectores del justicialismo."],
+"foto":"elecciones","arte":"ciudad",
+"origen":"https://www.elchubut.com.ar/regionales/2026-12-12-22-52-0-los-cinco-precandidatos-del-pj-de-rawson-a-la-intendencia-buscan-la-unidad"}
+],
+"descartadas":["https://www.elchubut.com.ar/regionales/2026-12-12-22-49-0-gaiman-elige-hoy-al-intendente-que-completara-el-mandato-de-dario-james","https://www.elchubut.com.ar/regionales/2026-12-12-22-44-0-con-gran-convocatoria-se-realizo-en-los-altares-la-expo-salud","https://cholilaonline.ar/2026/12/sturzenegger-celebro-regional-air.html","https://cholilaonline.ar/2026/12/revolucionan-la-pesca-en-chubut-prometen-hasta-5-000-nuevos-empleos.html","https://cholilaonline.ar/2026/12/bausili-y-caputo-dias-en-bcra.html"]}

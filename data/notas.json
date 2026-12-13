@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "pj-rawson-cinco-precandidatos-unidad",
+   "fecha": "2026-12-13T02:07:19-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Los cinco precandidatos del PJ a la intendencia de Rawson buscan una candidatura de unidad",
+   "bajada": "Se reunieron en el Consejo de Localidad y plantearon agotar el diálogo de cara a las municipales del 21 de marzo de 2027.",
+   "cuerpo": [
+    "Pablo Muñoz, Natalia Tejada, Marcelo Griffiths, Juan López y José Banuera, precandidatos a la intendencia de Rawson, participaron de un encuentro en el Consejo de Localidad del PJ. Allí expusieron sus propuestas y analizaron la posibilidad de construir una candidatura de consenso para las elecciones municipales del 21 de marzo de 2027.",
+    "Cada aspirante presentó los lineamientos de su propuesta y su visión de gobierno. También destacaron el trabajo del Consejo de Localidad en la elaboración de los primeros lineamientos de un proyecto de gobierno municipal, que servirá de base para una alternativa política para la ciudad.",
+    "Al cierre, plantearon la necesidad de agotar las instancias de diálogo, priorizar los objetivos colectivos por sobre las aspiraciones individuales y ampliar la participación de los distintos sectores del justicialismo."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "massoni-camioneros-trelew-frente",
+   "fecha": "2026-12-13T02:07:18-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Massoni se reunió con Camioneros de Trelew y no descartó que el GEN integre un frente electoral",
+   "bajada": "El candidato a intendente de Trelew por el GEN dialogó con trabajadores y dirigentes del gremio y con referentes del partido CET.",
+   "cuerpo": [
+    "Federico Massoni, candidato a intendente de Trelew por el GEN, mantuvo un encuentro con trabajadores y dirigentes del Sindicato de Camioneros, seccional Trelew, y con referentes del Partido de la Cultura, la Educación y el Trabajo (CET), dentro de una serie de conversaciones sobre la realidad laboral y política de la ciudad.",
+    "Massoni calificó la reunión como «extremadamente importante» y destacó la posibilidad de intercambiar opiniones directamente con los trabajadores: «Creo que es el punto más grave que está sufriendo hoy la ciudad de Trelew», expresó. También dijo que habla con el titular del gremio, Jorge Taboada, para buscar coincidencias.",
+    "En el plano electoral, no descartó que el GEN participe de un frente político para los comicios de 2027. Valoró los movimientos dentro del justicialismo y mencionó al exintendente de Comodoro Rivadavia Juan Pablo Luque como posible candidato a gobernador."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "lla-pactos-karina-milei-chubut-treffinger",
+   "fecha": "2026-12-13T02:07:17-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Tensión en La Libertad Avanza por los acuerdos con gobernadores: la mirada se traslada a Chubut",
+   "bajada": "Tras la decisión de no presentar candidato propio en Neuquén, crece la inquietud en el partido libertario por un posible entendimiento con Ignacio Torres que dejaría sin respaldo nacional a César Treffinger.",
+   "cuerpo": [
+    "La estrategia electoral de Karina Milei para 2027 abrió un frente de tensión interna en La Libertad Avanza. La secretaria general de la Presidencia resolvió no competir con candidato propio a gobernador en Neuquén, para priorizar la relación con Rolando Figueroa, y con eso frustró a último momento las aspiraciones de la senadora Nadia Márquez.",
+    "El caso neuquino encendió alarmas entre los dirigentes provinciales que vienen armando estructuras locales, y la atención ahora pasa a Chubut. Allí el gobernador Ignacio Torres adelantó las elecciones provinciales al 21 de marzo y el plazo para inscribir alianzas vence el 21 de diciembre.",
+    "Un eventual acuerdo entre la Casa Rosada y el mandatario del PRO dejaría sin margen la candidatura a gobernador del diputado nacional César Treffinger, cuyo entorno ya manifestó en reserva su malestar ante la posibilidad de perder el apoyo nacional.",
+    "Desde la conducción libertaria insisten en que cada distrito se resuelve caso por caso, mientras se negocian esquemas conjuntos con gobernadores aliados de varias provincias."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "milei-g20-miami-agenda",
    "fecha": "2026-12-13T01:06:51-03:00",
    "sec": "nacionales",
@@ -215,8 +262,7 @@
     "Los afectados denunciaron fallas en los controles y cuestionaron la organización y el operativo de seguridad. Mientras se jugaba la final, cientos de personas seguían en los alrededores con su entrada en la mano."
    ],
    "arte": "cancha",
-   "tema": "Final de River",
-   "lugar": "lead"
+   "tema": "Final de River"
   },
   {
    "id": "karting-valle-ultima-fecha-trelew",
@@ -1310,51 +1356,6 @@
    ],
    "arte": "cancha",
    "tema": "Hockey"
-  },
-  {
-   "id": "trevelin-abigeato-allanamientos-carne",
-   "fecha": "2026-12-12T06:06:24-03:00",
-   "sec": "policiales",
-   "ciudad": "Trevelin",
-   "titulo": "Seis allanamientos por abigeato en Trevelin y la zona rural: secuestraron unos 150 kilos de carne",
-   "bajada": "La Policía del Chubut incautó carne vacuna, ovina y de jabalí, cuchillos y municiones en un operativo por faena clandestina.",
-   "cuerpo": [
-    "La investigación comenzó con una denuncia por abigeato en la Estancia Río Frío, donde personas desconocidas habrían faenado un animal bovino para luego despostarlo. Las tareas investigativas permitieron vincular el hecho con un hombre mayor de edad, imputado por el robo de ganado, a quien detectaron transportando carne del ilícito.",
-    "Con esos datos, los efectivos realizaron seis allanamientos simultáneos desde las 6 de la mañana: tres en el ejido urbano de Trevelin y los demás en Los Cipreses, Aldea Escolar y un establecimiento rural. Estuvieron a cargo de la División de Investigaciones Rurales, bajo la supervisión del comisario mayor Jorge Calderero, con apoyo de la División Policial de Investigaciones y de la Comisaría Distrito Trevelin.",
-    "Se secuestraron unos 150 kilos de carne vacuna, ovina y de jabalí, bolsas con distintos cortes, agendas con anotaciones que podrían aportar datos a la causa, cuchillos y elementos de corte presuntamente usados para la faena, y municiones de distintos calibres."
-   ],
-   "arte": "valle",
-   "tema": "Abigeato"
-  },
-  {
-   "id": "trelew-detenido-dos-robos-viviendas",
-   "fecha": "2026-12-12T05:06:25-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: detuvieron a un hombre de 35 años acusado de robar en dos viviendas del centro",
-   "bajada": "Dos policías en bicicleta lo interceptaron cuando escapaba con computadoras y otros objetos.",
-   "cuerpo": [
-    "Un hombre de 35 años, conocido en el ámbito delictivo local, fue detenido la noche del miércoles en Trelew, acusado de entrar a dos viviendas del radio céntrico cuando sus moradores no estaban. Los hechos ocurrieron en calle Pellegrini al 700 y en A. P. Bell al 800.",
-    "En la casa de A. P. Bell, la dueña notó al volver que habían ingresado por un ventanal. Minutos después de las denuncias, una pareja de policías en bicicleta lo detuvo en Ameghino Norte y avenida Colombia, cerca de las 22.",
-    "Le secuestraron dos computadoras portátiles, dos mouses inalámbricos, un auricular, un parlante y un mazo de cartas. El caso quedó en jurisdicción de la Seccional Primera."
-   ],
-   "arte": "noche",
-   "tema": "Seguridad"
-  },
-  {
-   "id": "crucero-majestic-princess-puerto-madryn",
-   "fecha": "2026-12-12T05:06:24-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El crucero Majestic Princess llegó a Puerto Madryn con más de 3.400 pasajeros",
-   "bajada": "El buque amarró en el Muelle Piedra Buena y es uno de los más grandes de la temporada 2026/2027. Volverá a Chubut el 2 de enero.",
-   "cuerpo": [
-    "El Majestic Princess amarró este viernes a las 9 de la mañana en el lado sur del Muelle Comandante Luis Piedra Buena, en Puerto Madryn. Llegó desde Montevideo con 3.481 pasajeros y 1.290 tripulantes a bordo, y tenía previsto zarpar a las 18 rumbo a las Islas Malvinas.",
-    "Con 330 metros de eslora, es una de las embarcaciones de mayor porte que pasarán por la provincia en la temporada de cruceros 2026/2027. La Administración Portuaria de Puerto Madryn coordinó la recepción.",
-    "Desde el Gobierno provincial remarcaron que estas visitas fortalecen el posicionamiento de Chubut en los itinerarios internacionales y dinamizan el comercio, la gastronomía, el transporte y los servicios turísticos. El buque regresará el 2 de enero de 2027."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
