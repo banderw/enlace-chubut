@@ -1,85 +1,68 @@
 {
  "notas": [
   {
-   "id": "torres-no-convencional-cuadrilla-eeuu-clinica-petroleros",
+   "id": "ferrero-gano-elecciones-gaiman",
    "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Petróleo",
-   "titulo": "Torres: una primera cuadrilla de petroleros de Comodoro viajará a EE. UU. para capacitarse en no convencional",
-   "bajada": "El gobernador confirmó el avance del desarrollo no convencional en la Cuenca del Golfo San Jorge, con una inversión superior a los USD 1.000 millones, e inauguró la nueva clínica del Sindicato del Petróleo.",
-   "cuerpo": [
-    "En el marco del Día del Petróleo, el gobernador Ignacio Torres confirmó que avanza el desarrollo de hidrocarburos no convencionales en la Cuenca del Golfo San Jorge, a partir de los resultados que obtuvo Pan American Energy en la formación D-129.",
-    "El mandatario anunció que una primera cuadrilla de trabajadores petroleros de Comodoro Rivadavia viajará a Estados Unidos para adquirir los conocimientos técnicos que requiere esta nueva etapa productiva. Según explicó, el proyecto contempla una inversión superior a los USD 1.000 millones.",
-    "Durante la jornada, Torres también inauguró la nueva Clínica del Sindicato del Petróleo y Gas Privado del Chubut, ubicada en la zona sur de Comodoro, y recorrió sus instalaciones junto a autoridades provinciales, municipales, sindicales y empresariales, entre ellas el intendente Othar Macharashvili, el ministro de Hidrocarburos Federico Ponce, el secretario general del gremio Jorge \"Loma\" Ávila y directivos de Pan American Energy.",
-    "En su discurso, el gobernador destacó el Acuerdo para la Reconversión de la Concesión Cerro Dragón, aprobado por la Ley XVII N° 160. \"La recuperación terciaria es el puente que permite estabilizar y recuperar producción hasta que el no convencional comience a desarrollarse, porque hoy ya no es una expectativa sino una realidad\", expresó, y remarcó que serán trabajadores comodorenses quienes integren la primera cuadrilla que se capacitará en el exterior."
-   ],
-   "foto": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "petroleo",
-   "lugar": "lead",
-   "origen": "https://cholilaonline.ar/2026/12/petroleo-no-convencional-chubut-inversion-eeuu.html"
-  },
-  {
-   "id": "morena-chiquichano-campeona-argentina-boxeo",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Boxeo",
-   "titulo": "Morena Chiquichano, del Club de Boxeo Rawson, es campeona argentina juvenil",
-   "bajada": "La boxeadora ganó la final hasta 54 kilos, fue elegida la mejor del torneo y Chubut cerró el Campeonato Argentino Femenino con cuatro medallas.",
-   "cuerpo": [
-    "El boxeo femenino de Chubut tuvo una actuación sobresaliente en el Campeonato Argentino Femenino de las categorías Juveniles y Mayores, disputado en la sede de la Federación Argentina de Box, en Buenos Aires. La delegación provincial, con cuatro representantes, volvió con cuatro medallas.",
-    "La figura fue Morena Chiquichano, del Club de Boxeo Rawson, que se impuso a la entrerriana Uma Moledo por RSC en el tercer asalto de la final de Juveniles hasta 54 kilos. Con ese triunfo conquistó el título argentino y el cinturón, y además el jurado la eligió como la mejor boxeadora juvenil del campeonato.",
-    "Su hermana Rebecca llegó a la final de Juveniles hasta 57 kilos y se quedó con la medalla de plata tras caer ante la mendocina Melanie Acevedo. También hubo plata para Milagros González, de Esquel, en Mayores hasta 57 kilos: ganó tres peleas y perdió la final ante la mendocina Delfina Arancibia. Fue su última presentación en un Nacional como amateur, ya que apunta a dar el salto al profesionalismo en 2027.",
-    "La cosecha provincial se completó con Nazarena Roca, del Team Arévalo de Rawson."
-   ],
-   "foto": "mujeres",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-13-18-11-0-morena-chiquichano-campeona-argentina-y-gran-figura-del-torneo"
-  },
-  {
-   "id": "copa-de-campeones-hockey-chenque-germinal-calafate",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Hockey",
-   "titulo": "Germinal, Chenque y Calafate ganaron la primera Copa de Campeones de hockey",
-   "bajada": "El torneo reunió a veinte equipos del Valle del Chubut y de la Asociación Austral en Bigornia Club de Rawson.",
-   "cuerpo": [
-    "La Asociación de Hockey del Valle del Chubut y la Asociación Austral de Hockey disputaron durante el fin de semana la primera edición de la Copa de Campeones 2026, con veinte equipos y diez encuentros en dos jornadas en las instalaciones de Bigornia Club, en Rawson.",
-    "La propuesta nació del trabajo conjunto de ambas instituciones para crear un nuevo espacio de encuentro entre los clubes de sus campeonatos oficiales. Se enfrentaron los equipos que terminaron primeros en cada torneo, en todas las divisiones, e incluyó la categoría Caballeros Menores para acompañar el crecimiento del hockey masculino formativo.",
-    "En las categorías mayores, que se jugaron el domingo, Master Black se quedó con Mamis/Veteranas, Germinal con Caballeros (3 a 1 a Náutico Rada Tilly) y Chenque con Intermedia, por penales. En la última final, Calafate RC ganó el título de Primera Damas en definición por penales ante Puerto Madryn RC.",
-    "Los organizadores la consideraron una prueba piloto con la mirada puesta en un futuro torneo de integración entre ambas asociaciones."
-   ],
-   "foto": "mujeres",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428718/deportes/chenque_germinal_y_calafate_ganaron_la_primera_copa_de_campeones"
-  },
-  {
-   "id": "aberasturi-renuncio-gaiman-futbol-club",
-   "sec": "deportes",
    "ciudad": "Gaiman",
-   "tema": "Fútbol local",
-   "titulo": "Isaías Aberasturi renunció a la dirección técnica de Gaiman Fútbol Club",
-   "bajada": "El entrenador, dos veces campeón de la Liga del Valle con Defensores de La Ribera, dirigió al club solo en el Clausura 2026.",
+   "tema": "Elecciones Gaiman",
+   "titulo": "Raúl Ferrero ganó la elección de Gaiman con el 55,91% y completará el mandato",
+   "bajada": "El candidato de Despierta Chubut reunió 1.712 votos y superó por 852 a Carlos Huentelaf, de Familia Chubutense, según el escrutinio provisorio de 18 de las 21 mesas.",
    "cuerpo": [
-    "Isaías Aberasturi presentó el sábado su renuncia como director técnico del primer equipo de Gaiman Fútbol Club, al que había dirigido únicamente en el Torneo Clausura 2026, tras su paso por Deportivo Roca.",
-    "Con la salida, Gaiman deberá buscar un nuevo entrenador. No es el único: Huracán, Juan Manuel de Rosas y Deportivo Roca también están sin técnico, y en Independiente y Racing no está confirmada la continuidad de Walter Dencor y Andrés Price, respectivamente.",
-    "Seguirían Juan Cugura en Germinal, flamante campeón; Juan Samso en el CEC, campeón del Apertura y subcampeón del Clausura; Mario Williams en Defensores de La Ribera y, probablemente, Jaime Giordanella en Dolavon, clasificado al Regional. Los clubes consultados dijeron que retomarán el tema después de las fiestas."
+    "Raúl Omar Ferrero se impuso este domingo en las elecciones municipales de Gaiman y continuará al frente de la Intendencia hasta el 10 de diciembre de 2027, para completar el mandato que quedó inconcluso. Con el 85,71% de las mesas escrutadas, obtuvo 1.712 votos, el 55,91% del total.",
+    "Segundo quedó Carlos Eduardo Huentelaf, de Familia Chubutense, con 860 votos (28,09%). Más atrás se ubicaron Diego Damián Brunt, de Chubut Somos Todos, con 233 votos (7,61%), y Wanda Marlén Rodríguez, de Renovación y Desarrollo, con 106 (3,46%). Estaban habilitados para votar 6.784 electores en 20 mesas distribuidas en cuatro escuelas, más una para extranjeros en el Concejo Deliberante.",
+    "Al final de la jornada estuvo presente el gobernador Ignacio Torres, que acompañó los festejos. El recuento definitivo comenzará el martes 15 en el Concejo Deliberante de Gaiman.",
+    "Ferrero destacó que la campaña se desarrolló en buenos términos y que la votación transcurrió con normalidad. Huentelaf reconoció el resultado, felicitó al ganador y confirmó que volverá a competir por Familia Chubutense en la elección del 21 de marzo, en la que los vecinos elegirán intendente y concejales para un período de cuatro años."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": "elecciones",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "valle",
+   "lugar": null,
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-19-58-0-raul-ferrero-gano-las-elecciones-en-gaiman-y-completara-el-mandato-de-dario-james"
+  },
+  {
+   "id": "valle-chico-esquel-elecciones-junta-vecinal",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Juntas vecinales",
+   "titulo": "Valle Chico, en Esquel, eligió su junta vecinal: ganó la lista de Belén Curaqueo",
+   "bajada": "El municipio acompañó la elección barrial, en la que la lista ganadora superó a la encabezada por Soraya Olivera, que obtuvo 61 votos.",
+   "cuerpo": [
+    "Los vecinos de Valle Chico, en Esquel, votaron para renovar su junta vecinal en una elección con dos listas. La ganadora fue la encabezada por Belén Curaqueo. La Lista Nº 10, de color celeste, que lideraba Soraya Olivera, reunió 61 votos (46,21%), y se registraron 4 votos nulos (3,03%).",
+    "Durante la jornada estuvieron presentes el secretario de Intendencia, Juan Ripa, y el director de Juntas Vecinales, Gastón Escobar, que acompañaron el desarrollo de los comicios.",
+    "El intendente Matías Taccetta felicitó a la lista ganadora y agradeció a los vecinos que participaron: \"Estos espacios son fundamentales para construir entre todos el barrio que queremos\". Agregó que el municipio seguirá trabajando junto a los vecinos para transformar Valle Chico."
+   ],
+   "foto": "esquel",
+   "arte": "cordillera",
+   "origen": "https://cholilaonline.ar/2026/12/esquel-el-municipio-acompano-las-elecciones-en-valle-chico-que-tuvieron-como-ganadora-a-belen-curaqueo.html"
+  },
+  {
+   "id": "racing-trelew-pelota-paleta-cena-fin-de-ano",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Pelota paleta",
+   "titulo": "Los pelotaris de Racing de Trelew despidieron el año con una cena y un trinquete renovado",
+   "bajada": "La disciplina del club celebró una temporada de logros deportivos e institucionales, con la renovación del trinquete como uno de los hitos.",
+   "cuerpo": [
+    "La pelota paleta de Racing Club de Trelew realizó una cena entre sus pelotaris para despedir un año cargado de éxitos deportivos e institucionales.",
+    "Entre los grandes logros de la temporada se destaca la renovación del trinquete donde se practica la disciplina, que cambió sobre todo sus colores y ahora permite televisar los encuentros.",
+    "En un clima familiar, los racinguistas compartieron el momento con la esperanza de afrontar un 2027 aún mejor."
+   ],
+   "foto": "fiesta",
    "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-13-18-44-0-isaias-aberasturi-dejo-la-direccion-tecnica-de-gaiman-fc"
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-13-19-30-0-los-pelotaris-de-racing-club-de-trelew-despidieron-el-ano"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428720/deportes/despues_de_25_anos_cipolletti_vuelve_a_la_primera_nacional",
-  "https://www.diariojornada.com.ar/428719/deportes/doblete_de_lautaro_martinez_en_el_empate_de_inter_con_torino",
-  "https://www.elchubut.com.ar/regionales/2026-12-13-18-7-0-bomberos-de-dolavon-capacitaron-a-grupos-scouts",
-  "https://www.elchubut.com.ar/regionales/2026-12-13-18-2-0-el-issys-continua-ampliando-sus-propuestas-de-alfabetizacion-digital-en-chubut",
-  "https://canal12web.com/concluyo-la-primera-copa-de-campeones-de-hockey-de-chubut-canal-12-transmitio-el-cruce-de-australes-y-valletanos/",
-  "https://cholilaonline.ar/2026/12/rige-el-20-de-descuento-en-diciembre-por-el-pago-anticipado-de-impuestos-municipales-2.html",
-  "https://cholilaonline.ar/2026/12/ragnarok-llego-por-primera-vez-a-rawson-con-mas-de-80-combates-y-delegaciones-de-distintos-puntos-del-pais.html",
-  "https://cholilaonline.ar/2026/12/fuga-y-choque-multiple-menores-en-moto-chocan-patrullero-y-3-autos.html"
+  "https://www.diariojornada.com.ar/428723/politica/ferrero_se_impuso_en_las_elecciones_de_gaiman",
+  "https://www.diariojornada.com.ar/428721/deportes/alianza_de_cutral_co_volvio_a_golear_a_escorpion_y_jugara_por_el_ascenso_al_federal_a",
+  "https://www.elchubut.com.ar/nota/2026-12-13-19-50-0-cipolletti-derroto-a-olimpo-y-ascendio-a-la-primera-nacional",
+  "https://www.elchubut.com.ar/nota/2026-12-13-19-15-0-germinal-se-quedo-con-la-copa-de-campeones-y-cerro-un-gran-ano",
+  "https://canal12web.com/raul-ferrero-gano-en-gaiman-con-casi-60-de-los-votos-y-torres-lo-acompano-en-los-festejos/",
+  "https://canal12web.com/el-rotundo-triunfo-de-ferrero-en-gaiman-le-dio-el-primer-festejo-a-torres-esperando-la-campana-provincial/",
+  "https://canal12web.com/gaiman-ferrero-celebro-el-triunfo-y-destaco-el-desarrollo-de-una-campana-en-buenos-terminos/",
+  "https://canal12web.com/torres-destaco-que-el-triunfo-de-ferrero-representa-la-continuidad-de-la-forma-de-hacer-politica-de-dario-james/",
+  "https://cholilaonline.ar/2026/12/locura-millonaria-andrada-confeso-su-amor-por-river-tras-el-titulo.html",
+  "https://cholilaonline.ar/2026/12/morena-chiquichano-campeona-argentina-boxeo-chubut.html",
+  "https://cholilaonline.ar/2026/12/cumbre-al-rojo-vivo-xi-jinping-llego-a-miami-y-vera-a-trump.html"
  ]
 }
