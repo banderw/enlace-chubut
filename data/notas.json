@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "esquel-manipulacion-alimentos-nueva-fecha",
+   "fecha": "2026-12-13T00:07:16-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Unos 240 vecinos se capacitaron en manipulación de alimentos en Esquel y habrá una nueva fecha",
+   "bajada": "El curso se dictó en el Centro Cultural Melipal y se repetirá antes de fin de año, mientras el Municipio actualiza la normativa local.",
+   "cuerpo": [
+    "Alrededor de 240 personas participaron en Esquel de una capacitación sobre manipulación segura de alimentos en el salón Walter Cristiani del Centro Cultural Melipal, que incluyó un examen. Ya está confirmada una nueva edición, abierta a toda la comunidad, antes de fin de año.",
+    "La propuesta estuvo dirigida a trabajadores de comercios, emprendimientos y locales gastronómicos, y también a quienes buscan empleo en el rubro, donde acreditar conocimientos de higiene y bromatología es indispensable.",
+    "En paralelo, la Municipalidad de Esquel revisa y actualiza la normativa local sobre manipulación de alimentos, con el objetivo de modernizar las disposiciones, agilizar los trámites y reforzar los controles bromatológicos."
+   ],
+   "arte": "ciudad",
+   "tema": "Esquel"
+  },
+  {
+   "id": "deportivo-madryn-federal-basquet-final",
+   "fecha": "2026-12-13T00:07:15-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn venció a Federación Deportiva y ambos finalistas ya jugarán el Federal de básquet",
+   "bajada": "Madryn ganó 63-52 y Gimnasia de Comodoro superó a Brown: los dos aseguraron su lugar en el próximo Federal y se medirán por el título el domingo.",
+   "cuerpo": [
+    "En el cuadrangular entre los mejores equipos de Comodoro Rivadavia y Puerto Madryn, Deportivo Madryn derrotó a Federación Deportiva por 63 a 52. Jonathan Basualdo anotó 19 puntos y Nicolás Rodríguez 18 para el campeón de ABECh; en el local se destacó Juan Ignacio Cárdenas, con 16.",
+    "En el primer turno Gimnasia de Comodoro había vencido a Brown por 97 a 93. Con estos resultados, los dos ganadores acceden a la final y ya lograron la clasificación al próximo Federal de Básquet, de tercera categoría.",
+    "El domingo, desde las 17, los perdedores jugarán el tercer y cuarto puesto, y a las 21 se disputará la final, también en la cancha de Federación Deportiva."
+   ],
+   "arte": "cancha",
+   "tema": "Básquet"
+  },
+  {
+   "id": "ruta-4-intransitable-telsen",
+   "fecha": "2026-12-13T00:07:14-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "La Ruta Provincial 4 está intransitable entre Puerto Madryn, Sierra Chata y Telsen",
+   "bajada": "Protección Ciudadana informó que hay agua y barro sobre la calzada y que la restricción rige para todo tipo de vehículos hasta nuevo aviso.",
+   "cuerpo": [
+    "La Subsecretaría de Protección Ciudadana del Chubut informó el sábado 12 de diciembre, a las 21:15, que la Ruta Provincial 4 se encuentra intransitable para todo tipo de vehículos por la acumulación de agua sobre la calzada y sectores con barro.",
+    "Los tramos afectados son Sierra Chata-Telsen y Puerto Madryn-Telsen, y la medida seguirá vigente hasta nuevo aviso. Para consultas, el organismo habilitó el 0800-666-2447."
+   ],
+   "arte": "ruta",
+   "tema": "Estado de rutas"
+  },
+  {
+   "id": "pecom-allanamiento-incendio-arroyo-la-mata",
+   "fecha": "2026-12-13T00:07:13-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Allanaron una planta de PECOM e investigan si el incendio fue intencional",
+   "bajada": "El fiscal jefe de Comodoro, Cristian Olazábal, confirmó que una de las hipótesis es que el fuego haya sido provocado y que avanza una causa ambiental por el derrame al arroyo La Mata.",
+   "cuerpo": [
+    "La Justicia realizó un allanamiento en una planta de PECOM y recolectó elementos para determinar cómo se inició el incendio ocurrido días atrás. El fiscal jefe de Comodoro Rivadavia, Cristian Olazábal, explicó que una de las hipótesis bajo análisis es que el siniestro haya sido intencional.",
+    "Según detalló, hay dos líneas de investigación en paralelo: una en la Justicia ordinaria, para establecer el origen del fuego, y otra a cargo de la Unidad Fiscal de Delitos contra el Ambiente y Maltrato Animal, que busca determinar las consecuencias ambientales y las eventuales responsabilidades de la empresa. Esta última se inició de oficio al saberse que los líquidos usados para apagar el incendio escurrieron por el arroyo La Mata hasta llegar al mar.",
+    "Se tomaron muestras con intervención de los municipios de Comodoro y Rada Tilly, y con colaboración de Prefectura Naval Argentina. Olazábal agregó que la Fiscalía pidió documentación a PECOM y espera los resultados de las pericias químicas para conocer la composición de los líquidos. Por ahora no se pudo establecer el origen del fuego ni qué sustancias estuvieron involucradas, y se analizan registros fílmicos para evaluar si hubo intencionalidad."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio PECOM",
+   "lugar": "lado"
+  },
+  {
+   "id": "torres-candidatos-vice-comodoro",
+   "fecha": "2026-12-13T00:07:12-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Torres ya definió quién lo acompañará en la fórmula y quién competirá por Comodoro",
+   "bajada": "El gobernador confirmó que tiene elegidos a su compañero o compañera de fórmula y al candidato a intendente de Comodoro Rivadavia, pero reservó los nombres por ahora.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres aseguró que su espacio ya tomó la decisión sobre quién lo acompañará en la fórmula para la Gobernación y quién será el postulante de Despierta Chubut a la intendencia de Comodoro Rivadavia, de cara a las elecciones del 21 de marzo. Los nombres se mantendrán en reserva por el momento.",
+    "Aclaró que ninguna de las dos personas proviene de la política tradicional y las describió como «profundamente comprometidas con su ciudad» y con ganas de lograr «un cambio real». También detalló que se trata de un hombre y una mujer, y que más adelante se comunicará quién competirá por la vicegobernación y quién por la intendencia.",
+    "Torres explicó que eligió esos perfiles por la necesidad de transformar la dinámica política de Comodoro, a la que definió como históricamente «vehemente y hostil» para quienes intentan involucrarse. Sostuvo que la ciudad atraviesa un cambio de paradigma y que Despierta Chubut buscará responder a esa demanda social de cambio."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
    "id": "hinchas-trelew-river-final-sin-ingresar",
    "fecha": "2026-12-12T23:06:34-03:00",
    "sec": "deportes",
@@ -271,8 +347,7 @@
     "Ahora el presidente Guillermo Krebs y la comisión directiva buscarán un nuevo entrenador para la próxima temporada del fútbol zonal."
    ],
    "arte": "cancha",
-   "tema": "Fútbol del Valle",
-   "lugar": "lado"
+   "tema": "Fútbol del Valle"
   },
   {
    "id": "smn-alerta-lluvias-domingo-13-chubut",
@@ -287,8 +362,7 @@
     "El organismo recomienda a la población mantenerse informada por los canales oficiales y seguir las actualizaciones de los avisos, ya que podrían darse períodos de lluvias intensas y actividad eléctrica."
    ],
    "arte": "noche",
-   "tema": "Alerta meteorológica",
-   "lugar": "lado"
+   "tema": "Alerta meteorológica"
   },
   {
    "id": "aguinaldo-estatales-jubilados-chubut-19-diciembre",
@@ -1278,85 +1352,6 @@
    ],
    "arte": "ciudad",
    "tema": "Talleres municipales"
-  },
-  {
-   "id": "las-plumas-replica-chubutisaurus-torres",
-   "fecha": "2026-12-12T03:07:10-03:00",
-   "sec": "turismo",
-   "ciudad": "Las Plumas",
-   "titulo": "Las Plumas ya tiene su réplica del Chubutisaurus para atraer turistas a la Meseta Central",
-   "bajada": "El gobernador Ignacio Torres y el intendente Sergio Bowman acompañaron la incorporación del dinosaurio, parte del Corredor Turístico Valle de Gondwana.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres, junto al intendente de Las Plumas, Sergio Bowman, acompañó este viernes la incorporación de una réplica del Chubutisaurus insignis, un gran dinosaurio herbívoro cuyos restos fósiles se hallaron en el centro de la provincia.",
-    "La escultura integra una iniciativa del Ministerio de Turismo para unir los atractivos paleontológicos, geológicos, naturales y culturales de las localidades del recorrido. Torres sostuvo que Chubut tiene un patrimonio paleontológico de enorme valor científico y turístico, y que se busca sumar a los pueblos del interior a un circuito que invite a recorrer la provincia \"de costa a cordillera\".",
-    "El proyecto cuenta con el asesoramiento del Museo Paleontológico Egidio Feruglio de Trelew e incluye la instalación progresiva de réplicas de dinosaurios y otras especies prehistóricas, señalética turística, espacios de interpretación y miradores.",
-    "El corredor abarca Rawson, Trelew, Gaiman, Dolavon, 28 de Julio, Dique Florentino Ameghino, Las Plumas, Los Altares, Paso de Indios, Cerro Cóndor, Paso del Sapo, Gualjaina y Esquel. El Chubutisaurus fue un saurópodo herbívoro que vivió en la Patagonia durante el Cretácico."
-   ],
-   "arte": "meseta",
-   "tema": "Valle de Gondwana"
-  },
-  {
-   "id": "trelew-pintado-285-paradas-colectivos",
-   "fecha": "2026-12-12T02:06:47-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew pinta los cordones de las 285 paradas de colectivos de la ciudad",
-   "bajada": "La Municipalidad avanza con un operativo de pintado de cordones cuneta y reparación de garitas en todas las paradas del transporte urbano.",
-   "cuerpo": [
-    "La Municipalidad de Trelew, a través de la Secretaría de Servicios Públicos y Ambiente, lleva adelante un operativo de pintado de cordones cuneta en las 285 paradas de colectivos distribuidas en toda la ciudad.",
-    "La semana pasada las cuadrillas municipales completaron los trabajos en el barrio INTA. Ahora las tareas continúan sobre la calle Perito Moreno e incluyen tanto las paradas existentes como las incorporadas con la nueva organización del transporte urbano de pasajeros.",
-    "El operativo también contempla la reparación de las garitas de espera, con intervenciones en los sectores de ascenso y descenso y en las estructuras donde aguardan los pasajeros. Los trabajos los realiza personal municipal."
-   ],
-   "arte": "ciudad",
-   "tema": "Transporte urbano"
-  },
-  {
-   "id": "faurie-desplazado-embajada-chile",
-   "fecha": "2026-12-12T01:06:57-03:00",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "titulo": "Milei desplazó al embajador Jorge Faurie en Chile tras la polémica por un buque a Malvinas",
-   "bajada": "El canciller Pablo Quirno le comunicó por teléfono que debe regresar al país; el Gobierno prevé designar a un representante de perfil político.",
-   "cuerpo": [
-    "El presidente Javier Milei decidió reemplazar al embajador argentino en Chile, Jorge Faurie. La decisión fue comunicada por teléfono por el canciller Pablo Quirno, que instruyó al diplomático para que regrese al país. Según trascendió, la notificación fue cordial, aunque sin precisiones sobre los pasos siguientes.",
-    "El relevo se conoció pocas horas después de que el canciller chileno, Francisco Pérez Mackenna, reivindicara la soberanía de su país sobre el estrecho de Magallanes y afirmara que, según los tratados, «ninguna embarcación requiere permiso para navegar» por ese paso.",
-    "Las declaraciones se refieren al buque carguero Danstar, de la naviera Easter Island, que zarpará en los próximos días desde Punta Arenas rumbo a las islas Malvinas. El Gobierno argentino sostiene que la empresa debe pedir autorización formal; la naviera respondió que solo notificará la ruta, con el objetivo de reactivar una conexión comercial interrumpida hace 15 años para abastecer al archipiélago.",
-    "En lugar de Faurie, de 74 años, el Gobierno prevé designar a un representante de perfil «político»."
-   ],
-   "arte": "ciudad",
-   "tema": "Argentina y Chile"
-  },
-  {
-   "id": "olimpiada-fisica-estudiante-rada-tilly",
-   "fecha": "2026-12-12T01:06:56-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rada Tilly",
-   "titulo": "Un estudiante de Rada Tilly se destacó en la Olimpíada Nacional de Física",
-   "bajada": "El joven de 17 años, alumno del Colegio Salesiano Dean Funes de Comodoro, integró la delegación chubutense junto a un estudiante de Esquel.",
-   "cuerpo": [
-    "Un estudiante de 17 años de Rada Tilly, que cursa la especialidad de Técnico Electromecánico en el Colegio Salesiano Dean Funes de Comodoro Rivadavia, brilló en la Olimpíada Nacional de Física. Representó a Chubut junto a un estudiante de Esquel.",
-    "Su camino comenzó cuando su docente de Física, Patricio Ángel, detectó sus aptitudes y le propuso entrenar fuera del horario de clases. «Empezamos a trabajar por fuera de las clases, con temas que normalmente no se llegan a ver», contó el alumno, que el año pasado había logrado el octavo puesto en la instancia nacional.",
-    "La final, prevista de manera presencial en Córdoba, volvió a ser virtual por inconvenientes organizativos y de financiamiento. La prueba, de 20 preguntas, abarcó dinámica, mecánica, termodinámica, óptica y electromagnetismo, con un nivel cercano al universitario pero con bases matemáticas accesibles para secundarios.",
-    "El joven planea estudiar ingeniería y en 2027 cursará su último año del secundario."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "macharashvili-pecom-analisis-paciencia",
-   "fecha": "2026-12-12T01:06:55-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Macharashvili pidió paciencia hasta tener los resultados de los análisis por el incendio en PECOM",
-   "bajada": "El intendente confirmó que ya se tomaron muestras del derrame que llegó al mar por el arroyo La Mata y que los estudios llevan tiempo.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, pidió prudencia y paciencia mientras avanzan los estudios para determinar las consecuencias ambientales del derrame de sustancias químicas que llegó al mar a través del arroyo La Mata, tras el incendio en la planta de PECOM.",
-    "El jefe comunal explicó que ya se realizaron las tomas de muestras y que se esperan los resultados de laboratorio y las contrapruebas. «Se tiene ya mucha información, falta mucha otra», dijo, y agregó que los tiempos de análisis requieren la intervención de especialistas y de distintas instituciones.",
-    "Macharashvili reconoció la preocupación de los vecinos por tener datos inmediatos, pero sostuvo que el trabajo debe hacerse «en forma seria y profesional» y pidió responsabilidad al difundir información. El Municipio, además, se presentó como querellante y promovió una denuncia penal por el derrame.",
-    "La inquietud creció este viernes por el hallazgo de un lobo marino sin vida frente al Centro de Salud del barrio Stella Maris. Intervinieron Defensa Civil, Veterinaria y Guardia Ambiental, y personal de Veterinaria retiró el cuerpo; se solicitó un informe sobre el caso."
-   ],
-   "arte": "mar",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
