@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "camarones-capacitacion-fileteado-merluza",
+   "fecha": "2026-12-13T15:07:06-03:00",
+   "sec": "ultimas",
+   "ciudad": "Camarones",
+   "titulo": "Camarones: 26 personas se capacitaron en fileteado de merluza",
+   "bajada": "La propuesta fue organizada por las secretarías provinciales de Trabajo y de Pesca, el Ministerio de Educación y el Municipio.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través de las secretarías de Trabajo y de Pesca y del Ministerio de Educación, realizó en Camarones una capacitación en fileteado de merluza, junto con la Municipalidad local. Participaron 26 personas.",
+    "El objetivo fue acercar herramientas técnicas ligadas a una de las principales actividades productivas de la localidad, ampliar las oportunidades laborales y responder a las necesidades del sector pesquero.",
+    "El secretario de Trabajo, Nicolás Zárate, destacó la importancia de sostener una agenda de formación profesional que contemple las particularidades de cada región y genere herramientas concretas para la población."
+   ],
+   "arte": "mar",
+   "tema": "Formación laboral"
+  },
+  {
+   "id": "pae-inversion-1200-millones-cerro-dragon-polimeros",
+   "fecha": "2026-12-13T15:07:05-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Pan American Energy anunció una inversión de US$ 1.200 millones para extender la vida de Cerro Dragón",
+   "bajada": "El CEO de la compañía presentó un programa de recuperación terciaria con polímeros en la inauguración de la clínica del Sindicato del Petróleo y Gas Privado. El gobernador Torres pidió en vivo al ministro Santilli acelerar el RIGI.",
+   "cuerpo": [
+    "Marcos Bulgheroni, CEO de Pan American Energy, expuso en Comodoro Rivadavia los ejes del plan para sostener la producción de Cerro Dragón, al que definió como el yacimiento convencional más grande del país, aun siendo maduro y con más de 70 años de producción. “Que sea un yacimiento maduro no quiere decir que tengamos que bajar los brazos. Nos tiene que obligar a buscar una forma diferente de hacer las cosas”, afirmó.",
+    "El empresario destacó la incorporación de tecnología —más de 40 drones, inteligencia artificial, sensores y sistemas de automatización— que permite que trabajadores que antes subían y bajaban del yacimiento a diario puedan hacer su tarea desde la ciudad. Según explicó, esa eficiencia libera recursos para perforar más pozos y alargar la vida del campo.",
+    "Además anunció un programa de recuperación terciaria mediante inyección de polímeros, con una inversión global de 1.200 millones de dólares, la instalación de 24 plantas, la perforación de 100 pozos nuevos y entre 300 y 400 intervenciones adicionales. La compañía proyecta sumar cerca de 50 millones de barriles a las reservas.",
+    "En el acto, el gobernador Ignacio Torres puso el teléfono en altavoz y le pidió al ministro de Economía, Diego Santilli, acelerar el trámite del RIGI para que la inversión avance cuanto antes. Santilli respondió que su equipo trabaja en el tema y que el trámite “está caminando lo más rápido posible”.",
+    "Torres también reclamó que se investigue y se establezcan responsabilidades por el incidente en la planta de PECOM, defendió la mesa de competitividad de la cuenca y anunció la llegada de un mamógrafo para el nuevo centro de salud del sindicato."
+   ],
+   "arte": "petroleo",
+   "tema": "Cerro Dragón",
+   "lugar": "lead"
+  },
+  {
    "id": "cinco-salas-tecnologia-educativa-interior",
    "fecha": "2026-12-13T14:07:50-03:00",
    "sec": "ultimas",
@@ -327,8 +360,7 @@
     "«Sabemos lo que significa para las familias confiarnos el viaje de sus hijos», expresó la dirección de Forma Travel, que sostuvo que su prioridad fue que el regreso se organizara con conductores que hubieran superado el control."
    ],
    "arte": "ruta",
-   "tema": "Viaje de egresados",
-   "lugar": "lead"
+   "tema": "Viaje de egresados"
   },
   {
    "id": "madryn-verano-2026-2027-playas-naturaleza",
@@ -1337,37 +1369,6 @@
    ],
    "arte": "escenario",
    "tema": "LoteFest"
-  },
-  {
-   "id": "lago-puelo-adhirio-calendario-electoral",
-   "fecha": "2026-12-12T16:07:26-03:00",
-   "sec": "politica",
-   "ciudad": "Lago Puelo",
-   "titulo": "Lago Puelo adhirió al calendario electoral y votará el 21 de marzo de 2027",
-   "bajada": "El intendente Iván Fernández firmó la adhesión: la localidad elegirá autoridades municipales junto con las provinciales.",
-   "cuerpo": [
-    "El intendente de Lago Puelo, Iván Fernández, adhirió al calendario electoral de la provincia, que fija el domingo 21 de marzo de 2027 como fecha de los comicios.",
-    "Ese día, los vecinos de Lago Puelo votarán para elegir gobernador y diputados provinciales, y también intendente y concejales de la localidad.",
-    "De esta manera, las elecciones municipales se realizarán en la misma fecha que las provinciales."
-   ],
-   "arte": "cordillera",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "gaiman-elige-intendente-domingo-13",
-   "fecha": "2026-12-12T16:07:25-03:00",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "titulo": "Gaiman elige intendente este domingo entre cuatro candidatos con boleta única de papel",
-   "bajada": "Hay 6.784 electores habilitados en 20 mesas distribuidas en cuatro escuelas, más una mesa para extranjeros.",
-   "cuerpo": [
-    "Este domingo 13 de diciembre los vecinos de Gaiman concurrirán a las urnas para elegir a su próximo intendente. Competirán cuatro candidatos en la boleta única de papel.",
-    "De izquierda a derecha, según el sorteo, la lista 160 de Chubut Somos Todos lleva a Diego Damián Brunt; la 1005 del Partido de Renovación y Desarrollo, a Wanda Marlen Rodríguez; la 502 de Despierta Chubut, a Raúl Omar Ferrero; y la 1006 de Familia Chubutense, a Carlos Eduardo Huentelaf.",
-    "La Secretaría Electoral Permanente informó que hay 6.784 electores habilitados, repartidos en 20 mesas en cuatro escuelas, además de una mesa para extranjeros en el Concejo Deliberante.",
-    "Se estima que los datos provisorios se conocerán el mismo domingo. El recuento definitivo comenzará el martes 15 en el Concejo Deliberante de Gaiman, donde se depositarán las urnas."
-   ],
-   "arte": "valle",
-   "tema": "Elecciones Gaiman"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

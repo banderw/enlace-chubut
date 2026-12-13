@@ -1,120 +1,55 @@
 {
  "notas": [
   {
-   "id": "othar-dia-petroleo-remediacion-acto",
-   "sec": "cuenca",
+   "id": "pae-inversion-1200-millones-cerro-dragon-polimeros",
+   "sec": "politica",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Día del Petróleo",
-   "titulo": "Día del Petróleo: Macharashvili reclamó remediación ambiental y unidad para sostener la cuenca",
-   "bajada": "En el acto por los 119 años del descubrimiento del petróleo, el intendente pidió que se atiendan los pasivos ambientales y convocó a políticos, empresarios y sindicalistas a construir una agenda común.",
+   "tema": "Cerro Dragón",
+   "titulo": "Pan American Energy anunció una inversión de US$ 1.200 millones para extender la vida de Cerro Dragón",
+   "bajada": "El CEO de la compañía presentó un programa de recuperación terciaria con polímeros en la inauguración de la clínica del Sindicato del Petróleo y Gas Privado. El gobernador Torres pidió en vivo al ministro Santilli acelerar el RIGI.",
    "cuerpo": [
-    "Comodoro Rivadavia conmemoró este domingo el 119° aniversario del descubrimiento del petróleo con un acto en el Centro de Jubilados y Pensionados de YPF. Participaron funcionarios, representantes de Pan American Energy, dirigentes gremiales y referentes de instituciones vinculadas con la historia petrolera. Hablaron la presidenta del centro, Ema Brogi, y el intendente Othar Macharashvili.",
-    "Durante la ceremonia se entregaron reconocimientos a Mario Díaz, Rosalía Quinteros y Ramón Casas, y hubo un homenaje a Miguel Scaruli, histórico presidente de la entidad anfitriona.",
-    "En su discurso, Macharashvili sostuvo que la actividad petrolera fue consecuencia de una decisión política nacional y planteó que la ciudad \"le dio la energía a un país\" durante 119 años sin recibir lo que corresponde. \"No me voy a quedar en el lamento\", aclaró, y pidió tener memoria de lo que la región fue, de lo que es y de lo que va a hacer.",
-    "El intendente convocó a representantes políticos, empresarios y sindicales a una agenda común para garantizar la continuidad productiva: \"No hay margen para que nos dividamos, nos fragmentemos\". También reclamó la remediación de los pasivos ambientales y un mayor acompañamiento de Nación, en el marco de la salida de YPF de las áreas maduras y la incertidumbre laboral."
+    "Marcos Bulgheroni, CEO de Pan American Energy, expuso en Comodoro Rivadavia los ejes del plan para sostener la producción de Cerro Dragón, al que definió como el yacimiento convencional más grande del país, aun siendo maduro y con más de 70 años de producción. “Que sea un yacimiento maduro no quiere decir que tengamos que bajar los brazos. Nos tiene que obligar a buscar una forma diferente de hacer las cosas”, afirmó.",
+    "El empresario destacó la incorporación de tecnología —más de 40 drones, inteligencia artificial, sensores y sistemas de automatización— que permite que trabajadores que antes subían y bajaban del yacimiento a diario puedan hacer su tarea desde la ciudad. Según explicó, esa eficiencia libera recursos para perforar más pozos y alargar la vida del campo.",
+    "Además anunció un programa de recuperación terciaria mediante inyección de polímeros, con una inversión global de 1.200 millones de dólares, la instalación de 24 plantas, la perforación de 100 pozos nuevos y entre 300 y 400 intervenciones adicionales. La compañía proyecta sumar cerca de 50 millones de barriles a las reservas.",
+    "En el acto, el gobernador Ignacio Torres puso el teléfono en altavoz y le pidió al ministro de Economía, Diego Santilli, acelerar el trámite del RIGI para que la inversión avance cuanto antes. Santilli respondió que su equipo trabaja en el tema y que el trámite “está caminando lo más rápido posible”.",
+    "Torres también reclamó que se investigue y se establezcan responsabilidades por el incidente en la planta de PECOM, defendió la mesa de competitividad de la cuenca y anunció la llegada de un mamógrafo para el nuevo centro de salud del sindicato."
    ],
    "foto": "petroleo",
    "arte": "petroleo",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428706/politica/othar_reclamo_la_remediacion_ambiental_y_convoco_a_defender_el_futuro_de_la_cuenca"
+   "origen": "https://www.diariojornada.com.ar/428711/economia/bulgheroni_anuncio_inversiones_por_us_1200_millones_y_ratifico_la_apuesta_por_el_no_convencional",
+   "lugar": "lead"
   },
   {
-   "id": "gimnasia-debuta-bcla-pinheiros",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Gimnasia (CR)",
-   "titulo": "Gimnasia de Comodoro debuta en la Champions League de las Américas ante Pinheiros",
-   "bajada": "El equipo de Pablo Favarel juega esta noche en Paysandú, Uruguay, su primer partido en la BCLA, y el lunes enfrentará a Biguá.",
-   "cuerpo": [
-    "Gimnasia y Esgrima de Comodoro Rivadavia estrena este domingo su participación en la Basketball Champions League Americas frente a Pinheiros, de Brasil. El partido se juega a las 21:10 en el estadio 8 de Junio de Paysandú, Uruguay. El lunes, el conjunto patagónico volverá a jugar ante Biguá.",
-    "Pinheiros superó el sábado a Biguá por 97-86 en su debut, con 30 puntos y seis asistencias del bahameño Domnick Bridgewater. El equipo paulista es quinto en la liga brasileña, con nueve triunfos y tres derrotas.",
-    "El entrenador Pablo Favarel contó que el plantel entrenó el sábado a la tarde y que, tras terminar su participación en la Liga Nacional, el cuerpo técnico se enfocó en el scouting de los rivales: \"Vamos a llegar de buena manera\".",
-    "La segunda ventana será en enero en San Pablo, y en febrero el Verde cerrará la fase regular ante su gente, en el estadio Socios Fundadores."
-   ],
-   "foto": "basquet",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/428707/deportes/gimnasia_debuta_en_la_bcla_frente_a_pinheiros"
-  },
-  {
-   "id": "elefante-marino-segundo-taller-plan-manejo",
+   "id": "camarones-capacitacion-fileteado-merluza",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Elefante marino",
-   "titulo": "Chubut avanza en el plan de manejo del elefante marino con un segundo taller participativo",
-   "bajada": "Unas 40 personas de distintos sectores propusieron medidas para compatibilizar la conservación de la especie con las actividades en la costa.",
+   "ciudad": "Camarones",
+   "tema": "Formación laboral",
+   "titulo": "Camarones: 26 personas se capacitaron en fileteado de merluza",
+   "bajada": "La propuesta fue organizada por las secretarías provinciales de Trabajo y de Pesca, el Ministerio de Educación y el Municipio.",
    "cuerpo": [
-    "Se realizó el segundo taller participativo multisectorial para elaborar el Plan de Manejo del Elefante Marino del Sur. La iniciativa es impulsada por el Gobierno del Chubut en el marco de la Ley Provincial XI N.º 92, que protege a la especie fuera de las áreas naturales protegidas provinciales.",
-    "A diferencia de la primera instancia, centrada en el diagnóstico, esta jornada estuvo orientada a formular propuestas concretas. El trabajo se organizó en cinco ejes: ordenamiento espacio-temporal de las actividades humanas, control y fiscalización, participación, monitoreo e investigación, y educación y comunicación.",
-    "Participaron unas 40 personas, entre ellas representantes de la Secretaría de Pesca, la Dirección de Fauna y Flora Silvestre, la Subsecretaría de Conservación y Áreas Protegidas, la Subsecretaría de Turismo, la Red de Fauna Costera, la Fiscalía Ambiental de Puerto Madryn y organizaciones del Foro para la Conservación del Mar Patagónico.",
-    "El proceso se desarrolla dentro del Programa Mar Patagónico Resiliente de ese Foro."
+    "El Gobierno del Chubut, a través de las secretarías de Trabajo y de Pesca y del Ministerio de Educación, realizó en Camarones una capacitación en fileteado de merluza, junto con la Municipalidad local. Participaron 26 personas.",
+    "El objetivo fue acercar herramientas técnicas ligadas a una de las principales actividades productivas de la localidad, ampliar las oportunidades laborales y responder a las necesidades del sector pesquero.",
+    "El secretario de Trabajo, Nicolás Zárate, destacó la importancia de sostener una agenda de formación profesional que contemple las particularidades de cada región y genere herramientas concretas para la población."
    ],
-   "foto": "elefantemarino",
-   "arte": "costa",
+   "foto": "pesca",
+   "arte": "mar",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-20-22-0-en-chubut-preparan-nuevas-medidas-para-evitar-conflictos-entre-las-actividades-humanas-y-el-elefante-marino"
-  },
-  {
-   "id": "deportivo-madryn-colon-final-ida-reducido",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn visita a Colón en la final de ida del Reducido por el ascenso",
-   "bajada": "El partido se juega esta noche a las 20 en Santa Fe; la revancha será el sábado 19 en el Abel Sastre.",
-   "cuerpo": [
-    "Deportivo Madryn juega este domingo ante Colón de Santa Fe la final de ida del Reducido de la Primera Nacional 2026, en el estadio Brigadier General Estanislao López. El encuentro comienza a las 20, lo dirige Darío Herrera y se transmite por LPF Play.",
-    "El equipo de Luis García busca su primer ascenso a la Liga Profesional, tras caer en la definición de 2025 ante Estudiantes de Río Cuarto. Llegó a esta instancia al eliminar a Atlanta en semifinales (2-1 y 1-1). Colón dejó en el camino a Tristán Suárez y le ganó a Madryn los dos cruces de la fase regular, ambos por 2-1.",
-    "En esta final por el segundo ascenso no rige la ventaja deportiva ni el gol de visitante. Si hay igualdad tras la revancha del sábado 19 de diciembre en el estadio Abel Sastre, el ganador se definirá por penales.",
-    "García analiza sostener la base titular y evalúa sumar contención en la mitad de la cancha, con Bersano, Cosi o Montagna como opciones en lugar de Juan Peinipil."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.madrynahora.com/puerto-madryn/deportivo-madryn-visita-a-colon-en-santa-fe-por-la-final-de-ida-del-reducido-792/"
-  },
-  {
-   "id": "esquel-cordon-cuneta-altos-de-la-cascada",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Obras en Esquel",
-   "titulo": "Esquel proyecta cordón cuneta y pavimento para la subida al barrio Altos de la Cascada",
-   "bajada": "La obra prevé 1.049 metros de cordón cuneta de hormigón y un plazo de 180 días corridos.",
-   "cuerpo": [
-    "El municipio de Esquel proyecta la construcción de cordón cuneta y la pavimentación de la subida al barrio Altos de la Cascada. La obra busca mejorar la circulación, la seguridad vial y la accesibilidad de los vecinos que usan el acceso a diario.",
-    "El proyecto incluye 1.049 metros de cordón cuneta de hormigón en ambas manos, tres badenes en las bocacalles y el pavimento de toda la calzada, con siete metros de ancho y sobreanchos en las curvas para el cruce de camiones recolectores y autobombas. El plazo previsto es de 180 días corridos, con un margen adicional por el clima.",
-    "Se hará en dos etapas: primero el cordón cuneta y los badenes, y después el movimiento de suelo, las bases y sub-bases granulares y la carpeta asfáltica. Podrán licitarse y ejecutarse por separado.",
-    "El anteproyecto prioriza insumos disponibles en Esquel para optimizar costos. Antes de licitar habrá que hacer un estudio de suelo para definir los espesores del pavimento."
-   ],
-   "foto": "obra",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/esquel-el-municipio-proyecta-obra-de-cordon-cuneta-y-pavimento-para-la-subida-al-barrio-altos-de-la-cascada.html"
-  },
-  {
-   "id": "cinco-salas-tecnologia-educativa-interior",
-   "sec": "ultimas",
-   "ciudad": "Gobernador Costa",
-   "tema": "Educación",
-   "titulo": "Cinco escuelas del interior de Chubut recibieron Salas de Tecnología Educativa",
-   "bajada": "Las salas llegaron a Gobernador Costa, Tecka, Río Pico y Aldea Escolar, con equipamiento para robótica, programación e impresión 3D.",
-   "cuerpo": [
-    "El Ministerio de Educación entregó cinco Salas de Tecnología Educativa a las escuelas N° 35 y N° 68 de Gobernador Costa, N° 782 de Tecka, N° 783 de Río Pico y N° 96 de Aldea Escolar. Forman parte del Programa Provincial de Innovación y Transformación Digital Educativa, con el aporte de Aluar desde 2024.",
-    "Las entregas estuvieron a cargo del subsecretario de Planeamiento y Políticas Educativas, Martín Larmeu, y del director de Tecnología Educativa, Ricardo Pavéz.",
-    "Cada sala cuenta con televisor inteligente de 43 pulgadas, notebook, tablet con teclado y lápiz, impresora 3D, UPS, sistema de sonido, cámara web y tablero eléctrico. Permite programar, diseñar piezas en 3D, hacer robótica y conectarse con estudiantes de otras escuelas.",
-    "El equipamiento se complementa con el Programa Conectar Futuro, que lleva internet a las escuelas mediante antenas satelitales Starlink."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://cholilaonline.ar/2026/12/chubut-sumo-salas-tecnologia-educativa-gobernador-costa-tecka-rio-pico-aldea-escolar.html"
+   "origen": "https://www.diariojornada.com.ar/428712/magazine/fortalecen_la_formacion_laboral_vinculada_a_la_pesca"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428701/politica/asi_votaron_los_candidatos_a_intendente_de_gaiman",
-  "https://www.diariojornada.com.ar/428709/politica/el_presidente_javier_milei_partio_rumbo_a_miami_",
-  "https://www.elchubut.com.ar/deportes/2026-12-12-21-19-0-candela-velazquez-gano-de-punta-a-punta",
-  "https://www.elchubut.com.ar/deportes/2026-12-12-21-16-0-el-futbol-femenino-comenzo-a-despedir-el-ano",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-20-25-0-sastre-puerto-madryn-es-una-de-las-ciudades-que-mayor-inversion-en-educacion-y-salud-privada-tiene-en-la-republica-argentina",
-  "https://canal12web.com/othar-exige-remediacion-ambiental-y-compromiso-productivo/",
-  "https://cholilaonline.ar/2026/12/comodoro-rivadavia-othar-exige-remediacion-ambiental-y-compromiso-productivo.html",
-  "https://cholilaonline.ar/2026/12/lluvia-de-dolares-us53-420-millones-por-agro-mineria-y-energia.html"
+  "https://www.diariojornada.com.ar/428710/deportes/arrojaron_fuegos_artificiales_durante_la_madrugada_en_el_hotel_donde_se_hospeda_madryn",
+  "https://www.diariojornada.com.ar/428705/genero/gabriela_buttner_una_docente_rural_entre_las_mejores_del_mundo",
+  "https://www.elchubut.com.ar/meseta-y-comarca/2026-12-13-14-50-0-hoy-es-el-dia-nacional-del-animador-gaucho",
+  "https://www.elchubut.com.ar/deportes/2026-12-12-21-21-0-el-handball-valletano-conocera-a-los-campeones-del-torneo-clausura",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-20-28-0-emilio-artero-presidira-el-distrito-zonal-de-la-sociedad-argentina-de-cardiologia",
+  "https://canal12web.com/othar-acompano-la-inauguracion-de-la-clinica-de-petroleros-privados-y-convoco-a-unir-esfuerzos-por-el-empleo/",
+  "https://canal12web.com/aniversario-el-fusilamiento-de-manuel-dorrego-en-navarro-y-el-inicio-de-una-fractura-irreconciliable/",
+  "https://canal12web.com/javier-milei-partio-a-miami-para-participar-de-la-cumbre-del-g20-y-reencontrarse-con-donald-trump/",
+  "https://cholilaonline.ar/2026/12/nacho-torres-llamo-diego-santilli-acelerar-rigi-anuncio-bulgheroni-cerro-dragon.html",
+  "https://cholilaonline.ar/2026/12/torres-reclamo-pecom-acelerar-rigi-mamografo-clinica-petrolera.html",
+  "https://cholilaonline.ar/2026/12/dia-nacional-petroleo-comodoro-ema-brogi-futuro-esperanza-trabajo.html",
+  "https://cholilaonline.ar/2026/12/inauguracion-clinica-de-petroleros-privados-othar.html"
  ]
 }
