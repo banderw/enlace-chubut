@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "esquel-oficialismo-campana-del-miedo-tarifaria",
+   "fecha": "2026-12-13T05:06:25-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: el oficialismo acusó a la oposición de una «campaña del miedo» por la tarifaria y el presupuesto 2027",
+   "bajada": "Concejales de Juntos por el Cambio respondieron a los cuestionamientos al proyecto de ordenanza tarifaria y al presupuesto municipal del año próximo.",
+   "cuerpo": [
+    "El concejal Rafael Crea del Blanco, presidente de la Comisión de Hacienda del Concejo Deliberante de Esquel, aseguró que «ha comenzado la campaña del miedo» y que se repite «todos los diciembres», cuando se tratan el presupuesto y la ordenanza tarifaria.",
+    "Recordó que en períodos anteriores desde la oposición hablaron de aumentos de más del 1000% en los impuestos, algo que, según dijo, no ocurrió. Y agregó que, a su entender, asustar a la gente es «una de las pocas propuestas» que tienen de cara a las elecciones del año próximo.",
+    "Crea defendió el trabajo de la comisión y las medidas de años anteriores, como la eliminación de multas por pago fuera de término y la reducción de tasas, y adelantó que seguirán en esa línea. Mencionó como ejemplo las obras en el barrio 28 de Junio y en Valle Chico, que a su juicio llegan a sectores relegados gracias a esas ordenanzas.",
+    "Por su parte, la concejal Liza Arrúa Ziesenis coincidió en las críticas a los bloques opositores y sostuvo que el rol del oficialismo es revisar las iniciativas que envía el Ejecutivo. «Hay cosas que marcar y modificaciones que hacer, y en eso estamos trabajando», afirmó."
+   ],
+   "arte": "ciudad",
+   "tema": "Tarifaria 2027"
+  },
+  {
    "id": "mural-memoria-escuela-792-trelew",
    "fecha": "2026-12-13T04:06:51-03:00",
    "sec": "ultimas",
@@ -1340,21 +1356,6 @@
    ],
    "arte": "ciudad",
    "tema": "Desarrollo Urbano Sur"
-  },
-  {
-   "id": "alerta-amarilla-tormentas-chubut-sabado",
-   "fecha": "2026-12-12T08:06:43-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Alerta amarilla por tormentas para toda la provincia de Chubut desde la noche del sábado",
-   "bajada": "El Servicio Meteorológico Nacional prevé acumulados de entre 10 y 30 milímetros, con granizo y ráfagas fuertes. La lluvia más intensa llegaría de noche y en la madrugada del domingo.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional (SMN) emitió una alerta amarilla por tormentas que alcanza a toda la provincia de Chubut durante la noche de este sábado 12 de diciembre.",
-    "En sectores de la meseta, la precordillera y el sur, las condiciones se extenderán durante la madrugada del domingo 13. Se esperan precipitaciones acumuladas de entre 10 y 30 milímetros, aunque no se descarta que puntualmente se superen esos valores.",
-    "Los fenómenos podrán venir acompañados por chaparrones intensos, caída de granizo, actividad eléctrica y ráfagas fuertes."
-   ],
-   "arte": "noche",
-   "tema": "Alerta por tormentas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
