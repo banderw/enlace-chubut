@@ -1,21 +1,30 @@
-{"notas": [
-{"id":"lla-pactos-karina-milei-chubut-treffinger","sec":"politica","ciudad":"Provincia","tema":"Elecciones 2027","lugar":"lead",
-"titulo":"Tensión en La Libertad Avanza por los acuerdos con gobernadores: la mirada se traslada a Chubut",
-"bajada":"Tras la decisión de no presentar candidato propio en Neuquén, crece la inquietud en el partido libertario por un posible entendimiento con Ignacio Torres que dejaría sin respaldo nacional a César Treffinger.",
-"cuerpo":["La estrategia electoral de Karina Milei para 2027 abrió un frente de tensión interna en La Libertad Avanza. La secretaria general de la Presidencia resolvió no competir con candidato propio a gobernador en Neuquén, para priorizar la relación con Rolando Figueroa, y con eso frustró a último momento las aspiraciones de la senadora Nadia Márquez.","El caso neuquino encendió alarmas entre los dirigentes provinciales que vienen armando estructuras locales, y la atención ahora pasa a Chubut. Allí el gobernador Ignacio Torres adelantó las elecciones provinciales al 21 de marzo y el plazo para inscribir alianzas vence el 21 de diciembre.","Un eventual acuerdo entre la Casa Rosada y el mandatario del PRO dejaría sin margen la candidatura a gobernador del diputado nacional César Treffinger, cuyo entorno ya manifestó en reserva su malestar ante la posibilidad de perder el apoyo nacional.","Desde la conducción libertaria insisten en que cada distrito se resuelve caso por caso, mientras se negocian esquemas conjuntos con gobernadores aliados de varias provincias."],
-"foto":"gobierno","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","arte":"ciudad",
-"origen":"https://cholilaonline.ar/2026/12/alarma-en-lla-por-los-pactos-de-karina-milei-ahora-miran-chubut.html"},
-{"id":"massoni-camioneros-trelew-frente","sec":"politica","ciudad":"Trelew","tema":"Elecciones 2027",
-"titulo":"Massoni se reunió con Camioneros de Trelew y no descartó que el GEN integre un frente electoral",
-"bajada":"El candidato a intendente de Trelew por el GEN dialogó con trabajadores y dirigentes del gremio y con referentes del partido CET.",
-"cuerpo":["Federico Massoni, candidato a intendente de Trelew por el GEN, mantuvo un encuentro con trabajadores y dirigentes del Sindicato de Camioneros, seccional Trelew, y con referentes del Partido de la Cultura, la Educación y el Trabajo (CET), dentro de una serie de conversaciones sobre la realidad laboral y política de la ciudad.","Massoni calificó la reunión como «extremadamente importante» y destacó la posibilidad de intercambiar opiniones directamente con los trabajadores: «Creo que es el punto más grave que está sufriendo hoy la ciudad de Trelew», expresó. También dijo que habla con el titular del gremio, Jorge Taboada, para buscar coincidencias.","En el plano electoral, no descartó que el GEN participe de un frente político para los comicios de 2027. Valoró los movimientos dentro del justicialismo y mencionó al exintendente de Comodoro Rivadavia Juan Pablo Luque como posible candidato a gobernador."],
-"foto":"reunion","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","arte":"ciudad",
-"origen":"https://www.elchubut.com.ar/regionales/2026-12-12-22-47-0-massoni-se-reunio-con-trabajadores-de-camioneros-y-abrio-la-puerta-a-un-frente-electoral"},
-{"id":"pj-rawson-cinco-precandidatos-unidad","sec":"politica","ciudad":"Rawson","tema":"Elecciones 2027",
-"titulo":"Los cinco precandidatos del PJ a la intendencia de Rawson buscan una candidatura de unidad",
-"bajada":"Se reunieron en el Consejo de Localidad y plantearon agotar el diálogo de cara a las municipales del 21 de marzo de 2027.",
-"cuerpo":["Pablo Muñoz, Natalia Tejada, Marcelo Griffiths, Juan López y José Banuera, precandidatos a la intendencia de Rawson, participaron de un encuentro en el Consejo de Localidad del PJ. Allí expusieron sus propuestas y analizaron la posibilidad de construir una candidatura de consenso para las elecciones municipales del 21 de marzo de 2027.","Cada aspirante presentó los lineamientos de su propuesta y su visión de gobierno. También destacaron el trabajo del Consejo de Localidad en la elaboración de los primeros lineamientos de un proyecto de gobierno municipal, que servirá de base para una alternativa política para la ciudad.","Al cierre, plantearon la necesidad de agotar las instancias de diálogo, priorizar los objetivos colectivos por sobre las aspiraciones individuales y ampliar la participación de los distintos sectores del justicialismo."],
-"foto":"elecciones","arte":"ciudad",
-"origen":"https://www.elchubut.com.ar/regionales/2026-12-12-22-52-0-los-cinco-precandidatos-del-pj-de-rawson-a-la-intendencia-buscan-la-unidad"}
-],
-"descartadas":["https://www.elchubut.com.ar/regionales/2026-12-12-22-49-0-gaiman-elige-hoy-al-intendente-que-completara-el-mandato-de-dario-james","https://www.elchubut.com.ar/regionales/2026-12-12-22-44-0-con-gran-convocatoria-se-realizo-en-los-altares-la-expo-salud","https://cholilaonline.ar/2026/12/sturzenegger-celebro-regional-air.html","https://cholilaonline.ar/2026/12/revolucionan-la-pesca-en-chubut-prometen-hasta-5-000-nuevos-empleos.html","https://cholilaonline.ar/2026/12/bausili-y-caputo-dias-en-bcra.html"]}
+{
+ "notas": [
+  {
+   "id": "tasa-aeroportuaria-dolarizada-chubut",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Aeropuertos",
+   "lugar": "lado",
+   "titulo": "La tasa aeroportuaria de cabotaje pasó a dólares y encarece los vuelos desde Madryn, Comodoro y Esquel",
+   "bajada": "Desde el 9 de diciembre, quienes embarcan en esos tres aeropuertos pagan 9 dólares por tramo. Trelew, concesionado a otra empresa, quedó fuera del esquema.",
+   "cuerpo": [
+    "El Gobierno nacional dispuso que la Tasa de Uso de Aeroestación (TUA) de los vuelos de cabotaje deje de estar expresada en pesos y pase a fijarse en dólares. La medida fue establecida por el Organismo Regulador del Sistema Nacional de Aeropuertos (ORSNA) y rige desde el 9 de diciembre.",
+    "Alcanza a las terminales de Puerto Madryn, Comodoro Rivadavia y Esquel: los pasajeros que embarquen allí deberán pagar 9 dólares por tramo, un cargo que se suma al precio final del pasaje. Con una cotización de referencia de $1.650 por dólar, equivale a $14.850 por persona.",
+    "En Puerto Madryn, por ejemplo, la tasa pasa de $3.963 a ese equivalente de $14.850. El aeropuerto de Trelew, en cambio, está concesionado a London Supply y quedó excluido de la dolarización; aun así, su tasa es de $16.676, más cara que la dolarizada de las otras tres terminales chubutenses."
+   ],
+   "foto": "avion",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-12-22-41-0-nacion-dolarizo-la-tasa-aeroportuaria-y-encarecio-vuelos-en-aeropuertos-de-chubut"
+  }
+ ],
+ "descartadas": [
+  "https://www.elchubut.com.ar/regionales/2026-12-12-22-43-0-figueroa-eligio-a-una-mujer-para-que-lo-acompane-en-la-formula-de-reeleccion-en-neuquen",
+  "https://www.elchubut.com.ar/regionales/2026-12-12-22-43-0-lago-puelo-adhirio-al-calendario-electoral-de-chubut-y-elegira-intendente-el-21-de-marzo",
+  "https://www.elchubut.com.ar/regionales/2026-12-12-22-42-0-municipales-de-trelew-cobran-el-sabado-el-aguinaldo",
+  "https://cholilaonline.ar/2026/12/riesgos-elecciones-presidenciales-de-2027-martin-redrado.html",
+  "https://cholilaonline.ar/2026/12/santiago-caputo-muerte-en-el-pami-santa-cruz.html",
+  "https://cholilaonline.ar/2026/12/cobertura-de-la-visita-del-papa.html",
+  "https://cholilaonline.ar/2026/12/fuerte-respaldo-regional-correa-y-evo-morales-apoyan-a-cristina-kirchner.html"
+ ]
+}

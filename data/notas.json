@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "tasa-aeroportuaria-dolarizada-chubut",
+   "fecha": "2026-12-13T03:06:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "La tasa aeroportuaria de cabotaje pasó a dólares y encarece los vuelos desde Madryn, Comodoro y Esquel",
+   "bajada": "Desde el 9 de diciembre, quienes embarcan en esos tres aeropuertos pagan 9 dólares por tramo. Trelew, concesionado a otra empresa, quedó fuera del esquema.",
+   "cuerpo": [
+    "El Gobierno nacional dispuso que la Tasa de Uso de Aeroestación (TUA) de los vuelos de cabotaje deje de estar expresada en pesos y pase a fijarse en dólares. La medida fue establecida por el Organismo Regulador del Sistema Nacional de Aeropuertos (ORSNA) y rige desde el 9 de diciembre.",
+    "Alcanza a las terminales de Puerto Madryn, Comodoro Rivadavia y Esquel: los pasajeros que embarquen allí deberán pagar 9 dólares por tramo, un cargo que se suma al precio final del pasaje. Con una cotización de referencia de $1.650 por dólar, equivale a $14.850 por persona.",
+    "En Puerto Madryn, por ejemplo, la tasa pasa de $3.963 a ese equivalente de $14.850. El aeropuerto de Trelew, en cambio, está concesionado a London Supply y quedó excluido de la dolarización; aun así, su tasa es de $16.676, más cara que la dolarizada de las otras tres terminales chubutenses."
+   ],
+   "arte": "ruta",
+   "tema": "Aeropuertos",
+   "lugar": "lado"
+  },
+  {
    "id": "pj-rawson-cinco-precandidatos-unidad",
    "fecha": "2026-12-13T02:07:19-03:00",
    "sec": "politica",
@@ -245,8 +261,7 @@
     "Torres explicó que eligió esos perfiles por la necesidad de transformar la dinámica política de Comodoro, a la que definió como históricamente «vehemente y hostil» para quienes intentan involucrarse. Sostuvo que la ciudad atraviesa un cambio de paradigma y que Despierta Chubut buscará responder a esa demanda social de cambio."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "hinchas-trelew-river-final-sin-ingresar",
@@ -1341,21 +1356,6 @@
    ],
    "arte": "mar",
    "tema": "Nado sincronizado"
-  },
-  {
-   "id": "copa-campeones-hockey-bigornia",
-   "fecha": "2026-12-12T06:06:25-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Comienza en el Club Bigornia la primera Copa de Campeones de hockey",
-   "bajada": "Veinte equipos del Valle del Chubut y de Austral se miden este sábado y domingo en diez encuentros.",
-   "cuerpo": [
-    "La Asociación de Hockey del Valle del Chubut y la Asociación Austral de Hockey organizan la primera edición de la Copa de Campeones 2026, que se juega este fin de semana en el Club Bigornia, en las categorías Juveniles y Mayores.",
-    "El formato enfrenta a los equipos que ganaron los torneos oficiales de cada asociación; donde no hay equivalencia directa, participa el segundo puesto de la categoría. Se disputarán siete contra siete, en cuatro cuartos de diez minutos.",
-    "Los organizadores la presentan como una prueba piloto para sentar las bases de un futuro torneo de integración entre ambas asociaciones. Habrá transmisión en vivo y videos resumen. El domingo se juegan finales como Mamis/Veteranas (Calafate Rugby vs. Mater Black, 10:00), Caballeros Menores (Austral vs. Valle, 11:30) y Primera Caballeros (Náutico de Rada Tilly vs. Germinal, 13:15)."
-   ],
-   "arte": "cancha",
-   "tema": "Hockey"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
