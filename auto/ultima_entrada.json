@@ -1,102 +1,87 @@
 {
  "notas": [
   {
-   "id": "gaiman-jornada-electoral-intendente",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "tema": "Elecciones Gaiman",
-   "titulo": "Gaiman votó con normalidad en la elección extraordinaria de intendente, con Boleta Única de Papel",
-   "bajada": "Las escuelas abrieron a las 8 pese a la lluvia y las mesas cierran a las 18. Cuatro fuerzas compiten por completar el mandato hasta diciembre de 2027.",
+   "id": "senguer-suspenden-permisos-agua-un-ano",
+   "sec": "ultimas",
+   "ciudad": "Gobernador Costa",
+   "tema": "Emergencia hídrica",
+   "titulo": "Suspenden por un año los nuevos permisos de uso de agua en la cuenca alta del río Senguer",
+   "bajada": "El Instituto Provincial del Agua frenó el otorgamiento de permisos de agua superficial por la sequía y las obras de derivación no autorizadas.",
    "cuerpo": [
-    "Con puntualidad y en un domingo lluvioso, abrieron a las 8 las escuelas de Gaiman para la elección extraordinaria en la que los vecinos definen quién conducirá el Ejecutivo municipal hasta diciembre de 2027. Están habilitados 6.784 electores.",
-    "El operativo de la Secretaría Electoral Permanente abarca cuatro establecimientos educativos con 20 mesas para electores nacionales, más una mesa para electores extranjeros en el edificio del Concejo Deliberante. La votación se extiende hasta las 18.",
-    "Es la primera vez que la provincia usa la Boleta Única de Papel para elegir intendente: los cuatro candidatos aparecen en una sola hoja. Compiten el intendente interino Raúl Ferrero (Despierta Chubut), Carlos Huentelaf (Familia Chubutense), Wanda Marlén Rodríguez (Renovación y Desarrollo) y Diego Brunt (Chubut Somos Todos). El Partido Justicialista no presentó candidato con sello propio.",
-    "El escrutinio definitivo está previsto para el martes y el ganador por simple mayoría asumirá antes de fin de año. Los gaimenses volverán a votar el 21 de marzo, cuando Chubut celebre sus elecciones provinciales y municipales."
+    "En el marco de la Emergencia Hídrica en Chubut, el Instituto Provincial del Agua suspendió por un año el otorgamiento de nuevos permisos de uso de agua superficial en la cuenca alta del río Senguer. La medida alcanza a los arroyos Genoa, Shaman y Apeleg, y a los afluentes del Genoa: Putrachoique, Ñirihuao o Seco y Cherque.",
+    "La resolución advierte que la disponibilidad hídrica de la zona está comprometida por la sequía, situación que se agrava por usos no autorizados y obras de derivación que afectan el escurrimiento normal. Hubo varios reclamos de productores y pobladores de Gobernador Costa, José de San Martín y Aldea Apeleg por la falta de agua.",
+    "También quedaron prohibidos los desvíos, derivaciones y captaciones sin autorización, y los responsables deberán tomar las medidas necesarias para restablecer el escurrimiento normal.",
+    "Además se conformará un Comité de Emergencia Hídrica específico para la región, como espacio de coordinación y participación de los sectores involucrados. Lo integrarán representantes de Gobernador Costa, José de San Martín y Aldea Apeleg, un productor por cada municipio o comuna rural, y representantes de la Legislatura y del Poder Ejecutivo. La resolución fue firmada por el subadministrador de Recursos Hídricos del IPA, Alejandro Panaccio."
    ],
-   "foto": "elecciones",
+   "foto": "campo",
    "arte": "valle",
-   "origen": "https://www.madrynahora.com/chubut/gaiman-vota-intendente-con-total-normalidad-en-una-eleccion-clave-para-el-mapa-politico-de-chubut/"
+   "origen": "https://www.diariojornada.com.ar/428697/magazine/por_un_ano_no_habra_nuevos_permisos_de_uso_de_agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg"
   },
   {
-   "id": "conesa-plata-posta-sudamericano-u18",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "tema": "Atletismo",
-   "titulo": "Olivia Conesa, medalla de plata y récord nacional en la posta 4x100 del Sudamericano U18",
-   "bajada": "La atleta chubutense integró el relevo argentino que fue segundo en Cuenca, Ecuador, con 45.78.",
+   "id": "madryn-allanamiento-municiones-galgo-robado",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Policiales",
+   "titulo": "Madryn: detuvieron a un hombre y secuestraron municiones y el cachorro de galgo robado",
+   "bajada": "El allanamiento fue en el barrio Mapu Ngefü, por el robo de un perro que terminó con dos jóvenes baleados en las piernas.",
    "cuerpo": [
-    "La chubutense Olivia Conesa fue parte del equipo argentino que ganó la medalla de plata en la posta 4x100 metros del 28° Campeonato Sudamericano de Atletismo U18, que se disputa en Cuenca, Ecuador.",
-    "El relevo argentino marcó 45.78, nuevo récord nacional, en una cerrada definición con Colombia, que se quedó con el oro con un récord sudamericano de 45.55. Chile fue tercero con 46.10.",
-    "El equipo argentino lo formaron Juana Echeverría, Julieta Telias (reciente récord argentino U18 de 100 metros llanos, con 11.57), Conesa, que tomó la posta en tercer lugar, y Paz Francucchi, que cerró la carrera."
+    "Personal de la DPI allanó una vivienda del barrio Mapu Ngefü, en la zona norte de Puerto Madryn, por un hecho vinculado al robo de un perro. Allí detuvieron al dueño de la casa por desobediencia y secuestraron 32 municiones calibre 9 milímetros, vainas servidas y el cachorro de galgo.",
+    "El episodio había comenzado en la madrugada del viernes, cuando a dos jóvenes de 18 y 22 años les robaron el cachorro. Ambos siguieron al sospechoso hasta una casa de la calle Gabriel Luna y desde allí les efectuaron disparos que les dieron en las piernas.",
+    "Los jóvenes fueron operados y ya se encuentran fuera de peligro."
    ],
-   "foto": "corredores",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428696/deportes/olivia_conesa_medalla_de_plata_y_otro_record_nacional_en_ecuador"
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-20-1-0-secuestraron-municiones-y-un-perro-robado-en-un-allanamiento",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg"
   },
   {
-   "id": "robledo-dino-de-bronce-gala-deporte-trelew",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Boxeo",
-   "titulo": "«Maxi» Robledo recibió el Dino de Bronce en la Gala del Deporte de Trelew",
-   "bajada": "El boxeador de 28 años, con 14 triunfos y una sola derrota, aspira a pelear por el título mundial pluma de la AMB.",
+   "id": "cereladi-punto-de-venta-diario-2027",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cereladi",
+   "titulo": "Cereladi proyecta abrir su sala de ventas todos los días de la semana en 2027",
+   "bajada": "El espacio madrynense quiere funcionar como un comercio de puertas abiertas y llegar con sus productos a los barrios.",
    "cuerpo": [
-    "El boxeador trelewense Adrián Maximiliano «Maxi» Robledo fue distinguido con el Dino de Bronce en la Gala del Deporte 2026 de Trelew, que se realizó en el Gimnasio Municipal N.º 1. Se impuso en una terna que completaron Junior Narvaes y Soledad Matthysse.",
-    "A los 28 años, Robledo tiene 14 victorias (seis por nocaut) y una derrota, y está entre los aspirantes a disputar el título mundial pluma de la Asociación Mundial de Boxeo. Este año peleó dos veces: el 30 de mayo venció por decisión unánime al tucumano Diego Alberto Ruiz.",
-    "El 15 de agosto fue la figura del festival KO a las Drogas, en el Casino Buenos Aires, donde derribó en el quinto asalto al ghanés John Laryea, hasta entonces invicto, y ganó por descalificación en el noveno. Fue una eliminatoria mundialista de la AMB y su quinto triunfo consecutivo desde la única derrota, en junio de 2024."
+    "Cereladi planea transformar su salón de ventas en un comercio con atención de lunes a viernes, por la mañana y por la tarde. Lo adelantó la coordinadora del espacio, Rosana López, al repasar los proyectos para el próximo año.",
+    "El equipo también quiere ampliar los puntos de venta y llegar a comercios barriales, para que más vecinos conozcan los productos artesanales que elaboran los operarios sin tener que ir hasta la sede. En los distintos talleres trabajan 50 operarios.",
+    "\"El año que viene lo que más queremos es abrir un poquito nuestras puertas más hacia afuera\", dijo López. Contó que, pese a que Cereladi tiene 36 años en la ciudad, mucha gente todavía no sabe que sus productos se venden o cree que solo abre el día de la feria.",
+    "Para acercarse a la comunidad, además, prevén realizar tareas en conjunto con distintas organizaciones y entidades."
    ],
-   "foto": "tenis",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.diariojornada.com.ar/428694/deportes/maxi_robledo_dino_de_bronce_y_sueno_mundialista"
-  },
-  {
-   "id": "dia-nacional-del-petroleo-comodoro-1907",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Petróleo",
-   "titulo": "Día Nacional del Petróleo: se cumplen 119 años del hallazgo en Comodoro Rivadavia",
-   "bajada": "El 13 de diciembre de 1907, una perforación que buscaba agua encontró petróleo a 540 metros y cambió la historia energética del país.",
-   "cuerpo": [
-    "Cada 13 de diciembre se recuerda en la Argentina el descubrimiento de petróleo en Comodoro Rivadavia, ocurrido en 1907 en el entonces territorio nacional de Chubut.",
-    "Por entonces Comodoro era un poblado del Golfo San Jorge con unas 50 familias. El Gobierno nacional había enviado equipos para buscar agua; las tareas empezaron en 1903 sin resultados, y una nueva perforadora llegó en 1906 y entró en actividad al año siguiente. Al alcanzar los 540 metros apareció un fluido aceitoso.",
-    "Tras recibir la noticia, el presidente José Figueroa Alcorta dispuso una reserva fiscal de cinco leguas a todo rumbo con centro en Comodoro. El general Enrique Mosconi fue luego un impulsor clave de la actividad y de la creación de YPF en 1922, la primera petrolera estatal integrada de América Latina.",
-    "Más de un siglo después, los hidrocarburos siguen siendo centrales en la matriz energética argentina."
-   ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/dia-nacional-del-petroleo-busqueda-agua-comodoro-rivadavia-1907-historia-energetica.html"
-  },
-  {
-   "id": "diputados-sesion-16-diciembre-paso-soberania-biocombustibles",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Congreso",
-   "titulo": "Diputados sesionaría el 16 de diciembre para suspender las PASO 2027 y tratar biocombustibles",
-   "bajada": "El oficialismo pidió una sesión para el miércoles a las 12 con la reforma electoral, el proyecto de defensa de la soberanía y la ley de biocombustibles.",
-   "cuerpo": [
-    "El oficialismo pidió una sesión de la Cámara de Diputados para el miércoles 16 de diciembre desde las 12. El tema central es la reforma electoral que suspende las PASO para 2027, con dictamen firmado el 2 de diciembre sin cambios y el apoyo de PRO, UCR, MID y legisladores de Neuquén, San Juan, Salta, Santa Cruz y Catamarca.",
-    "El temario incluye además el proyecto de Defensa de la Soberanía Nacional, que eleva las multas a las petroleras que operen en la Cuenca Malvina al norte del archipiélago. Su sesión del 18 de noviembre había fracasado por falta de quórum y ahora habría un principio de acuerdo con la oposición dialoguista, aunque podrían introducirse cambios de redacción.",
-    "Al final figura la ley de biocombustibles, tal como la aprobó el Senado: llevaría el corte obligatorio de biodiésel del 5% al 7,5% y luego al 10%, y el de bioetanol del 12% al 15% a un año de sancionada.",
-    "La intención es realizar una segunda sesión el martes 22 con el Presupuesto 2027, que vuelve a Diputados con cambios en el financiamiento universitario."
-   ],
-   "foto": "legislatura",
+   "foto": "artesanias",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.webp",
-   "origen": "https://www.eldiarioweb.com/2026/12/reforma-electoral-malvinas-y-biocombustibles-en-la-agenda-de-diputados/"
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-12-19-59-0-cereladi-abrira-un-punto-de-venta-diario-de-sus-productos",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg"
+  },
+  {
+   "id": "madryn-verano-2026-2027-playas-naturaleza",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Turismo",
+   "titulo": "Puerto Madryn se prepara para el verano 2026-2027 con playas, fauna y una agenda de espectáculos",
+   "bajada": "La ciudad invita a disfrutar del mar y suma recorridos por Punta Tombo, Punta Loma y Península Valdés.",
+   "cuerpo": [
+    "Puerto Madryn, Capital Nacional del Buceo y de las Actividades Subacuáticas, presenta su propuesta para el verano 2026-2027. Las playas del Golfo Nuevo cuentan con sectores de paradores y servicios, y con espacios para descansar frente al mar.",
+    "La oferta incluye kayak, snorkeling, windsurf, stand up paddle y buceo, con opciones para principiantes y expertos, además de bautismos subacuáticos, snorkeling con lobos marinos en Punta Loma y recorridos por naufragios y arrecifes artificiales.",
+    "Entre los atractivos de fauna se destacan los pingüinos de Magallanes en Punta Tombo, a unos 180 kilómetros de la ciudad, y en la Reserva Natural Estancia San Lorenzo, dentro de Península Valdés, Patrimonio Natural de la Humanidad. Allí también se pueden ver lobos y elefantes marinos, guanacos y distintas aves.",
+    "La agenda de la temporada suma espectáculos nacionales y el regreso de una de las fiestas populares más representativas de la ciudad."
+   ],
+   "foto": "playa",
+   "arte": "playa",
+   "origen": "https://www.eldiarioweb.com/2026/12/puerto-madryn-se-prepara-para-un-verano-de-playas-naturaleza-y-grande-eventos/",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-13-9-13-0-lluvias-alertas-y-cambios-de-temperatura-asi-estara-el-clima-en-chubut",
-  "https://www.elchubut.com.ar/deportes/2026-12-12-20-8-0-colon-madryn-van-por-el-primer-paso-hacia-el-sueno-del-ascenso",
-  "https://www.elchubut.com.ar/deportes/2026-12-12-20-5-0-diez-meses-despues-madryn-vuelve-al-cementerio-de-los-elefantes",
-  "https://www.elchubut.com.ar/deportes/2026-12-12-20-3-0-como-le-fue-a-madryn-y-colon-con-herrera-como-arbitro",
-  "https://canal12web.com/el-vapor-jose-menendez-el-barco-de-la-anonima-que-conectaba-los-puertos-de-la-patagonia/",
-  "https://canal12web.com/madryn-y-colon-dos-historias-y-un-mismo-sueno-el-interior-vuelve-a-tener-protagonismo-en-la-lucha-por-el-ascenso/",
-  "https://canal12web.com/todo-definido-los-equipos-argentinos-clasificados-a-la-libertadores-y-la-sudamericana-2027/",
-  "https://cholilaonline.ar/2026/12/alerta-amarilla-lluvias-tormentas-fuertes-comodoro-rivadavia-pronostico-emergencias.html",
-  "https://cholilaonline.ar/2026/12/madryn-y-gimnasia-clasificaron-al-federal-de-basquet.html",
-  "https://cholilaonline.ar/2026/12/interna-entre-caputo-y-karina-milei-listas-2027.html"
+  "https://www.diariojornada.com.ar/428695/politica/gaiman_buena_concurrencia_en_el_inicio_de_la_eleccion",
+  "https://www.eldiarioweb.com/2026/12/belgica-el-rey-felipe-acepto-la-renuncia-del-primer-ministro-de-wever/",
+  "https://canal12web.com/13-de-diciembre-dia-nacional-del-petroleo-una-fecha-que-marco-la-historia-de-comodoro-rivadavia-y-la-argentina/",
+  "https://canal12web.com/barcelona-goleo-6-0-al-malaga-y-tomo-mayor-distancia-en-la-cima-de-la-liga/",
+  "https://canal12web.com/de-el-buen-pastor-al-santa-teresita-la-memoria-solidaria-que-construyo-la-salud-en-rawson/",
+  "https://canal12web.com/tu-cara-es-la-llave-el-dia-que-mostrar-el-rostro-dejo-de-ser-una-contrasena/",
+  "https://cholilaonline.ar/2026/12/elecciones-gaiman-boleta-unica-papel-intendente-diciembre-2027.html",
+  "https://cholilaonline.ar/2026/12/cuatro-candidatos-compiten-hoy-por-la-intendencia-de-gaiman-en-chubut.html",
+  "https://cholilaonline.ar/2026/12/argentina-exporto-us19-533-millones-en-agroindustria-a-oriente.html",
+  "https://cholilaonline.ar/2026/12/las-elecciones-en-gaiman-arrancaron-con-total-normalidad-en-chubut.html"
  ]
 }
