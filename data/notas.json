@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "karting-valle-ultima-fecha-trelew",
+   "fecha": "2026-12-12T22:06:48-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "El karting del valle cierra el año con la última fecha en Trelew",
+   "bajada": "Este domingo se corre la novena fecha en el kartódromo Ingeniero Juan Albertella y se definen cuatro de las cinco categorías.",
+   "cuerpo": [
+    "Este domingo se disputará la novena y última fecha del calendario del karting del valle en el kartódromo \"Ingeniero Juan Albertella\", de la Asociación Mar y Valle, bajo la fiscalización de la Federación Chubutense de Automovilismo.",
+    "Participan las cinco categorías: Mini, 110 4T, Kayak 150, Varilleros 150 Master y Varilleros 150 Senior. Se conocerán los campeones de cuatro de ellas: Mateo Godoy ya aseguró el título en Kayak 150 y es el único piloto con el campeonato definido. La fecha otorga puntaje y medio, un factor que puede ser clave.",
+    "En 110 cc lidera Tiziano González con 165 puntos, seguido por Santino Taurelli (143) y Kevin Albarracín (124)."
+   ],
+   "arte": "cancha",
+   "tema": "Karting",
+   "sinFoto": true
+  },
+  {
+   "id": "eros-turchin-campeon-abierto-republica",
+   "fecha": "2026-12-12T22:06:47-03:00",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "titulo": "El chubutense Eros Turchin fue campeón en el Abierto de la República de tenis de mesa",
+   "bajada": "Se consagró en Todo Competidor – Llave B y fue subcampeón en Senior +24 en el torneo disputado en la Ciudad de Buenos Aires.",
+   "cuerpo": [
+    "El chubutense Eros Turchin completó una destacada actuación en el Abierto de la República 2026, que se jugó del 5 al 8 de diciembre en la Ciudad de Buenos Aires con 572 jugadores nacionales y extranjeros. Ganó Todo Competidor – Llave B y fue segundo en Senior +24.",
+    "Turchin se mudó a la Capital para estudiar y hoy, ya recibido, combina su profesión con su rol de profesor en Ferro Carril Oeste, además de seguir compitiendo para sumar puntos en el ranking nacional.",
+    "En total acumuló 10 victorias y 2 derrotas, con 39 games a favor y 9 en contra. En Todo Competidor superó en el camino al título a Agustín Baldasarri, Agustín Sierra, Fernando Tassara, Sebastián Bonanni y Federico Monti. En Senior +24 cayó en la final ante Ezequiel López Marquez."
+   ],
+   "arte": "cancha",
+   "tema": "Tenis de mesa"
+  },
+  {
+   "id": "gimnasia-gana-a-brown-pre-federal",
+   "fecha": "2026-12-12T22:06:46-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Gimnasia de Comodoro superó 97-93 a Guillermo Brown y llegó a la final del Pre Federal",
+   "bajada": "En una semifinal muy pareja en el gimnasio Diego Simón, el equipo comodorense se impuso en el tramo decisivo. Brown jugará por el tercer puesto.",
+   "cuerpo": [
+    "Guillermo Brown cayó 97 a 93 ante Gimnasia de Comodoro Rivadavia en las semifinales del Pre Federal, que se disputa en el gimnasio Diego Simón de Puerto Madryn. Con el resultado, Gimnasia aseguró su lugar en la final.",
+    "Gimnasia empezó mejor y mantuvo la iniciativa en la primera mitad, con Brown siempre cerca. En el tercer cuarto el equipo portuario ajustó su juego y pasó al frente, y llegó a los minutos finales con una ventaja de cuatro o cinco puntos. Sin embargo, en el tramo decisivo el conjunto comodorense fue más preciso y revirtió el marcador.",
+    "El máximo anotador fue Arturo Centeno Morales, de Gimnasia, con 27 puntos; Yoscar Dinza Barrientos sumó 19 y 11 rebotes. En Brown, Augusto Rossi marcó 24, Fabián Sahdi 22 y Joaquín Otier 18.",
+    "La final se juega este domingo a las 20 horas, y Brown disputará el tercer puesto desde las 17."
+   ],
+   "arte": "cancha",
+   "tema": "Básquet"
+  },
+  {
+   "id": "cerro-hermitte-cedio-aterrazamiento-medanos",
+   "fecha": "2026-12-12T22:06:45-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Cedió parte del aterrazamiento del cerro Hermitte junto al barrio Médanos",
+   "bajada": "Un movimiento en la ladera hizo ceder un sector de la obra de estabilización. Los vecinos esperan precisiones técnicas de los responsables.",
+   "cuerpo": [
+    "Un movimiento en el cerro Hermitte provocó este sábado que cediera parte de la obra de aterrazamiento ubicada junto al barrio Médanos, en Comodoro Rivadavia.",
+    "El episodio se da dos meses después de que el Municipio informara que la segunda etapa del proyecto de estabilización había alcanzado un 70% de avance en las tareas de movimiento de suelo, realizadas con maquinaria aportada por las operadoras petroleras. Según había explicado la Secretaría de Infraestructura, Obras y Servicios Públicos, al terminar esa fase estaban previstas nuevas simulaciones técnicas para medir la estabilidad de la ladera.",
+    "Vecinos del barrio, con vista directa a la zona, contaron que no observan un desmoronamiento como tal, pero sí movimientos y asentamientos del terreno, que todavía no está compactado. \"Estamos aguardando una comunicación oficial de los responsables técnicos para conocer con mayor precisión qué está ocurriendo\", indicaron."
+   ],
+   "arte": "cordillera",
+   "tema": "Cerro Hermitte"
+  },
+  {
    "id": "futbol-femenino-liga-valle-cierre-final-moreno-brown",
    "fecha": "2026-12-12T21:07:01-03:00",
    "sec": "deportes",
@@ -1295,67 +1357,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "andis-lijo-rechazo-sobreseimiento-spagnuolo",
-   "fecha": "2026-12-12T00:06:56-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "Lijo rechazó sobreseer a Spagnuolo: la causa ANDIS sigue pese a la invalidez de los audios",
-   "bajada": "El juez sostuvo que el expediente reúne pruebas independientes de las grabaciones. El presidente Milei criticó el caso en redes.",
-   "cuerpo": [
-    "El juez federal Ariel Lijo rechazó el pedido de sobreseimiento de Diego Spagnuolo, extitular de la Agencia Nacional de Discapacidad, y ratificó que la investigación por presuntas irregularidades en el organismo continúa. También desestimó el planteo de la defensa para anular las actuaciones posteriores a los audios.",
-    "La defensa se apoyó en un estudio de Gendarmería Nacional que detectó cortes, fragmentos repetidos y señales compatibles con ediciones o regrabaciones. Los peritos no pudieron confirmar que las voces fueran de Spagnuolo ni si el material fue alterado con inteligencia artificial. Por esa razón, los audios quedaron sin relevancia jurídica, pero el magistrado indicó que hay pruebas autónomas, entre ellas antecedentes periodísticos de 2024 sobre contrataciones.",
-    "El presidente Javier Milei difundió la resolución en X y defendió a su hermana Karina Milei con críticas a la prensa: «Mienten, ensucian, calumnian», escribió."
-   ],
-   "arte": "ciudad",
-   "tema": "Causa ANDIS"
-  },
-  {
-   "id": "trelew-incendio-intencional-vivienda-trabajadores",
-   "fecha": "2026-12-12T00:06:55-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: un incendio intencional dañó una vivienda cercana a la Seccional Segunda",
-   "bajada": "Arrojaron un elemento encendido por una ventana cuando no había nadie en la casa; el fuego fue controlado a tiempo.",
-   "cuerpo": [
-    "Un incendio intencional afectó una vivienda de la avenida De los Trabajadores al 600, en Trelew, cerca de la Seccional Segunda. Ocurrió alrededor de las 18:30, cuando no había ocupantes en el interior.",
-    "Según los primeros datos, desde la calle introdujeron un elemento en llamas por una ventana con rejas, que cayó sobre una pila de ropa en una habitación trasera. El fuego se sofocó con rapidez, pero el humo afectó varios ambientes y las llamas destruyeron gran parte de las pertenencias del cuarto donde comenzó.",
-    "Tras constatar que el hecho fue deliberado, las autoridades iniciaron una investigación para identificar a los autores."
-   ],
-   "arte": "humo",
-   "tema": "Incendios"
-  },
-  {
-   "id": "madryn-corte-luz-sabado-subestacion",
-   "fecha": "2026-12-12T00:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: corte de luz este sábado en Nueva Chubut, Pujol y el Parque Industrial",
-   "bajada": "El servicio se interrumpirá desde las 8 y se estima que volvería cerca de las 13, mientras la cooperativa habilita una nueva subestación.",
-   "cuerpo": [
-    "Los barrios Nueva Chubut y Pujol (ex Pujol 2) estarán sin energía eléctrica durante parte de la mañana de este sábado 12 de diciembre. El corte también alcanzará al Parque Industrial Liviano y Agroindustrial, desde la calle Costa Rica hacia el oeste, y al Parque Agroforestal, conocido como El Polígono.",
-    "Servicoop informó que la interrupción comenzará a las 8 y que la luz volvería cerca de las 13. Durante la mañana se pondrá en servicio una nueva subestación junto a la ruta A010.",
-    "Además, las cuadrillas instalarán un equipo de maniobras en el Parque Liviano, harán mantenimiento en las líneas de media tensión y realizarán trabajos preventivos en la estación transformadora Pujol. Las tareas dependen de las condiciones del tiempo.",
-    "La cooperativa recomendó desenchufar los aparatos eléctricos que puedan verse afectados y volver a conectarlos cuando regrese el servicio."
-   ],
-   "arte": "noche",
-   "tema": "Servicios"
-  },
-  {
-   "id": "diputados-sesion-16-diciembre-paso-soberania",
-   "fecha": "2026-12-11T23:06:27-03:00",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "titulo": "Diputados sesionará el miércoles 16 para tratar la eliminación de las PASO, la Ley de Soberanía y biocombustibles",
-   "bajada": "La Cámara baja convocó a una sesión especial para las 12 con la reforma electoral, el proyecto de Soberanía Nacional y el nuevo régimen de biocombustibles.",
-   "cuerpo": [
-    "La Cámara de Diputados de la Nación convocó a una sesión especial para el miércoles 16 de diciembre a las 12, a pedido del presidente del bloque de La Libertad Avanza, Gabriel Bornoroni. El temario incluye la reforma electoral, el proyecto de Soberanía Nacional y el régimen de biocombustibles.",
-    "La reforma electoral llega con dictamen de comisión firmado por 39 de los 63 integrantes, tras negociaciones con el PRO, la UCR, el MID y legisladores de Provincias Unidas. Propone suspender las PASO e incorporar la Ficha Limpia, que inhabilita para ser candidatos a quienes tengan condenas penales confirmadas.",
-    "El proyecto de Soberanía Nacional enfrenta objeciones políticas y jurídicas de la oposición y de sectores aliados, entre ellas por el Consejo de Seguridad Nacional que crearía y por las penas a quienes tengan actividades económicas vinculadas con Malvinas. Por su parte, la iniciativa de biocombustibles prorroga el marco regulatorio por 15 años y eleva los cortes obligatorios al 10% en biodiésel y al 15% en bioetanol, aunque una cámara de pymes del sector advirtió que pone en riesgo 25 plantas y unos 9.500 puestos de trabajo."
-   ],
-   "arte": "ciudad",
-   "tema": "Congreso"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
