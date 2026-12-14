@@ -1,116 +1,123 @@
 {
  "notas": [
   {
-   "id": "madryn-decomiso-35-corderos-ruta-1",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Controles rurales",
-   "titulo": "Decomisaron 35 corderos faenados que viajaban sin condiciones sanitarias por la Ruta 1",
-   "bajada": "El control se hizo el domingo a la noche a unos 15 kilómetros de barrio Solanas; el juez de Faltas ordenó destruir toda la carne.",
+   "id": "lote-fest-trelew-primera-edicion",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Lote Fest",
+   "titulo": "Lote Fest: Trelew recibió la primera edición del festival de Lotería del Chubut, con cuarteto y premios",
+   "bajada": "El encuentro se hizo en el predio del Club Huracán, con el gobernador Ignacio Torres y el intendente Gerardo Merino entre los presentes. Tendrá continuidad en otras localidades durante el verano.",
    "cuerpo": [
-    "Personal de Montada, de la División de Seguridad Rural, controlaba el domingo 13 de diciembre, cerca de las 20:15, la Ruta Provincial 1 cuando detectó una camioneta Ford Ranger que llevaba en la caja 35 corderos faenados sin las medidas sanitarias necesarias.",
-    "Los efectivos escoltaron el vehículo hasta la dependencia policial y dieron intervención a Bromatología. Junto con personal de Montada de Rawson comprobaron que el infractor, de 54 años, es propietario de un establecimiento rural sobre esa misma ruta y que los animales pertenecían a su campo.",
-    "Alrededor de las 22:20 llegó personal municipal de Bromatología y el juez de Faltas, Sergio Segovia, dispuso el decomiso de los 35 corderos y su posterior destrucción. La medida apunta a preservar la salud de la población, ya que no se conocen los controles aplicados en la faena."
+    "Trelew fue sede este domingo de la primera edición del Lote Fest, una propuesta del Instituto de Asistencia Social (IAS) – Lotería del Chubut que combina espectáculos, juegos y premios en efectivo. Se realizó en el predio del Club Huracán, con buena concurrencia de público.",
+    "Estuvieron el gobernador Ignacio Torres, el intendente Gerardo Merino y el gerente general del organismo, Damián Pieroni. Las puertas abrieron a las 19:30 y, en la programación musical, actuaron Francia 98 y Brisa Parodi. El cierre estuvo a cargo de Eugenia Quevedo y La Banda de Carlitos, que hicieron bailar al público con sus principales éxitos.",
+    "Entre los juegos, que permiten ganar hasta 10 millones de pesos, tres participantes elegidos por sorteo recibieron premios de 500 mil, 700 mil y 200 mil pesos: en total se repartieron 1,4 millones.",
+    "El Lote Fest seguirá en distintas localidades de la provincia durante la temporada de verano, con la idea de acercar espectáculos a las familias y dar lugar a artistas locales, mediante el trabajo conjunto entre el Gobierno provincial y los municipios."
    ],
-   "foto": "campo",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.madrynahora.com/chubut/decomisaron-y-ordenaron-destruir-35-corderos-en-un-control-sobre-la-ruta-provincial-1/"
+   "foto": "musica",
+   "arte": "escenario",
+   "gacetilla": true,
+   "foto_url": "https://noticias.chubut.gob.ar/uploads/179725316406ff117d-5647-463f-9a18-ce98b4bb1419.jpeg",
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/6010"
   },
   {
-   "id": "comodoro-motociclistas-huyeron-control-chocaron-patrullero",
+   "id": "luminarias-led-tiro-federal-trelew",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Servicios",
+   "titulo": "La Cooperativa Eléctrica instaló 50 luminarias LED en el barrio Tiro Federal de Trelew",
+   "bajada": "Los equipos se colocaron en calles con comercios, escuelas y paradas de transporte, para mejorar la visibilidad y la seguridad.",
+   "cuerpo": [
+    "La Cooperativa Eléctrica de Trelew completó la instalación de 50 artefactos LED en distintos sectores del barrio Tiro Federal. Se usaron equipos de 200 W sobre la calle Crucero General Belgrano y de 150 W en Gobernador Tello, Formosa, Aconcagua y Fitz Roy, en el tramo entre Crucero General Belgrano y Saavedra.",
+    "El presidente del barrio, Benardino Albeal, valoró la respuesta tras la reunión que la vecinal mantuvo con el Consejo de Administración hace un mes, cuando se pidió la mejora. Dijo estar \"agradecido con la comisión nueva de la Cooperativa Eléctrica por todo el trabajo que vienen realizando\".",
+    "Con la obra, las arterias principales de la zona, donde se concentran comercios, establecimientos educativos y paradas del transporte público, ya cuentan con iluminación LED."
+   ],
+   "foto": "electricidad",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/trelew/2026-12-14-9-5-0-la-cooperativa-instalo-50-nuevas-luminarias-led-en-el-barrio-tiro-federal"
+  },
+  {
+   "id": "condena-usurpacion-terreno-sala-salud-madryn",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Justicia",
+   "titulo": "Madryn: condenaron a un hombre por usurpar un terreno donde iba a construirse una sala de salud",
+   "bajada": "Recibió un año de prisión en suspenso por ocupar un predio del barrio Agroforestal adjudicado a una asociación de productores.",
+   "cuerpo": [
+    "Eduardo Marín recibió una condena de un año de prisión en suspenso por ocupar de forma ilegal un predio del barrio Agroforestal de Puerto Madryn, adjudicado a la Asociación de Productores del Parque Agroforestal, donde estaba prevista la construcción de una sala de salud y un salón de usos múltiples para los vecinos.",
+    "Según se probó en el juicio oral y público, el 11 de diciembre de 2024 Marín ingresó al terreno, lindero a su vivienda, y aprovechó que no tenía cerco perimetral y que los integrantes de la asociación no vivían allí. Tomó posesión de las mejoras existentes y modificó la construcción ya iniciada, para lo cual contrató a otras personas.",
+    "El predio había sido adjudicado a la asociación por la Ordenanza Municipal 9017, de 2015. La acusación estuvo a cargo del fiscal jefe Alex Williams y de la funcionaria Natalia González, que encuadraron el caso como usurpación. La jueza Patricia Reyes lo declaró responsable y le impuso además pautas de conducta durante dos años: si las incumple, la condena podría pasar a cumplirse en forma efectiva."
+   ],
+   "foto": "justicia",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-9-51-0-madryn-usurpo-un-terreno-destinado-a-una-sala-de-salud-y-fue-condenado-a-un-ano-de-prision"
+  },
+  {
+   "id": "rutas-4-y-8-habilitadas-lluvias-chubut",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Lluvias",
+   "titulo": "Rutas 4 y 8 quedaron habilitadas tras el desborde de un arroyo; Punta Tombo sigue cortada",
+   "bajada": "Las lluvias alcanzaron a toda la provincia y no hubo evacuados ni daños en infraestructura, según informó el funcionario Eduardo Pérez.",
+   "cuerpo": [
+    "Las precipitaciones llegaron a toda la provincia y afectaron caminos de la Meseta, en especial las rutas 4 y 8, donde un arroyo desbordó durante la noche. Con el trabajo de Vialidad Provincial, ambos corredores quedaron habilitados desde el mediodía, con circulación preventiva.",
+    "Eduardo Pérez indicó que en Punta Tombo se superaron los 30 milímetros y que la ruta seguía cortada al momento de la entrevista, a la espera de un relevamiento de Vialidad y de guardafaunas para evaluar su reapertura. También hubo complicaciones por nieve, granizo y lluvia en tramos de las rutas nacionales 40, 26 y 3.",
+    "Pérez vinculó las lluvias con el fenómeno de El Niño y estimó que las condiciones atípicas podrían prolongarse hasta mediados de marzo, con menor intensidad desde la segunda quincena de enero. Aclaró que no hubo personas evacuadas ni daños en edificios o infraestructura en las localidades."
+   ],
+   "foto": "lluvia",
+   "arte": "ruta",
+   "origen": "https://cholilaonline.ar/2026/12/rutas-4-y-8-habilitadas-chubut-lluvias-eduardo-perez-punta-tombo.html"
+  },
+  {
+   "id": "gimnasia-campeon-liga-pre-federal-madryn",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Básquet",
+   "titulo": "Gimnasia de Comodoro se consagró campeón de la Liga Pre Federal tras vencer 85-72 a Madryn",
+   "bajada": "El Aurinegro perdió la final, pero ya tiene asegurado su lugar en la Liga Federal 2027.",
+   "cuerpo": [
+    "Gimnasia de Comodoro Rivadavia ganó el encuentro decisivo de la Liga Pre Federal por 85 a 72 sobre El Aurinegro de Puerto Madryn y se quedó con el campeonato.",
+    "Arturo Centeno Morales fue una de las figuras del equipo comodorense, con 25 puntos y 11 rebotes. En Madryn, Nicolás Rodríguez fue el máximo anotador con 23 unidades, Carlos Pérez sumó 18 puntos y 17 rebotes, y Jonathan Basualdo aportó 16.",
+    "Pese a la derrota en la final, Madryn aseguró su participación en la Liga Federal 2027."
+   ],
+   "foto": "basquet",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/428730/deportes/madryn_perdio_la_final_pero_aseguro_su_lugar_en_la_liga_federal_2027"
+  },
+  {
+   "id": "nuevo-robo-adornos-navidenos-comodoro",
    "sec": "policiales",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales",
-   "titulo": "Huyeron en moto de un control en San Cayetano y chocaron contra un patrullero y tres autos",
-   "bajada": "Dos adolescentes intentaron evadir a la Policía en la madrugada del domingo en Comodoro Rivadavia y terminaron con una seguidilla de choques.",
+   "tema": "Robos",
+   "titulo": "Comodoro: por segunda vez en una semana, le robaron los adornos navideños a un comercio",
+   "bajada": "Las cámaras del local de Saavedra y Necochea registraron el momento; los dueños difundieron el video.",
    "cuerpo": [
-    "Un patrullero que hacía recorridas preventivas en la calle Dr. Omar Segura al 2000, en el barrio San Cayetano, vio que una de las ocupantes de una moto circulaba sin casco. Según el parte policial, al notar que el móvil se acercaba para interceptarlas, aceleraron para escapar.",
-    "Quien conducía perdió el control del manubrio e impactó contra el propio patrullero. La moto siguió su marcha, chocó contra otros dos vehículos estacionados, cruzó hacia la vereda y terminó contra un tercer auto particular.",
-    "Minutos después llegaron familiares de las adolescentes y se generaron momentos de tensión con los efectivos, lo que dificultó el operativo. Con ayuda de personal policial femenino, las dos menores fueron llevadas a la comisaría, donde recibieron asistencia médica antes de quedar a disposición de las autoridades."
+    "Un comercio de Comodoro Rivadavia sufrió por segunda vez en menos de una semana el robo de los adornos navideños de su frente. El nuevo hecho ocurrió en un local de Saavedra y Necochea, donde las cámaras de seguridad captaron a un hombre sacando parte de la decoración exterior.",
+    "Los responsables publicaron las grabaciones en redes sociales para visibilizar lo ocurrido y repudiar estos hechos. \"Indignación, no se puede decorar nada. Increíble\", escribieron.",
+    "El episodio se suma al de la madrugada del miércoles 9 de diciembre en una pastelería de avenida Kennedy al 1400, donde otro hombre quedó filmado arrancando figuras de Papá Noel y un muñeco de nieve de la vidriera. Los hechos generan malestar entre los comerciantes."
    ],
-   "foto": "policia",
+   "foto": "comercio",
    "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/428736/policiales/huyeron_en_moto_de_un_control_y_chocaron_contra_un_patrullero_y_tres_autos"
-  },
-  {
-   "id": "madryn-detenido-intento-ingreso-vivienda-moreno",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Policiales",
-   "titulo": "Detuvieron a un hombre de 31 años por un presunto intento de ingreso a una vivienda en Madryn",
-   "bajada": "Un testigo lo vio tantear el portón de una casa de la calle Mariano Moreno; la Policía lo ubicó tras un operativo cerrojo.",
-   "cuerpo": [
-    "El hecho se registró el domingo, alrededor de las 22:40, cuando una mujer pidió la presencia policial tras la advertencia de un testigo que había visto a un sujeto intentando ingresar a su domicilio. Según el reporte policial, el hombre tanteaba el manillar del portón y huyó hacia Estivariz y Piedrabuena al notar que lo observaban.",
-    "Efectivos de la Comisaría Seccional Tercera desplegaron un operativo cerrojo y detuvieron a un hombre de 31 años que coincidía con la descripción: gorra gris, pulóver beige y mochila negra.",
-    "El fiscal de turno dispuso que continúe detenido hasta la audiencia de control de detención. La Justicia investiga las circunstancias del hecho."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-14-8-41-0-detuvieron-a-un-hombre-que-habria-intentado-ingresar-a-una-vivienda-en-madryn"
-  },
-  {
-   "id": "esquel-trevelin-acuerdo-residuos-stj",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Residuos",
-   "titulo": "Esquel y Trevelin firmaron ante el Superior Tribunal un acuerdo que cierra el conflicto por los residuos",
-   "bajada": "La homologación puso fin a la disputa por el tratamiento y la disposición final de la basura que generan ambas ciudades de la cordillera.",
-   "cuerpo": [
-    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó una audiencia de homologación del acuerdo que presentaron los municipios de Esquel y Trevelin. El entendimiento pone punto final al conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos de ambas comunidades.",
-    "La propuesta fue suscripta por Taccetta, por Esquel, e Ingram, por Trevelin, en la Sala de Acuerdos del STJ. También participaron los asesores legales Nicolás Ary Pombo, por Esquel, y María Emilia Perrone, por Trevelin.",
-    "La audiencia de conciliación se convocó a pedido de las partes, en el marco de la discusión por el financiamiento y la interpretación del convenio para el tratamiento de los residuos."
-   ],
-   "foto": "limpieza",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-21-27-0-fin-del-conflicto-entre-esquel-y-trevelin-por-la-planta-de-tratamiento-de-residuos"
-  },
-  {
-   "id": "issys-alfabetizacion-digital-los-altares",
-   "sec": "ultimas",
-   "ciudad": "Los Altares",
-   "tema": "ISSyS",
-   "titulo": "El ISSyS amplía sus capacitaciones de alfabetización digital, desde Los Altares hasta el Poder Judicial",
-   "bajada": "El instituto participó de la Expo Salud en la comuna rural y sumó dos encuentros virtuales para integrantes de la Justicia.",
-   "cuerpo": [
-    "El equipo del Instituto de Seguridad Social y Seguros participó de la 5ª edición de la Expo Salud 2026, realizada por primera vez en la comuna rural de Los Altares con el lema «La ruralidad nos une, el compromiso nos mueve». En ese marco hubo una capacitación en el Punto Digital local, con jubilados, trabajadores activos, docentes, policías, agentes de Vialidad Provincial y trabajadores de la Salud.",
-    "La actividad tuvo el acompañamiento del jefe comunal, Alejandro Sandoval, y de la coordinadora del Punto Digital, Nora Maripán, y permitió reforzar la presencia del ISSyS en la Meseta.",
-    "Además, el miércoles 9 y el viernes 11 de diciembre, a las 8, se realizaron dos encuentros virtuales de alfabetización digital para todos los integrantes del Poder Judicial, junto con el área de Bienestar Organizacional del STJ y la Escuela de Capacitación Judicial."
-   ],
-   "foto": "computadora",
-   "arte": "meseta",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-21-2-0-issys-amplia-sus-propuestas-de-alfabetizacion-digital"
-  },
-  {
-   "id": "madryn-colonias-verano-exploradores-conexion",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Verano 2027",
-   "titulo": "Dos colonias de verano para chicos de 3 a 15 años arrancan en Puerto Madryn",
-   "bajada": "Exploradores del Verano empieza el 21 de diciembre y Conexión Verano Club funcionará en enero; ya hay inscripciones abiertas.",
-   "cuerpo": [
-    "Puerto Madryn tendrá dos colonias de vacaciones con propuestas de naturaleza, recreación y aprendizaje: Exploradores del Verano, para chicos de 3 a 11 años, y Conexión Verano Club, para adolescentes de 12 a 15. Ambas están abiertas a toda la comunidad.",
-    "La coordinadora general, Alejandra Garrido, explicó que Exploradores del Verano comenzará el lunes 21 de diciembre y seguirá hasta la segunda semana de febrero. Funcionará de 9 a 12, con extensión horaria posible desde las 8 y hasta las 13, con cuatro divisiones por edad y un equipo de 10 profesores. Incluye caminatas, playa, kayak, escalada y talleres de cocina, carpintería, arte y laboratorio. Su sede es la escuela CIPA.",
-    "Conexión Verano Club se desarrollará durante enero, con bicicleteadas, kayak, caminatas, natación en el mar y talleres de orientación, nudos, fogatas y habilidades para la vida cotidiana."
-   ],
-   "foto": "chicos",
-   "arte": "playa",
-   "origen": "https://canal12web.com/dos-colonias-de-verano-con-actividades-para-chicos-de-3-a-15-anos-inician-en-puerto-madryn/"
+   "origen": "https://www.diariojornada.com.ar/428741/policiales/nuevo_ataque_del_ladron_de_adornos_navidenos"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428735/policiales/ataco_el_modulo_espejo_a_pedradas_y_quedo_captado_en_camaras",
-  "https://www.diariojornada.com.ar/428737/economia/se_promulgo_la_ley_de_inviolabilidad_de_la_propiedad_privada",
-  "https://www.elchubut.com.ar/regionales/2026-12-13-21-27-0-esquel-adhirio-al-calendario-electoral-provincial-y-votara-el-21-de-marzo",
-  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-detuvieron-a-un-joven-por-una-presunta-agresion-a-su-pareja-y-luego-intento-escapar-del-hospital/",
-  "https://canal12web.com/italia-vencio-a-espana-y-conquisto-por-primera-vez-el-mundial-sub-17/",
-  "https://canal12web.com/chubut-busca-reforzar-la-prevencion-de-cuatro-enfermedades-infecciosas-durante-el-embarazo/",
-  "https://canal12web.com/buscan-intensamente-a-dos-menores-desaparecidos-en-comodoro-rivadavia/",
-  "https://cholilaonline.ar/2026/12/menores-desaparecidos-en-comodoro-rivadavia.html",
-  "https://cholilaonline.ar/2026/12/pronostico-comodoro-rivadavia-lunes-sin-lluvia-rafagas-martes-25-grados.html",
-  "https://cholilaonline.ar/2026/12/ley-propiedad-privada-desalojos-expropiaciones-ley-de-tierras.html",
-  "https://cholilaonline.ar/2026/12/horoscopo-semanal-diciembre-2026-signos.html"
+  "https://www.diariojornada.com.ar/428734/policiales/llevaba_35_corderos_de_su_propiedad_y_se_los_secuestraron",
+  "https://www.diariojornada.com.ar/428739/politica/bullrich_pidio_a_milei_mirar_la_realidad_de_la_gente_para_no_terminar_como_macri",
+  "https://www.adnsur.com.ar/nam/cafe-con-leche--pero-como-el-de-un-bar_a6b12ace4fb2f2a8cca462949",
+  "https://www.elchubut.com.ar/policiales/2026-12-14-9-32-0-rompio-el-vidrio-de-una-peluqueria-pidio-ayuda-en-una-comisaria-y-termino-detenido",
+  "https://www.elchubut.com.ar/policiales/2026-12-14-8-59-0-cayo-un-avion-ultraliviano-en-el-bolson-murio-el-piloto-y-su-acompanante-esta-en-estado-critico",
+  "https://www.eldiarioweb.com/2026/12/puerto-madryn-decomisan-corderos-faenados-de-un-productor-local/",
+  "https://www.eldiarioweb.com/2026/12/madryn-condenado-por-usurpar-un-terreno-destinado-a-una-sala-de-salud/",
+  "https://www.madrynahora.com/chubut/trelew-eugenia-quevedo-y-la-banda-de-carlitos-cerraron-la-primera-edicion-del-lote-fest/",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-condenaron-a-un-ano-de-prision-en-suspenso-a-un-hombre-por-usurpar-un-terreno-destinado-a-una-sala-de-salud/",
+  "https://canal12web.com/semana-clave-en-el-congreso-el-gobierno-busca-aprobar-la-suspension-de-las-paso-y-el-presupuesto-2027/",
+  "https://canal12web.com/marcos-bulgheroni-en-el-dia-del-petroleo-pae-planteo-los-desafios-del-futuro/",
+  "https://canal12web.com/eugenia-quevedo-y-la-banda-de-carlitos-hicieron-vibrar-trelew-en-el-primer-lote-fest/",
+  "https://canal12web.com/el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada-que-cambia-en-los-desalojos/",
+  "https://cholilaonline.ar/2026/12/luminarias-led-en-tiro-federal-trelew.html",
+  "https://cholilaonline.ar/2026/12/semana-clave-para-el-gobierno-en-el-congreso-van-por-presupuesto-y-paso.html",
+  "https://cholilaonline.ar/2026/12/sanchez-feijoo-reunion-la-moncloa-transicion-espana-93-peticiones-pp.html"
  ]
 }
