@@ -1,64 +1,14 @@
-{
- "notas": [
-  {
-   "id": "pj-chubut-acuerdo-luque-bowen-formula",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "lugar": "lead",
-   "titulo": "PJ de Chubut: Luque y Bowen cerraron un acuerdo para ir juntos a las elecciones de marzo",
-   "bajada": "El diputado nacional Juan Pablo Luque encabezaría la fórmula y Dante Bowen sería el candidato a vicegobernador. El anuncio oficial se haría en los próximos días.",
-   "cuerpo": [
-    "Según se informó, el peronismo chubutense encontró una salida a sus internas: Juan Pablo Luque y Dante Bowen llegaron a un entendimiento para presentar una sola oferta electoral en los comicios del 21 de marzo. El diputado nacional y ex intendente de Comodoro Rivadavia encabezaría el binomio y Bowen sería el candidato a vicegobernador.",
-    "El anuncio oficial deberá esperar algunos días. Existe además la posibilidad de que Bowen encabece la lista de diputados nacionales en las elecciones de octubre. Ahora resta compatibilizar las estructuras políticas que cada uno armó por toda la provincia, y la clave sigue estando en Trelew.",
-    "El acuerdo incluiría el armado de las listas, en particular la de legisladores provinciales, y un plan de gobierno centrado en el empleo, la integración provincial y la inversión. También participarían otros actores políticos y sindicales.",
-    "Mientras tanto, el dirigente justicialista de 28 de Julio Omar Burgoa cuestionó la forma en que se construye la unidad. «Unidad de verdad habría sido si todos participamos. Si no, no es unidad. Es un simple acuerdo de algunos pocos», escribió en sus redes, y convocó a sus compañeros a contribuir a un consenso más amplio. Burgoa había participado de la reunión de precandidatos peronistas realizada en Rawson."
-   ],
-   "foto": null,
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-21-32-0-de-puno-y-letra-el-acuerdo-interno-y-las-alianzas-peronistas-calientan-el-clima-electoral-mas-desafiante-para-el-oficialismo"
-  },
-  {
-   "id": "inflacion-noviembre-consultoras-debajo-2",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "tema": "Inflación",
-   "titulo": "Inflación de noviembre: las consultoras estiman entre 1,6% y 1,9%, a la espera del INDEC",
-   "bajada": "Las mediciones privadas apuntan a una nueva desaceleración mensual, impulsada por la baja de las verduras.",
-   "cuerpo": [
-    "Las consultoras privadas coinciden en que la inflación de noviembre volvió a desacelerarse y quedó por debajo del 2%, tras el repunte de octubre. Las estimaciones se ubican en una franja estrecha, entre 1,6% y 1,9%, mientras se espera el dato oficial del INDEC.",
-    "El Relevamiento de Expectativas de Mercado del Banco Central calculó 1,8% para el mes y proyecta una inflación interanual de 31,1% al cierre del año. En la Ciudad de Buenos Aires el índice porteño fue de 1,6%, frente al 1,9% anterior. Libertad y Progreso estimó 1,8% y C&T Asesores Económicos, 1,6%.",
-    "Según los informes, la desaceleración vino de los alimentos estacionales, con una fuerte baja de las verduras, mientras que los precios regulados, empujados por las tarifas de energía, gas y colectivo, fueron los que más subieron."
-   ],
-   "foto": null,
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/a-la-espera-del-indec-proyectan-que-inflacion-de-noviembre-bajo-del-2.html"
-  },
-  {
-   "id": "exportaciones-energia-mineria-record-divisas",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "tema": "Economía nacional",
-   "titulo": "Vaca Muerta y el litio impulsaron un 76% los dólares de energía y minería hasta octubre",
-   "bajada": "Según la Bolsa de Comercio de Rosario, los sectores agro, energía y minería sumaron un récord de US$ 53.420 millones netos en diez meses.",
-   "cuerpo": [
-    "Entre enero y octubre de 2026, la energía y la minería aportaron US$ 16.036 millones netos, un 76% más que un año atrás y US$ 9.092 millones adicionales. Con ese salto pasaron de explicar el 19% al 30% de los dólares de los grandes sectores exportadores, de acuerdo con un informe de la Bolsa de Comercio de Rosario.",
-    "El agro sigue siendo la principal fuente de divisas, con US$ 37.384 millones netos, el 70% del aporte del grupo. En conjunto, los tres sectores alcanzaron un récord de US$ 53.420 millones.",
-    "La cuenta corriente cambiaria acumuló un superávit de US$ 8.059 millones, frente a un déficit de US$ 50 millones en igual período de 2025, y su mejor desempeño para ese lapso desde 2010."
-   ],
-   "foto": null,
-   "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/boom-de-divisas-vaca-muerta-y-el-litio-aportan-dolares-record-al-pais.html"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428724/deportes/brown_vencio_a_moreno_por_penales_y_se_consagro_campeon_del_clausura",
-  "https://www.elchubut.com.ar/regionales/2026-12-13-21-26-0-educacion-entrego-nuevas-salas-de-tecnologia-educativa-para-escuelas-de-gobernador-costa-tecka-rio-pico-y-aldea-escolar",
-  "https://www.elchubut.com.ar/regionales/2026-12-13-21-10-0-camarones-sumo-capacitacion-en-fileteado-de-merluza-para-fortalecer-el-empleo-local",
-  "https://cholilaonline.ar/2026/12/radiografia-laboral-asi-muto-el-empleo-en-tres-anos-de-era-milei.html",
-  "https://cholilaonline.ar/2026/12/xuxa-regresa-a-la-argentina-tras-30-anos-y-tocara-en-velez-en-2027.html"
- ]
-}
+{"notas":[
+{"id":"legislatura-aprobo-presupuesto-2027-4-9-billones","sec":"politica","ciudad":"Rawson","tema":"Presupuesto 2027","titulo":"La Legislatura aprobó el Presupuesto 2027 de Chubut por $4,9 billones, con 26,5% para Educación","bajada":"La ley sancionada en Rawson prevé un tercer aguinaldo docente, fondos para el Plan Galina y una inversión en rutas nacionales a cambio de deudas con Nación.","cuerpo":["La Legislatura del Chubut aprobó en una sesión realizada el sábado en Rawson el Presupuesto General de la Administración Provincial para 2027, enviado por el Poder Ejecutivo. La norma autoriza erogaciones por $4.908.744.536.426 y asigna el 26,50% de los recursos a Educación.","El texto incluye el pago de un tercer aguinaldo para docentes y auxiliares de la Educación, que según el cronograma oficial se liquidaría en marzo de 2027, y más de $640.000 millones para el Plan Galina, un programa con más de 200 intervenciones de infraestructura. También garantiza fondos para el Plan Intensivo de Infraestructura Escolar.","Además, prevé una inversión provincial estimada en $70.000 millones para reparar más de 115 kilómetros de rutas nacionales, dentro de un acuerdo de compensación que permitió cancelar pasivos de la Provincia con el Estado nacional a cambio de ejecutar esos trabajos.","Tras la votación, el gobernador Ignacio Torres afirmó que \"un presupuesto tiene que reflejar con claridad cuáles son las prioridades de un gobierno\" y sostuvo que más de una cuarta parte de los recursos irá a Educación para garantizar las mismas oportunidades en toda la provincia."],"foto":"legislatura","foto_archivo":"auto/fotos_candidatas/cand-1.webp","arte":"ciudad","lugar":"lead","origen":"https://www.opisantacruz.com.ar/2026/12/14/chubut-asume-obras-nacionales-en-el-presupuesto-2027-para-cancelar-deuda/"},
+{"id":"burgoa-unidad-pj-no-fue-entre-todos","sec":"politica","ciudad":"28 de Julio","tema":"Elecciones 2027","titulo":"Burgoa advirtió que el acuerdo de unidad en el PJ \"no fue entre todos\"","bajada":"El dirigente justicialista de 28 de Julio pidió que todos los sectores participen de las decisiones del peronismo chubutense.","cuerpo":["El dirigente justicialista de 28 de Julio Omar Burgoa planteó reparos sobre cómo se construye la unidad del peronismo en la provincia. En una publicación en redes sociales dejó entrever que el entendimiento político que se buscaba ya habría tomado forma, aunque advirtió que un acuerdo entre algunos dirigentes no alcanza para hablar de unidad.","\"Unidad de verdad habría sido si todos participamos. Si no, no es unidad. Es un simple acuerdo de algunos pocos\", expresó, y convocó a sus compañeros a contribuir a un consenso más amplio: \"Todos debemos contribuir a encontrar esa unidad. Al menos ese es mi objetivo\".","Burgoa participó de la reunión de precandidatos justicialistas realizada en Rawson, junto a Juan Pablo Luque, Dante Bowen, Nicanor Arbeletche y José Glinski, donde se empezó a trabajar en acuerdos dentro del PJ. En su mensaje no mencionó de forma directa el entendimiento entre Luque y Bowen."],"foto":"elecciones","arte":"ciudad","lugar":"lado","origen":"https://www.elchubut.com.ar/regionales/2026-12-13-21-28-0-burgoa-reclamo-que-el-acuerdo-de-unidad-en-el-pj-no-fue-entre-todos"},
+{"id":"guardavidas-playa-union-charlas-jardines","sec":"ultimas","ciudad":"Rawson","tema":"Verano en Playa Unión","titulo":"Guardavidas de Playa Unión dieron charlas de prevención en jardines de infantes","bajada":"Visitaron el Jardín Nº 459 de Playa Unión y el Jardín La Casona, de Rawson, para enseñar cuidados en el mar y la playa.","cuerpo":["Los guardavidas Valentina Castaño y Mauro Triviño visitaron el Jardín de Infantes Nº 459 del barrio 3 de Abril, en Playa Unión, y el Jardín La Casona, de Rawson, donde realizaron actividades de prevención y concientización con los niños.","En los encuentros explicaron en qué consiste el trabajo de los guardavidas y dieron recomendaciones para disfrutar del mar y la playa de manera segura.","La iniciativa busca promover desde edades tempranas una cultura de prevención y cuidado, en especial frente a los riesgos del ambiente marítimo."],"foto":"playa","arte":"playa","lugar":"lado","origen":"https://www.elchubut.com.ar/regionales/2026-12-13-21-7-0-guardavidas-de-playa-union-brindaron-charlas-de-prevencion-en-los-jardines-de-infantes"}
+],"descartadas":[
+"https://www.elchubut.com.ar/regionales/2026-12-13-21-6-0-mas-de-20-alumnos-participaron-de-la-muestra-anual-del-taller-de-piano-de-la-biblioteca-asencio-abeijon",
+"https://www.elchubut.com.ar/regionales/2026-12-13-21-4-0-doce-nuevos-licenciados-en-enfermeria-celebraron-su-logro-en-el-chubut",
+"https://www.eldiarioweb.com/2026/12/pan-american-energy-ratifico-su-inversion-en-petroleo-no-convencional-en-chubut/",
+"https://www.eldiarioweb.com/2026/12/raul-ferrero-fue-elegido-intendente-de-gaiman/",
+"https://cholilaonline.ar/2026/12/segundo-caso-de-sarampion-en-neuquen-donde-vacunarse-hoy-gratis.html",
+"https://cholilaonline.ar/2026/12/santa-cruz-completo-primer-parque-solar-rio-gallegos-2500-paneles-conexion-red.html",
+"https://cholilaonline.ar/2026/12/joyas-del-sur-el-barco-de-la-anonima-que-unio-toda-la-patagonia.html",
+"https://cholilaonline.ar/2026/12/mindlin-y-kaszek-proyectan-un-centro-de-datos-de-ia-en-la-patagonia.html"
+]}
