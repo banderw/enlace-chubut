@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "avila-escuela-oficios-petroleros",
+   "fecha": "2026-12-14T04:06:36-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Ávila anunció una escuela de oficios y un hotel para médicos junto a la Clínica Petrolera",
+   "bajada": "El titular del sindicato petrolero adelantó que formarán mecánicos, soldadores y electricistas, y que el año próximo comenzará la construcción de un hotel frente al edificio.",
+   "cuerpo": [
+    "Durante la inauguración de la Clínica Petrolera en Comodoro Rivadavia, el dirigente Jorge Ávila anunció que el gremio armará una escuela para formar mecánicos, soldadores y electricistas, oficios de los que, según dijo, \"casi no quedaron\" trabajadores.",
+    "Ávila explicó que la iniciativa busca reconstruir los perfiles técnicos locales y \"recuperar la mano de obra local\". Lo vinculó con el avance de la actividad no convencional en Chubut: señaló que hoy hay muy pocas empresas de operaciones especiales y que la provincia no cuenta con la tecnología para administrar un pozo no convencional, por lo que hay que capacitarse y practicar.",
+    "El esquema de la clínica incluirá instancias de enseñanza a cargo de especialistas que llegarán a la ciudad. Para alojar a los médicos que cumplan funciones docentes, el año próximo comenzará la construcción de un hotel frente al edificio.",
+    "Por último, el dirigente indicó que la Clínica Petrolera atenderá también al público en general, que se gestionarán convenios para ampliar la cobertura y que el objetivo será agilizar los tiempos de atención para evitar largas esperas."
+   ],
+   "arte": "petroleo",
+   "tema": "Petroleros"
+  },
+  {
    "id": "ruta-del-cuidado-egreso-adultos-mayores-udc",
    "fecha": "2026-12-14T03:06:55-03:00",
    "sec": "ultimas",
@@ -1361,21 +1377,6 @@
    ],
    "arte": "ruta",
    "tema": "Estado de rutas"
-  },
-  {
-   "id": "pecom-allanamiento-incendio-arroyo-la-mata",
-   "fecha": "2026-12-13T00:07:13-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Allanaron una planta de PECOM e investigan si el incendio fue intencional",
-   "bajada": "El fiscal jefe de Comodoro, Cristian Olazábal, confirmó que una de las hipótesis es que el fuego haya sido provocado y que avanza una causa ambiental por el derrame al arroyo La Mata.",
-   "cuerpo": [
-    "La Justicia realizó un allanamiento en una planta de PECOM y recolectó elementos para determinar cómo se inició el incendio ocurrido días atrás. El fiscal jefe de Comodoro Rivadavia, Cristian Olazábal, explicó que una de las hipótesis bajo análisis es que el siniestro haya sido intencional.",
-    "Según detalló, hay dos líneas de investigación en paralelo: una en la Justicia ordinaria, para establecer el origen del fuego, y otra a cargo de la Unidad Fiscal de Delitos contra el Ambiente y Maltrato Animal, que busca determinar las consecuencias ambientales y las eventuales responsabilidades de la empresa. Esta última se inició de oficio al saberse que los líquidos usados para apagar el incendio escurrieron por el arroyo La Mata hasta llegar al mar.",
-    "Se tomaron muestras con intervención de los municipios de Comodoro y Rada Tilly, y con colaboración de Prefectura Naval Argentina. Olazábal agregó que la Fiscalía pidió documentación a PECOM y espera los resultados de las pericias químicas para conocer la composición de los líquidos. Por ahora no se pudo establecer el origen del fuego ni qué sustancias estuvieron involucradas, y se analizan registros fílmicos para evaluar si hubo intencionalidad."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
