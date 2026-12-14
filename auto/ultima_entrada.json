@@ -1,33 +1,64 @@
 {
  "notas": [
   {
-   "id": "gimnasia-comodoro-debut-bcla-pinheiros",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Gimnasia (CR)",
-   "titulo": "Gimnasia de Comodoro debutó con una goleada 82-59 a Pinheiros en la Champions League de las Américas",
-   "bajada": "El Verde venció al equipo brasileño en Paysandú, Uruguay, en su estreno por el Grupo C de la BCLA. Este lunes enfrenta a Biguá.",
+   "id": "pj-chubut-acuerdo-luque-bowen-formula",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "lugar": "lead",
+   "titulo": "PJ de Chubut: Luque y Bowen cerraron un acuerdo para ir juntos a las elecciones de marzo",
+   "bajada": "El diputado nacional Juan Pablo Luque encabezaría la fórmula y Dante Bowen sería el candidato a vicegobernador. El anuncio oficial se haría en los próximos días.",
    "cuerpo": [
-    "Gimnasia y Esgrima de Comodoro Rivadavia comenzó con el pie derecho su participación en la Basketball Champions League Americas al ganarle 82-59 a Pinheiros de Brasil, en el Estadio 8 de Junio de Paysandú, Uruguay. El partido correspondió al Grupo C de la fase de grupos.",
-    "Marcos Chacón fue el máximo anotador con 18 puntos, seguido por Anyelo Cisneros (16) y Felipe Inyaco (14). También se destacaron Sebastián Carrasco (10) y Carlos Rivero (7). Como equipo, el conjunto patagónico sumó 41 rebotes y 23 asistencias.",
-    "Gimnasia ganó el primer cuarto 18-15, se fue al descanso 41-35 arriba y llegó al último período con ventaja de 62-52. En los diez minutos finales, el equipo dirigido por Pablo Favarel ajustó la defensa y firmó un parcial de 20-7 para cerrar el triunfo.",
-    "El segundo compromiso del grupo será este lunes frente a Biguá de Uruguay, desde las 21:10."
+    "Según se informó, el peronismo chubutense encontró una salida a sus internas: Juan Pablo Luque y Dante Bowen llegaron a un entendimiento para presentar una sola oferta electoral en los comicios del 21 de marzo. El diputado nacional y ex intendente de Comodoro Rivadavia encabezaría el binomio y Bowen sería el candidato a vicegobernador.",
+    "El anuncio oficial deberá esperar algunos días. Existe además la posibilidad de que Bowen encabece la lista de diputados nacionales en las elecciones de octubre. Ahora resta compatibilizar las estructuras políticas que cada uno armó por toda la provincia, y la clave sigue estando en Trelew.",
+    "El acuerdo incluiría el armado de las listas, en particular la de legisladores provinciales, y un plan de gobierno centrado en el empleo, la integración provincial y la inversión. También participarían otros actores políticos y sindicales.",
+    "Mientras tanto, el dirigente justicialista de 28 de Julio Omar Burgoa cuestionó la forma en que se construye la unidad. «Unidad de verdad habría sido si todos participamos. Si no, no es unidad. Es un simple acuerdo de algunos pocos», escribió en sus redes, y convocó a sus compañeros a contribuir a un consenso más amplio. Burgoa había participado de la reunión de precandidatos peronistas realizada en Rawson."
    ],
-   "foto": "basquet",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428731/deportes/feliz_debut_de_gimnasia_de_comodoro_en_la_bcla"
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-21-32-0-de-puno-y-letra-el-acuerdo-interno-y-las-alianzas-peronistas-calientan-el-clima-electoral-mas-desafiante-para-el-oficialismo"
+  },
+  {
+   "id": "inflacion-noviembre-consultoras-debajo-2",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "Inflación",
+   "titulo": "Inflación de noviembre: las consultoras estiman entre 1,6% y 1,9%, a la espera del INDEC",
+   "bajada": "Las mediciones privadas apuntan a una nueva desaceleración mensual, impulsada por la baja de las verduras.",
+   "cuerpo": [
+    "Las consultoras privadas coinciden en que la inflación de noviembre volvió a desacelerarse y quedó por debajo del 2%, tras el repunte de octubre. Las estimaciones se ubican en una franja estrecha, entre 1,6% y 1,9%, mientras se espera el dato oficial del INDEC.",
+    "El Relevamiento de Expectativas de Mercado del Banco Central calculó 1,8% para el mes y proyecta una inflación interanual de 31,1% al cierre del año. En la Ciudad de Buenos Aires el índice porteño fue de 1,6%, frente al 1,9% anterior. Libertad y Progreso estimó 1,8% y C&T Asesores Económicos, 1,6%.",
+    "Según los informes, la desaceleración vino de los alimentos estacionales, con una fuerte baja de las verduras, mientras que los precios regulados, empujados por las tarifas de energía, gas y colectivo, fueron los que más subieron."
+   ],
+   "foto": null,
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/a-la-espera-del-indec-proyectan-que-inflacion-de-noviembre-bajo-del-2.html"
+  },
+  {
+   "id": "exportaciones-energia-mineria-record-divisas",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "Economía nacional",
+   "titulo": "Vaca Muerta y el litio impulsaron un 76% los dólares de energía y minería hasta octubre",
+   "bajada": "Según la Bolsa de Comercio de Rosario, los sectores agro, energía y minería sumaron un récord de US$ 53.420 millones netos en diez meses.",
+   "cuerpo": [
+    "Entre enero y octubre de 2026, la energía y la minería aportaron US$ 16.036 millones netos, un 76% más que un año atrás y US$ 9.092 millones adicionales. Con ese salto pasaron de explicar el 19% al 30% de los dólares de los grandes sectores exportadores, de acuerdo con un informe de la Bolsa de Comercio de Rosario.",
+    "El agro sigue siendo la principal fuente de divisas, con US$ 37.384 millones netos, el 70% del aporte del grupo. En conjunto, los tres sectores alcanzaron un récord de US$ 53.420 millones.",
+    "La cuenta corriente cambiaria acumuló un superávit de US$ 8.059 millones, frente a un déficit de US$ 50 millones en igual período de 2025, y su mejor desempeño para ese lapso desde 2010."
+   ],
+   "foto": null,
+   "arte": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/boom-de-divisas-vaca-muerta-y-el-litio-aportan-dolares-record-al-pais.html"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/espectaculos/2026-12-13-23-52-0-netflix-anuncio-cuales-seran-las-6-peliculas-que-suma-en-enero-de-2027",
-  "https://www.elchubut.com.ar/nota/2026-12-13-23-11-0-deportivo-madryn-empato-con-colon-de-santa-fe-en-la-primera-final-del-reducido",
-  "https://www.elchubut.com.ar/regionales/2026-12-13-21-30-0-torres-anuncio-una-inversion-de-mas-de-u-s-1-000-millones-de-pae-para-impulsar-el-no-convencional-en-chubut",
-  "https://www.elchubut.com.ar/regionales/2026-12-13-21-29-0-chusoto-habilito-a-sus-autoridades-para-avanzar-en-acuerdos-electorales-en-toda-la-provincia",
-  "https://www.madrynahora.com/argentina/cordoba-un-adolescente-de-14-anos-esta-grave-tras-recibir-un-disparo-en-la-cara/",
-  "https://cholilaonline.ar/2026/12/g20-milei-caputo-quirno-sintonia-eeuu-desregulacion.html",
-  "https://cholilaonline.ar/2026/12/ferrero-gano-gaiman-nacho-torres-politica-dario-james.html",
-  "https://cholilaonline.ar/2026/12/javier-milei-miami-cumbre-g20-donald-trump-2.html",
-  "https://cholilaonline.ar/2026/12/eleccion-gaiman-raul-ferrero-carlos-huentelaf-intendente.html"
+  "https://www.diariojornada.com.ar/428724/deportes/brown_vencio_a_moreno_por_penales_y_se_consagro_campeon_del_clausura",
+  "https://www.elchubut.com.ar/regionales/2026-12-13-21-26-0-educacion-entrego-nuevas-salas-de-tecnologia-educativa-para-escuelas-de-gobernador-costa-tecka-rio-pico-y-aldea-escolar",
+  "https://www.elchubut.com.ar/regionales/2026-12-13-21-10-0-camarones-sumo-capacitacion-en-fileteado-de-merluza-para-fortalecer-el-empleo-local",
+  "https://cholilaonline.ar/2026/12/radiografia-laboral-asi-muto-el-empleo-en-tres-anos-de-era-milei.html",
+  "https://cholilaonline.ar/2026/12/xuxa-regresa-a-la-argentina-tras-30-anos-y-tocara-en-velez-en-2027.html"
  ]
 }

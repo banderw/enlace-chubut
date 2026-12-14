@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "exportaciones-energia-mineria-record-divisas",
+   "fecha": "2026-12-14T01:07:16-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Vaca Muerta y el litio impulsaron un 76% los dólares de energía y minería hasta octubre",
+   "bajada": "Según la Bolsa de Comercio de Rosario, los sectores agro, energía y minería sumaron un récord de US$ 53.420 millones netos en diez meses.",
+   "cuerpo": [
+    "Entre enero y octubre de 2026, la energía y la minería aportaron US$ 16.036 millones netos, un 76% más que un año atrás y US$ 9.092 millones adicionales. Con ese salto pasaron de explicar el 19% al 30% de los dólares de los grandes sectores exportadores, de acuerdo con un informe de la Bolsa de Comercio de Rosario.",
+    "El agro sigue siendo la principal fuente de divisas, con US$ 37.384 millones netos, el 70% del aporte del grupo. En conjunto, los tres sectores alcanzaron un récord de US$ 53.420 millones.",
+    "La cuenta corriente cambiaria acumuló un superávit de US$ 8.059 millones, frente a un déficit de US$ 50 millones en igual período de 2025, y su mejor desempeño para ese lapso desde 2010."
+   ],
+   "arte": "petroleo",
+   "tema": "Economía nacional"
+  },
+  {
+   "id": "inflacion-noviembre-consultoras-debajo-2",
+   "fecha": "2026-12-14T01:07:15-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Inflación de noviembre: las consultoras estiman entre 1,6% y 1,9%, a la espera del INDEC",
+   "bajada": "Las mediciones privadas apuntan a una nueva desaceleración mensual, impulsada por la baja de las verduras.",
+   "cuerpo": [
+    "Las consultoras privadas coinciden en que la inflación de noviembre volvió a desacelerarse y quedó por debajo del 2%, tras el repunte de octubre. Las estimaciones se ubican en una franja estrecha, entre 1,6% y 1,9%, mientras se espera el dato oficial del INDEC.",
+    "El Relevamiento de Expectativas de Mercado del Banco Central calculó 1,8% para el mes y proyecta una inflación interanual de 31,1% al cierre del año. En la Ciudad de Buenos Aires el índice porteño fue de 1,6%, frente al 1,9% anterior. Libertad y Progreso estimó 1,8% y C&T Asesores Económicos, 1,6%.",
+    "Según los informes, la desaceleración vino de los alimentos estacionales, con una fuerte baja de las verduras, mientras que los precios regulados, empujados por las tarifas de energía, gas y colectivo, fueron los que más subieron."
+   ],
+   "arte": "banco",
+   "tema": "Inflación"
+  },
+  {
+   "id": "pj-chubut-acuerdo-luque-bowen-formula",
+   "fecha": "2026-12-14T01:07:14-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "PJ de Chubut: Luque y Bowen cerraron un acuerdo para ir juntos a las elecciones de marzo",
+   "bajada": "El diputado nacional Juan Pablo Luque encabezaría la fórmula y Dante Bowen sería el candidato a vicegobernador. El anuncio oficial se haría en los próximos días.",
+   "cuerpo": [
+    "Según se informó, el peronismo chubutense encontró una salida a sus internas: Juan Pablo Luque y Dante Bowen llegaron a un entendimiento para presentar una sola oferta electoral en los comicios del 21 de marzo. El diputado nacional y ex intendente de Comodoro Rivadavia encabezaría el binomio y Bowen sería el candidato a vicegobernador.",
+    "El anuncio oficial deberá esperar algunos días. Existe además la posibilidad de que Bowen encabece la lista de diputados nacionales en las elecciones de octubre. Ahora resta compatibilizar las estructuras políticas que cada uno armó por toda la provincia, y la clave sigue estando en Trelew.",
+    "El acuerdo incluiría el armado de las listas, en particular la de legisladores provinciales, y un plan de gobierno centrado en el empleo, la integración provincial y la inversión. También participarían otros actores políticos y sindicales.",
+    "Mientras tanto, el dirigente justicialista de 28 de Julio Omar Burgoa cuestionó la forma en que se construye la unidad. «Unidad de verdad habría sido si todos participamos. Si no, no es unidad. Es un simple acuerdo de algunos pocos», escribió en sus redes, y convocó a sus compañeros a contribuir a un consenso más amplio. Burgoa había participado de la reunión de precandidatos peronistas realizada en Rawson."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "gimnasia-comodoro-debut-bcla-pinheiros",
    "fecha": "2026-12-14T00:06:21-03:00",
    "sec": "deportes",
@@ -120,8 +167,7 @@
     "La revancha se jugará el sábado próximo en el estadio Abel Sastre."
    ],
    "arte": "cancha",
-   "tema": "Reducido ascenso",
-   "lugar": "lead"
+   "tema": "Reducido ascenso"
   },
   {
    "id": "candela-velazquez-oro-300-metros-selectivo-canotaje",
@@ -1332,50 +1378,6 @@
    ],
    "arte": "cordillera",
    "tema": "Cerro Hermitte"
-  },
-  {
-   "id": "futbol-femenino-liga-valle-cierre-final-moreno-brown",
-   "fecha": "2026-12-12T21:07:01-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El fútbol femenino de la Liga del Valle despidió el año en Huracán y el domingo define la final",
-   "bajada": "Moreno visita a Guillermo Brown desde las 15:00 tras ganar la ida 2 a 0.",
-   "cuerpo": [
-    "El complejo del Club Huracán de Trelew fue escenario de la última actividad del año de las categorías formativas del fútbol femenino de la Liga de Fútbol Valle del Chubut. Hubo encuentros amistosos, entrega de reconocimientos y trofeos, juegos y sorteos, con la presencia de familiares y amigos.",
-    "El domingo se cierra la temporada de primera división. J.J. Moreno visita a Guillermo Brown desde las 15:00 en el partido decisivo de la final, tras haber ganado la ida 2 a 0 en su cancha. Las chicas del Naranja podrían dar la vuelta olímpica aun perdiendo por un gol."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol del Valle"
-  },
-  {
-   "id": "esquel-ciclovia-ruta-259-malla-632",
-   "fecha": "2026-12-12T21:07:00-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: gestionan una ciclovía en el ingreso por la Ruta 259 junto con la obra de la Malla 632",
-   "bajada": "El proyecto busca aprovechar el ensanchamiento de la calzada para dar más seguridad a los ciclistas.",
-   "cuerpo": [
-    "Matías Taccetta gestiona la construcción de una ciclovía en la Ruta 259, aprovechando la obra de la Malla 632 sobre el ingreso a Esquel. Muchos vecinos usan ese corredor a diario para trasladarse en bicicleta o hacer deporte.",
-    "En los próximos días comenzarán los trabajos de repavimentación sobre la avenida Ameghino, uno de los principales accesos a la ciudad. La obra prevé calzada y media, con intervenciones hasta Yrigoyen y desde la Sociedad Rural hasta el cruce con el Lago.",
-    "\"Queremos aprovechar esta obra para seguir mejorando el ingreso a Esquel. La seguridad vial es una prioridad\", sostuvo Taccetta, y explicó que se gestiona que, junto con el ensanchamiento de la calzada, se pueda construir la ciclovía."
-   ],
-   "arte": "ruta",
-   "tema": "Obras en Esquel"
-  },
-  {
-   "id": "arroyo-la-mata-rotura-contencion-lluvias",
-   "fecha": "2026-12-12T21:06:59-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Arroyo La Mata: máquinas trabajan por la rotura de una contención tras las lluvias",
-   "bajada": "PECOM informó un ingreso de agua de unos 500 metros cúbicos por hora desde el sector de El Tordillo y dijo que mantiene el bombeo al máximo.",
-   "cuerpo": [
-    "Retroexcavadoras y camiones trabajan sobre las rutas 3 y 26 y en la costa por la rotura de una contención en el arroyo La Mata, tras las lluvias. El episodio generó alerta por un eventual desplazamiento de residuos hacia la costa.",
-    "En su parte de las 18:00, PECOM reportó un ingreso considerable de agua por las precipitaciones, estimado en unos 500 metros cúbicos por hora desde el sector de El Tordillo, con pronóstico de continuidad e intensificación de las lluvias. La compañía indicó que las maniobras apuntan a frenar el aporte pluvial y sostener el bombeo al máximo nivel disponible.",
-    "La empresa sostuvo que los diques permitieron evacuar el líquido asociado al derrame por el incendio, calculado en unos 2.000.000 de kilos, y retirar gran parte del suelo más comprometido. Por eso aseguró que, ante un eventual desborde, no hay cantidades significativas de líquidos remanentes del derrame. Mantendrá el control continuo de suelo y agua."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
