@@ -1,87 +1,127 @@
 {
  "notas": [
   {
-   "id": "navidad-solidaria-concierto-piano-trelew",
+   "id": "ley-mascotas-colectivos-chubut",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Navidad solidaria",
-   "titulo": "Trelew: concierto de piano solidario el 19 de diciembre a beneficio de familias del barrio Don Bosco",
-   "bajada": "La segunda edición de Navidad Solidaria será a las 20 en la Iglesia Cita con la Vida. La entrada es un producto navideño o un alimento no perecedero.",
+   "ciudad": "Provincia",
+   "tema": "Mascotas en colectivos",
+   "lugar": "lead",
+   "titulo": "Chubut aprobó una ley que permite viajar con mascotas en colectivos urbanos e interurbanos",
+   "bajada": "La Legislatura sancionó la norma impulsada por el Ejecutivo. Los animales irán en caniles y, si ocupan un asiento, habrá que pagar boleto.",
    "cuerpo": [
-    "El sábado 19 de diciembre, a las 20, se hará en Trelew la segunda edición del concierto Navidad Solidaria, con piano instrumental y artistas invitados. La propuesta busca acompañar a familias y hogares en situación de vulnerabilidad del barrio Don Bosco.",
-    "El evento será en la Iglesia Cita con la Vida, en Abraham Mathews 258. Maxi Carrilemo, profesor e integrante de la organización, invitó a la comunidad a sumarse. La actividad se organiza junto a la iglesia y a la organización CAPS del barrio.",
-    "Para entrar hay que llevar un producto navideño o un alimento no perecedero, que se destinarán a las familias del barrio."
+    "La Legislatura del Chubut aprobó el sábado una ley que autoriza el traslado de animales de compañía en colectivos urbanos e interurbanos. La iniciativa fue enviada por el Gobierno provincial y responde a un pedido que protectoras de animales y vecinos venían haciendo desde hacía tiempo.",
+    "La diputada Karina Otero, de Despierta Chubut, explicó que en principio la mascota viajará en un canil ubicado debajo del asiento. Si su responsable necesita que ocupe un lugar, deberá abonar un boleto. «Es una ley que hacía mucho tiempo que se viene solicitando», señaló.",
+    "Varios puntos quedan sujetos a la reglamentación, como la cantidad de animales permitidos según el tipo de unidad y la disponibilidad de asientos. Además, los municipios deberán adherir a la norma para aplicarla en sus servicios de transporte."
    ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-14-12-38-0-navidad-solidaria-realizaran-un-concierto-de-piano-a-beneficio-de-familias-de-trelew"
+   "foto": "colectivo",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-13-21-0-chubut-aprobo-una-ley-que-permite-viajar-con-mascotas-en-colectivos"
   },
   {
-   "id": "bugap-trelew-libros-gratis",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Educación superior",
-   "titulo": "BUGAP Trelew regala libros este lunes: hasta tres ejemplares por persona",
-   "bajada": "La biblioteca de la UNPSJB entrega libros de 10 a 17 y abrió una mesa de préstamos de lectura recreativa para las vacaciones.",
-   "cuerpo": [
-    "La Biblioteca Gabriel Puentes (BUGAP), de la UNPSJB en Trelew, realiza este lunes de 10 a 17 una jornada de entrega gratuita de libros: cada persona puede llevarse hasta tres. Liliana Jaramillo, del equipo de la biblioteca, recordó que estas jornadas se repiten cada dos o tres meses para promover el acceso a la lectura.",
-    "Además, la biblioteca habilitó una mesa especial de préstamos para las vacaciones, con novelas, cuentos y otras propuestas de lectura recreativa. Los préstamos estarán disponibles hasta el 15 de febrero y los libros de lectura recreativa podrán renovarse por 15 o 20 días más.",
-    "Jaramillo destacó la importancia de fomentar este tipo de lectura, en especial entre los estudiantes, como alternativa a los textos académicos."
-   ],
-   "foto": "universidad",
-   "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/428753/magazine/bugap_trelew_regalan_hasta_tres_libros_por_persona"
-  },
-  {
-   "id": "merino-balance-lotefest-trelew",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Lote Fest",
-   "titulo": "Merino destacó el trabajo municipal en la LoteFest, que reunió a unas 15 mil personas",
-   "bajada": "El intendente de Trelew valoró la organización de la primera edición del festival, con cierre de Eugenia Quevedo en el predio del Club Huracán.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, resaltó el trabajo logístico y organizativo de la primera LoteFest, que tuvo el cierre de Eugenia Quevedo y convocó a cerca de 15 mil personas en el predio del Club Huracán.",
-    "La intervención municipal incluyó el acondicionamiento de sectores de estacionamiento, la organización de la circulación y mejoras en el espacio. Merino contó que el clima había generado preocupación antes del evento, pero que el trabajo con camiones de tierra y la planificación de los lugares para estacionar permitieron resolver las dificultades y facilitar el acceso del público.",
-    "El jefe comunal subrayó además el perfil de ciudad de eventos que busca consolidar Trelew."
-   ],
-   "foto": "fiesta",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/lotefest-merino-perfil-de-eventos-obras-trelew.html"
-  },
-  {
-   "id": "caleta-cordova-temporada-foodtrucks",
+   "id": "crucero-majestic-princess-madryn",
    "sec": "turismo",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Turismo",
-   "titulo": "Caleta Córdova lanza la temporada 2026-2027 el 19 de diciembre con un paseo de foodtrucks",
-   "bajada": "Comodoro Turismo presentará el nuevo paseo gastronómico del Playón, con infraestructura urbana nueva y baños públicos en construcción.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cruceros",
+   "lugar": "lado",
+   "titulo": "El crucero Majestic Princess amarró en Puerto Madryn con 3.481 pasajeros",
+   "bajada": "El buque de 330 metros llegó desde Montevideo, zarpa a las 18 rumbo a Malvinas y volverá el 2 de enero de 2027.",
    "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de Comodoro Turismo, lanzará la Temporada 2026-2027 el sábado 19 de diciembre en Caleta Córdova. La jornada pondrá en valor la identidad pesquera del barrio y su rol como puerta de entrada al Área Natural Protegida Rocas Coloradas.",
-    "El Playón estrenará el Paseo Gastronómico de Foodtrucks, con veredas, bancos, mesas y luminaria nuevas. Reunirá nueve foodtrucks y puestos de artesanos en el sector norte, y funcionará junto a la tradicional Feria de Maricultores. Además avanza la construcción de baños públicos.",
-    "Durante la jornada habrá también salidas de SUP, kayak, nado y mountain bike."
+    "El crucero Majestic Princess amarró en el muelle Comandante Luis Piedra Buena de Puerto Madryn con 3.481 pasajeros y 1.290 tripulantes, dentro de la temporada de cruceros 2026/2027. La recepción estuvo a cargo de la Administración Portuaria de Puerto Madryn.",
+    "El barco, de 330 metros de eslora, llegó desde Montevideo y tomó amarras a las 9 de la mañana. Permanecerá en el Golfo Nuevo durante la jornada y tiene previsto zarpar a las 18 con destino a las Islas Malvinas.",
+    "Según el calendario portuario, regresará a Madryn el 2 de enero de 2027. Por sus dimensiones, es una de las maniobras de mayor escala de la temporada."
    ],
-   "foto": "costa",
+   "foto": "puerto",
    "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/14/el-crucero-majestic-princess-amarro-en-puerto-madryn-con-3-481-pasajeros/"
+  },
+  {
+   "id": "servicoop-corte-energia-transpa-15-17-diciembre",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicios",
+   "lugar": "lado",
+   "titulo": "Por mantenimiento de Transpa podría haber alivio de carga eléctrica el 15, 16 y 17 de diciembre",
+   "bajada": "Servicoop informó que la ciudad quedará abastecida con un solo transformador y habría cortes al mediodía y a la noche.",
+   "cuerpo": [
+    "Servicoop informó que Transpa realizará entre el 15 y el 17 de diciembre tareas de mantenimiento en los transformadores de la estación transformadora. Durante esos días la ciudad quedará abastecida con un solo transformador.",
+    "Si la demanda supera la potencia de ese equipo, la Cooperativa deberá reducir la carga a pedido de Transpa. La magnitud del alivio dependerá de la temperatura. Se prevén dos momentos del día: uno al mediodía y otro de noche, aproximadamente entre las 20 y las 22.30.",
+    "Por ahora no se detallaron las zonas que podrían verse afectadas. Servicoop indicó que avisará con anticipación."
+   ],
+   "foto": "electricidad",
+   "arte": "noche",
    "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/el-municipio-comodoro-rivadavia-fortalece-caleta-cordova-con-un-nuevo-paseo-gastronomico.html"
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-13-36-0-a-pedido-de-transpa-podria-haber-corte-de-energia-los-dias-15-16-y-17"
+  },
+  {
+   "id": "comodoro-incendio-vivienda-los-bretes",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendios",
+   "titulo": "Comodoro: una familia perdió casi todo en un incendio en el barrio Los Bretes y necesita un lugar donde alquilar",
+   "bajada": "El fuego destruyó el único dormitorio de la vivienda. Los dueños de casa no estaban en ese momento y ahora buscan un alquiler para ellos y sus dos hijos.",
+   "cuerpo": [
+    "Un incendio destruyó por completo la habitación de una vivienda alquilada en el barrio Los Bretes, de Comodoro Rivadavia. Ocurrió el domingo 13 de diciembre, cuando el matrimonio que vive allí no estaba en la casa porque preparaba el festejo de cumpleaños de uno de sus hijos. Los alertaron a través del grupo vecinal del barrio.",
+    "Según lo que pudieron reconstruir, el fuego se originó por una pérdida de gas en un calefactor cercano a un tender con ropa. Se quemaron todo el mobiliario y las pertenencias del único dormitorio, y la cocina quedó cubierta de hollín, aunque creen que podrán recuperar la heladera, el freezer, el lavarropas y la cocina.",
+    "Familiares y compañeros de trabajo les acercaron ropa, pero la familia pasó la noche en la cocina de la casa de un pariente. Su prioridad es conseguir un alquiler adecuado para vivir con sus dos hijos pequeños, uno de los cuales tiene una discapacidad y necesita su propio espacio."
+   ],
+   "foto": "bomberos",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428759/policiales/una_familia_con_un_nino_con_discapacidad_perdio_todo_en_un_incendio"
+  },
+  {
+   "id": "playa-union-rotura-agua-reparacion",
+   "sec": "ultimas",
+   "ciudad": "Playa Unión",
+   "tema": "Servicios",
+   "titulo": "Reparan una importante rotura de agua en Playa Unión: puede haber baja presión",
+   "bajada": "La pérdida se detectó de madrugada y los equipos del Servicio Sanitario trabajan con una junta de reparación rápida.",
+   "cuerpo": [
+    "El Servicio Sanitario trabaja en la reparación de una importante rotura de agua detectada durante la madrugada. Los equipos operativos intervinieron a primera hora y, tras las inspecciones, determinaron que se puede arreglar con una junta de reparación rápida.",
+    "Debió intervenir también el Servicio Eléctrico, porque la rotura estaba cerca de una columna metálica cuya base cedía por la excavación. Mientras duren las tareas, algunos sectores podrían tener baja presión de agua potable.",
+    "Se estima que los trabajos terminarán y el servicio se normalizará después del mediodía."
+   ],
+   "foto": "agua",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/rawson-el-servicio-sanitario-repara-una-importante-rotura-de-agua-en-playa-union.html"
+  },
+  {
+   "id": "stj-anula-absolucion-profesor-musica-rawson",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Justicia",
+   "titulo": "El Superior Tribunal anuló la absolución de un docente acusado de abuso en una escuela de Rawson y ordenó un nuevo juicio",
+   "bajada": "La Fiscalía había cuestionado la invalidación de los informes psicológicos de las tres alumnas. El caso volverá a juicio oral ante otro tribunal.",
+   "cuerpo": [
+    "El Superior Tribunal de Justicia del Chubut anuló la absolución de un profesor de música acusado de abusar sexualmente de tres alumnas de una escuela primaria de Rawson y ordenó un nuevo juicio oral y público. Los hechos investigados habrían ocurrido durante 2023 y 2024.",
+    "La decisión se conoció este lunes tras un planteo del Ministerio Público Fiscal. En el primer juicio, la jueza había invalidado los informes psicológicos de las niñas por supuestas irregularidades en las notificaciones y luego absolvió al acusado. La Fiscalía sostuvo que las pericias se notificaron correctamente y que se exigió a las niñas una precisión incompatible con su edad.",
+    "Tras revisar el expediente, los integrantes del máximo tribunal consideraron que no había fundamentos suficientes para descartar esas evaluaciones y que la defensa no demostró haber sido perjudicada. Por eso, el docente deberá afrontar un nuevo debate ante otro tribunal."
+   ],
+   "foto": "justicia",
+   "arte": "ciudad",
+   "origen": "https://www.madrynahora.com/chubut/giro-judicial-en-chubut-por-el-caso-de-un-profesor-de-musica-acusado-de-abusar-de-tres-nenas-en-una-escuela/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428755/policiales/escapo_esposado_del_hospital_y_lo_atraparon_a_las_cuadras",
-  "https://www.diariojornada.com.ar/428754/internacional/g20_los_principales_lideres_mundiales_se_reunen_en_miami",
-  "https://www.diariojornada.com.ar/428756/internacional/se_acelera_la_transicion_en_espana_se_reunen_sanchez_y_feijoo",
-  "https://www.opisantacruz.com.ar/2026/12/14/dolor-en-rio-turbio-por-la-muerte-de-kevin-quintos-en-la-ruta-nacional-40/",
-  "https://www.elchubut.com.ar/nacionales/2026-12-14-12-53-0-milei-llego-a-miami-para-la-cumbre-del-g20-busca-fortalecer-su-alianza-con-trump-y-atraer-inversiones",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-14-12-47-0-la-hija-de-emanuel-ortega-conto-como-esta-su-papa-tras-la-separacion-de-julieta-prandi",
-  "https://www.elchubut.com.ar/nacionales/2026-12-14-12-25-0-caputo-se-reune-con-scott-bessent-en-el-g20-swap-fmi-y-deuda-los-temas-clave",
-  "https://www.madrynahora.com/argentina/san-fernando-un-nino-quedo-en-medio-de-una-balacera-mientras-jugaba-en-una-plaza/",
-  "https://canal12web.com/madryn-le-secuestraron-37-corderos-faenados-que-eran-transportados-sin-controles-sanitarios/",
-  "https://canal12web.com/rawson-ordenan-un-nuevo-juicio-contra-un-docente-que-habia-sido-absuelto-tras-ser-acusado-de-abusar-de-tres-alumnas/",
-  "https://canal12web.com/confirmaron-la-condena-a-dos-anos-de-prision-efectiva-para-yasir-lara-por-el-choque-fatal-en-trelew/",
-  "https://canal12web.com/milei-inicio-su-gira-por-estados-unidos-con-la-mira-puesta-en-trump/",
-  "https://cholilaonline.ar/2026/12/madryn-participo-del-iv-foro-internacional-de-turismo-inclusivo-2026.html",
-  "https://cholilaonline.ar/2026/12/madryn-intento-robo-en-una-peluqueria-en-puerto-madryn-corrio-comisaria.html"
+  "https://www.diariojornada.com.ar/428761/policiales/un_motociclista_fue_trasladado_al_hospital_tras_un_accidente",
+  "https://www.diariojornada.com.ar/428762/politica/cumbre_del_g20_milei_participa_de_la_ceremonia_de_apertura",
+  "https://www.diariojornada.com.ar/428760/deportes/cuando_se_juega_fecha_y_la_sede_de_trofeo_de_campeones",
+  "https://www.opisantacruz.com.ar/2026/12/14/torres-exigio-responsabilidad-penal-a-petroleras-y-anuncio-inversion-en-chubut/",
+  "https://www.elchubut.com.ar/policiales/2026-12-14-13-2-0-choque-entre-una-moto-y-un-auto-en-trelew-un-joven-de-18-anos-fue-trasladado-al-hospital",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-11-0-0-llevaba-37-corderos-faenados-en-la-caja-de-su-camioneta",
+  "https://www.eldiarioweb.com/2026/12/javier-milei-en-la-apertura-de-la-cumbre-del-g20-en-miami/",
+  "https://www.eldiarioweb.com/2026/12/detenido-tras-un-intento-de-robo-en-comodoro-rivadavia/",
+  "https://www.eldiarioweb.com/2026/12/deportivo-madryn-y-colon-jugaran-el-sabado-en-el-abel-sastre/",
+  "https://www.madrynahora.com/argentina/cordoba-un-adolescente-de-14-anos-esta-grave-tras-recibir-un-disparo-en-la-cara-4119/",
+  "https://www.madrynahora.com/argentina/brasil-hallaron-un-cuerpo-en-ubatuba-y-buscan-determinar-si-es-el-de-la-argentina-desaparecida/",
+  "https://canal12web.com/un-motociclista-de-18-anos-fue-hospitalizado-tras-chocar-con-un-auto-en-trelew/",
+  "https://canal12web.com/chubut-capacita-a-bomberos-y-fuerzas-de-seguridad-para-combatir-incendios-forestales/",
+  "https://canal12web.com/la-anmat-prohibio-un-alcohol-al-70-que-se-vendia-en-todo-el-pais-por-irregularidades-sanitarias/",
+  "https://canal12web.com/puerto-madryn-abre-la-convocatoria-de-carros-gastronomicos-para-el-show-que-se-realizara-el-viernes/",
+  "https://cholilaonline.ar/2026/12/merino-celebro-la-lotefest-y-destaco-tres-anos-de-obras-en-trelew.html",
+  "https://cholilaonline.ar/2026/12/secuestran-37-corderos-faenados-en-madryn-van-a-destruccion.html",
+  "https://cholilaonline.ar/2026/12/clausura-en-barrio-industrial-plagas-carga.html"
  ]
 }
