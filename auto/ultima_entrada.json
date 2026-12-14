@@ -1,97 +1,116 @@
 {
  "notas": [
   {
-   "id": "ballena-muerta-rancho-los-nonos",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Fauna marina",
-   "titulo": "Apareció una ballena muerta en una playa al norte de Comodoro Rivadavia",
-   "bajada": "El cetáceo fue arrastrado por el mar hasta la orilla en el sector de Rancho Los Nonos y presentaba heridas de mordeduras de tiburones.",
-   "cuerpo": [
-    "El hallazgo se registró en las primeras horas del domingo 13 de diciembre, en una playa pasando Rocas Coloradas, en el sector conocido como Rancho Los Nonos.",
-    "Según contaron quienes estaban en el lugar, el mar llevó al animal hasta la orilla alrededor de las 6:30. \"Es una ballena y es muy raro ver algo así en nuestras costas, sobre todo porque parece haber sido atacada por tiburones\", señalaron.",
-    "Quienes difundieron el hallazgo advirtieron además que el acceso al sector es complicado por las características del terreno: solo pueden circular vehículos con tracción 4x4."
-   ],
-   "foto": "ballena",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "playa",
-   "lugar": "lado",
-   "origen": "https://www.diariojornada.com.ar/428732/magazine/aparecio_una_ballena_muerta_cerca_de_comodoro_rivadavia"
-  },
-  {
-   "id": "madryn-tricampeon-futbol-veteranos",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Liga del Valle",
-   "titulo": "Deportivo Madryn se consagró tricampeón en el fútbol de veteranos de la Liga del Valle",
-   "bajada": "El Aurinegro superó a JJ Moreno en la serie final del Clausura del torneo senior +40.",
-   "cuerpo": [
-    "Deportivo Madryn volvió a festejar en el torneo Clausura de la Liga del Valle de fútbol senior +40, tras vencer a JJ Moreno en la final de ida y vuelta.",
-    "En el primer partido, Madryn había ganado de visitante por 4 a 0. En la revancha, jugada la noche del viernes en el Caio Casado, Moreno se impuso 1 a 0, por lo que el global le dio el título al equipo dirigido por Arancibia y Chani Ríos.",
-    "Entre las figuras del campeón aparecen jugadores con pasado en el Argentino \"A\" y \"B\", como Rodrigo Bona, Matías Llanquetrú, Fabricio Elgorriaga, Claudio Albarracin, Gonzalo Gho, el \"Zurdo\" Gómez, Leo Olave, Felipe Antín y \"Tati\" Otero."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-13-18-51-0-madryn-se-consagro-tricampeon-del-futbol-de-veteranos"
-  },
-  {
-   "id": "capilla-medalla-milagrosa-madryn-obra",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Capilla Medalla Milagrosa",
-   "titulo": "Avanza la construcción de la Capilla de la Medalla Milagrosa en Puerto Madryn",
-   "bajada": "Ya terminó la primera etapa de las bases y comienzan a levantarse las paredes en el terreno de las calles Notro y Michai.",
-   "cuerpo": [
-    "La comisión a cargo de la obra informó que finalizó la primera etapa de las bases y que en estos días empiezan con las paredes de la futura capilla, que se ubicará en las calles Notro y Michai.",
-    "El proyecto nació en 2013, cuando se pidió un terreno a la Municipalidad para los barrios de la Quinta del Mirador y alrededores. La respuesta llegó en 2016 con la cesión del predio, y desde entonces la comunidad se reúne y celebra misas ocasionales en el lugar.",
-    "Carolina Turello, integrante de la comisión, explicó que los avances son posibles gracias a una campaña de donaciones con aportes económicos y materiales de vecinos, además de ferias de platos, eventos y venta de artículos religiosos, con el respaldo del padre Alberico, impulsor de la obra.",
-    "En el terreno ya colocaron un container y cuentan con una ermita con la imagen de la Virgen de la Medalla Milagrosa, que funciona como lugar de oración para el barrio."
-   ],
-   "foto": "barrio",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-13-19-22-0-avanzan-los-trabajos-de-la-construccion-de-la-capilla-de-la-medalla-milagrosa"
-  },
-  {
-   "id": "muller-balance-cultura-madryn-2026",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura Madryn",
-   "titulo": "Müller hizo un balance optimista de la política cultural de Puerto Madryn en 2026",
-   "bajada": "El subsecretario de Cultura destacó el cumplimiento de metas y el fortalecimiento de una política inclusiva y abierta a la diversidad.",
-   "cuerpo": [
-    "El subsecretario de Cultura de la Municipalidad de Puerto Madryn, Herman Müller, expresó su optimismo por el cierre del año y destacó el cumplimiento de metas y el fortalecimiento de una política cultural \"transversal, inclusiva, con sentido de pertenencia, democrática y con respeto por la diversidad\".",
-    "El funcionario reconoció que todavía hay cuestiones por mejorar, y dijo que se siguió el camino fijado por el intendente Gustavo Sastre, con un trabajo en equipo con otras áreas del municipio y el respaldo de la propia Subsecretaría, que permite colaborar con el sector privado.",
-    "Müller señaló que, vistas por separado, algunas realizaciones pueden parecer casi insuficientes, pero que en conjunto marcan con claridad el rumbo de la política cultural."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-13-19-23-0-muller-destaco-los-avances-de-la-politica-cultural-municipal-durante-el-ano"
-  },
-  {
-   "id": "madryn-detenidos-robo-auto-juan-b-justo",
+   "id": "madryn-decomiso-35-corderos-ruta-1",
    "sec": "policiales",
    "ciudad": "Puerto Madryn",
-   "tema": "Seguridad Madryn",
-   "titulo": "Detuvieron en Madryn a dos hombres que robaron pertenencias de un auto",
-   "bajada": "La propietaria los vio y avisó al Centro de Monitoreo; fueron demorados por la Guardia de Infantería tras intentar huir por un terreno baldío.",
+   "tema": "Controles rurales",
+   "titulo": "Decomisaron 35 corderos faenados que viajaban sin condiciones sanitarias por la Ruta 1",
+   "bajada": "El control se hizo el domingo a la noche a unos 15 kilómetros de barrio Solanas; el juez de Faltas ordenó destruir toda la carne.",
    "cuerpo": [
-    "Dos hombres, de 31 y 18 años, fueron detenidos en Puerto Madryn luego de sacar una mochila y una carpeta azul del interior de un auto estacionado en Juan B. Justo y Gales. El vehículo, un Citroen C4, había quedado sin traba.",
-    "La dueña advirtió el robo, alertó al Centro de Monitoreo y siguió a los autores. Personal de la Guardia de Infantería que estaba cerca la entrevistó en Sarmiento al 600 y salió a interceptarlos hacia calle Reconquista.",
-    "Los uniformados vieron a los dos saltar desde un terreno baldío hacia el patio de una vivienda, ingresaron y los detuvieron. Durante la huida, uno de ellos se había desprendido de la carpeta."
+    "Personal de Montada, de la División de Seguridad Rural, controlaba el domingo 13 de diciembre, cerca de las 20:15, la Ruta Provincial 1 cuando detectó una camioneta Ford Ranger que llevaba en la caja 35 corderos faenados sin las medidas sanitarias necesarias.",
+    "Los efectivos escoltaron el vehículo hasta la dependencia policial y dieron intervención a Bromatología. Junto con personal de Montada de Rawson comprobaron que el infractor, de 54 años, es propietario de un establecimiento rural sobre esa misma ruta y que los animales pertenecían a su campo.",
+    "Alrededor de las 22:20 llegó personal municipal de Bromatología y el juez de Faltas, Sergio Segovia, dispuso el decomiso de los 35 corderos y su posterior destrucción. La medida apunta a preservar la salud de la población, ya que no se conocen los controles aplicados en la faena."
+   ],
+   "foto": "campo",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.madrynahora.com/chubut/decomisaron-y-ordenaron-destruir-35-corderos-en-un-control-sobre-la-ruta-provincial-1/"
+  },
+  {
+   "id": "comodoro-motociclistas-huyeron-control-chocaron-patrullero",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Policiales",
+   "titulo": "Huyeron en moto de un control en San Cayetano y chocaron contra un patrullero y tres autos",
+   "bajada": "Dos adolescentes intentaron evadir a la Policía en la madrugada del domingo en Comodoro Rivadavia y terminaron con una seguidilla de choques.",
+   "cuerpo": [
+    "Un patrullero que hacía recorridas preventivas en la calle Dr. Omar Segura al 2000, en el barrio San Cayetano, vio que una de las ocupantes de una moto circulaba sin casco. Según el parte policial, al notar que el móvil se acercaba para interceptarlas, aceleraron para escapar.",
+    "Quien conducía perdió el control del manubrio e impactó contra el propio patrullero. La moto siguió su marcha, chocó contra otros dos vehículos estacionados, cruzó hacia la vereda y terminó contra un tercer auto particular.",
+    "Minutos después llegaron familiares de las adolescentes y se generaron momentos de tensión con los efectivos, lo que dificultó el operativo. Con ayuda de personal policial femenino, las dos menores fueron llevadas a la comisaría, donde recibieron asistencia médica antes de quedar a disposición de las autoridades."
    ],
    "foto": "policia",
    "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-13-18-50-0-robaron-elementos-de-un-auto-e-intentaron-escapar-pero-fueron-detenidos"
+   "origen": "https://www.diariojornada.com.ar/428736/policiales/huyeron_en_moto_de_un_control_y_chocaron_contra_un_patrullero_y_tres_autos"
+  },
+  {
+   "id": "madryn-detenido-intento-ingreso-vivienda-moreno",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Policiales",
+   "titulo": "Detuvieron a un hombre de 31 años por un presunto intento de ingreso a una vivienda en Madryn",
+   "bajada": "Un testigo lo vio tantear el portón de una casa de la calle Mariano Moreno; la Policía lo ubicó tras un operativo cerrojo.",
+   "cuerpo": [
+    "El hecho se registró el domingo, alrededor de las 22:40, cuando una mujer pidió la presencia policial tras la advertencia de un testigo que había visto a un sujeto intentando ingresar a su domicilio. Según el reporte policial, el hombre tanteaba el manillar del portón y huyó hacia Estivariz y Piedrabuena al notar que lo observaban.",
+    "Efectivos de la Comisaría Seccional Tercera desplegaron un operativo cerrojo y detuvieron a un hombre de 31 años que coincidía con la descripción: gorra gris, pulóver beige y mochila negra.",
+    "El fiscal de turno dispuso que continúe detenido hasta la audiencia de control de detención. La Justicia investiga las circunstancias del hecho."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-14-8-41-0-detuvieron-a-un-hombre-que-habria-intentado-ingresar-a-una-vivienda-en-madryn"
+  },
+  {
+   "id": "esquel-trevelin-acuerdo-residuos-stj",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Residuos",
+   "titulo": "Esquel y Trevelin firmaron ante el Superior Tribunal un acuerdo que cierra el conflicto por los residuos",
+   "bajada": "La homologación puso fin a la disputa por el tratamiento y la disposición final de la basura que generan ambas ciudades de la cordillera.",
+   "cuerpo": [
+    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó una audiencia de homologación del acuerdo que presentaron los municipios de Esquel y Trevelin. El entendimiento pone punto final al conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos de ambas comunidades.",
+    "La propuesta fue suscripta por Taccetta, por Esquel, e Ingram, por Trevelin, en la Sala de Acuerdos del STJ. También participaron los asesores legales Nicolás Ary Pombo, por Esquel, y María Emilia Perrone, por Trevelin.",
+    "La audiencia de conciliación se convocó a pedido de las partes, en el marco de la discusión por el financiamiento y la interpretación del convenio para el tratamiento de los residuos."
+   ],
+   "foto": "limpieza",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-21-27-0-fin-del-conflicto-entre-esquel-y-trevelin-por-la-planta-de-tratamiento-de-residuos"
+  },
+  {
+   "id": "issys-alfabetizacion-digital-los-altares",
+   "sec": "ultimas",
+   "ciudad": "Los Altares",
+   "tema": "ISSyS",
+   "titulo": "El ISSyS amplía sus capacitaciones de alfabetización digital, desde Los Altares hasta el Poder Judicial",
+   "bajada": "El instituto participó de la Expo Salud en la comuna rural y sumó dos encuentros virtuales para integrantes de la Justicia.",
+   "cuerpo": [
+    "El equipo del Instituto de Seguridad Social y Seguros participó de la 5ª edición de la Expo Salud 2026, realizada por primera vez en la comuna rural de Los Altares con el lema «La ruralidad nos une, el compromiso nos mueve». En ese marco hubo una capacitación en el Punto Digital local, con jubilados, trabajadores activos, docentes, policías, agentes de Vialidad Provincial y trabajadores de la Salud.",
+    "La actividad tuvo el acompañamiento del jefe comunal, Alejandro Sandoval, y de la coordinadora del Punto Digital, Nora Maripán, y permitió reforzar la presencia del ISSyS en la Meseta.",
+    "Además, el miércoles 9 y el viernes 11 de diciembre, a las 8, se realizaron dos encuentros virtuales de alfabetización digital para todos los integrantes del Poder Judicial, junto con el área de Bienestar Organizacional del STJ y la Escuela de Capacitación Judicial."
+   ],
+   "foto": "computadora",
+   "arte": "meseta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-21-2-0-issys-amplia-sus-propuestas-de-alfabetizacion-digital"
+  },
+  {
+   "id": "madryn-colonias-verano-exploradores-conexion",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Verano 2027",
+   "titulo": "Dos colonias de verano para chicos de 3 a 15 años arrancan en Puerto Madryn",
+   "bajada": "Exploradores del Verano empieza el 21 de diciembre y Conexión Verano Club funcionará en enero; ya hay inscripciones abiertas.",
+   "cuerpo": [
+    "Puerto Madryn tendrá dos colonias de vacaciones con propuestas de naturaleza, recreación y aprendizaje: Exploradores del Verano, para chicos de 3 a 11 años, y Conexión Verano Club, para adolescentes de 12 a 15. Ambas están abiertas a toda la comunidad.",
+    "La coordinadora general, Alejandra Garrido, explicó que Exploradores del Verano comenzará el lunes 21 de diciembre y seguirá hasta la segunda semana de febrero. Funcionará de 9 a 12, con extensión horaria posible desde las 8 y hasta las 13, con cuatro divisiones por edad y un equipo de 10 profesores. Incluye caminatas, playa, kayak, escalada y talleres de cocina, carpintería, arte y laboratorio. Su sede es la escuela CIPA.",
+    "Conexión Verano Club se desarrollará durante enero, con bicicleteadas, kayak, caminatas, natación en el mar y talleres de orientación, nudos, fogatas y habilidades para la vida cotidiana."
+   ],
+   "foto": "chicos",
+   "arte": "playa",
+   "origen": "https://canal12web.com/dos-colonias-de-verano-con-actividades-para-chicos-de-3-a-15-anos-inician-en-puerto-madryn/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428734/policiales/llevaba_35_corderos_faenados_de_su_propiedad_y_se_los_secuestraron",
-  "https://www.diariojornada.com.ar/428733/policiales/tragedia_en_el_bolson_un_muerto_al_caer_un_ultraliviano",
-  "https://canal12web.com/con-el-acuerdo-del-peronismo-solo-queda-la-incognita-libertaria/",
-  "https://canal12web.com/el-clima-en-chubut-este-lunes-cielo-gris-y-posibles-chaparrones/",
-  "https://canal12web.com/accidente-aereo-en-el-bolson-cayo-una-avioneta-y-desplegaron-un-operativo-de-rescate/",
-  "https://canal12web.com/brown-se-consagro-campeon-del-futbol-femenino/"
+  "https://www.diariojornada.com.ar/428735/policiales/ataco_el_modulo_espejo_a_pedradas_y_quedo_captado_en_camaras",
+  "https://www.diariojornada.com.ar/428737/economia/se_promulgo_la_ley_de_inviolabilidad_de_la_propiedad_privada",
+  "https://www.elchubut.com.ar/regionales/2026-12-13-21-27-0-esquel-adhirio-al-calendario-electoral-provincial-y-votara-el-21-de-marzo",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-detuvieron-a-un-joven-por-una-presunta-agresion-a-su-pareja-y-luego-intento-escapar-del-hospital/",
+  "https://canal12web.com/italia-vencio-a-espana-y-conquisto-por-primera-vez-el-mundial-sub-17/",
+  "https://canal12web.com/chubut-busca-reforzar-la-prevencion-de-cuatro-enfermedades-infecciosas-durante-el-embarazo/",
+  "https://canal12web.com/buscan-intensamente-a-dos-menores-desaparecidos-en-comodoro-rivadavia/",
+  "https://cholilaonline.ar/2026/12/menores-desaparecidos-en-comodoro-rivadavia.html",
+  "https://cholilaonline.ar/2026/12/pronostico-comodoro-rivadavia-lunes-sin-lluvia-rafagas-martes-25-grados.html",
+  "https://cholilaonline.ar/2026/12/ley-propiedad-privada-desalojos-expropiaciones-ley-de-tierras.html",
+  "https://cholilaonline.ar/2026/12/horoscopo-semanal-diciembre-2026-signos.html"
  ]
 }
