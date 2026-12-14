@@ -1,87 +1,101 @@
 {
  "notas": [
   {
-   "id": "playa-union-escollera-ultimos-60-metros",
+   "id": "tour-atlantico-patagonico-golf-rawson",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Golf",
+   "titulo": "Cerró en Rawson la final del Tour Atlántico Patagónico de golf",
+   "bajada": "El torneo se jugó el 12 y 13 de diciembre en Los Tamariscos Golf Club, que celebra su décimo aniversario.",
+   "cuerpo": [
+    "Con una jornada de cierre a la que asistieron autoridades provinciales y municipales, terminó en Rawson la final del Tour Atlántico Patagónico de golf. Estuvieron el presidente de Chubut Deportes, Milton Reyes; la integrante del Directorio Alejandra Ibrahim; el director de Deportes de Rawson, Andrés Maidana, y el presidente del club, Rolando Iralde.",
+    "La competencia se disputó los días 12 y 13 de diciembre y fue la más importante en la historia de Los Tamariscos Golf Club, que este año cumple diez años.",
+    "El torneo nació del trabajo conjunto de los clubes de golf de la Patagonia Sur, con la idea de fortalecer la disciplina, generar espacios de integración y consolidar un calendario competitivo regional."
+   ],
+   "foto": "golf",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428781/deportes/culmino_la_final_del_tour_atlantico_patagonico_en_rawson"
+  },
+  {
+   "id": "egreso-trabajadores-pesca-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Educación",
+   "titulo": "Egresaron 18 trabajadores de la industria pesquera en Puerto Madryn",
+   "bajada": "Completaron sus estudios primarios y secundarios en el Programa de Terminalidad Educativa del Sector Pesquero.",
+   "cuerpo": [
+    "En la sede del Sindicato de Trabajadores de Industrias de la Alimentación (STIA) de Puerto Madryn se realizó el acto de egreso de trabajadores de la pesca que terminaron sus estudios. Participaron el ministro de Educación, José Luis Punta, y el viceintendente Martín Ebene, entre otras autoridades.",
+    "Diecisiete operarios obtuvieron su certificación de nivel primario en las Escuelas para Jóvenes y Adultos N.º 603 y 607. Además, Arnez Zapata, trabajador de Estrella Patagónica, terminó el secundario en la Escuela N.º 750, a través del Programa Regresar de la Municipalidad.",
+    "La iniciativa articula al Ministerio de Educación, la Cámara Argentina Patagónica de Industrias Pesqueras, el sector sindical y el Observatorio del Sistema Pesquero Argentino, con el acompañamiento de empresas, para que los trabajadores puedan retomar sus estudios sin dejar de lado sus responsabilidades laborales y familiares."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-17-15-0-trabajadores-de-la-industria-pesquera-finalizaron-sus-estudios-a-traves-del-programa-de-terminalidad-educativa"
+  },
+  {
+   "id": "rawson-encuestas-digitales-rio-chubut",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Playa Unión",
-   "lugar": "lead",
-   "titulo": "Playa Unión: quedan 60 metros para completar los 355 de la escollera contra la erosión",
-   "bajada": "La primera etapa de la obra de protección costera del Plan Galina avanza con tres frentes de trabajo simultáneos.",
+   "tema": "Prevención",
+   "titulo": "Rawson sigue con las encuestas digitales casa por casa: este lunes fue el turno del sector Río Chubut",
+   "bajada": "El operativo preventivo relevará próximamente el barrio Luis Vernet para mejorar la respuesta ante posibles contingencias climáticas.",
    "cuerpo": [
-    "El Gobierno del Chubut, a través de la Secretaría de Infraestructura, Energía y Planificación, trabaja en la protección costera de Playa Unión para frenar el desgaste que provoca el mar sobre la playa y la infraestructura urbana.",
-    "Sobre la costa se ejecutan los últimos 60 metros de talud, con los que la escollera llegará a los 355 metros proyectados. Es la estructura central de la obra, ya que recibe el impacto del oleaje y disipa su energía antes de que llegue a tierra.",
-    "En paralelo avanza el hormigón de limpieza, que nivela el terreno, y sobre esa base se levanta el murete que bordeará las veredas y se empalmará con el de la rambla actual, para formar un frente costero continuo. La producción de piedra en cantera sostiene el ritmo de toda la obra."
+    "El municipio de Rawson continuó este lunes con el operativo preventivo de encuestas digitales en el sector Río Chubut, que se suma a los barrios General Valle, San Ramón, San Pablo y Hunt, donde ya se hicieron las visitas. La próxima zona será el barrio Luis Vernet.",
+    "Los datos se cargan en una plataforma única y permiten saber cuántas personas viven en cada domicilio, distinguiendo adultos mayores, menores, personas con discapacidad o movilidad reducida. La información se comparte con Defensa Civil, Bomberos Voluntarios y el Hospital Santa Teresita.",
+    "Las recorridas están a cargo de preventores y personal municipal identificados con credencial: de 9 a 13 trabaja la Secretaría de Familia y de 13 a 17 la Subsecretaría de Seguridad Ciudadana. La subsecretaria de Familia, Mónica Pereyra, destacó la buena recepción de los vecinos."
    ],
-   "foto": "playa",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
-   "origen": "https://www.diariojornada.com.ar/428774/magazine/avanza_la_obra_de_proteccion_costera_de_playa_union"
-  },
-  {
-   "id": "ecocentro-madryn-cierre-diciembre",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Temporada",
-   "lugar": "lado",
-   "titulo": "El Ecocentro de Puerto Madryn cerrará del 16 de diciembre al 1 de enero",
-   "bajada": "Solo abrirá por la mañana en los días en que haya arribos de cruceros a la ciudad.",
-   "cuerpo": [
-    "El Ecocentro Puerto Madryn informó su esquema especial para la segunda quincena de diciembre y el inicio del año: permanecerá cerrado al público desde este miércoles 16 de diciembre y hasta el 1 de enero inclusive.",
-    "La única excepción serán las jornadas con cruceros programados en el puerto, cuando habilitará sus recorridos en el turno mañana.",
-    "Residentes y turistas que quieran visitarlo deberán tener en cuenta este cronograma antes de ir."
-   ],
-   "foto": "ballena",
-   "arte": "mar",
-   "origen": "https://canal12web.com/el-ecocentro-de-puerto-madryn-anuncio-su-cronograma-de-cierre-por-diciembre/"
-  },
-  {
-   "id": "comodoro-choque-rivadavia-malvinas-alcoholemia",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Tránsito",
-   "titulo": "Comodoro: choque en Rivadavia y Malvinas con una mujer hospitalizada y un conductor con alcoholemia positiva",
-   "bajada": "Una camioneta y un auto chocaron el domingo a la mañana; ninguno tenía seguro obligatorio y ambos vehículos quedaron secuestrados.",
-   "cuerpo": [
-    "Una camioneta Ford Ranger y un Volkswagen Fox chocaron el domingo cerca de las 8 en la intersección de avenida Rivadavia y Malvinas, en Comodoro Rivadavia. La conductora del Fox, de 54 años, tenía dolores en el pecho y fue trasladada al Hospital Regional en una ambulancia del 107.",
-    "El conductor de la camioneta, de 31 años, y sus acompañantes no tenían lesiones. Tránsito Municipal le hizo el test de alcoholemia y dio 0,85 gramos por litro de sangre. Además, ninguno de los dos vehículos tenía el seguro obligatorio, por lo que se labraron las actas de infracción.",
-    "La Ford Ranger fue llevada con grúa al corralón municipal y el Fox quedó secuestrado en dependencias policiales. El impacto arrancó dos bolardos y rompió un sector de la vereda. Trabajaron la Comisaría Seccional Segunda, Tránsito, Criminalística y Defensa Civil."
-   ],
-   "foto": "accidente",
+   "foto": "municipio",
    "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-13-21-1-0-dos-vehiculos-secuestrados-tras-un-choque-en-comodoro-uno-de-los-conductores-tenia-alcoholemia-positiva"
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-14-18-2-0-continua-por-los-barrios-el-operativo-preventivo-con-encuestas-digitales-casa-por-casa"
   },
   {
-   "id": "comodoro-retuvo-ladron-tarjeta-robada",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales",
-   "titulo": "Comodoro: un vecino detectó el uso de su tarjeta robada y retuvo al sospechoso hasta que llegó la Policía",
-   "bajada": "Un hombre de 31 años quedó aprehendido por orden del fiscal de turno.",
+   "id": "esquel-repavimentacion-ruta-40-ameghino-yrigoyen",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Obras públicas",
+   "titulo": "Esquel: en enero empieza la repavimentación de accesos y de las avenidas Ameghino e Yrigoyen",
+   "bajada": "La obra, que se hará junto con la Provincia, demandará entre cuatro y cinco meses e incluirá unas 30 cuadras de Ameghino.",
    "cuerpo": [
-    "Desconocidos dañaron un vehículo frente a una vivienda de calle Salta, en Comodoro, y se llevaron ropa y una billetera con documentos y tarjetas. Cerca de las 9, el dueño recibió en su celular el aviso de un consumo en un local de Figueroa Alcorta y Malvinas.",
-    "El hombre salió a buscar al sospechoso por su cuenta y, alrededor de las 12.40, lo vio caminando por calle Corrientes. Lo redujo y llamó a la Policía.",
-    "Personal de la Comisaría Seccional Segunda confirmó la retención y, por orden del fiscal de turno, el detenido, de 31 años, quedó aprehendido. La causa se caratuló provisoriamente como encubrimiento, figura que se definirá según avance la investigación."
+    "La Municipalidad de Esquel y el Gobierno provincial harán una obra de repavimentación en sectores clave de ingreso y circulación de la ciudad: el tramo de la Ruta Nacional 40 hasta el puente, las avenidas Ameghino e Yrigoyen y la salida hacia Trevelin. Los trabajos de preparación del suelo comenzarán en enero y la colocación de la nueva carpeta asfáltica, entre fines de ese mes y principios de febrero.",
+    "El intendente Matías Taccetta explicó que no se tratará de bacheo sino de una nueva carpeta sobre el pavimento existente y que en Ameghino se reconstruirán los sectores más deteriorados. La obra se logró a través de gestiones conjuntas con la Provincia, en el marco de la compensación de deuda provincial con el Estado Nacional.",
+    "Ya empezaron las tareas preliminares frente al Parque Industrial, donde se instala la planta de asfalto. Habrá desvíos de tránsito, sobre todo en Ameghino, con alternativas como las calles Avellaneda y Magallanes. Taccetta pidió a vecinos y turistas comprensión: \"Es una obra que va a llevar un tiempo\"."
    ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/lo-atrapo-el-mismo-usaba-su-tarjeta-robada-y-lo-redujo.html"
+   "foto": "ruta",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-14-17-43-0-esquel-comenzo-la-obra-de-repavimentacion-que-incluye-la-ruta-nacional-259-y-las-avenidas-ameghino-e-yrigoyen"
+  },
+  {
+   "id": "flux-corte-internet-tv-madryn-15-dic",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicios",
+   "titulo": "Flux hará mantenimiento y habrá un corte de Internet y TV de seis horas en el oeste de Madryn",
+   "bajada": "Los trabajos sobre la fibra óptica serán en la madrugada del martes 15 de diciembre, entre las 00:00 y las 06:00.",
+   "cuerpo": [
+    "Los usuarios de Internet y televisión de la zona oeste de Puerto Madryn podrían quedarse sin servicio durante seis horas por tareas de mantenimiento en la red de fibra óptica de Flux. Los trabajos se harán en la madrugada del martes 15 de diciembre, de 00:00 a 06:00.",
+    "La empresa explicó que las intervenciones buscan mejorar y optimizar el servicio, y pidió comprensión a los usuarios afectados. Al terminar las tareas se espera que los servicios vuelvan a funcionar con normalidad."
+   ],
+   "foto": null,
+   "arte": "noche",
+   "origen": "https://canal12web.com/flux-hara-mantenimiento-de-fibra-optica-y-afectara-internet-y-tv-en-madryn/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428776/policiales/incautaron_20_chivos_en_un_control_policial",
-  "https://www.diariojornada.com.ar/428770/policiales/confirman_condena_por_un_accidente_fatal",
-  "https://www.diariojornada.com.ar/428775/magazine/a_pedido_de_transpa_en_madryn_habra_cortes_de_energia",
-  "https://www.elchubut.com.ar/rawson/2026-12-14-16-7-0-plan-galina-avanza-la-obra-de-proteccion-costera-de-playa-union",
-  "https://www.elchubut.com.ar/regionales/2026-12-14-16-3-0-el-gobernador-despidio-al-ex-gobernador-perl-por-las-redes-sociales",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-14-9-23-0-adrian-pallares-confirmo-quienes-seran-los-panelistas-de-su-nuevo-programa",
-  "https://www.madrynahora.com/chubut/freno-a-la-erosion-en-playa-union-avanzan-los-ultimos-metros-de-la-escollera-y-la-renovacion-de-la-rambla/",
-  "https://canal12web.com/investigan-un-caso-de-abigeato-tras-encontrar-20-chivos-faenados-dentro-de-una-camioneta-que-iba-a-madryn/",
-  "https://canal12web.com/anses-quienes-cobran-hoy-lunes-14-de-diciembre-de-2026/",
-  "https://canal12web.com/el-credito-para-comprar-autos-crecio-384-interanual-y-la-financiacion-de-0km-alcanzo-su-mayor-nivel-del-ano/",
-  "https://cholilaonline.ar/2026/12/rawson-ultimos-60-metros-de-escollera-en-playa-union-para-frenar-el-mar.html",
-  "https://cholilaonline.ar/2026/12/ballena-muerta-rocas-coloradas-sin-muestras.html",
-  "https://cholilaonline.ar/2026/12/bomba-de-milei-en-el-g20-pidio-correr-al-estado-del-medio.html"
+  "https://www.diariojornada.com.ar/428780/policiales/renuncio_la_jueza_del_caso_ngel",
+  "https://www.diariojornada.com.ar/428779/magazine/tiene_8_anos_y_fabrico_una_maqueta_del_correo_argentino_que_enamoro_a_todos",
+  "https://www.diariojornada.com.ar/428778/deportes/el_presidente_de_colon_apunto_contra_un_hincha_por_el_empate_ante_madryn_arruino_al_club",
+  "https://www.elchubut.com.ar/rawson/2026-12-14-17-19-0-emotivo-acto-de-egreso-del-jardin-de-infantes-municipal-n-2411-de-rawson",
+  "https://www.madrynahora.com/puerto-madryn/educacion-y-trabajo-en-puerto-madryn-egresaron-trabajadores-de-la-pesca-tras-completar-sus-estudios/",
+  "https://canal12web.com/le-robaron-la-billetera-del-auto-rastreo-las-compras-con-su-tarjeta-y-atrapo-al-sospechoso/",
+  "https://canal12web.com/imputaron-al-conductor-de-86-anos-que-choco-y-mato-al-motociclista-yoel-gatica-en-la-ruta-3/",
+  "https://canal12web.com/en-chubut-ya-se-podra-viajar-en-colectivo-con-mascotas/",
+  "https://cholilaonline.ar/2026/12/orgullo-en-madryn-18-trabajadores-de-la-pesca-terminaron-la-escuela.html",
+  "https://cholilaonline.ar/2026/12/alerta-en-puerto-madryn-corte-de-internet-y-tv-por-seis-horas.html",
+  "https://cholilaonline.ar/2026/12/fuerte-gesto-de-lula-a-cristina-kirchner-la-invito-a-su-jura-en-brasil.html",
+  "https://cholilaonline.ar/2026/12/ultimatum-a-putin-en-el-g20-londres-y-roma-exigen-frenar-ya-la-guerra.html"
  ]
 }
