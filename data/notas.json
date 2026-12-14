@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "avila-inauguro-centro-medico-petroleros-comodoro",
+   "fecha": "2026-12-13T22:07:06-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Ávila inauguró el Centro Médico Petroleros en Comodoro y pidió recambio en las conducciones",
+   "bajada": "El secretario general del sindicato destacó la nueva sede de Av. Callao y Constituyentes, con equipamiento de alta complejidad como un resonador.",
+   "cuerpo": [
+    "El secretario general del sindicato petrolero y diputado nacional Jorge “Loma” Ávila encabezó el acto central de inauguración del Centro Médico Petroleros, en el nuevo edificio de Av. Callao y Av. Constituyentes, en Comodoro Rivadavia, en el marco del Día del Petróleo.",
+    "Ávila repasó el camino de la organización, desde la creación de la obra social y la provisión de medicamentos hasta la concreción del centro asistencial, que atenderá también al público en general e incorpora equipamiento de alta complejidad, como un resonador. “El trabajador tiene que entrar por aporte y salir rápido, no la podemos tener dos horas esperando”, señaló.",
+    "El dirigente también habló de la necesidad de alternancia: “No puede haber secretarios generales 20, 25, 30 años; hay que cumplir mandato y dejar el lugar para que el que sigue venga”. Además, puso el acento en la formación técnica para recuperar mano de obra local y valoró el rol de las operadoras que sostuvieron la actividad y el empleo en los momentos más críticos, entre ellas Pan American Energy, PeCom, CAPSA y Crown Point."
+   ],
+   "arte": "petroleo",
+   "tema": "Día del Petróleo"
+  },
+  {
+   "id": "deportivo-madryn-empato-1-1-colon-final-ida",
+   "fecha": "2026-12-13T22:07:05-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn empató 1 a 1 con Colón en la ida de la final del Reducido",
+   "bajada": "Julián Cosi igualó con un golazo el gol inicial de Bonansea y la serie por el ascenso a Primera Nacional se define el sábado en el Abel Sastre.",
+   "cuerpo": [
+    "Deportivo Madryn igualó 1 a 1 con Colón de Santa Fe en el primer partido de la final del Reducido por el ascenso. El Sabalero se había puesto en ventaja a los 42 minutos del primer tiempo, con un gol de Alan Bonansea tras un centro bajo de Darío Sarmiento.",
+    "En el complemento, el Aurinegro llegó a la igualdad con una acción de Nazareno Solís y una gran definición de Julián Cosi, que con un remate de chanfle desde abajo ubicó la pelota en el ángulo. El arquero Yair Bonnin fue clave: atajó un penal a Facundo Castet a los 38 minutos y le ganó a Bonansea un remate de media distancia sobre los 43.",
+    "La revancha se jugará el sábado próximo en el estadio Abel Sastre."
+   ],
+   "arte": "cancha",
+   "tema": "Reducido ascenso",
+   "lugar": "lead"
+  },
+  {
    "id": "candela-velazquez-oro-300-metros-selectivo-canotaje",
    "fecha": "2026-12-13T21:06:38-03:00",
    "sec": "deportes",
@@ -245,8 +276,7 @@
     "En su discurso, el gobernador destacó el Acuerdo para la Reconversión de la Concesión Cerro Dragón, aprobado por la Ley XVII N° 160. \"La recuperación terciaria es el puente que permite estabilizar y recuperar producción hasta que el no convencional comience a desarrollarse, porque hoy ya no es una expectativa sino una realidad\", expresó, y remarcó que serán trabajadores comodorenses quienes integren la primera cuadrilla que se capacitará en el exterior."
    ],
    "arte": "petroleo",
-   "tema": "Petróleo",
-   "lugar": "lead"
+   "tema": "Petróleo"
   },
   {
    "id": "rawson-pago-anticipado-20-descuento",
@@ -1345,35 +1375,6 @@
    ],
    "arte": "noche",
    "tema": "Alerta meteorológica"
-  },
-  {
-   "id": "legislatura-guia-asistencia-victima-interes",
-   "fecha": "2026-12-12T21:06:57-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "La Legislatura declaró de interés la Guía de Asistencia a la Víctima de Madres del Dolor",
-   "bajada": "Fue en la sesión especial de este sábado, con aprobación unánime de un proyecto de la diputada Sonia Cavagnini.",
-   "cuerpo": [
-    "La Legislatura del Chubut aprobó por unanimidad el Proyecto de Resolución N° 251/2026, presentado por la diputada Sonia Cavagnini, del bloque Despierta Chubut. La norma declara de interés legislativo la Guía de Asistencia a la Víctima, elaborada por la Asociación Civil Madres del Dolor.",
-    "En la misma sesión especial, los legisladores también aprobaron proyectos vinculados a la conmemoración del 125° aniversario del Plebiscito del Valle 16 de Octubre y al reconocimiento de los veteranos y caídos en la Guerra de Malvinas."
-   ],
-   "arte": "ciudad",
-   "tema": "Legislatura"
-  },
-  {
-   "id": "trelew-operativo-antirrabico-casa-por-casa",
-   "fecha": "2026-12-12T20:07:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: operativo de vacunación antirrábica casa por casa como control de foco",
-   "bajada": "Equipos de Salud visitaron domicilios para vacunar mascotas y hacer controles sanitarios.",
-   "cuerpo": [
-    "La Secretaría de Salud del Gobierno del Chubut realizó en Trelew un operativo territorial de vacunación antirrábica con visitas domiciliarias en distintos sectores de la ciudad.",
-    "Participaron integrantes de la UGD Zona Noreste Trelew: la médica veterinaria Silvana Rojas Zacarías, la supervisora zonal de Trabajadoras Comunitarias de Salud en Terreno Valeria Cayupán y el jefe de Epidemiología José Guevara. Además de vacunar, hicieron controles sanitarios a los animales.",
-    "La acción se enmarca en tareas de prevención y control de foco, y busca promover la tenencia responsable y proteger la salud de la comunidad."
-   ],
-   "arte": "ciudad",
-   "tema": "Castración y vacunación"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
