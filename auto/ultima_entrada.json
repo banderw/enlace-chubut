@@ -1,127 +1,99 @@
 {
  "notas": [
   {
-   "id": "ley-mascotas-colectivos-chubut",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Mascotas en colectivos",
-   "lugar": "lead",
-   "titulo": "Chubut aprobó una ley que permite viajar con mascotas en colectivos urbanos e interurbanos",
-   "bajada": "La Legislatura sancionó la norma impulsada por el Ejecutivo. Los animales irán en caniles y, si ocupan un asiento, habrá que pagar boleto.",
-   "cuerpo": [
-    "La Legislatura del Chubut aprobó el sábado una ley que autoriza el traslado de animales de compañía en colectivos urbanos e interurbanos. La iniciativa fue enviada por el Gobierno provincial y responde a un pedido que protectoras de animales y vecinos venían haciendo desde hacía tiempo.",
-    "La diputada Karina Otero, de Despierta Chubut, explicó que en principio la mascota viajará en un canil ubicado debajo del asiento. Si su responsable necesita que ocupe un lugar, deberá abonar un boleto. «Es una ley que hacía mucho tiempo que se viene solicitando», señaló.",
-    "Varios puntos quedan sujetos a la reglamentación, como la cantidad de animales permitidos según el tipo de unidad y la disponibilidad de asientos. Además, los municipios deberán adherir a la norma para aplicarla en sus servicios de transporte."
-   ],
-   "foto": "colectivo",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-13-21-0-chubut-aprobo-una-ley-que-permite-viajar-con-mascotas-en-colectivos"
-  },
-  {
-   "id": "crucero-majestic-princess-madryn",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cruceros",
-   "lugar": "lado",
-   "titulo": "El crucero Majestic Princess amarró en Puerto Madryn con 3.481 pasajeros",
-   "bajada": "El buque de 330 metros llegó desde Montevideo, zarpa a las 18 rumbo a Malvinas y volverá el 2 de enero de 2027.",
-   "cuerpo": [
-    "El crucero Majestic Princess amarró en el muelle Comandante Luis Piedra Buena de Puerto Madryn con 3.481 pasajeros y 1.290 tripulantes, dentro de la temporada de cruceros 2026/2027. La recepción estuvo a cargo de la Administración Portuaria de Puerto Madryn.",
-    "El barco, de 330 metros de eslora, llegó desde Montevideo y tomó amarras a las 9 de la mañana. Permanecerá en el Golfo Nuevo durante la jornada y tiene previsto zarpar a las 18 con destino a las Islas Malvinas.",
-    "Según el calendario portuario, regresará a Madryn el 2 de enero de 2027. Por sus dimensiones, es una de las maniobras de mayor escala de la temporada."
-   ],
-   "foto": "puerto",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/14/el-crucero-majestic-princess-amarro-en-puerto-madryn-con-3-481-pasajeros/"
-  },
-  {
-   "id": "servicoop-corte-energia-transpa-15-17-diciembre",
+   "id": "pami-madryn-nuevo-a-cargo-agencia",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Servicios",
-   "lugar": "lado",
-   "titulo": "Por mantenimiento de Transpa podría haber alivio de carga eléctrica el 15, 16 y 17 de diciembre",
-   "bajada": "Servicoop informó que la ciudad quedará abastecida con un solo transformador y habría cortes al mediodía y a la noche.",
+   "tema": "PAMI",
+   "titulo": "PAMI Puerto Madryn tiene nuevo responsable temporal tras casi tres meses de vacante",
+   "bajada": "Milton Alvarado, empleado de planta con 16 años en el organismo, fue designado de manera transitoria al frente de la agencia local.",
    "cuerpo": [
-    "Servicoop informó que Transpa realizará entre el 15 y el 17 de diciembre tareas de mantenimiento en los transformadores de la estación transformadora. Durante esos días la ciudad quedará abastecida con un solo transformador.",
-    "Si la demanda supera la potencia de ese equipo, la Cooperativa deberá reducir la carga a pedido de Transpa. La magnitud del alivio dependerá de la temperatura. Se prevén dos momentos del día: uno al mediodía y otro de noche, aproximadamente entre las 20 y las 22.30.",
-    "Por ahora no se detallaron las zonas que podrían verse afectadas. Servicoop indicó que avisará con anticipación."
+    "Luego de casi tres meses de la renuncia de María Florencia Puntillo, la delegación de PAMI en Puerto Madryn tiene nuevamente a una persona a cargo: se trata de Milton Alvarado, designado de forma temporal.",
+    "Alvarado es un trabajador de carrera con 16 años de trayectoria en la obra social, y su nombre ya se asociaba desde hace tiempo con la conducción de las oficinas de la ciudad. Durante la vacante, las consultas y gestiones debían canalizarse a través de la jefatura regional en Comodoro Rivadavia.",
+    "Su designación fue bien recibida entre jubilados y pensionados de Madryn, que vienen atravesando dificultades con el servicio. Con la confirmación, el Consejo de Adultos Mayores pidió una reunión formal para conversar con el nuevo responsable sobre la situación de los adultos mayores y buscar alternativas de solución."
    ],
-   "foto": "electricidad",
-   "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-13-36-0-a-pedido-de-transpa-podria-haber-corte-de-energia-los-dias-15-16-y-17"
+   "foto": "mayores",
+   "arte": "banco",
+   "origen": "https://www.diariojornada.com.ar/428758/magazine/designaron_un_trabajador_de_carrera_a_cargo_de_pami"
   },
   {
-   "id": "comodoro-incendio-vivienda-los-bretes",
+   "id": "colecta-bicicletas-reyes-quirno-costa",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendios",
-   "titulo": "Comodoro: una familia perdió casi todo en un incendio en el barrio Los Bretes y necesita un lugar donde alquilar",
-   "bajada": "El fuego destruyó el único dormitorio de la vivienda. Los dueños de casa no estaban en ese momento y ahora buscan un alquiler para ellos y sus dos hijos.",
+   "tema": "Solidaridad",
+   "titulo": "Vecinos de Quirno Costa juntan bicicletas y donaciones para un festejo de Reyes Magos",
+   "bajada": "Organizan una pollada solidaria el 19 de diciembre para comprar repuestos y sortear bicicletas recicladas entre los chicos del barrio.",
    "cuerpo": [
-    "Un incendio destruyó por completo la habitación de una vivienda alquilada en el barrio Los Bretes, de Comodoro Rivadavia. Ocurrió el domingo 13 de diciembre, cuando el matrimonio que vive allí no estaba en la casa porque preparaba el festejo de cumpleaños de uno de sus hijos. Los alertaron a través del grupo vecinal del barrio.",
-    "Según lo que pudieron reconstruir, el fuego se originó por una pérdida de gas en un calefactor cercano a un tender con ropa. Se quemaron todo el mobiliario y las pertenencias del único dormitorio, y la cocina quedó cubierta de hollín, aunque creen que podrán recuperar la heladera, el freezer, el lavarropas y la cocina.",
-    "Familiares y compañeros de trabajo les acercaron ropa, pero la familia pasó la noche en la cocina de la casa de un pariente. Su prioridad es conseguir un alquiler adecuado para vivir con sus dos hijos pequeños, uno de los cuales tiene una discapacidad y necesita su propio espacio."
+    "Un grupo de vecinos del barrio Quirno Costa, en Comodoro Rivadavia, lleva tres meses de campaña solidaria para organizar un festejo comunitario por el Día de Reyes para los niños, con sorteos de bicicletas recicladas, actividades recreativas, teatro y un almuerzo gratuito.",
+    "José Ferreira, uno de los referentes, explicó que ya reunieron alrededor de 15 bicicletas en desuso, que un bicicletero solidario evaluará para detectar qué piezas hay que reemplazar. Con lo que recauden comprarán los repuestos y buscan llegar al menos a 20 unidades. Quienes quieran donar pueden acercarlas al punto de acopio de la zona alta de avenida Estados Unidos.",
+    "Para financiar los insumos habrá una pollada solidaria el sábado 19 de diciembre en el Tabernáculo de la Fe, y piden donaciones de pollo. La fiesta se haría el miércoles 6 o el sábado 9 de enero en la plaza del barrio, frente al mini hospital, con obra de teatro, juegos y un menú de choripanes, hamburguesas, panchos y papas fritas.",
+    "Quienes quieran colaborar con bicicletas, repuestos, juguetes, golosinas o alimentos pueden comunicarse con José Ferreira al 2974645402."
    ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428759/policiales/una_familia_con_un_nino_con_discapacidad_perdio_todo_en_un_incendio"
-  },
-  {
-   "id": "playa-union-rotura-agua-reparacion",
-   "sec": "ultimas",
-   "ciudad": "Playa Unión",
-   "tema": "Servicios",
-   "titulo": "Reparan una importante rotura de agua en Playa Unión: puede haber baja presión",
-   "bajada": "La pérdida se detectó de madrugada y los equipos del Servicio Sanitario trabajan con una junta de reparación rápida.",
-   "cuerpo": [
-    "El Servicio Sanitario trabaja en la reparación de una importante rotura de agua detectada durante la madrugada. Los equipos operativos intervinieron a primera hora y, tras las inspecciones, determinaron que se puede arreglar con una junta de reparación rápida.",
-    "Debió intervenir también el Servicio Eléctrico, porque la rotura estaba cerca de una columna metálica cuya base cedía por la excavación. Mientras duren las tareas, algunos sectores podrían tener baja presión de agua potable.",
-    "Se estima que los trabajos terminarán y el servicio se normalizará después del mediodía."
-   ],
-   "foto": "agua",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/rawson-el-servicio-sanitario-repara-una-importante-rotura-de-agua-en-playa-union.html"
-  },
-  {
-   "id": "stj-anula-absolucion-profesor-musica-rawson",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Justicia",
-   "titulo": "El Superior Tribunal anuló la absolución de un docente acusado de abuso en una escuela de Rawson y ordenó un nuevo juicio",
-   "bajada": "La Fiscalía había cuestionado la invalidación de los informes psicológicos de las tres alumnas. El caso volverá a juicio oral ante otro tribunal.",
-   "cuerpo": [
-    "El Superior Tribunal de Justicia del Chubut anuló la absolución de un profesor de música acusado de abusar sexualmente de tres alumnas de una escuela primaria de Rawson y ordenó un nuevo juicio oral y público. Los hechos investigados habrían ocurrido durante 2023 y 2024.",
-    "La decisión se conoció este lunes tras un planteo del Ministerio Público Fiscal. En el primer juicio, la jueza había invalidado los informes psicológicos de las niñas por supuestas irregularidades en las notificaciones y luego absolvió al acusado. La Fiscalía sostuvo que las pericias se notificaron correctamente y que se exigió a las niñas una precisión incompatible con su edad.",
-    "Tras revisar el expediente, los integrantes del máximo tribunal consideraron que no había fundamentos suficientes para descartar esas evaluaciones y que la defensa no demostró haber sido perjudicada. Por eso, el docente deberá afrontar un nuevo debate ante otro tribunal."
-   ],
-   "foto": "justicia",
+   "foto": "chicos",
    "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/chubut/giro-judicial-en-chubut-por-el-caso-de-un-profesor-de-musica-acusado-de-abusar-de-tres-nenas-en-una-escuela/"
+   "origen": "https://www.diariojornada.com.ar/428763/magazine/colecta_para_reparar_15_bicicletas_y_realizar_un_festejo_de_reyes_magos"
+  },
+  {
+   "id": "madryn-foro-turismo-inclusivo-2026",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Turismo accesible",
+   "titulo": "Puerto Madryn participó del IV Foro Internacional de Turismo Inclusivo en Buenos Aires",
+   "bajada": "Dos integrantes de la Secretaría de Turismo municipal asistieron al encuentro, donde se presentó la plataforma del Clúster de Turismo Accesible.",
+   "cuerpo": [
+    "Puerto Madryn estuvo presente en el IV Foro Internacional de Turismo Inclusivo 2026, realizado el miércoles 9 de diciembre en el Palacio Libertad, de la Ciudad de Buenos Aires, bajo el lema “Sin barreras, sin excusas”. Por la Secretaría de Turismo municipal asistieron Pablo Muñoz y Melisa Ocampo, de la Dirección de Planificación y Desarrollo de la Oferta.",
+    "La actividad fue organizada por la Cámara Argentina de Turismo, el Ente de Turismo porteño y CAF, con el acompañamiento de ONU Turismo y la Secretaría de Turismo, Ambiente y Deportes de la Nación. En el marco del 20º aniversario de la Convención sobre los Derechos de las Personas con Discapacidad, hubo exposiciones sobre planificación de destinos inclusivos, accesibilidad en empresas turísticas, turismo deportivo y empleo para personas con discapacidad.",
+    "Uno de los anuncios fue la presentación de la plataforma del Clúster de Turismo Accesible, que conecta a prestadores turísticos con viajeros con discapacidad y ofrece información sobre servicios y actividades adaptadas. Desde el Municipio destacaron que participar en estos espacios permite incorporar herramientas y experiencias para fortalecer el trabajo en accesibilidad turística."
+   ],
+   "foto": "turistas",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-13-24-0-madryn-participo-del-iv-foro-internacional-de-turismo-inclusivo-2026"
+  },
+  {
+   "id": "trelew-choque-moto-auto-colombia-marconi",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Tránsito",
+   "titulo": "Trelew: un motociclista de 18 años fue hospitalizado tras chocar con un auto en Colombia y Marconi",
+   "bajada": "El choque ocurrió después de las 12 de este lunes; el conductor del auto dio negativo en el test de alcoholemia.",
+   "cuerpo": [
+    "Un joven de 18 años fue trasladado al Hospital María Humphreys de Trelew tras un choque entre su moto Motomel 110 y un Toyota Etios, en la intersección de avenida Colombia y Marconi, pasado el mediodía de este lunes.",
+    "Según los primeros indicios, el joven circulaba por Colombia cuando impactó contra el frente izquierdo del auto, que cruzaba por Marconi. Acusó fuertes dolores en las piernas y fue derivado al hospital. Las causas del choque todavía se investigan.",
+    "El conductor del auto, de 26 años, hizo el test de alcoholemia, que dio negativo, mientras que al motociclista se lo harían en el hospital. Ambos vehículos quedaron secuestrados preventivamente hasta conocer el alcance de las lesiones. Hasta el momento no se informó la gravedad de su estado de salud."
+   ],
+   "foto": "transito",
+   "arte": "ciudad",
+   "origen": "https://www.madrynahora.com/chubut/trelew-un-motociclista-de-18-anos-fue-trasladado-al-hospital-tras-un-choque/"
+  },
+  {
+   "id": "alerta-amarilla-tormentas-ocho-zonas-chubut",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Alerta meteorológica",
+   "titulo": "Alerta amarilla por tormentas para ocho zonas de Chubut esta tarde y noche",
+   "bajada": "El Servicio Meteorológico Nacional anticipa lluvias intensas, caída de granizo y ráfagas fuertes en Gastre, Telsen, Paso de Indios, Gaiman y otras áreas.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por tormentas para la tarde y la noche de este lunes 14 de diciembre en ocho zonas de Chubut: Gastre, Telsen, Meseta de Biedma, Paso de Indios, Mártires, Meseta de Florentino Ameghino, Gaiman y Meseta de Rawson.",
+    "Se esperan fenómenos de variada intensidad, algunos puntualmente fuertes, con lluvias abundantes en lapsos breves, ocasional granizo, ráfagas intensas y actividad eléctrica frecuente. Las precipitaciones acumularían entre 10 y 20 milímetros, con valores mayores de forma localizada.",
+    "Se recomienda evitar actividades al aire libre durante las tormentas, no refugiarse bajo árboles, alejarse de postes y cables, retirar objetos que el viento pueda mover, evitar calles anegadas y manejar con precaución. Ante emergencias, la Subsecretaría de Protección Ciudadana habilitó la línea gratuita 0800-666-2447."
+   ],
+   "foto": "lluvia",
+   "arte": "noche",
+   "origen": "https://canal12web.com/alerta-amarilla-por-tormentas-para-ocho-zonas-de-chubut-pronostican-lluvias-intensas-granizo-y-rafagas/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428761/policiales/un_motociclista_fue_trasladado_al_hospital_tras_un_accidente",
-  "https://www.diariojornada.com.ar/428762/politica/cumbre_del_g20_milei_participa_de_la_ceremonia_de_apertura",
-  "https://www.diariojornada.com.ar/428760/deportes/cuando_se_juega_fecha_y_la_sede_de_trofeo_de_campeones",
-  "https://www.opisantacruz.com.ar/2026/12/14/torres-exigio-responsabilidad-penal-a-petroleras-y-anuncio-inversion-en-chubut/",
-  "https://www.elchubut.com.ar/policiales/2026-12-14-13-2-0-choque-entre-una-moto-y-un-auto-en-trelew-un-joven-de-18-anos-fue-trasladado-al-hospital",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-11-0-0-llevaba-37-corderos-faenados-en-la-caja-de-su-camioneta",
-  "https://www.eldiarioweb.com/2026/12/javier-milei-en-la-apertura-de-la-cumbre-del-g20-en-miami/",
-  "https://www.eldiarioweb.com/2026/12/detenido-tras-un-intento-de-robo-en-comodoro-rivadavia/",
-  "https://www.eldiarioweb.com/2026/12/deportivo-madryn-y-colon-jugaran-el-sabado-en-el-abel-sastre/",
-  "https://www.madrynahora.com/argentina/cordoba-un-adolescente-de-14-anos-esta-grave-tras-recibir-un-disparo-en-la-cara-4119/",
-  "https://www.madrynahora.com/argentina/brasil-hallaron-un-cuerpo-en-ubatuba-y-buscan-determinar-si-es-el-de-la-argentina-desaparecida/",
-  "https://canal12web.com/un-motociclista-de-18-anos-fue-hospitalizado-tras-chocar-con-un-auto-en-trelew/",
-  "https://canal12web.com/chubut-capacita-a-bomberos-y-fuerzas-de-seguridad-para-combatir-incendios-forestales/",
-  "https://canal12web.com/la-anmat-prohibio-un-alcohol-al-70-que-se-vendia-en-todo-el-pais-por-irregularidades-sanitarias/",
-  "https://canal12web.com/puerto-madryn-abre-la-convocatoria-de-carros-gastronomicos-para-el-show-que-se-realizara-el-viernes/",
-  "https://cholilaonline.ar/2026/12/merino-celebro-la-lotefest-y-destaco-tres-anos-de-obras-en-trelew.html",
-  "https://cholilaonline.ar/2026/12/secuestran-37-corderos-faenados-en-madryn-van-a-destruccion.html",
-  "https://cholilaonline.ar/2026/12/clausura-en-barrio-industrial-plagas-carga.html"
+  "https://www.diariojornada.com.ar/428765/magazine/murio_el_exgobernador_de_chubut_nestor_perl",
+  "https://www.diariojornada.com.ar/428764/internacional/el_kremlin_anuncia_tregua_por_las_fiestas_de_fin_de_ano",
+  "https://www.elchubut.com.ar/regionales/2026-12-14-14-55-0-murio-el-exgobernador-nestor-perl",
+  "https://www.elchubut.com.ar/rawson/2026-12-14-13-19-0-el-servicio-sanitario-repara-una-importante-rotura-de-agua-en-playa-union",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-14-12-12-0-hbo-anuncio-que-los-soprano-volvio-restaurada-en-4k",
+  "https://canal12web.com/inflacion-de-noviembre-2026-consultoras-privadas-anticipan-que-perfora-el-piso-del-2/",
+  "https://canal12web.com/murio-nestor-perl-ex-gobernador-de-chubut/",
+  "https://canal12web.com/tragedia-aerea-en-rio-negro-quien-era-el-piloto-que-murio-tras-caer-con-su-ultraliviano-en-el-bolson/",
+  "https://cholilaonline.ar/2026/12/condena-firme-de-prision-efectiva-para-yasir-lara-tras-choque-en-trelew.html",
+  "https://cholilaonline.ar/2026/12/rawson-superior-tribunal-de-justicia-chubut.html",
+  "https://cholilaonline.ar/2026/12/alerta-por-cortes-de-luz-en-chubut-que-dias-y-horarios-afectara.html"
  ]
 }
