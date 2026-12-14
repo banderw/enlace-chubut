@@ -1,68 +1,23 @@
-{
- "notas": [
-  {
-   "id": "ferrero-gano-elecciones-gaiman",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "tema": "Elecciones Gaiman",
-   "titulo": "Raúl Ferrero ganó la elección de Gaiman con el 55,91% y completará el mandato",
-   "bajada": "El candidato de Despierta Chubut reunió 1.712 votos y superó por 852 a Carlos Huentelaf, de Familia Chubutense, según el escrutinio provisorio de 18 de las 21 mesas.",
-   "cuerpo": [
-    "Raúl Omar Ferrero se impuso este domingo en las elecciones municipales de Gaiman y continuará al frente de la Intendencia hasta el 10 de diciembre de 2027, para completar el mandato que quedó inconcluso. Con el 85,71% de las mesas escrutadas, obtuvo 1.712 votos, el 55,91% del total.",
-    "Segundo quedó Carlos Eduardo Huentelaf, de Familia Chubutense, con 860 votos (28,09%). Más atrás se ubicaron Diego Damián Brunt, de Chubut Somos Todos, con 233 votos (7,61%), y Wanda Marlén Rodríguez, de Renovación y Desarrollo, con 106 (3,46%). Estaban habilitados para votar 6.784 electores en 20 mesas distribuidas en cuatro escuelas, más una para extranjeros en el Concejo Deliberante.",
-    "Al final de la jornada estuvo presente el gobernador Ignacio Torres, que acompañó los festejos. El recuento definitivo comenzará el martes 15 en el Concejo Deliberante de Gaiman.",
-    "Ferrero destacó que la campaña se desarrolló en buenos términos y que la votación transcurrió con normalidad. Huentelaf reconoció el resultado, felicitó al ganador y confirmó que volverá a competir por Familia Chubutense en la elección del 21 de marzo, en la que los vecinos elegirán intendente y concejales para un período de cuatro años."
-   ],
-   "foto": "elecciones",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "valle",
-   "lugar": null,
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-13-19-58-0-raul-ferrero-gano-las-elecciones-en-gaiman-y-completara-el-mandato-de-dario-james"
-  },
-  {
-   "id": "valle-chico-esquel-elecciones-junta-vecinal",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Juntas vecinales",
-   "titulo": "Valle Chico, en Esquel, eligió su junta vecinal: ganó la lista de Belén Curaqueo",
-   "bajada": "El municipio acompañó la elección barrial, en la que la lista ganadora superó a la encabezada por Soraya Olivera, que obtuvo 61 votos.",
-   "cuerpo": [
-    "Los vecinos de Valle Chico, en Esquel, votaron para renovar su junta vecinal en una elección con dos listas. La ganadora fue la encabezada por Belén Curaqueo. La Lista Nº 10, de color celeste, que lideraba Soraya Olivera, reunió 61 votos (46,21%), y se registraron 4 votos nulos (3,03%).",
-    "Durante la jornada estuvieron presentes el secretario de Intendencia, Juan Ripa, y el director de Juntas Vecinales, Gastón Escobar, que acompañaron el desarrollo de los comicios.",
-    "El intendente Matías Taccetta felicitó a la lista ganadora y agradeció a los vecinos que participaron: \"Estos espacios son fundamentales para construir entre todos el barrio que queremos\". Agregó que el municipio seguirá trabajando junto a los vecinos para transformar Valle Chico."
-   ],
-   "foto": "esquel",
-   "arte": "cordillera",
-   "origen": "https://cholilaonline.ar/2026/12/esquel-el-municipio-acompano-las-elecciones-en-valle-chico-que-tuvieron-como-ganadora-a-belen-curaqueo.html"
-  },
-  {
-   "id": "racing-trelew-pelota-paleta-cena-fin-de-ano",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Pelota paleta",
-   "titulo": "Los pelotaris de Racing de Trelew despidieron el año con una cena y un trinquete renovado",
-   "bajada": "La disciplina del club celebró una temporada de logros deportivos e institucionales, con la renovación del trinquete como uno de los hitos.",
-   "cuerpo": [
-    "La pelota paleta de Racing Club de Trelew realizó una cena entre sus pelotaris para despedir un año cargado de éxitos deportivos e institucionales.",
-    "Entre los grandes logros de la temporada se destaca la renovación del trinquete donde se practica la disciplina, que cambió sobre todo sus colores y ahora permite televisar los encuentros.",
-    "En un clima familiar, los racinguistas compartieron el momento con la esperanza de afrontar un 2027 aún mejor."
-   ],
-   "foto": "fiesta",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-13-19-30-0-los-pelotaris-de-racing-club-de-trelew-despidieron-el-ano"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428723/politica/ferrero_se_impuso_en_las_elecciones_de_gaiman",
-  "https://www.diariojornada.com.ar/428721/deportes/alianza_de_cutral_co_volvio_a_golear_a_escorpion_y_jugara_por_el_ascenso_al_federal_a",
-  "https://www.elchubut.com.ar/nota/2026-12-13-19-50-0-cipolletti-derroto-a-olimpo-y-ascendio-a-la-primera-nacional",
-  "https://www.elchubut.com.ar/nota/2026-12-13-19-15-0-germinal-se-quedo-con-la-copa-de-campeones-y-cerro-un-gran-ano",
-  "https://canal12web.com/raul-ferrero-gano-en-gaiman-con-casi-60-de-los-votos-y-torres-lo-acompano-en-los-festejos/",
-  "https://canal12web.com/el-rotundo-triunfo-de-ferrero-en-gaiman-le-dio-el-primer-festejo-a-torres-esperando-la-campana-provincial/",
-  "https://canal12web.com/gaiman-ferrero-celebro-el-triunfo-y-destaco-el-desarrollo-de-una-campana-en-buenos-terminos/",
-  "https://canal12web.com/torres-destaco-que-el-triunfo-de-ferrero-representa-la-continuidad-de-la-forma-de-hacer-politica-de-dario-james/",
-  "https://cholilaonline.ar/2026/12/locura-millonaria-andrada-confeso-su-amor-por-river-tras-el-titulo.html",
-  "https://cholilaonline.ar/2026/12/morena-chiquichano-campeona-argentina-boxeo-chubut.html",
-  "https://cholilaonline.ar/2026/12/cumbre-al-rojo-vivo-xi-jinping-llego-a-miami-y-vera-a-trump.html"
- ]
-}
+{"notas":[
+{"id":"olivia-conesa-oro-200-record-sudamericano-u18","sec":"deportes","ciudad":"Esquel","tema":"Atletismo","lugar":"lado",
+"titulo":"Olivia Conesa, de Esquel, ganó el oro en los 200 metros del Sudamericano U18 con récord argentino",
+"bajada":"La atleta esquelense logró 23.78 en la serie y 23.90 en la final, en Cuenca, Ecuador, y mejoró una marca nacional vigente desde el año 2000.",
+"cuerpo":["Olivia Conesa fue una de las figuras del 28° Campeonato Sudamericano U18 que se disputa en el complejo \"Jefferson Pérez\" de Cuenca, Ecuador. En la segunda serie de los 200 metros llanos marcó 23.78, nuevo récord argentino de la categoría, y por la tarde se quedó con la medalla de oro en la final con 23.90.","Con ese tiempo superó a su compañera Julieta Telías (24.15), en otro 1-2 argentino. La marca de la serie, con viento a favor de +1.6, mejoró en más de dos décimas el récord de 24 segundos que tenía Luciana Lazet desde noviembre del año 2000.","Días atrás, Telías le había quitado a Conesa el récord U18 de los 100 metros con 11.57, que estaba en poder de la esquelense con 11.65. El viernes, Conesa había mejorado igualmente su marca personal con 11.61. En el Sudamericano suma una medalla de oro y dos de plata, entre ellas la de la posta 4x100, que también estableció un récord nacional U18 de 45.78."],
+"foto":"corredores","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","arte":"cancha","origen":"https://www.diariojornada.com.ar/428722/deportes/olivia_conesa_no_puede_estar_sin_un_record"},
+{"id":"deportivo-madryn-cayo-1-0-colon-final-ida-reducido","sec":"deportes","ciudad":"Puerto Madryn","tema":"Deportivo Madryn","lugar":"lado",
+"titulo":"Deportivo Madryn perdió 1 a 0 con Colón en la ida de la final del Reducido",
+"bajada":"El Aurinegro cayó por la mínima en Santa Fe, con gol de Alan Bonansea, y la serie se definirá en la revancha.",
+"cuerpo":["Deportivo Madryn perdió por 1 a 0 ante Colón de Santa Fe en el partido de ida de la final del Reducido por el ascenso. El único gol del encuentro lo marcó Alan Bonansea para el Sabalero.","El equipo de Luis García formó con Yair Bonnin; Agustín Sosa, Facundo Giacopuzzi, Claudio Corvalán y Lucas Diarte; Marcelo Meli, Federico Recalde, Leonardo Marinucci y Nazareno Solís; Juan Peinipil y Luis Silba. Fueron amonestados Ezequiel Montagna, Silba y Marinucci.","La serie quedó abierta y se definirá en el partido de vuelta."],
+"foto":"futbol","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"cancha","origen":"https://www.diariojornada.com.ar/428725/deportes/madryn_pierde_ante_colon_"},
+{"id":"brown-campeon-clausura-femenino-liga-del-valle","sec":"deportes","ciudad":"Puerto Madryn","tema":"Liga del Valle",
+"titulo":"Guillermo Brown se consagró campeón del Clausura Femenino de la Liga del Valle",
+"bajada":"Las chicas de Brown vencieron 2 a 0 a J.J. Moreno en la revancha y ganaron 5 a 4 en los penales, para lograr su primer título.",
+"cuerpo":["Guillermo Brown ganó 2 a 0 a J.J. Moreno en la segunda final del Clausura Femenino 2026 de la Liga del Valle, igualó la serie y se quedó con el título por penales, 5 a 4. En la ida, Moreno había ganado 2 a 0 con doblete de Sara Calabró.","Los goles de la revancha fueron de Dana Rokembach, de penal, y Leila Quiroga. Es el primer título femenino de fútbol valletano para Brown, que cortó la racha de cuatro conquistas seguidas de Independiente.","En el historial de campeonas, Moreno lidera con siete títulos, seguido por Independiente con seis y Barraca Central con cuatro. El club agradeció a las jugadoras, al profe Guillermo Alegre, a Patricia Ruiz Paz y al cuerpo técnico por el trabajo del año."],
+"foto":"futbol","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"cancha","origen":"https://www.elchubut.com.ar/nota/2026-12-13-20-34-0-brown-supero-a-moreno-por-penales-y-conquisto-el-clausura-femenino"},
+{"id":"candela-velazquez-oro-300-metros-selectivo-canotaje","sec":"deportes","ciudad":"Trelew","tema":"Canotaje",
+"titulo":"Candela Velázquez ganó los 300 metros del Selectivo Nacional de canotaje",
+"bajada":"La palista trelewense de Canoa's Trelew sumó su segundo oro del fin de semana en General Villegas.",
+"cuerpo":["Candela Velázquez, de la Asociación Canoa's Trelew, ganó los 300 metros de la categoría Senior Absoluta en el Selectivo Nacional de velocidad que se hizo en General Villegas, provincia de Buenos Aires. Con un tiempo de 1'06'' se impuso con claridad.","El sábado ya había ganado los 500 metros, con lo que sumó dos medallas de oro. La palista fue distinguida recientemente con el Dino de Plata en la Gala del Deporte de Trelew.","Manolo Velázquez volvió a destacarse en la categoría Master: fue segundo en los 200 metros."],
+"foto":"pesca","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","arte":"mar","origen":"https://www.elchubut.com.ar/nota/2026-12-13-17-32-0-candela-velazquez-rompio-los-relojes-en-el-selectivo-de-velocidad"}
+],
+"descartadas":["https://www.elchubut.com.ar/nota/2026-12-13-20-56-0-arsenal-se-impuso-en-la-primera-final-del-reducido-de-la-b-metro","https://www.elchubut.com.ar/rawson/2026-12-13-17-20-0-rige-el-20-de-descuento-en-diciembre-por-el-pago-anticipado-de-impuestos-municipales-de-rawson","https://cholilaonline.ar/2026/12/elias-piccirillo-lagoon-pilar-informes-querella-carcel.html","https://cholilaonline.ar/2026/12/avance-y-freno-en-provincia-kicillof-logra-dictamen-por-el-presupuesto.html","https://cholilaonline.ar/2026/12/javier-milei-miami-cumbre-g20-donald-trump.html","https://cholilaonline.ar/2026/12/estudio-cuestiona-metas-obras-contrato-de-concesion-de-aysa.html"]}
