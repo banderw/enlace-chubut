@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "comodoro-retuvo-ladron-tarjeta-robada",
+   "fecha": "2026-12-14T17:07:12-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: un vecino detectó el uso de su tarjeta robada y retuvo al sospechoso hasta que llegó la Policía",
+   "bajada": "Un hombre de 31 años quedó aprehendido por orden del fiscal de turno.",
+   "cuerpo": [
+    "Desconocidos dañaron un vehículo frente a una vivienda de calle Salta, en Comodoro, y se llevaron ropa y una billetera con documentos y tarjetas. Cerca de las 9, el dueño recibió en su celular el aviso de un consumo en un local de Figueroa Alcorta y Malvinas.",
+    "El hombre salió a buscar al sospechoso por su cuenta y, alrededor de las 12.40, lo vio caminando por calle Corrientes. Lo redujo y llamó a la Policía.",
+    "Personal de la Comisaría Seccional Segunda confirmó la retención y, por orden del fiscal de turno, el detenido, de 31 años, quedó aprehendido. La causa se caratuló provisoriamente como encubrimiento, figura que se definirá según avance la investigación."
+   ],
+   "arte": "ciudad",
+   "tema": "Policiales"
+  },
+  {
+   "id": "comodoro-choque-rivadavia-malvinas-alcoholemia",
+   "fecha": "2026-12-14T17:07:11-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: choque en Rivadavia y Malvinas con una mujer hospitalizada y un conductor con alcoholemia positiva",
+   "bajada": "Una camioneta y un auto chocaron el domingo a la mañana; ninguno tenía seguro obligatorio y ambos vehículos quedaron secuestrados.",
+   "cuerpo": [
+    "Una camioneta Ford Ranger y un Volkswagen Fox chocaron el domingo cerca de las 8 en la intersección de avenida Rivadavia y Malvinas, en Comodoro Rivadavia. La conductora del Fox, de 54 años, tenía dolores en el pecho y fue trasladada al Hospital Regional en una ambulancia del 107.",
+    "El conductor de la camioneta, de 31 años, y sus acompañantes no tenían lesiones. Tránsito Municipal le hizo el test de alcoholemia y dio 0,85 gramos por litro de sangre. Además, ninguno de los dos vehículos tenía el seguro obligatorio, por lo que se labraron las actas de infracción.",
+    "La Ford Ranger fue llevada con grúa al corralón municipal y el Fox quedó secuestrado en dependencias policiales. El impacto arrancó dos bolardos y rompió un sector de la vereda. Trabajaron la Comisaría Seccional Segunda, Tránsito, Criminalística y Defensa Civil."
+   ],
+   "arte": "ciudad",
+   "tema": "Tránsito"
+  },
+  {
+   "id": "ecocentro-madryn-cierre-diciembre",
+   "fecha": "2026-12-14T17:07:10-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Ecocentro de Puerto Madryn cerrará del 16 de diciembre al 1 de enero",
+   "bajada": "Solo abrirá por la mañana en los días en que haya arribos de cruceros a la ciudad.",
+   "cuerpo": [
+    "El Ecocentro Puerto Madryn informó su esquema especial para la segunda quincena de diciembre y el inicio del año: permanecerá cerrado al público desde este miércoles 16 de diciembre y hasta el 1 de enero inclusive.",
+    "La única excepción serán las jornadas con cruceros programados en el puerto, cuando habilitará sus recorridos en el turno mañana.",
+    "Residentes y turistas que quieran visitarlo deberán tener en cuenta este cronograma antes de ir."
+   ],
+   "arte": "mar",
+   "tema": "Temporada",
+   "lugar": "lado"
+  },
+  {
+   "id": "playa-union-escollera-ultimos-60-metros",
+   "fecha": "2026-12-14T17:07:09-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Playa Unión: quedan 60 metros para completar los 355 de la escollera contra la erosión",
+   "bajada": "La primera etapa de la obra de protección costera del Plan Galina avanza con tres frentes de trabajo simultáneos.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través de la Secretaría de Infraestructura, Energía y Planificación, trabaja en la protección costera de Playa Unión para frenar el desgaste que provoca el mar sobre la playa y la infraestructura urbana.",
+    "Sobre la costa se ejecutan los últimos 60 metros de talud, con los que la escollera llegará a los 355 metros proyectados. Es la estructura central de la obra, ya que recibe el impacto del oleaje y disipa su energía antes de que llegue a tierra.",
+    "En paralelo avanza el hormigón de limpieza, que nivela el terreno, y sobre esa base se levanta el murete que bordeará las veredas y se empalmará con el de la rambla actual, para formar un frente costero continuo. La producción de piedra en cantera sostiene el ritmo de toda la obra."
+   ],
+   "arte": "playa",
+   "tema": "Playa Unión",
+   "lugar": "lead"
+  },
+  {
    "id": "paso-de-indios-strobl-herrero-bisabuelo",
    "fecha": "2026-12-14T16:07:14-03:00",
    "sec": "ultimas",
@@ -302,8 +364,7 @@
     "Según el calendario portuario, regresará a Madryn el 2 de enero de 2027. Por sus dimensiones, es una de las maniobras de mayor escala de la temporada."
    ],
    "arte": "mar",
-   "tema": "Cruceros",
-   "lugar": "lado"
+   "tema": "Cruceros"
   },
   {
    "id": "ley-mascotas-colectivos-chubut",
@@ -318,8 +379,7 @@
     "Varios puntos quedan sujetos a la reglamentación, como la cantidad de animales permitidos según el tipo de unidad y la disponibilidad de asientos. Además, los municipios deberán adherir a la norma para aplicarla en sus servicios de transporte."
    ],
    "arte": "ruta",
-   "tema": "Mascotas en colectivos",
-   "lugar": "lead"
+   "tema": "Mascotas en colectivos"
   },
   {
    "id": "caleta-cordova-temporada-foodtrucks",
@@ -1291,68 +1351,6 @@
    ],
    "arte": "mar",
    "tema": "PECOM"
-  },
-  {
-   "id": "newcom-esquel-torneo-nacional-700-jugadores",
-   "fecha": "2026-12-13T17:06:37-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "Esquel cerró el 5° Torneo Nacional de Newcom con 700 jugadores y 40 equipos",
-   "bajada": "Durante tres jornadas, la ciudad cordillerana recibió a deportistas de las categorías +50, +60 y +68 de Chubut y de otras provincias.",
-   "cuerpo": [
-    "Culminó en Esquel la quinta edición del Torneo Nacional de Newcom, que reunió a 700 deportistas distribuidos en 40 equipos de distintos puntos del país. Se disputaron más de 200 partidos en cinco canchas simultáneas, en el SUM de la Escuela N.º 713 y en el gimnasio municipal \"León Camilo Catena\".",
-    "El certamen contó con el acompañamiento del Gobierno del Chubut a través de Chubut Deportes. En la premiación, el gerente de la Delegación Regional Cordillerana, Lucas De Godos, acompañó al intendente Matías Taccetta y felicitó a la Escuela Municipal de Newcom \"Águilas Doradas\" y a su profesora, Luciana Torres, por la organización y la convocatoria.",
-    "Entre los campeones, Águilas Doradas de Esquel se quedó con el primer puesto en una categoría, con Rawson CAP segundo y Unión Beach de Rawson tercero. Abrojal, de Esquel, ganó otra categoría, y Corsarios, de Carmen de Patagones, se impuso en la tercera, por delante de Nehuen, de Comodoro Rivadavia.",
-    "De Godos destacó el crecimiento del newcom en la provincia y la importancia de ofrecer espacios para que los adultos mayores se mantengan activos y fortalezcan sus vínculos a través del deporte."
-   ],
-   "arte": "cancha",
-   "tema": "Newcom"
-  },
-  {
-   "id": "osde-colegio-medico-madryn-sin-convenio",
-   "fecha": "2026-12-13T16:07:35-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Colegio Médico de Madryn: \"No hay un interlocutor\" de OSDE y los afiliados siguen con reintegro",
-   "bajada": "La presidenta de la entidad, Claudia Carcacha, dijo que no hay convenio vigente y que lleva unos 40 días la modalidad de reintegro.",
-   "cuerpo": [
-    "La presidenta del Colegio Médico de Puerto Madryn, Claudia Carcacha, aseguró que \"al día de hoy no hay un convenio vigente\" con OSDE y que la obra social no tiene un interlocutor local que dé respuestas ni acerque una propuesta.",
-    "Explicó que hace unos 40 días los afiliados de OSDE se atienden bajo la modalidad de reintegro, algo que, según comentó, ocurre también en otros puntos de la provincia y del país. \"No es que la gente está sin atención\", aclaró, aunque admitió que con el paso del tiempo el sistema se vuelve insuficiente.",
-    "Carcacha indicó que la solución depende de OSDE y que el Colegio mantiene la mesa abierta. Con otras obras sociales hay negociaciones en marcha: el viernes hubo una reunión en SEROS junto a la Federación Médica."
-   ],
-   "arte": "ciudad",
-   "tema": "OSDE"
-  },
-  {
-   "id": "taller-etmi-plus-trelew-vih-sifilis-chagas",
-   "fecha": "2026-12-13T16:07:34-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew fue sede de un taller para eliminar la transmisión maternoinfantil de VIH, sífilis, Chagas y hepatitis B",
-   "bajada": "La Secretaría de Salud reunió en el Hospital Alta Complejidad a referentes provinciales, nacionales y de la OPS.",
-   "cuerpo": [
-    "El Gobierno del Chubut realizó en el Hospital de Alta Complejidad \"María Humphreys\" de Trelew un taller sobre la estrategia ETMI Plus, que apunta a eliminar la transmisión maternoinfantil del VIH, la sífilis, el Chagas y la hepatitis B. Participó el secretario de Salud, Sergio Wisky.",
-    "Estuvieron integrantes de la Mesa de Gestión Provincial, representantes de la Organización Panamericana de la Salud y de las áreas nacionales de VIH, ITS, hepatitis virales y tuberculosis y del Programa Nacional de Chagas. Se revisaron los indicadores propuestos por la OPS y la calidad de los datos para armar un informe provincial de situación.",
-    "El taller recorrió las etapas de atención: control del embarazo, testeo, diagnóstico, tratamiento materno, parto y seguimiento de niñas y niños expuestos. También se identificaron aspectos a fortalecer en la atención, los sistemas de información y la articulación entre equipos."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "rio-pico-denuncia-movistar-telefonia",
-   "fecha": "2026-12-13T16:07:33-03:00",
-   "sec": "ultimas",
-   "ciudad": "Río Pico",
-   "titulo": "Río Pico presentó una denuncia colectiva contra Movistar por la falta de telefonía móvil",
-   "bajada": "Al cumplirse una semana sin servicio, el intendente Diego Pérez reclamó el restablecimiento inmediato y la bonificación total de la factura de diciembre.",
-   "cuerpo": [
-    "El intendente de Río Pico, Diego Pérez, presentó este domingo una denuncia colectiva contra Movistar, una semana después de la interrupción del servicio de telefonía móvil en la localidad. Lo hizo con el patrocinio del abogado Crhistian Pasquini, de Esquel.",
-    "La presentación fue enviada a Defensa del Consumidor provincial y nacional, al ENACOM y a la Defensoría del Pueblo del Chubut. Piden el restablecimiento urgente del servicio, la bonificación del 100 % de la factura de diciembre, una compensación económica adicional y las sanciones que correspondan.",
-    "El municipio pidió a los vecinos damnificados que completen y firmen las planillas de adhesión que circulan en la localidad y las entreguen en la municipalidad, para sumarlas a las actuaciones administrativas y, eventualmente, judiciales.",
-    "\"Queremos que vuelva la señal, pero también que Movistar se haga responsable\", sostuvo Pérez."
-   ],
-   "arte": "cordillera",
-   "tema": "Telefonía móvil"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
