@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "trelew-documental-voces-memoria-viva",
+   "fecha": "2026-12-15T02:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew proyectará el documental «Voces de Trelew. Memoria viva» con adultos mayores",
+   "bajada": "La función será este viernes a las 9:30 en el Centro Cultural, con entrada libre y gratuita.",
+   "cuerpo": [
+    "El documental «Voces de Trelew. Memoria viva» se proyectará este viernes a las 9:30 en el Centro Cultural de Trelew. Sus protagonistas son adultos mayores que concurren al Club «Caminito», del barrio Don Bosco.",
+    "La película dura más de una hora y media y reúne a diez abuelos y abuelas que cuentan historias de vida, de su infancia, sus relaciones familiares, sus trabajos, ausencias y pérdidas. Los entrevistados son de distintos barrios y el trabajo comenzó hace tres años.",
+    "La entrada es libre y gratuita. El responsable del documental, Darío Orquera, agradeció a quienes participaron del proyecto."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
+   "id": "dolavon-dos-nuevos-bomberos-voluntarios",
+   "fecha": "2026-12-15T02:06:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon sumó dos nuevos Bomberos Voluntarios tras aprobar el Nivel 1",
+   "bajada": "Los aspirantes completaron la instancia final del ciclo lectivo provincial, que se hizo el fin de semana en Puerto Madryn.",
+   "cuerpo": [
+    "Dos aspirantes se incorporaron como Bomberos Voluntarios de Dolavon luego de aprobar la instancia final del Nivel 1 del ciclo lectivo de Bomberos Voluntarios de Chubut, desarrollada durante el fin de semana en Puerto Madryn.",
+    "Allí participaron de prácticas y evaluaciones teóricas junto a aspirantes de Gaiman, Rawson, Puerto Madryn y Puerto Pirámides. Ambos habían ingresado a la institución como cadetes en 2024.",
+    "A su regreso fueron recibidos por sus familiares y por integrantes del Cuerpo Activo y de la Comisión Directiva, que les hicieron el tradicional bautismo simbólico. Desde el cuartel agradecieron además el acompañamiento de los instructores."
+   ],
+   "arte": "humo",
+   "tema": "Bomberos"
+  },
+  {
+   "id": "rio-pico-sin-telefonia-denuncia-movistar",
+   "fecha": "2026-12-15T02:06:46-03:00",
+   "sec": "ultimas",
+   "ciudad": "Río Pico",
+   "titulo": "Río Pico lleva una semana sin telefonía ni internet y el Municipio denunció a Movistar",
+   "bajada": "El intendente Diego Pérez presentó una denuncia colectiva por la interrupción del servicio, que afecta a unos 1.500 usuarios desde el domingo 6 de diciembre.",
+   "cuerpo": [
+    "El Municipio de Río Pico reclama que se restituya la conectividad, una bonificación del 100% de la factura de diciembre y una compensación económica para los vecinos. También exigió explicaciones sobre las causas de la falla en un plazo de 24 horas.",
+    "La denuncia se presentó ante Defensa del Consumidor, el ENACOM y la Defensoría del Pueblo del Chubut. El corte empezó la tarde del domingo 6 y, ante la falta de respuestas de la empresa, el Municipio decidió avanzar con la presentación.",
+    "Pérez explicó que la situación es especialmente complicada porque Movistar es prácticamente la única prestadora de telefonía móvil en la localidad. «Estamos hablando de alrededor de 1.500 usuarios que se quedaron sin posibilidad de comunicarse», planteó. Señaló que la falla afecta también a comercios, actividades productivas y turísticas.",
+    "El planteo pide que la bonificación se aplique de forma automática, sin trámites individuales. Para quienes ya pagaron o tienen débito automático se solicita la devolución del dinero o un saldo a favor, y para las líneas prepagas, la restitución del crédito y la extensión de los paquetes."
+   ],
+   "arte": "cordillera",
+   "tema": "Servicios"
+  },
+  {
    "id": "milei-lula-asuncion-relacion-comercial",
    "fecha": "2026-12-15T01:06:35-03:00",
    "sec": "nacionales",
@@ -1314,51 +1360,6 @@
    ],
    "arte": "noche",
    "tema": "Policiales"
-  },
-  {
-   "id": "comodoro-motociclistas-huyeron-control-chocaron-patrullero",
-   "fecha": "2026-12-14T09:07:11-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Huyeron en moto de un control en San Cayetano y chocaron contra un patrullero y tres autos",
-   "bajada": "Dos adolescentes intentaron evadir a la Policía en la madrugada del domingo en Comodoro Rivadavia y terminaron con una seguidilla de choques.",
-   "cuerpo": [
-    "Un patrullero que hacía recorridas preventivas en la calle Dr. Omar Segura al 2000, en el barrio San Cayetano, vio que una de las ocupantes de una moto circulaba sin casco. Según el parte policial, al notar que el móvil se acercaba para interceptarlas, aceleraron para escapar.",
-    "Quien conducía perdió el control del manubrio e impactó contra el propio patrullero. La moto siguió su marcha, chocó contra otros dos vehículos estacionados, cruzó hacia la vereda y terminó contra un tercer auto particular.",
-    "Minutos después llegaron familiares de las adolescentes y se generaron momentos de tensión con los efectivos, lo que dificultó el operativo. Con ayuda de personal policial femenino, las dos menores fueron llevadas a la comisaría, donde recibieron asistencia médica antes de quedar a disposición de las autoridades."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
-  },
-  {
-   "id": "madryn-decomiso-35-corderos-ruta-1",
-   "fecha": "2026-12-14T09:07:10-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Decomisaron 35 corderos faenados que viajaban sin condiciones sanitarias por la Ruta 1",
-   "bajada": "El control se hizo el domingo a la noche a unos 15 kilómetros de barrio Solanas; el juez de Faltas ordenó destruir toda la carne.",
-   "cuerpo": [
-    "Personal de Montada, de la División de Seguridad Rural, controlaba el domingo 13 de diciembre, cerca de las 20:15, la Ruta Provincial 1 cuando detectó una camioneta Ford Ranger que llevaba en la caja 35 corderos faenados sin las medidas sanitarias necesarias.",
-    "Los efectivos escoltaron el vehículo hasta la dependencia policial y dieron intervención a Bromatología. Junto con personal de Montada de Rawson comprobaron que el infractor, de 54 años, es propietario de un establecimiento rural sobre esa misma ruta y que los animales pertenecían a su campo.",
-    "Alrededor de las 22:20 llegó personal municipal de Bromatología y el juez de Faltas, Sergio Segovia, dispuso el decomiso de los 35 corderos y su posterior destrucción. La medida apunta a preservar la salud de la población, ya que no se conocen los controles aplicados en la faena."
-   ],
-   "arte": "ruta",
-   "tema": "Controles rurales"
-  },
-  {
-   "id": "madryn-detenidos-robo-auto-juan-b-justo",
-   "fecha": "2026-12-14T08:07:01-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Detuvieron en Madryn a dos hombres que robaron pertenencias de un auto",
-   "bajada": "La propietaria los vio y avisó al Centro de Monitoreo; fueron demorados por la Guardia de Infantería tras intentar huir por un terreno baldío.",
-   "cuerpo": [
-    "Dos hombres, de 31 y 18 años, fueron detenidos en Puerto Madryn luego de sacar una mochila y una carpeta azul del interior de un auto estacionado en Juan B. Justo y Gales. El vehículo, un Citroen C4, había quedado sin traba.",
-    "La dueña advirtió el robo, alertó al Centro de Monitoreo y siguió a los autores. Personal de la Guardia de Infantería que estaba cerca la entrevistó en Sarmiento al 600 y salió a interceptarlos hacia calle Reconquista.",
-    "Los uniformados vieron a los dos saltar desde un terreno baldío hacia el patio de una vivienda, ingresaron y los detuvieron. Durante la huida, uno de ellos se había desprendido de la carpeta."
-   ],
-   "arte": "noche",
-   "tema": "Seguridad Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
