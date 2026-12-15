@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "pasos-chile-huemules-coyhaique-alto-horario",
+   "fecha": "2026-12-15T06:06:20-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Pasos a Chile: Huemules y Coyhaique Alto atienden de 8 a 21 horas",
+   "bajada": "El servicio agrícola de Aysén amplió una hora la atención en dos pasos habituales para quienes viajan desde Comodoro y el sur de Chubut.",
+   "cuerpo": [
+    "Los complejos fronterizos Paso Huemules y Coyhaique Alto funcionan ahora de 8 a 21 horas, una hora más que antes. Son dos corredores muy usados por quienes salen desde Comodoro Rivadavia y el sur de Chubut hacia localidades de Aysén.",
+    "Los pasos Jeinimeni y Puerto Ingeniero Ibáñez mantienen su horario habitual, de 8 a 20 horas. Desde el organismo chileno recomendaron programar los traslados según el horario de cada complejo para reducir esperas en los controles.",
+    "El director regional subrogante del SAG de Aysén, Óscar Videla Pérez, recordó que todo viajero que ingresa a Chile debe completar la Declaración Jurada del SAG e informar si lleva productos de origen animal o vegetal en el equipaje o en el vehículo. Explicó que declarar con precisión permite detectar artículos con riesgo sanitario y evitar el ingreso de agentes que puedan dañar la producción y el patrimonio sanitario de ese país."
+   ],
+   "arte": "ruta",
+   "tema": "Pasos a Chile",
+   "lugar": "lead"
+  },
+  {
    "id": "karina-thomas-formula-torres-2027",
    "fecha": "2026-12-15T05:06:27-03:00",
    "sec": "politica",
@@ -200,8 +216,7 @@
     "El comunicado recuerda además que la Convención sobre los Derechos de las Personas con Discapacidad, con jerarquía constitucional, promueve la formación de los profesionales que trabajan con este colectivo para garantizar una mejor asistencia."
    ],
    "arte": "escuela",
-   "tema": "Discapacidad",
-   "lugar": "lead"
+   "tema": "Discapacidad"
   },
   {
    "id": "trelew-documental-voces-memoria-viva",
@@ -1347,21 +1362,6 @@
    ],
    "arte": "noche",
    "tema": "Robos"
-  },
-  {
-   "id": "gimnasia-campeon-liga-pre-federal-madryn",
-   "fecha": "2026-12-14T10:07:23-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Gimnasia de Comodoro se consagró campeón de la Liga Pre Federal tras vencer 85-72 a Madryn",
-   "bajada": "El Aurinegro perdió la final, pero ya tiene asegurado su lugar en la Liga Federal 2027.",
-   "cuerpo": [
-    "Gimnasia de Comodoro Rivadavia ganó el encuentro decisivo de la Liga Pre Federal por 85 a 72 sobre El Aurinegro de Puerto Madryn y se quedó con el campeonato.",
-    "Arturo Centeno Morales fue una de las figuras del equipo comodorense, con 25 puntos y 11 rebotes. En Madryn, Nicolás Rodríguez fue el máximo anotador con 23 unidades, Carlos Pérez sumó 18 puntos y 17 rebotes, y Jonathan Basualdo aportó 16.",
-    "Pese a la derrota en la final, Madryn aseguró su participación en la Liga Federal 2027."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
