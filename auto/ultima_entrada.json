@@ -1,100 +1,119 @@
 {
  "notas": [
   {
-   "id": "madryn-turismo-eventos-vuelos-charter",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Turismo de eventos",
-   "lugar": "lead",
-   "titulo": "Madryn apuesta al turismo de eventos y analiza sumar vuelos chárter en temporada baja",
-   "bajada": "El presidente de la Asociación de Agencias de Viajes y Turismo dijo que la ciudad puede recibir eventos de hasta 2 mil personas con la infraestructura actual.",
+   "id": "trelew-adolescente-detenido-pedidos-captura",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Policiales",
+   "titulo": "Trelew: detuvieron a un adolescente de 17 años que tenía dos pedidos de captura",
+   "bajada": "Efectivos de la División Canes lo identificaron durante un patrullaje en la calle Cuba. Quedó alojado en el COSE hasta la audiencia de control de detención.",
    "cuerpo": [
-    "Puerto Madryn busca consolidarse como sede de eventos regionales y nacionales para generar actividad económica fuera de la temporada alta. Santiago Sussanich, presidente de la entidad que agrupa a las agencias de viajes, aseguró que la ciudad está preparada para recibir encuentros de hasta 2 mil personas.",
-    "Según explicó, el turismo de eventos \"rompe la estacionalidad\", porque no depende de la presencia de fauna y permite aprovechar la infraestructura y los servicios de la ciudad en otras épocas del año.",
-    "Uno de los temas tratados en el IV Encuentro Conjunto de Empresas Aerocomerciales, realizado a principios de diciembre en Madryn, fue la posibilidad de sumar vuelos chárter para eventos puntuales. Sussanich contó que Andes Líneas Aéreas también atraviesa una temporada baja que coincide con la de la ciudad, y que se conversó sobre vuelos fuera de la regularidad, pensados para eventos medianos o grandes entre febrero y junio.",
-    "El dirigente señaló que otros destinos del país ya lo hacen y que su viabilidad dependerá de cada evento y de las posibilidades económicas de quienes lo organicen. Agregó que ahora se pretende trabajar desde el buró de eventos, una rama del Ente Mixto, para salir a buscar los eventos y que luego las empresas privadas compitan por brindar el servicio."
+    "Un adolescente de 17 años fue detenido el lunes por la noche en Trelew, luego de que la Policía del Chubut comprobara que contra él regían dos pedidos de captura. El procedimiento se realizó alrededor de las 21:45, cuando personal de la División Canes hacía un patrullaje preventivo en la jurisdicción de la Comisaría Seccional Tercera.",
+    "Según el reporte policial, los efectivos vieron al joven sobre la calle Cuba y, al notar el móvil, tomó por Ceferino Namuncurá con la intención de evadirlos. Los uniformados lo alcanzaron, lo identificaron y verificaron sus datos en el sistema: tenía dos órdenes de captura, emitidas el 3 y el 9 de diciembre por la jueza Ivana María González.",
+    "Tras la intervención de la Oficina Judicial, se dispuso que permanezca alojado hasta la audiencia de control de detención. Por ser menor de edad, quedó en el Centro de Orientación Socio Educativo (COSE). Se notificó a sus progenitores y el Servicio de Protección de Derechos estará a cargo de su asistencia."
    ],
-   "foto": "avion",
-   "arte": "mar",
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-15-8-24-0-trelew-un-adolescente-fue-detenido-durante-un-patrullaje-por-tener-dos-pedidos-de-captura"
+  },
+  {
+   "id": "ecocanje-girsu-gaiman-playa-union-madryn-trelew",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Ecocanje",
+   "titulo": "Ecocanje del consorcio GIRSU: del 16 al 19 de diciembre en Gaiman, Playa Unión, Madryn y Trelew",
+   "bajada": "El Punto Limpio Móvil recibirá residuos reciclables, electrónicos y pilas, y los vecinos se llevarán compost a cambio.",
+   "cuerpo": [
+    "El Punto Limpio Móvil del consorcio de Gestión Integral de Residuos Sólidos Urbanos (GIRSU) Virch Valdés recorrerá cuatro localidades entre el miércoles 16 y el sábado 19 de diciembre. Se recibirán plásticos, metales, vidrios, papel, cartón, residuos de aparatos eléctricos y electrónicos (RAEE) y pilas.",
+    "El cronograma es el siguiente: el miércoles 16, de 16 a 20, en la Plaza Roca de Gaiman (avenida Eugenio Tello); el jueves 17, de 15 a 19, en la avenida Juan Manuel de Rosas al 200, frente a la estación de Fotobiología de Playa Unión; el viernes 18, de 15 a 19, en la Bajada N.º 3 de Puerto Madryn (Boulevard Brown 1050, frente al Parador); y el sábado 19, de 9 a 13, en la calle 9 de Julio entre Edison y Ramón y Cajal, en Trelew.",
+    "A cambio de los residuos, los vecinos recibirán compost elaborado en las plantas de separación, que sirve para parques y jardines."
+   ],
+   "foto": null,
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-43-0-buscan-potenciar-el-turismo-de-eventos-con-la-posibilidad-de-sumar-vuelos-charter"
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-8-16-0-ecocanje-de-girsu-en-gaiman-playa-union-puerto-madryn-y-trelew"
   },
   {
-   "id": "clima-chubut-martes-15-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Clima",
-   "titulo": "Martes con hasta 30 °C en el Valle, viento y chaparrones aislados en Chubut",
-   "bajada": "El Servicio Meteorológico Nacional prevé nubosidad variable, ráfagas de hasta 69 km/h en la costa central y tormentas aisladas.",
+   "id": "luis-garcia-madryn-colon-final-ascenso",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Final por el ascenso",
+   "titulo": "Luis García, tras el 1-1 con Colón: \"Todavía no hemos conseguido nada\"",
+   "bajada": "El técnico de Deportivo Madryn valoró la reacción del equipo en el segundo tiempo y pidió mesura de cara a la revancha en el Abel Sastre.",
    "cuerpo": [
-    "El Servicio Meteorológico Nacional anticipó para este martes 15 de diciembre una jornada con nubosidad variable, viento y tormentas aisladas. Las máximas rondarán los 30 °C en el Valle inferior del río Chubut, Puerto Madryn y Comodoro Rivadavia, y llegarán a 24 °C en la cordillera.",
-    "En Trelew se espera una mínima de 10 °C y una máxima de 30 °C, con cielo parcialmente nublado y chaparrones por la tarde. En Rawson la temperatura irá de 10 a 27 °C, y en Puerto Madryn de 12 a 27 °C. Los vientos serán del oeste y noroeste, de entre 23 y 31 km/h, con ráfagas de hasta 50 km/h.",
-    "En Comodoro Rivadavia y Rada Tilly las temperaturas oscilarán entre 15 y 25 °C, con vientos del oeste de 32 a 41 km/h y ráfagas de hasta 69 km/h. En Esquel y Trevelin la mínima será de 10 °C y la máxima de 24 °C."
+    "El entrenador de Deportivo Madryn, Luis García, analizó el empate 1-1 ante Colón de Santa Fe en la ida de la final por el segundo ascenso. Reconoció que el rival fue muy superior en el primer tiempo, en el que se puso en ventaja antes del descanso, pero destacó que el equipo corrigió lo que había que corregir.",
+    "\"Tuvimos un mal primer tiempo y un buen segundo tiempo. Pudimos demostrarnos que podemos jugar en un bloque más alto\", explicó. Dijo además que casi sobre el final el Aurinegro tuvo \"el sabor de haberlo podido ganar\".",
+    "El resultado deja a Madryn con la posibilidad de definir el ascenso en su cancha y con su gente. Aun así, García pidió tranquilidad: \"Por más que la gente se suba rápido a esa euforia, todavía no hemos conseguido nada\". Y agregó que el equipo debe seguir trabajando, recuperar a los futbolistas ausentes y demostrar en casa que quiere ascender."
    ],
-   "foto": "lluvia",
-   "arte": "valle",
-   "lugar": "lado",
-   "origen": "https://canal12web.com/temperaturas-de-hasta-30-c-grados-y-posibles-lluvias-asi-estara-el-clima-en-chubut-este-martes/"
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-33-0-luis-garcia-sabe-que-el-punto-es-clave-pero-tambien-remarca-que-todavia-no-hemos-conseguido-nada"
   },
   {
-   "id": "casa-strouchs-ultima-funcion-madryn",
+   "id": "raiz-emprendedora-feria-rawson-23-diciembre",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Raíz Emprendedora",
+   "titulo": "Raíz Emprendedora cierra el año con una feria en Rawson el 23 de diciembre",
+   "bajada": "Participarán 20 emprendedoras de distintos puntos de la provincia, con el Telebingo Chubutense y actividades para toda la familia.",
+   "cuerpo": [
+    "El programa provincial Raíz Emprendedora realizará su última feria del año el miércoles 23 de diciembre, a partir de las 17, en Rawson. Contará con el acompañamiento del Telebingo Chubutense y reunirá a 20 emprendedoras. La inscripción se cierra este lunes y se hace por la cuenta de Instagram del programa.",
+    "La secretaria general de Gobierno, Macarena Acuipil, explicó que durante el año las ferias llegaron a 20 localidades y que participaron más de 300 mujeres. La comunidad ya suma más de 3.500 emprendedoras en la provincia. En la selección se busca combinar mujeres con experiencia con otras que recién empiezan.",
+    "Antes de cada feria, las participantes reciben talleres sobre armado de costos y formación de precios, y consejos prácticos como contar con un alias y una cuenta electrónica para cobrar por transferencia. Para el verano, el objetivo es acompañar las fiestas populares en la cordillera, la meseta y la costa."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-5.png",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/raiz-emprendedora-cierra-el-ano-con-una-feria-en-rawson/"
+  },
+  {
+   "id": "accion-muestra-cortos-teatro-del-muelle-madryn",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
    "tema": "Cultura",
-   "titulo": "Última función de \"Casa Strouchs\", la obra de terror psicológico de artistas madrynenses",
-   "bajada": "Se presenta el sábado 19 a las 21 en El Tablado. Es apta para mayores de 13 años.",
+   "titulo": "\"Acción!\": tres cortos hechos en Madryn se proyectan el 21 de diciembre en el Teatro del Muelle",
+   "bajada": "La muestra reúne los trabajos de los talleres gratuitos de cine de la Subsecretaría de Cultura. La entrada es libre y gratuita.",
    "cuerpo": [
-    "Este sábado 19 a las 21, en El Tablado (Taique 4344), se presentará la última función de \"Casa Strouchs\", una obra de terror psicológico creada y realizada por artistas de Puerto Madryn. La autoría es de Naim Sánchez y el elenco está integrado por Claudia Salinas, Fede Banegas, Naim Sánchez, Juancee y Sasho Muñiz.",
-    "La historia transcurre en una casa ambientada en el siglo XIX, de estilo alemán, similar a una casa museo, solitaria y abandonada, a la que cuatro adolescentes deciden ir atraídos por una energía misteriosa. La propuesta combina suspenso, miedo y sucesos inexplicables.",
-    "Las entradas anticipadas se consiguen al 280-487-3485. La obra es apta para mayores de 13 años."
+    "Puerto Madryn tendrá el lunes 21 de diciembre, a las 21, la muestra \"Acción! Muestra de películas cortas 2026\" en el Teatro del Muelle (avenida Rawson 60). Se verán tres cortometrajes realizados en la ciudad a partir de los talleres gratuitos de cine de la Subsecretaría de Cultura municipal: \"Aurora\", \"Antes de Madrynazo\" y \"Orgullo y Vida\".",
+    "La noche tendrá también un momento musical con Lauty Yanosky y Lané Comba, quienes hicieron una reversión de \"Inconsciente colectivo\", de Charly García, para el corto \"Antes de Madrynazo\".",
+    "La entrada es libre y gratuita, hasta agotar la capacidad de la sala."
    ],
-   "foto": "teatro",
+   "foto": null,
    "arte": "escenario",
-   "lugar": "lado",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-39-0-se-presenta-la-ultima-funcion-de-la-casa-strouchs"
+   "origen": "https://canal12web.com/accion-llega-al-teatro-del-muelle-con-tres-cortometrajes-realizados-en-puerto-madryn/"
   },
   {
-   "id": "los-irreverentes-madryn-galpon-escalera",
+   "id": "rawson-alumbrado-led-ruta-a26-obras",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura",
-   "titulo": "\"Los Irreverentes\" llega a El Galpón de La Escalera con humor absurdo y reflexión",
-   "bajada": "La comedia se presenta el miércoles 16 de diciembre a las 21, con capacidad limitada.",
+   "ciudad": "Rawson",
+   "tema": "Obras en Rawson",
+   "titulo": "Rawson: avanza la obra eléctrica y el alumbrado LED en la ruta provincial A26",
+   "bajada": "Ya hay dos subestaciones montadas y entre el 30 y el 40% de las luminarias instaladas. El 22 de diciembre habrá un corte programado.",
    "cuerpo": [
-    "La obra \"Los Irreverentes\" se presentará este miércoles 16 de diciembre a las 21 en El Galpón de La Escalera, en San Martín 894 esquina Estivariz, de Puerto Madryn. Es una comedia que mezcla humor absurdo y ternura, y que propone pensar los límites entre la realidad y la ficción.",
-    "La trama sigue a Roa e Iberio, una actriz y un actor que se preparan para un ensayo que pronto se vuelve un terreno de juego y provocación. Actúan Irupé González y Santiago Lafosse, con dirección y puesta en escena de Maribel Bordenave, sobre un texto original de Claudio Gotbeter. La música es de Eze Canosa.",
-    "Las entradas se reservan por teléfono al (280) 457-8922 y la capacidad es limitada."
+    "Avanzan los trabajos de infraestructura eléctrica en la ruta provincial A26 de Rawson, un corredor de mucho tránsito que hasta ahora permanecía a oscuras. La obra incluye alumbrado LED para mejorar la visibilidad y la seguridad vial.",
+    "Se trabaja en la etapa final del tendido de media tensión y en la colocación de columnas de hormigón para la red de baja tensión. Ya están montadas dos subestaciones transformadoras y en las próximas horas se instalarán las otras dos. Después comenzará el tendido del cableado de baja tensión. Entre el 30 y el 40% de las luminarias LED ya está colocado y se prevé completarlo en los próximos días.",
+    "Para poner en servicio la línea de media tensión y hacer las pruebas de conexión, el martes 22 de diciembre habrá un corte programado de energía que afectará al Área 13, al Parque Industrial y al barrio Luis Vernet."
    ],
-   "foto": "teatro",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/los-irreverentes-ofrece-funcion-en-puerto-madryn-cruzando-humor-absurdo-y-reflexion/"
-  },
-  {
-   "id": "jovenes-solistas-concierto-fundacion-namuncura",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Solidaridad",
-   "titulo": "Concierto solidario \"De jóvenes para jóvenes\" a beneficio de la Fundación Ceferino Namuncurá",
-   "bajada": "La Escuela de Jóvenes Solistas actúa hoy martes a las 20.30 en Lote 1 de Puerto Madryn.",
-   "cuerpo": [
-    "La Escuela de Jóvenes Solistas, dirigida por Patricia Martínez, presenta hoy martes a las 20.30, en Lote 1, una nueva edición de \"De jóvenes para jóvenes\", un concierto que nació por iniciativa de los propios integrantes del elenco y que busca acercar la música a la comunidad y promover valores de fraternidad.",
-    "Participará como músico invitado Nico Baruj y la producción y puesta en escena estarán a cargo de Nacha Brunetti. El repertorio recorrerá canciones de presentaciones anteriores, como \"Llegaré\", \"Alto el Fuego\", \"Lágrimas Negras\" y \"Mi Mundo sos vos\".",
-    "La entrada cuesta 5.000 pesos, destinados a cubrir los gastos de sala, y se pedirá además colaborar con alimentos no perecederos o productos de limpieza que serán donados a la Fundación Ceferino Namuncurá. Las entradas se consultan al 2804 209585."
-   ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-39-0-jovenes-artistas-ofreceran-un-concierto-a-beneficio-de-la-fundacion-ceferino-namuncura"
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ruta",
+   "origen": "https://cholilaonline.ar/2026/12/rawson-avanzan-los-trabajos-de-infraestructura-electrica-en-la-ruta-provincial-a26.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428796/policiales/mataron_a_punaladas_a_un_hombre_en_plena_calle",
-  "https://www.diariojornada.com.ar/428797/policiales/con_solo_17_anos_ya_tiene_dos_pedidos_de_captura",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-42-0-madryn-participo-del-iv-foro-internacional-de-turismo-inclusivo-2026",
-  "https://www.madrynahora.com/chubut/robaron-por-segunda-vez-el-porton-de-un-centro-de-salud-de-trelew/",
-  "https://canal12web.com/merino-anuncio-medidas-de-alivio-fiscal-para-comerciantes-emprendedores-y-pymes-de-trelew/",
-  "https://canal12web.com/una-renault-trafic-despisto-y-choco-contra-un-semaforo-frente-a-la-comisaria-tercera-de-trelew/",
-  "https://cholilaonline.ar/2026/12/karting-del-valle-en-trelew-campeones-2026.html",
-  "https://cholilaonline.ar/2026/12/ponzio-como-dt-de-river-para-2027.html",
-  "https://cholilaonline.ar/2026/12/golpe-de-calor-las-senales-mortales-que-no-podes-confundir.html"
+  "https://www.diariojornada.com.ar/428796/policiales/demoraron_a_dos_hermanos_por_la_muerte_de_un_hombre_apunalado",
+  "https://www.diariojornada.com.ar/428801/economia/el_indec_revela_la_inflacion_de_noviembre",
+  "https://www.diariojornada.com.ar/428802/sapiens/menopausia_un_estudio_revela_el_potencial_de_terapias_para_reduccion_de_peso",
+  "https://www.diariojornada.com.ar/428800/policiales/un_hombre_hizo_arrestar_a_su_ex_porque_tiene_una_perimetral",
+  "https://www.opisantacruz.com.ar/2026/12/15/spse-lanza-un-plan-para-regularizar-conexiones-electricas-en-santa-cruz/",
+  "https://www.opisantacruz.com.ar/2026/12/15/murio-a-los-86-anos-el-ex-gobernador-de-chubut-nestor-perl/",
+  "https://www.opisantacruz.com.ar/2026/12/15/puerto-piramides-entro-al-podio-mundial-de-onu-turismo-en-2026/",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-38-0-invitan-a-participar-de-un-encuentro-de-collage-pop-up",
+  "https://www.madrynahora.com/puerto-madryn/dos-hermanos-demorados-y-un-cuchillo-secuestrado-por-el-crimen-de-gerardo-miranda-en-el-barrio-peron/",
+  "https://www.madrynahora.com/puerto-madryn/final-por-el-ascenso-cuanto-cuestan-las-entradas-para-deportivo-madryn-colon/",
+  "https://canal12web.com/homicidio-en-madryn-dos-hermanos-fueron-demorados-por-el-crimen-de-un-hombre-en-el-barrio-peron/",
+  "https://canal12web.com/renuncio-la-jueza-que-habia-firmado-la-restitucion-de-angel-a-su-madre-biologica-en-comodoro/",
+  "https://cholilaonline.ar/2026/12/vuelco-judicial-en-rawson-anulan-absolucion-de-docente-y-va-a-juicio.html",
+  "https://cholilaonline.ar/2026/12/causa-penal-y-falta-sanitaria-dos-controles-en-chubut-dejaron-55-animales-secuestrados.html"
  ]
 }
