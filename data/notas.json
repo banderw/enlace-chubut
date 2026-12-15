@@ -77,6 +77,97 @@
  ],
  "notas": [
   {
+   "id": "comodoro-baleada-isidro-quiroga",
+   "fecha": "2026-12-15T10:08:08-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: una mujer de 54 años fue baleada en el hombro en el barrio Isidro Quiroga",
+   "bajada": "Está fuera de peligro; la Policía y la Justicia investigan el ataque y todavía no hay detenidos.",
+   "cuerpo": [
+    "Una mujer de 54 años resultó herida de bala la noche del lunes en el barrio Isidro Quiroga, en el sector de las 1311 Viviendas de Comodoro Rivadavia. La Policía llegó al lugar y la encontró con una lesión con orificio de entrada y salida en el hombro izquierdo, por lo que fue trasladada a un centro de salud.",
+    "Las autoridades informaron que la víctima se encuentra fuera de peligro y a la espera de estudios de control.",
+    "En la escena se secuestraron vainas servidas calibre .40 SW y restos de plomo encamisado que serán peritados. Efectivos de la Brigada de Investigaciones recorrieron el vecindario para reunir testimonios y registros. Hasta el momento no se informaron detenciones."
+   ],
+   "arte": "noche",
+   "tema": "Policiales"
+  },
+  {
+   "id": "telsen-chivos-incautados",
+   "fecha": "2026-12-15T10:08:07-03:00",
+   "sec": "policiales",
+   "ciudad": "Telsen",
+   "titulo": "Secuestraron 20 chivos sin documentación cerca de Telsen y ordenaron incinerarlos",
+   "bajada": "Los animales viajaban en una camioneta conducida por un vecino de Puerto Madryn que no pudo acreditar su propiedad.",
+   "cuerpo": [
+    "Efectivos de la Comisaría Distrito Telsen encontraron durante el fin de semana, a unos 60 kilómetros de esa localidad, 20 chivos en la caja de una camioneta. El conductor, un vecino de Puerto Madryn que viajaba solo, no pudo presentar documentación que acreditara la propiedad de los animales ni demostrar que fuera titular de un establecimiento rural.",
+    "Al ser consultado por la procedencia, incurrió en contradicciones, por lo que intervino el fiscal de turno. Por disposición judicial, los chivos quedaron incautados para su incineración, ya que no tenían trazabilidad ni acreditación de origen.",
+    "La camioneta también fue secuestrada y quedó pendiente una orden de requisa para revisar el habitáculo en busca de armas de fuego o blancas."
+   ],
+   "arte": "meseta",
+   "tema": "Policiales"
+  },
+  {
+   "id": "alcoholemia-fin-de-semana-chubut",
+   "fecha": "2026-12-15T10:08:06-03:00",
+   "sec": "policiales",
+   "ciudad": "Provincia",
+   "titulo": "Controles del fin de semana: el mayor registro de alcoholemia fue de 2,85 g/l en Trelew",
+   "bajada": "Se controlaron 1.135 vehículos, se hicieron 800 test y se detectó a 10 conductores alcoholizados en la provincia.",
+   "cuerpo": [
+    "El Gobierno del Chubut informó los resultados de los operativos de control vial del fin de semana, a cargo de la Subsecretaría de Seguridad Vial junto con la Policía y los organismos municipales de Tránsito. Se controlaron 1.135 vehículos, se realizaron 800 test de alcoholemia y se labraron 38 actas de infracción. Además, se retuvieron tres rodados.",
+    "Los registros más altos fueron de 2,85 g/l en Trelew, 2,26 g/l en Puerto Madryn y 1,90 g/l en Comodoro Rivadavia. En Trelew el caso correspondió a un motociclista controlado en la zona céntrica, a la madrugada del sábado; se le retuvieron la moto y la licencia.",
+    "Por zonas, Esquel registró seis positivos sobre 376 controles y Comodoro dos, con 18 actas. En la Comarca Andina hubo un positivo y dos autos retenidos."
+   ],
+   "arte": "ruta",
+   "tema": "Seguridad vial"
+  },
+  {
+   "id": "dolavon-carnavales-2027-inscripciones",
+   "fecha": "2026-12-15T10:08:05-03:00",
+   "sec": "turismo",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon abrió las inscripciones para sus Carnavales 2027, la edición 109",
+   "bajada": "Los festejos serán el 30 de enero, el 6 y el 7 de febrero, y por primera vez como Fiesta Popular Provincial.",
+   "cuerpo": [
+    "Ya están abiertas las inscripciones para participar de los Carnavales de Dolavon 2027, que tendrán una edición especial: serán los festejos número 109 y los primeros con el reconocimiento de Fiesta Popular Provincial.",
+    "La convocatoria está dirigida a comparsas, murgas y agrupaciones. Para sumarse hay que completar el formulario habilitado por la organización, y la confirmación se comunicará luego por correo electrónico.",
+    "La fiesta se hará en tres jornadas: el sábado 30 de enero, el sábado 6 y el domingo 7 de febrero. La Feria de Artesanos abrirá a las 17 y el corsódromo recibirá a las agrupaciones desde las 22, con festejos hasta la medianoche."
+   ],
+   "arte": "escenario",
+   "tema": "Carnavales 2027"
+  },
+  {
+   "id": "stj-homologo-esquel-trevelin-residuos",
+   "fecha": "2026-12-15T10:08:04-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "El STJ homologó el acuerdo entre Esquel y Trevelin por el tratamiento de residuos",
+   "bajada": "Los intendentes Matías Taccetta y Héctor Ingram firmaron una propuesta que cierra el conflicto por la disposición final de los residuos de ambas comunidades.",
+   "cuerpo": [
+    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó el viernes 11 de diciembre una audiencia de homologación del acuerdo presentado por los municipios de Esquel y Trevelin. El convenio pone fin al conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos de ambas localidades.",
+    "La propuesta fue suscripta por los intendentes Matías Taccetta (Esquel) y Héctor Ingram (Trevelin) en la Sala de Acuerdos del tribunal, con la participación de los asesores legales Nicolás Ary Pombo y María Emilia Perrone.",
+    "El conflicto se originó por el financiamiento y la interpretación del convenio vigente. Esquel había sancionado la Ordenanza 126/2026, que dejaba sin efecto el acuerdo marco de 2008 que permitía a Trevelin usar su planta de tratamiento.",
+    "En septiembre, el STJ rechazó la cautelar de Trevelin y ordenó a Esquel permitir por seis meses la disposición de residuos en el nuevo módulo, con el pago de un canon y una compensación por la inversión en infraestructura."
+   ],
+   "arte": "ciudad",
+   "tema": "Residuos Esquel-Trevelin"
+  },
+  {
+   "id": "esquel-aguinaldo-municipales",
+   "fecha": "2026-12-15T10:08:03-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Esquel deposita hoy el aguinaldo a los empleados municipales",
+   "bajada": "El intendente Matías Taccetta confirmó el pago del Sueldo Anual Complementario: los clientes de bancos privados cobran este martes y los del Banco del Chubut, desde el miércoles.",
+   "cuerpo": [
+    "El Municipio de Esquel acreditará este martes el Sueldo Anual Complementario (SAC) a todo su personal. Lo confirmó el intendente, Matías Taccetta.",
+    "Los fondos estarán disponibles durante la jornada de hoy para quienes cobran por entidades bancarias privadas. En cambio, los trabajadores que operan con el Banco del Chubut podrán disponer del aguinaldo a partir del miércoles.",
+    "Con este depósito, la comuna cumple con el pago del medio aguinaldo a sus empleados."
+   ],
+   "arte": "banco",
+   "tema": "Aguinaldo"
+  },
+  {
    "id": "rawson-alumbrado-led-ruta-a26-obras",
    "fecha": "2026-12-15T09:07:50-03:00",
    "sec": "ultimas",
@@ -1274,96 +1365,6 @@
    ],
    "arte": "playa",
    "tema": "Servicios"
-  },
-  {
-   "id": "comodoro-incendio-vivienda-los-bretes",
-   "fecha": "2026-12-14T14:07:52-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: una familia perdió casi todo en un incendio en el barrio Los Bretes y necesita un lugar donde alquilar",
-   "bajada": "El fuego destruyó el único dormitorio de la vivienda. Los dueños de casa no estaban en ese momento y ahora buscan un alquiler para ellos y sus dos hijos.",
-   "cuerpo": [
-    "Un incendio destruyó por completo la habitación de una vivienda alquilada en el barrio Los Bretes, de Comodoro Rivadavia. Ocurrió el domingo 13 de diciembre, cuando el matrimonio que vive allí no estaba en la casa porque preparaba el festejo de cumpleaños de uno de sus hijos. Los alertaron a través del grupo vecinal del barrio.",
-    "Según lo que pudieron reconstruir, el fuego se originó por una pérdida de gas en un calefactor cercano a un tender con ropa. Se quemaron todo el mobiliario y las pertenencias del único dormitorio, y la cocina quedó cubierta de hollín, aunque creen que podrán recuperar la heladera, el freezer, el lavarropas y la cocina.",
-    "Familiares y compañeros de trabajo les acercaron ropa, pero la familia pasó la noche en la cocina de la casa de un pariente. Su prioridad es conseguir un alquiler adecuado para vivir con sus dos hijos pequeños, uno de los cuales tiene una discapacidad y necesita su propio espacio."
-   ],
-   "arte": "humo",
-   "tema": "Incendios"
-  },
-  {
-   "id": "servicoop-corte-energia-transpa-15-17-diciembre",
-   "fecha": "2026-12-14T14:07:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Por mantenimiento de Transpa podría haber alivio de carga eléctrica el 15, 16 y 17 de diciembre",
-   "bajada": "Servicoop informó que la ciudad quedará abastecida con un solo transformador y habría cortes al mediodía y a la noche.",
-   "cuerpo": [
-    "Servicoop informó que Transpa realizará entre el 15 y el 17 de diciembre tareas de mantenimiento en los transformadores de la estación transformadora. Durante esos días la ciudad quedará abastecida con un solo transformador.",
-    "Si la demanda supera la potencia de ese equipo, la Cooperativa deberá reducir la carga a pedido de Transpa. La magnitud del alivio dependerá de la temperatura. Se prevén dos momentos del día: uno al mediodía y otro de noche, aproximadamente entre las 20 y las 22.30.",
-    "Por ahora no se detallaron las zonas que podrían verse afectadas. Servicoop indicó que avisará con anticipación."
-   ],
-   "arte": "noche",
-   "tema": "Servicios"
-  },
-  {
-   "id": "crucero-majestic-princess-madryn",
-   "fecha": "2026-12-14T14:07:50-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El crucero Majestic Princess amarró en Puerto Madryn con 3.481 pasajeros",
-   "bajada": "El buque de 330 metros llegó desde Montevideo, zarpa a las 18 rumbo a Malvinas y volverá el 2 de enero de 2027.",
-   "cuerpo": [
-    "El crucero Majestic Princess amarró en el muelle Comandante Luis Piedra Buena de Puerto Madryn con 3.481 pasajeros y 1.290 tripulantes, dentro de la temporada de cruceros 2026/2027. La recepción estuvo a cargo de la Administración Portuaria de Puerto Madryn.",
-    "El barco, de 330 metros de eslora, llegó desde Montevideo y tomó amarras a las 9 de la mañana. Permanecerá en el Golfo Nuevo durante la jornada y tiene previsto zarpar a las 18 con destino a las Islas Malvinas.",
-    "Según el calendario portuario, regresará a Madryn el 2 de enero de 2027. Por sus dimensiones, es una de las maniobras de mayor escala de la temporada."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
-  },
-  {
-   "id": "ley-mascotas-colectivos-chubut",
-   "fecha": "2026-12-14T14:07:49-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut aprobó una ley que permite viajar con mascotas en colectivos urbanos e interurbanos",
-   "bajada": "La Legislatura sancionó la norma impulsada por el Ejecutivo. Los animales irán en caniles y, si ocupan un asiento, habrá que pagar boleto.",
-   "cuerpo": [
-    "La Legislatura del Chubut aprobó el sábado una ley que autoriza el traslado de animales de compañía en colectivos urbanos e interurbanos. La iniciativa fue enviada por el Gobierno provincial y responde a un pedido que protectoras de animales y vecinos venían haciendo desde hacía tiempo.",
-    "La diputada Karina Otero, de Despierta Chubut, explicó que en principio la mascota viajará en un canil ubicado debajo del asiento. Si su responsable necesita que ocupe un lugar, deberá abonar un boleto. «Es una ley que hacía mucho tiempo que se viene solicitando», señaló.",
-    "Varios puntos quedan sujetos a la reglamentación, como la cantidad de animales permitidos según el tipo de unidad y la disponibilidad de asientos. Además, los municipios deberán adherir a la norma para aplicarla en sus servicios de transporte."
-   ],
-   "arte": "ruta",
-   "tema": "Mascotas en colectivos"
-  },
-  {
-   "id": "caleta-cordova-temporada-foodtrucks",
-   "fecha": "2026-12-14T13:07:00-03:00",
-   "sec": "turismo",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Caleta Córdova lanza la temporada 2026-2027 el 19 de diciembre con un paseo de foodtrucks",
-   "bajada": "Comodoro Turismo presentará el nuevo paseo gastronómico del Playón, con infraestructura urbana nueva y baños públicos en construcción.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de Comodoro Turismo, lanzará la Temporada 2026-2027 el sábado 19 de diciembre en Caleta Córdova. La jornada pondrá en valor la identidad pesquera del barrio y su rol como puerta de entrada al Área Natural Protegida Rocas Coloradas.",
-    "El Playón estrenará el Paseo Gastronómico de Foodtrucks, con veredas, bancos, mesas y luminaria nuevas. Reunirá nueve foodtrucks y puestos de artesanos en el sector norte, y funcionará junto a la tradicional Feria de Maricultores. Además avanza la construcción de baños públicos.",
-    "Durante la jornada habrá también salidas de SUP, kayak, nado y mountain bike."
-   ],
-   "arte": "mar",
-   "tema": "Turismo"
-  },
-  {
-   "id": "merino-balance-lotefest-trelew",
-   "fecha": "2026-12-14T13:06:59-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Merino destacó el trabajo municipal en la LoteFest, que reunió a unas 15 mil personas",
-   "bajada": "El intendente de Trelew valoró la organización de la primera edición del festival, con cierre de Eugenia Quevedo en el predio del Club Huracán.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, resaltó el trabajo logístico y organizativo de la primera LoteFest, que tuvo el cierre de Eugenia Quevedo y convocó a cerca de 15 mil personas en el predio del Club Huracán.",
-    "La intervención municipal incluyó el acondicionamiento de sectores de estacionamiento, la organización de la circulación y mejoras en el espacio. Merino contó que el clima había generado preocupación antes del evento, pero que el trabajo con camiones de tierra y la planificación de los lugares para estacionar permitieron resolver las dificultades y facilitar el acceso del público.",
-    "El jefe comunal subrayó además el perfil de ciudad de eventos que busca consolidar Trelew."
-   ],
-   "arte": "escenario",
-   "tema": "Lote Fest"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

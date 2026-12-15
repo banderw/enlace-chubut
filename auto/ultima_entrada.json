@@ -1,119 +1,127 @@
 {
  "notas": [
   {
-   "id": "trelew-adolescente-detenido-pedidos-captura",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policiales",
-   "titulo": "Trelew: detuvieron a un adolescente de 17 años que tenía dos pedidos de captura",
-   "bajada": "Efectivos de la División Canes lo identificaron durante un patrullaje en la calle Cuba. Quedó alojado en el COSE hasta la audiencia de control de detención.",
-   "cuerpo": [
-    "Un adolescente de 17 años fue detenido el lunes por la noche en Trelew, luego de que la Policía del Chubut comprobara que contra él regían dos pedidos de captura. El procedimiento se realizó alrededor de las 21:45, cuando personal de la División Canes hacía un patrullaje preventivo en la jurisdicción de la Comisaría Seccional Tercera.",
-    "Según el reporte policial, los efectivos vieron al joven sobre la calle Cuba y, al notar el móvil, tomó por Ceferino Namuncurá con la intención de evadirlos. Los uniformados lo alcanzaron, lo identificaron y verificaron sus datos en el sistema: tenía dos órdenes de captura, emitidas el 3 y el 9 de diciembre por la jueza Ivana María González.",
-    "Tras la intervención de la Oficina Judicial, se dispuso que permanezca alojado hasta la audiencia de control de detención. Por ser menor de edad, quedó en el Centro de Orientación Socio Educativo (COSE). Se notificó a sus progenitores y el Servicio de Protección de Derechos estará a cargo de su asistencia."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-15-8-24-0-trelew-un-adolescente-fue-detenido-durante-un-patrullaje-por-tener-dos-pedidos-de-captura"
-  },
-  {
-   "id": "ecocanje-girsu-gaiman-playa-union-madryn-trelew",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Ecocanje",
-   "titulo": "Ecocanje del consorcio GIRSU: del 16 al 19 de diciembre en Gaiman, Playa Unión, Madryn y Trelew",
-   "bajada": "El Punto Limpio Móvil recibirá residuos reciclables, electrónicos y pilas, y los vecinos se llevarán compost a cambio.",
-   "cuerpo": [
-    "El Punto Limpio Móvil del consorcio de Gestión Integral de Residuos Sólidos Urbanos (GIRSU) Virch Valdés recorrerá cuatro localidades entre el miércoles 16 y el sábado 19 de diciembre. Se recibirán plásticos, metales, vidrios, papel, cartón, residuos de aparatos eléctricos y electrónicos (RAEE) y pilas.",
-    "El cronograma es el siguiente: el miércoles 16, de 16 a 20, en la Plaza Roca de Gaiman (avenida Eugenio Tello); el jueves 17, de 15 a 19, en la avenida Juan Manuel de Rosas al 200, frente a la estación de Fotobiología de Playa Unión; el viernes 18, de 15 a 19, en la Bajada N.º 3 de Puerto Madryn (Boulevard Brown 1050, frente al Parador); y el sábado 19, de 9 a 13, en la calle 9 de Julio entre Edison y Ramón y Cajal, en Trelew.",
-    "A cambio de los residuos, los vecinos recibirán compost elaborado en las plantas de separación, que sirve para parques y jardines."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-8-16-0-ecocanje-de-girsu-en-gaiman-playa-union-puerto-madryn-y-trelew"
-  },
-  {
-   "id": "luis-garcia-madryn-colon-final-ascenso",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Final por el ascenso",
-   "titulo": "Luis García, tras el 1-1 con Colón: \"Todavía no hemos conseguido nada\"",
-   "bajada": "El técnico de Deportivo Madryn valoró la reacción del equipo en el segundo tiempo y pidió mesura de cara a la revancha en el Abel Sastre.",
-   "cuerpo": [
-    "El entrenador de Deportivo Madryn, Luis García, analizó el empate 1-1 ante Colón de Santa Fe en la ida de la final por el segundo ascenso. Reconoció que el rival fue muy superior en el primer tiempo, en el que se puso en ventaja antes del descanso, pero destacó que el equipo corrigió lo que había que corregir.",
-    "\"Tuvimos un mal primer tiempo y un buen segundo tiempo. Pudimos demostrarnos que podemos jugar en un bloque más alto\", explicó. Dijo además que casi sobre el final el Aurinegro tuvo \"el sabor de haberlo podido ganar\".",
-    "El resultado deja a Madryn con la posibilidad de definir el ascenso en su cancha y con su gente. Aun así, García pidió tranquilidad: \"Por más que la gente se suba rápido a esa euforia, todavía no hemos conseguido nada\". Y agregó que el equipo debe seguir trabajando, recuperar a los futbolistas ausentes y demostrar en casa que quiere ascender."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-33-0-luis-garcia-sabe-que-el-punto-es-clave-pero-tambien-remarca-que-todavia-no-hemos-conseguido-nada"
-  },
-  {
-   "id": "raiz-emprendedora-feria-rawson-23-diciembre",
+   "id": "esquel-aguinaldo-municipales",
    "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Raíz Emprendedora",
-   "titulo": "Raíz Emprendedora cierra el año con una feria en Rawson el 23 de diciembre",
-   "bajada": "Participarán 20 emprendedoras de distintos puntos de la provincia, con el Telebingo Chubutense y actividades para toda la familia.",
+   "ciudad": "Esquel",
+   "tema": "Aguinaldo",
+   "titulo": "Esquel deposita hoy el aguinaldo a los empleados municipales",
+   "bajada": "El intendente Matías Taccetta confirmó el pago del Sueldo Anual Complementario: los clientes de bancos privados cobran este martes y los del Banco del Chubut, desde el miércoles.",
    "cuerpo": [
-    "El programa provincial Raíz Emprendedora realizará su última feria del año el miércoles 23 de diciembre, a partir de las 17, en Rawson. Contará con el acompañamiento del Telebingo Chubutense y reunirá a 20 emprendedoras. La inscripción se cierra este lunes y se hace por la cuenta de Instagram del programa.",
-    "La secretaria general de Gobierno, Macarena Acuipil, explicó que durante el año las ferias llegaron a 20 localidades y que participaron más de 300 mujeres. La comunidad ya suma más de 3.500 emprendedoras en la provincia. En la selección se busca combinar mujeres con experiencia con otras que recién empiezan.",
-    "Antes de cada feria, las participantes reciben talleres sobre armado de costos y formación de precios, y consejos prácticos como contar con un alias y una cuenta electrónica para cobrar por transferencia. Para el verano, el objetivo es acompañar las fiestas populares en la cordillera, la meseta y la costa."
+    "El Municipio de Esquel acreditará este martes el Sueldo Anual Complementario (SAC) a todo su personal. Lo confirmó el intendente, Matías Taccetta.",
+    "Los fondos estarán disponibles durante la jornada de hoy para quienes cobran por entidades bancarias privadas. En cambio, los trabajadores que operan con el Banco del Chubut podrán disponer del aguinaldo a partir del miércoles.",
+    "Con este depósito, la comuna cumple con el pago del medio aguinaldo a sus empleados."
    ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-5.png",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/raiz-emprendedora-cierra-el-ano-con-una-feria-en-rawson/"
+   "foto": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "banco",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-15-9-19-0-el-municipio-de-esquel-deposita-hoy-los-aguinaldos-a-los-empleados-municipales"
   },
   {
-   "id": "accion-muestra-cortos-teatro-del-muelle-madryn",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura",
-   "titulo": "\"Acción!\": tres cortos hechos en Madryn se proyectan el 21 de diciembre en el Teatro del Muelle",
-   "bajada": "La muestra reúne los trabajos de los talleres gratuitos de cine de la Subsecretaría de Cultura. La entrada es libre y gratuita.",
+   "id": "stj-homologo-esquel-trevelin-residuos",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Residuos Esquel-Trevelin",
+   "titulo": "El STJ homologó el acuerdo entre Esquel y Trevelin por el tratamiento de residuos",
+   "bajada": "Los intendentes Matías Taccetta y Héctor Ingram firmaron una propuesta que cierra el conflicto por la disposición final de los residuos de ambas comunidades.",
    "cuerpo": [
-    "Puerto Madryn tendrá el lunes 21 de diciembre, a las 21, la muestra \"Acción! Muestra de películas cortas 2026\" en el Teatro del Muelle (avenida Rawson 60). Se verán tres cortometrajes realizados en la ciudad a partir de los talleres gratuitos de cine de la Subsecretaría de Cultura municipal: \"Aurora\", \"Antes de Madrynazo\" y \"Orgullo y Vida\".",
-    "La noche tendrá también un momento musical con Lauty Yanosky y Lané Comba, quienes hicieron una reversión de \"Inconsciente colectivo\", de Charly García, para el corto \"Antes de Madrynazo\".",
-    "La entrada es libre y gratuita, hasta agotar la capacidad de la sala."
+    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó el viernes 11 de diciembre una audiencia de homologación del acuerdo presentado por los municipios de Esquel y Trevelin. El convenio pone fin al conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos de ambas localidades.",
+    "La propuesta fue suscripta por los intendentes Matías Taccetta (Esquel) y Héctor Ingram (Trevelin) en la Sala de Acuerdos del tribunal, con la participación de los asesores legales Nicolás Ary Pombo y María Emilia Perrone.",
+    "El conflicto se originó por el financiamiento y la interpretación del convenio vigente. Esquel había sancionado la Ordenanza 126/2026, que dejaba sin efecto el acuerdo marco de 2008 que permitía a Trevelin usar su planta de tratamiento.",
+    "En septiembre, el STJ rechazó la cautelar de Trevelin y ordenó a Esquel permitir por seis meses la disposición de residuos en el nuevo módulo, con el pago de un canon y una compensación por la inversión en infraestructura."
    ],
    "foto": null,
-   "arte": "escenario",
-   "origen": "https://canal12web.com/accion-llega-al-teatro-del-muelle-con-tres-cortometrajes-realizados-en-puerto-madryn/"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.eldiarioweb.com/2026/12/el-stj-homologo-acuerdo-entre-municipios-de-esquel-y-trevelin-por-el-tratamiento-de-los-residuos/"
   },
   {
-   "id": "rawson-alumbrado-led-ruta-a26-obras",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Obras en Rawson",
-   "titulo": "Rawson: avanza la obra eléctrica y el alumbrado LED en la ruta provincial A26",
-   "bajada": "Ya hay dos subestaciones montadas y entre el 30 y el 40% de las luminarias instaladas. El 22 de diciembre habrá un corte programado.",
+   "id": "dolavon-carnavales-2027-inscripciones",
+   "sec": "turismo",
+   "ciudad": "Dolavon",
+   "tema": "Carnavales 2027",
+   "titulo": "Dolavon abrió las inscripciones para sus Carnavales 2027, la edición 109",
+   "bajada": "Los festejos serán el 30 de enero, el 6 y el 7 de febrero, y por primera vez como Fiesta Popular Provincial.",
    "cuerpo": [
-    "Avanzan los trabajos de infraestructura eléctrica en la ruta provincial A26 de Rawson, un corredor de mucho tránsito que hasta ahora permanecía a oscuras. La obra incluye alumbrado LED para mejorar la visibilidad y la seguridad vial.",
-    "Se trabaja en la etapa final del tendido de media tensión y en la colocación de columnas de hormigón para la red de baja tensión. Ya están montadas dos subestaciones transformadoras y en las próximas horas se instalarán las otras dos. Después comenzará el tendido del cableado de baja tensión. Entre el 30 y el 40% de las luminarias LED ya está colocado y se prevé completarlo en los próximos días.",
-    "Para poner en servicio la línea de media tensión y hacer las pruebas de conexión, el martes 22 de diciembre habrá un corte programado de energía que afectará al Área 13, al Parque Industrial y al barrio Luis Vernet."
+    "Ya están abiertas las inscripciones para participar de los Carnavales de Dolavon 2027, que tendrán una edición especial: serán los festejos número 109 y los primeros con el reconocimiento de Fiesta Popular Provincial.",
+    "La convocatoria está dirigida a comparsas, murgas y agrupaciones. Para sumarse hay que completar el formulario habilitado por la organización, y la confirmación se comunicará luego por correo electrónico.",
+    "La fiesta se hará en tres jornadas: el sábado 30 de enero, el sábado 6 y el domingo 7 de febrero. La Feria de Artesanos abrirá a las 17 y el corsódromo recibirá a las agrupaciones desde las 22, con festejos hasta la medianoche."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/dolavon-abrio-las-inscripciones-para-los-carnavales-2027-que-celebraran-su-109-a-edicion/"
+  },
+  {
+   "id": "alcoholemia-fin-de-semana-chubut",
+   "sec": "policiales",
+   "ciudad": "Provincia",
+   "tema": "Seguridad vial",
+   "titulo": "Controles del fin de semana: el mayor registro de alcoholemia fue de 2,85 g/l en Trelew",
+   "bajada": "Se controlaron 1.135 vehículos, se hicieron 800 test y se detectó a 10 conductores alcoholizados en la provincia.",
+   "cuerpo": [
+    "El Gobierno del Chubut informó los resultados de los operativos de control vial del fin de semana, a cargo de la Subsecretaría de Seguridad Vial junto con la Policía y los organismos municipales de Tránsito. Se controlaron 1.135 vehículos, se realizaron 800 test de alcoholemia y se labraron 38 actas de infracción. Además, se retuvieron tres rodados.",
+    "Los registros más altos fueron de 2,85 g/l en Trelew, 2,26 g/l en Puerto Madryn y 1,90 g/l en Comodoro Rivadavia. En Trelew el caso correspondió a un motociclista controlado en la zona céntrica, a la madrugada del sábado; se le retuvieron la moto y la licencia.",
+    "Por zonas, Esquel registró seis positivos sobre 376 controles y Comodoro dos, con 18 actas. En la Comarca Andina hubo un positivo y dos autos retenidos."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "ruta",
+   "origen": "https://www.madrynahora.com/puerto-madryn/un-conductor-dio-2-26-g-l-de-alcohol-en-sangre-en-puerto-madryn-durante-los-controles-del-fin-de-semana/"
+  },
+  {
+   "id": "telsen-chivos-incautados",
+   "sec": "policiales",
+   "ciudad": "Telsen",
+   "tema": "Policiales",
+   "titulo": "Secuestraron 20 chivos sin documentación cerca de Telsen y ordenaron incinerarlos",
+   "bajada": "Los animales viajaban en una camioneta conducida por un vecino de Puerto Madryn que no pudo acreditar su propiedad.",
+   "cuerpo": [
+    "Efectivos de la Comisaría Distrito Telsen encontraron durante el fin de semana, a unos 60 kilómetros de esa localidad, 20 chivos en la caja de una camioneta. El conductor, un vecino de Puerto Madryn que viajaba solo, no pudo presentar documentación que acreditara la propiedad de los animales ni demostrar que fuera titular de un establecimiento rural.",
+    "Al ser consultado por la procedencia, incurrió en contradicciones, por lo que intervino el fiscal de turno. Por disposición judicial, los chivos quedaron incautados para su incineración, ya que no tenían trazabilidad ni acreditación de origen.",
+    "La camioneta también fue secuestrada y quedó pendiente una orden de requisa para revisar el habitáculo en busca de armas de fuego o blancas."
    ],
    "foto": null,
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ruta",
-   "origen": "https://cholilaonline.ar/2026/12/rawson-avanzan-los-trabajos-de-infraestructura-electrica-en-la-ruta-provincial-a26.html"
+   "arte": "meseta",
+   "origen": "https://www.diariojornada.com.ar/428805/policiales/le_secuestraron_20_chivitos_y_ordenaron_incinerarlos"
+  },
+  {
+   "id": "comodoro-baleada-isidro-quiroga",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Policiales",
+   "titulo": "Comodoro: una mujer de 54 años fue baleada en el hombro en el barrio Isidro Quiroga",
+   "bajada": "Está fuera de peligro; la Policía y la Justicia investigan el ataque y todavía no hay detenidos.",
+   "cuerpo": [
+    "Una mujer de 54 años resultó herida de bala la noche del lunes en el barrio Isidro Quiroga, en el sector de las 1311 Viviendas de Comodoro Rivadavia. La Policía llegó al lugar y la encontró con una lesión con orificio de entrada y salida en el hombro izquierdo, por lo que fue trasladada a un centro de salud.",
+    "Las autoridades informaron que la víctima se encuentra fuera de peligro y a la espera de estudios de control.",
+    "En la escena se secuestraron vainas servidas calibre .40 SW y restos de plomo encamisado que serán peritados. Efectivos de la Brigada de Investigaciones recorrieron el vecindario para reunir testimonios y registros. Hasta el momento no se informaron detenciones."
+   ],
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "noche",
+   "origen": "https://www.diariojornada.com.ar/428808/policiales/balearon_en_el_hombro_a_una_mujer_de_54_anos"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428796/policiales/demoraron_a_dos_hermanos_por_la_muerte_de_un_hombre_apunalado",
-  "https://www.diariojornada.com.ar/428801/economia/el_indec_revela_la_inflacion_de_noviembre",
-  "https://www.diariojornada.com.ar/428802/sapiens/menopausia_un_estudio_revela_el_potencial_de_terapias_para_reduccion_de_peso",
-  "https://www.diariojornada.com.ar/428800/policiales/un_hombre_hizo_arrestar_a_su_ex_porque_tiene_una_perimetral",
-  "https://www.opisantacruz.com.ar/2026/12/15/spse-lanza-un-plan-para-regularizar-conexiones-electricas-en-santa-cruz/",
-  "https://www.opisantacruz.com.ar/2026/12/15/murio-a-los-86-anos-el-ex-gobernador-de-chubut-nestor-perl/",
-  "https://www.opisantacruz.com.ar/2026/12/15/puerto-piramides-entro-al-podio-mundial-de-onu-turismo-en-2026/",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-19-38-0-invitan-a-participar-de-un-encuentro-de-collage-pop-up",
-  "https://www.madrynahora.com/puerto-madryn/dos-hermanos-demorados-y-un-cuchillo-secuestrado-por-el-crimen-de-gerardo-miranda-en-el-barrio-peron/",
-  "https://www.madrynahora.com/puerto-madryn/final-por-el-ascenso-cuanto-cuestan-las-entradas-para-deportivo-madryn-colon/",
-  "https://canal12web.com/homicidio-en-madryn-dos-hermanos-fueron-demorados-por-el-crimen-de-un-hombre-en-el-barrio-peron/",
-  "https://canal12web.com/renuncio-la-jueza-que-habia-firmado-la-restitucion-de-angel-a-su-madre-biologica-en-comodoro/",
-  "https://cholilaonline.ar/2026/12/vuelco-judicial-en-rawson-anulan-absolucion-de-docente-y-va-a-juicio.html",
-  "https://cholilaonline.ar/2026/12/causa-penal-y-falta-sanitaria-dos-controles-en-chubut-dejaron-55-animales-secuestrados.html"
+  "https://www.diariojornada.com.ar/428807/policiales/un_motociclista_termino_herido_tras_chocar_contra_un_auto",
+  "https://www.diariojornada.com.ar/428803/magazine/anmat_prohibio_el_uso_de_medicacion_para_adelgazar",
+  "https://www.adnsur.com.ar/nam/muslos-de-pollo-en-salsa-de-tomate--el-plato-que-se-hace-solo-en-media-hora_a6b12ac8cfb2f2a8cca46187c",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-9-36-0-rada-tilly-detecto-hidrocarburos-totales-y-grasas-por-encima-de-los-niveles-admisibles-en-la-playa",
+  "https://www.elchubut.com.ar/rawson/2026-12-15-9-4-0-avanzan-los-trabajos-de-infraestructura-electrica-en-la-ruta-provincial-a26",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-15-9-49-0-aluar-anuncio-que-liberaria-agua-para-1-500-familias-hoy-la-comunidad-pregunta-donde-esta",
+  "https://www.eldiarioweb.com/2026/12/rada-tilly-mantiene-restringido-el-ingreso-al-mar-por-presencia-de-hidrocarburos/",
+  "https://www.eldiarioweb.com/2026/12/investigan-a-dos-hermanos-por-un-violento-crimen-en-puerto-madryn/",
+  "https://www.eldiarioweb.com/2026/12/tiene-17-anos-y-dos-pedidos-de-captura/",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-buscan-a-una-adolescente-de-14-anos-que-desaparecio-el-lunes/",
+  "https://www.madrynahora.com/chubut/trelew-detuvieron-a-un-adolescente-de-17-anos-que-tenia-dos-pedidos-de-captura/",
+  "https://canal12web.com/viajar-con-mascotas-en-colectivo-que-hay-que-saber-antes-de-sacar-el-pasaje-y-cuales-son-los-requisitos/",
+  "https://canal12web.com/trelew-cayo-un-adolescente-de-17-anos-que-tenia-dos-pedidos-de-captura/",
+  "https://canal12web.com/trelew-madryn-y-comodoro-los-registros-de-alcoholemia-mas-altos-del-fin-de-semana/",
+  "https://cholilaonline.ar/2026/12/raiz-emprendedora-en-rawson-feria-cierre-telebingo.html",
+  "https://cholilaonline.ar/2026/12/alerta-buscan-a-una-adolescente-de-14-anos-desaparecida-en-madryn.html",
+  "https://cholilaonline.ar/2026/12/llegan-al-teatro-del-muelle-tres-cortos-hechos-en-puerto-madryn.html",
+  "https://cholilaonline.ar/2026/12/crimen-en-madryn-demoran-a-dos-hermanos-por-matar-a-un-hombre.html"
  ]
 }
