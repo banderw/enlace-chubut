@@ -1,127 +1,109 @@
 {
  "notas": [
   {
-   "id": "esquel-aguinaldo-municipales",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Aguinaldo",
-   "titulo": "Esquel deposita hoy el aguinaldo a los empleados municipales",
-   "bajada": "El intendente Matías Taccetta confirmó el pago del Sueldo Anual Complementario: los clientes de bancos privados cobran este martes y los del Banco del Chubut, desde el miércoles.",
+   "id": "gan-gan-gastre-capacitacion-emergencias",
+   "sec": "ultimas",
+   "ciudad": "Gan Gan",
+   "tema": "Salud rural",
+   "lugar": "lead",
+   "titulo": "Capacitaron en emergencias a vecinos y equipos de salud de Gan Gan y Gastre",
+   "bajada": "La Secretaría de Salud llevó jornadas de RCP, uso del DEA y atención de politraumatizados a ambas comunas rurales, y dejó equipos de soporte respiratorio en las ambulancias.",
    "cuerpo": [
-    "El Municipio de Esquel acreditará este martes el Sueldo Anual Complementario (SAC) a todo su personal. Lo confirmó el intendente, Matías Taccetta.",
-    "Los fondos estarán disponibles durante la jornada de hoy para quienes cobran por entidades bancarias privadas. En cambio, los trabajadores que operan con el Banco del Chubut podrán disponer del aguinaldo a partir del miércoles.",
-    "Con este depósito, la comuna cumple con el pago del medio aguinaldo a sus empleados."
+    "El Gobierno del Chubut, a través de la Secretaría de Salud, desarrolló un programa de capacitación en Gan Gan y Gastre para reforzar la respuesta ante emergencias de la comunidad y de los hospitales rurales. Las jornadas abiertas se enmarcaron en el programa de prevención de la muerte súbita y participaron vecinos, personal policial y representantes de establecimientos educativos.",
+    "Se practicó reanimación cardiopulmonar básica y uso del desfibrilador externo automático, además de desobstrucción de la vía aérea en adultos y niños, control de hemorragias, atención inicial de heridas y primera respuesta ante convulsiones.",
+    "Los equipos de salud de los hospitales rurales de Gastre y Gan Gan trabajaron con el enfermero Pedro Vandani, jefe de la División Provincial de Capacitación de Enfermería, en RCP avanzada, manejo de la vía aérea y atención inicial de politraumatizados. Participaron médicos, enfermeros y choferes de ambulancia.",
+    "En ambos hospitales quedaron operativos los equipos cicladores de las ambulancias, que brindan soporte respiratorio y optimizan el uso del oxígeno durante las derivaciones, algo clave en zonas donde las distancias alargan los traslados. La Universidad del Chubut facilitó los simuladores utilizados en las prácticas."
    ],
-   "foto": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "banco",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-15-9-19-0-el-municipio-de-esquel-deposita-hoy-los-aguinaldos-a-los-empleados-municipales"
+   "foto": "ambulancia",
+   "arte": "escuela",
+   "origen": "https://www.madrynahora.com/chubut/capacitaron-en-primeros-auxilios-y-atencion-de-emergencias-en-gan-gan-y-gastre/"
   },
   {
-   "id": "stj-homologo-esquel-trevelin-residuos",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Residuos Esquel-Trevelin",
-   "titulo": "El STJ homologó el acuerdo entre Esquel y Trevelin por el tratamiento de residuos",
-   "bajada": "Los intendentes Matías Taccetta y Héctor Ingram firmaron una propuesta que cierra el conflicto por la disposición final de los residuos de ambas comunidades.",
-   "cuerpo": [
-    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó el viernes 11 de diciembre una audiencia de homologación del acuerdo presentado por los municipios de Esquel y Trevelin. El convenio pone fin al conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos de ambas localidades.",
-    "La propuesta fue suscripta por los intendentes Matías Taccetta (Esquel) y Héctor Ingram (Trevelin) en la Sala de Acuerdos del tribunal, con la participación de los asesores legales Nicolás Ary Pombo y María Emilia Perrone.",
-    "El conflicto se originó por el financiamiento y la interpretación del convenio vigente. Esquel había sancionado la Ordenanza 126/2026, que dejaba sin efecto el acuerdo marco de 2008 que permitía a Trevelin usar su planta de tratamiento.",
-    "En septiembre, el STJ rechazó la cautelar de Trevelin y ordenó a Esquel permitir por seis meses la disposición de residuos en el nuevo módulo, con el pago de un canon y una compensación por la inversión en infraestructura."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2026/12/el-stj-homologo-acuerdo-entre-municipios-de-esquel-y-trevelin-por-el-tratamiento-de-los-residuos/"
-  },
-  {
-   "id": "dolavon-carnavales-2027-inscripciones",
-   "sec": "turismo",
-   "ciudad": "Dolavon",
-   "tema": "Carnavales 2027",
-   "titulo": "Dolavon abrió las inscripciones para sus Carnavales 2027, la edición 109",
-   "bajada": "Los festejos serán el 30 de enero, el 6 y el 7 de febrero, y por primera vez como Fiesta Popular Provincial.",
-   "cuerpo": [
-    "Ya están abiertas las inscripciones para participar de los Carnavales de Dolavon 2027, que tendrán una edición especial: serán los festejos número 109 y los primeros con el reconocimiento de Fiesta Popular Provincial.",
-    "La convocatoria está dirigida a comparsas, murgas y agrupaciones. Para sumarse hay que completar el formulario habilitado por la organización, y la confirmación se comunicará luego por correo electrónico.",
-    "La fiesta se hará en tres jornadas: el sábado 30 de enero, el sábado 6 y el domingo 7 de febrero. La Feria de Artesanos abrirá a las 17 y el corsódromo recibirá a las agrupaciones desde las 22, con festejos hasta la medianoche."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/dolavon-abrio-las-inscripciones-para-los-carnavales-2027-que-celebraran-su-109-a-edicion/"
-  },
-  {
-   "id": "alcoholemia-fin-de-semana-chubut",
-   "sec": "policiales",
+   "id": "vuelos-preventivos-incendios-patagonia",
+   "sec": "ultimas",
    "ciudad": "Provincia",
-   "tema": "Seguridad vial",
-   "titulo": "Controles del fin de semana: el mayor registro de alcoholemia fue de 2,85 g/l en Trelew",
-   "bajada": "Se controlaron 1.135 vehículos, se hicieron 800 test y se detectó a 10 conductores alcoholizados en la provincia.",
+   "tema": "Incendios forestales",
+   "lugar": "lado",
+   "titulo": "Plan Verano: 14 medios aéreos vigilan la Patagonia, cinco de ellos en Chubut",
+   "bajada": "La Agencia Federal de Emergencias realiza vuelos preventivos con aviones hidrantes capaces de hacer un primer ataque ante cualquier foco.",
    "cuerpo": [
-    "El Gobierno del Chubut informó los resultados de los operativos de control vial del fin de semana, a cargo de la Subsecretaría de Seguridad Vial junto con la Policía y los organismos municipales de Tránsito. Se controlaron 1.135 vehículos, se realizaron 800 test de alcoholemia y se labraron 38 actas de infracción. Además, se retuvieron tres rodados.",
-    "Los registros más altos fueron de 2,85 g/l en Trelew, 2,26 g/l en Puerto Madryn y 1,90 g/l en Comodoro Rivadavia. En Trelew el caso correspondió a un motociclista controlado en la zona céntrica, a la madrugada del sábado; se le retuvieron la moto y la licencia.",
-    "Por zonas, Esquel registró seis positivos sobre 376 controles y Comodoro dos, con 18 actas. En la Comarca Andina hubo un positivo y dos autos retenidos."
+    "La Agencia Federal de Emergencias (AFE) aplica una estrategia de prevención de incendios forestales basada en la anticipación. Su director ejecutivo, Santiago Hardie, sostuvo que \"la planificación y la disponibilidad de los recursos en las zonas críticas permiten reducir los tiempos de respuesta\".",
+    "Las aeronaves recorren zonas de riesgo con carga de agua y pueden atacar un foco apenas lo detectan. Los operativos se activan según los indicadores de peligro, el pronóstico y las características de cada zona, y hay aviones listos en pistas estratégicas.",
+    "Un ejemplo fue un incendio detectado en pleno vuelo preventivo al norte de El Bolsón, sobre la Ruta 40, donde un hidrante de más de 3.000 litros hizo el primer ataque junto con el SPLIF y Bomberos Voluntarios.",
+    "En el Plan Verano 2026/2027 la AFE desplegó 14 medios aéreos en la Patagonia: cinco en Chubut, cinco en Río Negro, dos en Neuquén, uno en Santa Cruz y uno en Tierra del Fuego."
    ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "arte": "ruta",
-   "origen": "https://www.madrynahora.com/puerto-madryn/un-conductor-dio-2-26-g-l-de-alcohol-en-sangre-en-puerto-madryn-durante-los-controles-del-fin-de-semana/"
-  },
-  {
-   "id": "telsen-chivos-incautados",
-   "sec": "policiales",
-   "ciudad": "Telsen",
-   "tema": "Policiales",
-   "titulo": "Secuestraron 20 chivos sin documentación cerca de Telsen y ordenaron incinerarlos",
-   "bajada": "Los animales viajaban en una camioneta conducida por un vecino de Puerto Madryn que no pudo acreditar su propiedad.",
-   "cuerpo": [
-    "Efectivos de la Comisaría Distrito Telsen encontraron durante el fin de semana, a unos 60 kilómetros de esa localidad, 20 chivos en la caja de una camioneta. El conductor, un vecino de Puerto Madryn que viajaba solo, no pudo presentar documentación que acreditara la propiedad de los animales ni demostrar que fuera titular de un establecimiento rural.",
-    "Al ser consultado por la procedencia, incurrió en contradicciones, por lo que intervino el fiscal de turno. Por disposición judicial, los chivos quedaron incautados para su incineración, ya que no tenían trazabilidad ni acreditación de origen.",
-    "La camioneta también fue secuestrada y quedó pendiente una orden de requisa para revisar el habitáculo en busca de armas de fuego o blancas."
-   ],
-   "foto": null,
+   "foto": "incendioforestal",
+   "arte": "humo",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "meseta",
-   "origen": "https://www.diariojornada.com.ar/428805/policiales/le_secuestraron_20_chivitos_y_ordenaron_incinerarlos"
+   "origen": "https://www.eldiarioweb.com/2026/12/despliegan-vuelos-preventivos-con-capacidad-para-combatir-incendios-forestales/"
   },
   {
-   "id": "comodoro-baleada-isidro-quiroga",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales",
-   "titulo": "Comodoro: una mujer de 54 años fue baleada en el hombro en el barrio Isidro Quiroga",
-   "bajada": "Está fuera de peligro; la Policía y la Justicia investigan el ataque y todavía no hay detenidos.",
+   "id": "madryn-corte-luz-estivariz-4",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicios",
+   "titulo": "Madryn: sin luz un sector de la zona oeste por un pedido urgente de Transpa",
+   "bajada": "Servicoop desvinculó el Distribuidor Estivariz N°4 desde las 9 y no hay hora estimada de restitución.",
    "cuerpo": [
-    "Una mujer de 54 años resultó herida de bala la noche del lunes en el barrio Isidro Quiroga, en el sector de las 1311 Viviendas de Comodoro Rivadavia. La Policía llegó al lugar y la encontró con una lesión con orificio de entrada y salida en el hombro izquierdo, por lo que fue trasladada a un centro de salud.",
-    "Las autoridades informaron que la víctima se encuentra fuera de peligro y a la espera de estudios de control.",
-    "En la escena se secuestraron vainas servidas calibre .40 SW y restos de plomo encamisado que serán peritados. Efectivos de la Brigada de Investigaciones recorrieron el vecindario para reunir testimonios y registros. Hasta el momento no se informaron detenciones."
+    "Un sector de la zona oeste de Puerto Madryn quedó sin energía eléctrica desde las 9 de este martes por una reducción de demanda de potencia que Transpa pidió con carácter urgente, según informó Servicoop en un comunicado.",
+    "La cooperativa debió desvincular temporalmente el Distribuidor Estivariz N°4, una línea que abastece a distintos sectores del oeste de la ciudad. No hay horario de finalización: el servicio seguirá cortado hasta que la transportista avise que ya no necesita mantener la reducción.",
+    "Desde Servicoop remarcaron que la medida no responde a fallas técnicas ni a problemas en sus instalaciones, sino a un requerimiento de la empresa transportista."
+   ],
+   "foto": "electricidad",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/por-un-pedido-urgente-de-transpa-cortan-el-suministro-electrico-en-un-sector-de-la-zona-oeste-de-madryn/"
+  },
+  {
+   "id": "trelew-robo-porton-caps",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Robos",
+   "titulo": "Trelew: robaron el portón y parte del cerco de un centro de salud",
+   "bajada": "El hecho fue detectado de madrugada por el sereno del CAPS, que sufre robos reiterados desde hace años y no tiene cámaras de seguridad.",
+   "cuerpo": [
+    "Robaron el portón de ingreso y tramos del cerco de un CAPS de Trelew. El sereno lo advirtió de madrugada al comenzar su turno y se hizo la denuncia policial. Así lo contó Pedro Marconi, coordinador del centro: \"Hoy en la madrugada me llamó el sereno cuando ingresó, se encontró que no estaba más el portón\".",
+    "El mismo portón ya había sido sustraído hace unos cuatro años, aunque en esa ocasión pudo recuperarse. Marconi recordó que tras la pandemia el edificio recibió mejoras, con renovación del cerco y pintura, pero con el tiempo fueron faltando materiales.",
+    "El coordinador advirtió que el CAPS no tiene cámaras y que varias denuncias anteriores se archivaron por falta de pruebas. Desde hace dos años no hubo intrusiones al edificio principal gracias a un sistema de alarma y sensores, pero el sereno cubre de lunes a viernes y los fines de semana no hay custodia.",
+    "El centro dialoga con la Comisaría Segunda para evaluar más patrullajes y espera que se reponga el portón."
    ],
    "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
    "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/428808/policiales/balearon_en_el_hombro_a_una_mujer_de_54_anos"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/indignacion-en-trelew-robaron-el-porton-y-el-cerco-de-un-caps.html"
+  },
+  {
+   "id": "madryn-avistaje-delfines-reservas",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Temporada turística",
+   "lugar": "lado",
+   "titulo": "Madryn abre las reservas para el avistaje de delfines en el Golfo Nuevo",
+   "bajada": "Los operadores ya reciben reservas; las embarcaciones salen dos veces por día y logran avistajes en cerca del 90% de las salidas.",
+   "cuerpo": [
+    "Los operadores turísticos de Puerto Madryn ya reciben reservas para el avistaje de delfines. Miguel Bottazzi, referente de la actividad, confirmó que la temporada está formalmente inaugurada y que coincide con el movimiento de visitantes de fin de año.",
+    "A diferencia de las ballenas, los delfines son residentes permanentes del golfo y se alimentan en grupo de cardúmenes de anchoa. La especie predominante es el delfín oscuro. Suelen moverse en subgrupos de 15 a 20 ejemplares, pero cada día se juntan en manadas de 100 o 200.",
+    "Las embarcaciones hacen habitualmente dos salidas diarias, mañana y tarde, con un índice de certeza cercano al 90%, gracias a que las operadoras se avisan por radio al divisar una manada. Cada paseo dura entre una hora y media y dos horas, y puede llegar a tres.",
+    "El límite para zarpar no es la lluvia sino el viento y el oleaje. Bottazzi aconsejó revisar el pronóstico entre 24 y 48 horas antes de embarcar."
+   ],
+   "foto": "turistas",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/puerto-madryn-abre-las-reservas-para-el-avistaje-de-delfines-en-el-golfo.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428807/policiales/un_motociclista_termino_herido_tras_chocar_contra_un_auto",
-  "https://www.diariojornada.com.ar/428803/magazine/anmat_prohibio_el_uso_de_medicacion_para_adelgazar",
-  "https://www.adnsur.com.ar/nam/muslos-de-pollo-en-salsa-de-tomate--el-plato-que-se-hace-solo-en-media-hora_a6b12ac8cfb2f2a8cca46187c",
-  "https://www.elchubut.com.ar/regionales/2026-12-15-9-36-0-rada-tilly-detecto-hidrocarburos-totales-y-grasas-por-encima-de-los-niveles-admisibles-en-la-playa",
-  "https://www.elchubut.com.ar/rawson/2026-12-15-9-4-0-avanzan-los-trabajos-de-infraestructura-electrica-en-la-ruta-provincial-a26",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-15-9-49-0-aluar-anuncio-que-liberaria-agua-para-1-500-familias-hoy-la-comunidad-pregunta-donde-esta",
-  "https://www.eldiarioweb.com/2026/12/rada-tilly-mantiene-restringido-el-ingreso-al-mar-por-presencia-de-hidrocarburos/",
-  "https://www.eldiarioweb.com/2026/12/investigan-a-dos-hermanos-por-un-violento-crimen-en-puerto-madryn/",
-  "https://www.eldiarioweb.com/2026/12/tiene-17-anos-y-dos-pedidos-de-captura/",
-  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-buscan-a-una-adolescente-de-14-anos-que-desaparecio-el-lunes/",
-  "https://www.madrynahora.com/chubut/trelew-detuvieron-a-un-adolescente-de-17-anos-que-tenia-dos-pedidos-de-captura/",
-  "https://canal12web.com/viajar-con-mascotas-en-colectivo-que-hay-que-saber-antes-de-sacar-el-pasaje-y-cuales-son-los-requisitos/",
-  "https://canal12web.com/trelew-cayo-un-adolescente-de-17-anos-que-tenia-dos-pedidos-de-captura/",
-  "https://canal12web.com/trelew-madryn-y-comodoro-los-registros-de-alcoholemia-mas-altos-del-fin-de-semana/",
-  "https://cholilaonline.ar/2026/12/raiz-emprendedora-en-rawson-feria-cierre-telebingo.html",
-  "https://cholilaonline.ar/2026/12/alerta-buscan-a-una-adolescente-de-14-anos-desaparecida-en-madryn.html",
-  "https://cholilaonline.ar/2026/12/llegan-al-teatro-del-muelle-tres-cortos-hechos-en-puerto-madryn.html",
-  "https://cholilaonline.ar/2026/12/crimen-en-madryn-demoran-a-dos-hermanos-por-matar-a-un-hombre.html"
+  "https://www.diariojornada.com.ar/428811/policiales/se_controlaron_mas_de_1100_vehiculos_y_se_detecto_a_10_conductores_alcoholizados",
+  "https://www.diariojornada.com.ar/428816/espectaculos/el_meteorologo_sergio_jalfin_salvo_su_vida_de_milagro",
+  "https://www.diariojornada.com.ar/428813/policiales/prefectura_detuvo_a_dos_hombres_en_el_puerto_cuando_intentaban_robar_la_helice_de_un_barco",
+  "https://www.diariojornada.com.ar/428806/politica/tres_dias_de_duelo_por_la_muerte_de_nestor_perl",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-15-10-7-0-madryn-dos-hermanos-fueron-demorados-por-un-homicidio-ocurrido-en-el-barrio-peron",
+  "https://www.elchubut.com.ar/esquel/2026-12-15-10-48-0-esquel-y-trevelin-firmaron-un-acuerdo-por-el-pago-de-la-obra-del-modulo-ii-de-la-planta-de-tratamiento-de-residuos",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-15-10-14-0-la-patagonia-detras-de-un-solo-sueno",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-15-10-45-0-que-rotoque-estetico-se-hicieron-tini-stoessel-y-rodrigo-de-paul-antes-de-la-boda",
+  "https://www.eldiarioweb.com/2026/12/caputo-se-reune-con-bessent-en-el-g20/",
+  "https://www.eldiarioweb.com/2026/12/la-anmat-prohibio-el-uso-de-ciertos-medicamentos-inyectables-para-bajar-de-peso/",
+  "https://www.madrynahora.com/puerto-madryn/crimen-en-el-barrio-peron-que-se-sabe-de-la-pelea-en-la-calle-mario-rossi/",
+  "https://canal12web.com/crimen-en-madryn-el-hombre-asesinado-en-el-peron-tenia-un-parentesco-con-los-hermanos-detenidos/",
+  "https://canal12web.com/puerto-madryn-el-barrio-porvenir-tendra-un-ropero-comunitario-y-papa-noel-recorrera-sus-calles-en-navidad/",
+  "https://canal12web.com/mejoran-la-respuesta-ante-emergencias-en-dos-hospitales-rurales-de-chubut/"
  ]
 }

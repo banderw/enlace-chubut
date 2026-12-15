@@ -77,6 +77,88 @@
  ],
  "notas": [
   {
+   "id": "madryn-avistaje-delfines-reservas",
+   "fecha": "2026-12-15T11:09:05-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn abre las reservas para el avistaje de delfines en el Golfo Nuevo",
+   "bajada": "Los operadores ya reciben reservas; las embarcaciones salen dos veces por día y logran avistajes en cerca del 90% de las salidas.",
+   "cuerpo": [
+    "Los operadores turísticos de Puerto Madryn ya reciben reservas para el avistaje de delfines. Miguel Bottazzi, referente de la actividad, confirmó que la temporada está formalmente inaugurada y que coincide con el movimiento de visitantes de fin de año.",
+    "A diferencia de las ballenas, los delfines son residentes permanentes del golfo y se alimentan en grupo de cardúmenes de anchoa. La especie predominante es el delfín oscuro. Suelen moverse en subgrupos de 15 a 20 ejemplares, pero cada día se juntan en manadas de 100 o 200.",
+    "Las embarcaciones hacen habitualmente dos salidas diarias, mañana y tarde, con un índice de certeza cercano al 90%, gracias a que las operadoras se avisan por radio al divisar una manada. Cada paseo dura entre una hora y media y dos horas, y puede llegar a tres.",
+    "El límite para zarpar no es la lluvia sino el viento y el oleaje. Bottazzi aconsejó revisar el pronóstico entre 24 y 48 horas antes de embarcar."
+   ],
+   "arte": "mar",
+   "tema": "Temporada turística",
+   "lugar": "lado"
+  },
+  {
+   "id": "trelew-robo-porton-caps",
+   "fecha": "2026-12-15T11:09:04-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: robaron el portón y parte del cerco de un centro de salud",
+   "bajada": "El hecho fue detectado de madrugada por el sereno del CAPS, que sufre robos reiterados desde hace años y no tiene cámaras de seguridad.",
+   "cuerpo": [
+    "Robaron el portón de ingreso y tramos del cerco de un CAPS de Trelew. El sereno lo advirtió de madrugada al comenzar su turno y se hizo la denuncia policial. Así lo contó Pedro Marconi, coordinador del centro: \"Hoy en la madrugada me llamó el sereno cuando ingresó, se encontró que no estaba más el portón\".",
+    "El mismo portón ya había sido sustraído hace unos cuatro años, aunque en esa ocasión pudo recuperarse. Marconi recordó que tras la pandemia el edificio recibió mejoras, con renovación del cerco y pintura, pero con el tiempo fueron faltando materiales.",
+    "El coordinador advirtió que el CAPS no tiene cámaras y que varias denuncias anteriores se archivaron por falta de pruebas. Desde hace dos años no hubo intrusiones al edificio principal gracias a un sistema de alarma y sensores, pero el sereno cubre de lunes a viernes y los fines de semana no hay custodia.",
+    "El centro dialoga con la Comisaría Segunda para evaluar más patrullajes y espera que se reponga el portón."
+   ],
+   "arte": "noche",
+   "tema": "Robos"
+  },
+  {
+   "id": "madryn-corte-luz-estivariz-4",
+   "fecha": "2026-12-15T11:09:03-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn: sin luz un sector de la zona oeste por un pedido urgente de Transpa",
+   "bajada": "Servicoop desvinculó el Distribuidor Estivariz N°4 desde las 9 y no hay hora estimada de restitución.",
+   "cuerpo": [
+    "Un sector de la zona oeste de Puerto Madryn quedó sin energía eléctrica desde las 9 de este martes por una reducción de demanda de potencia que Transpa pidió con carácter urgente, según informó Servicoop en un comunicado.",
+    "La cooperativa debió desvincular temporalmente el Distribuidor Estivariz N°4, una línea que abastece a distintos sectores del oeste de la ciudad. No hay horario de finalización: el servicio seguirá cortado hasta que la transportista avise que ya no necesita mantener la reducción.",
+    "Desde Servicoop remarcaron que la medida no responde a fallas técnicas ni a problemas en sus instalaciones, sino a un requerimiento de la empresa transportista."
+   ],
+   "arte": "ciudad",
+   "tema": "Servicios"
+  },
+  {
+   "id": "vuelos-preventivos-incendios-patagonia",
+   "fecha": "2026-12-15T11:09:02-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Plan Verano: 14 medios aéreos vigilan la Patagonia, cinco de ellos en Chubut",
+   "bajada": "La Agencia Federal de Emergencias realiza vuelos preventivos con aviones hidrantes capaces de hacer un primer ataque ante cualquier foco.",
+   "cuerpo": [
+    "La Agencia Federal de Emergencias (AFE) aplica una estrategia de prevención de incendios forestales basada en la anticipación. Su director ejecutivo, Santiago Hardie, sostuvo que \"la planificación y la disponibilidad de los recursos en las zonas críticas permiten reducir los tiempos de respuesta\".",
+    "Las aeronaves recorren zonas de riesgo con carga de agua y pueden atacar un foco apenas lo detectan. Los operativos se activan según los indicadores de peligro, el pronóstico y las características de cada zona, y hay aviones listos en pistas estratégicas.",
+    "Un ejemplo fue un incendio detectado en pleno vuelo preventivo al norte de El Bolsón, sobre la Ruta 40, donde un hidrante de más de 3.000 litros hizo el primer ataque junto con el SPLIF y Bomberos Voluntarios.",
+    "En el Plan Verano 2026/2027 la AFE desplegó 14 medios aéreos en la Patagonia: cinco en Chubut, cinco en Río Negro, dos en Neuquén, uno en Santa Cruz y uno en Tierra del Fuego."
+   ],
+   "arte": "humo",
+   "tema": "Incendios forestales",
+   "lugar": "lado"
+  },
+  {
+   "id": "gan-gan-gastre-capacitacion-emergencias",
+   "fecha": "2026-12-15T11:09:01-03:00",
+   "sec": "ultimas",
+   "ciudad": "Gan Gan",
+   "titulo": "Capacitaron en emergencias a vecinos y equipos de salud de Gan Gan y Gastre",
+   "bajada": "La Secretaría de Salud llevó jornadas de RCP, uso del DEA y atención de politraumatizados a ambas comunas rurales, y dejó equipos de soporte respiratorio en las ambulancias.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través de la Secretaría de Salud, desarrolló un programa de capacitación en Gan Gan y Gastre para reforzar la respuesta ante emergencias de la comunidad y de los hospitales rurales. Las jornadas abiertas se enmarcaron en el programa de prevención de la muerte súbita y participaron vecinos, personal policial y representantes de establecimientos educativos.",
+    "Se practicó reanimación cardiopulmonar básica y uso del desfibrilador externo automático, además de desobstrucción de la vía aérea en adultos y niños, control de hemorragias, atención inicial de heridas y primera respuesta ante convulsiones.",
+    "Los equipos de salud de los hospitales rurales de Gastre y Gan Gan trabajaron con el enfermero Pedro Vandani, jefe de la División Provincial de Capacitación de Enfermería, en RCP avanzada, manejo de la vía aérea y atención inicial de politraumatizados. Participaron médicos, enfermeros y choferes de ambulancia.",
+    "En ambos hospitales quedaron operativos los equipos cicladores de las ambulancias, que brindan soporte respiratorio y optimizan el uso del oxígeno durante las derivaciones, algo clave en zonas donde las distancias alargan los traslados. La Universidad del Chubut facilitó los simuladores utilizados en las prácticas."
+   ],
+   "arte": "escuela",
+   "tema": "Salud rural",
+   "lugar": "lead"
+  },
+  {
    "id": "comodoro-baleada-isidro-quiroga",
    "fecha": "2026-12-15T10:08:08-03:00",
    "sec": "policiales",
@@ -301,8 +383,7 @@
     "Las entradas anticipadas se consiguen al 280-487-3485. La obra es apta para mayores de 13 años."
    ],
    "arte": "escenario",
-   "tema": "Cultura",
-   "lugar": "lado"
+   "tema": "Cultura"
   },
   {
    "id": "clima-chubut-martes-15-diciembre",
@@ -317,8 +398,7 @@
     "En Comodoro Rivadavia y Rada Tilly las temperaturas oscilarán entre 15 y 25 °C, con vientos del oeste de 32 a 41 km/h y ráfagas de hasta 69 km/h. En Esquel y Trevelin la mínima será de 10 °C y la máxima de 24 °C."
    ],
    "arte": "valle",
-   "tema": "Clima",
-   "lugar": "lado"
+   "tema": "Clima"
   },
   {
    "id": "madryn-turismo-eventos-vuelos-charter",
@@ -334,8 +414,7 @@
     "El dirigente señaló que otros destinos del país ya lo hacen y que su viabilidad dependerá de cada evento y de las posibilidades económicas de quienes lo organicen. Agregó que ahora se pretende trabajar desde el buró de eventos, una rama del Ente Mixto, para salir a buscar los eventos y que luego las empresas privadas compitan por brindar el servicio."
    ],
    "arte": "mar",
-   "tema": "Turismo de eventos",
-   "lugar": "lead"
+   "tema": "Turismo de eventos"
   },
   {
    "id": "draig-goch-fiesta-fin-de-ano-gaiman",
@@ -1289,82 +1368,6 @@
    ],
    "arte": "ciudad",
    "tema": "Tránsito"
-  },
-  {
-   "id": "madryn-foro-turismo-inclusivo-2026",
-   "fecha": "2026-12-14T15:07:11-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn participó del IV Foro Internacional de Turismo Inclusivo en Buenos Aires",
-   "bajada": "Dos integrantes de la Secretaría de Turismo municipal asistieron al encuentro, donde se presentó la plataforma del Clúster de Turismo Accesible.",
-   "cuerpo": [
-    "Puerto Madryn estuvo presente en el IV Foro Internacional de Turismo Inclusivo 2026, realizado el miércoles 9 de diciembre en el Palacio Libertad, de la Ciudad de Buenos Aires, bajo el lema “Sin barreras, sin excusas”. Por la Secretaría de Turismo municipal asistieron Pablo Muñoz y Melisa Ocampo, de la Dirección de Planificación y Desarrollo de la Oferta.",
-    "La actividad fue organizada por la Cámara Argentina de Turismo, el Ente de Turismo porteño y CAF, con el acompañamiento de ONU Turismo y la Secretaría de Turismo, Ambiente y Deportes de la Nación. En el marco del 20º aniversario de la Convención sobre los Derechos de las Personas con Discapacidad, hubo exposiciones sobre planificación de destinos inclusivos, accesibilidad en empresas turísticas, turismo deportivo y empleo para personas con discapacidad.",
-    "Uno de los anuncios fue la presentación de la plataforma del Clúster de Turismo Accesible, que conecta a prestadores turísticos con viajeros con discapacidad y ofrece información sobre servicios y actividades adaptadas. Desde el Municipio destacaron que participar en estos espacios permite incorporar herramientas y experiencias para fortalecer el trabajo en accesibilidad turística."
-   ],
-   "arte": "playa",
-   "tema": "Turismo accesible"
-  },
-  {
-   "id": "colecta-bicicletas-reyes-quirno-costa",
-   "fecha": "2026-12-14T15:07:10-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Vecinos de Quirno Costa juntan bicicletas y donaciones para un festejo de Reyes Magos",
-   "bajada": "Organizan una pollada solidaria el 19 de diciembre para comprar repuestos y sortear bicicletas recicladas entre los chicos del barrio.",
-   "cuerpo": [
-    "Un grupo de vecinos del barrio Quirno Costa, en Comodoro Rivadavia, lleva tres meses de campaña solidaria para organizar un festejo comunitario por el Día de Reyes para los niños, con sorteos de bicicletas recicladas, actividades recreativas, teatro y un almuerzo gratuito.",
-    "José Ferreira, uno de los referentes, explicó que ya reunieron alrededor de 15 bicicletas en desuso, que un bicicletero solidario evaluará para detectar qué piezas hay que reemplazar. Con lo que recauden comprarán los repuestos y buscan llegar al menos a 20 unidades. Quienes quieran donar pueden acercarlas al punto de acopio de la zona alta de avenida Estados Unidos.",
-    "Para financiar los insumos habrá una pollada solidaria el sábado 19 de diciembre en el Tabernáculo de la Fe, y piden donaciones de pollo. La fiesta se haría el miércoles 6 o el sábado 9 de enero en la plaza del barrio, frente al mini hospital, con obra de teatro, juegos y un menú de choripanes, hamburguesas, panchos y papas fritas.",
-    "Quienes quieran colaborar con bicicletas, repuestos, juguetes, golosinas o alimentos pueden comunicarse con José Ferreira al 2974645402."
-   ],
-   "arte": "ciudad",
-   "tema": "Solidaridad"
-  },
-  {
-   "id": "pami-madryn-nuevo-a-cargo-agencia",
-   "fecha": "2026-12-14T15:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "PAMI Puerto Madryn tiene nuevo responsable temporal tras casi tres meses de vacante",
-   "bajada": "Milton Alvarado, empleado de planta con 16 años en el organismo, fue designado de manera transitoria al frente de la agencia local.",
-   "cuerpo": [
-    "Luego de casi tres meses de la renuncia de María Florencia Puntillo, la delegación de PAMI en Puerto Madryn tiene nuevamente a una persona a cargo: se trata de Milton Alvarado, designado de forma temporal.",
-    "Alvarado es un trabajador de carrera con 16 años de trayectoria en la obra social, y su nombre ya se asociaba desde hace tiempo con la conducción de las oficinas de la ciudad. Durante la vacante, las consultas y gestiones debían canalizarse a través de la jefatura regional en Comodoro Rivadavia.",
-    "Su designación fue bien recibida entre jubilados y pensionados de Madryn, que vienen atravesando dificultades con el servicio. Con la confirmación, el Consejo de Adultos Mayores pidió una reunión formal para conversar con el nuevo responsable sobre la situación de los adultos mayores y buscar alternativas de solución."
-   ],
-   "arte": "banco",
-   "tema": "PAMI"
-  },
-  {
-   "id": "stj-anula-absolucion-profesor-musica-rawson",
-   "fecha": "2026-12-14T14:07:54-03:00",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "titulo": "El Superior Tribunal anuló la absolución de un docente acusado de abuso en una escuela de Rawson y ordenó un nuevo juicio",
-   "bajada": "La Fiscalía había cuestionado la invalidación de los informes psicológicos de las tres alumnas. El caso volverá a juicio oral ante otro tribunal.",
-   "cuerpo": [
-    "El Superior Tribunal de Justicia del Chubut anuló la absolución de un profesor de música acusado de abusar sexualmente de tres alumnas de una escuela primaria de Rawson y ordenó un nuevo juicio oral y público. Los hechos investigados habrían ocurrido durante 2023 y 2024.",
-    "La decisión se conoció este lunes tras un planteo del Ministerio Público Fiscal. En el primer juicio, la jueza había invalidado los informes psicológicos de las niñas por supuestas irregularidades en las notificaciones y luego absolvió al acusado. La Fiscalía sostuvo que las pericias se notificaron correctamente y que se exigió a las niñas una precisión incompatible con su edad.",
-    "Tras revisar el expediente, los integrantes del máximo tribunal consideraron que no había fundamentos suficientes para descartar esas evaluaciones y que la defensa no demostró haber sido perjudicada. Por eso, el docente deberá afrontar un nuevo debate ante otro tribunal."
-   ],
-   "arte": "ciudad",
-   "tema": "Justicia"
-  },
-  {
-   "id": "playa-union-rotura-agua-reparacion",
-   "fecha": "2026-12-14T14:07:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Playa Unión",
-   "titulo": "Reparan una importante rotura de agua en Playa Unión: puede haber baja presión",
-   "bajada": "La pérdida se detectó de madrugada y los equipos del Servicio Sanitario trabajan con una junta de reparación rápida.",
-   "cuerpo": [
-    "El Servicio Sanitario trabaja en la reparación de una importante rotura de agua detectada durante la madrugada. Los equipos operativos intervinieron a primera hora y, tras las inspecciones, determinaron que se puede arreglar con una junta de reparación rápida.",
-    "Debió intervenir también el Servicio Eléctrico, porque la rotura estaba cerca de una columna metálica cuya base cedía por la excavación. Mientras duren las tareas, algunos sectores podrían tener baja presión de agua potable.",
-    "Se estima que los trabajos terminarán y el servicio se normalizará después del mediodía."
-   ],
-   "arte": "playa",
-   "tema": "Servicios"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
