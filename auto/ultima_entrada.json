@@ -1,53 +1,76 @@
 {
  "notas": [
   {
-   "id": "madryn-radares-fotomultas-35-equipos",
+   "id": "brigadistas-los-alerces-reclamo-salarial",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Tránsito",
-   "titulo": "Madryn instala 35 radares y fotomultas que quedarán listos en 40 días",
-   "bajada": "La Dirección de Tránsito comenzó la colocación de los equipos que controlarán velocidad, semáforos, uso del celular y cinturón.",
+   "ciudad": "Esquel",
+   "tema": "Brigadistas",
+   "titulo": "Brigadistas de Los Alerces se movilizarán en Esquel por salarios y condiciones laborales",
+   "bajada": "Combatientes del fuego del Parque Nacional Los Alerces y otras organizaciones marcharán el jueves en el centro de Esquel, en una jornada nacional de reclamo.",
    "cuerpo": [
-    "La Dirección de Tránsito informó que ya empezó la instalación del sistema de radares y fotomultas en distintos puntos de la ciudad. Se trata de 35 equipos que estarán colocados en un plazo de 40 días.",
-    "Los dispositivos detectarán excesos de velocidad, cruces de semáforo en rojo, uso del celular al volante y falta de cinturón de seguridad. Las multas irán de 100 a 1.000 módulos, según la gravedad de la infracción.",
-    "Antes de la puesta en marcha se realizará una campaña informativa para que los vecinos sepan dónde estarán ubicados los equipos."
+    "Los brigadistas de Parques Nacionales que dependen del Servicio Nacional de Manejo del Fuego llevan adelante un plan de lucha por mejores sueldos y condiciones de trabajo. El jueves habrá una movilización en Bariloche y, en Esquel, los combatientes del Parque Nacional Los Alerces se concentrarán en el centro junto a otras organizaciones.",
+    "El delegado de ATE Seccional Esquel en el parque, Hernán Mondino, recordó que el verano pasado se vivió \"el peor incendio en Chubut\" y que sus condiciones laborales no cambiaron. Describió jornadas de 16 y hasta 17 horas, por encima de lo que prevé el convenio, y trabajadores que siguen contratados y renuevan a fin de mes.",
+    "Según explicó, también reclaman un esquema jubilatorio para el sector y un ajuste salarial: en la Patagonia un combatiente cobra unos $900.000 mensuales. Piden que las autoridades nacionales abran la paritaria de los combatientes de incendios forestales.",
+    "Representantes de la asamblea contra la mina y de otras organizaciones ambientales manifestaron su acompañamiento y convocaron a sumarse a la concentración."
    ],
-   "foto": "transito",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-15-14-55-0-continua-la-instalacion-de-radares-y-fotomultas"
+   "foto": "bomberos",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.diariojornada.com.ar/428840/politica/brigadistas_reclamaran_mayores_salarios_y_mejores_condiciones_laborales"
   },
   {
-   "id": "esquel-taccetta-modo-electoral",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Elecciones 2027",
-   "titulo": "Taccetta busca la reelección en Esquel: \"Estamos en modo electoral\"",
-   "bajada": "El intendente confirmó que la ciudad adhirió al decreto provincial y que armará las listas con los espacios aliados.",
+   "id": "tamariscos-rawson-tour-atlantico-patagonico-golf",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Golf",
+   "titulo": "Los Tamariscos de Rawson fue sede de la final del Tour Atlántico Patagónico de Golf",
+   "bajada": "El club capitalino, en su décimo aniversario, albergó el 12 y 13 de diciembre la competencia más importante de su historia.",
    "cuerpo": [
-    "Esquel oficializó su adhesión al decreto provincial que convoca a elecciones de gobernador y diputados provinciales el 21 de marzo de 2027, y llamó además a elegir intendente y concejales.",
-    "El intendente Matías Taccetta, que va por su reelección, dijo que ahora corresponde cumplir con el cronograma electoral, con la definición de alianzas y listas: \"estamos en modo electoral\". Contó que conversó con los espacios aliados y que analizarán en conjunto la nómina de candidatos a concejales. \"No habrá sorpresas\", aseguró.",
-    "Taccetta viajó a Cholila para el acto aniversario de la localidad y adelantó que se reunirá con los demás jefes comunales de la Comarca que integran el grupo de apoyo a la reelección del gobernador Ignacio Torres, con Despierta Chubut."
+    "Las instalaciones de Los Tamariscos Golf Club de Rawson fueron escenario durante el fin de semana de la final de la segunda edición del Tour Atlántico Patagónico de Golf, que reunió a deportistas de distintos puntos de la región y contó con el acompañamiento de Chubut Deportes.",
+    "En la jornada de cierre estuvieron el presidente de Chubut Deportes, Milton Reyes; la integrante del Directorio Alejandra Ibrahim; el director de Deportes de Rawson, Andrés Maidana, y el presidente del club, Rolando Iralde.",
+    "El certamen fue un acontecimiento histórico para la institución, que cumple diez años. La iniciativa surgió del trabajo conjunto de los clubes de golf de la Patagonia Sur, con el objetivo de fortalecer la disciplina, generar espacios de integración y consolidar un calendario competitivo regional."
    ],
-   "foto": "elecciones",
-   "arte": "cordillera",
-   "origen": "https://www.diariojornada.com.ar/428833/politica/matias_taccetta_estamos_en_modo_electoral"
+   "foto": null,
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-15-15-52-0-tamariscos-club-de-rawson-fue-escenario-del-tour-atlantico-patagonico"
+  },
+  {
+   "id": "peronismo-trelew-rodriguez-militancia",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "tema": "Elecciones 2027",
+   "titulo": "Tensión en el peronismo de Trelew: Nicanor Rodríguez pide a la militancia no aceptar decisiones ajenas",
+   "bajada": "El precandidato a intendente por Chubut Futuro difundió un mensaje en medio de las negociaciones por el armado electoral de 2027.",
+   "cuerpo": [
+    "En medio de las conversaciones del peronismo chubutense por el armado de 2027, el precandidato a intendente de Trelew por Chubut Futuro, Nicanor Rodríguez, difundió un mensaje a la militancia en el que la llamó a participar, debatir y no aceptar decisiones tomadas por otros.",
+    "Aunque evitó dar nombres, el pronunciamiento aparece como una posición frente a las negociaciones en el PJ de Trelew para llevar como candidato a Federico Massoni, en las que el sector de Emanuel Coliñir, con respaldo de Juan Pablo Luque, estaría involucrado. El escenario podría incluir a Dante Bowen si resigna su candidatura a gobernador para acompañar a Luque en la fórmula.",
+    "\"Lo que no podemos permitirnos es la indiferencia\", planteó Rodríguez. Propuso que, antes de acompañar cualquier armado, se conozca qué proyecto de ciudad se propone, quiénes lo integran y qué compromiso asumen con los barrios, el trabajo, los jóvenes y los jubilados."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.eldiarioweb.com/2026/12/tension-en-el-peronismo-de-trelew/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428836/policiales/un_reclamo_por_un_telefono_celular_seria_la_causa_del_crimen_en_madryn",
-  "https://www.diariojornada.com.ar/428837/magazine/detectaron_hidrocarburos_en_la_playa_y_sigue_prohibido_meterse_al_mar",
-  "https://www.diariojornada.com.ar/428834/politica/malvinas_un_diputado_de_kast_solicito_retirar_el_respaldo_de_chile_al_reclamo_argentino",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-15-9-35-0-corte-de-energia-en-zona-oeste-a-pedido-de-transpa",
-  "https://www.elchubut.com.ar/regionales/2026-12-15-9-18-0-jornada-liderar-conectar-y-transformar",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-15-8-52-0-reina-reech-hablo-de-como-tuvo-que-superar-un-doloroso-problema-de-salud",
-  "https://canal12web.com/argentina-lidera-el-ranking-regional-de-precios-mas-caros-en-ropa-restaurantes-y-comunicaciones/",
-  "https://canal12web.com/madryn-siguen-los-cortes-de-luz-en-distintos-sectores-por-un-pedido-de-transpa/",
-  "https://canal12web.com/trelew-anuncio-medidas-de-alivio-fiscal-para-comerciantes-emprendedores-y-pymes-quienes-podran-acceder/",
-  "https://canal12web.com/robaron-un-porton-y-parte-del-cerco-del-caps-del-barrio-don-bosco-de-trelew/",
-  "https://cholilaonline.ar/2026/12/alivio-fiscal-2027-trelew-descuentos-comercios-planes-pago.html",
-  "https://cholilaonline.ar/2026/12/rawson-upcn-repartira-cajas-navidenas-a-mas-de-2-000-afiliados-de-chubut.html",
-  "https://cholilaonline.ar/2026/12/operativo-kilometro-17-comodoro-vecino-nafta.html",
-  "https://cholilaonline.ar/2026/12/acuerdo-entre-esquel-y-trevelin-por-los-residuos-stj.html"
+  "https://www.diariojornada.com.ar/428838/politica/ate_convoco_a_un_paro_nacional_de_24_horas",
+  "https://www.diariojornada.com.ar/428832/deportes/el_cambio_obligado_de_ponzio_para_el_trofeo_de_campeones",
+  "https://www.diariojornada.com.ar/428760/deportes/cambio_de_horario_para_riverbelgrano",
+  "https://www.elchubut.com.ar/nota/2026-12-15-15-36-0-gimnasia-gano-sus-dos-partidos-y-es-lider-de-grupo-en-la-bcl-americas",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-15-30-0-insercion-laboral-provincia-finalizo-una-nueva-capacitacion-en-electricidad-naval",
+  "https://www.elchubut.com.ar/nota/2026-12-15-15-26-0-river-prepara-la-final-ante-belgrano-con-una-baja-de-peso",
+  "https://www.eldiarioweb.com/2026/12/en-la-previa-del-debate-del-presupuesto-2027-bullrich-y-aliados-reciben-a-rectores/",
+  "https://www.eldiarioweb.com/2026/12/comodoro-rivadavia-un-operativo-policial-termino-en-escandalo-y-con-detenidos/",
+  "https://www.eldiarioweb.com/2026/12/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt/",
+  "https://www.madrynahora.com/puerto-madryn/caminaba-sola-en-su-dia-franco-se-cruzo-con-un-sospechoso-armado-con-un-cuchillo-y-lo-detuvo-la-impactante-intervencion-policial-en-puerto-madryn/",
+  "https://canal12web.com/deportivo-madryn-a-90-minutos-de-hacer-historia-la-patagonia-suena-con-llegar-a-la-liga-profesional/",
+  "https://canal12web.com/la-felicidad-de-los-argentinos-cayo-por-tercer-ano-consecutivo-y-toco-su-nivel-mas-bajo-desde-2018/",
+  "https://canal12web.com/la-cooperativa-de-rawson-advirtio-por-el-ingreso-no-autorizado-y-robos-en-el-predio-del-sistema-lagunar/",
+  "https://canal12web.com/trelew-invertira-mas-de-160-millones-en-una-nueva-red-de-agua-potable-para-el-moreira-iv/",
+  "https://cholilaonline.ar/2026/12/cooperativa-rawson-ingresos-ilegales-sistema-lagunar-autos-danados-robos.html",
+  "https://cholilaonline.ar/2026/12/acuerdo-entre-esquel-y-trevelin-planta-residuos.html",
+  "https://cholilaonline.ar/2026/12/esquel-el-municipio-deposita-hoy-los-aguinaldos-a-los-empleados-municipales.html",
+  "https://cholilaonline.ar/2026/12/provincia-realizo-jornadas-de-capacitacion-en-primeros-auxilios-y-atencion-de-emergencias-en-gan-gan-y-gastre.html"
  ]
 }
