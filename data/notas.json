@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "esquel-taccetta-modo-electoral",
+   "fecha": "2026-12-15T15:06:42-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Taccetta busca la reelección en Esquel: \"Estamos en modo electoral\"",
+   "bajada": "El intendente confirmó que la ciudad adhirió al decreto provincial y que armará las listas con los espacios aliados.",
+   "cuerpo": [
+    "Esquel oficializó su adhesión al decreto provincial que convoca a elecciones de gobernador y diputados provinciales el 21 de marzo de 2027, y llamó además a elegir intendente y concejales.",
+    "El intendente Matías Taccetta, que va por su reelección, dijo que ahora corresponde cumplir con el cronograma electoral, con la definición de alianzas y listas: \"estamos en modo electoral\". Contó que conversó con los espacios aliados y que analizarán en conjunto la nómina de candidatos a concejales. \"No habrá sorpresas\", aseguró.",
+    "Taccetta viajó a Cholila para el acto aniversario de la localidad y adelantó que se reunirá con los demás jefes comunales de la Comarca que integran el grupo de apoyo a la reelección del gobernador Ignacio Torres, con Despierta Chubut."
+   ],
+   "arte": "cordillera",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "madryn-radares-fotomultas-35-equipos",
+   "fecha": "2026-12-15T15:06:41-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn instala 35 radares y fotomultas que quedarán listos en 40 días",
+   "bajada": "La Dirección de Tránsito comenzó la colocación de los equipos que controlarán velocidad, semáforos, uso del celular y cinturón.",
+   "cuerpo": [
+    "La Dirección de Tránsito informó que ya empezó la instalación del sistema de radares y fotomultas en distintos puntos de la ciudad. Se trata de 35 equipos que estarán colocados en un plazo de 40 días.",
+    "Los dispositivos detectarán excesos de velocidad, cruces de semáforo en rojo, uso del celular al volante y falta de cinturón de seguridad. Las multas irán de 100 a 1.000 módulos, según la gravedad de la infracción.",
+    "Antes de la puesta en marcha se realizará una campaña informativa para que los vecinos sepan dónde estarán ubicados los equipos."
+   ],
+   "arte": "ruta",
+   "tema": "Tránsito"
+  },
+  {
    "id": "esquel-pelea-hermanos-herido-causa",
    "fecha": "2026-12-15T14:07:33-03:00",
    "sec": "policiales",
@@ -1346,37 +1376,6 @@
    ],
    "arte": "ciudad",
    "tema": "Mascotas"
-  },
-  {
-   "id": "esquel-lab-cierre-18-emprendedores",
-   "fecha": "2026-12-14T19:08:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel LAB cerró su primera edición con 18 emprendedores distinguidos",
-   "bajada": "El programa municipal, orientado a ampliar la oferta turística, tendrá continuidad en 2027 con nuevas cohortes.",
-   "cuerpo": [
-    "El Centro Cultural Melipal de Esquel fue escenario del cierre de la primera edición de Esquel LAB, un programa municipal en el que se distinguió a 18 emprendedores. Estuvieron el intendente Matías Taccetta, la subsecretaria de Desarrollo Productivo, Paula Botto, y el asesor técnico de Turismo, Leandro Choi.",
-    "Choi contó que se presentaron más de 40 postulantes y que un jurado, integrado por el sector público y las cámaras del Ente Mixto, seleccionó los 18 proyectos. Entre ellos hay propuestas de diseño, cocina, interpretación de la naturaleza y cosmovisión tehuelche y mapuche, además de una pista de esquí sintético y caminatas.",
-    "\"Es necesario quebrar la estacionalidad que tenemos como destino turístico\", sostuvo Choi, quien explicó que el programa, de tres a cuatro meses, buscó que los proyectos sean viables para comercializarse. También se sumaron iniciativas de localidades vecinas, porque el destino debe entenderse como región.",
-    "El funcionario anticipó que habrá un par de cohortes más en 2027, con un nuevo lanzamiento a fines de febrero o en marzo."
-   ],
-   "arte": "cordillera",
-   "tema": "Esquel LAB"
-  },
-  {
-   "id": "trelew-pj-rodriguez-mensaje-militancia",
-   "fecha": "2026-12-14T19:08:37-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Nicanor Rodríguez pidió que el PJ de Trelew no decida candidaturas sin la militancia",
-   "bajada": "El precandidato a intendente por Chubut Futuro llamó a debatir el proyecto de ciudad antes de acompañar cualquier armado electoral.",
-   "cuerpo": [
-    "En medio de las conversaciones del peronismo de Chubut por el armado de 2027, el precandidato a intendente de Trelew Nicanor Rodríguez difundió un mensaje a la militancia en el que la llamó a participar, debatir y no aceptar decisiones tomadas por otros. No mencionó nombres, pero el texto se leyó como una señal frente a las negociaciones para llevar a Federico Massoni como candidato a intendente.",
-    "\"Lo que no podemos permitirnos es la indiferencia\", planteó Rodríguez, que describió un escenario con nombres que circulan, alianzas que se negocian y mesas que \"se arman y desarman\". Propuso que antes de acompañar cualquier armado se conozca qué proyecto de ciudad se propone, quiénes lo integran y qué compromiso asumen con los barrios, el trabajo, los jóvenes y los jubilados.",
-    "\"Un nombre puede ganar una elección, pero solo un proyecto puede transformar Trelew\", dijo, y agregó que \"el peronismo no es propiedad de un dirigente ni de un acuerdo de ocasión\". Cerró con una frase: \"Al peronismo lo conduce su militancia\". Rodríguez integra el sector de Dante Bowen y no rompió públicamente con ese espacio."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
