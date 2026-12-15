@@ -77,6 +77,56 @@
  ],
  "notas": [
   {
+   "id": "avengers-doomsday-funciones-chubut",
+   "fecha": "2026-12-15T03:06:40-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Avengers: Doomsday llega a los cines de Trelew y Madryn con preestrenos desde el martes",
+   "bajada": "El Cine Coliseo de Trelew proyectará la película desde la trasnoche del martes 15; el estreno comercial en el país es el jueves 17.",
+   "cuerpo": [
+    "Avengers: Doomsday tendrá funciones de preestreno en distintas salas del país desde el martes 15 y el miércoles 16 de diciembre. El estreno comercial está previsto para el jueves 17, un día antes del debut en Estados Unidos y España.",
+    "En Trelew, el Cine Coliseo (Belgrano 375) proyectará la película en la trasnoche del martes 15 (madrugada del miércoles 16), a las 00:05 en 3D castellano y a las 00:10 en 2D subtitulada. El miércoles 16 y el jueves 17 habrá funciones desde las 18.",
+    "La cinta, dirigida por Anthony y Joe Russo, dura entre 150 y 165 minutos según la sala y es apta para mayores de 13 años. El valor de referencia de las entradas ronda los $17.000, aunque varía según el complejo y el formato.",
+    "La distribuidora dispuso que desde el miércoles 16 hasta el domingo 20 de diciembre no regirán promociones bancarias, canje de vouchers ni beneficios de club en cadenas como Cinemark. En Comodoro Rivadavia el estreno figura hacia el final de la semana."
+   ],
+   "arte": "escenario",
+   "tema": "Cine",
+   "lugar": "lado"
+  },
+  {
+   "id": "playa-union-rotura-canio-agua",
+   "fecha": "2026-12-15T03:06:39-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: repararon una rotura en una red principal de agua en Playa Unión",
+   "bajada": "La Cooperativa de Servicios Públicos trabajó sobre la pérdida y avisó que algunos sectores podrían tener baja presión mientras duren las tareas.",
+   "cuerpo": [
+    "Personal del Servicio Sanitario de la Cooperativa de Servicios Públicos de Rawson trabajó sobre una rotura registrada en una red principal de distribución de agua potable en Playa Unión. La pérdida fue detectada durante la madrugada y, a primera hora, los equipos evaluaron la situación.",
+    "Tras las primeras inspecciones se determinó que la reparación podía hacerse con una junta de reparación rápida. También debió intervenir el Servicio Eléctrico, ya que la rotura estaba cerca de una columna metálica cuya base empezaba a ceder por la excavación.",
+    "Mientras duran los trabajos, algunos sectores podrían registrar baja presión en el suministro. La Cooperativa estimó que las tareas terminarían y el servicio se normalizaría pasado el mediodía."
+   ],
+   "arte": "playa",
+   "tema": "Servicios",
+   "lugar": "lado"
+  },
+  {
+   "id": "junta-discapacidad-esquel-renuncias",
+   "fecha": "2026-12-15T03:06:38-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: renunciaron los profesionales de la Junta Evaluadora de Discapacidad y no se pueden tramitar CUD",
+   "bajada": "El Consejo Municipal de Discapacidad expresó su preocupación porque la Junta dejó de funcionar y las personas con discapacidad no pueden gestionar su certificado.",
+   "cuerpo": [
+    "El Consejo Municipal de Discapacidad de Esquel difundió un comunicado en el que manifiesta su «profunda preocupación» por la interrupción del funcionamiento de la Junta Evaluadora de Discapacidad, luego de la renuncia de los profesionales que la integraban.",
+    "Según el organismo, la situación impide que las personas con discapacidad puedan obtener, renovar o actualizar el Certificado Único de Discapacidad (CUD), lo que dificulta el acceso a derechos, prestaciones y servicios fundamentales para su calidad de vida.",
+    "En ese marco, el Consejo pidió que durante el proceso de selección de los nuevos profesionales se priorice la idoneidad, la formación específica en discapacidad, el compromiso, la empatía y, sobre todo, el trato digno y respetuoso hacia las personas con discapacidad.",
+    "El comunicado recuerda además que la Convención sobre los Derechos de las Personas con Discapacidad, con jerarquía constitucional, promueve la formación de los profesionales que trabajan con este colectivo para garantizar una mejor asistencia."
+   ],
+   "arte": "escuela",
+   "tema": "Discapacidad",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-documental-voces-memoria-viva",
    "fecha": "2026-12-15T02:06:48-03:00",
    "sec": "ultimas",
@@ -248,8 +298,7 @@
     "El jefe comunal reconoció la preocupación de los vecinos y dijo entender «la inquietud y el miedo», pero remarcó que todavía no tienen información sobre qué pasó, cómo pasó y qué repercusiones tiene."
    ],
    "arte": "petroleo",
-   "tema": "PECOM",
-   "lugar": "lado"
+   "tema": "PECOM"
   },
   {
    "id": "rada-tilly-hidrocarburos-bajada-20",
@@ -265,8 +314,7 @@
     "La intendenta Mariel Peralta dijo que recibe los resultados «con enorme preocupación» y que el mar es parte de la identidad de la comunidad. También pidió determinar las responsabilidades por el impacto ambiental."
    ],
    "arte": "playa",
-   "tema": "Calidad del agua",
-   "lugar": "lado"
+   "tema": "Calidad del agua"
   },
   {
    "id": "pecom-ponce-resultados-estudios-semana",
@@ -282,8 +330,7 @@
     "El ministro también se refirió a lo ocurrido el domingo, cuando parte de los diques de contención se habría rebalsado por la creciente del arroyo. Aseguró que el material líquido y el suelo afectados en el cauce ya habían sido removidos, y pidió respetar las recomendaciones vigentes mientras continúa la evaluación."
    ],
    "arte": "petroleo",
-   "tema": "PECOM",
-   "lugar": "lead"
+   "tema": "PECOM"
   },
   {
    "id": "clementina-patagonica-drones",
@@ -1315,51 +1362,6 @@
    ],
    "arte": "playa",
    "tema": "Verano 2027"
-  },
-  {
-   "id": "issys-alfabetizacion-digital-los-altares",
-   "fecha": "2026-12-14T09:07:14-03:00",
-   "sec": "ultimas",
-   "ciudad": "Los Altares",
-   "titulo": "El ISSyS amplía sus capacitaciones de alfabetización digital, desde Los Altares hasta el Poder Judicial",
-   "bajada": "El instituto participó de la Expo Salud en la comuna rural y sumó dos encuentros virtuales para integrantes de la Justicia.",
-   "cuerpo": [
-    "El equipo del Instituto de Seguridad Social y Seguros participó de la 5ª edición de la Expo Salud 2026, realizada por primera vez en la comuna rural de Los Altares con el lema «La ruralidad nos une, el compromiso nos mueve». En ese marco hubo una capacitación en el Punto Digital local, con jubilados, trabajadores activos, docentes, policías, agentes de Vialidad Provincial y trabajadores de la Salud.",
-    "La actividad tuvo el acompañamiento del jefe comunal, Alejandro Sandoval, y de la coordinadora del Punto Digital, Nora Maripán, y permitió reforzar la presencia del ISSyS en la Meseta.",
-    "Además, el miércoles 9 y el viernes 11 de diciembre, a las 8, se realizaron dos encuentros virtuales de alfabetización digital para todos los integrantes del Poder Judicial, junto con el área de Bienestar Organizacional del STJ y la Escuela de Capacitación Judicial."
-   ],
-   "arte": "meseta",
-   "tema": "ISSyS"
-  },
-  {
-   "id": "esquel-trevelin-acuerdo-residuos-stj",
-   "fecha": "2026-12-14T09:07:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel y Trevelin firmaron ante el Superior Tribunal un acuerdo que cierra el conflicto por los residuos",
-   "bajada": "La homologación puso fin a la disputa por el tratamiento y la disposición final de la basura que generan ambas ciudades de la cordillera.",
-   "cuerpo": [
-    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó una audiencia de homologación del acuerdo que presentaron los municipios de Esquel y Trevelin. El entendimiento pone punto final al conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos de ambas comunidades.",
-    "La propuesta fue suscripta por Taccetta, por Esquel, e Ingram, por Trevelin, en la Sala de Acuerdos del STJ. También participaron los asesores legales Nicolás Ary Pombo, por Esquel, y María Emilia Perrone, por Trevelin.",
-    "La audiencia de conciliación se convocó a pedido de las partes, en el marco de la discusión por el financiamiento y la interpretación del convenio para el tratamiento de los residuos."
-   ],
-   "arte": "cordillera",
-   "tema": "Residuos"
-  },
-  {
-   "id": "madryn-detenido-intento-ingreso-vivienda-moreno",
-   "fecha": "2026-12-14T09:07:12-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Detuvieron a un hombre de 31 años por un presunto intento de ingreso a una vivienda en Madryn",
-   "bajada": "Un testigo lo vio tantear el portón de una casa de la calle Mariano Moreno; la Policía lo ubicó tras un operativo cerrojo.",
-   "cuerpo": [
-    "El hecho se registró el domingo, alrededor de las 22:40, cuando una mujer pidió la presencia policial tras la advertencia de un testigo que había visto a un sujeto intentando ingresar a su domicilio. Según el reporte policial, el hombre tanteaba el manillar del portón y huyó hacia Estivariz y Piedrabuena al notar que lo observaban.",
-    "Efectivos de la Comisaría Seccional Tercera desplegaron un operativo cerrojo y detuvieron a un hombre de 31 años que coincidía con la descripción: gorra gris, pulóver beige y mochila negra.",
-    "El fiscal de turno dispuso que continúe detenido hasta la audiencia de control de detención. La Justicia investiga las circunstancias del hecho."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,60 +1,66 @@
 {
  "notas": [
   {
-   "id": "rio-pico-sin-telefonia-denuncia-movistar",
+   "id": "junta-discapacidad-esquel-renuncias",
    "sec": "ultimas",
-   "ciudad": "Río Pico",
+   "ciudad": "Esquel",
+   "tema": "Discapacidad",
+   "titulo": "Esquel: renunciaron los profesionales de la Junta Evaluadora de Discapacidad y no se pueden tramitar CUD",
+   "bajada": "El Consejo Municipal de Discapacidad expresó su preocupación porque la Junta dejó de funcionar y las personas con discapacidad no pueden gestionar su certificado.",
+   "cuerpo": [
+    "El Consejo Municipal de Discapacidad de Esquel difundió un comunicado en el que manifiesta su «profunda preocupación» por la interrupción del funcionamiento de la Junta Evaluadora de Discapacidad, luego de la renuncia de los profesionales que la integraban.",
+    "Según el organismo, la situación impide que las personas con discapacidad puedan obtener, renovar o actualizar el Certificado Único de Discapacidad (CUD), lo que dificulta el acceso a derechos, prestaciones y servicios fundamentales para su calidad de vida.",
+    "En ese marco, el Consejo pidió que durante el proceso de selección de los nuevos profesionales se priorice la idoneidad, la formación específica en discapacidad, el compromiso, la empatía y, sobre todo, el trato digno y respetuoso hacia las personas con discapacidad.",
+    "El comunicado recuerda además que la Convención sobre los Derechos de las Personas con Discapacidad, con jerarquía constitucional, promueve la formación de los profesionales que trabajan con este colectivo para garantizar una mejor asistencia."
+   ],
+   "foto": "hospital",
+   "arte": "escuela",
+   "lugar": "lead",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-14-20-59-0-preocupacion-por-renuncia-de-profesionales-en-la-junta-evaluadora-de-discapacidad"
+  },
+  {
+   "id": "playa-union-rotura-canio-agua",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
    "tema": "Servicios",
-   "titulo": "Río Pico lleva una semana sin telefonía ni internet y el Municipio denunció a Movistar",
-   "bajada": "El intendente Diego Pérez presentó una denuncia colectiva por la interrupción del servicio, que afecta a unos 1.500 usuarios desde el domingo 6 de diciembre.",
+   "titulo": "Rawson: repararon una rotura en una red principal de agua en Playa Unión",
+   "bajada": "La Cooperativa de Servicios Públicos trabajó sobre la pérdida y avisó que algunos sectores podrían tener baja presión mientras duren las tareas.",
    "cuerpo": [
-    "El Municipio de Río Pico reclama que se restituya la conectividad, una bonificación del 100% de la factura de diciembre y una compensación económica para los vecinos. También exigió explicaciones sobre las causas de la falla en un plazo de 24 horas.",
-    "La denuncia se presentó ante Defensa del Consumidor, el ENACOM y la Defensoría del Pueblo del Chubut. El corte empezó la tarde del domingo 6 y, ante la falta de respuestas de la empresa, el Municipio decidió avanzar con la presentación.",
-    "Pérez explicó que la situación es especialmente complicada porque Movistar es prácticamente la única prestadora de telefonía móvil en la localidad. «Estamos hablando de alrededor de 1.500 usuarios que se quedaron sin posibilidad de comunicarse», planteó. Señaló que la falla afecta también a comercios, actividades productivas y turísticas.",
-    "El planteo pide que la bonificación se aplique de forma automática, sin trámites individuales. Para quienes ya pagaron o tienen débito automático se solicita la devolución del dinero o un saldo a favor, y para las líneas prepagas, la restitución del crédito y la extensión de los paquetes."
+    "Personal del Servicio Sanitario de la Cooperativa de Servicios Públicos de Rawson trabajó sobre una rotura registrada en una red principal de distribución de agua potable en Playa Unión. La pérdida fue detectada durante la madrugada y, a primera hora, los equipos evaluaron la situación.",
+    "Tras las primeras inspecciones se determinó que la reparación podía hacerse con una junta de reparación rápida. También debió intervenir el Servicio Eléctrico, ya que la rotura estaba cerca de una columna metálica cuya base empezaba a ceder por la excavación.",
+    "Mientras duran los trabajos, algunos sectores podrían registrar baja presión en el suministro. La Cooperativa estimó que las tareas terminarían y el servicio se normalizaría pasado el mediodía."
    ],
-   "foto": "celular",
-   "arte": "cordillera",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-21-3-0-rio-pico-lleva-una-semana-sin-telefonia-ni-internet-y-el-intendente-denuncio-a-movistar"
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "playa",
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-14-21-1-0-la-cooperativa-reparo-una-importante-rotura-de-cano-de-agua-en-playa-union"
   },
   {
-   "id": "dolavon-dos-nuevos-bomberos-voluntarios",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "tema": "Bomberos",
-   "titulo": "Dolavon sumó dos nuevos Bomberos Voluntarios tras aprobar el Nivel 1",
-   "bajada": "Los aspirantes completaron la instancia final del ciclo lectivo provincial, que se hizo el fin de semana en Puerto Madryn.",
-   "cuerpo": [
-    "Dos aspirantes se incorporaron como Bomberos Voluntarios de Dolavon luego de aprobar la instancia final del Nivel 1 del ciclo lectivo de Bomberos Voluntarios de Chubut, desarrollada durante el fin de semana en Puerto Madryn.",
-    "Allí participaron de prácticas y evaluaciones teóricas junto a aspirantes de Gaiman, Rawson, Puerto Madryn y Puerto Pirámides. Ambos habían ingresado a la institución como cadetes en 2024.",
-    "A su regreso fueron recibidos por sus familiares y por integrantes del Cuerpo Activo y de la Comisión Directiva, que les hicieron el tradicional bautismo simbólico. Desde el cuartel agradecieron además el acompañamiento de los instructores."
-   ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-21-4-0-dolavon-sumo-dos-nuevos-bomberos-voluntarios"
-  },
-  {
-   "id": "trelew-documental-voces-memoria-viva",
+   "id": "avengers-doomsday-funciones-chubut",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Cultura",
-   "titulo": "Trelew proyectará el documental «Voces de Trelew. Memoria viva» con adultos mayores",
-   "bajada": "La función será este viernes a las 9:30 en el Centro Cultural, con entrada libre y gratuita.",
+   "tema": "Cine",
+   "titulo": "Avengers: Doomsday llega a los cines de Trelew y Madryn con preestrenos desde el martes",
+   "bajada": "El Cine Coliseo de Trelew proyectará la película desde la trasnoche del martes 15; el estreno comercial en el país es el jueves 17.",
    "cuerpo": [
-    "El documental «Voces de Trelew. Memoria viva» se proyectará este viernes a las 9:30 en el Centro Cultural de Trelew. Sus protagonistas son adultos mayores que concurren al Club «Caminito», del barrio Don Bosco.",
-    "La película dura más de una hora y media y reúne a diez abuelos y abuelas que cuentan historias de vida, de su infancia, sus relaciones familiares, sus trabajos, ausencias y pérdidas. Los entrevistados son de distintos barrios y el trabajo comenzó hace tres años.",
-    "La entrada es libre y gratuita. El responsable del documental, Darío Orquera, agradeció a quienes participaron del proyecto."
+    "Avengers: Doomsday tendrá funciones de preestreno en distintas salas del país desde el martes 15 y el miércoles 16 de diciembre. El estreno comercial está previsto para el jueves 17, un día antes del debut en Estados Unidos y España.",
+    "En Trelew, el Cine Coliseo (Belgrano 375) proyectará la película en la trasnoche del martes 15 (madrugada del miércoles 16), a las 00:05 en 3D castellano y a las 00:10 en 2D subtitulada. El miércoles 16 y el jueves 17 habrá funciones desde las 18.",
+    "La cinta, dirigida por Anthony y Joe Russo, dura entre 150 y 165 minutos según la sala y es apta para mayores de 13 años. El valor de referencia de las entradas ronda los $17.000, aunque varía según el complejo y el formato.",
+    "La distribuidora dispuso que desde el miércoles 16 hasta el domingo 20 de diciembre no regirán promociones bancarias, canje de vouchers ni beneficios de club en cadenas como Cinemark. En Comodoro Rivadavia el estreno figura hacia el final de la semana."
    ],
-   "foto": "mayores",
+   "foto": "teatro",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
    "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-21-3-0-documental-sobre-adultos-mayores-en-el-centro-cultural-municipal"
+   "lugar": "lado",
+   "origen": "https://cholilaonline.ar/2026/12/avengers-doomsday-llega-antes-a-argentina-y-confirma-funciones-en-chubut.html"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/rawson/2026-12-14-21-2-0-continua-en-los-barrios-el-operativo-preventivo-por-el-fenomeno-climatico-de-el-nino-con-encuestas-digitales",
-  "https://cholilaonline.ar/2026/12/el-gobierno-declaro-terroristas-a-dos-carteles-mas.html",
-  "https://cholilaonline.ar/2026/12/mercados-dolar-oficial-termino-sin-cambios-riesgo-pais-trepo-973-puntos.html",
-  "https://cholilaonline.ar/2026/12/la-nafta-subio.html",
-  "https://cholilaonline.ar/2026/12/giro-en-el-consumo-navideno-crecen-las-transferencias-y-cuotas-largas.html"
+  "https://www.elchubut.com.ar/rawson/2026-12-14-21-1-0-el-municipio-planifica-campana-de-vacunacion-antirrabica-y-castracion-en-el-barrio-area-21",
+  "https://www.elchubut.com.ar/esquel/2026-12-14-21-0-0-comenzo-la-obra-de-repavimentacion-que-incluye-la-ruta-nacional-259-y-las-avenidas-ameghino-e-yrigoyen",
+  "https://cholilaonline.ar/2026/12/ypf-cierra-mega-paquete-rigi-en-vaca-muerta-por-us-44-000-millones.html",
+  "https://cholilaonline.ar/2026/12/el-gobierno-suspendio-la-mesa-politica-y-karina-milei-apunta-al-congreso.html",
+  "https://cholilaonline.ar/2026/12/diputados-trata-este-martes-el-proyecto-para-frenar-la-ludopatia.html"
  ]
 }
