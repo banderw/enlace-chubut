@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "comodoro-detenido-intento-robo-comercio-mitre",
+   "fecha": "2026-12-15T04:06:24-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: detuvieron a un joven de 23 años por un intento de robo en un comercio céntrico",
+   "bajada": "Policías que patrullaban el centro fueron alertados por un transeúnte, persiguieron al sospechoso y recuperaron la caja registradora sustraída.",
+   "cuerpo": [
+    "Un hombre de 23 años fue detenido este lunes por la mañana en Comodoro Rivadavia, acusado de participar en un intento de robo en un comercio de la calle Mitre, en pleno centro de la ciudad.",
+    "Según se informó, alrededor de las 9.10 efectivos de la Comisaría Seccional Primera realizaban recorridas preventivas cerca de Rivadavia y Belgrano cuando un transeúnte les avisó lo ocurrido. Los agentes iniciaron una persecución y aprehendieron a uno de los sospechosos en Belgrano al 840, donde recuperaron la caja metálica que usaban como caja registradora y que había sido sustraída del local.",
+    "Luego los policías fueron al comercio y entrevistaron a una empleada. Se dio intervención al Ministerio Público Fiscal y se pidió la colaboración de la División Policial de Investigaciones y de Criminalística para identificar al segundo involucrado, que se fue del lugar a bordo de un vehículo."
+   ],
+   "arte": "ciudad",
+   "tema": "Seguridad Comodoro"
+  },
+  {
    "id": "avengers-doomsday-funciones-chubut",
    "fecha": "2026-12-15T03:06:40-03:00",
    "sec": "ultimas",
@@ -1347,21 +1362,6 @@
    "arte": "escenario",
    "gacetilla": true,
    "tema": "Lote Fest"
-  },
-  {
-   "id": "madryn-colonias-verano-exploradores-conexion",
-   "fecha": "2026-12-14T09:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Dos colonias de verano para chicos de 3 a 15 años arrancan en Puerto Madryn",
-   "bajada": "Exploradores del Verano empieza el 21 de diciembre y Conexión Verano Club funcionará en enero; ya hay inscripciones abiertas.",
-   "cuerpo": [
-    "Puerto Madryn tendrá dos colonias de vacaciones con propuestas de naturaleza, recreación y aprendizaje: Exploradores del Verano, para chicos de 3 a 11 años, y Conexión Verano Club, para adolescentes de 12 a 15. Ambas están abiertas a toda la comunidad.",
-    "La coordinadora general, Alejandra Garrido, explicó que Exploradores del Verano comenzará el lunes 21 de diciembre y seguirá hasta la segunda semana de febrero. Funcionará de 9 a 12, con extensión horaria posible desde las 8 y hasta las 13, con cuatro divisiones por edad y un equipo de 10 profesores. Incluye caminatas, playa, kayak, escalada y talleres de cocina, carpintería, arte y laboratorio. Su sede es la escuela CIPA.",
-    "Conexión Verano Club se desarrollará durante enero, con bicicleteadas, kayak, caminatas, natación en el mar y talleres de orientación, nudos, fogatas y habilidades para la vida cotidiana."
-   ],
-   "arte": "playa",
-   "tema": "Verano 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
