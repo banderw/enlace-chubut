@@ -1,30 +1,80 @@
 {
  "notas": [
   {
-   "id": "comodoro-detenido-intento-robo-comercio-mitre",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Seguridad Comodoro",
-   "titulo": "Comodoro: detuvieron a un joven de 23 años por un intento de robo en un comercio céntrico",
-   "bajada": "Policías que patrullaban el centro fueron alertados por un transeúnte, persiguieron al sospechoso y recuperaron la caja registradora sustraída.",
+   "id": "escuela-730-madryn-egresados",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Educación",
+   "titulo": "La Escuela 730 de Madryn despidió a sus egresados de Turismo y Ciencias Naturales",
+   "bajada": "La institución «Península Valdés, Patrimonio Natural de la Humanidad» realizó el acto académico con cambio de abanderados y entrega de diplomas.",
    "cuerpo": [
-    "Un hombre de 23 años fue detenido este lunes por la mañana en Comodoro Rivadavia, acusado de participar en un intento de robo en un comercio de la calle Mitre, en pleno centro de la ciudad.",
-    "Según se informó, alrededor de las 9.10 efectivos de la Comisaría Seccional Primera realizaban recorridas preventivas cerca de Rivadavia y Belgrano cuando un transeúnte les avisó lo ocurrido. Los agentes iniciaron una persecución y aprehendieron a uno de los sospechosos en Belgrano al 840, donde recuperaron la caja metálica que usaban como caja registradora y que había sido sustraída del local.",
-    "Luego los policías fueron al comercio y entrevistaron a una empleada. Se dio intervención al Ministerio Público Fiscal y se pidió la colaboración de la División Policial de Investigaciones y de Criminalística para identificar al segundo involucrado, que se fue del lugar a bordo de un vehículo."
+    "La Escuela 730 «Península Valdés, Patrimonio Natural de la Humanidad» despidió este domingo a los egresados de sus dos orientaciones en el marco de los actos académicos de fin de ciclo.",
+    "La ceremonia incluyó el cambio de abanderados y escoltas y la despedida, con los mejores deseos para quienes terminan el secundario. Los protagonistas compartieron el momento con profesores, directivos, auxiliares y familias.",
+    "Los alumnos de la Orientación en Turismo recibieron sus diplomas en los turnos mañana y tarde, mientras que a los chicos de la Orientación en Ciencias Naturales se los entregaron por la tarde."
    ],
-   "foto": "policia",
-   "arte": "ciudad",
+   "foto": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-20-44-0-egresados-de-la-escuela-730-participaron-con-emocion-de-su-acto-academico"
+  },
+  {
+   "id": "las-norias-dolavon-club-lectura",
+   "sec": "ultimas",
+   "ciudad": "Dolavon",
+   "tema": "Cultura",
+   "titulo": "En Dolavon, el Club de Lectura «Las Norias» sigue reuniéndose en plena temporada de cierre",
+   "bajada": "El grupo de mujeres lectoras de la biblioteca popular Sarmiento realizó su encuentro número 18 con la escritora Arié Lloyd de Lewis.",
+   "cuerpo": [
+    "Aunque diciembre es época de cierre de actividades, las mujeres del Club de Lectura «Las Norias» continúan encontrándose en la biblioteca popular Sarmiento de Dolavon para compartir lecturas por placer e historias de escritores y hacedores culturales locales.",
+    "En el encuentro 18 recibieron a Arié Lloyd de Lewis, docente, recitadora, escritora e investigadora de temas regionales, galardonada en varias ocasiones en el Eisteddfod del Chubut.",
+    "La invitada contó el proceso de escritura de «Semblanzas de Luna», su libro basado en testimonios y distintas fuentes para reflejar la vida de las parteras de la zona. También recitó y repasó su infancia en Dolavon, su juventud en Gaiman y su trayectoria como docente."
+   ],
+   "foto": "libros",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-20-43-0-el-pleno-diciembre-se-siguen-reuniendo-las-mujeres-lectoras"
+  },
+  {
+   "id": "fiestas-populares-diciembre-cordillera",
+   "sec": "turismo",
+   "ciudad": "Gobernador Costa",
+   "tema": "Fiestas populares",
+   "titulo": "Diciembre cierra con fiestas gauchas en Gobernador Costa, Tecka y José de San Martín",
+   "bajada": "Las tres localidades tendrán jineteadas y celebraciones tradicionales, y ya se difundió el calendario de fiestas de enero.",
+   "cuerpo": [
+    "Gobernador Costa, Tecka y José de San Martín vivirán sus fiestas populares en lo que resta de diciembre. En Gobernador Costa se hará este fin de semana la 6.ª Fiesta del Animador de Destrezas Gauchas, postergada por las lluvias. Habrá jineteadas en tres categorías, montas de petisos, bingo y peña con danza y canto folklórico, con los relatores Martín Parra y Miguel Cabezas. También se rendirá homenaje a los relatores gauchos.",
+    "En Tecka, el 24 y 25 de diciembre será la Gran Jineteada Navideña, organizada por la Agrupación Gaucha «El Relincho», con la inauguración del campo de jineteada «Jinete Alberto Jara». Los desafíos del jueves 24 comienzan a las 14 y el domingo habrá monta de Papá Noel.",
+    "En José de San Martín, la Fiesta Nacional del Bagual se realizará el 30 y 31 de diciembre y el 1.º de enero de 2027.",
+    "Para la primera quincena de enero ya están previstas, entre otras, la Fiesta del Salmón del Pacífico en Carrenleufú, la de la Fruta Fina en El Hoyo, la de la Señalada en Cushamen, la del Gato y Mancha en Alto Río Senguer, la de la Cereza en Gaiman y la del Artesano en Epuyén."
+   ],
+   "foto": "campo",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-14-20-57-0-detuvieron-a-un-hombre-en-comodoro-tras-un-intento-de-robo-en-un-comercio"
+   "arte": "meseta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-14-20-42-0-diciembre-cierra-con-tres-grandes-fiestas-populares-en-los-pueblos"
+  },
+  {
+   "id": "karina-thomas-formula-torres-2027",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Elecciones 2027",
+   "titulo": "Karina Thomas, dirigente de la CAI, suena para acompañar a Torres en la fórmula de 2027",
+   "bajada": "El gobernador evalúa a la contadora comodorense, ya que el 15 de enero vence el plazo para presentar candidaturas provinciales.",
+   "cuerpo": [
+    "La dirigente Karina Thomas, contadora pública y referente de la Comisión de Actividades Infantiles (CAI) de Comodoro Rivadavia, es evaluada por el gobernador Ignacio Torres para integrar su fórmula en 2027. El ofrecimiento ya se habría realizado y la definición oficial se conocería en los próximos días, antes del 15 de enero, fecha límite para presentar candidaturas provinciales.",
+    "Thomas nació en Comodoro y trabaja desde septiembre de 1997 en la CAI, donde empezó en tareas administrativas. Durante los nueve años en que el club jugó en la Primera B Nacional fue la primera mujer en representar a una institución en la mesa de esa divisional de la AFA.",
+    "En más de dos décadas de gestión encabezó una red de captación de talentos en la Patagonia y negoció acuerdos formativos con clubes de Primera División, con un esquema de contención para jóvenes alojados en la pensión del club. También participó en cooperativas y consejos sociales ligados a iglesias de la ciudad.",
+    "La búsqueda de perfiles de fuera de los partidos incluye al médico Julián Petrolito, mencionado en el entorno del gobernador como posible candidato a intendente de Comodoro. Torres anticipó que pronto anunciará a su compañera o compañero de fórmula."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/nacho-torres-karina-thomas-formula-2027.html"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/policiales/2026-12-14-20-50-0-pelea-entre-hermanos-concluyo-con-uno-apunalado-y-el-otro-detenido",
-  "https://www.elchubut.com.ar/regionales/2026-12-14-20-49-0-refuerzan-la-capacitacion-en-el-uso-de-medios-aereos-para-el-combate-de-incendios-forestales",
-  "https://www.elchubut.com.ar/regionales/2026-12-14-20-48-0-la-cooperativa-instalo-50-nuevas-luminarias-led-en-el-tiro-federal",
-  "https://cholilaonline.ar/2026/12/el-62-teme-una-guerra-mundial.html",
-  "https://cholilaonline.ar/2026/12/ypf-shell-rigi-vaca-muerta.html",
-  "https://cholilaonline.ar/2026/12/blindaje-aereo-en-la-patagonia-lanzan-patrullajes-con-aviones-cargados.html",
-  "https://cholilaonline.ar/2026/12/mascotas-en-colectivos-de-chubut-ley-requisitos.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-14-20-46-0-eugenia-quevedo-y-la-banda-de-carlitos-coronaron-una-exitosa-primera-edicion-del-lote-fest-en-trelew",
+  "https://cholilaonline.ar/2026/12/milei-lula-5-de-enero-comercio-brasil.html",
+  "https://cholilaonline.ar/2026/12/hotesur-los-sauces-tof-5-lectura-fiscal-indagatorias-febrero.html",
+  "https://cholilaonline.ar/2026/12/fallecimiento-de-nestor-perl.html"
  ]
 }
