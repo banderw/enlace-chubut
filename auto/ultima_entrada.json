@@ -1,117 +1,120 @@
 {
  "notas": [
   {
-   "id": "rawson-interbalnearia-caminos-clandestinos",
-   "sec": "ultimas",
+   "id": "auxiliares-educacion-acuerdo-paritario-abril-2027",
+   "sec": "politica",
    "ciudad": "Rawson",
-   "tema": "Ambiente",
-   "titulo": "Rawson cerró caminos clandestinos de la Interbalnearia y retiró residuos voluminosos",
-   "bajada": "La Dirección de Higiene Urbana hizo una limpieza integral de ambos márgenes de la ruta y bloqueó accesos usados para tirar basura.",
+   "tema": "Gremios",
+   "titulo": "Acuerdo paritario para auxiliares de la Educación: actualización por IPC hasta abril de 2027",
+   "bajada": "El Gobierno del Chubut cerró un entendimiento con ATE y UPCN que incluye mejoras en adicionales, bonos para contratados y el pase a planta de 180 trabajadores.",
    "cuerpo": [
-    "La Dirección de Higiene Urbana de Rawson, que depende de la Secretaría de Ambiente y Desarrollo Sustentable, realizó este martes una limpieza de los márgenes de la Ruta Interbalnearia y cerró varios caminos clandestinos que se usaban para arrojar residuos.",
-    "Durante el operativo se retiraron objetos voluminosos como lavarropas, cocinas, termotanques y colchones. El secretario de Ambiente, Miguel Larrauri, explicó: \"Hemos limpiado toda la margen derecha e izquierda de la Ruta Interbalnearia y procedimos al cierre de algunos caminos clandestinos\", que según dijo también son utilizados por algunos vecinos para descartar este tipo de desechos.",
-    "El funcionario recordó que está prohibido arrojar basura en ese sector, como indica la cartelería instalada, y la Municipalidad pidió respetar la prohibición para mantener limpios los espacios de circulación y de uso común."
+    "El Ejecutivo provincial alcanzó este martes un acuerdo con ATE y UPCN para los auxiliares de la Educación. Garantiza la actualización mensual del salario básico según el IPC nacional hasta abril de 2027 inclusive.",
+    "El adicional del código 1283 pasará del 50% al 60% del básico de Jefe de Departamento, en tres etapas: 55% en enero, 58% en febrero y 60% en marzo de 2027. El ítem Zona subirá del 90% al 110%, también de manera progresiva.",
+    "El acuerdo suma aumentos mensuales consecutivos para los trabajadores contratados, dos bonos extraordinarios (en diciembre y marzo) y un cronograma para el ingreso a planta de 180 auxiliares durante el primer semestre del año próximo.",
+    "La reunión se realizó en instalaciones de Vialidad Provincial, en Rawson, con la participación del ministro de Educación, José Luis Punta, y otros funcionarios de Gobierno."
    ],
-   "foto": "limpieza",
+   "foto": "reunion",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-19-19-0-provincia-acordo-mejoras-salariales-para-auxiliares-de-la-educacion"
+  },
+  {
+   "id": "media-maraton-pueblo-de-luis-trelew-domingo",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Atletismo",
+   "titulo": "Trelew vive el domingo la 4.ª Media Maratón del Pueblo de Luis",
+   "bajada": "Con más de 300 corredores confirmados, la prueba de 21 kilómetros largará a las 8 desde el Museo Pueblo de Luis.",
+   "cuerpo": [
+    "Este domingo Trelew será sede de la cuarta edición de la Media Maratón del Pueblo de Luis, una de las últimas actividades deportivas del año. La organiza Eventos Deportivos Trelew, con apoyo de la Coordinación de Deportes municipal.",
+    "La prueba principal es de 21 kilómetros, con modalidades de 10K, 5K y una caminata participativa de 2K. La largada será a las 8 desde el Museo Pueblo de Luis y ya hay más de 300 corredores confirmados.",
+    "En la edición anterior ganaron el olímpico Joaquín Arbe y Milagros Hueche. En 2023 se impusieron Emanuel Castillo y María Troman, y en 2024 Martín León y Chantal Bazán."
+   ],
+   "foto": "corredores",
    "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-15-18-6-0-cerraron-caminos-clandestinos-de-la-ruta-interbalnearia-y-retiraron-residuos"
-  },
-  {
-   "id": "rawson-papa-noel-recorrida-barrios",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Navidad",
-   "titulo": "Papá Noel recorrerá los barrios de Rawson, Playa Unión y Puerto Rawson el 21 de diciembre",
-   "bajada": "La salida será a las 18 desde la Plaza Guillermo Rawson y durará unas tres horas, con recorrido en cinco zonas.",
-   "cuerpo": [
-    "La Secretaría de Desarrollo Social, Familia y Salud de Rawson prepara una recorrida de Papá Noel para el lunes 21 de diciembre, con el fin de celebrar la Navidad con los niños y sus familias. La partida será a las 18 desde la Plaza Guillermo Rawson.",
-    "La actividad durará aproximadamente tres horas y estará organizada en cinco zonas, tomando como referencia distintos ejes de sectores principales, entre ellos Gregorio Mayo, Área 16, Área 12, 3 de Abril, Playa Unión y Puerto Rawson. El recorrido se hará en vehículos, con paradas en distintos puntos para que las familias no tengan que trasladarse grandes distancias.",
-    "Los puntos de detención y las calles por las que pasará se publicarán en las redes sociales de la Municipalidad de Rawson."
-   ],
-   "foto": "fiesta",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-15-18-9-0-papa-noel-recorrera-todos-los-barrios-de-rawson-playa-union-y-puerto-rawson"
-  },
-  {
-   "id": "playa-union-ultima-luna-superluna",
-   "sec": "turismo",
-   "ciudad": "Playa Unión",
-   "tema": "Astroturismo",
-   "titulo": "Playa Unión tendrá observación de la última superluna del año con música y entrada libre",
-   "bajada": "\"La Última Luna\" se hará el miércoles 23 de diciembre a las 20 en el Parador Galash, con guía de Acrux Astroturismo.",
-   "cuerpo": [
-    "El Parador Galash de Playa Unión será escenario el miércoles 23 de diciembre, a las 20, de \"La Última Luna\", una actividad libre, gratuita y abierta a toda la comunidad que combina observación astronómica, música y naturaleza junto al mar.",
-    "La protagonista será la última Luna llena del año, que además será una Superluna. Acrux Astroturismo ofrecerá divulgación sobre las características de la Luna y guiará la observación del cielo desde la costa. La música estará a cargo del DJ Cristian Thomas.",
-    "El gerente general del Ente Mixto de Promoción Turística de Rawson explicó que, al producirse la fase llena cuando el satélite está muy cerca de la Tierra, se lo ve con un tamaño aparente algo mayor y con más brillo que una Luna llena habitual."
-   ],
-   "foto": "eclipse",
-   "arte": "playa",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-15-18-39-0-una-experiencia-de-astroturismo-permitira-observar-la-ultima-superluna-de-2026-en-playa-union"
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-15-18-27-0-cuenta-regresiva-para-la-media-maraton-pueblo-de-luis"
   },
   {
-   "id": "muelle-storni-ampliacion-pesca-calamar",
-   "sec": "cuenca",
-   "ciudad": "Puerto Madryn",
-   "tema": "Puerto Madryn",
-   "titulo": "El Muelle Storni más que triplicará el espacio para la pesca y busca estrenar un tramo para el calamar",
-   "bajada": "La plataforma del Sitio 4 pasará de 350 a unos 1.250 metros cuadrados; los primeros 80 metros estarían listos al inicio de la temporada.",
+   "id": "playa-union-doble-rescate-kitesurfistas",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Playa Unión",
+   "titulo": "Guardavidas rescataron a dos kitesurfistas a la deriva cerca de la escollera de Playa Unión",
+   "bajada": "La baja del viento dejó a los deportistas en el agua; ninguno sufrió consecuencias de gravedad.",
    "cuerpo": [
-    "La ampliación del Sitio 4 del Muelle Almirante Storni llevará la plataforma de 350 a unos 1.250 metros cuadrados, con 148 metros de extensión. Hoy, las maniobras de descarga comparten espacio con las cuadrillas que preparan los barcos, y parte de esas tareas ocupa el viaducto por donde circulan los camiones. Con la obra, los carriles de acceso quedarán despejados.",
-    "El director de Infraestructura de la Administración Portuaria de Puerto Madryn, Mariano Taylor, explicó que la prioridad es habilitar unos 80 metros para el comienzo de la temporada del calamar. El tramo restante se completaría hacia fines de enero. Los trabajos retoman un proyecto que había quedado pendiente en 2009.",
-    "Taylor indicó además que la etapa más compleja del refuerzo del muelle ya terminó y que, cuando avance la plataforma pesquera, se acelerarán las tareas en el Sitio 3. El conjunto de las obras lleva cerca de un 70 % de avance, se financia con ingresos de la actividad portuaria y, si se cumplen los plazos, quedaría terminado en marzo de 2027."
+    "Dos kitesurfistas fueron rescatados por guardavidas en Playa Unión luego de quedar a la deriva en inmediaciones de la escollera. Una disminución del viento hizo que el primero perdiera sustentación en la vela y cayera al agua, con rumbo hacia las rocas.",
+    "Se avisó a la embarcación del Puesto 19 y el guardavidas Emiliano Cappachoni entró con una tabla para darle flotabilidad. Mientras tanto, un segundo deportista que intentó retirar la vela perdió el control del equipo y también quedó a la deriva junto a ambos barriletes.",
+    "Los guardavidas Martín Mateo y Silverio Almada asistieron al segundo kitesurfista. La embarcación llegó al lugar, subió al primero y lo llevó hasta la costa, mientras el otro fue acompañado para retirar su equipo. No se informaron lesiones graves."
    ],
-   "foto": "puerto",
-   "arte": "faro",
-   "origen": "https://www.madrynahora.com/puerto-madryn/el-muelle-storni-mas-que-triplicara-el-espacio-para-la-pesca-y-apunta-a-estrenar-un-tramo-para-la-temporada-del-calamar/"
+   "foto": "playa",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428852/policiales/doble_rescate_de_kiters_en_playa_union"
   },
   {
-   "id": "convenio-ciberdelito-procuradores-nacion",
+   "id": "presupuesto-2027-chubut-paz-equilibrio-fiscal",
    "sec": "politica",
    "ciudad": "Provincia",
-   "tema": "Justicia",
-   "titulo": "Firman un convenio federal contra el ciberdelito con participación del Procurador de Chubut",
-   "bajada": "El acuerdo busca coordinar la investigación de delitos informáticos y el manejo de evidencia digital en todo el país.",
+   "tema": "Presupuesto 2027",
+   "titulo": "Paz sobre el Presupuesto 2027: \"No vamos a gastar más de lo que ingresa\"",
+   "bajada": "El ministro de Economía destacó la sanción de la ley, que calcula recursos y gastos por $4,9 billones y da a Educación la mayor partida.",
    "cuerpo": [
-    "El Procurador General de Chubut y presidente del Consejo Federal de Política Criminal, Jorge Luis Miquelarena, firmó junto a su par del Consejo de Procuradores y Fiscales de la República, Jorge Canteros, y el ministro de Justicia de la Nación, Juan Bautista Mahiques, un convenio marco de cooperación en materia de ciberdelincuencia y evidencia digital.",
-    "El acuerdo responde al crecimiento sostenido de los delitos asociados a las tecnologías de la información. Según los fundamentos, las denuncias por delitos informáticos pasaron de más de 19.000 casos en 2022 a 40.140 en 2024, y la estafa informática es la figura penal más investigada del país.",
-    "Tras la firma, los consejos avanzaron en la definición de su puesta en marcha en torno a tres líneas de acción."
+    "El ministro de Economía de Chubut, Gustavo Paz, celebró la aprobación del Presupuesto 2027, sancionado el sábado por la Legislatura, y señaló que la premisa será sostener el equilibrio fiscal: \"No vamos a gastar más de lo que ingresa\".",
+    "El cálculo de recursos y gastos asciende a 4 billones 908 mil millones de pesos. Según Paz, se construyó sobre tres fuentes: la coparticipación federal (cerca del 40%), las regalías hidrocarburíferas (entre 25% y 30%) y la recaudación propia (entre 30% y 35%).",
+    "Educación tendrá la mayor asignación, con unos 1,3 billones de pesos. También se prevén incrementos para salud y seguridad, y recursos para la Secretaría de Infraestructura, que sostendrá la continuidad del Plan de Pavimentación y otras obras.",
+    "Paz explicó que, con la ley aprobada, al terminar el año se trabajará en el decreto para cargar el presupuesto en el sistema y tenerlo disponible cuanto antes."
    ],
-   "foto": "justicia",
+   "foto": "legislatura",
    "arte": "banco",
-   "origen": "https://canal12web.com/alianza-federal-contra-el-ciberdelito-y-el-fraude-informatico/"
+   "origen": "https://canal12web.com/presupuesto-2027-en-chubut-no-vamos-a-gastar-mas-de-lo-que-ingrese-dijo-el-ministro-paz/"
   },
   {
-   "id": "rawson-refugio-municipal-adopcion",
+   "id": "madryn-falsa-entrega-cajas-navidenas-jubilados",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Adopción",
-   "titulo": "Rawson mantiene abierta la campaña de adopción: hay 8 perros y 9 gatos en el refugio municipal",
-   "bajada": "Los animales están castrados, vacunados y desparasitados, según informó el área municipal.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Navidad",
+   "titulo": "Desmienten una falsa entrega de cajas navideñas a jubilados en Puerto Madryn",
+   "bajada": "La presidenta del Centro de Jubilados aclaró que no hay reparto de mercadería y pidió no difundir información sin chequear.",
    "cuerpo": [
-    "Sigue abierta la campaña de adopción responsable en Rawson: el refugio municipal tiene 8 perros y 9 gatos en condiciones de ser adoptados. El director del área, Sergio Villagrán, explicó que los animales reciben atención y seguimiento sanitario durante su estadía.",
-    "La mayoría ya está castrada, vacunada y desparasitada. Desde el área recordaron la importancia de la tenencia responsable y de contar con espacios adecuados, para evitar que los animales circulen sin supervisión por la vía pública y queden expuestos a riesgos.",
-    "También destacaron que seguir promoviendo las adopciones permite que los animales se integren a familias que les den cuidado y protección."
+    "Decenas de adultos mayores de Puerto Madryn fueron esta semana al Centro de Jubilados y Pensionados tras un rumor sobre una supuesta entrega de cajas navideñas y bolsones de alimentos. La convocatoria era falsa.",
+    "La presidenta de la entidad, Susana Sayhueque, expresó su malestar y explicó que la comisión directiva no cuenta con fondos ni insumos para ese tipo de asistencia. Contó el caso de una vecina con problemas de visión que llegó desde el barrio Pujol y volvió sin nada.",
+    "Desde el Centro pidieron a la comunidad ayudar a replicar la aclaración para que no se trasladen más jubilados ante una convocatoria inexistente."
    ],
-   "foto": "perro",
+   "foto": "mayores",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/campana-de-adopcion-responsable-en-rawson-17-perros-y-gatos.html"
+   "origen": "https://www.madrynahora.com/puerto-madryn/fake-news-en-chubut-desmienten-una-falsa-entrega-de-cajas-navidenas-a-jubilados-en-puerto-madryn/"
+  },
+  {
+   "id": "uocra-comodoro-1800-desocupados",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Empleo",
+   "titulo": "La UOCRA cierra el año con más de 1.800 desocupados en Comodoro",
+   "bajada": "El titular del gremio, Raúl Silva, dijo que nunca había tenido tantos trabajadores sin empleo y apuntó a la obra pública paralizada y a la caída de la inversión privada.",
+   "cuerpo": [
+    "La UOCRA de Comodoro Rivadavia cierra el año con más de 1.800 trabajadores desocupados. Su titular, Raúl Silva, afirmó que es la cifra más alta desde que conduce el gremio: \"Nunca habíamos tenido tantos desocupados\".",
+    "Silva atribuyó la situación a la paralización de la obra pública, con muy poca actividad en proyectos provinciales y municipales, y a la retracción del sector privado: \"Hoy no hay absolutamente nada\". También mencionó la baja de personal por el momento de la actividad petrolera.",
+    "Contó que todos los días entre 150 y 170 trabajadores se acercan a la sede en busca de una oportunidad. Para 2027 espera que se reactiven obras pendientes, entre ellas las vinculadas al acueducto y al camino petrolero."
+   ],
+   "foto": "trabajadores",
+   "arte": "petroleo",
+   "origen": "https://www.diariojornada.com.ar/428849/economia/la_uocra_cierra_el_ano_con_mas_de_1800_desocupados_en_comodoro"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428846/politica/denuncian_desvio_de_fondos_y_compras_en_una_joyeria_con_plata_del_gremio",
-  "https://www.diariojornada.com.ar/428848/deportes/nakis_dijo_que_estan_avanzando_en_la_vuelta_de_tagliafico",
-  "https://www.diariojornada.com.ar/428847/deportes/ngel_correa_fue_elegido_como_el_mejor_jugador_del_clausura_2026",
-  "https://www.diariojornada.com.ar/428839/magazine/denuncian_vandalismo_en_el_sistema_lagunar_de_rawson",
-  "https://www.elchubut.com.ar/nota/2026-12-15-19-0-0-empieza-a-tomar-forma-la-tercera-edicion-de-la-futa-cup",
-  "https://www.madrynahora.com/puerto-madryn/causa-por-la-muerte-de-eber-estremador-los-imputados-quedaron-en-libertad-y-el-juicio-por-jurados-seria-a-principios-de-2027/",
-  "https://www.madrynahora.com/puerto-madryn/encontraron-sana-y-salva-a-la-adolescente-de-14-anos-que-era-buscada-en-puerto-madryn/",
-  "https://canal12web.com/mantienen-la-prision-preventiva-a-uno-de-los-acusados-por-el-doble-homicidio-en-comodoro-rivadavia-de-nieves-y-asencio/",
-  "https://canal12web.com/cuanto-cuesta-armar-la-cena-navidena-en-2026-y-que-subio-mas-en-los-ultimos-diez-anos/",
-  "https://canal12web.com/este-martes-se-conoce-la-inflacion-de-noviembre-que-puede-pasar-con-los-precios/",
-  "https://cholilaonline.ar/2026/12/ultima-superluna-2026-playa-union-astroturismo-parador-galash.html",
-  "https://cholilaonline.ar/2026/12/papa-noel-recorrera-todos-los-barrios-de-rawson-playa-union-y-puerto-rawson.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6021"
+  "https://www.diariojornada.com.ar/428851/policiales/buscan_en_chubut_a_un_chaqueno_que_desaparecio_tras_viajar_por_trabajo",
+  "https://www.diariojornada.com.ar/428842/economia/para_el_indec_la_inflacion_de_noviembre_fue_15_pero_en_la_patagonia_trepo_a_22",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-18-11-0-chubut-cerro-el-ano-de-formacion-continua-poniendo-en-valor-el-servicio-publico",
+  "https://www.elchubut.com.ar/rawson/2026-12-15-17-38-0-el-refugio-municipal-de-rawson-mantiene-abierta-la-campana-de-adopcion-responsable",
+  "https://www.madrynahora.com/chubut/todos-juntos-por-el-companero-el-pedido-urgente-de-un-club-de-rawson-para-asistir-a-un-futbolista-accidentado/",
+  "https://www.madrynahora.com/puerto-madryn/cortes-de-luz-en-puerto-madryn-por-trabajos-de-transpa-las-interrupciones-podrian-repetirse-hasta-el-jueves/",
+  "https://canal12web.com/playa-union-dos-kitesurfistas-fueron-rescatados-cerca-de-la-escollera/",
+  "https://canal12web.com/esquel-y-trevelin-alcanzaron-un-acuerdo-definitivo-por-el-tratamiento-de-los-residuos-solidos-urbanos/",
+  "https://canal12web.com/chubut-una-familia-con-un-nino-con-discapacidad-perdio-todo-en-un-incendio-y-necesitan-ayuda-para-conseguir-una-vivienda/",
+  "https://cholilaonline.ar/2026/12/rawson-retiraron-residuos-voluminosos-caminos-clandestinos-ruta-interbalnearia.html",
+  "https://cholilaonline.ar/2026/12/derrame-pecom-comodoro-rivadavia-2-millones-litros-quimicos-denuncia-penal.html",
+  "https://cholilaonline.ar/2026/12/buscan-familia-adoptiva-en-chubut-adolescente-15-anos.html",
+  "https://cholilaonline.ar/2026/12/diputados-debate-suspension-paso-ley-malvinas-biocombustibles.html"
  ]
 }

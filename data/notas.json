@@ -77,6 +77,98 @@
  ],
  "notas": [
   {
+   "id": "uocra-comodoro-1800-desocupados",
+   "fecha": "2026-12-15T20:07:39-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "La UOCRA cierra el año con más de 1.800 desocupados en Comodoro",
+   "bajada": "El titular del gremio, Raúl Silva, dijo que nunca había tenido tantos trabajadores sin empleo y apuntó a la obra pública paralizada y a la caída de la inversión privada.",
+   "cuerpo": [
+    "La UOCRA de Comodoro Rivadavia cierra el año con más de 1.800 trabajadores desocupados. Su titular, Raúl Silva, afirmó que es la cifra más alta desde que conduce el gremio: \"Nunca habíamos tenido tantos desocupados\".",
+    "Silva atribuyó la situación a la paralización de la obra pública, con muy poca actividad en proyectos provinciales y municipales, y a la retracción del sector privado: \"Hoy no hay absolutamente nada\". También mencionó la baja de personal por el momento de la actividad petrolera.",
+    "Contó que todos los días entre 150 y 170 trabajadores se acercan a la sede en busca de una oportunidad. Para 2027 espera que se reactiven obras pendientes, entre ellas las vinculadas al acueducto y al camino petrolero."
+   ],
+   "arte": "petroleo",
+   "tema": "Empleo"
+  },
+  {
+   "id": "madryn-falsa-entrega-cajas-navidenas-jubilados",
+   "fecha": "2026-12-15T20:07:38-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Desmienten una falsa entrega de cajas navideñas a jubilados en Puerto Madryn",
+   "bajada": "La presidenta del Centro de Jubilados aclaró que no hay reparto de mercadería y pidió no difundir información sin chequear.",
+   "cuerpo": [
+    "Decenas de adultos mayores de Puerto Madryn fueron esta semana al Centro de Jubilados y Pensionados tras un rumor sobre una supuesta entrega de cajas navideñas y bolsones de alimentos. La convocatoria era falsa.",
+    "La presidenta de la entidad, Susana Sayhueque, expresó su malestar y explicó que la comisión directiva no cuenta con fondos ni insumos para ese tipo de asistencia. Contó el caso de una vecina con problemas de visión que llegó desde el barrio Pujol y volvió sin nada.",
+    "Desde el Centro pidieron a la comunidad ayudar a replicar la aclaración para que no se trasladen más jubilados ante una convocatoria inexistente."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad"
+  },
+  {
+   "id": "presupuesto-2027-chubut-paz-equilibrio-fiscal",
+   "fecha": "2026-12-15T20:07:37-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Paz sobre el Presupuesto 2027: \"No vamos a gastar más de lo que ingresa\"",
+   "bajada": "El ministro de Economía destacó la sanción de la ley, que calcula recursos y gastos por $4,9 billones y da a Educación la mayor partida.",
+   "cuerpo": [
+    "El ministro de Economía de Chubut, Gustavo Paz, celebró la aprobación del Presupuesto 2027, sancionado el sábado por la Legislatura, y señaló que la premisa será sostener el equilibrio fiscal: \"No vamos a gastar más de lo que ingresa\".",
+    "El cálculo de recursos y gastos asciende a 4 billones 908 mil millones de pesos. Según Paz, se construyó sobre tres fuentes: la coparticipación federal (cerca del 40%), las regalías hidrocarburíferas (entre 25% y 30%) y la recaudación propia (entre 30% y 35%).",
+    "Educación tendrá la mayor asignación, con unos 1,3 billones de pesos. También se prevén incrementos para salud y seguridad, y recursos para la Secretaría de Infraestructura, que sostendrá la continuidad del Plan de Pavimentación y otras obras.",
+    "Paz explicó que, con la ley aprobada, al terminar el año se trabajará en el decreto para cargar el presupuesto en el sistema y tenerlo disponible cuanto antes."
+   ],
+   "arte": "banco",
+   "tema": "Presupuesto 2027"
+  },
+  {
+   "id": "playa-union-doble-rescate-kitesurfistas",
+   "fecha": "2026-12-15T20:07:36-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Guardavidas rescataron a dos kitesurfistas a la deriva cerca de la escollera de Playa Unión",
+   "bajada": "La baja del viento dejó a los deportistas en el agua; ninguno sufrió consecuencias de gravedad.",
+   "cuerpo": [
+    "Dos kitesurfistas fueron rescatados por guardavidas en Playa Unión luego de quedar a la deriva en inmediaciones de la escollera. Una disminución del viento hizo que el primero perdiera sustentación en la vela y cayera al agua, con rumbo hacia las rocas.",
+    "Se avisó a la embarcación del Puesto 19 y el guardavidas Emiliano Cappachoni entró con una tabla para darle flotabilidad. Mientras tanto, un segundo deportista que intentó retirar la vela perdió el control del equipo y también quedó a la deriva junto a ambos barriletes.",
+    "Los guardavidas Martín Mateo y Silverio Almada asistieron al segundo kitesurfista. La embarcación llegó al lugar, subió al primero y lo llevó hasta la costa, mientras el otro fue acompañado para retirar su equipo. No se informaron lesiones graves."
+   ],
+   "arte": "playa",
+   "tema": "Playa Unión"
+  },
+  {
+   "id": "media-maraton-pueblo-de-luis-trelew-domingo",
+   "fecha": "2026-12-15T20:07:35-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Trelew vive el domingo la 4.ª Media Maratón del Pueblo de Luis",
+   "bajada": "Con más de 300 corredores confirmados, la prueba de 21 kilómetros largará a las 8 desde el Museo Pueblo de Luis.",
+   "cuerpo": [
+    "Este domingo Trelew será sede de la cuarta edición de la Media Maratón del Pueblo de Luis, una de las últimas actividades deportivas del año. La organiza Eventos Deportivos Trelew, con apoyo de la Coordinación de Deportes municipal.",
+    "La prueba principal es de 21 kilómetros, con modalidades de 10K, 5K y una caminata participativa de 2K. La largada será a las 8 desde el Museo Pueblo de Luis y ya hay más de 300 corredores confirmados.",
+    "En la edición anterior ganaron el olímpico Joaquín Arbe y Milagros Hueche. En 2023 se impusieron Emanuel Castillo y María Troman, y en 2024 Martín León y Chantal Bazán."
+   ],
+   "arte": "ruta",
+   "tema": "Atletismo"
+  },
+  {
+   "id": "auxiliares-educacion-acuerdo-paritario-abril-2027",
+   "fecha": "2026-12-15T20:07:34-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Acuerdo paritario para auxiliares de la Educación: actualización por IPC hasta abril de 2027",
+   "bajada": "El Gobierno del Chubut cerró un entendimiento con ATE y UPCN que incluye mejoras en adicionales, bonos para contratados y el pase a planta de 180 trabajadores.",
+   "cuerpo": [
+    "El Ejecutivo provincial alcanzó este martes un acuerdo con ATE y UPCN para los auxiliares de la Educación. Garantiza la actualización mensual del salario básico según el IPC nacional hasta abril de 2027 inclusive.",
+    "El adicional del código 1283 pasará del 50% al 60% del básico de Jefe de Departamento, en tres etapas: 55% en enero, 58% en febrero y 60% en marzo de 2027. El ítem Zona subirá del 90% al 110%, también de manera progresiva.",
+    "El acuerdo suma aumentos mensuales consecutivos para los trabajadores contratados, dos bonos extraordinarios (en diciembre y marzo) y un cronograma para el ingreso a planta de 180 auxiliares durante el primer semestre del año próximo.",
+    "La reunión se realizó en instalaciones de Vialidad Provincial, en Rawson, con la participación del ministro de Educación, José Luis Punta, y otros funcionarios de Gobierno."
+   ],
+   "arte": "escuela",
+   "tema": "Gremios"
+  },
+  {
    "id": "rawson-refugio-municipal-adopcion",
    "fecha": "2026-12-15T19:07:51-03:00",
    "sec": "ultimas",
@@ -1279,101 +1371,6 @@
    ],
    "arte": "cancha",
    "tema": "Gimnasia de Comodoro"
-  },
-  {
-   "id": "macharashvili-playas-inhabilitadas-pecom",
-   "fecha": "2026-12-15T00:07:48-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Macharashvili: «Las playas están inhabilitadas y contaminadas» y exigió respuestas a PECOM",
-   "bajada": "El intendente de Comodoro reclamó información, remediación y responsabilidad industrial por el incidente en la planta química.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, advirtió que «las playas están inhabilitadas, contaminadas» y pidió respuestas a PECOM por las consecuencias ambientales del incidente en su planta química, a principios de este mes.",
-    "Lo dijo durante el acto por el Día del Petróleo, en el Centro de Jubilados de YPF, en Km 3, donde compartió el encuentro con representantes de las operadoras, autoridades y dirigentes políticos.",
-    "Según planteó, primero hay que conocer con precisión lo sucedido: «vamos a exigir la información; segundo, la remediación; y tercero, la responsabilidad industrial para poder seguir trabajando en nuestra cuenca».",
-    "El jefe comunal reconoció la preocupación de los vecinos y dijo entender «la inquietud y el miedo», pero remarcó que todavía no tienen información sobre qué pasó, cómo pasó y qué repercusiones tiene."
-   ],
-   "arte": "petroleo",
-   "tema": "PECOM"
-  },
-  {
-   "id": "rada-tilly-hidrocarburos-bajada-20",
-   "fecha": "2026-12-15T00:07:47-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly detectó hidrocarburos y grasas sobre lo admisible en la bajada 20",
-   "bajada": "El Municipio informó los resultados preliminares del monitoreo por el incendio en PECOM y mantiene la restricción para entrar al mar.",
-   "cuerpo": [
-    "La Municipalidad de Rada Tilly dio a conocer los resultados preliminares del Plan de Monitoreo Ambiental aplicado tras el incendio en la planta de PECOM, en Comodoro Rivadavia. En uno de los cuatro sectores analizados de la costa se hallaron hidrocarburos totales y grasas por encima de los niveles admisibles para uso recreativo.",
-    "Las muestras de agua de mar se tomaron el 4 de diciembre, un día después del incendio, en las bajadas 1, 10, 20 y 30. Las de las bajadas 1, 10 y 30 están dentro de los parámetros del Decreto Provincial 1540, pero en la bajada 20 se superaron los niveles guía de calidad del agua. Los estudios de calidad del aire, en dos sectores, dieron valores dentro de los parámetros de referencia.",
-    "Con el objetivo de resguardar la salud, el Municipio mantiene la restricción de ingreso al mar y seguirá con el monitoreo, con nuevas tomas de muestras cada 72 horas. El servicio de guardavidas continuará con guardias y no se pondrá en marcha el Sistema de Estacionamiento Medido.",
-    "La intendenta Mariel Peralta dijo que recibe los resultados «con enorme preocupación» y que el mar es parte de la identidad de la comunidad. También pidió determinar las responsabilidades por el impacto ambiental."
-   ],
-   "arte": "playa",
-   "tema": "Calidad del agua"
-  },
-  {
-   "id": "pecom-ponce-resultados-estudios-semana",
-   "fecha": "2026-12-15T00:07:46-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Ponce: los primeros resultados de los estudios por el derrame de PECOM llegarían esta semana",
-   "bajada": "El ministro de Hidrocarburos explicó que se analizaron más de 100 componentes en el arroyo y la costa, con tres laboratorios y participación de la Justicia.",
-   "cuerpo": [
-    "El ministro de Hidrocarburos de Chubut, Federico Ponce, anticipó que durante esta semana se conocerían los primeros resultados de los análisis hechos en el arroyo y en sectores de la costa afectados por el derrame, tras la explosión y el incendio en la planta de PECOM. Se estudiaron más de 100 componentes para determinar si hay riesgo para la salud y el ambiente.",
-    "Según explicó, los estudios se realizan en distintos puntos, dentro del arroyo y en la zona costera, con tres laboratorios que hacen pruebas y contrapruebas, y con la Justicia participando del proceso. Aunque hay indicadores preliminares que muestran una evolución favorable, aclaró que todavía no se puede dar una conclusión definitiva.",
-    "Ponce señaló que los registros de pH muestran una normalización, pero advirtió que es un indicador indirecto: «El dato concreto es el estudio de los componentes, no del ph». Insistió en completar toda la batería de análisis antes de emitir un informe que garantice que no hay elementos que afecten la salud.",
-    "El ministro también se refirió a lo ocurrido el domingo, cuando parte de los diques de contención se habría rebalsado por la creciente del arroyo. Aseguró que el material líquido y el suelo afectados en el cauce ya habían sido removidos, y pidió respetar las recomendaciones vigentes mientras continúa la evaluación."
-   ],
-   "arte": "petroleo",
-   "tema": "PECOM"
-  },
-  {
-   "id": "clementina-patagonica-drones",
-   "fecha": "2026-12-14T23:06:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Crean una plataforma gratuita para procesar y compartir relevamientos con drones",
-   "bajada": "Se llama Clementina Patagónica y fue impulsada por un investigador del CONICET en el IBIOMAR, con apoyo del CCT CONICET-CENPAT.",
-   "cuerpo": [
-    "Martín Brogger, investigador del CONICET en el Instituto de Biología de Organismos Marinos (IBIOMAR), creó Clementina Patagónica, un proyecto que pone a disposición de la comunidad científica y de otros usuarios de drones recursos informáticos de acceso gratuito.",
-    "Muchos operadores logran imágenes de buena calidad pero no tienen las computadoras, los programas o el tiempo para procesarlas. La plataforma ofrece infraestructura de alta capacidad para generar productos como ortomosaicos y modelos digitales, útiles en investigaciones científicas y estudios ambientales.",
-    "Funciona como un entorno online multiusuario con mapas interactivos, donde cada persona puede cargar, ordenar y georreferenciar sus vuelos y consultar los de otros equipos. Brogger explicó que la idea es \"reducir las dificultades técnicas y económicas\" entre la obtención de las imágenes y su uso.",
-    "La iniciativa cuenta con el apoyo de la Fundación Azara, la Universidad Maimónides, la Fundación ProyectoSub y el CCT CONICET-CENPAT."
-   ],
-   "arte": "mar",
-   "tema": "Ciencia"
-  },
-  {
-   "id": "cosi-golazo-colon-madryn",
-   "fecha": "2026-12-14T23:06:23-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Cosi, autor del gol aurinegro: \"Fue uno de los mejores goles de mi carrera\"",
-   "bajada": "El volante de Deportivo Madryn habló del 1-1 ante Colón en Santa Fe y de la revancha que se juega en Puerto Madryn.",
-   "cuerpo": [
-    "Julián Cosi convirtió el gol del empate de Deportivo Madryn ante Colón de Santa Fe en la ida de la final del Reducido. Sobre ese tanto dijo: \"Sin dudas fue uno de los mejores goles de mi carrera, ni en mis mejores sueños hubiese soñado eso\".",
-    "Contó que vio el arco de reojo, aprovechó su perfil y abrió el pie para definir, y destacó la asistencia de su compañero: \"Me la dejó para que solo patee, también es mérito de él\".",
-    "Sobre el partido, reconoció que el primer tiempo fue complicado: \"Colón mostró la jerarquía y las individualidades que tienen\". En el complemento, el equipo corrigió aspectos y cambió la imagen. Dijo que el entrenador, Luis García, se enojó por el rendimiento inicial: \"Nosotros no llegamos a la final para dar esa clase de imagen\".",
-    "El gol tuvo además un sentido especial: Cosi fue papá la semana pasada. De cara a la revancha en Puerto Madryn, advirtió que será un partido parejo y que abrir rápido el marcador sería el escenario ideal."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "comodoro-pecom-denuncia-federal-ambiental",
-   "fecha": "2026-12-14T22:06:48-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Denuncian ante la Justicia federal a PECOM y a funcionarios por el derrame al arroyo La Mata",
-   "bajada": "Abogados Ambientalistas pidieron que intervenga la Fiscalía Federal de Comodoro y cuestionaron el control ambiental sobre la planta.",
-   "cuerpo": [
-    "La organización Abogados Ambientalistas denunció a PECOM y a funcionarios responsables del control ambiental ante la Fiscalía Federal de Comodoro Rivadavia por el derrame que llegó al arroyo La Mata y al mar. Pidió además ser querellante.",
-    "Según Fabián Maggi, del área legal de la entidad, por la ubicación sobre la costa y la posibilidad de que las sustancias alcancen aguas de jurisdicción nacional, el caso debe tramitar en la Justicia federal desde el inicio, en paralelo a las causas provinciales en Chubut.",
-    "La denuncia invoca la Ley 24.051 de Residuos Peligrosos, que prevé penas de dos a seis años de prisión cuando no hay fallecimientos, y apunta a directivos de la empresa. También cuestiona que la planta careciera de algunas habilitaciones y la falta de difusión pública de los monitoreos."
-   ],
-   "arte": "petroleo",
-   "tema": "PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
