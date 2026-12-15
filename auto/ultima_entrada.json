@@ -1,108 +1,67 @@
 {
  "notas": [
   {
-   "id": "trelew-alivio-fiscal-2027-comercios",
+   "id": "rada-tilly-restriccion-mar-muestreos",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Calidad del agua",
+   "titulo": "Rada Tilly mantiene la restricción para ingresar al mar hasta conocer nuevos muestreos",
+   "bajada": "Los análisis de los últimos días muestran una evolución favorable, pero los resultados de las nuevas muestras llegarán recién el fin de semana.",
+   "cuerpo": [
+    "Como medida preventiva, sigue vigente la restricción de ingreso al mar en Rada Tilly. La Secretaría de Ambiente y Control del Desarrollo Sustentable explicó que los estudios recientes mostraron una evolución favorable en los parámetros medidos, aunque aguarda otros análisis complementarios para evaluar el escenario completo.",
+    "Las lluvias de los últimos días elevaron el caudal del arroyo La Mata, que superó la capacidad de los diques de contención y siguió por su cauce natural. Antes del desborde, los diques ya habían sido vaciados de los líquidos originados en el incidente en PECOM y se había avanzado en el retiro de parte del suelo afectado.",
+    "A raíz de las precipitaciones se sumaron muestreos de agua de mar en cuatro puntos clave. Los resultados estarán disponibles el próximo fin de semana y, hasta entonces, el organismo continuará informando a la comunidad según lo que arrojen los análisis."
+   ],
+   "foto": "agua",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/rada-tilly-restriccion-mar-nuevos-muestreos-lluvias.html"
+  },
+  {
+   "id": "abel-amaya-inmueble-viviendas-apoyo",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Discapacidad",
+   "titulo": "Comodoro recuperó un inmueble en Abel Amaya para viviendas con apoyo y un Banco Ortopédico",
+   "bajada": "Tras un proceso judicial, el Municipio recuperó el terreno y la construcción, que se destinarán a personas con discapacidad.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia recuperó un inmueble del barrio Abel Amaya luego de completar las instancias judiciales. Se restituyeron tanto el terreno, que pertenece a las tierras fiscales municipales, como la construcción existente.",
+    "El secretario de Ordenamiento Territorial, Bruno Hernández, explicó que el próximo paso es traspasar el espacio a la Secretaría de Desarrollo Humano y Familia, al área de Discapacidad. La casa tiene dos habitaciones con baño cada una, un taller y un sector tipo galpón. El pliego para la remodelación se publicó el viernes pasado y calculan unos tres meses para tenerlo listo.",
+    "La secretaria de Desarrollo Humano y Familia, Julieta Miranda, detalló que se pondrán en funcionamiento dos viviendas con apoyo para personas con discapacidad que no cuentan con redes afectivas y necesitan acompañamiento las 24 horas. El galpón albergará el Banco Municipal Ortopédico."
+   ],
+   "foto": "barrio",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/comodoro-rivadavia-abel-amaya-viviendas-apoyo-24-horas-tres-meses.html"
+  },
+  {
+   "id": "ingresos-brutos-chubut-suba-mayorista",
    "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Alivio fiscal",
-   "lugar": "lead",
-   "titulo": "Merino anunció alivio fiscal para comercios y pymes de Trelew desde enero de 2027",
-   "bajada": "El paquete incluye 20% de descuento en Ingresos Brutos y 15% en Seguridad e Higiene para quienes estén al día, además de exenciones para la industria y la logística.",
+   "ciudad": "Provincia",
+   "tema": "Ingresos Brutos",
+   "titulo": "Un informe ubica a Chubut entre las provincias con mayor suba de Ingresos Brutos al comercio mayorista",
+   "bajada": "La carga efectiva del impuesto creció 49,6% en el comercio mayorista del país entre 2010 y 2026, según un estudio del IARAF para la Cámara Argentina de Comercio y Servicios.",
    "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, presentó un paquete de medidas tributarias para reducir la presión fiscal sobre comerciantes, emprendedores y pymes. La iniciativa se organiza en dos ejes: Alivio Fiscal 2027 y Promoción de Inversiones Industriales y Logísticas.",
-    "Para los contribuyentes que estén al día, se prevé un 20% de descuento en Ingresos Brutos y un 15% en la Tasa de Seguridad e Higiene. También se eliminaría el componente B de la Tasa de Residuos para los comercios, se bonificaría al 100% la habilitación de nuevos locales y se condonarían todos los intereses de deudas anteriores a octubre de 2026, que podrán saldarse al contado o en hasta 24 cuotas sin interés.",
-    "El segundo eje propone eximir de Ingresos Brutos a las empresas productivas del Parque Industrial y, por tiempo indefinido, de Ingresos Brutos y Seguridad e Higiene a las que se radiquen en el futuro Distrito Logístico, un proyecto que ya tiene la escritura firmada y avanza hacia el llamado a licitación.",
-    "Las medidas serán enviadas al Concejo Deliberante como proyecto de ordenanza, con la meta de que rijan desde el 1 de enero de 2027."
+    "Un relevamiento del Instituto Argentino de Análisis Fiscal (IARAF) para la Cámara Argentina de Comercio y Servicios indica que la carga efectiva de Ingresos Brutos sobre las ventas netas de IVA subió 49,6% en el comercio mayorista y 41,5% en el minorista entre 2010 y 2026. La alícuota efectiva promedio pasó de 2,62% a 3,92% en el canal mayorista y de 2,71% a 3,83% en el minorista.",
+    "Chubut, Río Negro y Jujuy aplicaron los mayores incrementos del país, con subas de entre 2,8 y 3,7 puntos porcentuales en la venta mayorista de alimentos. El informe no detalla las alícuotas vigentes en cada jurisdicción.",
+    "En 2026, las alícuotas efectivas oscilan entre 2% y 5,5% según la provincia. Formosa, Santiago del Estero y San Juan mantuvieron su presión fiscal sin cambios en todo el período, y San Luis redujo la carga para las empresas grandes."
    ],
-   "foto": "comercio",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-14-18-18-0-merino-anuncio-medidas-de-alivio-fiscal-para-comerciantes-emprendedores-y-pymes-de-trelew"
-  },
-  {
-   "id": "esquel-altos-de-la-cascada-pavimento",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Obras en Esquel",
-   "titulo": "Esquel proyecta cordón cuneta y pavimento para la subida al barrio Altos de la Cascada",
-   "bajada": "El anteproyecto abarca 524 metros de calle en seis cuadras y prevé 180 días de obra.",
-   "cuerpo": [
-    "La Municipalidad de Esquel elaboró un anteproyecto para construir cordón cuneta y pavimento en la subida al barrio Altos de la Cascada. La intervención alcanzaría 524 metros de calle, repartidos en seis cuadras, con una superficie de 3.527 metros cuadrados y un plazo previsto de 180 días corridos.",
-    "Los trabajos incluyen 1.049 metros de cordón cuneta de hormigón en ambas manos, tres badenes en las bocacalles y la pavimentación de toda la calzada, con siete metros de ancho y sobreanchos en las curvas para el cruce de vehículos grandes, como camiones recolectores y autobombas.",
-    "La obra se haría en dos etapas, que podrán licitarse y ejecutarse por separado: primero el cordón cuneta y los badenes, y luego el movimiento de suelo, las bases y subbases granulares y la carpeta asfáltica.",
-    "El diseño busca optimizar costos con materiales disponibles en Esquel. Antes de licitar, deberá hacerse un estudio de suelo para definir los espesores del pavimento."
-   ],
-   "foto": "obra",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-13-20-7-0-el-municipio-proyecta-obra-de-cordon-cuneta-y-pavimento-para-la-subida-al-barrio-altos-de-la-cascada"
-  },
-  {
-   "id": "trelew-don-bosco-robo-salita-porton",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Inseguridad barrial",
-   "titulo": "Robaron el portón y dos tramos de rejas del centro de salud del barrio Don Bosco de Trelew",
-   "bajada": "Vecinos piden al menos una cámara de seguridad para proteger la salita, que atiende a familias de toda la zona.",
-   "cuerpo": [
-    "Delincuentes se llevaron el portón de acceso y dos paños laterales de rejas del centro de salud del barrio Don Bosco, en Trelew. El hecho generó malestar entre los vecinos.",
-    "La vecina Silvina Cabrera hizo público el episodio y advirtió que no es un caso aislado: según contó, hay una seguidilla de robos que afecta tanto a instituciones como a viviendas del barrio. Dijo que muchos vecinos ya ni denuncian porque creen que no recuperarán lo robado, aunque consideró importante visibilizar lo ocurrido.",
-    "Tras el robo, el predio sanitario quedó vulnerable, por lo que los vecinos reclaman con urgencia que se instale al menos una cámara de seguridad. El pedido apunta a proteger los edificios públicos, en especial la salita barrial a la que acuden a diario familias de toda la zona."
-   ],
-   "foto": "hospital",
-   "arte": "noche",
-   "origen": "https://www.madrynahora.com/chubut/indignacion-en-trelew-robaron-el-porton-y-dos-tramos-de-rejas-del-centro-de-salud-del-barrio-don-bosco/"
-  },
-  {
-   "id": "deportivo-madryn-entradas-final-colon",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn vende desde el martes las entradas para la final de vuelta ante Colón",
-   "bajada": "El partido por el ascenso a la Liga Profesional será el sábado 19 en el Abel Sastre; las entradas se retiran en la sede social.",
-   "cuerpo": [
-    "El Club Social y Deportivo Madryn informó que desde este martes se venderán las entradas para la revancha de la final por el ascenso a la Liga Profesional frente a Colón de Santa Fe, que se jugará el sábado 19 de diciembre en el estadio Abel Sastre.",
-    "La venta será en la sede social del club, en avenida Roca 516, de martes a viernes, en dos turnos: de 9 a 12 y de 16 a 20. El sábado, además, habrá entradas en las boleterías del estadio desde las 10.",
-    "Tras el empate 1 a 1 en la ida, la serie quedó abierta y en la ciudad crece la expectativa por una definición que puede llevar por primera vez al Aurinegro a la máxima categoría del fútbol argentino. Entre los hinchas se repite una frase: \"Faltan 90 minutos\"."
-   ],
-   "foto": "hinchada",
-   "arte": "cancha",
-   "origen": "https://canal12web.com/deportivo-madryn-pone-a-la-venta-las-entradas-para-la-final-ante-colon/"
-  },
-  {
-   "id": "madryn-colegio-medico-osde-sin-convenio",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Colegio Médico y OSDE",
-   "titulo": "Conflicto con OSDE en Puerto Madryn: sin convenio, sin diálogo y sin propuesta después de 40 días",
-   "bajada": "La presidenta del Colegio Médico dijo que la prepaga no tiene un interlocutor y que los afiliados se atienden con reintegro.",
-   "cuerpo": [
-    "El conflicto entre el Colegio Médico de Puerto Madryn y OSDE cumple unos 40 días sin avances ni instancias de negociación, según confirmó la presidenta de la entidad, Claudia Carcacha. Aseguró que no hay convenio vigente ni un representante de la empresa que acerque una propuesta formal.",
-    "\"La mesa del Colegio Médico siempre estuvo abierta y se mantiene abierta, pero hoy no hay un interlocutor que nos dé respuestas\", sostuvo la dirigente.",
-    "Mientras tanto, los profesionales atienden a los afiliados con la modalidad de reintegro. Carcacha explicó que \"no es que la gente está sin atención\", pero advirtió que con el paso del tiempo el mecanismo se vuelve insuficiente para los pacientes.",
-    "La médica planteó, tras participar en un congreso en Buenos Aires junto a integrantes de la comisión directiva y de la Federación Médica del Chubut, que la problemática excede a Puerto Madryn."
-   ],
-   "foto": "medico",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/sin-convenio-vigente-ni-propuesta-de-osde-en-puerto-madryn/"
+   "foto": "banco",
+   "arte": "banco",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/14/ingresos-brutos-subio-casi-50-en-el-comercio-mayorista-entre-2010-y-2026/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428790/economia/paquete_de_alivio_fiscal_para_comerciantes_emprendedores_y_pymes",
-  "https://www.diariojornada.com.ar/428772/genero/una_joven_fue_asesinada_por_su_novia_despues_de_su_cumpleanos",
-  "https://www.diariojornada.com.ar/428743/internacional/israel_aprobo_una_investigacion_independiente_sobre_el_ataque_de_hamas",
-  "https://www.diariojornada.com.ar/428766/economia/el_credito_prendario_en_autos_0km_alcanzo_el_mayor_nivel_del_ano",
-  "https://www.adnsur.com.ar/sociedad/caleta-cordova-inaugura-su-paseo-gastronomico-de-foodtrucks-y-lanza-la-temporada-de-verano-2026-2027_a6b202e3020e1bbe464179c8d",
-  "https://www.elchubut.com.ar/policiales/2026-12-14-19-28-0-utilitario-se-estrello-contra-un-semaforo-frente-a-una-comisaria",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-14-10-14-0-cientifico-del-cenpat-creo-una-plataforma-gratuita-y-colaborativa-para-facilitar-el-procesamiento-de-relevamientos-con-drones",
-  "https://www.eldiarioweb.com/2026/12/rio-negro-ya-produce-el-70-del-maiz-que-consume/",
-  "https://www.eldiarioweb.com/2026/12/molina-quiere-volver-a-repetir/",
-  "https://www.eldiarioweb.com/2026/12/formula-de-neuquinidad/",
-  "https://www.eldiarioweb.com/2026/12/cuando-el-bullying-te-empuja-al-suicidio/",
-  "https://canal12web.com/faltan-90-minutos-la-ilusion-de-los-hinchas-de-madryn-entre-la-euforia-y-la-cautela/",
-  "https://canal12web.com/horoscopo-semanal-llega-una-semana-de-oportunidades-expansion-y-reconocimiento/",
-  "https://cholilaonline.ar/2026/12/merino-anuncio-medidas-de-alivio-fiscal-para-comerciantes-emprendedores-y-pymes-de-trelew.html",
-  "https://cholilaonline.ar/2026/12/trelew-prepara-descuentos-comercios.html",
-  "https://cholilaonline.ar/2026/12/proteccion-costera-de-playa-union-plan-galina.html",
-  "https://cholilaonline.ar/2026/12/repavimentacion-esquel-carpeta-asfaltica-accesos-avenidas.html"
+  "https://www.diariojornada.com.ar/428791/deportes/comienza_la_venta_de_entradas_para_la_final_ante_colon",
+  "https://www.diariojornada.com.ar/428757/economia/inflacion_que_proyectan_las_consultoras_para_noviembre",
+  "https://www.diariojornada.com.ar/428752/economia/caputo_se_reunira_con_bessent_en_la_cumbre_del_g20",
+  "https://www.diariojornada.com.ar/428787/espectaculos/ca7riel__paco_amoroso_milo_j_y_fito_paez_entre_los_nominados",
+  "https://www.opisantacruz.com.ar/2026/12/14/concretaron-en-rio-grande-el-primer-doble-operativo-de-ablacion-en-la-isla/",
+  "https://www.elchubut.com.ar/esquel/2026-12-13-20-6-0-esquel-lab-presenta-proyectos-de-emprendedores-locales",
+  "https://www.eldiarioweb.com/2026/12/cipolletti-hizo-historia-y-vuelve-a-la-primera-nacional-despues-de-25-anos/",
+  "https://canal12web.com/te-perdono-por-haberme-robado-a-mi-hermano-el-desgarrador-pedido-de-belen-gatica/",
+  "https://canal12web.com/luciano-nakis-gano-las-elecciones-y-sera-el-nuevo-presidente-de-independiente/",
+  "https://cholilaonline.ar/2026/12/comodoro-rivadavia-confirman-condena-por-11-abusos-pero-bajan-la-pena-de-16-a-10-anos.html",
+  "https://cholilaonline.ar/2026/12/esquel-lab-18-proyectos-oferta-turistica-estacionalidad.html"
  ]
 }
