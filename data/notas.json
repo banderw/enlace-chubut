@@ -77,6 +77,83 @@
  ],
  "notas": [
   {
+   "id": "comodoro-km17-operativo-cercos-gas",
+   "fecha": "2026-12-15T13:07:42-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Tensión en Kilómetro 17 de Comodoro por un operativo para correr cercos por la red de gas",
+   "bajada": "Hubo dos detenidos y un vecino se encadenó y se roció con combustible. El Municipio aclaró que no se demolerán viviendas.",
+   "cuerpo": [
+    "Hubo momentos de tensión en el barrio Kilómetro 17 de Comodoro Rivadavia durante un operativo municipal para remover cercos que avanzan sobre la línea de mensura, necesario para la obra de la red de gas natural. El procedimiento derivó en forcejeos con la Policía y dos personas detenidas.",
+    "Vecinos del sector denunciaron que no hubo diálogo previo ni se exhibió una orden judicial. Uno de ellos se encadenó y se roció con nafta para evitar que derribaran su reja, y dijo que en reuniones anteriores les habían asegurado que el tendido pasaría por el margen opuesto. \"Nosotros queremos el gas, pero no a costa de que te tengan que tirar media casa o un portón\", expresó. Otra vecina pidió abrir una mesa de diálogo para evitar una tragedia.",
+    "El secretario de Control Operativo municipal, Miguel Gómez, explicó que la medida responde a una disposición del área de Ordenamiento Territorial para liberar la traza pública. Descartó que se vayan a demoler viviendas o afectar terrenos privados y precisó que la intervención alcanza solo al corrimiento de cinco cercos perimetrales avanzados sobre la línea municipal."
+   ],
+   "arte": "ciudad",
+   "tema": "Gas natural"
+  },
+  {
+   "id": "rawson-navidad-luces-municipalidad",
+   "fecha": "2026-12-15T13:07:41-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson ya luce su ambientación navideña con luces y un paseo en la plaza",
+   "bajada": "La Municipalidad estrenó decoraciones y un paseo de luces que ya recorren familias y visitantes.",
+   "cuerpo": [
+    "Rawson comenzó a vivir el espíritu de la Navidad con la instalación de decoraciones y luces en distintos espacios de la ciudad. La Municipalidad luce adornos dorados, guirnaldas, moños y un árbol navideño.",
+    "En la plaza cercana se montó además un paseo navideño de luces que ya es disfrutado por vecinos y vecinas, que se acercan a recorrerlo y a sacarse fotografías en el marco de las celebraciones de diciembre."
+   ],
+   "arte": "noche",
+   "tema": "Navidad"
+  },
+  {
+   "id": "vocal-austral-austral-fest-aloe",
+   "fecha": "2026-12-15T13:07:40-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Vocal Austral prepara el Austral Fest y Aloe celebra su primer año en Madryn",
+   "bajada": "Habrá dos noches de música en Ópera Rock: el viernes 18 y el domingo 20 de diciembre.",
+   "cuerpo": [
+    "Vocal Austral, el coro masculino de Puerto Madryn que cumple nueve años, realizará la segunda edición del Austral Fest el viernes 18 de diciembre en Ópera Rock (9 de Julio 254). Las puertas abren a las 20 y el show empieza a las 20:30.",
+    "Participarán el ballet de danzas folclóricas El Pampero, la pareja de tango Marcela Aroz y Agustín Salgado, Patagonia y Danza y el coro de la UNPSJB, dirigido por Alejandro Avellaneda. Vocal Austral presentará tres bloques con rock nacional, folclore, gospel, jazz y negro spirituals. \"Queremos hacer tipo un fiestón\", dijo su directora, Patricia Olguín.",
+    "Las entradas cuestan $15.000 y se consiguen por las redes del coro, con sus integrantes o al (280) 472-4174.",
+    "El domingo 20 a las 20, en el mismo lugar, Aloe Espacio de Arte celebrará su primer aniversario con una muestra anual en la que los alumnos de canto, guitarra, piano, violín, batería y otros talleres subirán al escenario."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
+   "id": "madryn-cerca-200-cuadras-pavimento",
+   "fecha": "2026-12-15T13:07:39-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Sastre: Puerto Madryn ya está cerca de las 200 cuadras de pavimento",
+   "bajada": "El intendente anticipó nuevas cuadras en Pujol II y 31 de Enero, la remodelación del Parque de la Ciudad y la regularización de Nueva Chubut.",
+   "cuerpo": [
+    "El intendente de Puerto Madryn, Gustavo Sastre, destacó el avance del plan de pavimentación que se hace junto con los vecinos: \"Debemos haber superado, y si no estamos muy cerquita, las 200 cuadras\", afirmó.",
+    "Actualmente hay trabajos en las calles Río Negro, Espora, Flaco y San José, y próximamente comenzarán nuevas cuadras en los barrios Pujol II y 31 de Enero. El programa se ejecuta tanto con el sistema mixto como en articulación con el Gobierno provincial.",
+    "Sobre el Parque de la Ciudad, explicó que el Municipio finaliza los trámites administrativos para iniciar las obras de infraestructura, en particular las redes de agua y energía eléctrica. Respecto de los circos y parques de diversiones que suelen instalarse allí, dijo que se analizará cada caso para que no interfieran con los trabajos.",
+    "Sastre también anticipó que los integrantes de la Unidad Ejecutora se conocerán en los próximos días y que avanzan las negociaciones con la firma San Miguel para regularizar la situación de las tierras donde está el barrio Nueva Chubut."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Madryn"
+  },
+  {
+   "id": "moreira-iv-red-agua-97-conexiones",
+   "fecha": "2026-12-15T13:07:38-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew inicia la red de agua potable del barrio Moreira IV con 97 conexiones",
+   "bajada": "La obra, de más de 160 millones de pesos, se financia con el Plan Galina y tiene un plazo de 120 días.",
+   "cuerpo": [
+    "La Municipalidad de Trelew comenzará la construcción de una red de agua potable en el barrio Moreira IV. El proyecto contempla 805 metros lineales de cañerías y 97 conexiones domiciliarias.",
+    "La obra está en instancia de acta de inicio y la ejecutará la empresa Naturbau S.A., con un monto contractual de $160.157.396,89 y un plazo estimado de 120 días corridos. Se financia a través del Plan Galina.",
+    "Los trabajos incluyen el tendido de cañerías, las conexiones a cada casa y 12 válvulas para empalmar con la red existente. Antes de habilitar el servicio se harán las pruebas hidráulicas necesarias para verificar el funcionamiento del sistema.",
+    "La intervención se enmarca en los convenios entre el Municipio y el Gobierno del Chubut para ampliar los servicios básicos en los barrios Moreira III y IV."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Trelew"
+  },
+  {
    "id": "madryn-regional-1-bomberos-22-egresados",
    "fecha": "2026-12-15T12:08:00-03:00",
    "sec": "ultimas",
@@ -1295,81 +1372,6 @@
    ],
    "arte": "ciudad",
    "tema": "Policiales"
-  },
-  {
-   "id": "comodoro-choque-rivadavia-malvinas-alcoholemia",
-   "fecha": "2026-12-14T17:07:11-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: choque en Rivadavia y Malvinas con una mujer hospitalizada y un conductor con alcoholemia positiva",
-   "bajada": "Una camioneta y un auto chocaron el domingo a la mañana; ninguno tenía seguro obligatorio y ambos vehículos quedaron secuestrados.",
-   "cuerpo": [
-    "Una camioneta Ford Ranger y un Volkswagen Fox chocaron el domingo cerca de las 8 en la intersección de avenida Rivadavia y Malvinas, en Comodoro Rivadavia. La conductora del Fox, de 54 años, tenía dolores en el pecho y fue trasladada al Hospital Regional en una ambulancia del 107.",
-    "El conductor de la camioneta, de 31 años, y sus acompañantes no tenían lesiones. Tránsito Municipal le hizo el test de alcoholemia y dio 0,85 gramos por litro de sangre. Además, ninguno de los dos vehículos tenía el seguro obligatorio, por lo que se labraron las actas de infracción.",
-    "La Ford Ranger fue llevada con grúa al corralón municipal y el Fox quedó secuestrado en dependencias policiales. El impacto arrancó dos bolardos y rompió un sector de la vereda. Trabajaron la Comisaría Seccional Segunda, Tránsito, Criminalística y Defensa Civil."
-   ],
-   "arte": "ciudad",
-   "tema": "Tránsito"
-  },
-  {
-   "id": "ecocentro-madryn-cierre-diciembre",
-   "fecha": "2026-12-14T17:07:10-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Ecocentro de Puerto Madryn cerrará del 16 de diciembre al 1 de enero",
-   "bajada": "Solo abrirá por la mañana en los días en que haya arribos de cruceros a la ciudad.",
-   "cuerpo": [
-    "El Ecocentro Puerto Madryn informó su esquema especial para la segunda quincena de diciembre y el inicio del año: permanecerá cerrado al público desde este miércoles 16 de diciembre y hasta el 1 de enero inclusive.",
-    "La única excepción serán las jornadas con cruceros programados en el puerto, cuando habilitará sus recorridos en el turno mañana.",
-    "Residentes y turistas que quieran visitarlo deberán tener en cuenta este cronograma antes de ir."
-   ],
-   "arte": "mar",
-   "tema": "Temporada"
-  },
-  {
-   "id": "playa-union-escollera-ultimos-60-metros",
-   "fecha": "2026-12-14T17:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Playa Unión: quedan 60 metros para completar los 355 de la escollera contra la erosión",
-   "bajada": "La primera etapa de la obra de protección costera del Plan Galina avanza con tres frentes de trabajo simultáneos.",
-   "cuerpo": [
-    "El Gobierno del Chubut, a través de la Secretaría de Infraestructura, Energía y Planificación, trabaja en la protección costera de Playa Unión para frenar el desgaste que provoca el mar sobre la playa y la infraestructura urbana.",
-    "Sobre la costa se ejecutan los últimos 60 metros de talud, con los que la escollera llegará a los 355 metros proyectados. Es la estructura central de la obra, ya que recibe el impacto del oleaje y disipa su energía antes de que llegue a tierra.",
-    "En paralelo avanza el hormigón de limpieza, que nivela el terreno, y sobre esa base se levanta el murete que bordeará las veredas y se empalmará con el de la rambla actual, para formar un frente costero continuo. La producción de piedra en cantera sostiene el ritmo de toda la obra."
-   ],
-   "arte": "playa",
-   "tema": "Playa Unión"
-  },
-  {
-   "id": "paso-de-indios-strobl-herrero-bisabuelo",
-   "fecha": "2026-12-14T16:07:14-03:00",
-   "sec": "ultimas",
-   "ciudad": "Paso de Indios",
-   "titulo": "En el aniversario de Paso de Indios, dos hermanos de Madryn se reencontraron con la historia de su bisabuelo herrero",
-   "bajada": "Luciana y Luis Strobl visitaron el monumento al herrero Teodoro Strobl, uno de los primeros pobladores del pueblo.",
-   "cuerpo": [
-    "En el 90º aniversario de Paso de Indios, Luciana y Luis Strobl, de Puerto Madryn, visitaron el lugar donde su bisabuelo alemán, el herrero Teodoro Strobl, echó raíces. Al pueblo se lo conocía como \"la Herrería\" porque era parada obligada para quienes viajaban entre la Costa y la Cordillera; en 2013 se inauguró el Monumento al Herrero en el acceso.",
-    "El encuentro fue impulsado por la responsable de Turismo local, Griselda Barreña, que trabaja en poner en valor la historia y la cultura del pueblo. Los hermanos, cuarta generación de la familia, posaron junto al yunque original, fueron recibidos en el Concejo Deliberante por el intendente Héctor Eduardo Méndez y recibieron un reconocimiento del gobernador Ignacio Torres durante el acto.",
-    "Luciana es psicóloga y Luis, herrero independiente: se acercó al oficio antes de conocer la historia de su bisabuelo, que descubrió al investigar sus raíces."
-   ],
-   "arte": "meseta",
-   "tema": "Paso de Indios"
-  },
-  {
-   "id": "comodoro-egresos-jardines-maternales-cpb",
-   "fecha": "2026-12-14T16:07:13-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro cerró el año de los jardines maternales de los CPB Isidro Quiroga y 30 de Octubre",
-   "bajada": "Egresaron 12 chicos de sala de 2 años en cada centro, con acompañamiento del Programa de Neurodesarrollo.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Desarrollo Humano y Familia, realizó este lunes los actos de cierre de año de los jardines maternales de los Centros de Promoción Barrial de los barrios Isidro Quiroga y 30 de Octubre.",
-    "En el CPB Isidro Quiroga, que suma más de tres décadas de trabajo continuo, egresaron 12 niños de la sala de 2 años. En el CPB 30 de Octubre también se celebró el egreso de otros 12, junto a las familias.",
-    "En ambos espacios trabaja el Programa de Neurodesarrollo, de acceso gratuito y orientado a la detección temprana, el tratamiento y el acompañamiento a las familias. Desde el CPB 30 de Octubre destacaron que contar con un diagnóstico apenas ingresan al jardín permite que los chicos lleguen al sistema educativo provincial con una evaluación previa."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
