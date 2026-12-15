@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "clementina-patagonica-drones",
+   "fecha": "2026-12-14T23:06:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Crean una plataforma gratuita para procesar y compartir relevamientos con drones",
+   "bajada": "Se llama Clementina Patagónica y fue impulsada por un investigador del CONICET en el IBIOMAR, con apoyo del CCT CONICET-CENPAT.",
+   "cuerpo": [
+    "Martín Brogger, investigador del CONICET en el Instituto de Biología de Organismos Marinos (IBIOMAR), creó Clementina Patagónica, un proyecto que pone a disposición de la comunidad científica y de otros usuarios de drones recursos informáticos de acceso gratuito.",
+    "Muchos operadores logran imágenes de buena calidad pero no tienen las computadoras, los programas o el tiempo para procesarlas. La plataforma ofrece infraestructura de alta capacidad para generar productos como ortomosaicos y modelos digitales, útiles en investigaciones científicas y estudios ambientales.",
+    "Funciona como un entorno online multiusuario con mapas interactivos, donde cada persona puede cargar, ordenar y georreferenciar sus vuelos y consultar los de otros equipos. Brogger explicó que la idea es \"reducir las dificultades técnicas y económicas\" entre la obtención de las imágenes y su uso.",
+    "La iniciativa cuenta con el apoyo de la Fundación Azara, la Universidad Maimónides, la Fundación ProyectoSub y el CCT CONICET-CENPAT."
+   ],
+   "arte": "mar",
+   "tema": "Ciencia"
+  },
+  {
+   "id": "cosi-golazo-colon-madryn",
+   "fecha": "2026-12-14T23:06:23-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Cosi, autor del gol aurinegro: \"Fue uno de los mejores goles de mi carrera\"",
+   "bajada": "El volante de Deportivo Madryn habló del 1-1 ante Colón en Santa Fe y de la revancha que se juega en Puerto Madryn.",
+   "cuerpo": [
+    "Julián Cosi convirtió el gol del empate de Deportivo Madryn ante Colón de Santa Fe en la ida de la final del Reducido. Sobre ese tanto dijo: \"Sin dudas fue uno de los mejores goles de mi carrera, ni en mis mejores sueños hubiese soñado eso\".",
+    "Contó que vio el arco de reojo, aprovechó su perfil y abrió el pie para definir, y destacó la asistencia de su compañero: \"Me la dejó para que solo patee, también es mérito de él\".",
+    "Sobre el partido, reconoció que el primer tiempo fue complicado: \"Colón mostró la jerarquía y las individualidades que tienen\". En el complemento, el equipo corrigió aspectos y cambió la imagen. Dijo que el entrenador, Luis García, se enojó por el rendimiento inicial: \"Nosotros no llegamos a la final para dar esa clase de imagen\".",
+    "El gol tuvo además un sentido especial: Cosi fue papá la semana pasada. De cara a la revancha en Puerto Madryn, advirtió que será un partido parejo y que abrir rápido el marcador sería el escenario ideal."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
    "id": "comodoro-pecom-denuncia-federal-ambiental",
    "fecha": "2026-12-14T22:06:48-03:00",
    "sec": "cuenca",
@@ -1319,36 +1351,6 @@
    ],
    "arte": "ciudad",
    "tema": "Videovigilancia"
-  },
-  {
-   "id": "guardavidas-playa-union-charlas-jardines",
-   "fecha": "2026-12-14T02:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Guardavidas de Playa Unión dieron charlas de prevención en jardines de infantes",
-   "bajada": "Visitaron el Jardín Nº 459 de Playa Unión y el Jardín La Casona, de Rawson, para enseñar cuidados en el mar y la playa.",
-   "cuerpo": [
-    "Los guardavidas Valentina Castaño y Mauro Triviño visitaron el Jardín de Infantes Nº 459 del barrio 3 de Abril, en Playa Unión, y el Jardín La Casona, de Rawson, donde realizaron actividades de prevención y concientización con los niños.",
-    "En los encuentros explicaron en qué consiste el trabajo de los guardavidas y dieron recomendaciones para disfrutar del mar y la playa de manera segura.",
-    "La iniciativa busca promover desde edades tempranas una cultura de prevención y cuidado, en especial frente a los riesgos del ambiente marítimo."
-   ],
-   "arte": "playa",
-   "tema": "Verano en Playa Unión"
-  },
-  {
-   "id": "burgoa-unidad-pj-no-fue-entre-todos",
-   "fecha": "2026-12-14T02:07:17-03:00",
-   "sec": "politica",
-   "ciudad": "28 de Julio",
-   "titulo": "Burgoa advirtió que el acuerdo de unidad en el PJ \"no fue entre todos\"",
-   "bajada": "El dirigente justicialista de 28 de Julio pidió que todos los sectores participen de las decisiones del peronismo chubutense.",
-   "cuerpo": [
-    "El dirigente justicialista de 28 de Julio Omar Burgoa planteó reparos sobre cómo se construye la unidad del peronismo en la provincia. En una publicación en redes sociales dejó entrever que el entendimiento político que se buscaba ya habría tomado forma, aunque advirtió que un acuerdo entre algunos dirigentes no alcanza para hablar de unidad.",
-    "\"Unidad de verdad habría sido si todos participamos. Si no, no es unidad. Es un simple acuerdo de algunos pocos\", expresó, y convocó a sus compañeros a contribuir a un consenso más amplio: \"Todos debemos contribuir a encontrar esa unidad. Al menos ese es mi objetivo\".",
-    "Burgoa participó de la reunión de precandidatos justicialistas realizada en Rawson, junto a Juan Pablo Luque, Dante Bowen, Nicanor Arbeletche y José Glinski, donde se empezó a trabajar en acuerdos dentro del PJ. En su mensaje no mencionó de forma directa el entendimiento entre Luque y Bowen."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
