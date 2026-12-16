@@ -1,105 +1,86 @@
 {
  "notas": [
   {
-   "id": "orgullo-mayor-plan-personas-mayores-cfi",
-   "sec": "politica",
+   "id": "luminarias-led-ruta-a26-rawson",
+   "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Adultos mayores",
-   "lugar": "lead",
-   "gacetilla": true,
-   "titulo": "Chubut fue elegida por el CFI para un plan piloto de atención integral a personas mayores",
-   "bajada": "El plan \"Orgullo Mayor\" contará con respaldo técnico y financiero del Consejo Federal de Inversiones; la provincia integra el piloto junto a Mendoza y Entre Ríos.",
+   "tema": "Obras en Rawson",
+   "titulo": "Avanza el alumbrado LED de la Ruta A26 entre los puentes Néstor Kirchner y El Elsa",
+   "bajada": "La Cooperativa de Servicios Públicos de Rawson ya colocó entre el 30 y el 40% de las luminarias previstas y prepara un corte programado para el martes 22.",
    "cuerpo": [
-    "El Gobierno del Chubut obtuvo el apoyo técnico y financiero del Consejo Federal de Inversiones para poner en marcha el Plan Integral de Personas Mayores, llamado \"Orgullo Mayor\". La provincia fue seleccionada, junto con Mendoza y Entre Ríos, como una de las únicas tres jurisdicciones del país para desarrollar esta experiencia piloto.",
-    "El miércoles, en la Casa de Gobierno de Rawson, funcionarios provinciales recibieron a una comitiva del organismo encabezada por su jefa de Gabinete, Marcela Garavano, y mantuvieron una mesa de trabajo en la que expusieron las políticas que se desarrollan para este sector.",
-    "El plan reúne acciones de la Secretaría General de Gobierno, los ministerios de Desarrollo Humano y de Educación, la Secretaría de Salud, Chubut Deportes y el Instituto Provincial de la Vivienda. Surge a partir de la Ley de Promoción Integral de las Personas Mayores y de una propuesta que la provincia elevó al CFI."
+    "La Cooperativa de Servicios Públicos de Rawson trabaja en la instalación de luminarias LED sobre la Ruta Provincial A26, en el tramo que une los puentes Néstor Kirchner y El Elsa, en Puerto Rawson. Se trata de un corredor con mucho tránsito diario y la obra apunta a mejorar la visibilidad y la seguridad vial.",
+    "Según informó la cooperativa, se encuentra en la etapa final del tendido de media tensión y en la colocación de columnas de hormigón para la red de baja tensión. Ya se montaron dos subestaciones transformadoras y se prevé instalar las otras dos en las próximas horas; después comenzará el tendido del cableado de baja tensión.",
+    "Para poner en servicio la nueva infraestructura, el martes 22 de diciembre habrá un corte programado de energía que alcanzará al Área 13, el Parque Industrial y el barrio Luis Vernet. La interrupción permitirá habilitar la línea de media tensión y empezar las pruebas de conexión."
    ],
-   "foto": "mayores",
-   "foto_url": "https://noticias.chubut.gob.ar/uploads/1797440669WhatsApp%20Image%202026-12-16%20at%2014.00.35.jpeg",
-   "arte": "ciudad",
-   "origen": "https://noticias.chubut.gob.ar/gacetilla/6025"
+   "foto": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ruta",
+   "origen": "https://www.diariojornada.com.ar/428909/magazine/avanzan_los_trabajos_de_iluminacion_de_la_ruta_a_magagna"
   },
   {
-   "id": "mercado-concentrador-madryn-abre-21-diciembre",
-   "sec": "ultimas",
+   "id": "gutierrez-casamiento-deportivo-madryn",
+   "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Puerto Madryn",
-   "lugar": "lado",
-   "titulo": "El Mercado Concentrador de Puerto Madryn abrirá el lunes 21 de diciembre",
-   "bajada": "Funcionará en dos galpones nuevos sobre la salida hacia Puerto Pirámides y comenzará con frutas y verduras frescas.",
+   "tema": "Deportivo Madryn",
+   "titulo": "Entre las dos finales, el defensor de Deportivo Madryn Alejandro Gutiérrez se casó",
+   "bajada": "El colombiano se casó el lunes en Buenos Aires y ya volvió a entrenar para la revancha del sábado ante Colón.",
    "cuerpo": [
-    "El Mercado Concentrador de Puerto Madryn abrirá sus puertas el lunes 21 de diciembre en un predio con dos galpones nuevos, ubicado sobre la salida hacia Puerto Pirámides, unos doscientos metros antes de la ex pesquera San Lorenzo. Lo confirmó Adolfo Correa, responsable de la iniciativa, quien dijo que desde el jueves estará en el lugar ultimando la logística y entrevistando postulantes para tareas de carga y descarga.",
-    "El proyecto se concretó tras descartar la ex San Lorenzo y contó con el acompañamiento del municipio. Correa afirmó que el intendente Gustavo Sastre y su equipo agilizaron las habilitaciones: \"el apoyo es impresionante\".",
-    "En esta etapa inicial no habrá locales fijos: los puestos serán espacios delimitados y numerados en el piso. Se ofrecerán frutas y verduras de chacareros de Gaiman y el Valle Inferior del Río Chubut y de productores de Villa Regina, Río Negro, con la idea de sumar rubros más adelante."
+    "El defensor colombiano de Deportivo Madryn Alejandro Gutiérrez se casó el lunes 14 en Buenos Aires con Candela Mazzone, su pareja desde hace doce años. La boda estaba prevista para el sábado 12, pero el calendario de la Primera Nacional obligó a reprogramarla porque ese día se jugaba la final de ida ante Colón, en Santa Fe.",
+    "Después de disputar ese primer partido en el estadio Brigadier López, Gutiérrez viajó a Buenos Aires para la ceremonia. Este martes regresó a Puerto Madryn y se sumó a los entrenamientos del plantel aurinegro, que ya se prepara para la revancha del sábado en el estadio Abel Sastre.",
+    "El marcador central disputará su cuarta final consecutiva por un ascenso en apenas tres años."
    ],
-   "foto": "comercio",
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-16-9-46-0-entre-una-final-y-otra-gutierrez-cumplio-el-sueno-de-casarse"
+  },
+  {
+   "id": "agenda-pyme-came-fech-chubut",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Pymes",
+   "titulo": "Dos propuestas de cámaras de Trelew y Puerto Madryn entraron en la Agenda pyme 2027 de CAME",
+   "bajada": "Impulsadas por la Federación Empresaria del Chubut, buscan separar el costo financiero de las compras con tarjeta y dar prioridad a proveedores locales en grandes proyectos.",
+   "cuerpo": [
+    "Dos iniciativas elaboradas por las cámaras empresarias de Trelew y Puerto Madryn quedaron incluidas entre las diez medidas prioritarias de la Agenda pyme 2027. La Federación Empresaria del Chubut las impulsó y la Confederación Argentina de la Mediana Empresa (CAME) entregó el documento el 15 de diciembre a la senadora Patricia Bullrich, presidenta del bloque de La Libertad Avanza.",
+    "Una de las propuestas plantea separar el costo financiero en las operaciones con tarjeta. La otra, originada en la Cámara de Industria, Comercio, Producción y Turismo de Puerto Madryn, es el Plan Nacional Puerta Cero: busca que las empresas argentinas participen desde la planificación en los grandes proyectos de energía, petróleo, gas y minería, y propone, entre otras cosas, dividir las licitaciones en tramos accesibles para una pyme.",
+    "Desde la entidad chubutense destacaron que \"que dos propuestas pensadas desde Chubut lleguen a la mesa donde se discute la agenda del país confirma que las pymes de la provincia tienen mucho para aportar\". En la reunión, Bullrich reconoció que la actividad económica atraviesa una baja y se acordó formar una mesa de trabajo permanente entre el Senado y CAME."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/precios-bajos-antes-de-las-fiestas-abre-el-mercado-concentrador.html"
+   "origen": "https://cholilaonline.ar/2026/12/proyectos-de-trelew-y-puerto-madryn-agenda-pyme.html"
   },
   {
-   "id": "corte-energia-zona-sur-madryn-transpa",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Servicios",
-   "lugar": "lado",
-   "titulo": "Cortes de energía en la zona sur de Madryn por tareas de mantenimiento de Transpa",
-   "bajada": "Servicoop desvinculó la Estación Transformadora Sur a pedido de la transportista; afecta al barrio Solana y a loteos al sur de la calle Hansen.",
-   "cuerpo": [
-    "Servicoop informó que debió desvincular la Estación Transformadora Sur de Puerto Madryn a pedido de Transpa, la empresa transportista de energía, que realiza tareas de mantenimiento en los transformadores de la estación transformadora DG. La medida afecta al barrio Solana y a los loteos y clubes ubicados al sur de la calle Hansen.",
-    "La cooperativa aclaró que estos cortes no se deben a fallas en sus instalaciones, sino que los solicita la transportista. La magnitud de la reducción de carga depende de la temperatura y de la demanda, y se esperan instrucciones de Transpa sobre cuándo cesará."
-   ],
-   "foto": "electricidad",
-   "foto_archivo": "auto/fotos_candidatas/cand-9.jpg",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-16-11-46-0-corte-de-energia-en-la-zona-sur-por-solicitud-de-transpa"
-  },
-  {
-   "id": "comodoro-cierre-festejos-navidenos-19-20-diciembre",
+   "id": "escuela-municipal-comodoro-cierre-2026",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Navidad",
-   "titulo": "Comodoro cerrará los festejos navideños con feria, desfile y Papá Noel el 19 y 20 de diciembre",
-   "bajada": "La Municipalidad prepara dos jornadas gratuitas en el Museo Ferroportuario, con cierre coral en la Catedral San Juan Bosco.",
+   "tema": "Educación",
+   "titulo": "La Escuela Municipal de Comodoro cerró el ciclo lectivo y homenajeó a su directora por su jubilación",
+   "bajada": "El acto, encabezado por Comodoro Conocimiento, reconoció a Leticia Cardoso, que deja la conducción tras jubilarse.",
    "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Cultura, organizó actividades para el sábado 19 y el domingo 20 de diciembre. De 15 a 21, el exterior del Museo Ferroportuario recibirá una feria navideña de artesanos y diseñadores locales, con un buzón para las cartas a Papá Noel.",
-    "Habrá dos presentaciones diarias del Desfile Navideño Crisálida, a las 17 y a las 18.30. El sábado, desde las 15, Papá Noel entregará golosinas; a las 18 será el espectáculo infantil \"Una Navidad en apuros\", y habrá bandas en vivo y villancicos de Sembrando Tradiciones.",
-    "El domingo a las 17, el Coro de Navidad, dirigido por Alejandro Hernández, cerrará con un concierto en la Catedral San Juan Bosco. La secretaria de Cultura, Liliana Peralta, dijo que \"la Navidad es un momento para encontrarnos\"."
+    "La Municipalidad de Comodoro Rivadavia, a través de Comodoro Conocimiento, encabezó el acto de cierre del ciclo lectivo 2026 de la Escuela Municipal. Participaron el gerente ejecutivo de la agencia, Domingo Squillace, equipos de Salud, Turismo, Medio Ambiente y Deportes, personal docente y no docente, estudiantes y familias.",
+    "La comunidad educativa rindió homenaje a la directora, Leticia Cardoso, que culmina su etapa al frente de la escuela tras acceder a su jubilación. Squillace la definió como \"un pilar fundamental\" del trabajo diario de la institución y transmitió el saludo del intendente Othar Macharashvili.",
+    "\"En un contexto económico y social complejo para la ciudad, estamos convencidos de que la educación pública y el compromiso del Estado municipal son el camino para construir un Comodoro mejor\", sostuvo el funcionario. Cardoso agradeció el acompañamiento de las familias y del equipo docente."
    ],
-   "foto": "fiesta",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/comodoro-rivadavia-tendra-una-gran-celebracion-navidena-con-feria-desfile-papa-noel-y-espectaculos-gratuitos/"
-  },
-  {
-   "id": "condena-usurpacion-predio-sala-primeros-auxilios-madryn",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Justicia",
-   "titulo": "Condenaron a un año de prisión en suspenso por usurpar un predio para una sala de primeros auxilios en Madryn",
-   "bajada": "El terreno del Parque Agroforestal estaba adjudicado a una asociación de productores desde 2015 para construir una salita y un SUM.",
-   "cuerpo": [
-    "La jueza penal Patricia Reyes condenó a un vecino de Puerto Madryn a un año de prisión en suspenso, con pautas de conducta durante dos años, por usurpar un predio del barrio Parque Agroforestal. El terreno, de más de 3.500 metros cuadrados, sobre avenida de los Agricultores y Los Almendros, había sido adjudicado en 2015 a la Asociación de Productores de la Reserva Agrícola Forestal para una sala de primeros auxilios y un salón de usos múltiples.",
-    "Según se probó en el juicio, el 11 de diciembre de 2024 el hombre ingresó al lugar, donde instaló una oficina y un taller y estacionó maquinaria pesada. También se acreditó que amenazó a integrantes de la comisión directiva entre noviembre y diciembre de ese año.",
-    "El presidente de la entidad, José López Ustariz, explicó que en el barrio viven 240 familias de forma permanente y que el centro de salud más cercano está a cuatro kilómetros."
-   ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-condenaron-a-un-hombre-por-usurpar-un-predio-destinado-a-una-sala-de-primeros-auxilios/"
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://cholilaonline.ar/2026/12/el-municipio-cerro-el-ciclo-lectivo-2026-de-la-escuela-municipal-2006.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428887/magazine/preocupacion_por_un_tiroteo_en_el_acto_de_egreso_de_una_escuela_de_trelew",
-  "https://www.diariojornada.com.ar/428908/magazine/guardia_urbana_incorporo_cinco_vehiculos_0_km",
-  "https://www.diariojornada.com.ar/428901/politica/diputados_hubo_quorum_y_comenzo_la_sesion_para_suspender_las_paso",
-  "https://www.diariojornada.com.ar/428907/policiales/escalo_un_paredon_entro_en_un_patio_y_lo_atrapo_el_dueno",
-  "https://www.elchubut.com.ar/trelew/2026-12-16-13-22-0-la-escuela-744-se-pronuncio-tras-el-ataque-a-tiros-ocurrido-cerca-del-establecimiento",
-  "https://www.elchubut.com.ar/rawson/2026-12-16-13-57-0-se-renovo-la-red-cloacal-en-la-calle-benito-fernandez",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-16-9-12-0-yanina-latorre-lanza-el-rumor-de-romance-entre-eva-de-dominici-y-franco-mastantuono",
-  "https://www.madrynahora.com/puerto-madryn/este-viernes-llega-la-tercera-edicion-de-disco-bajo-las-estrellas-a-puerto-madryn/",
-  "https://canal12web.com/una-vida-sobre-ruedas-el-camion-su-casa-y-su-pasion/",
-  "https://canal12web.com/doble-crimen-de-nieves-y-asencio-en-comodoro-rechazaron-el-pedido-de-domiciliaria-para-uno-de-los-imputados/",
-  "https://canal12web.com/psg-va-por-otro-titulo-ante-mamelodi-sundowns-en-la-copa-intercontinental/",
-  "https://cholilaonline.ar/2026/12/guardia-urbana-de-trelew-incorporo-cinco-vehiculos-0-km.html",
-  "https://cholilaonline.ar/2026/12/trelew-incorporo-cinco-vehiculos-0-km-patrullaje-mixto-guardia-urbana-policia.html",
-  "https://cholilaonline.ar/2026/12/festejos-navidenos-en-comodoro-rivadavia-feria-espectaculos.html"
+  "https://www.diariojornada.com.ar/428887/policiales/preocupacion_por_un_tiroteo_durante_el_acto_de_egreso_en_una_escuela_de_trelew",
+  "https://www.diariojornada.com.ar/428895/policiales/tas_recuperar_la_libertad_una_vecina_de_kilometro_17_conto_su_version_del_operativo",
+  "https://www.diariojornada.com.ar/428870/policiales/denunciaron_un_fuerte_olor_en_una_casa_y_resulto_ser_del_vecino_muerto",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-16-14-51-0-mirtha-legrand-anuncio-que-se-retira-de-la-television",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-21-14-0-avanza-la-colocacion-de-luminarias-led-entre-el-puente-nestor-kirchner-y-el-elsa",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-21-3-0-finalizo-capacitacion-en-electricidad-naval",
+  "https://www.madrynahora.com/chubut/buscan-a-un-hombre-de-42-anos-desaparecido-en-trelew/",
+  "https://canal12web.com/a-los-99-anos-mirtha-legrand-anuncio-que-se-despide-de-la-television/",
+  "https://canal12web.com/por-pedido-de-transpa-continuan-los-cortes-de-luz-en-madryn-por-segundo-dia-consecutivo/",
+  "https://canal12web.com/piedrazos-y-un-policia-herido-durante-un-acto-de-egresados-en-trelew/",
+  "https://canal12web.com/pirotecnia-cero-en-puerto-madryn-por-que-es-importante-respetar-la-prohibicion/",
+  "https://cholilaonline.ar/2026/12/trelew-gran-cierre-de-los-jardines-maternales-en-el-gimnasio-municipal-no1.html",
+  "https://cholilaonline.ar/2026/12/la-cooperativa-de-rawson-reemplazo-15-metros-de-caneria-cloacal-en-la-calle-benito-fernandez.html"
  ]
 }
