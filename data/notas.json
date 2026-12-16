@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "capacitacion-medios-aereos-incendios-trelew-comodoro",
+   "fecha": "2026-12-16T03:06:28-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Capacitaron en Trelew y Comodoro en el uso de medios aéreos contra incendios forestales",
+   "bajada": "Instructores de la Brigada Sur del Servicio Nacional de Manejo del Fuego dictaron instancias teóricas y prácticas para unificar criterios de actuación.",
+   "cuerpo": [
+    "Chubut realizó una capacitación en uso y seguridad de medios aéreos para el combate de incendios forestales en Trelew y Comodoro Rivadavia, a cargo de instructores de la Brigada Sur del Servicio Nacional de Manejo del Fuego. El objetivo fue unificar criterios y mejorar la coordinación entre instituciones ante emergencias.",
+    "En Trelew participaron personal de Protección Ciudadana, la Policía del Chubut, bomberos voluntarios de Dique Florentino Ameghino, Trelew, Rawson, Paso de Indios, Puerto Madryn y Dolavon, además de referentes de las Fuerzas Armadas y de la ANAC. Hubo una parte teórica en el auditorio del Centro Astronómico y prácticas en la Base Aeronaval Almirante Zar, donde se repasaron protocolos de seguridad, asistencia desde tierra y operación con helibalde. También se presentó el funcionamiento del avión sanitario.",
+    "En Comodoro Rivadavia sumaron bomberos de Río Mayo, Río Senguer, Sarmiento, Rada Tilly y Comodoro, el Servicio Provincial de Manejo del Fuego, la Policía y Defensa Civil municipal, con una instancia virtual y otra presencial."
+   ],
+   "arte": "humo",
+   "tema": "Incendios forestales"
+  },
+  {
+   "id": "mascotas-colectivos-municipios-adhesion",
+   "fecha": "2026-12-16T03:06:27-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Mascotas en colectivos: cada municipio deberá adherir a la ley y regiría desde enero",
+   "bajada": "La subsecretaria de Autotransporte explicó que la norma provincial alcanza a las rutas provinciales y que el transporte urbano depende de ordenanzas locales.",
+   "cuerpo": [
+    "La subsecretaria de Autotransporte Terrestre del Chubut, Jennifer Contardi, explicó que la nueva ley provincial rige sobre las rutas bajo jurisdicción de la Provincia, como los viajes interurbanos entre Comodoro Rivadavia, Rada Tilly, Trelew o Esquel. La norma fue aprobada el sábado en la Legislatura y se estima que entre en vigencia en enero, una vez cumplidos los plazos de promulgación y reglamentación.",
+    "Para que los animales de compañía puedan viajar en colectivos urbanos, cada municipio que otorgue la concesión del servicio tendrá que sancionar una ordenanza de adhesión, ya sea tal cual está la ley o con modificaciones. «Ahora viene la parte de los municipios en adherir a la normativa», señaló la funcionaria. En Comodoro Rivadavia, por ejemplo, hará falta esa ordenanza para el servicio urbano.",
+    "Rada Tilly, en cambio, queda alcanzada sin necesidad de adherir, porque el municipio no es quien otorga la concesión a la empresa que presta el servicio.",
+    "Sobre los costos, Contardi indicó que si el animal viaja en transportín o canil, sin ocupar una butaca extra, el traslado no tiene cargo adicional. Si utiliza un asiento, el boleto no podrá superar el valor de un pasaje común."
+   ],
+   "arte": "ciudad",
+   "tema": "Mascotas en colectivos"
+  },
+  {
    "id": "stj-homologo-acuerdo-esquel-trevelin-residuos",
    "fecha": "2026-12-16T02:06:43-03:00",
    "sec": "politica",
@@ -1336,36 +1367,6 @@
    ],
    "arte": "cordillera",
    "tema": "Travesía en kayak"
-  },
-  {
-   "id": "servicoop-aluar-agua-liberar-1500-familias",
-   "fecha": "2026-12-15T07:06:34-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Servicoop pide a Aluar que aclare si liberará el agua de la red para 1.500 familias",
-   "bajada": "La Cooperativa dice que recibe consultas de vecinos por un anuncio de la empresa y que, según una nota formal de Aluar, la empresa mantiene su derecho al suministro actual.",
-   "cuerpo": [
-    "Servicoop informó que desde el anuncio de Aluar sobre su planta desalinizadora recibió cientos de consultas de vecinos, referentes barriales, empresarios y delegados que preguntan dónde está el agua. La empresa había dicho que dejaría de usar los 1.500 metros cúbicos diarios de agua potable que le provee la Cooperativa y que ese volumen podría abastecer a unas 1.500 familias.",
-    "Según la Cooperativa, en noviembre de 2026 Aluar le envió una nota en la que afirma que nunca informó que dejaría de consumir agua de la red, que mantiene vigente la factibilidad técnica de suministro y que no prescinde de ella. En el mismo escrito, su apoderada legal intimó a Servicoop a no interrumpir ni restringir ninguna de sus conexiones y se reservó acciones ante el EPRESP y la Justicia.",
-    "Servicoop recordó que las primeras declaraciones de la empresa sobre no usar agua de la Cooperativa datan de julio de 2018 y figuran en informes ambientales de 2018 y 2023. Pidió que Aluar se exprese con claridad: si efectivamente libera ese volumen, la Cooperativa podrá comenzar los proyectos para redistribuirlo a otros puntos de la ciudad. Además, aclaró que no es cierto que hacerlo no tenga costo, porque requeriría obras."
-   ],
-   "arte": "mar",
-   "tema": "Agua en Madryn"
-  },
-  {
-   "id": "pasos-chile-huemules-coyhaique-alto-horario",
-   "fecha": "2026-12-15T06:06:20-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Pasos a Chile: Huemules y Coyhaique Alto atienden de 8 a 21 horas",
-   "bajada": "El servicio agrícola de Aysén amplió una hora la atención en dos pasos habituales para quienes viajan desde Comodoro y el sur de Chubut.",
-   "cuerpo": [
-    "Los complejos fronterizos Paso Huemules y Coyhaique Alto funcionan ahora de 8 a 21 horas, una hora más que antes. Son dos corredores muy usados por quienes salen desde Comodoro Rivadavia y el sur de Chubut hacia localidades de Aysén.",
-    "Los pasos Jeinimeni y Puerto Ingeniero Ibáñez mantienen su horario habitual, de 8 a 20 horas. Desde el organismo chileno recomendaron programar los traslados según el horario de cada complejo para reducir esperas en los controles.",
-    "El director regional subrogante del SAG de Aysén, Óscar Videla Pérez, recordó que todo viajero que ingresa a Chile debe completar la Declaración Jurada del SAG e informar si lleva productos de origen animal o vegetal en el equipaje o en el vehículo. Explicó que declarar con precisión permite detectar artículos con riesgo sanitario y evitar el ingreso de agentes que puedan dañar la producción y el patrimonio sanitario de ese país."
-   ],
-   "arte": "ruta",
-   "tema": "Pasos a Chile"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
