@@ -1,60 +1,75 @@
 {
  "notas": [
   {
-   "id": "fiesta-del-turista-dique-ameghino-enero",
-   "sec": "turismo",
-   "ciudad": "Dique Florentino Ameghino",
-   "tema": "Verano 2027",
-   "titulo": "El Dique Ameghino prepara la Fiesta del Turista para el primer fin de semana de enero",
-   "bajada": "La villa recibirá el nuevo año con música en vivo, baile y servicio de buffet en el cámping.",
+   "id": "esquel-unpsjb-taccetta-agenda-2027",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Universidad",
+   "titulo": "Esquel y la UNPSJB acuerdan sostener una agenda de trabajo conjunta para 2027",
+   "bajada": "El intendente Matías Taccetta recibió a la delegada zonal de la Universidad de la Patagonia San Juan Bosco, María de las Nieves González, para analizar nuevos proyectos de cooperación.",
    "cuerpo": [
-    "El primer fin de semana de enero se realizará la Fiesta del Turista en el Dique Florentino Ameghino. Las actividades serán en el cámping de la villa y combinarán folklore, cumbia, cuarteto, pop, DJ y ritmo campero.",
-    "Entre los artistas confirmados figuran Ambar Castañeda, joven anfitriona de las fiestas populares del Dique por ser residente del lugar, Base 20, Los Trini y Marcos Cual y su teclado, que llega desde Chacay Oeste.",
-    "La entrada para mayores de 12 años costará 10 mil pesos. Pasadas las 22 horas habrá baile y servicio de buffet."
+    "La delegada zonal de la Universidad Nacional de la Patagonia San Juan Bosco, la abogada María de las Nieves González, se reunió con el intendente de Esquel, Matías Taccetta. Repasaron las actividades que ambas instituciones desarrollan en conjunto y coincidieron en darles continuidad.",
+    "Entre los temas centrales estuvo la necesidad de seguir difundiendo la oferta académica de la Sede Esquel, para acercar las carreras a más vecinos, en especial a los jóvenes que están definiendo su futuro educativo y profesional. También plantearon avanzar en acciones que acompañen el crecimiento de la universidad y mejoren sus condiciones de funcionamiento.",
+    "Ambas partes remarcaron que una universidad pública activa y vinculada con las necesidades de la ciudad es una herramienta clave para el desarrollo educativo, social y cultural de Esquel, y ratificaron la importancia de sostener una agenda compartida durante 2027."
    ],
-   "foto": "folclore",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-20-57-0-se-celebrara-en-enero-la-fiesta-del-turista-en-el-dique-ameghino"
+   "foto": "universidad",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-15-20-49-0-el-intendente-taccetta-y-la-universidad-san-juan-bosco-fortalecen-trabajo-en-conjunto-y-proyectan-nuevas-acciones"
   },
   {
-   "id": "abducidos-tres-anios-sala-delta-rawson",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Música local",
-   "titulo": "Los Abducidos celebran sus tres años con un show el sábado 19 en Rawson",
-   "bajada": "La banda de rock patagónico festejará su aniversario en la sala Delta, con música en vivo desde las 21.",
+   "id": "esquel-municipales-cobraron-aguinaldo",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Aguinaldo",
+   "titulo": "Esquel: los municipales ya cobraron el medio aguinaldo",
+   "bajada": "El intendente Matías Taccetta confirmó que se depositó el Sueldo Anual Complementario a todos los empleados municipales.",
    "cuerpo": [
-    "La banda de rock patagónico Los Abducidos celebrará sus tres años de trayectoria este sábado 19 en la sala Delta, en Conesa 155 de Rawson. El show comenzará a las 21.",
-    "El grupo se formó en abril de 2023 y reúne a músicos de distintos proyectos de la escena regional. Su repertorio incluye composiciones propias como Hong Kong, Fiebre, Libertad y Lejos del Sol. En abril de 2026 presentó el material «Donde el viento me es leal», con cuatro canciones nuevas.",
-    "La banda tocó en Trelew, Rawson, Playa Unión, Puerto Madryn, Dolavon, Esquel, Trevelin y Buenos Aires. La noche será una fiesta junto a amigos y músicos del Valle, con rock, reggae y funk."
+    "El intendente de Esquel, Matías Taccetta, confirmó que este martes se realizó el depósito del Sueldo Anual Complementario para todos los trabajadores municipales.",
+    "Los fondos estuvieron disponibles desde ayer para quienes operan con bancos privados, mientras que los clientes del Banco del Chubut podrán disponer del aguinaldo desde este miércoles. Con esto, el municipio cumple con el pago del medio aguinaldo."
    ],
-   "foto": "musica",
-   "arte": "escenario",
+   "foto": "banco",
+   "arte": "banco",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-15-20-48-0-municipales-cobraron-el-medio-aguinaldo"
+  },
+  {
+   "id": "hospital-esquel-rehabilitacion-25-anos",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Salud",
+   "titulo": "El Servicio de Rehabilitación del Hospital de Esquel cumplió 25 años y homenajeó a la Cooperadora",
+   "bajada": "La jornada de aniversario incluyó un nuevo cartel en mosaico, una placa para la Asociación Cooperadora y la entrega de plantines.",
+   "cuerpo": [
+    "El Servicio de Rehabilitación del Hospital Zonal Esquel conmemoró su 25.º aniversario con una jornada que cerró las actividades del último trimestre. El encuentro repasó el recorrido del área, el compromiso diario de sus trabajadores y el acompañamiento histórico de la Asociación Cooperadora.",
+    "Los integrantes del equipo homenajearon a la Cooperadora, a la que definieron como «el pilar silencioso pero indispensable de nuestra historia». Representantes de la entidad recordaron los comienzos: administraron fondos nacionales de la Ley de Cheques para levantar el edificio y la obra se completó en apenas diez meses, un plazo poco habitual.",
+    "Como cierre, los trabajadores inauguraron un cartel institucional exterior hecho de forma colaborativa en técnica de mosaico, descubrieron una placa conmemorativa dedicada a la Cooperadora y entregaron plantines producidos por el propio servicio."
+   ],
+   "foto": "hospital",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-20-54-0-los-abducidos-festejan-sus-3-anos-en-el-rock-con-un-gran-show-en-rawson"
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-15-20-48-0-el-servicio-de-rehabilitacion-del-hospital-zonal-celebro-25-anos-con-homenaje-a-la-cooperadora"
   },
   {
-   "id": "rawson-ornamentacion-navidena-plaza-municipalidad",
+   "id": "esquel-siete-nuevos-bomberos-voluntarios",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Navidad",
-   "titulo": "Rawson ya muestra su ornamentación navideña en la plaza central y la Municipalidad",
-   "bajada": "Luces cálidas, moños rojos y un túnel luminoso cambiaron la postal del centro de la capital provincial.",
+   "ciudad": "Esquel",
+   "tema": "Bomberos",
+   "titulo": "Siete nuevos bomberos voluntarios se suman al cuartel de Esquel",
+   "bajada": "Todos los aspirantes aprobaron el examen final que se rindió el fin de semana en el Cuartel Central.",
    "cuerpo": [
-    "Rawson comenzó a lucir su ambientación navideña con luces en la plaza Guillermo Rawson y en el frente de la Municipalidad. La fachada del Palacio Municipal se ilumina con luces cálidas, grandes moños rojos y un árbol navideño en uno de los accesos.",
-    "En la plaza, el principal atractivo es una estructura en forma de túnel cubierta de pequeñas luces, con guirnaldas verdes, esferas doradas y rojas y un gran moño en la parte superior, integrada a los árboles y senderos del paseo céntrico."
+    "La Asociación de Bomberos Voluntarios de Esquel anunció la incorporación de siete nuevos integrantes, luego de que la totalidad de los aspirantes aprobara el examen final del último fin de semana.",
+    "La evaluación se realizó en el Cuartel Central de la ciudad, que funcionó como sede regional y recibió también a futuros bomberos de Gobernador Costa, José de San Martín y Aldea Las Pampas."
    ],
-   "foto": null,
-   "arte": "noche",
+   "foto": "bomberos",
+   "arte": "humo",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-15-20-53-0-rawson-ya-luce-ornamentacion-navidena-en-la-plaza-central-y-en-la-municipalidad"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-20-46-0-siete-nuevos-bomberos-voluntarios-para-el-cuartel"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-15-20-55-0-se-graduaron-28-estudiantes-en-el-english-time-institute",
-  "https://cholilaonline.ar/2026/12/the-race-franco-colapinto-puesto-18-formula-1-polemica.html",
-  "https://cholilaonline.ar/2026/12/sebastian-zunino-arbitro-final-river-belgrano-trofeo-campeones.html",
-  "https://cholilaonline.ar/2026/12/tercer-mvp-messi-mls-numeros-2026-inter-miami.html",
-  "https://cholilaonline.ar/2026/12/ponzio-revelo-el-gran-desafio-de-river-en-2027-y-respaldo-a-un-cuestionado.html"
+  "https://cholilaonline.ar/2026/12/atencion-xeneizes-boca-ya-definio-su-regreso-y-los-refuerzos-para-2027.html",
+  "https://cholilaonline.ar/2026/12/estudio-cippec-accenture-oficios-puestos-ia-2036.html",
+  "https://cholilaonline.ar/2026/12/errores-de-la-inteligencia-artificial-validar-fuentes.html",
+  "https://cholilaonline.ar/2026/12/solo-el-42-de-los-argentinos-se-siente-feliz-el-nivel-mas-bajo-desde-2018.html"
  ]
 }
