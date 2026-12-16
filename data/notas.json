@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "tobias-mario-senado-reconocimiento",
+   "fecha": "2026-12-16T16:07:04-03:00",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "titulo": "El Senado de la Nación reconoció a Tobías Mario, medallista mundial de atletismo",
+   "bajada": "El atleta con síndrome de Down que trabaja en Chubut Deportes ganó tres medallas en el Mundial de Bulgaria.",
+   "cuerpo": [
+    "El Senado de la Nación reconoció a Tobías Mario por su actuación en el Mundial de Bulgaria para personas con síndrome de Down, donde logró tres medallas: oro en los 400 metros llanos, con un nuevo récord mundial de 1:05.62, y plata en los 100 y 200 metros.",
+    "El logro se vivió con especial alegría en Chubut Deportes, ya que Tobías integra el equipo de trabajo diario del ente, en el área de Deporte Adaptado, donde aporta compromiso y ejemplo."
+   ],
+   "arte": "cancha",
+   "tema": "Deporte adaptado"
+  },
+  {
+   "id": "comodoro-asistencia-fin-de-anio-9200-familias",
+   "fecha": "2026-12-16T16:07:03-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro entrega 8.000 cajas navideñas y duplica el bono de la Tarjeta Social",
+   "bajada": "La asistencia alimentaria de fin de año de la Municipalidad llega a 9.200 familias vulnerables.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Desarrollo Humano, avanza con la asistencia de fin de año, que alcanza a 9.200 familias entre la caja navideña y un bono extra que se suma al monto mensual de la Tarjeta Social Municipal.",
+    "La secretaria de Desarrollo Humano y Familia, Julieta Miranda, explicó que desde hace más de un mes se armaron padrones de preinscripción en las vecinales y que la distribución comenzó temprano en las zonas norte y sur. Estimó que el cronograma terminará esta semana, con 8.000 cajas entregadas.",
+    "Por segundo año consecutivo se aplicó un refuerzo para los titulares de la Tarjeta Social: se acreditó este miércoles y alcanza a casi 1.200 familias, con el monto de diciembre duplicado. Miranda dijo que la idea es que cada hogar pueda \"acceder a productos según sus propias necesidades\" en estas fiestas."
+   ],
+   "arte": "ciudad",
+   "tema": "Asistencia social"
+  },
+  {
+   "id": "pecom-amparo-ambiental-cautelar-comodoro",
+   "fecha": "2026-12-16T16:07:02-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "La Justicia ordenó a PECOM mitigar el daño ambiental y costear una pericia independiente",
+   "bajada": "El juez Iván Visser hizo lugar a la medida cautelar pedida por la Provincia tras el incendio y derrame químico del 2 de diciembre en la planta de Comodoro.",
+   "cuerpo": [
+    "El Juzgado Contencioso Administrativo de Comodoro Rivadavia declaró admisible el amparo ambiental presentado por el Gobierno del Chubut, a través de la Secretaría de Ambiente y la Fiscalía de Estado, contra PECOM Servicios de Energía por el incidente del 2 de diciembre. El juez Iván Alexandre Visser otorgó la cautelar y ordenó medidas urgentes de contención y recomposición.",
+    "La empresa deberá informar qué sustancias químicas se liberaron y en qué cantidades, presentar un inventario de los productos almacenados antes y después del siniestro, y precisar cuánto material se recuperó, cuánto quedó en el lugar y cuánto se dispersó. También tendrá que detener las fuentes de liberación y reducir los riesgos para la población y el ambiente.",
+    "El fallo dispone una pericia ambiental interdisciplinaria, urgente e independiente, cuyo costo estará íntegramente a cargo de PECOM. Incluirá la verificación de los diques de contención ante lluvias, más monitoreo de la calidad del aire en la zona costera, Stella Maris y Rada Tilly, muestreo de aguas subterráneas y retiro de los residuos sólidos del incendio.",
+    "Además, la firma deberá presentar un plan de mitigación, remediación y monitoreo con objetivos, indicadores, plazos y responsables, bajo fiscalización provincial. El juzgado fijó tres días desde la notificación para acreditar el cumplimiento y advirtió que ante incumplimientos podrá aplicar sanciones económicas y remitir los antecedentes a la Justicia penal.",
+    "El magistrado consideró que las exigencias de la Provincia corresponden a sus facultades como autoridad ambiental, más allá de la habilitación municipal de la planta."
+   ],
+   "arte": "petroleo",
+   "tema": "PECOM",
+   "lugar": "lead"
+  },
+  {
    "id": "escuela-municipal-comodoro-cierre-2026",
    "fecha": "2026-12-16T15:06:56-03:00",
    "sec": "cuenca",
@@ -211,8 +258,7 @@
    ],
    "arte": "ciudad",
    "gacetilla": true,
-   "tema": "Adultos mayores",
-   "lugar": "lead"
+   "tema": "Adultos mayores"
   },
   {
    "id": "samso-deja-cec-trelew",
@@ -1301,51 +1347,6 @@
    ],
    "arte": "meseta",
    "tema": "Efluentes pesqueros"
-  },
-  {
-   "id": "electricidad-naval-capacitacion-trabajo",
-   "fecha": "2026-12-15T17:07:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Finalizó la capacitación en Electricidad Naval de la Secretaría de Trabajo",
-   "bajada": "Se dictó junto a la cooperativa Navalcoop con el objetivo de ampliar las oportunidades de empleo en la industria naval.",
-   "cuerpo": [
-    "La Secretaría de Trabajo del Gobierno del Chubut cerró la capacitación \"Electricidad Naval\", dictada en el marco de un convenio de cooperación con la Cooperativa de Trabajo Navalcoop Ltda. La propuesta brindó conocimientos técnicos específicos del ámbito naval para ampliar las posibilidades de inserción laboral.",
-    "Forma parte del trabajo articulado con organizaciones e instituciones para ofrecer formaciones vinculadas a las demandas de los sectores productivos de la provincia.",
-    "Desde la Secretaría, que conduce Nicolás Zárate, se informó que continuará la articulación con cooperativas e instituciones para ampliar el acceso a la formación profesional."
-   ],
-   "arte": "meseta",
-   "tema": "Capacitación laboral"
-  },
-  {
-   "id": "ipv-gobernador-costa-8-viviendas",
-   "fecha": "2026-12-15T17:07:20-03:00",
-   "sec": "ultimas",
-   "ciudad": "Gobernador Costa",
-   "titulo": "El IPV giró $77 millones para construir 8 viviendas en Gobernador Costa",
-   "bajada": "Los fondos corresponden al anticipo de una obra delegada que ejecutará el Municipio con contratistas locales.",
-   "cuerpo": [
-    "La Municipalidad de Gobernador Costa recibió $77.069.691,68 del Instituto Provincial de la Vivienda y Desarrollo Urbano, correspondientes al anticipo para construir 8 viviendas de dos dormitorios en la localidad.",
-    "La obra se hará bajo la modalidad delegada: el Instituto aporta los fondos y el Municipio la lleva adelante, con contratistas locales. Cada unidad tendrá 45 m² y contará con cocina-comedor, baño y dos dormitorios.",
-    "Según se informó, el proyecto fue posible porque antes se completó la infraestructura necesaria para el desarrollo de las viviendas."
-   ],
-   "arte": "valle",
-   "tema": "Viviendas"
-  },
-  {
-   "id": "arasa-arbitro-madryn-colon",
-   "fecha": "2026-12-15T17:07:19-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Nazareno Arasa será el árbitro de la revancha entre Deportivo Madryn y Colón",
-   "bajada": "La AFA confirmó la terna para la final de vuelta del sábado a las 17:30 en el Abel Sastre, donde se define el segundo ascenso a Primera.",
-   "cuerpo": [
-    "La AFA designó a Nazareno Arasa como juez principal de la final de vuelta entre Deportivo Madryn y Colón. Gabriel Chade y José Castelli serán los asistentes, Juan Cruz Robledo el cuarto árbitro y Lucas Pardo el quinto. En el VAR estarán Hernán Mastrángelo y Maximiliano Macheroni.",
-    "Arasa nunca dirigió a Deportivo Madryn, por lo que será su primer antecedente con el Aurinegro. Con Colón, en cambio, tuvo ocho partidos: una victoria, tres empates y cuatro derrotas del equipo santafesino. Su último cotejo con el Sabalero fue un 1-1 ante Deportivo Morón en 2025.",
-    "El encuentro había tenido varios cambios de horario y por pedido de la AFA quedó fijado para las 17:30, por la final del Trofeo de Campeones entre River Plate y Belgrano, prevista a las 19:30 del mismo sábado. El Abel Sastre será escenario de la definición, que Madryn llega a jugar en casa con la chance de lograr el ascenso por primera vez en su historia."
-   ],
-   "arte": "cancha",
-   "tema": "Final por el ascenso"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
