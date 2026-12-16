@@ -1,76 +1,115 @@
 {
  "notas": [
   {
-   "id": "trelew-robo-fabrica-allanamientos-camaras",
+   "id": "medio-maraton-pueblo-de-luis-circuito-homologado",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Medio Maratón",
+   "titulo": "Medio Maratón Pueblo de Luis: más de 350 inscriptos y circuito homologado por la CADA",
+   "bajada": "La cuarta edición se corre el 20 de diciembre desde las 8, con largada y llegada en el Museo Pueblo de Luis y distancias de 21, 10 y 5 kilómetros.",
+   "cuerpo": [
+    "La Municipalidad de Trelew presentó oficialmente en el Salón Histórico del Palacio Municipal la cuarta edición de la carrera. Habrá además una caminata recreativa de 2 kilómetros, y el trazado principal pasará por la avenida Fontana, Hipólito Yrigoyen, Capitán Murga, la Ruta 7 y el Puente Hendre, para regresar al museo.",
+    "El organizador, Gerardo Haro, informó que ya hay más de 350 inscriptos, con unos 50 cupos disponibles. La inscripción cierra el sábado, día en que también se hará la acreditación, de 12 a 17 en el Aguada Hotel. Entre los atletas confirmados mencionó a los cordilleranos Martín León y Carlos Colinecul, al neuquino Luciano Galván y a la trelewense Evangelina «Vanshi» Thomas.",
+    "El circuito, que se usa por tercera vez, fue homologado por el Departamento Técnico de la Confederación Argentina de Atletismo. Tránsito y Guardia Urbana resguardarán el recorrido. En las ediciones anteriores ganaron, en la distancia principal, Emanuel Castillo y María Troman (2023), Martín León y Chantal Bazán (2024), y Joaquín Arbe y Milagros Hueche (2025)."
+   ],
+   "foto": "atletismo",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428919/deportes/medio_maraton_pueblo_de_luis_con_circuito_homologado"
+  },
+  {
+   "id": "arbitros-patagonia-diplomas-universidad-del-chubut",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Fútbol",
+   "titulo": "36 árbitros de toda la Patagonia recibieron su diploma del curso federal de AFA",
+   "bajada": "El acto de cierre se hizo en la Universidad del Chubut, en el marco de un convenio con la Asociación del Fútbol Argentino. Se anunció que habrá nuevas propuestas en 2027.",
+   "cuerpo": [
+    "La Universidad del Chubut fue sede este miércoles de la entrega de diplomas del Curso de Árbitros y Árbitras Federales de Fútbol. Estuvieron la rectora Marcela Freytes, el secretario de Gobierno de Rawson, Ricardo Furci, y el director de Deportes municipal, Andrés Maidana.",
+    "Se formaron árbitros de las ligas de Puerto Madryn, Trelew, Rawson y Comodoro Rivadavia, de Río Negro (Viedma, General Roca, Cipolletti y Bariloche), de Neuquén, Río Gallegos, Ushuaia y Río Grande. El curso combinó encuentros presenciales en Puerto Madryn y Rawson con clases virtuales, y trabajó las reglas de juego y la independencia de criterio.",
+    "Javier Treuque, secretario general del Consejo Federal de la AFA y presidente de la Liga del Valle del Chubut, destacó la importancia de que las ligas tengan árbitros formados en su propia zona. Sergio Pezzotta, de la Escuela de Árbitros de la AFA, indicó que fue el quinto curso realizado con universidades y que se prevé seguir en 2027."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-17-29-0-36-arbitros-de-toda-la-patagonia-recibieron-sus-diploma-tras-completar-su-formacion-federal"
+  },
+  {
+   "id": "rio-pico-vuelve-telefonia-movil",
+   "sec": "ultimas",
+   "ciudad": "Río Pico",
+   "tema": "Telefonía",
+   "titulo": "Río Pico recuperó la telefonía móvil tras diez días sin servicio",
+   "bajada": "El intendente Diego Pérez confirmó que volvió la señal, pero la comuna sigue reclamando bonificaciones y sanciones a la empresa.",
+   "cuerpo": [
+    "Este miércoles se restableció el servicio de telefonía móvil de Movistar en Río Pico, luego de diez días sin conectividad. El intendente Diego Pérez dijo que hay señal, aunque expresó su temor de que se vuelva a cortar. En la localidad, de unos 2.000 habitantes, hay alrededor de 1.000 líneas.",
+    "El reclamo se presentó con el patrocinio del abogado Crhistian Pasquini ante Defensa del Consumidor, el ENACOM y la Defensoría del Pueblo. Pedía el restablecimiento inmediato, la bonificación total de la factura de diciembre, una compensación económica adicional y sanciones para la empresa.",
+    "Pérez explicó que en los pueblos chicos los reclamos recaen en el municipio y que el servicio es una herramienta de trabajo para muchos vecinos. Pasquini seguirá con el pedido colectivo de reparación por el perjuicio a los usuarios."
+   ],
+   "foto": null,
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-8.png",
+   "origen": "https://www.diariojornada.com.ar/428924/magazine/movistar_restablecio_el_servicio_de_telefonia_movil"
+  },
+  {
+   "id": "playa-union-adoquinado-anfiteatro",
+   "sec": "ultimas",
+   "ciudad": "Playa Unión",
+   "tema": "Obras en Rawson",
+   "titulo": "Rawson adoquina sectores del anfiteatro de Playa Unión antes de la temporada",
+   "bajada": "Las tareas completan las zonas que aún tenían piso de tierra. El primer sector estaría listo este viernes.",
+   "cuerpo": [
+    "La Municipalidad de Rawson adoquina distintos sectores del Anfiteatro de Playa Unión que todavía no tenían vereda de hormigón. La secretaria de Obras y Servicios Públicos, Mercedes Bagalciaga, explicó que el trabajo se hace por pedido del intendente Damián Biss, de cara a la temporada de verano.",
+    "Según dijo, el objetivo es mejorar la circulación y el ordenamiento del espacio. Trabajan juntas cuadrillas de albañilería y de pavimentación, con apoyo de la flota pesada, y se prevé terminar el primer sector el viernes."
+   ],
+   "foto": "obras",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-17-44-0-avanza-el-adoquinado-en-el-anfiteatro-de-playa-union"
+  },
+  {
+   "id": "trelew-escuela-744-vigilancia-policial",
    "sec": "policiales",
    "ciudad": "Trelew",
    "tema": "Seguridad",
-   "titulo": "Robo en una fábrica de Trelew: seguimiento por cámaras y tres allanamientos con detenidos",
-   "bajada": "La Policía siguió en vivo a los sospechosos a través de las cámaras de seguridad y logró detenerlos; se secuestraron armas, municiones y dinero.",
+   "titulo": "Trelew: habrá puestos fijos de vigilancia en la Escuela 744 hasta fin del ciclo lectivo",
+   "bajada": "La Policía detalló el episodio de los disparos del miércoles y dijo que se secuestró un arma con la numeración erradicada.",
    "cuerpo": [
-    "El Módulo Espejo recibió una alerta por un robo en una fábrica de Trelew y la Policía del Chubut inició tareas de investigación para dar con los responsables.",
-    "Los efectivos accedieron a varias cámaras de seguridad y siguieron en vivo a los sospechosos mientras se trasladaban en moto. Con esa información se realizaron tres allanamientos.",
-    "En los procedimientos se secuestraron armas, municiones y dinero en efectivo, y además se recuperó una moto robada. Los sospechosos quedaron detenidos hasta la audiencia de control de detención."
+    "El director de Seguridad de la Policía del Chubut, Omar Delgado, confirmó que habrá sectores fijos de vigilancia cerca de la Escuela N° 744 al menos hasta que termine el período escolar. El episodio ocurrió cerca de las 12:30 en la calle Darwin, mientras se hacía un acto de promoción: un hombre armado disparó contra una mujer y un joven que la acompañaba, que no resultaron heridos.",
+    "El sospechoso, de 19 años, intentó escapar en moto, fue perseguido por vecinos y se refugió en una casa, de donde salió y fue detenido. Quedó demorado por abuso de armas. En un allanamiento desde las 20 se secuestró un arma calibre 9 milímetros con la numeración erradicada.",
+    "Delgado indicó que el hecho habría surgido de una rivalidad previa. La audiencia de control de detención declaró legal el arresto y el joven recuperó la libertad."
    ],
    "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/428906/policiales/robaron_los_allanaron_y_todo_quedo_registrado"
+   "origen": "https://canal12web.com/trelew-la-policia-reforzara-la-seguridad-en-la-escuela-tras-los-disparos/"
   },
   {
-   "id": "cicech-tarifaria-trelew-propuestas",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Tarifaria Trelew",
-   "titulo": "La CICECH valoró que Trelew escuchara sus propuestas para la Ordenanza Tarifaria",
-   "bajada": "La cámara había planteado unificar el descuento por pago en término de Ingresos Brutos y readecuar la tasa de residuos comerciales.",
+   "id": "comodoro-luminarias-led-avenida-chile-garitas",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Obras en Comodoro",
+   "titulo": "Comodoro instala luminarias LED en la avenida Chile y renueva garitas de colectivos",
+   "bajada": "El proyecto prevé 42 luminarias en el barrio 30 de Octubre. También hay trabajos en garitas de Astra, La Cantera, el CERET y Los Bretes.",
    "cuerpo": [
-    "La Cámara de Industria y Comercio del Este del Chubut (CICECH) expresó su satisfacción por la receptividad de las autoridades municipales de Trelew ante las propuestas que presentó durante el tratamiento de la nueva Ordenanza Tarifaria.",
-    "El 10 de diciembre la entidad envió una nota al intendente Gerardo Merino con dos planteos. El primero pedía unificar el porcentaje de descuento por pago en término de Ingresos Brutos, sin importar el nivel de facturación, ya que un esquema decreciente a medida que aumentan las ventas puede desincentivar el crecimiento y la formalización de las empresas.",
-    "El segundo solicitaba readecuar la Tasa de Recolección de Residuos para comercios, de modo que contemple las características y el volumen de lo que generan, en buena parte cartón, papel y plásticos recuperables.",
-    "Desde la cámara destacaron que el diálogo institucional y la construcción de consensos son herramientas fundamentales para el desarrollo económico de la ciudad."
+    "El municipio cambió nueve luminarias LED de 180 watts sobre la avenida Chile, en el barrio 30 de Octubre, y la semana próxima colocará otras diez. El proyecto total contempla 42 luminarias en ambas manos de la arteria, para mejorar la visibilidad y la seguridad vial y peatonal.",
+    "En paralelo se reacondicionó una garita en Astra y se instalaron nuevas estructuras en La Cantera y el CERET. En Los Bretes comenzaron los trabajos: se reacondicionarán dos garitas y se colocarán otras dos."
    ],
-   "foto": "comercio",
+   "foto": "obras",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-16-16-20-0-la-cicech-valora-que-se-hayan-escuchado-los-planteos-del-sector-comercial"
-  },
-  {
-   "id": "inquilinos-chubut-precariedad-contratos",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Alquileres",
-   "titulo": "Inquilinos de Chubut advierten por la precariedad habitacional y la falta de contratos",
-   "bajada": "La referente del sindicato del sector analizó la ley 27.831, vigente desde el 14 de diciembre, y advirtió que menos del 1% alquila con contrato escrito en Madryn.",
-   "cuerpo": [
-    "Pamela Demes, referente del Sindicato de Inquilinas e Inquilinos de Trabajadores y Trabajadoras de Chubut, analizó el impacto de la Ley 27.831, vigente desde el 14 de diciembre, sobre las familias que alquilan en la provincia.",
-    "Explicó que la norma tiene tres capítulos: expropiaciones y sus límites, desalojos y cambios al Código Procesal Civil y Comercial, y una reforma del artículo 1222 del Código Civil y Comercial que incide directamente en los contratos de locación.",
-    "En el plano económico, Demes advirtió sobre el costo de vida y mencionó casos de jubilados con haberes cercanos a $460.000 frente a alquileres de monoambientes de unos $400.000.",
-    "Indicó además que en Puerto Madryn cerca del 30% de las unidades habitacionales corresponden a hogares inquilinos y que menos del 1% alquila con contrato formal por escrito, por lo que reclamó políticas públicas activas de los municipios."
-   ],
-   "foto": "barrio",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.webp",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/inquilinos-de-chubut-advierten-por-la-precariedad-habitacional-y-la-falta-de-contratos/"
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/comodoro-luminarias-led-avenida-chile-garitas-colectivos-distintos-barrios.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428920/magazine/jornada_medios_realizara_un_especial_con_el_balance_del_ano_y_reconocimientos",
-  "https://www.diariojornada.com.ar/428901/politica/la_camara_de_diputados_ya_debate_la_suspension_de_las_paso",
-  "https://www.diariojornada.com.ar/428918/deportes/el_federal_a_2027_comenzaria_en_marzo",
-  "https://www.elchubut.com.ar/nota/2026-12-16-12-13-0-mundial-2030-sudamerica-tendra-seis-plazas-directas-y-dos-lugares-para-repechajes",
-  "https://www.elchubut.com.ar/nota/2026-12-16-16-50-0-se-presento-la-cuarta-edicion-del-medio-maraton-pueblo-de-luis",
-  "https://www.elchubut.com.ar/nota/2026-12-16-16-25-0-el-senado-de-la-nacion-reconocio-al-atleta-trelewense-tobias-mario",
-  "https://www.eldiarioweb.com/2026/12/diputados-debate-la-reforma-electoral-con-foco-en-la-suspension-de-las-paso/",
-  "https://www.madrynahora.com/puerto-madryn/misterio-sin-resolver-en-puerto-madryn-buscan-desde-hace-mas-de-dos-decadas-a-un-marino-salteno-que-vivia-en-el-cuartel-naval/",
-  "https://www.madrynahora.com/puerto-madryn/frutas-y-verduras-directo-del-productor-y-con-venta-al-publico-los-sabados-cuando-abre-el-nuevo-mercado-concentrador-de-puerto-madryn/",
-  "https://www.madrynahora.com/puerto-madryn/homicidio-en-el-barrio-peron-de-puerto-madryn-dictaron-cuatro-meses-de-prision-preventiva-para-dos-hermanos/",
-  "https://www.madrynahora.com/puerto-madryn/dos-adolescentes-detenidos-en-puerto-madryn-caminaban-con-una-notebook-robada/",
-  "https://canal12web.com/hallaron-en-argentina-los-esqueletos-mejor-preservados-del-abuelo-de-los-dinosaurios/",
-  "https://canal12web.com/sospechan-de-robacobres-por-un-incendio-que-dano-cables-de-la-scpl-en-comodoro-rivadavia/",
-  "https://canal12web.com/rawson-cerro-caminos-clandestinos-en-la-ruta-interbalnearia-y-retiro-residuos-voluminosos/",
-  "https://cholilaonline.ar/2026/12/alerta-economica-en-argentina-el-pais-entro-en-recesion-tecnica.html",
-  "https://cholilaonline.ar/2026/12/fuerte-jugada-de-argentina-en-la-onu-tras-el-cruce-por-el-termino-genero.html",
-  "https://cholilaonline.ar/2026/12/grave-denuncia-de-amnistia-internacional-tras-amenazas-en-su-sede.html",
-  "https://cholilaonline.ar/2026/12/argentina-mining.html"
+  "https://www.diariojornada.com.ar/428922/deportes/rbitros_de_toda_la_patagonia_se_recibieron",
+  "https://www.diariojornada.com.ar/428923/magazine/desde_enero_se_podra_viajar_con_mascotas_en_el_colectivo",
+  "https://www.elchubut.com.ar/nacionales/2026-12-16-17-47-0-diputados-aprobo-la-reforma-electoral-y-no-habra-paso-en-2027",
+  "https://www.elchubut.com.ar/policiales/2026-12-16-17-33-0-bomberos-de-gaiman-sofocaron-un-incendio-ubicado-a-orillas-de-la-ruta-n-3",
+  "https://canal12web.com/diputados-aprobo-la-reforma-electoral-y-no-habra-paso-en-2027/",
+  "https://canal12web.com/la-policia-detuvo-a-sospechosos-tras-un-robo-y-huida-en-moto-en-trelew/",
+  "https://canal12web.com/el-municipio-de-comodoro-rivadavia-entrega-cajas-navidenas-y-un-refuerzo-en-la-tarjeta-social/",
+  "https://cholilaonline.ar/2026/12/avanza-el-adoquiado-en-el-anfiteatro-de-playa-union.html",
+  "https://cholilaonline.ar/2026/12/el-municipio-entrego-578-anteojos-recetados-durante-el-ano-a-traves-del-programa-mirandonos.html",
+  "https://cholilaonline.ar/2026/12/atencion-clientes-asi-funcionaran-los-bancos-por-el-paro-de-la-cgt.html"
  ]
 }
