@@ -1,99 +1,105 @@
 {
  "notas": [
   {
-   "id": "busqueda-hombre-42-anos-trelew",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policiales",
-   "titulo": "Buscan a un hombre de 42 años que desapareció en Trelew y se comunica con lengua de señas",
-   "bajada": "La División Búsqueda de Personas pidió colaboración a la comunidad para dar con Luis Miguel Ferrero, de quien no se tiene noticias desde el 15 de diciembre.",
-   "cuerpo": [
-    "La Policía del Chubut difundió la descripción de Luis Miguel Ferrero, un hombre de 42 años cuyo paradero se desconoce desde el 15 de diciembre. Es de nacionalidad argentina, de contextura delgada, tez blanca, mide alrededor de 1,60 metros y pesa unos 65 kilos. Tiene cabello corto castaño y barba.",
-    "Al momento de su desaparición vestía una remera blanca y jeans marrón claro. Un dato clave es que se comunica mediante lengua de señas, algo que puede facilitar el contacto si alguien lo ve.",
-    "La División Búsqueda de Personas de Trelew pidió a quienes tengan información que se comuniquen de inmediato con la Policía."
-   ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/buscan-intensamente-a-un-hombre-de-42-anos-desaparecido-en-trelew/"
-  },
-  {
-   "id": "pirotecnia-navidad-chubut-normativa",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Navidad",
-   "titulo": "Pirotecnia en las fiestas: qué prohíbe la ley de Chubut y qué sanciones prevé",
-   "bajada": "La provincia mantiene la prohibición de tener, vender y usar fuegos artificiales, y prevé endurecer las penas para la pirotecnia sonora.",
-   "cuerpo": [
-    "Con la llegada de las fiestas vuelve la discusión por los fuegos artificiales. El artículo 164 de la Ley XV N° 27, que establece el Código de Convivencia Ciudadana, sanciona a quienes tengan, almacenen, transporten, vendan o usen pirotecnia y cohetería, tanto en espacios públicos como privados.",
-    "La prohibición alcanza a los artificios que producen explosiones, efectos luminosos, sonoros, calóricos o fumígenos, no solo a petardos y bombas de estruendo. El artículo 165 admite excepciones para señales de auxilio y emergencias, tareas de fuerzas de seguridad y Defensa Civil, y espectáculos conmemorativos de interés general con autorización previa.",
-    "Algunas localidades tienen normas propias: en Esquel, la Ordenanza N° 350/2025 actualizó las penalidades. Además, la provincia tenía previsto avanzar en diciembre con cambios en el Código de Convivencia para endurecer las sanciones, en especial contra la pirotecnia sonora."
-   ],
-   "foto": "fiesta",
-   "arte": "noche",
-   "origen": "https://canal12web.com/pirotecnia-en-navidad-que-esta-prohibido-en-chubut-cuanto-pueden-costar-las-multas-y-que-sanciones-rigen/"
-  },
-  {
-   "id": "girsu-ecocanje-area-21-rawson",
-   "sec": "ultimas",
+   "id": "orgullo-mayor-plan-personas-mayores-cfi",
+   "sec": "politica",
    "ciudad": "Rawson",
-   "tema": "Reciclaje",
-   "titulo": "Ecocanje en el Área 21 de Rawson: el viernes 18 llega el Punto Limpio Móvil",
-   "bajada": "Será de 9 a 13, junto a la campaña de castraciones gratuitas que impulsa la Municipalidad.",
+   "tema": "Adultos mayores",
+   "lugar": "lead",
+   "gacetilla": true,
+   "titulo": "Chubut fue elegida por el CFI para un plan piloto de atención integral a personas mayores",
+   "bajada": "El plan \"Orgullo Mayor\" contará con respaldo técnico y financiero del Consejo Federal de Inversiones; la provincia integra el piloto junto a Mendoza y Entre Ríos.",
    "cuerpo": [
-    "El equipo de promotores ambientales del Consorcio GIRSU Virch Valdés participará el viernes 18 de diciembre, de 9 a 13, de una jornada territorial de la Municipalidad de Rawson, a través de su Secretaría de Ambiente y Desarrollo Sustentable, en el marco de la campaña de castraciones gratuitas.",
-    "El Punto Limpio Móvil estará cerca de las calles Provincia de La Pampa y Ernesto Laporte. Los vecinos podrán acercar materiales reciclables, eléctricos y electrónicos y recibir a cambio compost elaborado en las plantas de separación y transferencia del consorcio."
+    "El Gobierno del Chubut obtuvo el apoyo técnico y financiero del Consejo Federal de Inversiones para poner en marcha el Plan Integral de Personas Mayores, llamado \"Orgullo Mayor\". La provincia fue seleccionada, junto con Mendoza y Entre Ríos, como una de las únicas tres jurisdicciones del país para desarrollar esta experiencia piloto.",
+    "El miércoles, en la Casa de Gobierno de Rawson, funcionarios provinciales recibieron a una comitiva del organismo encabezada por su jefa de Gabinete, Marcela Garavano, y mantuvieron una mesa de trabajo en la que expusieron las políticas que se desarrollan para este sector.",
+    "El plan reúne acciones de la Secretaría General de Gobierno, los ministerios de Desarrollo Humano y de Educación, la Secretaría de Salud, Chubut Deportes y el Instituto Provincial de la Vivienda. Surge a partir de la Ley de Promoción Integral de las Personas Mayores y de una propuesta que la provincia elevó al CFI."
    ],
-   "foto": "limpieza",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-12-54-0-el-consorcio-girsu-virch-valdes-acompanara-una-jornada-de-concientizacion-ambiental-en-rawson"
+   "foto": "mayores",
+   "foto_url": "https://noticias.chubut.gob.ar/uploads/1797440669WhatsApp%20Image%202026-12-16%20at%2014.00.35.jpeg",
+   "arte": "ciudad",
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/6025"
   },
   {
-   "id": "bichos-del-mar-estreno-puerto-madryn",
+   "id": "mercado-concentrador-madryn-abre-21-diciembre",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Espectáculos",
-   "titulo": "\"Bichos del mar\", el documental sobre el streaming submarino, se estrena en Puerto Madryn",
-   "bajada": "Será el viernes 18 a las 21 en el Espacio Incaa, la última función del año en esa sala.",
+   "tema": "Puerto Madryn",
+   "lugar": "lado",
+   "titulo": "El Mercado Concentrador de Puerto Madryn abrirá el lunes 21 de diciembre",
+   "bajada": "Funcionará en dos galpones nuevos sobre la salida hacia Puerto Pirámides y comenzará con frutas y verduras frescas.",
    "cuerpo": [
-    "El documental \"Bichos del mar\" tendrá su estreno nacional en Puerto Madryn este viernes 18 de diciembre, a las 21, en el Espacio Incaa (Paulina Escardó 187, dentro del Teatro de la Rosada). Recupera el fenómeno de una transmisión en vivo desde las profundidades del océano que empezó con unos 200 usuarios y superó las 90.000 conexiones, tras el hallazgo de una estrella de mar viral por su parecido con Patricio Estrella, de Bob Esponja.",
-    "La trama sigue al equipo encabezado por Daniel Lauretta, que logró 20 días a bordo del Falkor (too) con 23 biólogos, una geóloga y un artista. Dirigen Francisco Bendomir y Tatiana Lichtensztein.",
-    "La entrada general cuesta $5.000 y $2.500 para jubilados y estudiantes. La boletería abre 15 minutos antes, no hay reservas y las puertas se cierran al comenzar la función."
+    "El Mercado Concentrador de Puerto Madryn abrirá sus puertas el lunes 21 de diciembre en un predio con dos galpones nuevos, ubicado sobre la salida hacia Puerto Pirámides, unos doscientos metros antes de la ex pesquera San Lorenzo. Lo confirmó Adolfo Correa, responsable de la iniciativa, quien dijo que desde el jueves estará en el lugar ultimando la logística y entrevistando postulantes para tareas de carga y descarga.",
+    "El proyecto se concretó tras descartar la ex San Lorenzo y contó con el acompañamiento del municipio. Correa afirmó que el intendente Gustavo Sastre y su equipo agilizaron las habilitaciones: \"el apoyo es impresionante\".",
+    "En esta etapa inicial no habrá locales fijos: los puestos serán espacios delimitados y numerados en el piso. Se ofrecerán frutas y verduras de chacareros de Gaiman y el Valle Inferior del Río Chubut y de productores de Villa Regina, Río Negro, con la idea de sumar rubros más adelante."
    ],
-   "foto": "musica",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/estreno-nacional-de-bichos-del-mar-en-el-espacio-incaa-de-puerto-madry.html"
+   "foto": "comercio",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/precios-bajos-antes-de-las-fiestas-abre-el-mercado-concentrador.html"
   },
   {
-   "id": "samso-deja-cec-trelew",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Deporte local",
-   "titulo": "Juan Samso dejó de ser el técnico del CEC tras el título del Apertura",
-   "bajada": "El entrenador anunció que cierra su ciclo en el club trelewense para asumir un desafío personal.",
+   "id": "corte-energia-zona-sur-madryn-transpa",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicios",
+   "lugar": "lado",
+   "titulo": "Cortes de energía en la zona sur de Madryn por tareas de mantenimiento de Transpa",
+   "bajada": "Servicoop desvinculó la Estación Transformadora Sur a pedido de la transportista; afecta al barrio Solana y a loteos al sur de la calle Hansen.",
    "cuerpo": [
-    "Juan Samso dejó de ser el entrenador del CEC. Lo comunicó en un posteo en Instagram: \"Este año, este club y este grupo quedará guardado en mí para siempre\", escribió, y habló de un \"desafío personal muy importante\". Se comenta que habría recibido una propuesta de Nueva Zelanda.",
-    "Había asumido el 16 de enero y consiguió el histórico título del torneo Apertura y el subcampeonato en el Clausura de la Liga Valle del Chubut, lo que dejó al club sindical como el mejor de Trelew en la temporada."
+    "Servicoop informó que debió desvincular la Estación Transformadora Sur de Puerto Madryn a pedido de Transpa, la empresa transportista de energía, que realiza tareas de mantenimiento en los transformadores de la estación transformadora DG. La medida afecta al barrio Solana y a los loteos y clubes ubicados al sur de la calle Hansen.",
+    "La cooperativa aclaró que estos cortes no se deben a fallas en sus instalaciones, sino que los solicita la transportista. La magnitud de la reducción de carga depende de la temperatura y de la demanda, y se esperan instrucciones de Transpa sobre cuándo cesará."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428889/deportes/juan_samso_dejo_de_ser_el_tecnico_del_cec"
+   "foto": "electricidad",
+   "foto_archivo": "auto/fotos_candidatas/cand-9.jpg",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-16-11-46-0-corte-de-energia-en-la-zona-sur-por-solicitud-de-transpa"
+  },
+  {
+   "id": "comodoro-cierre-festejos-navidenos-19-20-diciembre",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Navidad",
+   "titulo": "Comodoro cerrará los festejos navideños con feria, desfile y Papá Noel el 19 y 20 de diciembre",
+   "bajada": "La Municipalidad prepara dos jornadas gratuitas en el Museo Ferroportuario, con cierre coral en la Catedral San Juan Bosco.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Cultura, organizó actividades para el sábado 19 y el domingo 20 de diciembre. De 15 a 21, el exterior del Museo Ferroportuario recibirá una feria navideña de artesanos y diseñadores locales, con un buzón para las cartas a Papá Noel.",
+    "Habrá dos presentaciones diarias del Desfile Navideño Crisálida, a las 17 y a las 18.30. El sábado, desde las 15, Papá Noel entregará golosinas; a las 18 será el espectáculo infantil \"Una Navidad en apuros\", y habrá bandas en vivo y villancicos de Sembrando Tradiciones.",
+    "El domingo a las 17, el Coro de Navidad, dirigido por Alejandro Hernández, cerrará con un concierto en la Catedral San Juan Bosco. La secretaria de Cultura, Liliana Peralta, dijo que \"la Navidad es un momento para encontrarnos\"."
+   ],
+   "foto": "fiesta",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/comodoro-rivadavia-tendra-una-gran-celebracion-navidena-con-feria-desfile-papa-noel-y-espectaculos-gratuitos/"
+  },
+  {
+   "id": "condena-usurpacion-predio-sala-primeros-auxilios-madryn",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Justicia",
+   "titulo": "Condenaron a un año de prisión en suspenso por usurpar un predio para una sala de primeros auxilios en Madryn",
+   "bajada": "El terreno del Parque Agroforestal estaba adjudicado a una asociación de productores desde 2015 para construir una salita y un SUM.",
+   "cuerpo": [
+    "La jueza penal Patricia Reyes condenó a un vecino de Puerto Madryn a un año de prisión en suspenso, con pautas de conducta durante dos años, por usurpar un predio del barrio Parque Agroforestal. El terreno, de más de 3.500 metros cuadrados, sobre avenida de los Agricultores y Los Almendros, había sido adjudicado en 2015 a la Asociación de Productores de la Reserva Agrícola Forestal para una sala de primeros auxilios y un salón de usos múltiples.",
+    "Según se probó en el juicio, el 11 de diciembre de 2024 el hombre ingresó al lugar, donde instaló una oficina y un taller y estacionó maquinaria pesada. También se acreditó que amenazó a integrantes de la comisión directiva entre noviembre y diciembre de ese año.",
+    "El presidente de la entidad, José López Ustariz, explicó que en el barrio viven 240 familias de forma permanente y que el centro de salud más cercano está a cuatro kilómetros."
+   ],
+   "foto": "justicia",
+   "arte": "ciudad",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-condenaron-a-un-hombre-por-usurpar-un-predio-destinado-a-una-sala-de-primeros-auxilios/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428887/magazine/tiroteo_en_el_egreso_los_protagonistas_quedaron_empanados_por_un_hecho_de_violencia",
-  "https://www.diariojornada.com.ar/428894/internacional/busqueda_del_cuidador_de_la_casa_de_la_reina_maxima_hallaron_restos_oseos",
-  "https://www.diariojornada.com.ar/428892/politica/servicoop_por_que_tanto_gasto_y_tan_poca_inversion_hablemos_claro",
-  "https://www.adnsur.com.ar/nam/ensalada-de-pasta-templada-para-la-cena-de-hoy-y-el-almuerzo-de-manana_a6b1282cffb2f2a8cca407f98",
-  "https://www.opisantacruz.com.ar/2026/12/16/investigan-a-la-cupula-de-nvidia-por-el-presunto-trafico-de-chips-a-china/",
-  "https://www.elchubut.com.ar/regionales/2026-12-16-12-37-0-chubut-presento-el-vademecum-provincial-de-medicamentos-esenciales-y-el-manual-de-uso-seguro",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-16-12-36-0-llega-a-netflix-segunda-temporada-de-la-serie-sudafricana-volver-a-florecer",
-  "https://www.elchubut.com.ar/regionales/2026-12-16-12-18-0-emitieron-una-alerta-amarilla-por-lluvias-para-la-cordillera-de-chubut",
-  "https://www.madrynahora.com/puerto-madryn/con-casi-4-000-personas-a-bordo-arribo-a-puerto-madryn-el-crucero-celebrity-equinox/",
-  "https://canal12web.com/docentes-universitarios-anunciaron-un-paro-para-este-jueves-en-contra-del-presupuesto-2027/",
-  "https://canal12web.com/chubut-presento-nuevas-herramientas-para-mejorar-el-uso-de-medicamentos/",
-  "https://cholilaonline.ar/2026/12/desesperada-busqueda-en-trelew-piden-ayuda-para-hallar-a-un-hombre.html",
-  "https://cholilaonline.ar/2026/12/respaldo-clave-en-playa-union-cafach-entrego-90-sombrillas-a-guardavidas.html",
-  "https://cholilaonline.ar/2026/12/gigante-del-mar-en-puerto-madryn-llego-el-celebrity-equinox-con-4-000.html"
+  "https://www.diariojornada.com.ar/428887/magazine/preocupacion_por_un_tiroteo_en_el_acto_de_egreso_de_una_escuela_de_trelew",
+  "https://www.diariojornada.com.ar/428908/magazine/guardia_urbana_incorporo_cinco_vehiculos_0_km",
+  "https://www.diariojornada.com.ar/428901/politica/diputados_hubo_quorum_y_comenzo_la_sesion_para_suspender_las_paso",
+  "https://www.diariojornada.com.ar/428907/policiales/escalo_un_paredon_entro_en_un_patio_y_lo_atrapo_el_dueno",
+  "https://www.elchubut.com.ar/trelew/2026-12-16-13-22-0-la-escuela-744-se-pronuncio-tras-el-ataque-a-tiros-ocurrido-cerca-del-establecimiento",
+  "https://www.elchubut.com.ar/rawson/2026-12-16-13-57-0-se-renovo-la-red-cloacal-en-la-calle-benito-fernandez",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-16-9-12-0-yanina-latorre-lanza-el-rumor-de-romance-entre-eva-de-dominici-y-franco-mastantuono",
+  "https://www.madrynahora.com/puerto-madryn/este-viernes-llega-la-tercera-edicion-de-disco-bajo-las-estrellas-a-puerto-madryn/",
+  "https://canal12web.com/una-vida-sobre-ruedas-el-camion-su-casa-y-su-pasion/",
+  "https://canal12web.com/doble-crimen-de-nieves-y-asencio-en-comodoro-rechazaron-el-pedido-de-domiciliaria-para-uno-de-los-imputados/",
+  "https://canal12web.com/psg-va-por-otro-titulo-ante-mamelodi-sundowns-en-la-copa-intercontinental/",
+  "https://cholilaonline.ar/2026/12/guardia-urbana-de-trelew-incorporo-cinco-vehiculos-0-km.html",
+  "https://cholilaonline.ar/2026/12/trelew-incorporo-cinco-vehiculos-0-km-patrullaje-mixto-guardia-urbana-policia.html",
+  "https://cholilaonline.ar/2026/12/festejos-navidenos-en-comodoro-rivadavia-feria-espectaculos.html"
  ]
 }
