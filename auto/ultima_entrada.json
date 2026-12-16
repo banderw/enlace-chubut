@@ -1,46 +1,81 @@
 {
  "notas": [
   {
-   "id": "paro-no-docentes-unpsjb-esquel",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Paro universitario",
-   "titulo": "Los no docentes de la UNPSJB paran 24 horas el jueves 17 por salarios y financiamiento",
-   "bajada": "La medida alcanza a la sede Esquel de la Universidad Nacional de la Patagonia San Juan Bosco, en el marco del reclamo nacional de las universidades públicas.",
+   "id": "despierta-chubut-alianza-trelew",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "tema": "Elecciones 2027",
+   "titulo": "Se firmó la alianza Despierta Chubut en Trelew y buscan sumar al peronismo y a Béliz",
+   "bajada": "El intendente Gerardo Merino confirmó el acuerdo entre UCR, PRO y PACh, y adelantó que hay conversaciones para ampliar el frente.",
    "cuerpo": [
-    "Los trabajadores no docentes de la Universidad Nacional de la Patagonia San Juan Bosco realizarán el jueves 17 de diciembre un paro de 24 horas, sin asistencia a los lugares de trabajo, \"en defensa de sus derechos, sus salarios y la Universidad pública\".",
-    "Lo informó el delegado de la Asociación del Personal de la UNPSJB en la sede Esquel y congresal de la Federación de no docentes, Bautista Aravena. Explicó que la medida se enmarca en el reclamo nacional por el financiamiento universitario y por una mejora salarial.",
-    "Aravena estimó que el paro se cumplirá en conjunto con los docentes del sector, atentos a la sesión del Congreso Nacional que contempla el tratamiento del presupuesto universitario.",
-    "En la sede Esquel trabajan unas 40 personas no docentes, entre contratadas y de planta, que habitualmente adhieren a los reclamos en un 100 por ciento."
-   ],
-   "foto": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "escuela",
-   "origen": "https://www.diariojornada.com.ar/428830/magazine/paro_de_no_docentes_universitarios"
-  },
-  {
-   "id": "alimentos-noviembre-patagonia-2-2",
-   "sec": "nacionales",
-   "ciudad": "Provincia",
-   "tema": "Inflación",
-   "titulo": "Los alimentos subieron 0,1% en noviembre a nivel nacional, pero 2,2% en la Patagonia",
-   "bajada": "El INDEC informó que la Patagonia fue la región donde más se encarecieron los alimentos durante el mes.",
-   "cuerpo": [
-    "El rubro Alimentos y bebidas no alcohólicas registró en noviembre un aumento de apenas 0,1% a nivel nacional, 1,4 puntos por debajo del índice general, que fue de 1,5%, según informó el INDEC. En lo que va de 2026, la división acumula una suba de 27,1%, frente al 28,3% del nivel general.",
-    "La Patagonia fue la región donde más subieron los alimentos, con un salto de 2,2%, seguida por el Gran Buenos Aires (1,8%) y Cuyo (1,6%).",
-    "Entre los mayores aumentos del mes se ubicaron el limón (16,1%) y el tomate redondo (15,3%), mientras que cayeron la cebolla (30,5%), la papa (16,7%) y el zapallo anco (5%)."
+    "El intendente de Trelew y presidente de la UCR del Chubut, Gerardo Merino, confirmó que el viernes se firmó la alianza electoral Despierta Chubut, integrada por el radicalismo, el PRO y el Partido de Acción Chubutense (PACh).",
+    "Merino contó que también hubo conversaciones para incorporar al Frente Peronista, histórico adversario de la UCR en la ciudad, con referentes como el exintendente Gustavo Mac Karthy, Florencia Papaiani y Belén Baskovc, y al partido Fuerza del Trabajo Chubutense, de Alfredo Béliz. Según explicó, ahora hay que cerrar la mesa de negociación política.",
+    "Por su parte, la concejal Claudia Monají, del PRO, informó que se reunirá con el gobernador Ignacio Torres después de la semana próxima para definir las candidaturas que le tocarán a su partido. Dijo que no puede adelantar nombres y que todavía resta acordar cuántos lugares tendrá cada sector, ya que el espacio sumó nuevos participantes."
    ],
    "foto": null,
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/alimentos-subieron.html"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-21-28-0-merino-confirmo-la-alianza-despierta-chubut-que-integraran-ucr-pro-pach-frente-peronista-y-beliz"
+  },
+  {
+   "id": "trelew-cuarto-gimnasio-municipal",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Deporte local",
+   "titulo": "Trelew proyecta un cuarto gimnasio municipal y gestionará los fondos",
+   "bajada": "El intendente Gerardo Merino dijo que el proyecto ya tiene planificación técnica, un render y un cálculo aproximado de inversión.",
+   "cuerpo": [
+    "El intendente de Trelew, Gerardo Merino, confirmó que el Municipio tiene elaborado un proyecto para construir un cuarto gimnasio municipal y que comenzará a gestionar los recursos para concretarlo.",
+    "Entre las posibles ubicaciones mencionó el predio del Cedetre, en el sector este de la ciudad, aunque aclaró que todavía deben analizarse alternativas. La iniciativa fue desarrollada por la Secretaría de Desarrollo Urbano y responde, según explicó, al crecimiento de la actividad deportiva y a la necesidad de más espacio para entrenamientos y competencias locales, nacionales e internacionales.",
+    "Para el financiamiento, el jefe comunal indicó que buscará distintas vías, como el Plan Galina o aportes del Gobierno provincial. «Es un proyecto muy ambicioso», reconoció."
+   ],
+   "foto": null,
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-21-27-0-el-intendente-anuncio-proyecto-para-construir-el-cuarto-gimnasio-municipal"
+  },
+  {
+   "id": "trelew-disparos-escuela-744-detenido",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Seguridad",
+   "titulo": "Detuvieron a un hombre que disparó cerca de la Escuela 744 de Trelew",
+   "bajada": "Tras un allanamiento, la Policía secuestró una pistola calibre 9 milímetros que sería la usada en el episodio.",
+   "cuerpo": [
+    "Un hombre mayor de edad fue aprehendido este martes tras efectuar detonaciones con un arma de fuego en las inmediaciones de la Escuela N° 744 de Trelew. El episodio generó alarma entre los vecinos y un rápido despliegue policial.",
+    "Pasadas las 12:30, personal de la Subcomisaría Guayra y de la Comisaría Distrito Segunda acudió al lugar tras reiterados llamados al 911. Los propios vecinos señalaron al sospechoso, que fue detenido y quedó a disposición de la Justicia. En la escena se secuestraron tres vainas calibre 9x19 milímetros y una moto Corven blanca.",
+    "Durante la tarde se realizó un allanamiento en un domicilio donde el hombre habría descartado el arma. Allí se incautó una pistola calibre 9 milímetros, que quedó incorporada a la causa como la presunta usada en el hecho."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.madrynahora.com/chubut/detuvieron-a-un-hombre-tras-efectuar-disparos-cerca-de-una-escuela-en-trelew-y-secuestraron-un-arma-en-un-allanamiento/"
+  },
+  {
+   "id": "riesgo-pais-975-g20-inflacion",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "Economía",
+   "titulo": "El riesgo país bajó a unos 975 puntos tras la cumbre del G20 y el dato de inflación",
+   "bajada": "Los mercados reaccionaron bien a las reuniones de Caputo en Miami y a la inflación de noviembre, de 1,5%.",
+   "cuerpo": [
+    "El riesgo país retrocedió este martes hasta unos 975 puntos básicos, con rebote de los títulos públicos, tras las reuniones de alto nivel del presidente Javier Milei y del ministro de Economía, Luis Caputo, en la cumbre del G20 en Miami y la difusión del dato de inflación de noviembre, de 1,5%, informado por el INDEC.",
+    "En Wall Street, los ADR operaron mayormente en alza, con Banco Supervielle (+8,3%) y Central Puerto (+6,4%) a la cabeza, y el S&P Merval subió 2,6% en pesos.",
+    "Caputo se reunió con el secretario del Tesoro de Estados Unidos, Scott Bessent, para analizar la relación financiera bilateral y posibles mecanismos de respaldo, y celebró: «Excelente reunión. Más tarde daremos precisiones». También se reunió con el secretario de Energía, Chris Wright, para acelerar inversiones vinculadas con Vaca Muerta."
+   ],
+   "foto": null,
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/bajo-el-riesgo-pais-tras-el-g20.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428829/magazine/encuesta_solo_el_42_de_los_argentinos_se_declara_feliz",
-  "https://www.diariojornada.com.ar/428822/magazine/correo_con_dominio_propio_como_dejar_las_cuentas_gratuitas_sin_frenar_el_trabajo",
-  "https://www.diariojornada.com.ar/428804/magazine/el_punto_limpio_movil_de_girsu_continua_con_jornadas_de_ecocanje",
-  "https://cholilaonline.ar/2026/12/embajador-argentino-en-chile.html",
-  "https://cholilaonline.ar/2026/12/caputo-se-reunio-con-scott-bessent.html",
-  "https://cholilaonline.ar/2026/12/dos-sospechosos-detenidos-armas-blancas-secuestradas-policia.html"
+  "https://www.diariojornada.com.ar/428862/deportes/riquelme_hablo_de_una_posible_reeleccion_si_el_hincha_quiere_yo_seguire_en_el_club",
+  "https://www.diariojornada.com.ar/428863/deportes/racing_se_corono_campeon_del_trofeo_de_campeones",
+  "https://www.diariojornada.com.ar/428809/genero/carta_a_marita_veron_te_sigo_esperando_y_voy_a_seguir_luchando_por_vos",
+  "https://www.diariojornada.com.ar/428858/internacional/sismo_de_magnitud_58_dejo_mas_de_60_victimas_fatales",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-21-29-0-en-el-aniversario-de-cholila-torres-confirmo-un-plan-de-obras-para-que-familias-accedan-al-gas-agua-y-la-vivienda",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-21-27-0-monaji-se-reunira-con-torres-para-definir-candidatos-del-pro",
+  "https://cholilaonline.ar/2026/12/la-felicidad-en-argentina-cayo.html",
+  "https://cholilaonline.ar/2026/12/llegan-a-la-argentina-los-helicopteros-black-hawk.html",
+  "https://cholilaonline.ar/2026/12/causa-afa-mansion-de-pilar-citan-a-indagatoria-testaferros-toviggino.html"
  ]
 }

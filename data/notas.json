@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "riesgo-pais-975-g20-inflacion",
+   "fecha": "2026-12-16T00:07:13-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "titulo": "El riesgo país bajó a unos 975 puntos tras la cumbre del G20 y el dato de inflación",
+   "bajada": "Los mercados reaccionaron bien a las reuniones de Caputo en Miami y a la inflación de noviembre, de 1,5%.",
+   "cuerpo": [
+    "El riesgo país retrocedió este martes hasta unos 975 puntos básicos, con rebote de los títulos públicos, tras las reuniones de alto nivel del presidente Javier Milei y del ministro de Economía, Luis Caputo, en la cumbre del G20 en Miami y la difusión del dato de inflación de noviembre, de 1,5%, informado por el INDEC.",
+    "En Wall Street, los ADR operaron mayormente en alza, con Banco Supervielle (+8,3%) y Central Puerto (+6,4%) a la cabeza, y el S&P Merval subió 2,6% en pesos.",
+    "Caputo se reunió con el secretario del Tesoro de Estados Unidos, Scott Bessent, para analizar la relación financiera bilateral y posibles mecanismos de respaldo, y celebró: «Excelente reunión. Más tarde daremos precisiones». También se reunió con el secretario de Energía, Chris Wright, para acelerar inversiones vinculadas con Vaca Muerta."
+   ],
+   "arte": "banco",
+   "tema": "Economía"
+  },
+  {
+   "id": "trelew-disparos-escuela-744-detenido",
+   "fecha": "2026-12-16T00:07:12-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Detuvieron a un hombre que disparó cerca de la Escuela 744 de Trelew",
+   "bajada": "Tras un allanamiento, la Policía secuestró una pistola calibre 9 milímetros que sería la usada en el episodio.",
+   "cuerpo": [
+    "Un hombre mayor de edad fue aprehendido este martes tras efectuar detonaciones con un arma de fuego en las inmediaciones de la Escuela N° 744 de Trelew. El episodio generó alarma entre los vecinos y un rápido despliegue policial.",
+    "Pasadas las 12:30, personal de la Subcomisaría Guayra y de la Comisaría Distrito Segunda acudió al lugar tras reiterados llamados al 911. Los propios vecinos señalaron al sospechoso, que fue detenido y quedó a disposición de la Justicia. En la escena se secuestraron tres vainas calibre 9x19 milímetros y una moto Corven blanca.",
+    "Durante la tarde se realizó un allanamiento en un domicilio donde el hombre habría descartado el arma. Allí se incautó una pistola calibre 9 milímetros, que quedó incorporada a la causa como la presunta usada en el hecho."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "trelew-cuarto-gimnasio-municipal",
+   "fecha": "2026-12-16T00:07:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew proyecta un cuarto gimnasio municipal y gestionará los fondos",
+   "bajada": "El intendente Gerardo Merino dijo que el proyecto ya tiene planificación técnica, un render y un cálculo aproximado de inversión.",
+   "cuerpo": [
+    "El intendente de Trelew, Gerardo Merino, confirmó que el Municipio tiene elaborado un proyecto para construir un cuarto gimnasio municipal y que comenzará a gestionar los recursos para concretarlo.",
+    "Entre las posibles ubicaciones mencionó el predio del Cedetre, en el sector este de la ciudad, aunque aclaró que todavía deben analizarse alternativas. La iniciativa fue desarrollada por la Secretaría de Desarrollo Urbano y responde, según explicó, al crecimiento de la actividad deportiva y a la necesidad de más espacio para entrenamientos y competencias locales, nacionales e internacionales.",
+    "Para el financiamiento, el jefe comunal indicó que buscará distintas vías, como el Plan Galina o aportes del Gobierno provincial. «Es un proyecto muy ambicioso», reconoció."
+   ],
+   "arte": "cancha",
+   "tema": "Deporte local"
+  },
+  {
+   "id": "despierta-chubut-alianza-trelew",
+   "fecha": "2026-12-16T00:07:10-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Se firmó la alianza Despierta Chubut en Trelew y buscan sumar al peronismo y a Béliz",
+   "bajada": "El intendente Gerardo Merino confirmó el acuerdo entre UCR, PRO y PACh, y adelantó que hay conversaciones para ampliar el frente.",
+   "cuerpo": [
+    "El intendente de Trelew y presidente de la UCR del Chubut, Gerardo Merino, confirmó que el viernes se firmó la alianza electoral Despierta Chubut, integrada por el radicalismo, el PRO y el Partido de Acción Chubutense (PACh).",
+    "Merino contó que también hubo conversaciones para incorporar al Frente Peronista, histórico adversario de la UCR en la ciudad, con referentes como el exintendente Gustavo Mac Karthy, Florencia Papaiani y Belén Baskovc, y al partido Fuerza del Trabajo Chubutense, de Alfredo Béliz. Según explicó, ahora hay que cerrar la mesa de negociación política.",
+    "Por su parte, la concejal Claudia Monají, del PRO, informó que se reunirá con el gobernador Ignacio Torres después de la semana próxima para definir las candidaturas que le tocarán a su partido. Dijo que no puede adelantar nombres y que todavía resta acordar cuántos lugares tendrá cada sector, ya que el espacio sumó nuevos participantes."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "sinFoto": true
+  },
+  {
    "id": "alimentos-noviembre-patagonia-2-2",
    "fecha": "2026-12-15T23:06:34-03:00",
    "sec": "nacionales",
@@ -1306,67 +1367,6 @@
    ],
    "arte": "escenario",
    "tema": "Cine"
-  },
-  {
-   "id": "playa-union-rotura-canio-agua",
-   "fecha": "2026-12-15T03:06:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: repararon una rotura en una red principal de agua en Playa Unión",
-   "bajada": "La Cooperativa de Servicios Públicos trabajó sobre la pérdida y avisó que algunos sectores podrían tener baja presión mientras duren las tareas.",
-   "cuerpo": [
-    "Personal del Servicio Sanitario de la Cooperativa de Servicios Públicos de Rawson trabajó sobre una rotura registrada en una red principal de distribución de agua potable en Playa Unión. La pérdida fue detectada durante la madrugada y, a primera hora, los equipos evaluaron la situación.",
-    "Tras las primeras inspecciones se determinó que la reparación podía hacerse con una junta de reparación rápida. También debió intervenir el Servicio Eléctrico, ya que la rotura estaba cerca de una columna metálica cuya base empezaba a ceder por la excavación.",
-    "Mientras duran los trabajos, algunos sectores podrían registrar baja presión en el suministro. La Cooperativa estimó que las tareas terminarían y el servicio se normalizaría pasado el mediodía."
-   ],
-   "arte": "playa",
-   "tema": "Servicios"
-  },
-  {
-   "id": "junta-discapacidad-esquel-renuncias",
-   "fecha": "2026-12-15T03:06:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: renunciaron los profesionales de la Junta Evaluadora de Discapacidad y no se pueden tramitar CUD",
-   "bajada": "El Consejo Municipal de Discapacidad expresó su preocupación porque la Junta dejó de funcionar y las personas con discapacidad no pueden gestionar su certificado.",
-   "cuerpo": [
-    "El Consejo Municipal de Discapacidad de Esquel difundió un comunicado en el que manifiesta su «profunda preocupación» por la interrupción del funcionamiento de la Junta Evaluadora de Discapacidad, luego de la renuncia de los profesionales que la integraban.",
-    "Según el organismo, la situación impide que las personas con discapacidad puedan obtener, renovar o actualizar el Certificado Único de Discapacidad (CUD), lo que dificulta el acceso a derechos, prestaciones y servicios fundamentales para su calidad de vida.",
-    "En ese marco, el Consejo pidió que durante el proceso de selección de los nuevos profesionales se priorice la idoneidad, la formación específica en discapacidad, el compromiso, la empatía y, sobre todo, el trato digno y respetuoso hacia las personas con discapacidad.",
-    "El comunicado recuerda además que la Convención sobre los Derechos de las Personas con Discapacidad, con jerarquía constitucional, promueve la formación de los profesionales que trabajan con este colectivo para garantizar una mejor asistencia."
-   ],
-   "arte": "escuela",
-   "tema": "Discapacidad"
-  },
-  {
-   "id": "trelew-documental-voces-memoria-viva",
-   "fecha": "2026-12-15T02:06:48-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew proyectará el documental «Voces de Trelew. Memoria viva» con adultos mayores",
-   "bajada": "La función será este viernes a las 9:30 en el Centro Cultural, con entrada libre y gratuita.",
-   "cuerpo": [
-    "El documental «Voces de Trelew. Memoria viva» se proyectará este viernes a las 9:30 en el Centro Cultural de Trelew. Sus protagonistas son adultos mayores que concurren al Club «Caminito», del barrio Don Bosco.",
-    "La película dura más de una hora y media y reúne a diez abuelos y abuelas que cuentan historias de vida, de su infancia, sus relaciones familiares, sus trabajos, ausencias y pérdidas. Los entrevistados son de distintos barrios y el trabajo comenzó hace tres años.",
-    "La entrada es libre y gratuita. El responsable del documental, Darío Orquera, agradeció a quienes participaron del proyecto."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "dolavon-dos-nuevos-bomberos-voluntarios",
-   "fecha": "2026-12-15T02:06:47-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "titulo": "Dolavon sumó dos nuevos Bomberos Voluntarios tras aprobar el Nivel 1",
-   "bajada": "Los aspirantes completaron la instancia final del ciclo lectivo provincial, que se hizo el fin de semana en Puerto Madryn.",
-   "cuerpo": [
-    "Dos aspirantes se incorporaron como Bomberos Voluntarios de Dolavon luego de aprobar la instancia final del Nivel 1 del ciclo lectivo de Bomberos Voluntarios de Chubut, desarrollada durante el fin de semana en Puerto Madryn.",
-    "Allí participaron de prácticas y evaluaciones teóricas junto a aspirantes de Gaiman, Rawson, Puerto Madryn y Puerto Pirámides. Ambos habían ingresado a la institución como cadetes en 2024.",
-    "A su regreso fueron recibidos por sus familiares y por integrantes del Cuerpo Activo y de la Comisión Directiva, que les hicieron el tradicional bautismo simbólico. Desde el cuartel agradecieron además el acompañamiento de los instructores."
-   ],
-   "arte": "humo",
-   "tema": "Bomberos"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
