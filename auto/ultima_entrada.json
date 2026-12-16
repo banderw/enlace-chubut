@@ -1,105 +1,99 @@
 {
  "notas": [
   {
-   "id": "trelew-cinco-vehiculos-patrullaje-mixto",
-   "sec": "ultimas",
+   "id": "busqueda-hombre-42-anos-trelew",
+   "sec": "policiales",
    "ciudad": "Trelew",
-   "tema": "Seguridad Trelew",
-   "titulo": "Trelew sumó cinco vehículos 0 km para el patrullaje mixto de la Guardia Urbana",
-   "bajada": "El intendente Gerardo Merino presentó cuatro Fiat Cronos y una Renault Kangoo, adquiridos con fondos municipales, que se incorporan a las tareas de prevención.",
+   "tema": "Policiales",
+   "titulo": "Buscan a un hombre de 42 años que desapareció en Trelew y se comunica con lengua de señas",
+   "bajada": "La División Búsqueda de Personas pidió colaboración a la comunidad para dar con Luis Miguel Ferrero, de quien no se tiene noticias desde el 15 de diciembre.",
    "cuerpo": [
-    "La Municipalidad de Trelew presentó este miércoles cinco vehículos 0 kilómetro, frente a la Coordinación de Seguridad Pública y Ciudadana. Se trata de cuatro Fiat Cronos y una Renault Kangoo que se destinarán al patrullaje mixto: un agente de la Guardia Urbana al volante y un policía como acompañante.",
-    "Merino explicó que las unidades se suman a cuatro vehículos recuperados a través de la Justicia y otros cuatro que el Municipio recuperó al inicio de la gestión. «Nosotros hacemos prevención, pero no tenemos las facultades de Policía, entonces es importante que si tiene que actuar en un momento determinado, esté un policía para poder intervenir», sostuvo.",
-    "El jefe comunal indicó que, en principio, se trabajará con el personal disponible y que podría incorporarse algún chofer más. La modalidad se coordinará con las dependencias policiales y la Unidad Regional. También destacó que la compra se hizo con recursos municipales y mencionó el crecimiento de la videovigilancia: de unas 30 cámaras obsoletas al asumir a unas 350 en la actualidad."
+    "La Policía del Chubut difundió la descripción de Luis Miguel Ferrero, un hombre de 42 años cuyo paradero se desconoce desde el 15 de diciembre. Es de nacionalidad argentina, de contextura delgada, tez blanca, mide alrededor de 1,60 metros y pesa unos 65 kilos. Tiene cabello corto castaño y barba.",
+    "Al momento de su desaparición vestía una remera blanca y jeans marrón claro. Un dato clave es que se comunica mediante lengua de señas, algo que puede facilitar el contacto si alguien lo ve.",
+    "La División Búsqueda de Personas de Trelew pidió a quienes tengan información que se comuniquen de inmediato con la Policía."
    ],
    "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-16-11-1-0-el-municipio-de-trelew-sumo-cinco-vehiculos-0-km-para-reforzar-el-patrullaje-en-la-ciudad"
+   "origen": "https://canal12web.com/buscan-intensamente-a-un-hombre-de-42-anos-desaparecido-en-trelew/"
   },
   {
-   "id": "disco-bajo-las-estrellas-tercera-edicion-madryn",
+   "id": "pirotecnia-navidad-chubut-normativa",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Navidad",
+   "titulo": "Pirotecnia en las fiestas: qué prohíbe la ley de Chubut y qué sanciones prevé",
+   "bajada": "La provincia mantiene la prohibición de tener, vender y usar fuegos artificiales, y prevé endurecer las penas para la pirotecnia sonora.",
+   "cuerpo": [
+    "Con la llegada de las fiestas vuelve la discusión por los fuegos artificiales. El artículo 164 de la Ley XV N° 27, que establece el Código de Convivencia Ciudadana, sanciona a quienes tengan, almacenen, transporten, vendan o usen pirotecnia y cohetería, tanto en espacios públicos como privados.",
+    "La prohibición alcanza a los artificios que producen explosiones, efectos luminosos, sonoros, calóricos o fumígenos, no solo a petardos y bombas de estruendo. El artículo 165 admite excepciones para señales de auxilio y emergencias, tareas de fuerzas de seguridad y Defensa Civil, y espectáculos conmemorativos de interés general con autorización previa.",
+    "Algunas localidades tienen normas propias: en Esquel, la Ordenanza N° 350/2025 actualizó las penalidades. Además, la provincia tenía previsto avanzar en diciembre con cambios en el Código de Convivencia para endurecer las sanciones, en especial contra la pirotecnia sonora."
+   ],
+   "foto": "fiesta",
+   "arte": "noche",
+   "origen": "https://canal12web.com/pirotecnia-en-navidad-que-esta-prohibido-en-chubut-cuanto-pueden-costar-las-multas-y-que-sanciones-rigen/"
+  },
+  {
+   "id": "girsu-ecocanje-area-21-rawson",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Reciclaje",
+   "titulo": "Ecocanje en el Área 21 de Rawson: el viernes 18 llega el Punto Limpio Móvil",
+   "bajada": "Será de 9 a 13, junto a la campaña de castraciones gratuitas que impulsa la Municipalidad.",
+   "cuerpo": [
+    "El equipo de promotores ambientales del Consorcio GIRSU Virch Valdés participará el viernes 18 de diciembre, de 9 a 13, de una jornada territorial de la Municipalidad de Rawson, a través de su Secretaría de Ambiente y Desarrollo Sustentable, en el marco de la campaña de castraciones gratuitas.",
+    "El Punto Limpio Móvil estará cerca de las calles Provincia de La Pampa y Ernesto Laporte. Los vecinos podrán acercar materiales reciclables, eléctricos y electrónicos y recibir a cambio compost elaborado en las plantas de separación y transferencia del consorcio."
+   ],
+   "foto": "limpieza",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-12-54-0-el-consorcio-girsu-virch-valdes-acompanara-una-jornada-de-concientizacion-ambiental-en-rawson"
+  },
+  {
+   "id": "bichos-del-mar-estreno-puerto-madryn",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Agenda cultural",
-   "titulo": "Puerto Madryn vuelve a bailar frente al mar con la tercera edición de «Disco bajo las estrellas»",
-   "bajada": "Será este viernes 18 de diciembre, de 18 a 24, en el Playón Recreativo del Muelle Piedra Buena, con DJ Pich, patio gastronómico y Mercado Cultural.",
+   "tema": "Espectáculos",
+   "titulo": "\"Bichos del mar\", el documental sobre el streaming submarino, se estrena en Puerto Madryn",
+   "bajada": "Será el viernes 18 a las 21 en el Espacio Incaa, la última función del año en esa sala.",
    "cuerpo": [
-    "Puerto Madryn tendrá este viernes 18 de diciembre una nueva edición de «Disco bajo las estrellas», la propuesta anunciada días atrás por el intendente Gustavo Sastre y que en sus dos entregas anteriores reunió a una importante cantidad de vecinos y turistas. Se hará de 18 a 24 en el Playón Recreativo del Muelle Piedra Buena.",
-    "DJ Pich será otra vez el anfitrión, acompañado por DJs históricos de la ciudad. Habrá además un patio gastronómico con emprendedores y productores locales, con opciones sin TACC a cargo de la Asociación Celíacos del Chubut.",
-    "La noche contará con la participación especial del Mercado Cultural, que cumple diez años: nació en diciembre de 2016 para fortalecer la economía cultural y ofrecerá creaciones y productos de trabajadores de la economía creativa local."
+    "El documental \"Bichos del mar\" tendrá su estreno nacional en Puerto Madryn este viernes 18 de diciembre, a las 21, en el Espacio Incaa (Paulina Escardó 187, dentro del Teatro de la Rosada). Recupera el fenómeno de una transmisión en vivo desde las profundidades del océano que empezó con unos 200 usuarios y superó las 90.000 conexiones, tras el hallazgo de una estrella de mar viral por su parecido con Patricio Estrella, de Bob Esponja.",
+    "La trama sigue al equipo encabezado por Daniel Lauretta, que logró 20 días a bordo del Falkor (too) con 23 biólogos, una geóloga y un artista. Dirigen Francisco Bendomir y Tatiana Lichtensztein.",
+    "La entrada general cuesta $5.000 y $2.500 para jubilados y estudiantes. La boletería abre 15 minutos antes, no hay reservas y las puertas se cierran al comenzar la función."
    ],
    "foto": "musica",
+   "arte": "mar",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-16-11-52-0-este-viernes-se-realiza-la-tercera-edicion-de-disco-bajo-las-estrellas"
+   "origen": "https://cholilaonline.ar/2026/12/estreno-nacional-de-bichos-del-mar-en-el-espacio-incaa-de-puerto-madry.html"
   },
   {
-   "id": "vademecum-provincial-medicamentos-esenciales",
-   "sec": "ultimas",
+   "id": "samso-deja-cec-trelew",
+   "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Salud Chubut",
-   "titulo": "Salud presentó en Trelew el Vademécum Provincial de Medicamentos Esenciales",
-   "bajada": "Junto con el Manual de Uso Seguro, busca unificar criterios de selección y uso de medicamentos en los establecimientos sanitarios de la provincia.",
+   "tema": "Deporte local",
+   "titulo": "Juan Samso dejó de ser el técnico del CEC tras el título del Apertura",
+   "bajada": "El entrenador anunció que cierra su ciclo en el club trelewense para asumir un desafío personal.",
    "cuerpo": [
-    "La Secretaría de Salud del Chubut presentó oficialmente el Vademécum Provincial de Medicamentos Esenciales y el Manual de Uso Seguro, en una actividad realizada en el Hospital de Alta Complejidad «María Humphreys» de Trelew.",
-    "La jornada estuvo a cargo de Juan Manuel Pérez, Martín Robatto y Javier Fuentes, integrantes del Comité Provincial de Evaluación de Tecnologías Sanitarias. Participaron autoridades de la Unidad de Gestión Descentralizada Zona Noreste y del hospital, equipos interdisciplinarios y representantes de hospitales rurales de la zona.",
-    "Ambos instrumentos son complementarios: apuntan a unificar criterios y orientar la selección y utilización de medicamentos, y a consolidar prácticas seguras en la prescripción, la preparación y la administración. Desde Salud destacaron que estos espacios de formación continua impulsan el trabajo interdisciplinario y una atención segura y de calidad."
+    "Juan Samso dejó de ser el entrenador del CEC. Lo comunicó en un posteo en Instagram: \"Este año, este club y este grupo quedará guardado en mí para siempre\", escribió, y habló de un \"desafío personal muy importante\". Se comenta que habría recibido una propuesta de Nueva Zelanda.",
+    "Había asumido el 16 de enero y consiguió el histórico título del torneo Apertura y el subcampeonato en el Clausura de la Liga Valle del Chubut, lo que dejó al club sindical como el mejor de Trelew en la temporada."
    ],
-   "foto": "hospital",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "escuela",
-   "origen": "https://www.madrynahora.com/chubut/chubut-presento-el-vademecum-provincial-de-medicamentos-esenciales-y-el-manual-de-uso-seguro/"
-  },
-  {
-   "id": "puerto-rawson-choque-barcos-dragado",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Pesca",
-   "titulo": "Dos buques langostineros chocaron en Puerto Rawson y reavivaron el reclamo por el dragado",
-   "bajada": "Ocurrió durante una maniobra de amarre en el muelle norte; la falta de profundidad del canal limita cada vez más las operaciones de la flota.",
-   "cuerpo": [
-    "Los buques costeros Siempre Don Oscar y Siempre María Elena chocaron durante una maniobra de amarre en el muelle norte de Puerto Rawson. Según se informó, la corriente, la bajante y el escaso margen de movimiento hicieron que la proa de uno golpeara contra la popa del otro. Uno de los barcos sufrió una avería en el casco con ingreso de agua y ambos frenaron sus tareas durante el domingo.",
-    "Una de las embarcaciones quedó sujeta a las pericias de la Prefectura Naval para evaluar su navegabilidad y la otra permaneció amarrada para ser reparada.",
-    "El episodio ocurre en plena temporada: según datos preliminares de la Cámara de la Flota Amarilla, los desembarques de langostino ya alcanzan las 30.000 toneladas en poco más de un mes. Pero el canal de acceso, en la desembocadura del río Chubut, acumula sedimentos, quedan bancos de arena expuestos en la bajamar y los capitanes disponen de cada vez menos horas útiles para ingresar, salir y amarrar. La flota se renovó y hoy ronda las 110.000 toneladas anuales de captura."
-   ],
-   "foto": "puerto",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "mar",
-   "origen": "https://cholilaonline.ar/2026/12/choque-de-barcos-en-puerto-rawson-la-falta-de-dragado-pasa-factura.html"
-  },
-  {
-   "id": "langostino-rawson-certificacion-sostenible",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Pesca",
-   "titulo": "El langostino de Rawson, cerca de obtener un sello internacional de pesca sostenible",
-   "bajada": "Un informe borrador recomienda certificar a ocho firmas y diez buques que desembarcan en Puerto Rawson; hay siete condiciones y revisión pública hasta el 5 de enero.",
-   "cuerpo": [
-    "La pesquería de langostino de Puerto Rawson recibió una evaluación técnica favorable para acceder a una certificación de sustentabilidad. El informe borrador final, publicado el viernes 11 de diciembre por la Organización Internacional Agropecuaria, recomienda otorgar la distinción a ocho firmas y diez buques fresqueros costeros, e incluye una cláusula para comercializar con ese sello la producción de la temporada 2025/2026, siempre que se acredite la trazabilidad.",
-    "La pesquería obtuvo 82,5 puntos en sostenibilidad del recurso, 80 en impacto sobre el ecosistema (el piso mínimo exigido) y 87,1 en eficacia del sistema de gestión, mientras que el estado poblacional del crustáceo alcanzó 85 puntos.",
-    "El aval viene con siete condiciones obligatorias, que se auditarán cada año desde 2027 hasta 2030: incorporar métricas científicas basadas en la biomasa, mejorar los registros de capturas incidentales y el monitoreo del impacto en los fondos marinos, y exigir a la administración pesquera de Chubut más pruebas de fiscalización. Antes de la resolución definitiva hay una etapa de revisión pública, con plazo para objeciones hasta el 5 de enero de 2027."
-   ],
-   "foto": "mariscos",
-   "arte": "mar",
-   "origen": "https://cholilaonline.ar/2026/12/langostino-de-rawson-busca-sello-verde-global-para-exportar-stock.html"
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/428889/deportes/juan_samso_dejo_de_ser_el_tecnico_del_cec"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428890/policiales/dictaron_4_meses_de_prision_para_los_hermanos_zarate",
-  "https://www.diariojornada.com.ar/428886/magazine/avistaron_otro_ovni_ahora_en_esquel",
-  "https://www.diariojornada.com.ar/428871/politica/eeuu_renovo_el_swap_por_us_20000_millones_y_milei_vuelve_a_depender_del_respaldo_de_trump",
-  "https://www.diariojornada.com.ar/428852/policiales/doble_rescate_de_kiters_en_la_costa_de_playa_union",
-  "https://www.opisantacruz.com.ar/2026/12/16/cierra-la-inscripcion-del-boleto-estudiantil-para-volver-a-santa-cruz/",
-  "https://www.opisantacruz.com.ar/2026/12/16/la-oposicion-francesa-fracaso-en-su-intento-por-derribar-a-lecornu/",
-  "https://www.elchubut.com.ar/nacionales/2026-12-16-11-53-0-paro-de-la-cgt-los-bancos-atenderan-solo-hasta-las-13-el-lunes-21-de-diciembre",
-  "https://www.elchubut.com.ar/rawson/2026-12-16-10-20-0-doble-rescate-en-playa-union-dos-kitesurfistas-quedaron-a-la-deriva-cerca-de-la-escollera",
-  "https://www.madrynahora.com/puerto-madryn/confirmaron-el-arbitro-para-la-revancha-entre-deportivo-madryn-y-colon/",
-  "https://canal12web.com/bichos-del-mar-llega-a-puerto-madryn-con-la-historia-de-la-expedicion-del-conicet-que-cautivo-a-millones/",
-  "https://canal12web.com/el-crucero-celebrity-equinox-arribo-a-puerto-madryn-con-casi-4-000-personas/",
-  "https://canal12web.com/nacho-torres-este-miercoles-en-sin-hilo-el-ciclo-politico-de-canal-12/",
-  "https://canal12web.com/navidad-2026-que-juguetes-piden-los-chicos-y-cuanto-cuestan-en-argentina/",
-  "https://cholilaonline.ar/2026/12/chubut-blinda-sus-hospitales-lanzan-nuevo-vademecum-oficial-en-trelew.html",
-  "https://cholilaonline.ar/2026/12/noche-retro-en-puerto-madryn-vuelve-disco-bajo-las-estrellas-al-mar.html"
+  "https://www.diariojornada.com.ar/428887/magazine/tiroteo_en_el_egreso_los_protagonistas_quedaron_empanados_por_un_hecho_de_violencia",
+  "https://www.diariojornada.com.ar/428894/internacional/busqueda_del_cuidador_de_la_casa_de_la_reina_maxima_hallaron_restos_oseos",
+  "https://www.diariojornada.com.ar/428892/politica/servicoop_por_que_tanto_gasto_y_tan_poca_inversion_hablemos_claro",
+  "https://www.adnsur.com.ar/nam/ensalada-de-pasta-templada-para-la-cena-de-hoy-y-el-almuerzo-de-manana_a6b1282cffb2f2a8cca407f98",
+  "https://www.opisantacruz.com.ar/2026/12/16/investigan-a-la-cupula-de-nvidia-por-el-presunto-trafico-de-chips-a-china/",
+  "https://www.elchubut.com.ar/regionales/2026-12-16-12-37-0-chubut-presento-el-vademecum-provincial-de-medicamentos-esenciales-y-el-manual-de-uso-seguro",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-16-12-36-0-llega-a-netflix-segunda-temporada-de-la-serie-sudafricana-volver-a-florecer",
+  "https://www.elchubut.com.ar/regionales/2026-12-16-12-18-0-emitieron-una-alerta-amarilla-por-lluvias-para-la-cordillera-de-chubut",
+  "https://www.madrynahora.com/puerto-madryn/con-casi-4-000-personas-a-bordo-arribo-a-puerto-madryn-el-crucero-celebrity-equinox/",
+  "https://canal12web.com/docentes-universitarios-anunciaron-un-paro-para-este-jueves-en-contra-del-presupuesto-2027/",
+  "https://canal12web.com/chubut-presento-nuevas-herramientas-para-mejorar-el-uso-de-medicamentos/",
+  "https://cholilaonline.ar/2026/12/desesperada-busqueda-en-trelew-piden-ayuda-para-hallar-a-un-hombre.html",
+  "https://cholilaonline.ar/2026/12/respaldo-clave-en-playa-union-cafach-entrego-90-sombrillas-a-guardavidas.html",
+  "https://cholilaonline.ar/2026/12/gigante-del-mar-en-puerto-madryn-llego-el-celebrity-equinox-con-4-000.html"
  ]
 }
