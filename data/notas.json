@@ -77,6 +77,69 @@
  ],
  "notas": [
   {
+   "id": "celebrity-equinox-madryn-escala",
+   "fecha": "2026-12-16T08:07:22-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Celebrity Equinox llega a Madryn, la primera de siete escalas previstas hasta marzo",
+   "bajada": "El crucero de 317 metros permanecerá nueve horas en el puerto este miércoles.",
+   "cuerpo": [
+    "El Celebrity Equinox, un crucero de bandera maltesa y 317 metros de largo, tiene prevista una escala de nueve horas en Puerto Madryn este miércoles 16 de diciembre. Llega desde Punta Arenas, Chile, y a las 17:30 zarpa hacia Punta del Este, Uruguay.",
+    "El cronograma portuario estima unos 2.800 pasajeros y 1.200 tripulantes por visita. Si se cumplen las siete escalas previstas hasta marzo de 2027, el movimiento rondaría las 28.000 personas.",
+    "Volverá el miércoles 30 de diciembre; las siguientes visitas están previstas para el 13 y el 27 de enero, el 10 y el 24 de febrero y el 10 de marzo."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros",
+   "lugar": "lado"
+  },
+  {
+   "id": "aluar-servicoop-agua-respuesta",
+   "fecha": "2026-12-16T08:07:21-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Aluar respondió a Servicoop: dice que dejó de consumir 1,5 millones de litros diarios de agua de la red",
+   "bajada": "La empresa contestó la solicitada de la cooperativa y cuestionó el costo del servicio y el destino de sus ingresos.",
+   "cuerpo": [
+    "Aluar respondió a la solicitada que publicó Servicoop, que preguntaba dónde estaba el agua que la empresa había anunciado que liberaría para 1.500 familias. Según la firma, desde noviembre ya no consume un millón y medio de litros diarios de la red: «Es simple confirmarlo con los medidores de la cooperativa. Ese volumen adicional YA ESTÁ todos los días a disposición de Servicoop».",
+    "La empresa explicó que invirtió más de 8 millones de dólares en una planta desalinizadora propia por la falta de infraestructura que, afirmó, la cooperativa como concesionaria nunca atendió. Agregó que el proyecto se inició hace más de cinco años, con plan público y habilitaciones en regla.",
+    "Aluar también cuestionó la tarifa y la gestión del servicio: preguntó por qué Madryn tiene el agua más cara del país y aun así no alcanza, por qué la empresa paga una tarifa cinco veces más alta que el resto de los usuarios y en qué gasta Servicoop lo que cobra a sus socios."
+   ],
+   "arte": "ciudad",
+   "tema": "Agua en Madryn",
+   "lugar": "lead"
+  },
+  {
+   "id": "tango-toro-campeon-mundo-hereford",
+   "fecha": "2026-12-16T08:07:20-03:00",
+   "sec": "ultimas",
+   "ciudad": "Sarmiento",
+   "titulo": "Tango, el toro Hereford nacido en Sarmiento, fue campeón del mundo",
+   "bajada": "El reproductor logró 10 puntos en la final internacional y superó a los representantes de Dinamarca y Nueva Zelanda.",
+   "cuerpo": [
+    "Tango, un toro Hereford nacido en Sarmiento en diciembre de 2023, se consagró Champion of the World 2026, un certamen internacional en el que ningún reproductor argentino de la raza había conseguido hasta ahora el primer puesto. Los resultados se difundieron el lunes 14 de diciembre: obtuvo la medalla de oro con 10 puntos, seguido por Dinamarca con 7 y Nueva Zelanda con 3. Tres de los cuatro jurados votaron por el ejemplar argentino.",
+    "Fue criado en Cabaña San Marón, en Espartillar, provincia de Buenos Aires, y ya había sido Gran Campeón Macho Hereford en la Exposición Rural de Palermo.",
+    "Juan Gabriel Seleme, responsable de la cabaña, contó que ya venden dosis de semen a Uruguay. Dijo que el gran cambio para el establecimiento fue ganar en Palermo en julio: «Palermo nos cambió realmente»."
+   ],
+   "arte": "meseta",
+   "tema": "Campo",
+   "lugar": "lado"
+  },
+  {
+   "id": "gimnasia-bigua-bcla-triunfo",
+   "fecha": "2026-12-16T08:07:19-03:00",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Gimnasia venció a Biguá y cerró invicto su primera ventana en la Champions League Américas",
+   "bajada": "El equipo de Comodoro Rivadavia ganó 74-69 en Paysandú y sumó su segundo triunfo en el Grupo C.",
+   "cuerpo": [
+    "Gimnasia y Esgrima de Comodoro Rivadavia derrotó a Biguá de Uruguay por 74-69 en el estadio 8 de Junio de Paysandú, por la Basketball Champions League Américas. Con dos victorias, completó su participación en la primera ventana del Grupo C.",
+    "Emiliano Toretta fue el máximo anotador del Verde con 17 puntos, seguido por Cisneros con 15 y Dato con 14. En Biguá se destacó Donald Sims, con 29.",
+    "El conjunto dirigido por Pablo Favarel arrancó con gran efectividad y ganó el primer cuarto 30-21. Biguá reaccionó con un parcial de 20-8 en el segundo período y se fue al descanso arriba por 41-38. El tercer cuarto fue para Gimnasia (15-14), aunque llegó al cierre abajo por 56-55, y en los últimos diez minutos se quedó con el triunfo."
+   ],
+   "arte": "cancha",
+   "tema": "Básquet"
+  },
+  {
    "id": "tenis-de-mesa-lago-puelo-torneo-comarcal",
    "fecha": "2026-12-16T07:06:40-03:00",
    "sec": "deportes",
@@ -239,8 +302,7 @@
     "Además, adelantó que durante el verano se organiza un viaje a distintos puntos de la provincia en el nuevo colectivo municipal, para quienes todavía no conocen otros destinos de Chubut."
    ],
    "arte": "valle",
-   "tema": "Adultos mayores",
-   "lugar": "lado"
+   "tema": "Adultos mayores"
   },
   {
    "id": "pucci-artesanos-plaza-independencia-feria-navidena",
@@ -255,8 +317,7 @@
     "La Feria Navideña se hará del 20 al 24 de diciembre, con más de 60 artesanos y productores de todo el país, sorteos de canastas de artesanías y espectáculos desde las 17. El domingo 20 abrirá de 17 a 22; del 21 al 23 funcionará de 10 a 22 y el 24, de 10 a 15."
    ],
    "arte": "ciudad",
-   "tema": "Navidad",
-   "lugar": "lado"
+   "tema": "Navidad"
   },
   {
    "id": "repositorio-artes-visuales-votacion",
@@ -271,8 +332,7 @@
     "Los resultados se conocerán el 21 de diciembre. Las escuelas ganadoras recibirán equipamiento para su sala de arte y un kit de útiles y herramientas artísticas."
    ],
    "arte": "escuela",
-   "tema": "Educación",
-   "lugar": "lead"
+   "tema": "Educación"
   },
   {
    "id": "capacitacion-medios-aereos-incendios-trelew-comodoro",
@@ -1304,67 +1364,6 @@
    ],
    "arte": "meseta",
    "tema": "Policiales"
-  },
-  {
-   "id": "alcoholemia-fin-de-semana-chubut",
-   "fecha": "2026-12-15T10:08:06-03:00",
-   "sec": "policiales",
-   "ciudad": "Provincia",
-   "titulo": "Controles del fin de semana: el mayor registro de alcoholemia fue de 2,85 g/l en Trelew",
-   "bajada": "Se controlaron 1.135 vehículos, se hicieron 800 test y se detectó a 10 conductores alcoholizados en la provincia.",
-   "cuerpo": [
-    "El Gobierno del Chubut informó los resultados de los operativos de control vial del fin de semana, a cargo de la Subsecretaría de Seguridad Vial junto con la Policía y los organismos municipales de Tránsito. Se controlaron 1.135 vehículos, se realizaron 800 test de alcoholemia y se labraron 38 actas de infracción. Además, se retuvieron tres rodados.",
-    "Los registros más altos fueron de 2,85 g/l en Trelew, 2,26 g/l en Puerto Madryn y 1,90 g/l en Comodoro Rivadavia. En Trelew el caso correspondió a un motociclista controlado en la zona céntrica, a la madrugada del sábado; se le retuvieron la moto y la licencia.",
-    "Por zonas, Esquel registró seis positivos sobre 376 controles y Comodoro dos, con 18 actas. En la Comarca Andina hubo un positivo y dos autos retenidos."
-   ],
-   "arte": "ruta",
-   "tema": "Seguridad vial"
-  },
-  {
-   "id": "dolavon-carnavales-2027-inscripciones",
-   "fecha": "2026-12-15T10:08:05-03:00",
-   "sec": "turismo",
-   "ciudad": "Dolavon",
-   "titulo": "Dolavon abrió las inscripciones para sus Carnavales 2027, la edición 109",
-   "bajada": "Los festejos serán el 30 de enero, el 6 y el 7 de febrero, y por primera vez como Fiesta Popular Provincial.",
-   "cuerpo": [
-    "Ya están abiertas las inscripciones para participar de los Carnavales de Dolavon 2027, que tendrán una edición especial: serán los festejos número 109 y los primeros con el reconocimiento de Fiesta Popular Provincial.",
-    "La convocatoria está dirigida a comparsas, murgas y agrupaciones. Para sumarse hay que completar el formulario habilitado por la organización, y la confirmación se comunicará luego por correo electrónico.",
-    "La fiesta se hará en tres jornadas: el sábado 30 de enero, el sábado 6 y el domingo 7 de febrero. La Feria de Artesanos abrirá a las 17 y el corsódromo recibirá a las agrupaciones desde las 22, con festejos hasta la medianoche."
-   ],
-   "arte": "escenario",
-   "tema": "Carnavales 2027"
-  },
-  {
-   "id": "stj-homologo-esquel-trevelin-residuos",
-   "fecha": "2026-12-15T10:08:04-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "El STJ homologó el acuerdo entre Esquel y Trevelin por el tratamiento de residuos",
-   "bajada": "Los intendentes Matías Taccetta y Héctor Ingram firmaron una propuesta que cierra el conflicto por la disposición final de los residuos de ambas comunidades.",
-   "cuerpo": [
-    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó el viernes 11 de diciembre una audiencia de homologación del acuerdo presentado por los municipios de Esquel y Trevelin. El convenio pone fin al conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos de ambas localidades.",
-    "La propuesta fue suscripta por los intendentes Matías Taccetta (Esquel) y Héctor Ingram (Trevelin) en la Sala de Acuerdos del tribunal, con la participación de los asesores legales Nicolás Ary Pombo y María Emilia Perrone.",
-    "El conflicto se originó por el financiamiento y la interpretación del convenio vigente. Esquel había sancionado la Ordenanza 126/2026, que dejaba sin efecto el acuerdo marco de 2008 que permitía a Trevelin usar su planta de tratamiento.",
-    "En septiembre, el STJ rechazó la cautelar de Trevelin y ordenó a Esquel permitir por seis meses la disposición de residuos en el nuevo módulo, con el pago de un canon y una compensación por la inversión en infraestructura."
-   ],
-   "arte": "ciudad",
-   "tema": "Residuos Esquel-Trevelin"
-  },
-  {
-   "id": "esquel-aguinaldo-municipales",
-   "fecha": "2026-12-15T10:08:03-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "Esquel deposita hoy el aguinaldo a los empleados municipales",
-   "bajada": "El intendente Matías Taccetta confirmó el pago del Sueldo Anual Complementario: los clientes de bancos privados cobran este martes y los del Banco del Chubut, desde el miércoles.",
-   "cuerpo": [
-    "El Municipio de Esquel acreditará este martes el Sueldo Anual Complementario (SAC) a todo su personal. Lo confirmó el intendente, Matías Taccetta.",
-    "Los fondos estarán disponibles durante la jornada de hoy para quienes cobran por entidades bancarias privadas. En cambio, los trabajadores que operan con el Banco del Chubut podrán disponer del aguinaldo a partir del miércoles.",
-    "Con este depósito, la comuna cumple con el pago del medio aguinaldo a sus empleados."
-   ],
-   "arte": "banco",
-   "tema": "Aguinaldo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

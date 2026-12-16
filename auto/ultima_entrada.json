@@ -1,63 +1,17 @@
-{
- "notas": [
-  {
-   "id": "draig-goch-gaiman-cierre-de-temporada",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "tema": "Rugby",
-   "titulo": "Draig Goch cerró la temporada en Gaiman con entrega de distinciones a rugby y hockey",
-   "bajada": "El club gaimense reunió a las familias en un almuerzo y premió a todas las categorías de ambas disciplinas, con tres reconocimientos principales.",
-   "cuerpo": [
-    "Draig Goch Rugby Club cerró una temporada marcada por el crecimiento deportivo y el fortalecimiento institucional con una jornada que comenzó con un almuerzo a la canasta con las familias del club.",
-    "Luego se entregaron distinciones a todas las categorías de rugby y hockey: medallas a los jugadores «revelación», al jugador «integral» y al mejor compañero de cada división, desde pulguitas hasta primera.",
-    "Los premios más importantes fueron el «Stick de Plata», para Renzo Méndez, jugador de primera de hockey y goleador del último torneo; el Dragón de Plata de rugby, para Celeste Colicoy, de las Dragonas, que además entrena a una categoría infantil; y el «Superdragón», para el matrimonio de Ileana Frendo y Branko Marinov, que acompaña desde hace años a sus hijos en ambas disciplinas.",
-    "Desde la institución agradecieron a quienes colaboran para que el club siga creciendo como un espacio de disfrute para niños, jóvenes y adultos de Gaiman."
-   ],
-   "foto": "rugby",
-   "arte": "rugby",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-15-20-12-0-el-club-draig-goch-de-gaiman-tuvo-un-exitoso-cierre-de-ano"
-  },
-  {
-   "id": "veteranos-esquel-campeones-2026",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "tema": "Fútbol de veteranos",
-   "titulo": "Aldea Escolar, Independiente, Alvarado y Belgrano son los campeones 2026 del fútbol de veteranos en Esquel",
-   "bajada": "Las finales se jugaron en el estadio municipal «Dante Aristeo Brozzi» y cerraron la temporada de la Asociación de Fútbol de Veteranos.",
-   "cuerpo": [
-    "El estadio municipal «Dante Aristeo Brozzi» de Esquel fue escenario de las finales y de los partidos por el tercer puesto de la Asociación de Fútbol de Veteranos, con las categorías Super Máster, Máster, Maxi y Senior.",
-    "En Super Máster, Aldea Escolar ganó 1 a 0 a Don Bosco. En Máster, Independiente superó 3 a 1 a Los Alerces. En Maxi, Alvarado se impuso 1 a 0 sobre Frenos Quintín.",
-    "La última final fue la de Senior: Belgrano y Transporte Rolando igualaron y todo se definió por penales, con victoria de Belgrano.",
-    "El certamen contó con el acompañamiento de Chubut Deportes. El gerente de la Delegación Cordillerana, Lucas De Godos, participó junto al intendente Matías Taccetta de la premiación."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-15-20-11-0-con-definiciones-emocionantes-se-consagraron-los-campeones-2026-en-esquel"
-  },
-  {
-   "id": "tenis-de-mesa-lago-puelo-torneo-comarcal",
-   "sec": "deportes",
-   "ciudad": "Lago Puelo",
-   "tema": "Tenis de mesa",
-   "titulo": "Más de 80 deportistas jugaron el segundo Torneo Comarcal de Tenis de Mesa en Lago Puelo",
-   "bajada": "Llegaron delegaciones de la Comarca, Esquel, Trelew, Bariloche y hasta Buenos Aires. La próxima parada del circuito será Epuyén.",
-   "cuerpo": [
-    "El Gimnasio Municipal de Lago Puelo recibió a más de 80 deportistas en el segundo Torneo Comarcal de Tenis de Mesa, con participantes de Lago Puelo, Esquel, Epuyén, El Bolsón, San Carlos de Bariloche, Dina Huapi, Trelew y la Ciudad de Buenos Aires.",
-    "Se compitió en las categorías Promocionales Menores y Mayores, Tercera, Segunda y Primera, además de la modalidad Dobles.",
-    "El circuito comenzó en octubre en Esquel, tuvo su segunda fecha en Lago Puelo y seguirá en Epuyén. Cuenta con el respaldo de Chubut Deportes y de la Dirección de Deportes de Lago Puelo.",
-    "Los organizadores agradecieron además a los comerciantes y emprendedores que aportaron obsequios para los sorteos. En Promocionales Menores el podio lo encabezó Orión Tinnirello, de Esquel, y en Promocionales Mayores, Pablo Tello, también de Esquel."
-   ],
-   "foto": "tenis",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-15-20-5-0-el-tenis-de-mesa-piso-fuerte-en-la-cordillera"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-15-20-14-0-mas-y-mas-egresados-festejan-sus-titulos-en-el-chubut",
-  "https://canal12web.com/combustibles-en-argentina-la-nafta-aumento-casi-el-doble-que-el-petroleo-brent-entre-2023-y-2026/",
-  "https://cholilaonline.ar/2026/12/burga-pizza-ypf-full-sabores-record-hamburguesas-2026.html",
-  "https://cholilaonline.ar/2026/12/el-71-de-las-argentinas-teme-subir-de-peso-durante-la-menopausia.html"
- ]
-}
+{"notas":[
+{"id":"gimnasia-bigua-bcla-triunfo","sec":"deportes","ciudad":"Comodoro Rivadavia","tema":"Básquet","titulo":"Gimnasia venció a Biguá y cerró invicto su primera ventana en la Champions League Américas","bajada":"El equipo de Comodoro Rivadavia ganó 74-69 en Paysandú y sumó su segundo triunfo en el Grupo C.","cuerpo":["Gimnasia y Esgrima de Comodoro Rivadavia derrotó a Biguá de Uruguay por 74-69 en el estadio 8 de Junio de Paysandú, por la Basketball Champions League Américas. Con dos victorias, completó su participación en la primera ventana del Grupo C.","Emiliano Toretta fue el máximo anotador del Verde con 17 puntos, seguido por Cisneros con 15 y Dato con 14. En Biguá se destacó Donald Sims, con 29.","El conjunto dirigido por Pablo Favarel arrancó con gran efectividad y ganó el primer cuarto 30-21. Biguá reaccionó con un parcial de 20-8 en el segundo período y se fue al descanso arriba por 41-38. El tercer cuarto fue para Gimnasia (15-14), aunque llegó al cierre abajo por 56-55, y en los últimos diez minutos se quedó con el triunfo."],"foto":"basquet","arte":"cancha","foto_archivo":"auto/fotos_candidatas/cand-7.jpg","origen":"https://canal12web.com/gimnasia-volvio-a-festejar-y-cerro-invicto-la-primera-ventana-de-la-bcla/"},
+{"id":"tango-toro-campeon-mundo-hereford","sec":"ultimas","ciudad":"Sarmiento","tema":"Campo","titulo":"Tango, el toro Hereford nacido en Sarmiento, fue campeón del mundo","bajada":"El reproductor logró 10 puntos en la final internacional y superó a los representantes de Dinamarca y Nueva Zelanda.","cuerpo":["Tango, un toro Hereford nacido en Sarmiento en diciembre de 2023, se consagró Champion of the World 2026, un certamen internacional en el que ningún reproductor argentino de la raza había conseguido hasta ahora el primer puesto. Los resultados se difundieron el lunes 14 de diciembre: obtuvo la medalla de oro con 10 puntos, seguido por Dinamarca con 7 y Nueva Zelanda con 3. Tres de los cuatro jurados votaron por el ejemplar argentino.","Fue criado en Cabaña San Marón, en Espartillar, provincia de Buenos Aires, y ya había sido Gran Campeón Macho Hereford en la Exposición Rural de Palermo.","Juan Gabriel Seleme, responsable de la cabaña, contó que ya venden dosis de semen a Uruguay. Dijo que el gran cambio para el establecimiento fue ganar en Palermo en julio: «Palermo nos cambió realmente»."],"foto":null,"arte":"meseta","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","origen":"https://www.diariojornada.com.ar/428865/magazine/tango_el_toro_chubutense_que_se_consagro_campeon_del_mundo"},
+{"id":"aluar-servicoop-agua-respuesta","sec":"ultimas","ciudad":"Puerto Madryn","tema":"Agua en Madryn","titulo":"Aluar respondió a Servicoop: dice que dejó de consumir 1,5 millones de litros diarios de agua de la red","bajada":"La empresa contestó la solicitada de la cooperativa y cuestionó el costo del servicio y el destino de sus ingresos.","cuerpo":["Aluar respondió a la solicitada que publicó Servicoop, que preguntaba dónde estaba el agua que la empresa había anunciado que liberaría para 1.500 familias. Según la firma, desde noviembre ya no consume un millón y medio de litros diarios de la red: «Es simple confirmarlo con los medidores de la cooperativa. Ese volumen adicional YA ESTÁ todos los días a disposición de Servicoop».","La empresa explicó que invirtió más de 8 millones de dólares en una planta desalinizadora propia por la falta de infraestructura que, afirmó, la cooperativa como concesionaria nunca atendió. Agregó que el proyecto se inició hace más de cinco años, con plan público y habilitaciones en regla.","Aluar también cuestionó la tarifa y la gestión del servicio: preguntó por qué Madryn tiene el agua más cara del país y aun así no alcanza, por qué la empresa paga una tarifa cinco veces más alta que el resto de los usuarios y en qué gasta Servicoop lo que cobra a sus socios."],"foto":"mar","arte":"ciudad","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-15-20-0-0-aluar-le-respondio-a-servicoop-que-puede-verificar-en-sus-medidores-el-millon-y-medio-de-litros-que-dejo-de-consumir"},
+{"id":"celebrity-equinox-madryn-escala","sec":"turismo","ciudad":"Puerto Madryn","tema":"Cruceros","titulo":"El Celebrity Equinox llega a Madryn, la primera de siete escalas previstas hasta marzo","bajada":"El crucero de 317 metros permanecerá nueve horas en el puerto este miércoles.","cuerpo":["El Celebrity Equinox, un crucero de bandera maltesa y 317 metros de largo, tiene prevista una escala de nueve horas en Puerto Madryn este miércoles 16 de diciembre. Llega desde Punta Arenas, Chile, y a las 17:30 zarpa hacia Punta del Este, Uruguay.","El cronograma portuario estima unos 2.800 pasajeros y 1.200 tripulantes por visita. Si se cumplen las siete escalas previstas hasta marzo de 2027, el movimiento rondaría las 28.000 personas.","Volverá el miércoles 30 de diciembre; las siguientes visitas están previstas para el 13 y el 27 de enero, el 10 y el 24 de febrero y el 10 de marzo."],"foto":"puerto","arte":"mar","lugar":"lado","origen":"https://www.madrynahora.com/puerto-madryn/el-celebrity-equinox-llega-a-madryn-para-la-primera-de-siete-escalas-que-sumarian-28-000-personas/"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/428866/policiales/caso_chucky_estremador_quedaron_libres_los_dos_imputados",
+"https://www.elchubut.com.ar/deportes/2026-12-15-20-4-0-tamariscos-club-de-rawson-fue-sede-del-tour-atlantico-patagonico",
+"https://www.elchubut.com.ar/deportes/2026-12-15-20-2-0-messi-el-mejor-jugador-de-la-mls",
+"https://www.elchubut.com.ar/deportes/2026-12-15-20-1-0-cambio-de-horario-y-arbitros-confirmados-para-river-belgrano",
+"https://www.madrynahora.com/puerto-madryn/crimen-de-gerardo-miranda-en-madryn-este-miercoles-se-define-si-los-hermanos-zarate-siguen-detenidos/",
+"https://www.madrynahora.com/chubut/el-sur-sintio-mas-los-aumentos-la-patagonia-encabezo-la-inflacion-de-noviembre-en-todo-el-pais/",
+"https://canal12web.com/el-federal-a-2027-comienza-a-tomar-forma-cuales-serian-los-cambios-para-la-proxima-temporada/",
+"https://canal12web.com/torres-encabezo-el-aniversario-de-cholila-y-confirmo-un-plan-de-obras-para-que-las-familias-accedan-al-gas-agua-y-vivienda/",
+"https://canal12web.com/el-clima-en-chubut-continua-el-calor-este-miercoles-con-algo-de-viento-y-cielo-nublado-en-algunos-sectores/"
+]}
