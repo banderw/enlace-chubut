@@ -1,115 +1,19 @@
-{
- "notas": [
-  {
-   "id": "medio-maraton-pueblo-de-luis-circuito-homologado",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Medio Maratón",
-   "titulo": "Medio Maratón Pueblo de Luis: más de 350 inscriptos y circuito homologado por la CADA",
-   "bajada": "La cuarta edición se corre el 20 de diciembre desde las 8, con largada y llegada en el Museo Pueblo de Luis y distancias de 21, 10 y 5 kilómetros.",
-   "cuerpo": [
-    "La Municipalidad de Trelew presentó oficialmente en el Salón Histórico del Palacio Municipal la cuarta edición de la carrera. Habrá además una caminata recreativa de 2 kilómetros, y el trazado principal pasará por la avenida Fontana, Hipólito Yrigoyen, Capitán Murga, la Ruta 7 y el Puente Hendre, para regresar al museo.",
-    "El organizador, Gerardo Haro, informó que ya hay más de 350 inscriptos, con unos 50 cupos disponibles. La inscripción cierra el sábado, día en que también se hará la acreditación, de 12 a 17 en el Aguada Hotel. Entre los atletas confirmados mencionó a los cordilleranos Martín León y Carlos Colinecul, al neuquino Luciano Galván y a la trelewense Evangelina «Vanshi» Thomas.",
-    "El circuito, que se usa por tercera vez, fue homologado por el Departamento Técnico de la Confederación Argentina de Atletismo. Tránsito y Guardia Urbana resguardarán el recorrido. En las ediciones anteriores ganaron, en la distancia principal, Emanuel Castillo y María Troman (2023), Martín León y Chantal Bazán (2024), y Joaquín Arbe y Milagros Hueche (2025)."
-   ],
-   "foto": "atletismo",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428919/deportes/medio_maraton_pueblo_de_luis_con_circuito_homologado"
-  },
-  {
-   "id": "arbitros-patagonia-diplomas-universidad-del-chubut",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Fútbol",
-   "titulo": "36 árbitros de toda la Patagonia recibieron su diploma del curso federal de AFA",
-   "bajada": "El acto de cierre se hizo en la Universidad del Chubut, en el marco de un convenio con la Asociación del Fútbol Argentino. Se anunció que habrá nuevas propuestas en 2027.",
-   "cuerpo": [
-    "La Universidad del Chubut fue sede este miércoles de la entrega de diplomas del Curso de Árbitros y Árbitras Federales de Fútbol. Estuvieron la rectora Marcela Freytes, el secretario de Gobierno de Rawson, Ricardo Furci, y el director de Deportes municipal, Andrés Maidana.",
-    "Se formaron árbitros de las ligas de Puerto Madryn, Trelew, Rawson y Comodoro Rivadavia, de Río Negro (Viedma, General Roca, Cipolletti y Bariloche), de Neuquén, Río Gallegos, Ushuaia y Río Grande. El curso combinó encuentros presenciales en Puerto Madryn y Rawson con clases virtuales, y trabajó las reglas de juego y la independencia de criterio.",
-    "Javier Treuque, secretario general del Consejo Federal de la AFA y presidente de la Liga del Valle del Chubut, destacó la importancia de que las ligas tengan árbitros formados en su propia zona. Sergio Pezzotta, de la Escuela de Árbitros de la AFA, indicó que fue el quinto curso realizado con universidades y que se prevé seguir en 2027."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-17-29-0-36-arbitros-de-toda-la-patagonia-recibieron-sus-diploma-tras-completar-su-formacion-federal"
-  },
-  {
-   "id": "rio-pico-vuelve-telefonia-movil",
-   "sec": "ultimas",
-   "ciudad": "Río Pico",
-   "tema": "Telefonía",
-   "titulo": "Río Pico recuperó la telefonía móvil tras diez días sin servicio",
-   "bajada": "El intendente Diego Pérez confirmó que volvió la señal, pero la comuna sigue reclamando bonificaciones y sanciones a la empresa.",
-   "cuerpo": [
-    "Este miércoles se restableció el servicio de telefonía móvil de Movistar en Río Pico, luego de diez días sin conectividad. El intendente Diego Pérez dijo que hay señal, aunque expresó su temor de que se vuelva a cortar. En la localidad, de unos 2.000 habitantes, hay alrededor de 1.000 líneas.",
-    "El reclamo se presentó con el patrocinio del abogado Crhistian Pasquini ante Defensa del Consumidor, el ENACOM y la Defensoría del Pueblo. Pedía el restablecimiento inmediato, la bonificación total de la factura de diciembre, una compensación económica adicional y sanciones para la empresa.",
-    "Pérez explicó que en los pueblos chicos los reclamos recaen en el municipio y que el servicio es una herramienta de trabajo para muchos vecinos. Pasquini seguirá con el pedido colectivo de reparación por el perjuicio a los usuarios."
-   ],
-   "foto": null,
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-8.png",
-   "origen": "https://www.diariojornada.com.ar/428924/magazine/movistar_restablecio_el_servicio_de_telefonia_movil"
-  },
-  {
-   "id": "playa-union-adoquinado-anfiteatro",
-   "sec": "ultimas",
-   "ciudad": "Playa Unión",
-   "tema": "Obras en Rawson",
-   "titulo": "Rawson adoquina sectores del anfiteatro de Playa Unión antes de la temporada",
-   "bajada": "Las tareas completan las zonas que aún tenían piso de tierra. El primer sector estaría listo este viernes.",
-   "cuerpo": [
-    "La Municipalidad de Rawson adoquina distintos sectores del Anfiteatro de Playa Unión que todavía no tenían vereda de hormigón. La secretaria de Obras y Servicios Públicos, Mercedes Bagalciaga, explicó que el trabajo se hace por pedido del intendente Damián Biss, de cara a la temporada de verano.",
-    "Según dijo, el objetivo es mejorar la circulación y el ordenamiento del espacio. Trabajan juntas cuadrillas de albañilería y de pavimentación, con apoyo de la flota pesada, y se prevé terminar el primer sector el viernes."
-   ],
-   "foto": "obras",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-17-44-0-avanza-el-adoquinado-en-el-anfiteatro-de-playa-union"
-  },
-  {
-   "id": "trelew-escuela-744-vigilancia-policial",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Seguridad",
-   "titulo": "Trelew: habrá puestos fijos de vigilancia en la Escuela 744 hasta fin del ciclo lectivo",
-   "bajada": "La Policía detalló el episodio de los disparos del miércoles y dijo que se secuestró un arma con la numeración erradicada.",
-   "cuerpo": [
-    "El director de Seguridad de la Policía del Chubut, Omar Delgado, confirmó que habrá sectores fijos de vigilancia cerca de la Escuela N° 744 al menos hasta que termine el período escolar. El episodio ocurrió cerca de las 12:30 en la calle Darwin, mientras se hacía un acto de promoción: un hombre armado disparó contra una mujer y un joven que la acompañaba, que no resultaron heridos.",
-    "El sospechoso, de 19 años, intentó escapar en moto, fue perseguido por vecinos y se refugió en una casa, de donde salió y fue detenido. Quedó demorado por abuso de armas. En un allanamiento desde las 20 se secuestró un arma calibre 9 milímetros con la numeración erradicada.",
-    "Delgado indicó que el hecho habría surgido de una rivalidad previa. La audiencia de control de detención declaró legal el arresto y el joven recuperó la libertad."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/trelew-la-policia-reforzara-la-seguridad-en-la-escuela-tras-los-disparos/"
-  },
-  {
-   "id": "comodoro-luminarias-led-avenida-chile-garitas",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Obras en Comodoro",
-   "titulo": "Comodoro instala luminarias LED en la avenida Chile y renueva garitas de colectivos",
-   "bajada": "El proyecto prevé 42 luminarias en el barrio 30 de Octubre. También hay trabajos en garitas de Astra, La Cantera, el CERET y Los Bretes.",
-   "cuerpo": [
-    "El municipio cambió nueve luminarias LED de 180 watts sobre la avenida Chile, en el barrio 30 de Octubre, y la semana próxima colocará otras diez. El proyecto total contempla 42 luminarias en ambas manos de la arteria, para mejorar la visibilidad y la seguridad vial y peatonal.",
-    "En paralelo se reacondicionó una garita en Astra y se instalaron nuevas estructuras en La Cantera y el CERET. En Los Bretes comenzaron los trabajos: se reacondicionarán dos garitas y se colocarán otras dos."
-   ],
-   "foto": "obras",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-luminarias-led-avenida-chile-garitas-colectivos-distintos-barrios.html"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428922/deportes/rbitros_de_toda_la_patagonia_se_recibieron",
-  "https://www.diariojornada.com.ar/428923/magazine/desde_enero_se_podra_viajar_con_mascotas_en_el_colectivo",
-  "https://www.elchubut.com.ar/nacionales/2026-12-16-17-47-0-diputados-aprobo-la-reforma-electoral-y-no-habra-paso-en-2027",
-  "https://www.elchubut.com.ar/policiales/2026-12-16-17-33-0-bomberos-de-gaiman-sofocaron-un-incendio-ubicado-a-orillas-de-la-ruta-n-3",
-  "https://canal12web.com/diputados-aprobo-la-reforma-electoral-y-no-habra-paso-en-2027/",
-  "https://canal12web.com/la-policia-detuvo-a-sospechosos-tras-un-robo-y-huida-en-moto-en-trelew/",
-  "https://canal12web.com/el-municipio-de-comodoro-rivadavia-entrega-cajas-navidenas-y-un-refuerzo-en-la-tarjeta-social/",
-  "https://cholilaonline.ar/2026/12/avanza-el-adoquiado-en-el-anfiteatro-de-playa-union.html",
-  "https://cholilaonline.ar/2026/12/el-municipio-entrego-578-anteojos-recetados-durante-el-ano-a-traves-del-programa-mirandonos.html",
-  "https://cholilaonline.ar/2026/12/atencion-clientes-asi-funcionaran-los-bancos-por-el-paro-de-la-cgt.html"
- ]
-}
+{"notas":[
+{"id":"reforma-electoral-ley-diputados-chubut","sec":"politica","ciudad":"Provincia","tema":"Reforma electoral","titulo":"Reforma electoral: Diputados suspendió las PASO y los legisladores de Chubut se dividieron","bajada":"La Cámara baja convirtió en ley la suspensión de las primarias y la Ficha Limpia con 139 votos a favor. Treffinger y Frías votaron a favor; Glinski y Luque, en contra.","cuerpo":["La Cámara de Diputados de la Nación sancionó este miércoles 16 de diciembre la reforma electoral impulsada por el Gobierno nacional. La iniciativa, que ya tenía media sanción del Senado, fue aprobada en general por 139 votos afirmativos, 113 negativos y una abstención.","La ley suspende las elecciones primarias (PASO) para 2027, con el objetivo de reducir el gasto electoral y dejar que cada fuerza defina sus candidaturas en sus procesos internos. La suspensión reunió 133 votos a favor y 118 en contra, por encima de la mayoría absoluta de 129 que se necesitaba.","También incorpora la Ficha Limpia, que impide postularse a cargos electivos a quienes tengan condenas confirmadas en segunda instancia por delitos dolosos; la posibilidad de votar una lista completa en la Boleta Única de Papel; y una reducción de los espacios de publicidad electoral financiados por el Estado.","Entre los diputados de Chubut, los libertarios César Treffinger y Maira Frías votaron a favor en general y en particular, mientras que los peronistas José Glinski y Juan Pablo Luque lo hicieron en contra. El sindicalista petrolero Jorge \"Loma\" Ávila, cercano al gobernador Ignacio Torres, no estuvo presente en la sesión."],"foto":"legislatura","arte":"ciudad","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://www.diariojornada.com.ar/428901/politica/diputados_suspendio_las_paso_con_dos_votos_de_chubut"},
+{"id":"soyeap-interventor-denuncia-constante","sec":"politica","ciudad":"Provincia","tema":"SOYEAP","titulo":"El interventor del SOYEAP dijo que el gremio fue manejado como \"una pyme familiar\"","bajada":"José Mariani cuestionó la gestión de Carlos Constante, suspendido junto a su esposa y denunciado penalmente tras una auditoría que detectó irregularidades en los aportes de los afiliados.","cuerpo":["José Mariani, interventor del SOYEAP Chubut desde el 10 de diciembre, aseguró que el exsecretario general Carlos Constante convirtió al gremio en \"una pyme familiar\". Constante y su esposa, Natalia Evans, fueron suspendidos por 45 días y denunciados penalmente luego de que una auditoría detectara irregularidades millonarias en el manejo de los aportes. Un Congreso Extraordinario deberá decidir su expulsión.","Según Mariani, el matrimonio tenía cargos en el gremio provincial y en la Federación de Trabajadores Estatales Provinciales, y una hija también cumplía funciones. Agregó que hubo cinco renuncias en la cúpula sindical y que la comisión directiva quedó acéfala porque Constante nunca cubrió esas vacantes. Además, sostuvo que este año se hizo una sola reunión de comisión directiva.","El interventor afirmó que Constante usaba los aportes de la cuota sindical \"como quería\", sin aprobación de la comisión directiva ni ratificación de la asamblea, y que además daba de baja como afiliados a quienes renunciaban a sus cargos. \"Es muy grave\", insistió."],"foto":"trabajadores","arte":"banco","origen":"https://www.diariojornada.com.ar/428926/politica/convirtieron_al_soyeap_en_una_pyme_familiar"},
+{"id":"handball-valle-clausura-finales","sec":"deportes","ciudad":"Trelew","tema":"Handball","titulo":"Handball del Valle: Cumehue y Kaizen se repartieron los títulos del Clausura","bajada":"Las ocho finales se jugaron el domingo en el Santuario \"Nuestra Señora de la Paz\" de Trelew. Cumehue ganó en Mayores de ambas ramas.","cuerpo":["La Asociación de Handball del Valle definió el domingo todas las categorías del Torneo Clausura en el Santuario \"Nuestra Señora de la Paz\" de Trelew, sede de ocho finales consecutivas.","En Menores, Kaizen ganó la rama femenina 26-13 a APEF y Cumehue la masculina 17-13 a Kaizen. En Cadetes, Kaizen fue campeón en ambas ramas: 41-12 a Austral en damas y 24-20 a Cumehue en varones.","En Juveniles, Kaizen superó a Independiente 27-22 en mujeres y Cumehue derrotó a Austral 31-25 en varones. En Mayores, Cumehue se quedó con los dos títulos: 36-24 a Kaizen en damas y 30-12 a Grilli en caballeros."],"foto":"futbolinfantil","arte":"cancha","origen":"https://www.elchubut.com.ar/nota/2026-12-16-18-52-0-cumehue-de-trelew-y-kaizen-de-madryn-se-repartieron-los-titulos"},
+{"id":"camad-mujeres-electricidad-domotica","sec":"ultimas","ciudad":"Puerto Madryn","tema":"Formación laboral","titulo":"Entregaron certificados a 35 mujeres que se capacitaron en electricidad domiciliaria y domótica","bajada":"Las formaciones fueron impulsadas por la CAMAD de Puerto Madryn con el acompañamiento de la Secretaría de Trabajo provincial, por segundo año consecutivo.","cuerpo":["El Gobierno del Chubut, a través de la Secretaría de Trabajo, acompañó la entrega de certificados a 35 mujeres que terminaron dos capacitaciones en electricidad domiciliaria y domótica, organizadas por la Cámara de Industria, Comercio, Producción y Turismo de Puerto Madryn (CAMAD).","La subsecretaria de Recuperación del Empleo, Ayelén Ferreyra, destacó que es el segundo año que la Provincia apoya la iniciativa, \"que tiene fundamentalmente la intención de generar oportunidades\".","Los cursos combinaron teoría y práctica: instalaciones y trabajos eléctricos en viviendas, por un lado, y tecnologías para automatizar iluminación, climatización y seguridad del hogar, por otro. Durante el año, las participantes visitaron centros de formación, empresas y la Represa Futaleufú."],"foto":"mujeres","arte":"escuela","origen":"https://www.elchubut.com.ar/regionales/2026-12-16-17-27-0-provincia-entrego-certificados-a-mujeres-que-se-capacitaron-en-electricidad-domiciliaria-y-domotica"},
+{"id":"ambiente-va-a-tu-barrio-area-21","sec":"ultimas","ciudad":"Rawson","tema":"Ambiente Rawson","titulo":"\"Ambiente va a tu barrio\" cierra 2026 el viernes 18 y sábado 19 en el Área 21 de Rawson","bajada":"Habrá castraciones y vacunación gratuitas, limpieza integral, forestación, ecovolquetes y el punto limpio móvil.","cuerpo":["El programa de la Secretaría de Ambiente y Desarrollo Sustentable de Rawson tendrá su última edición del año el viernes 18 y el sábado 19 de diciembre en el Área 21, con atención veterinaria, barrido, forestación, instalación de ecovolquetes y limpieza integral. El punto limpio móvil estará el viernes de 9 a 13.","El secretario Miguel Larrauri explicó que la castración gratuita es \"uno de los puntos fuertes\" y que se hace \"por la salud pública\". También habrá inspectores ambientales recorriendo los espacios verdes.","Larrauri adelantó que la semana próxima se darán a conocer los números del programa en 2026, y dijo que el intendente Damián Biss pidió \"tener mucha presencia en los barrios\"."],"foto":"limpieza","arte":"ciudad","foto_archivo":"auto/fotos_candidatas/cand-6.jpg","origen":"https://www.elchubut.com.ar/rawson/2026-12-16-17-5-0-ambiente-va-a-tu-barrio-cierra-el-ano-en-el-area-21"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/428928/policiales/un_crimen_por_un_celular_el_asesino_es_hijo_de_la_victima",
+"https://www.diariojornada.com.ar/428921/politica/restablecieron_el_servicio_de_telefonia_movil_en_rio_pico",
+"https://www.opisantacruz.com.ar/2026/12/16/santa-cruz-duplico-la-deuda-buscada-y-comprometio-coparticipacion/",
+"https://www.opisantacruz.com.ar/2026/12/16/asesinaron-a-punaladas-a-un-hombre-en-puerto-madryn/",
+"https://www.elchubut.com.ar/nota/2026-12-16-18-24-0-ayrton-costa-se-perdera-el-inicio-de-la-pretemporada-con-boca",
+"https://www.madrynahora.com/chubut/tobias-mario-el-chubutense-que-batio-un-record-mundial-en-bulgaria-y-recibio-el-diploma-de-honor-del-senado/",
+"https://cholilaonline.ar/2026/12/puerto-madryn-cuatro-meses-prision-preventiva-dos-hermanos-homicidio-simple.html",
+"https://cholilaonline.ar/2026/12/139-votos-diputados-ley-reforma-electoral-treffinger-frias-chubut.html",
+"https://cholilaonline.ar/2026/12/scott-bessent-a-milei.html",
+"https://cholilaonline.ar/2026/12/lamelas-justifico-el-swap.html"
+]}
