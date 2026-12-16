@@ -1,84 +1,50 @@
 {
  "notas": [
   {
-   "id": "rada-tilly-hidrocarburos-bajada-20",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "tema": "Incendio PECOM",
-   "lugar": "lead",
-   "titulo": "Rada Tilly detectó hidrocarburos en el mar en la bajada 20 y mantiene la restricción de ingreso",
-   "bajada": "Los primeros análisis del monitoreo ambiental mostraron valores admisibles en tres de los cuatro puntos de agua y en el aire, pero no en la bajada 20.",
+   "id": "punto-limpio-movil-girsu-ecocanje",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Reciclaje",
+   "titulo": "El Punto Limpio Móvil del Girsu recorre Gaiman, Playa Unión, Madryn y Trelew con ecocanje",
+   "bajada": "El consorcio Virch Valdés recibirá residuos reciclables, electrónicos y pilas, y a cambio entregará compost a los vecinos.",
    "cuerpo": [
-    "El Municipio de Rada Tilly dio a conocer los resultados de las muestras tomadas un día después del incendio en la planta industrial de PECOM, en Comodoro Rivadavia. En la bajada 20 se hallaron hidrocarburos totales y grasas por encima de los niveles guía para uso recreativo, mientras que las bajadas 1, 10 y 30 están dentro del rango admisible según el Decreto Provincial 1540.",
-    "Los estudios de calidad del aire, realizados en dos puntos, arrojaron valores dentro de los parámetros de referencia. Los análisis estuvieron a cargo de un laboratorio certificado y forman parte del Plan de Monitoreo Ambiental dispuesto por el Ejecutivo municipal.",
-    "Ante estos resultados, el Municipio resolvió mantener la restricción de ingreso al mar y continuar el monitoreo, con muestras cada 72 horas. El servicio de guardavidas funcionará con guardias y no comenzará el Sistema de Estacionamiento Medido. Los informes de laboratorio quedarán a disposición pública.",
-    "«Recibimos estos resultados con enorme preocupación. Quienes vivimos en Rada Tilly sabemos lo que significa el mar para nuestra comunidad», expresó la intendente Mariel Peralta."
+    "El Punto Limpio Móvil del consorcio de Gestión Integral de Residuos Sólidos Urbanos (Girsu) Virch Valdés visitará esta semana cuatro localidades para recibir plásticos, metales, vidrios, papel, cartón, residuos de aparatos eléctricos y electrónicos (RAEE) y pilas.",
+    "El cronograma arranca mañana de 16 a 20 en la Plaza Roca de Gaiman, sobre la avenida Eugenio Tello. El jueves, de 15 a 19, estará en la avenida Juan Manuel de Rosas al 200, frente a la estación de Fotobiología, en Playa Unión. El viernes, también de 15 a 19, se ubicará en la Bajada 3 de Puerto Madryn, en el Boulevard Brown 1050, frente al Parador.",
+    "El sábado 19, de 9 a 13, la última parada será en Trelew, sobre la calle 9 de Julio entre Edison y Ramón y Cajal. Quienes lleven sus residuos recibirán a cambio compost elaborado en las plantas de separación, para usar en parques y jardines."
    ],
-   "foto": "playa",
+   "foto": "reciclaje",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "playa",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-21-26-0-municipio-de-rada-tilly-informo-los-resultados-preliminares-de-las-muestras-en-el-mar-y-confirmo-presencia-de-hidrocarburos"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-21-10-0-ecocanje-de-girsu-recorre-gaiman-playa-union-puerto-madryn-y-trelew"
   },
   {
-   "id": "deportivo-madryn-colon-entradas-horario",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn–Colón: el sábado a las 17:30, con 22.000 populares y 1.800 plateas",
-   "bajada": "La revancha que define el segundo ascenso a Primera ya tiene horario confirmado, esquema de venta de entradas y operativo de ingreso.",
-   "cuerpo": [
-    "Deportivo Madryn y Colón de Santa Fe jugarán el sábado a las 17:30 el partido que definirá el segundo ascenso a Primera División. El horario se ajustó para no superponerse con la final del Trofeo de Campeones entre River Plate y Belgrano, prevista para las 19:30. El árbitro será Nazareno Arasa.",
-    "Se habilitarán 22.000 populares y 1.800 plateas, con los mismos valores que durante todo el torneo. La venta comenzó este martes en la sede social del club (avenida Roca 516) y seguirá miércoles, jueves y viernes de 9 a 12 y de 16 a 20. El sábado habrá venta por la mañana en la sede y en la boletería del estadio.",
-    "Las puertas del estadio se abrirán a las 14:30 para facilitar el ingreso. Además, se gestiona con la Administración Portuaria de Puerto Madryn usar como estacionamiento el playón frente al predio del club, una alternativa que ya funcionó bien durante la Fiesta Nacional del Cordero."
-   ],
-   "foto": "hinchada",
-   "arte": "cancha",
-   "origen": "https://www.madrynahora.com/puerto-madryn/todo-listo-para-la-gran-final-en-chubut-horario-confirmado-arbitros-y-venta-de-entradas-para-deportivo-madryn-vs-colon-7490/"
-  },
-  {
-   "id": "fernandez-vecino-democracia-interna-pj",
+   "id": "stj-homologo-acuerdo-esquel-trevelin-residuos",
    "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Fernández Vecino reclamó más democracia interna en los partidos de cara a las elecciones del 21 de marzo",
-   "bajada": "El dirigente justicialista cuestionó que los cronogramas de elecciones partidarias se definan pocas semanas antes de los comicios.",
+   "ciudad": "Esquel",
+   "tema": "Residuos Esquel-Trevelin",
+   "titulo": "El STJ homologó el acuerdo entre Esquel y Trevelin por el tratamiento de residuos",
+   "bajada": "Los intendentes Matías Taccetta e Héctor Ingram firmaron una propuesta que pone fin al conflicto por la disposición final de la basura de ambas comunidades.",
    "cuerpo": [
-    "Alejandro Fernández Vecino se refirió a la situación interna del Partido Justicialista de Chubut y al escenario de las elecciones provinciales del 21 de marzo. Sostuvo que los partidos deben recuperar espacios de participación y fortalecer sus mecanismos de democracia interna.",
-    "«Yo hubiera querido que, no solamente en mi partido, sino en el resto de los partidos, hubiera un proceso de democracia interna elaborado con tiempo y de buena fe», expresó. Consideró que los cronogramas internos deben fijarse con anticipación y no resolverse pocas semanas antes de la elección.",
-    "Según explicó, contar con reglas claras y plazos adecuados permite desarrollar la actividad militante, recorrer los barrios, dialogar con los vecinos y presentar propuestas."
+    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, encabezó una audiencia de homologación del acuerdo elevado por los municipios de Esquel y Trevelin, que cierra el conflicto por el tratamiento y la disposición final de los residuos sólidos urbanos que generan ambas ciudades.",
+    "La propuesta fue suscripta por el intendente de Esquel, Matías Taccetta, y su par de Trevelin, Héctor Ingram, en la Sala de Acuerdos del tribunal. También participaron los asesores legales Nicolás Ary Pombo, por Esquel, y María Emilia Perrone, por Trevelin. La audiencia se convocó a pedido de las partes.",
+    "El conflicto giraba en torno al financiamiento y la interpretación del convenio de tratamiento de residuos. En septiembre, el STJ había rechazado una cautelar de Trevelin y ordenó a Esquel permitir por seis meses el uso del nuevo módulo de la planta, con el pago de un canon y una compensación por la inversión en infraestructura.",
+    "La disputa había comenzado tras la ordenanza 126/2026 del Concejo Deliberante de Esquel, que dejó sin efecto la norma que ratificaba el acuerdo marco de 2008, el cual permitía a Trevelin depositar sus desechos en la planta de Esquel."
    ],
-   "foto": "elecciones",
+   "foto": "municipio",
+   "arte": "cordillera",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-21-14-0-fernandez-vecino-cuestiono-la-falta-de-democracia-interna-en-los-partidos-politicos"
-  },
-  {
-   "id": "ate-paro-nacional-21-diciembre",
-   "sec": "nacionales",
-   "ciudad": "País",
-   "tema": "Paro nacional",
-   "titulo": "ATE convocó a un paro nacional de 24 horas para el lunes 21, el mismo día de la medida parcial de la CGT",
-   "bajada": "La huelga estatal abarcará a la Administración Pública Nacional, provincias y municipios; la CGT parará cuatro horas, de 10 a 14.",
-   "cuerpo": [
-    "ATE confirmó un paro nacional de 24 horas para el lunes 21, que se superpondrá con la jornada de lucha de la CGT, un cese parcial de cuatro horas (de 10 a 14) resuelto por su triunvirato. La medida de los estatales alcanzará a la Administración Pública Nacional, organismos descentralizados, empresas del Estado, provincias y municipios de todo el país.",
-    "El secretario general de ATE, Rodolfo Aguiar, cuestionó la estrategia «moderada» de la central obrera y reclamó «un paro de verdad» que se extienda toda la jornada y llegue a las calles.",
-    "El formato de cuatro horas también recibió objeciones de otros dirigentes: Roberto Fernández (UTA) adelantó que los colectivos circularán con normalidad, y sindicatos como La Fraternidad y Aceiteros manifestaron críticas similares."
-   ],
-   "foto": "protesta",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/ate-convoco-a-un-paro-nacional-de-24-horas-el-lunes-21-junto-a-la-cgt.html"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-21-10-0-el-stj-homologo-acuerdo-entre-esquel-y-trevelin-por-el-tratamiento-de-residuos"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428835/internacional/nuevos_audios_filtrados_en_bolivia_complican_mas_a_cerimedo",
-  "https://www.diariojornada.com.ar/428821/internacional/colombia_rompio_relaciones_diplomaticas_con_cuba_y_nicaragua",
-  "https://www.diariojornada.com.ar/428819/internacional/jefa_de_la_diplomacia_europea_insta_a_incrementar_la_ayuda_a_gaza",
-  "https://www.diariojornada.com.ar/428825/economia/toto_caputo_se_reunio_con_el_secretario_de_energia_norteamericano",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-16-0-22-0-narnia-el-sobrino-del-mago-tiene-trailer-y-fecha-de-estreno",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-16-0-16-0-telefe-anuncia-que-muy-pronto-pondra-al-aire-una-novela-turca",
-  "https://www.madrynahora.com/chubut/busqueda-intensa-en-trelew-piden-ayuda-para-dar-con-el-paradero-de-luis-miguel/",
-  "https://cholilaonline.ar/2026/12/paro-docentes-universitarios-17-diciembre-reclamos-ciclo-lectivo-2027.html",
-  "https://cholilaonline.ar/2026/12/inflacion-noviembre-1-5-indec-28-3-ano-alimentos-patagonia.html",
-  "https://cholilaonline.ar/2026/12/poliducto-vaca-muerta-rio-negro-mgs-rutas-tren-del-valle.html"
+  "https://www.diariojornada.com.ar/428864/deportes/valentino_bonelli_quinto_lugar_en_su_debut_en_el_sudamericano_u18",
+  "https://www.diariojornada.com.ar/428817/sapiens/el_guggenheim_de_abu_dabi_abrio_sus_puertas_tras_dos_decadas_de_espera",
+  "https://www.diariojornada.com.ar/428738/sapiens/como_guardar_videos_reels_y_fotos_de_instagram_opciones_disponibles",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-21-11-0-el-centro-de-estudios-politicos-y-sociales-cerro-el-ano-con-el-foro-liderar-conectar-y-transformar-en-legislatura",
+  "https://www.elchubut.com.ar/regionales/2026-12-15-21-9-0-provincia-realizo-capacitaciones-en-primeros-auxilios-y-atencion-de-emergencias-en-gan-gan-y-gastre",
+  "https://cholilaonline.ar/2026/12/gas-120-familias-invierno-20-viviendas-anuncios-torres-aniversario-cholila.html",
+  "https://cholilaonline.ar/2026/12/cierre-formacion-continua-en-chubut-agentes-publicos.html",
+  "https://cholilaonline.ar/2026/12/insercion-laboral-provincia-finalizo-una-nueva-capacitacion-en-electricidad-naval.html",
+  "https://cholilaonline.ar/2026/12/trump-le-pidio-ayuda-a-milei.html"
  ]
 }
