@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "inquilinos-chubut-precariedad-contratos",
+   "fecha": "2026-12-16T17:07:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Inquilinos de Chubut advierten por la precariedad habitacional y la falta de contratos",
+   "bajada": "La referente del sindicato del sector analizó la ley 27.831, vigente desde el 14 de diciembre, y advirtió que menos del 1% alquila con contrato escrito en Madryn.",
+   "cuerpo": [
+    "Pamela Demes, referente del Sindicato de Inquilinas e Inquilinos de Trabajadores y Trabajadoras de Chubut, analizó el impacto de la Ley 27.831, vigente desde el 14 de diciembre, sobre las familias que alquilan en la provincia.",
+    "Explicó que la norma tiene tres capítulos: expropiaciones y sus límites, desalojos y cambios al Código Procesal Civil y Comercial, y una reforma del artículo 1222 del Código Civil y Comercial que incide directamente en los contratos de locación.",
+    "En el plano económico, Demes advirtió sobre el costo de vida y mencionó casos de jubilados con haberes cercanos a $460.000 frente a alquileres de monoambientes de unos $400.000.",
+    "Indicó además que en Puerto Madryn cerca del 30% de las unidades habitacionales corresponden a hogares inquilinos y que menos del 1% alquila con contrato formal por escrito, por lo que reclamó políticas públicas activas de los municipios."
+   ],
+   "arte": "ciudad",
+   "tema": "Alquileres"
+  },
+  {
+   "id": "cicech-tarifaria-trelew-propuestas",
+   "fecha": "2026-12-16T17:07:44-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "La CICECH valoró que Trelew escuchara sus propuestas para la Ordenanza Tarifaria",
+   "bajada": "La cámara había planteado unificar el descuento por pago en término de Ingresos Brutos y readecuar la tasa de residuos comerciales.",
+   "cuerpo": [
+    "La Cámara de Industria y Comercio del Este del Chubut (CICECH) expresó su satisfacción por la receptividad de las autoridades municipales de Trelew ante las propuestas que presentó durante el tratamiento de la nueva Ordenanza Tarifaria.",
+    "El 10 de diciembre la entidad envió una nota al intendente Gerardo Merino con dos planteos. El primero pedía unificar el porcentaje de descuento por pago en término de Ingresos Brutos, sin importar el nivel de facturación, ya que un esquema decreciente a medida que aumentan las ventas puede desincentivar el crecimiento y la formalización de las empresas.",
+    "El segundo solicitaba readecuar la Tasa de Recolección de Residuos para comercios, de modo que contemple las características y el volumen de lo que generan, en buena parte cartón, papel y plásticos recuperables.",
+    "Desde la cámara destacaron que el diálogo institucional y la construcción de consensos son herramientas fundamentales para el desarrollo económico de la ciudad."
+   ],
+   "arte": "ciudad",
+   "tema": "Tarifaria Trelew"
+  },
+  {
+   "id": "trelew-robo-fabrica-allanamientos-camaras",
+   "fecha": "2026-12-16T17:07:43-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Robo en una fábrica de Trelew: seguimiento por cámaras y tres allanamientos con detenidos",
+   "bajada": "La Policía siguió en vivo a los sospechosos a través de las cámaras de seguridad y logró detenerlos; se secuestraron armas, municiones y dinero.",
+   "cuerpo": [
+    "El Módulo Espejo recibió una alerta por un robo en una fábrica de Trelew y la Policía del Chubut inició tareas de investigación para dar con los responsables.",
+    "Los efectivos accedieron a varias cámaras de seguridad y siguieron en vivo a los sospechosos mientras se trasladaban en moto. Con esa información se realizaron tres allanamientos.",
+    "En los procedimientos se secuestraron armas, municiones y dinero en efectivo, y además se recuperó una moto robada. Los sospechosos quedaron detenidos hasta la audiencia de control de detención."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
    "id": "tobias-mario-senado-reconocimiento",
    "fecha": "2026-12-16T16:07:04-03:00",
    "sec": "deportes",
@@ -1302,51 +1349,6 @@
    ],
    "arte": "ruta",
    "tema": "Ambiente"
-  },
-  {
-   "id": "capip-ley-formacion-pesquera-empleo",
-   "fecha": "2026-12-15T18:07:28-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Capip: la nueva ley de formación pesquera abre una chance de sostener el empleo todo el año",
-   "bajada": "El presidente de la cámara, Agustín de la Fuente, dijo que el régimen permitirá capacitar trabajadores para procesar calamar, merluza y anchoíta además del langostino.",
-   "cuerpo": [
-    "La posibilidad de mantener las plantas pesqueras en actividad durante los meses de menor captura de langostino es uno de los principales objetivos de la nueva ley de formación para la industria pesquera, aprobada el sábado. Lo planteó Agustín de la Fuente, presidente de la Cámara Argentina Patagónica de Industrias Pesqueras (Capip), que consideró que la norma ayuda a diversificar la producción y mejorar la competitividad del sector en Chubut.",
-    "De la Fuente contó que era un reclamo de la industria: \"no solo una ley, sino un debate del sector y cuáles eran las herramientas que necesitaba para poder ser competitivo\". Según explicó, la norma prevé capacitación laboral y medidas tributarias para acompañar a las empresas, con la idea de abrir nuevas líneas de producción de calamar y merluza, especies que tuvieron un rol importante en el desarrollo histórico de la actividad en la provincia.",
-    "El dirigente advirtió que la aprobación es solo el comienzo: la reglamentación será determinante para saber cómo se aplicarán los beneficios y cómo accederán las empresas. \"Es un proceso que recién inicia\", señaló."
-   ],
-   "arte": "mar",
-   "tema": "Pesca"
-  },
-  {
-   "id": "peninsula-valdes-capacitacion-fauna-medica",
-   "fecha": "2026-12-15T18:07:27-03:00",
-   "sec": "ultimas",
-   "ciudad": "Península Valdés",
-   "titulo": "Capacitaron al personal de Península Valdés en el manejo de serpientes, arañas y alacranes",
-   "bajada": "Trabajadores del área protegida y guardafaunas provinciales participaron de una jornada sobre fauna de importancia médica en el Istmo Ameghino.",
-   "cuerpo": [
-    "Este martes se realizó, en el Centro de Visitantes del Istmo Ameghino, una capacitación sobre fauna de importancia médica dirigida al personal de la Administración del Área Natural Protegida Península Valdés y al Cuerpo Provincial de Guardafaunas. La organizó la Administración del área, con apoyo de la Subsecretaría de Conservación y Áreas Protegidas del Ministerio de Turismo provincial.",
-    "La formación estuvo a cargo de Víctor Fratto, director del Centro de Rescate de Fauna Nativa REFAUNAR. Se repasó cómo reconocer las serpientes que habitan en Chubut, sus características y comportamiento, las técnicas de manipulación y rescate seguro y los protocolos ante accidentes ofídicos. También se trataron arañas, alacranes y otras especies de importancia médica.",
-    "Fratto explicó que el objetivo es brindar herramientas para identificar correctamente las especies, conocer los riesgos reales y saber cómo actuar ante la presencia de estos animales o frente a un accidente, \"evitando riesgos innecesarios y favoreciendo la conservación de la fauna nativa\".",
-    "La subsecretaria de Conservación y Áreas Protegidas, Nadia Bravo, sostuvo que es fundamental capacitar a quienes trabajan y viven a diario en las áreas naturales protegidas, para que cuando haya que rescatar o trasladar un animal se haga de forma segura, cuidando tanto a las personas como a los animales."
-   ],
-   "arte": "meseta",
-   "tema": "Península Valdés"
-  },
-  {
-   "id": "madryn-efluente-langostino-calle",
-   "fecha": "2026-12-15T17:07:22-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn: denuncian otro derrame de líquido de langostino sin tratar en la calle",
-   "bajada": "El vertido se acumuló sobre el asfalto en Perú y Colombia, con olores intensos y complicaciones para circular.",
-   "cuerpo": [
-    "Vecinos denunciaron un importante derrame de efluentes pesqueros en la vía pública, en la intersección de las calles Perú y Colombia de Puerto Madryn. Según relataron, una gran cantidad de líquido de langostino sin tratar proveniente de una firma pesquera inundó un sector de la calzada: \"Está rebalsando, es una laguna\".",
-    "De acuerdo con las primeras denuncias, el líquido habría sido arrojado directamente a la calle, con olores nauseabundos y dificultades para la circulación. Se espera la intervención de las áreas municipales de control ambiental."
-   ],
-   "arte": "meseta",
-   "tema": "Efluentes pesqueros"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
