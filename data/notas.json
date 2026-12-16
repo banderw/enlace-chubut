@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "alimentos-noviembre-patagonia-2-2",
+   "fecha": "2026-12-15T23:06:34-03:00",
+   "sec": "nacionales",
+   "ciudad": "Provincia",
+   "titulo": "Los alimentos subieron 0,1% en noviembre a nivel nacional, pero 2,2% en la Patagonia",
+   "bajada": "El INDEC informó que la Patagonia fue la región donde más se encarecieron los alimentos durante el mes.",
+   "cuerpo": [
+    "El rubro Alimentos y bebidas no alcohólicas registró en noviembre un aumento de apenas 0,1% a nivel nacional, 1,4 puntos por debajo del índice general, que fue de 1,5%, según informó el INDEC. En lo que va de 2026, la división acumula una suba de 27,1%, frente al 28,3% del nivel general.",
+    "La Patagonia fue la región donde más subieron los alimentos, con un salto de 2,2%, seguida por el Gran Buenos Aires (1,8%) y Cuyo (1,6%).",
+    "Entre los mayores aumentos del mes se ubicaron el limón (16,1%) y el tomate redondo (15,3%), mientras que cayeron la cebolla (30,5%), la papa (16,7%) y el zapallo anco (5%)."
+   ],
+   "arte": "ciudad",
+   "tema": "Inflación",
+   "sinFoto": true
+  },
+  {
+   "id": "paro-no-docentes-unpsjb-esquel",
+   "fecha": "2026-12-15T23:06:33-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Los no docentes de la UNPSJB paran 24 horas el jueves 17 por salarios y financiamiento",
+   "bajada": "La medida alcanza a la sede Esquel de la Universidad Nacional de la Patagonia San Juan Bosco, en el marco del reclamo nacional de las universidades públicas.",
+   "cuerpo": [
+    "Los trabajadores no docentes de la Universidad Nacional de la Patagonia San Juan Bosco realizarán el jueves 17 de diciembre un paro de 24 horas, sin asistencia a los lugares de trabajo, \"en defensa de sus derechos, sus salarios y la Universidad pública\".",
+    "Lo informó el delegado de la Asociación del Personal de la UNPSJB en la sede Esquel y congresal de la Federación de no docentes, Bautista Aravena. Explicó que la medida se enmarca en el reclamo nacional por el financiamiento universitario y por una mejora salarial.",
+    "Aravena estimó que el paro se cumplirá en conjunto con los docentes del sector, atentos a la sesión del Congreso Nacional que contempla el tratamiento del presupuesto universitario.",
+    "En la sede Esquel trabajan unas 40 personas no docentes, entre contratadas y de planta, que habitualmente adhieren a los reclamos en un 100 por ciento."
+   ],
+   "arte": "escuela",
+   "tema": "Paro universitario"
+  },
+  {
    "id": "trevelin-best-tourism-villages-2026",
    "fecha": "2026-12-15T22:07:14-03:00",
    "sec": "turismo",
@@ -1335,38 +1367,6 @@
    ],
    "arte": "humo",
    "tema": "Bomberos"
-  },
-  {
-   "id": "rio-pico-sin-telefonia-denuncia-movistar",
-   "fecha": "2026-12-15T02:06:46-03:00",
-   "sec": "ultimas",
-   "ciudad": "Río Pico",
-   "titulo": "Río Pico lleva una semana sin telefonía ni internet y el Municipio denunció a Movistar",
-   "bajada": "El intendente Diego Pérez presentó una denuncia colectiva por la interrupción del servicio, que afecta a unos 1.500 usuarios desde el domingo 6 de diciembre.",
-   "cuerpo": [
-    "El Municipio de Río Pico reclama que se restituya la conectividad, una bonificación del 100% de la factura de diciembre y una compensación económica para los vecinos. También exigió explicaciones sobre las causas de la falla en un plazo de 24 horas.",
-    "La denuncia se presentó ante Defensa del Consumidor, el ENACOM y la Defensoría del Pueblo del Chubut. El corte empezó la tarde del domingo 6 y, ante la falta de respuestas de la empresa, el Municipio decidió avanzar con la presentación.",
-    "Pérez explicó que la situación es especialmente complicada porque Movistar es prácticamente la única prestadora de telefonía móvil en la localidad. «Estamos hablando de alrededor de 1.500 usuarios que se quedaron sin posibilidad de comunicarse», planteó. Señaló que la falla afecta también a comercios, actividades productivas y turísticas.",
-    "El planteo pide que la bonificación se aplique de forma automática, sin trámites individuales. Para quienes ya pagaron o tienen débito automático se solicita la devolución del dinero o un saldo a favor, y para las líneas prepagas, la restitución del crédito y la extensión de los paquetes."
-   ],
-   "arte": "cordillera",
-   "tema": "Servicios"
-  },
-  {
-   "id": "milei-lula-asuncion-relacion-comercial",
-   "fecha": "2026-12-15T01:06:35-03:00",
-   "sec": "nacionales",
-   "ciudad": "País",
-   "titulo": "Milei no confrontó con Lula por su exclusión de la asunción y ratificó el vínculo comercial con Brasil",
-   "bajada": "El Gobierno aseguró que la relación diplomática sigue igual tras quedar fuera de la lista de invitados a la ceremonia de enero en Brasilia.",
-   "cuerpo": [
-    "El Gobierno nacional decidió no escalar la tensión luego de que Luiz Inácio Lula da Silva excluyera a Javier Milei y a su Gabinete de la lista de invitados a su asunción, prevista para comienzos de enero en Brasilia. Desde la Casa Rosada dijeron que «Brasil está dejando clara su postura» y que la relación diplomática «sigue igual».",
-    "Lula sí invitó a figuras de la oposición argentina, entre ellas Cristina Fernández de Kirchner, Mauricio Macri, Alberto Fernández, Eduardo Duhalde, Axel Kicillof, Sergio Massa y Máximo Kirchner. Milei ya había adelantado que no tenía interés en asistir.",
-    "Para respaldar su postura, el Ejecutivo citó datos del INDEC: entre enero y octubre de 2026 las exportaciones argentinas a Brasil sumaron US$ 11.061 millones y las importaciones US$ 13.440 millones, con un déficit bilateral de US$ 2.379 millones.",
-    "Desde agosto el vínculo se sostiene solo a nivel de encargados de negocios, sin embajadores designados."
-   ],
-   "arte": "ciudad",
-   "tema": "Milei y Lula"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
