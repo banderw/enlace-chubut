@@ -77,6 +77,70 @@
  ],
  "notas": [
   {
+   "id": "ate-paro-nacional-21-diciembre",
+   "fecha": "2026-12-16T01:07:20-03:00",
+   "sec": "nacionales",
+   "ciudad": "País",
+   "titulo": "ATE convocó a un paro nacional de 24 horas para el lunes 21, el mismo día de la medida parcial de la CGT",
+   "bajada": "La huelga estatal abarcará a la Administración Pública Nacional, provincias y municipios; la CGT parará cuatro horas, de 10 a 14.",
+   "cuerpo": [
+    "ATE confirmó un paro nacional de 24 horas para el lunes 21, que se superpondrá con la jornada de lucha de la CGT, un cese parcial de cuatro horas (de 10 a 14) resuelto por su triunvirato. La medida de los estatales alcanzará a la Administración Pública Nacional, organismos descentralizados, empresas del Estado, provincias y municipios de todo el país.",
+    "El secretario general de ATE, Rodolfo Aguiar, cuestionó la estrategia «moderada» de la central obrera y reclamó «un paro de verdad» que se extienda toda la jornada y llegue a las calles.",
+    "El formato de cuatro horas también recibió objeciones de otros dirigentes: Roberto Fernández (UTA) adelantó que los colectivos circularán con normalidad, y sindicatos como La Fraternidad y Aceiteros manifestaron críticas similares."
+   ],
+   "arte": "ciudad",
+   "tema": "Paro nacional"
+  },
+  {
+   "id": "fernandez-vecino-democracia-interna-pj",
+   "fecha": "2026-12-16T01:07:19-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Fernández Vecino reclamó más democracia interna en los partidos de cara a las elecciones del 21 de marzo",
+   "bajada": "El dirigente justicialista cuestionó que los cronogramas de elecciones partidarias se definan pocas semanas antes de los comicios.",
+   "cuerpo": [
+    "Alejandro Fernández Vecino se refirió a la situación interna del Partido Justicialista de Chubut y al escenario de las elecciones provinciales del 21 de marzo. Sostuvo que los partidos deben recuperar espacios de participación y fortalecer sus mecanismos de democracia interna.",
+    "«Yo hubiera querido que, no solamente en mi partido, sino en el resto de los partidos, hubiera un proceso de democracia interna elaborado con tiempo y de buena fe», expresó. Consideró que los cronogramas internos deben fijarse con anticipación y no resolverse pocas semanas antes de la elección.",
+    "Según explicó, contar con reglas claras y plazos adecuados permite desarrollar la actividad militante, recorrer los barrios, dialogar con los vecinos y presentar propuestas."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "deportivo-madryn-colon-entradas-horario",
+   "fecha": "2026-12-16T01:07:18-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn–Colón: el sábado a las 17:30, con 22.000 populares y 1.800 plateas",
+   "bajada": "La revancha que define el segundo ascenso a Primera ya tiene horario confirmado, esquema de venta de entradas y operativo de ingreso.",
+   "cuerpo": [
+    "Deportivo Madryn y Colón de Santa Fe jugarán el sábado a las 17:30 el partido que definirá el segundo ascenso a Primera División. El horario se ajustó para no superponerse con la final del Trofeo de Campeones entre River Plate y Belgrano, prevista para las 19:30. El árbitro será Nazareno Arasa.",
+    "Se habilitarán 22.000 populares y 1.800 plateas, con los mismos valores que durante todo el torneo. La venta comenzó este martes en la sede social del club (avenida Roca 516) y seguirá miércoles, jueves y viernes de 9 a 12 y de 16 a 20. El sábado habrá venta por la mañana en la sede y en la boletería del estadio.",
+    "Las puertas del estadio se abrirán a las 14:30 para facilitar el ingreso. Además, se gestiona con la Administración Portuaria de Puerto Madryn usar como estacionamiento el playón frente al predio del club, una alternativa que ya funcionó bien durante la Fiesta Nacional del Cordero."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lado"
+  },
+  {
+   "id": "rada-tilly-hidrocarburos-bajada-20",
+   "fecha": "2026-12-16T01:07:17-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Rada Tilly detectó hidrocarburos en el mar en la bajada 20 y mantiene la restricción de ingreso",
+   "bajada": "Los primeros análisis del monitoreo ambiental mostraron valores admisibles en tres de los cuatro puntos de agua y en el aire, pero no en la bajada 20.",
+   "cuerpo": [
+    "El Municipio de Rada Tilly dio a conocer los resultados de las muestras tomadas un día después del incendio en la planta industrial de PECOM, en Comodoro Rivadavia. En la bajada 20 se hallaron hidrocarburos totales y grasas por encima de los niveles guía para uso recreativo, mientras que las bajadas 1, 10 y 30 están dentro del rango admisible según el Decreto Provincial 1540.",
+    "Los estudios de calidad del aire, realizados en dos puntos, arrojaron valores dentro de los parámetros de referencia. Los análisis estuvieron a cargo de un laboratorio certificado y forman parte del Plan de Monitoreo Ambiental dispuesto por el Ejecutivo municipal.",
+    "Ante estos resultados, el Municipio resolvió mantener la restricción de ingreso al mar y continuar el monitoreo, con muestras cada 72 horas. El servicio de guardavidas funcionará con guardias y no comenzará el Sistema de Estacionamiento Medido. Los informes de laboratorio quedarán a disposición pública.",
+    "«Recibimos estos resultados con enorme preocupación. Quienes vivimos en Rada Tilly sabemos lo que significa el mar para nuestra comunidad», expresó la intendente Mariel Peralta."
+   ],
+   "arte": "playa",
+   "tema": "Incendio PECOM",
+   "lugar": "lead"
+  },
+  {
    "id": "riesgo-pais-975-g20-inflacion",
    "fecha": "2026-12-16T00:07:13-03:00",
    "sec": "nacionales",
@@ -197,8 +261,7 @@
     "La designación permitirá generar un diálogo entre el Centro de Atención y la Unidad de Gestión Local XVII de Comodoro Rivadavia, y así resolver las demandas y necesidades de los afiliados madrynenses con la principal obra social del país."
    ],
    "arte": "ciudad",
-   "tema": "PAMI",
-   "lugar": "lado"
+   "tema": "PAMI"
   },
   {
    "id": "puerto-piramides-elecciones-2027-adhesion",
@@ -213,8 +276,7 @@
     "Votar en simultáneo con la provincia permitiría compartir la jornada electoral y evitar un operativo independiente y los costos adicionales que recaerían sobre los contribuyentes."
    ],
    "arte": "playa",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "catalan-candidato-intendente-madryn",
@@ -230,8 +292,7 @@
     "Catalán fue precandidato a intendente en 2019 y candidato a diputado nacional en 2023 por el justicialismo."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lead"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "germinal-brown-federal-a-2027-inicio",
@@ -1306,67 +1367,6 @@
    ],
    "arte": "meseta",
    "tema": "Fiestas populares"
-  },
-  {
-   "id": "las-norias-dolavon-club-lectura",
-   "fecha": "2026-12-15T05:06:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "titulo": "En Dolavon, el Club de Lectura «Las Norias» sigue reuniéndose en plena temporada de cierre",
-   "bajada": "El grupo de mujeres lectoras de la biblioteca popular Sarmiento realizó su encuentro número 18 con la escritora Arié Lloyd de Lewis.",
-   "cuerpo": [
-    "Aunque diciembre es época de cierre de actividades, las mujeres del Club de Lectura «Las Norias» continúan encontrándose en la biblioteca popular Sarmiento de Dolavon para compartir lecturas por placer e historias de escritores y hacedores culturales locales.",
-    "En el encuentro 18 recibieron a Arié Lloyd de Lewis, docente, recitadora, escritora e investigadora de temas regionales, galardonada en varias ocasiones en el Eisteddfod del Chubut.",
-    "La invitada contó el proceso de escritura de «Semblanzas de Luna», su libro basado en testimonios y distintas fuentes para reflejar la vida de las parteras de la zona. También recitó y repasó su infancia en Dolavon, su juventud en Gaiman y su trayectoria como docente."
-   ],
-   "arte": "escuela",
-   "tema": "Cultura"
-  },
-  {
-   "id": "escuela-730-madryn-egresados",
-   "fecha": "2026-12-15T05:06:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Escuela 730 de Madryn despidió a sus egresados de Turismo y Ciencias Naturales",
-   "bajada": "La institución «Península Valdés, Patrimonio Natural de la Humanidad» realizó el acto académico con cambio de abanderados y entrega de diplomas.",
-   "cuerpo": [
-    "La Escuela 730 «Península Valdés, Patrimonio Natural de la Humanidad» despidió este domingo a los egresados de sus dos orientaciones en el marco de los actos académicos de fin de ciclo.",
-    "La ceremonia incluyó el cambio de abanderados y escoltas y la despedida, con los mejores deseos para quienes terminan el secundario. Los protagonistas compartieron el momento con profesores, directivos, auxiliares y familias.",
-    "Los alumnos de la Orientación en Turismo recibieron sus diplomas en los turnos mañana y tarde, mientras que a los chicos de la Orientación en Ciencias Naturales se los entregaron por la tarde."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "comodoro-detenido-intento-robo-comercio-mitre",
-   "fecha": "2026-12-15T04:06:24-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: detuvieron a un joven de 23 años por un intento de robo en un comercio céntrico",
-   "bajada": "Policías que patrullaban el centro fueron alertados por un transeúnte, persiguieron al sospechoso y recuperaron la caja registradora sustraída.",
-   "cuerpo": [
-    "Un hombre de 23 años fue detenido este lunes por la mañana en Comodoro Rivadavia, acusado de participar en un intento de robo en un comercio de la calle Mitre, en pleno centro de la ciudad.",
-    "Según se informó, alrededor de las 9.10 efectivos de la Comisaría Seccional Primera realizaban recorridas preventivas cerca de Rivadavia y Belgrano cuando un transeúnte les avisó lo ocurrido. Los agentes iniciaron una persecución y aprehendieron a uno de los sospechosos en Belgrano al 840, donde recuperaron la caja metálica que usaban como caja registradora y que había sido sustraída del local.",
-    "Luego los policías fueron al comercio y entrevistaron a una empleada. Se dio intervención al Ministerio Público Fiscal y se pidió la colaboración de la División Policial de Investigaciones y de Criminalística para identificar al segundo involucrado, que se fue del lugar a bordo de un vehículo."
-   ],
-   "arte": "ciudad",
-   "tema": "Seguridad Comodoro"
-  },
-  {
-   "id": "avengers-doomsday-funciones-chubut",
-   "fecha": "2026-12-15T03:06:40-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Avengers: Doomsday llega a los cines de Trelew y Madryn con preestrenos desde el martes",
-   "bajada": "El Cine Coliseo de Trelew proyectará la película desde la trasnoche del martes 15; el estreno comercial en el país es el jueves 17.",
-   "cuerpo": [
-    "Avengers: Doomsday tendrá funciones de preestreno en distintas salas del país desde el martes 15 y el miércoles 16 de diciembre. El estreno comercial está previsto para el jueves 17, un día antes del debut en Estados Unidos y España.",
-    "En Trelew, el Cine Coliseo (Belgrano 375) proyectará la película en la trasnoche del martes 15 (madrugada del miércoles 16), a las 00:05 en 3D castellano y a las 00:10 en 2D subtitulada. El miércoles 16 y el jueves 17 habrá funciones desde las 18.",
-    "La cinta, dirigida por Anthony y Joe Russo, dura entre 150 y 165 minutos según la sala y es apta para mayores de 13 años. El valor de referencia de las entradas ronda los $17.000, aunque varía según el complejo y el formato.",
-    "La distribuidora dispuso que desde el miércoles 16 hasta el domingo 20 de diciembre no regirán promociones bancarias, canje de vouchers ni beneficios de club en cadenas como Cinemark. En Comodoro Rivadavia el estreno figura hacia el final de la semana."
-   ],
-   "arte": "escenario",
-   "tema": "Cine"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
