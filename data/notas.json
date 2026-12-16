@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "energia-patagonia-suba-20-4-indec",
+   "fecha": "2026-12-16T11:07:16-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Electricidad y gas subieron 20,4% en dos meses en la Patagonia, más de cuatro veces la inflación regional",
+   "bajada": "Según el INDEC, el rubro de electricidad, gas y otros combustibles avanzó 11,1% en octubre y 8,4% en noviembre en la región.",
+   "cuerpo": [
+    "Mientras el Gobierno nacional destaca la desaceleración de la inflación, los datos desagregados del INDEC muestran que en la Patagonia el rubro «Electricidad, gas y otros combustibles» subió 11,1% en octubre y 8,4% en noviembre, lo que acumula 20,4% en 60 días.",
+    "En el mismo período, el nivel general de precios de la región avanzó 4,8%, por lo que el componente energético se movió más de cuatro veces por encima del índice general.",
+    "El dato es un promedio estadístico de la región dentro de la división Vivienda, agua, electricidad, gas y otros combustibles: no equivale a una suba uniforme en cada factura ni es una medición exclusiva de Chubut."
+   ],
+   "arte": "ciudad",
+   "tema": "Inflación"
+  },
+  {
+   "id": "cafach-sombrillas-guardavidas-playa-union",
+   "fecha": "2026-12-16T11:07:15-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "La CAFACh donó 90 sombrillas a los guardavidas de Playa Unión para la temporada",
+   "bajada": "La Cámara de la Flota Amarilla de Chubut entregó el equipamiento tras un pedido del propio equipo de guardavidas, que renueva parte de sus elementos de trabajo.",
+   "cuerpo": [
+    "Alrededor de 90 sombrillas recibió el equipo de guardavidas de Playa Unión gracias a una colaboración de la Cámara de la Flota Amarilla de Chubut (CAFACh). La entrega la encabezó su presidente, Gustavo González, junto al empresario Giuliano Vestuti, y las recibió Luis Torres, jefe del servicio.",
+    "González explicó que los trabajadores habían pedido renovar sombrillas y equipamiento para las guardias en la playa. Las sombrillas buscan darles más comodidad y protección frente al sol durante jornadas extensas. «Con gusto lo hicimos», señaló.",
+    "La entidad ya había colaborado la temporada pasada con indumentaria para el personal. Durante la visita, González recorrió las instalaciones y dijo que le sorprendió la dimensión del equipo, de 85 guardavidas, y la cantidad de salvatajes que realizan.",
+    "Aseguró que la cámara seguirá acompañando al cuerpo de guardavidas «de lo que puede»."
+   ],
+   "arte": "playa",
+   "tema": "Playa Unión"
+  },
+  {
    "id": "cosi-gol-madryn-colon-hija",
    "fecha": "2026-12-16T10:07:14-03:00",
    "sec": "deportes",
@@ -1327,37 +1358,6 @@
    ],
    "arte": "ciudad",
    "tema": "Gas en Rawson"
-  },
-  {
-   "id": "trevelin-agua-potable-loteo-nahuelpan",
-   "fecha": "2026-12-15T12:07:58-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trevelin",
-   "titulo": "Trevelin comenzó la red de agua potable en el loteo Mercedes Nahuelpan",
-   "bajada": "La obra tendrá 3.106 metros de red y alcanzará a 11 manzanas, con empresa y mano de obra locales.",
-   "cuerpo": [
-    "La Municipalidad de Trevelin inició la construcción de 3.106 metros lineales de red interna de agua potable en el loteo Mercedes Nahuelpan, que abarcará 11 manzanas y beneficiará a las familias adjudicatarias.",
-    "La obra la ejecuta una empresa local con mano de obra local, bajo supervisión técnica municipal y en coordinación con la Cooperativa 16 de Octubre, prestadora del servicio, para garantizar la conexión a la red existente y la futura habilitación.",
-    "Desde el Municipio pidieron a los vecinos transitar con extrema precaución por el movimiento de maquinaria pesada y retirar de inmediato el material de los frentes de sus viviendas para que no se pierda al operar las máquinas."
-   ],
-   "arte": "cordillera",
-   "tema": "Obras en Trevelin"
-  },
-  {
-   "id": "unpsjb-trelew-yapur-escuela-oficios",
-   "fecha": "2026-12-15T12:07:57-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Yapur cuestionó el atraso presupuestario y proyecta una Escuela de Oficios en la UNPSJB Trelew",
-   "bajada": "El delegado zonal hizo un balance de su primer año de gestión y advirtió que la falta de fondos frena la construcción de un aula magna.",
-   "cuerpo": [
-    "El delegado zonal de la Sede Trelew de la Universidad Nacional de la Patagonia San Juan Bosco, Gabriel Yapur, repasó su primer año de gestión, marcado por las restricciones económicas. \"Venimos con un atraso presupuestario a raíz del no cumplimiento por parte de la Nación de la Ley de Financiamiento Universitario\", advirtió.",
-    "Sobre el Presupuesto 2027, mantuvo cautela: \"Hasta que no se cumpla y no lo veamos en las partidas presupuestarias, no damos nada por hecho\". También remarcó la pérdida de poder adquisitivo de los trabajadores universitarios.",
-    "Uno de los grandes reclamos de la comunidad es un aula magna. Según explicó, la sede tiene el terreno y los espacios, pero iniciar una obra de esa magnitud es complicado sin financiamiento: \"vamos tratando de hacer lo que se puede con lo que se tiene\".",
-    "Para el próximo año, el objetivo central será abrir una Escuela de Oficios en Trelew, con cursos prácticos de rápida salida laboral, como electricista e instalaciones eléctricas domiciliarias."
-   ],
-   "arte": "escuela",
-   "tema": "Universidad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
