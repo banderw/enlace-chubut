@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "germinal-brown-federal-a-2027-inicio",
+   "fecha": "2026-12-15T21:07:18-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Germinal y Guillermo Brown conocen la fecha tentativa de inicio del Federal A 2027",
+   "bajada": "El torneo de tercera división arrancaría el 14 o el 21 de marzo y sumaría una tercera vía de ascenso mediante una promoción.",
+   "cuerpo": [
+    "Los clubes de la Liga de Fútbol Valle del Chubut, Germinal de Rawson y Guillermo Brown de Puerto Madryn, ya tienen una fecha tentativa para el comienzo del Torneo Federal A 2027: mediados de marzo, con el 14 o el 21 como opciones que baraja el Consejo Federal. La competencia se extendería hasta diciembre con las finales.",
+    "Entre las novedades del formato, se mantienen los cuatro descensos, que ahora serían al Torneo del Interior, y a los dos ascensos directos se sumará una promoción. El equipo que llegue a esa tercera vía deberá enfrentar al antepenúltimo de la Primera Nacional.",
+    "También seguirán las cuatro zonas por cercanía geográfica y las fases de campeonato y reválida. Habrá diez cupos para la Copa Argentina 2028, aunque aún no se definió cómo se clasificará. Germinal y Brown integran la lista de participantes, a la espera de los cuatro ascendidos del Torneo Regional."
+   ],
+   "arte": "cancha",
+   "tema": "Torneo Federal A",
+   "lugar": "lado"
+  },
+  {
+   "id": "chubut-licita-siete-areas-petroleras",
+   "fecha": "2026-12-15T21:07:17-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Chubut licita la exploración de siete áreas petroleras de la Cuenca del Golfo San Jorge",
+   "bajada": "Petrominera abrió un concurso público nacional e internacional para calificar empresas interesadas en obtener permisos de exploración. Las ofertas se reciben hasta el 13 de julio de 2027.",
+   "cuerpo": [
+    "A través de Petrominera Chubut, el Gobierno provincial lanzó el Concurso Público Nacional e Internacional N.º 02/2026, publicado el 15 de diciembre, para calificar y seleccionar empresas que quieran explorar hidrocarburos en siete bloques de la Cuenca del Golfo San Jorge.",
+    "Las áreas son Cañadón Pilar – Pico Salamanca, Pampa María Santísima Este, Río Mayo Oeste, Cañadón de las Vertientes, Lago Colhué Huapi, Los Alazanes y Manantiales Behr Norte. El procedimiento se encuadra en las leyes nacionales 17.319 y 26.197, la Ley Provincial XVII N.º 102 y el Decreto Provincial 1890/2026.",
+    "Se aclaró que el llamado apunta a calificar y seleccionar empresas para otorgar permisos de exploración, por lo que no implica una adjudicación automática de concesiones. Las interesadas deberán adquirir el Pliego de Bases y Condiciones, que cuesta 10.000 dólares y se paga en pesos al tipo de cambio vendedor del Banco del Chubut.",
+    "La iniciativa busca incorporar nuevos operadores y capitales privados para ampliar el conocimiento geológico de sectores de la cuenca. Su evolución dependerá de las propuestas empresariales y de la evaluación de las ofertas."
+   ],
+   "arte": "petroleo",
+   "tema": "Petróleo",
+   "lugar": "lead"
+  },
+  {
    "id": "uocra-comodoro-1800-desocupados",
    "fecha": "2026-12-15T20:07:39-03:00",
    "sec": "cuenca",
@@ -347,8 +380,7 @@
     "El encuentro había tenido varios cambios de horario y por pedido de la AFA quedó fijado para las 17:30, por la final del Trofeo de Campeones entre River Plate y Belgrano, prevista a las 19:30 del mismo sábado. El Abel Sastre será escenario de la definición, que Madryn llega a jugar en casa con la chance de lograr el ascenso por primera vez en su historia."
    ],
    "arte": "cancha",
-   "tema": "Final por el ascenso",
-   "lugar": "lado"
+   "tema": "Final por el ascenso"
   },
   {
    "id": "torres-cholila-obras-gas-interconexion",
@@ -364,8 +396,7 @@
     "Consultado por un eventual proyecto de capitales chinos entre El Maitén y Cushamen bajo el RIGI, dijo desconocerlo y que averiguará: \"Todo lo que sea inversión, trabajo y producción, bienvenido sea\"."
    ],
    "arte": "cordillera",
-   "tema": "Obras en Cholila",
-   "lugar": "lead"
+   "tema": "Obras en Cholila"
   },
   {
    "id": "peronismo-trelew-rodriguez-militancia",
@@ -1339,38 +1370,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "karting-valle-campeones-albertella",
-   "fecha": "2026-12-15T00:07:50-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Karting del Valle: se definieron los campeones en la última fecha del año",
-   "bajada": "En el kartódromo «Juan Albertella» se consagraron campeones en tres de las cinco categorías.",
-   "cuerpo": [
-    "La última fecha del Karting del Valle, en el kartódromo «Juan Albertella», terminó de definir a los campeones en tres de las cinco categorías. En la 150 Kayack, Mateo Godoy Giavedoni, que ya tenía el título, lo refrendó con una victoria en 13:13.004, escoltado por Emanuel Garcette y Martín Luthard.",
-    "En Varilleros 150 Senior ganó Santiago Villar, que ya se había consagrado en la fecha anterior, por delante de Federico León y Steven Bustos. En Varilleros 150 Master, Silvio Bastidas aseguró el campeonato con un cuarto puesto, y la carrera la ganó Facundo Jofré.",
-    "En 110 4 Tiempos, Santiano Taurelli llegó a la última fecha sin ser puntero, pero ganó la final de nueve vueltas en 7:59.381 y, como Tiziano González terminó cuarto, se quedó con el título. Lo siguieron Enzo Bereilh y Nazareno Salem.",
-    "En Mini Escuela «B», Thiago Guillén, de Trelew, se impuso en la final, y Juan Martín Fernández, de Comodoro, aseguró el campeonato de la categoría con el segundo puesto."
-   ],
-   "arte": "cancha",
-   "tema": "Karting del Valle"
-  },
-  {
-   "id": "gimnasia-bigua-bcla-primera-ventana",
-   "fecha": "2026-12-15T00:07:49-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Gimnasia venció 74-69 a Biguá y cerró invicto su primera ventana en la BCLA",
-   "bajada": "El conjunto comodorense ganó los dos partidos del Grupo C disputados en Paysandú, Uruguay.",
-   "cuerpo": [
-    "Gimnasia y Esgrima de Comodoro Rivadavia derrotó 74-69 a Biguá, de Uruguay, y terminó con puntaje ideal su participación en la primera ventana del Grupo C de la Basketball Champions League Americas, jugada en el Estadio 8 de Junio de Paysandú.",
-    "El equipo de Pablo Favarel arrancó con intensidad y ganó el primer cuarto 30-21. Biguá reaccionó en el segundo (20-8) y se fue al descanso arriba 41-38. Gimnasia ganó el tercero 15-14, aunque llegó al cierre perdiendo 56-55, y en el último parcial se impuso 21-14 para sellar el triunfo.",
-    "Emiliano Toretta fue el máximo anotador del Verde con 17 puntos, seguido por Anyelo Cisneros (15) y Martiniano Dato (14). Por Biguá, Donald Sims fue la principal referencia con 29.",
-    "En su debut había vencido 82-59 a Pinheiros, de Brasil. La segunda ventana del grupo será el 16, 17 y 18 de enero en San Pablo, Brasil."
-   ],
-   "arte": "cancha",
-   "tema": "Gimnasia de Comodoro"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
