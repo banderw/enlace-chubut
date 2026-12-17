@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "ima-rawson-cierre-areas-especiales",
+   "fecha": "2026-12-17T02:06:31-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El IMA de Rawson cerró el ciclo 2026 de sus áreas especiales y de extensión horaria",
+   "bajada": "La escuela realizó una jornada de arte y expresión con estudiantes, familias, docentes y equipos directivos.",
+   "cuerpo": [
+    "El IMA de Rawson vivió una jornada de color, arte y creatividad con el cierre del ciclo 2026 de las áreas especiales y de extensión horaria.",
+    "En los espacios de extensión horaria, los estudiantes participaron de actividades pedagógicas lúdicas que fortalecen la autonomía y las habilidades. Hubo trabajos en inglés, informática, cocina, música y arte, en los niveles inicial y primario, con protagonismo de los chicos, las familias, los docentes y los equipos directivos."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "baudes-cuento-infantil-espana",
+   "fecha": "2026-12-17T02:06:30-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Un escritor de Rawson publicó en España su cuento infantil \"La hormiga, la abeja obrera y el zángano\"",
+   "bajada": "Jorge Baudés fue finalista de un concurso literario internacional y una editorial de Sevilla editó su obra en formato libro.",
+   "cuerpo": [
+    "El escritor rawsense Jorge Baudés sumó una nueva experiencia internacional: la editorial sevillana Babidi-Bú Libros, especializada en literatura infantil y juvenil, publicó su cuento \"La hormiga, la abeja obrera y el zángano\", que había resultado finalista de un certamen organizado por la propia casa editora.",
+    "El relato gira en torno al respeto por la identidad y la magia de compartir. El ejemplar impreso ya llegó desde España y está en manos de su autor. Además, la obra será incluida en la revista Sapos y Princesas, una publicación mensual que acompaña al diario español El Mundo, lo que ampliará su difusión entre lectores y familias.",
+    "Es la segunda participación de Baudés en certámenes literarios europeos. Antes había sido finalista en el concurso de microrelatos Javier Tomeo, en Aragón, con \"Puntos de Vista\", publicado en febrero de 2026 en la revista Cultura y Compromiso; entonces fue el único representante argentino seleccionado."
+   ],
+   "arte": "escuela",
+   "tema": "Cultura",
+   "sinFoto": true
+  },
+  {
    "id": "planta-de-gas-disparos-egreso-escolar",
    "fecha": "2026-12-17T01:06:44-03:00",
    "sec": "policiales",
@@ -1317,36 +1347,6 @@
    ],
    "arte": "noche",
    "tema": "Navidad"
-  },
-  {
-   "id": "abducidos-tres-anios-sala-delta-rawson",
-   "fecha": "2026-12-16T05:06:34-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Los Abducidos celebran sus tres años con un show el sábado 19 en Rawson",
-   "bajada": "La banda de rock patagónico festejará su aniversario en la sala Delta, con música en vivo desde las 21.",
-   "cuerpo": [
-    "La banda de rock patagónico Los Abducidos celebrará sus tres años de trayectoria este sábado 19 en la sala Delta, en Conesa 155 de Rawson. El show comenzará a las 21.",
-    "El grupo se formó en abril de 2023 y reúne a músicos de distintos proyectos de la escena regional. Su repertorio incluye composiciones propias como Hong Kong, Fiebre, Libertad y Lejos del Sol. En abril de 2026 presentó el material «Donde el viento me es leal», con cuatro canciones nuevas.",
-    "La banda tocó en Trelew, Rawson, Playa Unión, Puerto Madryn, Dolavon, Esquel, Trevelin y Buenos Aires. La noche será una fiesta junto a amigos y músicos del Valle, con rock, reggae y funk."
-   ],
-   "arte": "escenario",
-   "tema": "Música local"
-  },
-  {
-   "id": "fiesta-del-turista-dique-ameghino-enero",
-   "fecha": "2026-12-16T05:06:33-03:00",
-   "sec": "turismo",
-   "ciudad": "Dique Florentino Ameghino",
-   "titulo": "El Dique Ameghino prepara la Fiesta del Turista para el primer fin de semana de enero",
-   "bajada": "La villa recibirá el nuevo año con música en vivo, baile y servicio de buffet en el cámping.",
-   "cuerpo": [
-    "El primer fin de semana de enero se realizará la Fiesta del Turista en el Dique Florentino Ameghino. Las actividades serán en el cámping de la villa y combinarán folklore, cumbia, cuarteto, pop, DJ y ritmo campero.",
-    "Entre los artistas confirmados figuran Ambar Castañeda, joven anfitriona de las fiestas populares del Dique por ser residente del lugar, Base 20, Los Trini y Marcos Cual y su teclado, que llega desde Chacay Oeste.",
-    "La entrada para mayores de 12 años costará 10 mil pesos. Pasadas las 22 horas habrá baile y servicio de buffet."
-   ],
-   "arte": "valle",
-   "tema": "Verano 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
