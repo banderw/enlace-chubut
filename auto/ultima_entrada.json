@@ -1,87 +1,118 @@
 {
  "notas": [
   {
-   "id": "noche-comercios-rawson-playa-union-22-dic",
+   "id": "madryn-fotomultas-20-puntos",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Fotomultas",
+   "titulo": "Puerto Madryn instala entre 30 y 40 cámaras de fotomultas en unos 20 puntos fijos",
+   "bajada": "Los trabajos comenzaron esta semana en el acceso sur y, según el Municipio, demandarán unos 40 días.",
+   "cuerpo": [
+    "Puerto Madryn empezó a instalar un sistema de entre 30 y 40 dispositivos de fotomultas, distribuidos en alrededor de 20 puntos fijos de la ciudad. Las tareas arrancaron el lunes por la mañana en el acceso sur, a cargo de una empresa tercerizada, y se estima que llevarán cerca de 40 días.",
+    "El director operativo de Tránsito y Transporte, Gustavo Fernández, explicó que en esta primera etapa se hacen cortes en la cinta asfáltica para colocar los sensores que permitirán el funcionamiento de los equipos. Cada punto tendrá una configuración propia, según las características de la vía.",
+    "El sistema no solo detectará excesos de velocidad: también identificará a motociclistas sin casco, cruces de semáforo en rojo, uso del celular al volante y faltas vinculadas al cinturón de seguridad. Los equipos irán sobre todo en avenidas y en sectores que Tránsito considera conflictivos según las estadísticas.",
+    "Fernández indicó que las infracciones se vincularán con el titular de cada vehículo, que en principio recibirá la notificación por correo electrónico y luego también en su domicilio."
+   ],
+   "foto": "transito",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/en-madryn-ya-instalan-entre-30-y-40-camaras-de-fotomultas-en-unos-20-puntos-de-la-ciudad/"
+  },
+  {
+   "id": "horizonte-madryn-plan-turismo-2027-2037",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Turismo Madryn",
+   "titulo": "Presentaron \"Horizonte Madryn\", el plan de turismo sostenible para 2027-2037",
+   "bajada": "El intendente Gustavo Sastre encabezó el acto de presentación de la herramienta de planificación a diez años.",
+   "cuerpo": [
+    "El intendente de Puerto Madryn, Gustavo Sastre, encabezó el acto de presentación del Plan Estratégico de Turismo Sostenible \"Horizonte Madryn\" 2027-2037. La iniciativa fue impulsada por el Municipio y el Ente Mixto de Promoción Turística, con apoyo del Gobierno del Chubut y asistencia técnica del Grupo Singerman & Makón.",
+    "El plan se elaboró entre julio y diciembre de este año con la participación de más de 200 actores del sector público y privado, instituciones académicas y científicas, organizaciones de la sociedad civil y vecinos. Incluyó nueve talleres participativos, más de 50 entrevistas, visitas técnicas a cuarenta establecimientos y atractivos, una encuesta a residentes y un estudio de mercado en cinco países.",
+    "Sastre sostuvo que es una herramienta para \"orientar las decisiones, articular los esfuerzos y fortalecer el compromiso colectivo\" con el desarrollo turístico de la ciudad durante la próxima década. En el acto estuvieron también el ministro de Turismo y Áreas Protegidas, Diego Lapenna, y el secretario de Turismo, Pablo Tedesco."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "foto": "ballena",
+   "arte": "mar",
+   "origen": "https://www.madrynahora.com/puerto-madryn/se-presento-el-plan-estrategico-de-turismo-sostenible-horizonte-madryn-2027-2037/"
+  },
+  {
+   "id": "liga-oeste-finales-fontana-trevelin",
+   "sec": "deportes",
+   "ciudad": "Trevelin",
+   "tema": "Liga del Oeste",
+   "titulo": "Las finales de la Liga del Oeste se jugarán este fin de semana en Fontana de Trevelin",
+   "bajada": "El estadio \"El Jardín\" será sede única de las definiciones del Apertura 2026, con entrada general de $5.000.",
+   "cuerpo": [
+    "La Liga de Fútbol del Oeste del Chubut confirmó la programación de las finales del Torneo Apertura 2026. Todos los partidos, de todas las categorías, se jugarán en el estadio \"El Jardín\" del Club Fontana de Trevelin, y no en el Estadio Municipal de Esquel, que había sido sede hasta el torneo pasado.",
+    "El sábado jugarán Defensores de Lago Puelo y Belgrano de Esquel (6° división, 13:00), Defensores y Frontera de Lago Puelo (7°, 15:00) y Fontana de Trevelin con Defensores de Lago Puelo (5°, 17:00). El domingo será el turno de Independiente y Belgrano de Esquel (9°, 12:00), San Martín de Esquel y Deportivo Tecka (femenino, 14:00) y, a las 16:30, la final de Primera entre Independiente Deportivo y Juventud Unida.",
+    "La entrada general costará $5.000 cada día y, en caso de empate, todos los campeones se definirán por tiros desde el punto penal."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-17-19-47-0-las-finales-de-la-liga-del-oeste-se-jugaran-en-fontana-de-trevelin"
+  },
+  {
+   "id": "huracan-trelew-club-mas-titulos-semestre",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Huracán de Trelew",
+   "titulo": "Huracán de Trelew, el club con más títulos del semestre en la Liga del Valle",
+   "bajada": "Su presidente, Tomás Maza, hizo un balance del año y anticipó que el reemplazo del técnico de Primera saldrá de la estructura del club.",
+   "cuerpo": [
+    "El presidente de Huracán de Trelew, Tomás Maza, destacó que el Globo fue el club más ganador del último semestre de la Liga del Valle, sumando todas las categorías masculinas, de Primera a Infantiles. Salió campeón en 2012, 2014, Novena y Séptima.",
+    "\"Para nosotros los títulos no son lo más importante, sino que terminan siendo una consecuencia. Lo fundamental es lo que no se ve: las horas diarias de entrenamiento y todo ese trabajo subterráneo\", explicó el dirigente.",
+    "Según contó, el club tiene cerca de 20 jugadores en distintas instituciones de AFA y este año recibió la confirmación de tres o cuatro nuevas incorporaciones. Las visorías de clubes importantes del país ya son habituales en el predio.",
+    "Tras la salida de Juan Ruiz, que decidió tomarse un descanso, Huracán resolvió buscar al nuevo conductor del plantel superior dentro de su propia estructura."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/428999/deportes/maza_estamos_muy_contentos_de_ser_el_club_con_mas_titulos_del_semestre"
+  },
+  {
+   "id": "ader-rawson-muestra-anual-2026",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Noche de los Comercios",
-   "titulo": "Rawson y Playa Unión tendrán su segunda Noche de los Comercios el martes 22",
-   "bajada": "Será de 18 a 23 horas, con sorteos en vivo, shows y espectáculos en distintos puntos de la ciudad y del balneario.",
+   "tema": "ADER Rawson",
+   "titulo": "ADER mostrará en Rawson sus adoquines ecológicos, hidroponia y aula de maquinaria 3D",
+   "bajada": "La agencia de desarrollo de Rawson hará su muestra anual y adelantó proyectos para 2027, como una cocina comunitaria.",
    "cuerpo": [
-    "El martes 22 de diciembre, de 18 a 23, se hará la segunda edición de la Noche de los Comercios en Rawson y Playa Unión, una propuesta pensada para dinamizar la actividad comercial con sorteos, shows y espectáculos en vivo.",
-    "El director general de Comercio municipal, Alejo Williams, detalló que habrá estaciones móviles sobre la avenida Sarmiento, un punto fijo en Chacho Peñaloza y Murga y otro en la avenida Juan Manuel de Rosas, en el ingreso a Playa Unión. Quienes compren en los comercios adheridos recibirán un numerito para participar de sorteos de vouchers de compra para el día siguiente, y habrá además sorteos durante los espectáculos con premios aportados por los comercios.",
-    "Williams recordó que la iniciativa nació el año pasado entre comerciantes, la Cámara de Comercio y el Municipio, a través de las áreas de Comercio y Cultura. Este año se sumaron más negocios y grandes empresas de la avenida Sarmiento, como Farmacias Patagónicas y La Anónima. \"La idea es mover a la ciudad comercialmente en esa franja horaria para que la gente pueda seguir comprando y recorriendo\", explicó."
+    "La Agencia de Desarrollo Económico de Rawson (ADER) hará su muestra anual abierta a toda la comunidad. Su gerente general, Fernando Vosecky, explicó que se verá cómo se fabrican los adoquines tradicionales y los ecológicos, además de la hidroponia, el aula de maquinaria 3D, las energías renovables y el invernáculo surgido del programa de entrega de semillas.",
+    "También se hablará de los convenios que la agencia firmará el año próximo con la Universidad del Chubut.",
+    "Vosecky adelantó los proyectos a analizar para 2027: una cocina comunitaria y el abastecimiento de agua en la chacra de Los Olivos, donde los emprendedores olivareros hoy carecen del servicio. \"En ese punto vamos a trabajar fuerte en el 2027\", dijo."
    ],
-   "foto": "comercio",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-17-18-29-0-la-noche-de-los-comercios-vuelve-con-sorteos-shows-y-compras-en-rawson-y-playa-union"
-  },
-  {
-   "id": "hospital-trelew-radiografia-digital-337-millones",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Salud",
-   "titulo": "El Hospital de Trelew sumó dos equipos de radiografía móvil y mobiliario por más de $337 millones",
-   "bajada": "La inversión del Gobierno del Chubut, junto a UNOPS, permitirá hacer estudios por imágenes en la cama del paciente.",
-   "cuerpo": [
-    "El Hospital de Alta Complejidad María Humphreys de Trelew incorporó dos equipos de radiografía digital móvil y nuevo mobiliario médico, con una inversión superior a los 337 millones de pesos del Gobierno del Chubut, en el marco del convenio con la Oficina de las Naciones Unidas de Servicios para Proyectos (UNOPS).",
-    "Más de 240 millones se destinaron a los dos equipos Mindray MobiEye 700, que permiten realizar estudios directamente en la cama del paciente, en guardia, terapia intensiva o quirófano. Así se evitan traslados innecesarios y se reducen los riesgos para personas en estado crítico. Cuentan con un brazo articulado motorizado y un generador de alta potencia que permiten tomar imágenes con el paciente sentado, de pie o acostado.",
-    "Otros 97 millones se invirtieron en mobiliario para internación y cirugía: mesas auxiliares de acero inoxidable, mesas de alimentación, carros de curaciones, sillas de ruedas y escritorios.",
-    "El gobernador Ignacio Torres sostuvo que \"hacer una cáscara es mucho más económico que agregarle equipamiento y hacer que funcione\" y afirmó que el establecimiento \"está siendo un hospital de referencia de toda la Patagonia\"."
-   ],
-   "foto": "hospital",
    "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/chubut/mas-tecnologia-y-equipamiento-en-el-hospital-maria-humphreys-de-trelew-chubut-invirtio-mas-de-337-millones-de-pesos/"
+   "foto": "chacra",
+   "arte": "valle",
+   "origen": "https://cholilaonline.ar/2026/12/muestra-anual-ader-rawson-adoquines-hidroponia-3d-energias-renovables.html"
   },
   {
-   "id": "epuyen-hackeo-cuentas-instagram-municipio",
+   "id": "austral-fest-madryn-segunda-edicion",
    "sec": "ultimas",
-   "ciudad": "Epuyén",
-   "tema": "Seguridad informática",
-   "titulo": "Hackearon cuentas de Instagram de Turismo y Cultura del Municipio de Epuyén",
-   "bajada": "La cuenta principal del Municipio fue recuperada; el caso está en manos de organismos especializados en delitos informáticos.",
-   "cuerpo": [
-    "El Municipio de Epuyén informó que sus cuentas institucionales de Instagram sufrieron reiterados intentos de hackeo en los últimos tiempos. La cuenta principal está segura y bajo control municipal, pero las de Turismo y Cultura (@turismoepuyen, @culturaepuyen y @epuyenturismo) fueron tomadas por agentes externos.",
-    "Los hechos, incluido el reciente bloqueo de la nueva cuenta @epuyenturismo, ya están bajo investigación de organismos especializados en delitos informáticos.",
-    "Los canales oficiales que hoy están en poder del Municipio son las páginas de Facebook de la Municipalidad y de Turismo Epuyén. Además, se invita a seguir la nueva cuenta oficial de Turismo en Instagram, @visitaepuyen. La Dirección de Prensa trabaja en la migración de contenidos y en reforzar la seguridad de las redes."
-   ],
-   "foto": "celular",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-17-18-33-0-hackearon-las-cuentas-institucionales-del-municipio-de-epuyen"
-  },
-  {
-   "id": "carcacha-arqueria-continental-oceania-australia",
-   "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Arquería",
-   "titulo": "La arquera madrynense Claudia Carcacha fue invitada al Continental de Campo de Oceanía",
-   "bajada": "Competirá en Adelaida, Australia, del 21 al 26 de abril de 2027, tras una temporada con oro en España y récord argentino.",
+   "tema": "Agenda local",
+   "titulo": "Este viernes se realiza en Madryn la 2ª edición del Austral Fest, con coro y danza",
+   "bajada": "Será a las 20 en Ópera Rock, con Vocal Austral, el Coro de la UNPSJB, ballets locales y un dúo de tango.",
    "cuerpo": [
-    "Claudia Carcacha, arquera de Puerto Madryn y fundadora y entrenadora de Arquería Ceferino, recibió en octubre la invitación formal para participar del Continental de Campo de Oceanía, que se hará en Adelaida, Australia, del 21 al 26 de abril de 2027.",
-    "Tiene como antecedentes el subcampeonato en el Mundial de Campo de Canadá 2024 y su participación en los World Games de Chengdú 2025, donde fue la primera arquera argentina en competir. En 2026 ganó el oro en el Gran Prix de Campo de España, en Sierra de Fuentes, Cáceres, y rompió el récord argentino de aire libre en Barebow Femenino.",
-    "La competencia se desarrollará en las Adelaide Hills, una zona de terreno escarpado y boscoso, con un recorrido exigente que requiere precisión, concentración y capacidad de adaptación. Carcacha apunta a clasificar al Mundial de Campo 2028 y a volver a los World Games 2029."
+    "Este viernes 18 de diciembre, a las 20, en Ópera Rock (9 de Julio 254) se hará la segunda edición del Austral Fest, un espectáculo que busca reunir la música coral y la danza en una noche más extensa que un concierto habitual.",
+    "Vocal Austral propone un repertorio que va de la música académica y los negro spirituals al folklore y el rock nacional. Se suman el Coro de la UNPSJB, los ballets madrynenses El Pampero y Patagonia y Danza, y el dúo de tango Aroz-Salgado.",
+    "Las puertas abrirán a las 20, habrá sorteos y otras sorpresas. Las entradas se consiguen en @vocalaustral o al 2804 724174."
    ],
-   "foto": null,
-   "arte": "cancha",
-   "origen": "https://canal12web.com/claudia-carcacha-representara-a-puerto-madryn-en-el-continental-de-campo-de-oceania-en-australia/"
+   "foto": "musica",
+   "arte": "escenario",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-19-42-0-hoy-se-llevara-a-cabo-la-2-edicion-del-austral-fest"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428994/policiales/intentaron_robar_un_camion_y_huyeron_en_moto_un_detenido",
-  "https://www.diariojornada.com.ar/428964/economia/hubo_largas_filas_por_una_oferta_de_ocho_empleos",
-  "https://www.diariojornada.com.ar/428993/politica/unac_desembarca_en_buenos_aires_y_mueve_sus_fichas_para_la_carrera_presidencial_de_2027",
-  "https://www.diariojornada.com.ar/428980/deportes/se_agotaron_las_plateas_y_quedan_las_ultimas_10000_populares_para_la_gran_final",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-18-24-0-el-hospital-de-alta-complejidad-de-trelew-suma-tecnologia-de-ultima-generacion-y-se-consolida-como-referente-en-la-patagonia",
-  "https://www.elchubut.com.ar/nota/2026-12-17-19-2-0-leo-ponzio-mantiene-una-duda-de-cara-a-la-final-con-belgrano",
-  "https://www.madrynahora.com/argentina/cristina-libre-sin-tobillera-y-a-puertas-abiertas-el-fallo-de-la-justicia-que-la-acerca-a-la-libertad-y-cambia-su-dia-a-dia/",
-  "https://canal12web.com/robo-en-puerto-madryn-cayo-el-tercer-sospechoso-y-revelaron-que-intentaron-asfixiar-a-la-mujer/",
-  "https://canal12web.com/el-hospital-de-trelew-incorporo-tecnologia-medica-por-337-millones/",
-  "https://canal12web.com/amparo-iralde-thierry-la-campeona-argentina-de-padel-que-representa-el-futuro-del-deporte-chubutense/",
-  "https://cholilaonline.ar/2026/12/noche-de-los-comercios-rawson-playa-union-puntos-sorteos.html",
-  "https://cholilaonline.ar/2026/12/provincia-puso-en-funciones-a-la-nueva-directora-del-hospital-rural-de-telsen.html",
-  "https://cholilaonline.ar/2026/12/santilli-negocia-senado-destrabar-acuerdo-estados-unidos-postergar-ley-votos.html",
-  "https://cholilaonline.ar/2026/12/franco-colapinto-volvio-a-la-argentina.html"
+  "https://www.diariojornada.com.ar/428994/policiales/intentaron_robar_un_camion_y_huyeron_en_una_moto_robada_un_detenido",
+  "https://www.diariojornada.com.ar/428996/deportes/somos_justos_finalistas_por_mas_que_se_digan_cosas_que_no_son",
+  "https://www.diariojornada.com.ar/428997/magazine/muestra_de_fin_de_ano_de_los_talleres_de_la_fundacion_patagonia_3m",
+  "https://www.elchubut.com.ar/regionales/2026-12-17-19-41-0-puerto-piramides-no-adhirio-a-las-elecciones-provinciales-del-marzo",
+  "https://www.elchubut.com.ar/regionales/2026-12-17-19-43-0-finalizo-el-ciclo-lectivo-2026-del-centro-de-formacion-profesional-n-659-en-rio-pico",
+  "https://canal12web.com/diciembre-de-2026-una-carta-desde-el-corazon-aurinegro/",
+  "https://canal12web.com/benicio-bastida-el-sueno-de-boca-y-un-ano-inolvidable-junto-a-messi-y-el-futbol-internacional/",
+  "https://canal12web.com/secuestraron-tres-armas-9-milimetros-en-allanamientos-por-un-ataque-a-tiros-en-comodoro/",
+  "https://cholilaonline.ar/2026/12/hospital-de-alta-complejidad-de-trelew-equipos-unops.html",
+  "https://cholilaonline.ar/2026/12/parque-recreativo-municipal-de-rawson-cierre-de-ano-20-de-diciembre.html",
+  "https://cholilaonline.ar/2026/12/horacio-marin-ypf-exportador-energetico-2027-balance-2026-vaca-muerta.html"
  ]
 }
