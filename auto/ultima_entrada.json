@@ -1,113 +1,82 @@
 {
  "notas": [
   {
-   "id": "rio-pico-perez-reeleccion",
-   "sec": "politica",
-   "ciudad": "Río Pico",
-   "tema": "Elecciones 2027",
-   "titulo": "Río Pico adhirió al adelantamiento electoral y su intendente evalúa buscar un nuevo mandato",
-   "bajada": "El Concejo Deliberante sancionó una ordenanza de adhesión al decreto del gobernador que fija las elecciones provinciales para el 21 de marzo de 2027. El intendente Diego Pérez anticipó que en pocos días definirá si va por la reelección.",
-   "cuerpo": [
-    "La Municipalidad de Río Pico adhirió, por ordenanza del Concejo Deliberante, al Decreto Nº 1.872 del gobernador Ignacio Torres, que adelanta al 21 de marzo de 2027 las elecciones en las que se elegirán gobernador, vicegobernador y diputados provinciales.",
-    "El intendente Diego Pérez dijo que analiza una posible candidatura para un tercer mandato. Reconoció que el calendario electoral ya corre y que en los próximos días deberá tomar una decisión junto a su grupo, que luego anunciará públicamente.",
-    "“Mi campaña no es solo en tiempo de elecciones, sino que todos los días trabajo gestionando, en estos años difíciles que me han tocado”, afirmó.",
-    "Pérez describió un 2026 muy complicado en lo económico para la localidad, con recursos muy ajustados para llegar a fin de año y pagar sueldos y aguinaldos. Aun así, destacó que hay varias obras en ejecución con financiamiento provincial, dentro del Plan Galina, y que los proyectos presentados se van aprobando de a poco, con puesta en marcha y envío de fondos."
-   ],
-   "foto": "elecciones",
-   "arte": "meseta",
-   "origen": "https://www.diariojornada.com.ar/428929/politica/perez_evalua_ir_por_la_reeleccion_en_rio_pico"
-  },
-  {
-   "id": "torneo-argentino-del-interior-chubut",
-   "sec": "deportes",
+   "id": "cinco-aviones-afe-incendios-chubut",
+   "sec": "ultimas",
    "ciudad": "Provincia",
-   "tema": "Fútbol del interior",
-   "titulo": "Torneo Argentino del Interior: clubes chubutenses esperan ser incluidos en la nueva cuarta categoría",
-   "bajada": "La competencia del Consejo Federal arrancará en 2027 con base de 64 equipos y ya tiene seis confirmados. CAI, Jorge Newbery, JJ Moreno, Racing, CEC, Deportivo Roca, Gaiman y Dolavon aguardan una plaza.",
+   "tema": "Incendios forestales",
+   "titulo": "Chubut contará con cinco aviones de la Nación y tres contratados para combatir incendios forestales",
+   "bajada": "La Agencia Federal de Emergencias desplegó 14 medios aéreos en la Patagonia y cinco de ellos operarán en la provincia, que sumará tres aeronaves propias desde el 1 de enero.",
    "cuerpo": [
-    "El fútbol del interior tendrá novedades en 2027 con el Torneo Argentino del Interior, una nueva competencia que será la cuarta categoría de la AFA para los clubes indirectamente afiliados. Tendrá una base de 64 equipos y hasta ahora hay seis participantes confirmados: cuatro que descendieron del Federal A (Santamarina de Tandil, Sarmiento de Resistencia, Sol de Mayo de Viedma y Tucumán Central) y dos del Regional Federal Amateur.",
-    "Entre los clubes de Chubut que podrían ser incluidos por mérito deportivo figuran CAI y Jorge Newbery de Comodoro Rivadavia, JJ Moreno de Puerto Madryn, Racing Club y CEC de Trelew, Deportivo Roca de Rawson, Gaiman FC y Dolavon.",
-    "Según el esquema previsto, los 64 equipos saldrán de cuatro descendidos del Federal A 2026, doce ascendidos del Regional Federal Amateur y 46 o más elegidos por mérito institucional, que incluye historia, actuaciones recientes, infraestructura y no tener deudas. El certamen otorgará seis ascensos al Federal A 2028 y tendrá 16 descensos al Regional Federal Amateur."
+    "Los aviones realizarán vuelos preventivos y patrullajes sobre sectores de riesgo, con carga de agua y capacidad de intervenir de inmediato ante un foco ígneo. Según se explicó, esta modalidad permite reducir los tiempos de respuesta y actuar en las primeras etapas del fuego.",
+    "A los medios nacionales se sumarán tres aeronaves contratadas por el Gobierno del Chubut: dos aviones anfibios y uno de reconocimiento, que empezarán a operar el 1 de enero. Inicialmente estarán en los aeropuertos de Esquel y El Bolsón, aunque podrán redistribuirse según el nivel de riesgo.",
+    "El operativo se complementa con Brigadas Nacionales, equipos de alerta temprana y la capacitación de brigadistas y bomberos de la provincia. Además, Chubut mantiene un convenio con Río Negro y Neuquén que prevé un Comando Unificado Regional de la Patagonia Norte.",
+    "La Provincia destinó $350 millones a silvicultura y tratamiento de residuos vegetales, y se probarán 5.000 litros de líquido ignífugo en las zonas de interfase de la Comarca Andina."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
+   "foto": "incendioforestal",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cordillera",
+   "origen": "https://www.diariojornada.com.ar/428930/magazine/chubut_recibe_cinco_aviones_para_luchar_contra_incendios_forestales"
   },
   {
-   "id": "corrida-de-la-bahia-playa-union-2027",
+   "id": "russo-clasificacion-jadar-2027-canotaje",
    "sec": "deportes",
    "ciudad": "Rawson",
-   "tema": "Atletismo",
-   "titulo": "La Corrida de La Bahía se hará el 24 de enero en Playa Unión",
-   "bajada": "La prueba, organizada por la Escuela de Atletismo “Amadeo Gallardo” de Rawson, será uno de los eventos deportivos fuertes del verano en el balneario.",
+   "tema": "Canotaje",
+   "titulo": "El palista rawsense Alessandro Russo se clasificó a los JADAR 2027",
+   "bajada": "El deportista del Club Regatas Rawson logró el pase a los Juegos Argentinos de Alto Rendimiento en el Selectivo Nacional de Velocidad.",
    "cuerpo": [
-    "Se confirmó que la nueva edición de la Corrida de La Bahía se disputará el 24 de enero de 2027 en Playa Unión, con organización de la Escuela de Atletismo “Amadeo Gallardo”, que depende de la Dirección de Deportes de Rawson.",
-    "En los próximos días se darán a conocer horarios, distancias, categorías, premios e inscripciones.",
-    "En la edición de enero de este año ganaron Facundo Picón y Tatiana Cherey en los 10 kilómetros, mientras que en los 5k se impusieron Fabrizio Ligoule y Ofelia Cypuzak. En 2025 habían ganado los 10k Matías Herrera y Tatiana Cherey, y los 5k, Javier Gómez y Ofelia Cypuzak."
+    "El Selectivo Nacional de Velocidad de canotaje se disputó el último fin de semana en General Villegas, Buenos Aires, y el Club Regatas Rawson tuvo representantes. Alessandro Russo, en K1 Sub 23, consiguió la clasificación a los JADAR 2027.",
+    "En los 500 metros fue primero en su serie y sexto en la final. En los 300 metros fue tercero en la serie, tercero en la semifinal y octavo en la final A.",
+    "También compitió Lisandro Granieri, en K1 Junior: fue cuarto en los 500 metros y noveno en la semifinal, y en los 300 metros terminó sexto en la serie y octavo en la semifinal."
    ],
-   "foto": "corredores",
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-16-19-26-0-el-24-de-enero-se-realizara-la-corrida-de-la-bahia"
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-16-20-17-0-alessandro-russo-consiguio-la-clasificacion-a-los-jadar-2027"
   },
   {
-   "id": "papa-noel-epuyen-22-diciembre",
+   "id": "ultima-luna-playa-union-superluna",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "tema": "Playa Unión",
+   "titulo": "\"La Última Luna\": observación de la Superluna en Playa Unión el 23 de diciembre",
+   "bajada": "La actividad libre y gratuita será en el Parador Galash, con astronomía guiada y música junto al mar.",
+   "cuerpo": [
+    "El miércoles 23 de diciembre, a las 20, el Parador Galash de Playa Unión será escenario de \"La Última Luna\", abierta a toda la comunidad. La protagonista será la última Luna llena del año, que además será una Superluna.",
+    "Acrux Astroturismo ofrecerá una propuesta de divulgación para conocer curiosidades de la Luna y observarla desde la costa. La jornada contará además con la musicalización del DJ Cristian Thomas.",
+    "Los organizadores la presentan como una oportunidad para conocer más sobre este fenómeno en un entorno privilegiado frente al mar."
+   ],
+   "foto": "playa",
+   "arte": "playa",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-15-20-51-0-se-podra-observar-en-playa-union-la-ultima-superluna-del-ano"
+  },
+  {
+   "id": "sistema-lagunar-trelew-rawson-prohibido-ingreso",
    "sec": "ultimas",
-   "ciudad": "Epuyén",
-   "tema": "Navidad",
-   "titulo": "Epuyén celebra la Navidad el 22 de diciembre con Papá Noel, feria y concurso de pan dulce",
-   "bajada": "La Municipalidad invita a una tarde en familia desde las 17 en la Dirección de Cultura.",
+   "ciudad": "Trelew",
+   "tema": "Servicios",
+   "titulo": "Advierten que está prohibido ingresar al predio del sistema lagunar entre Trelew y Rawson",
+   "bajada": "La Cooperativa detectó personas no autorizadas y actos vandálicos que afectan la seguridad y la infraestructura del sistema.",
    "cuerpo": [
-    "El martes 22 de diciembre, a partir de las 17, la Dirección de Cultura de Epuyén será sede de una celebración navideña organizada por el Municipio para toda la comunidad.",
-    "Habrá una visita de Papá Noel para recibir a los más chicos y sacarse fotos, y una feria navideña con puesto gratuito para quienes lleven su propia mesa, gazebo o manta.",
-    "También se realizará un concurso al mejor pan dulce, con inscripción en el momento y premios sorpresa, y música en vivo con el Coro Cantares del Epuyén, que interpretará la Misa Criolla y villancicos."
+    "El martes se detectó la presencia de personas no autorizadas dentro del predio del sistema lagunar. La Cooperativa recordó que el ingreso está estrictamente prohibido por el riesgo para la integridad física de las personas y para el funcionamiento de las instalaciones.",
+    "Pese a las advertencias y la señalización, se registraron la rotura del portón de acceso y la sustracción del alambrado perimetral, hechos por los que se realizaron las actuaciones legales correspondientes.",
+    "Se pidió a la comunidad respetar la prohibición y las señales, para evitar situaciones de peligro y daños en instalaciones esenciales para los servicios."
    ],
-   "foto": "fiesta",
-   "arte": "cordillera",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-16-15-41-0-papa-noel-visitara-epuyen"
-  },
-  {
-   "id": "robo-barrio-america-madryn-detenidos",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Policiales",
-   "titulo": "Robo en una casa del barrio América de Madryn: hay dos adolescentes de 17 años aprehendidos",
-   "bajada": "Los asaltantes ingresaron de madrugada mientras la dueña dormía. Los investigadores secuestraron una notebook y una campera que podrían vincularse al hecho.",
-   "cuerpo": [
-    "Un grupo de delincuentes entró durante la madrugada a una vivienda del barrio América de Puerto Madryn mientras la propietaria dormía. La mujer fue sorprendida y sometida, y los asaltantes escaparon con distintos elementos de valor.",
-    "Este miércoles, investigadores de la División Policial de Investigaciones (DPI) interceptaron y aprehendieron a dos presuntos involucrados, ambos de 17 años. Les secuestraron una notebook que sería parte de lo robado y una campera que podría estar relacionada con el hecho.",
-    "Los jóvenes quedaron a disposición de la Justicia. La investigación continúa para identificar a los demás integrantes del grupo y recuperar los objetos sustraídos."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/violento-robo-en-puerto-madryn-entraron-a-una-casa-mientras-la-duena-dormia-y-hay-dos-detenidos/"
-  },
-  {
-   "id": "pecom-erm-diagnostico-arroyo-la-mata",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "PECOM",
-   "titulo": "PECOM sumó una consultora internacional y duplicó las cuadrillas de limpieza en el arroyo La Mata",
-   "bajada": "La empresa prevé un diagnóstico ambiental en cinco zonas, desde la planta hasta el mar, tras el incidente en su planta del Parque Industrial de Comodoro.",
-   "cuerpo": [
-    "PECOM informó que avanza con un plan de remediación ambiental en Comodoro Rivadavia, con especialistas argentinos e internacionales. Incorporó a Environmental Resources Management (ERM), consultora con más de 50 años de trayectoria y presencia en 39 países.",
-    "El relevamiento abarcará la planta industrial, la barda y el área de escurrimiento hacia el arroyo, el cauce del arroyo La Mata, la zona costera de la desembocadura y el sector mar adentro. Incluirá análisis de suelo, aguas superficiales y subterráneas, calidad del aire, sedimentos, y flora y fauna terrestre, acuática y marina.",
-    "En paralelo, la empresa duplicó las cuadrillas de limpieza y saneamiento en la desembocadura y aguas arriba del cauce, coordinadas por Cleansea, firma habilitada por la Prefectura Naval Argentina. PECOM dijo que informará periódicamente los avances y que trabajará con las autoridades competentes."
-   ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "origen": "https://canal12web.com/pecom-refuerza-la-limpieza-y-suma-especialistas-internacionales-para-la-remediacion-ambiental/"
+   "foto": "agua",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-15-21-4-0-advierten-sobre-la-prohibicion-de-ingresar-al-predio-del-sistema-lagunar-entre-trelew-y-rawson"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428916/deportes/azconzabal_vuelve_a_dirigir_en_primera_division",
-  "https://www.diariojornada.com.ar/428900/deportes/boca_inicio_gestiones_formales_con_argentinos_por_francisco_lvarez",
-  "https://www.elchubut.com.ar/nota/2026-12-16-19-57-0-tevez-palpito-su-partido-despedida-y-elogio-a-leandro-paredes",
-  "https://www.elchubut.com.ar/nota/2026-12-16-16-20-0-psg-se-quedo-con-la-copa-intercontinental-por-segundo-ano-consecutivo",
-  "https://canal12web.com/reforma-electoral-como-votaron-los-cinco-diputados-de-chubut/",
-  "https://cholilaonline.ar/2026/12/medio-maraton-pueblo-de-luis-trelew-inscriptos.html",
-  "https://cholilaonline.ar/2026/12/segundo-dia-sin-luz-en-madryn-adelantan-cortes-por-orden-de-transpa.html",
-  "https://cholilaonline.ar/2026/12/donacion-sangre-19-diciembre-manuela-pedraza-2896-horario-organizadores-requisitos.html"
+  "https://www.diariojornada.com.ar/428933/policiales/dos_detenidos_por_un_asalto_comando_a_una_mujer",
+  "https://www.diariojornada.com.ar/428931/magazine/becas_de_luz_y_fuerza_cuando_los_suenos_de_nuestros_hijos_se_convierten_en_conquistas_colectivas",
+  "https://www.diariojornada.com.ar/428910/magazine/nueva_comision_de_adultos_mayores",
+  "https://www.elchubut.com.ar/nota/2026-12-16-20-9-0-los-pequenos-talentos-de-javier-candia-hicieron-historia-en-el-mundialito",
+  "https://canal12web.com/bomberos-voluntarios-controlaron-un-incendio-de-pastizales-en-el-doradillo/",
+  "https://cholilaonline.ar/2026/12/terror-de-madrugada-en-madryn-la-atacaron-durmiendo-y-hay-detenidos.html",
+  "https://cholilaonline.ar/2026/12/iluminacion-y-garitas-en-comodoro-rivadavia-barrios.html",
+  "https://cholilaonline.ar/2026/12/pecom-suma-consultora-internacional-erm-duplica-cuadrillas-limpieza-arroyo-la-mata.html",
+  "https://cholilaonline.ar/2026/12/doble-ayuda-en-comodoro-cajas-navidenas-y-bono-extra-en-diciembre.html"
  ]
 }

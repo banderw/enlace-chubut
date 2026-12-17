@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "sistema-lagunar-trelew-rawson-prohibido-ingreso",
+   "fecha": "2026-12-16T21:07:09-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Advierten que está prohibido ingresar al predio del sistema lagunar entre Trelew y Rawson",
+   "bajada": "La Cooperativa detectó personas no autorizadas y actos vandálicos que afectan la seguridad y la infraestructura del sistema.",
+   "cuerpo": [
+    "El martes se detectó la presencia de personas no autorizadas dentro del predio del sistema lagunar. La Cooperativa recordó que el ingreso está estrictamente prohibido por el riesgo para la integridad física de las personas y para el funcionamiento de las instalaciones.",
+    "Pese a las advertencias y la señalización, se registraron la rotura del portón de acceso y la sustracción del alambrado perimetral, hechos por los que se realizaron las actuaciones legales correspondientes.",
+    "Se pidió a la comunidad respetar la prohibición y las señales, para evitar situaciones de peligro y daños en instalaciones esenciales para los servicios."
+   ],
+   "arte": "valle",
+   "tema": "Servicios"
+  },
+  {
+   "id": "ultima-luna-playa-union-superluna",
+   "fecha": "2026-12-16T21:07:08-03:00",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "titulo": "\"La Última Luna\": observación de la Superluna en Playa Unión el 23 de diciembre",
+   "bajada": "La actividad libre y gratuita será en el Parador Galash, con astronomía guiada y música junto al mar.",
+   "cuerpo": [
+    "El miércoles 23 de diciembre, a las 20, el Parador Galash de Playa Unión será escenario de \"La Última Luna\", abierta a toda la comunidad. La protagonista será la última Luna llena del año, que además será una Superluna.",
+    "Acrux Astroturismo ofrecerá una propuesta de divulgación para conocer curiosidades de la Luna y observarla desde la costa. La jornada contará además con la musicalización del DJ Cristian Thomas.",
+    "Los organizadores la presentan como una oportunidad para conocer más sobre este fenómeno en un entorno privilegiado frente al mar."
+   ],
+   "arte": "playa",
+   "tema": "Playa Unión"
+  },
+  {
+   "id": "russo-clasificacion-jadar-2027-canotaje",
+   "fecha": "2026-12-16T21:07:07-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "El palista rawsense Alessandro Russo se clasificó a los JADAR 2027",
+   "bajada": "El deportista del Club Regatas Rawson logró el pase a los Juegos Argentinos de Alto Rendimiento en el Selectivo Nacional de Velocidad.",
+   "cuerpo": [
+    "El Selectivo Nacional de Velocidad de canotaje se disputó el último fin de semana en General Villegas, Buenos Aires, y el Club Regatas Rawson tuvo representantes. Alessandro Russo, en K1 Sub 23, consiguió la clasificación a los JADAR 2027.",
+    "En los 500 metros fue primero en su serie y sexto en la final. En los 300 metros fue tercero en la serie, tercero en la semifinal y octavo en la final A.",
+    "También compitió Lisandro Granieri, en K1 Junior: fue cuarto en los 500 metros y noveno en la semifinal, y en los 300 metros terminó sexto en la serie y octavo en la semifinal."
+   ],
+   "arte": "playa",
+   "tema": "Canotaje"
+  },
+  {
+   "id": "cinco-aviones-afe-incendios-chubut",
+   "fecha": "2026-12-16T21:07:06-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Chubut contará con cinco aviones de la Nación y tres contratados para combatir incendios forestales",
+   "bajada": "La Agencia Federal de Emergencias desplegó 14 medios aéreos en la Patagonia y cinco de ellos operarán en la provincia, que sumará tres aeronaves propias desde el 1 de enero.",
+   "cuerpo": [
+    "Los aviones realizarán vuelos preventivos y patrullajes sobre sectores de riesgo, con carga de agua y capacidad de intervenir de inmediato ante un foco ígneo. Según se explicó, esta modalidad permite reducir los tiempos de respuesta y actuar en las primeras etapas del fuego.",
+    "A los medios nacionales se sumarán tres aeronaves contratadas por el Gobierno del Chubut: dos aviones anfibios y uno de reconocimiento, que empezarán a operar el 1 de enero. Inicialmente estarán en los aeropuertos de Esquel y El Bolsón, aunque podrán redistribuirse según el nivel de riesgo.",
+    "El operativo se complementa con Brigadas Nacionales, equipos de alerta temprana y la capacitación de brigadistas y bomberos de la provincia. Además, Chubut mantiene un convenio con Río Negro y Neuquén que prevé un Comando Unificado Regional de la Patagonia Norte.",
+    "La Provincia destinó $350 millones a silvicultura y tratamiento de residuos vegetales, y se probarán 5.000 litros de líquido ignífugo en las zonas de interfase de la Comarca Andina."
+   ],
+   "arte": "cordillera",
+   "tema": "Incendios forestales"
+  },
+  {
    "id": "pecom-erm-diagnostico-arroyo-la-mata",
    "fecha": "2026-12-16T20:07:03-03:00",
    "sec": "cuenca",
@@ -1282,69 +1343,6 @@
    ],
    "arte": "cancha",
    "tema": "Deporte local"
-  },
-  {
-   "id": "despierta-chubut-alianza-trelew",
-   "fecha": "2026-12-16T00:07:10-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Se firmó la alianza Despierta Chubut en Trelew y buscan sumar al peronismo y a Béliz",
-   "bajada": "El intendente Gerardo Merino confirmó el acuerdo entre UCR, PRO y PACh, y adelantó que hay conversaciones para ampliar el frente.",
-   "cuerpo": [
-    "El intendente de Trelew y presidente de la UCR del Chubut, Gerardo Merino, confirmó que el viernes se firmó la alianza electoral Despierta Chubut, integrada por el radicalismo, el PRO y el Partido de Acción Chubutense (PACh).",
-    "Merino contó que también hubo conversaciones para incorporar al Frente Peronista, histórico adversario de la UCR en la ciudad, con referentes como el exintendente Gustavo Mac Karthy, Florencia Papaiani y Belén Baskovc, y al partido Fuerza del Trabajo Chubutense, de Alfredo Béliz. Según explicó, ahora hay que cerrar la mesa de negociación política.",
-    "Por su parte, la concejal Claudia Monají, del PRO, informó que se reunirá con el gobernador Ignacio Torres después de la semana próxima para definir las candidaturas que le tocarán a su partido. Dijo que no puede adelantar nombres y que todavía resta acordar cuántos lugares tendrá cada sector, ya que el espacio sumó nuevos participantes."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "sinFoto": true
-  },
-  {
-   "id": "alimentos-noviembre-patagonia-2-2",
-   "fecha": "2026-12-15T23:06:34-03:00",
-   "sec": "nacionales",
-   "ciudad": "Provincia",
-   "titulo": "Los alimentos subieron 0,1% en noviembre a nivel nacional, pero 2,2% en la Patagonia",
-   "bajada": "El INDEC informó que la Patagonia fue la región donde más se encarecieron los alimentos durante el mes.",
-   "cuerpo": [
-    "El rubro Alimentos y bebidas no alcohólicas registró en noviembre un aumento de apenas 0,1% a nivel nacional, 1,4 puntos por debajo del índice general, que fue de 1,5%, según informó el INDEC. En lo que va de 2026, la división acumula una suba de 27,1%, frente al 28,3% del nivel general.",
-    "La Patagonia fue la región donde más subieron los alimentos, con un salto de 2,2%, seguida por el Gran Buenos Aires (1,8%) y Cuyo (1,6%).",
-    "Entre los mayores aumentos del mes se ubicaron el limón (16,1%) y el tomate redondo (15,3%), mientras que cayeron la cebolla (30,5%), la papa (16,7%) y el zapallo anco (5%)."
-   ],
-   "arte": "ciudad",
-   "tema": "Inflación",
-   "sinFoto": true
-  },
-  {
-   "id": "paro-no-docentes-unpsjb-esquel",
-   "fecha": "2026-12-15T23:06:33-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Los no docentes de la UNPSJB paran 24 horas el jueves 17 por salarios y financiamiento",
-   "bajada": "La medida alcanza a la sede Esquel de la Universidad Nacional de la Patagonia San Juan Bosco, en el marco del reclamo nacional de las universidades públicas.",
-   "cuerpo": [
-    "Los trabajadores no docentes de la Universidad Nacional de la Patagonia San Juan Bosco realizarán el jueves 17 de diciembre un paro de 24 horas, sin asistencia a los lugares de trabajo, \"en defensa de sus derechos, sus salarios y la Universidad pública\".",
-    "Lo informó el delegado de la Asociación del Personal de la UNPSJB en la sede Esquel y congresal de la Federación de no docentes, Bautista Aravena. Explicó que la medida se enmarca en el reclamo nacional por el financiamiento universitario y por una mejora salarial.",
-    "Aravena estimó que el paro se cumplirá en conjunto con los docentes del sector, atentos a la sesión del Congreso Nacional que contempla el tratamiento del presupuesto universitario.",
-    "En la sede Esquel trabajan unas 40 personas no docentes, entre contratadas y de planta, que habitualmente adhieren a los reclamos en un 100 por ciento."
-   ],
-   "arte": "escuela",
-   "tema": "Paro universitario"
-  },
-  {
-   "id": "trevelin-best-tourism-villages-2026",
-   "fecha": "2026-12-15T22:07:14-03:00",
-   "sec": "turismo",
-   "ciudad": "Trevelin",
-   "titulo": "Trevelin participó como invitado especial de los Best Tourism Villages de ONU Turismo",
-   "bajada": "La delegación del Pueblo del Molino, encabezada por la secretaria de Turismo Cintia Figueroa, mostró su identidad cultural y artesanal en Buenos Aires.",
-   "cuerpo": [
-    "Trevelin formó parte del encuentro internacional de los pueblos distinguidos por ONU Turismo, realizado en Buenos Aires los días 10 y 11 de diciembre, como invitado especial de la edición 2026 de los premios Best Tourism Villages.",
-    "Durante las dos jornadas, el Pueblo del Molino tuvo un espacio institucional en la Feria de los Best Tourism Villages de Argentina, en la Plaza Seca del Palacio Libertad, donde exhibió artesanías, productos regionales, folletería turística y libros de los escritores locales Katia Sarsa y Fabio Arce.",
-    "La delegación, encabezada por la secretaria de Turismo, Cintia Figueroa, participó de actividades de intercambio y vinculación entre destinos y entregó obsequios representativos de la identidad local a autoridades internacionales, nacionales y provinciales. La Municipalidad cerró su participación con un balance altamente positivo."
-   ],
-   "arte": "cordillera",
-   "tema": "Turismo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
