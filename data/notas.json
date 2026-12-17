@@ -77,6 +77,83 @@
  ],
  "notas": [
   {
+   "id": "clima-chubut-jueves-ventoso-lluvias",
+   "fecha": "2026-12-17T09:07:07-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Jueves inestable en Chubut: lluvias por la tarde y ráfagas de hasta 69 km/h en el sur",
+   "bajada": "El pronóstico anticipa viento en toda la provincia, con probabilidad de lluvias en el valle y la costa y un día fresco en la cordillera.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional prevé una jornada inestable en Chubut, con cielo cubierto, viento intenso y tormentas aisladas. En la costa y el valle la máxima rondará los 25 °C, mientras que en la cordillera apenas llegará a 14 °C.",
+    "En Trelew, Gaiman y Dolavon hay 70% de probabilidad de lluvias hacia la tarde, con viento del noreste y ráfagas de hasta 50 km/h. En Puerto Madryn la chance es de 65%, con temperaturas entre 16 y 23 °C.",
+    "En Comodoro Rivadavia y Rada Tilly la jornada será parcialmente soleada, con máxima de 26 °C, pero con vientos del sudeste y ráfagas de hasta 69 km/h. En Esquel y Trevelin, entre 9 y 14 °C, con 30% de probabilidad de lluvias aisladas.",
+    "Se recomienda conducir con precaución ante el viento y el asfalto mojado."
+   ],
+   "arte": "noche",
+   "tema": "Clima"
+  },
+  {
+   "id": "escuela-165-trelew-cierre-ciclo-lectivo",
+   "fecha": "2026-12-17T09:07:06-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "La Escuela 165 de Trelew cerró el ciclo lectivo con música y un desfile de personajes",
+   "bajada": "La institución del barrio Constitución despidió el año con una jornada artística junto a alumnos y docentes.",
+   "cuerpo": [
+    "La Escuela N.º 165 del barrio Constitución de Trelew realizó el cierre del ciclo lectivo 2026 con una jornada marcada por las expresiones artísticas, la música y la participación de alumnos y docentes.",
+    "Hubo canciones, interpretaciones con instrumentos musicales y propuestas de actividades plásticas. Uno de los momentos destacados fue el desfile de personajes, que mostró parte de los trabajos desarrollados.",
+    "La celebración tuvo un clima festivo, con palmas, bailes y risas, y sirvió para despedir el año escolar."
+   ],
+   "arte": "escuela",
+   "tema": "Fin de clases"
+  },
+  {
+   "id": "trelew-corte-luz-los-pinos-poda",
+   "fecha": "2026-12-17T09:07:05-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Corte de energía este jueves en Los Pinos y tres chacras de Trelew",
+   "bajada": "Será de 14:30 a 15:30 por tareas de poda solicitadas por un usuario de la Chacra 87.",
+   "cuerpo": [
+    "La Cooperativa Eléctrica de Trelew informó que este jueves 17 de diciembre, entre las 14:30 y las 15:30, habrá un corte de energía en el tramo del Distribuidor 13,2 kV N.º 1, dependiente de la SET N.º 1.",
+    "Afectará el suministro de las subestaciones urbanas del barrio Los Pinos y de las chacras 76, 86 y 87.",
+    "La interrupción se realizará a pedido de un usuario de la Chacra 87 para efectuar tareas de poda y queda sujeta a las condiciones climáticas o a motivos de fuerza mayor."
+   ],
+   "arte": "ciudad",
+   "tema": "Cortes de luz"
+  },
+  {
+   "id": "luque-diputados-crisis-ambiental-pecom",
+   "fecha": "2026-12-17T09:07:04-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Luque llevó a Diputados la crisis ambiental y social de Chubut y apuntó contra Torres",
+   "bajada": "El diputado nacional dijo que todavía se desconocen los químicos que había en la planta de PECOM incendiada y cuestionó el silencio del gobernador.",
+   "cuerpo": [
+    "El diputado nacional Juan Pablo Luque expuso este miércoles ante la Cámara de Diputados la situación ambiental, económica y social de Chubut. Calificó el incendio de la planta química de PECOM como una de las mayores catástrofes ambientales de la historia de Comodoro Rivadavia, Rada Tilly y la Cuenca del Golfo San Jorge.",
+    "\"Todavía al día de hoy no sabemos, 14 días después, qué productos químicos son los que estaban adentro de esa planta, que luego cayeron al arroyo La Mata y el arroyo La Mata los depositó en el mar argentino\", expresó. Además, cuestionó que no haya escuchado \"una palabra\" del gobernador Ignacio Torres y sostuvo que lo único que le importa son las cuestiones electorales, en referencia al adelantamiento de las elecciones provinciales al 21 de marzo.",
+    "Luque criticó los beneficios otorgados a PECOM tras recibir los yacimientos que antes explotaba YPF. Dijo que trajeron pérdida de más de 8.900 puestos de trabajo y la desaparición de más de 50 empresas de servicios petroleros. También mencionó que los equipos de perforación pasaron de 21 a siete en un año y medio, que los pozos perforados por mes bajaron de casi 30 a 13 y que las inversiones cayeron 45%.",
+    "Agregó que Chubut atraviesa también una catástrofe social: \"No sabemos el aire que respiramos. Nuestros pescadores artesanales no pueden pescar en nuestras costas\". Reclamó explicaciones por los incendios en la cordillera y recordó denuncias por presuntas coimas vinculadas a la expropiación de plantas pesqueras."
+   ],
+   "arte": "ciudad",
+   "tema": "PECOM"
+  },
+  {
+   "id": "sprinter-petroleros-incendio-quirno-costa",
+   "fecha": "2026-12-17T09:07:03-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Se incendió una camioneta que transportaba personal petrolero en Comodoro",
+   "bajada": "El fuego destruyó por completo una Mercedes-Benz Sprinter en el barrio Quirno Costa durante la madrugada. No hubo heridos.",
+   "cuerpo": [
+    "Una Mercedes-Benz Sprinter utilizada para trasladar personal petrolero quedó completamente destruida por un incendio durante la madrugada de este jueves en el barrio Quirno Costa de Comodoro Rivadavia.",
+    "Los Bomberos Voluntarios intervinieron rápidamente, controlaron las llamas y aseguraron la zona. Según se pudo constatar, el siniestro dejó únicamente pérdidas materiales totales y no se reportaron personas lesionadas.",
+    "Por el momento no trascendieron las causas que originaron el fuego."
+   ],
+   "arte": "humo",
+   "tema": "Incendios"
+  },
+  {
    "id": "colegio-abogados-trelew-homenaje-trayectoria",
    "fecha": "2026-12-17T08:06:50-03:00",
    "sec": "ultimas",
@@ -1273,81 +1350,6 @@
    ],
    "arte": "escuela",
    "tema": "Salud Chubut"
-  },
-  {
-   "id": "disco-bajo-las-estrellas-tercera-edicion-madryn",
-   "fecha": "2026-12-16T12:07:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn vuelve a bailar frente al mar con la tercera edición de «Disco bajo las estrellas»",
-   "bajada": "Será este viernes 18 de diciembre, de 18 a 24, en el Playón Recreativo del Muelle Piedra Buena, con DJ Pich, patio gastronómico y Mercado Cultural.",
-   "cuerpo": [
-    "Puerto Madryn tendrá este viernes 18 de diciembre una nueva edición de «Disco bajo las estrellas», la propuesta anunciada días atrás por el intendente Gustavo Sastre y que en sus dos entregas anteriores reunió a una importante cantidad de vecinos y turistas. Se hará de 18 a 24 en el Playón Recreativo del Muelle Piedra Buena.",
-    "DJ Pich será otra vez el anfitrión, acompañado por DJs históricos de la ciudad. Habrá además un patio gastronómico con emprendedores y productores locales, con opciones sin TACC a cargo de la Asociación Celíacos del Chubut.",
-    "La noche contará con la participación especial del Mercado Cultural, que cumple diez años: nació en diciembre de 2016 para fortalecer la economía cultural y ofrecerá creaciones y productos de trabajadores de la economía creativa local."
-   ],
-   "arte": "escenario",
-   "tema": "Agenda cultural"
-  },
-  {
-   "id": "trelew-cinco-vehiculos-patrullaje-mixto",
-   "fecha": "2026-12-16T12:07:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew sumó cinco vehículos 0 km para el patrullaje mixto de la Guardia Urbana",
-   "bajada": "El intendente Gerardo Merino presentó cuatro Fiat Cronos y una Renault Kangoo, adquiridos con fondos municipales, que se incorporan a las tareas de prevención.",
-   "cuerpo": [
-    "La Municipalidad de Trelew presentó este miércoles cinco vehículos 0 kilómetro, frente a la Coordinación de Seguridad Pública y Ciudadana. Se trata de cuatro Fiat Cronos y una Renault Kangoo que se destinarán al patrullaje mixto: un agente de la Guardia Urbana al volante y un policía como acompañante.",
-    "Merino explicó que las unidades se suman a cuatro vehículos recuperados a través de la Justicia y otros cuatro que el Municipio recuperó al inicio de la gestión. «Nosotros hacemos prevención, pero no tenemos las facultades de Policía, entonces es importante que si tiene que actuar en un momento determinado, esté un policía para poder intervenir», sostuvo.",
-    "El jefe comunal indicó que, en principio, se trabajará con el personal disponible y que podría incorporarse algún chofer más. La modalidad se coordinará con las dependencias policiales y la Unidad Regional. También destacó que la compra se hizo con recursos municipales y mencionó el crecimiento de la videovigilancia: de unas 30 cámaras obsoletas al asumir a unas 350 en la actualidad."
-   ],
-   "arte": "ciudad",
-   "tema": "Seguridad Trelew"
-  },
-  {
-   "id": "energia-patagonia-suba-20-4-indec",
-   "fecha": "2026-12-16T11:07:16-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Electricidad y gas subieron 20,4% en dos meses en la Patagonia, más de cuatro veces la inflación regional",
-   "bajada": "Según el INDEC, el rubro de electricidad, gas y otros combustibles avanzó 11,1% en octubre y 8,4% en noviembre en la región.",
-   "cuerpo": [
-    "Mientras el Gobierno nacional destaca la desaceleración de la inflación, los datos desagregados del INDEC muestran que en la Patagonia el rubro «Electricidad, gas y otros combustibles» subió 11,1% en octubre y 8,4% en noviembre, lo que acumula 20,4% en 60 días.",
-    "En el mismo período, el nivel general de precios de la región avanzó 4,8%, por lo que el componente energético se movió más de cuatro veces por encima del índice general.",
-    "El dato es un promedio estadístico de la región dentro de la división Vivienda, agua, electricidad, gas y otros combustibles: no equivale a una suba uniforme en cada factura ni es una medición exclusiva de Chubut."
-   ],
-   "arte": "ciudad",
-   "tema": "Inflación"
-  },
-  {
-   "id": "cafach-sombrillas-guardavidas-playa-union",
-   "fecha": "2026-12-16T11:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "La CAFACh donó 90 sombrillas a los guardavidas de Playa Unión para la temporada",
-   "bajada": "La Cámara de la Flota Amarilla de Chubut entregó el equipamiento tras un pedido del propio equipo de guardavidas, que renueva parte de sus elementos de trabajo.",
-   "cuerpo": [
-    "Alrededor de 90 sombrillas recibió el equipo de guardavidas de Playa Unión gracias a una colaboración de la Cámara de la Flota Amarilla de Chubut (CAFACh). La entrega la encabezó su presidente, Gustavo González, junto al empresario Giuliano Vestuti, y las recibió Luis Torres, jefe del servicio.",
-    "González explicó que los trabajadores habían pedido renovar sombrillas y equipamiento para las guardias en la playa. Las sombrillas buscan darles más comodidad y protección frente al sol durante jornadas extensas. «Con gusto lo hicimos», señaló.",
-    "La entidad ya había colaborado la temporada pasada con indumentaria para el personal. Durante la visita, González recorrió las instalaciones y dijo que le sorprendió la dimensión del equipo, de 85 guardavidas, y la cantidad de salvatajes que realizan.",
-    "Aseguró que la cámara seguirá acompañando al cuerpo de guardavidas «de lo que puede»."
-   ],
-   "arte": "playa",
-   "tema": "Playa Unión"
-  },
-  {
-   "id": "cosi-gol-madryn-colon-hija",
-   "fecha": "2026-12-16T10:07:14-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Julián Cosi, el gol más importante de su vida y la llegada de su hija Magnolia",
-   "bajada": "El delantero de Deportivo Madryn convirtió un tanto decisivo ante Colón pocos días después de ser padre por primera vez.",
-   "cuerpo": [
-    "Julián Cosi marcó el sábado en Santa Fe un gol decisivo para Deportivo Madryn ante Colón, con un remate desde afuera del área que se clavó en el ángulo, y lo definió como el más importante de su vida. Llegó pocos días después de ser padre por primera vez, con el nacimiento de su hija Magnolia.",
-    "Días antes había sido protagonista en la serie ante Gimnasia y Esgrima de Jujuy: ingresó a los 15 minutos del segundo tiempo y a los cuatro minutos marcó el segundo tanto en el 2-1 que clasificó al Aurinegro en el Reducido. Fue, además, el gol más rápido de un futbolista de Madryn ingresando desde el banco."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
