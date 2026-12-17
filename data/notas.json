@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "eclipse-anular-6-febrero-2027-esquel-trevelin",
+   "fecha": "2026-12-17T07:06:11-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "El \"anillo de fuego\" del 6 de febrero de 2027 podrá verse en Esquel y Trevelin",
+   "bajada": "Un eclipse solar anular cruzará el país y tendrá su franja de visibilidad en la cordillera chubutense, además de Río Negro y Buenos Aires.",
+   "cuerpo": [
+    "El sábado 6 de febrero de 2027 la Luna se interpondrá frente al Sol sin cubrirlo por completo y dejará a la vista un aro luminoso, el fenómeno conocido como \"anillo de fuego\". En Chubut, la franja de visibilidad incluye a Esquel y Trevelin; también abarca El Bolsón, Las Grutas, San Antonio Oeste y Viedma, en Río Negro, y Bahía Blanca, Necochea y Mar del Plata, en Buenos Aires.",
+    "Según las previsiones astronómicas, la fase parcial comenzará cerca de las 10:20, la anular empezará alrededor de las 11:50, llegará a su máximo a las 12:35 y terminará hacia las 14:42, con pequeñas variaciones según el punto de observación. Durante el tramo central el anillo se verá por más de siete minutos; el récord lo tendrá San Antonio Oeste, con unos 7 minutos y 47 segundos.",
+    "Los especialistas advierten que no hay que mirar el eclipse con anteojos de sol comunes ni filtros caseros: se necesitan lentes especiales certificados para eclipses o vidrio de soldador número 14, y solo por intervalos breves."
+   ],
+   "arte": "noche",
+   "tema": "Eclipse 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "hospital-gaiman-desfibrilador-ambulancia",
    "fecha": "2026-12-17T06:06:24-03:00",
    "sec": "ultimas",
@@ -257,8 +273,7 @@
     "La Comisión de Hacienda trabajó en el despacho correspondiente, con el objetivo de que el proyecto llegue en condiciones de ser debatido y votado durante la sesión."
    ],
    "arte": "ciudad",
-   "tema": "Presupuesto municipal",
-   "lugar": "lead"
+   "tema": "Presupuesto municipal"
   },
   {
    "id": "ima-rawson-cierre-areas-especiales",
@@ -1333,21 +1348,6 @@
    ],
    "arte": "escenario",
    "tema": "Espectáculos"
-  },
-  {
-   "id": "rawson-seis-nuevos-bomberos",
-   "fecha": "2026-12-16T09:07:04-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "El cuartel de Rawson suma seis nuevos bomberos voluntarios",
-   "bajada": "Tres mujeres y tres varones completaron más de 400 horas de formación y se incorporan al cuerpo activo.",
-   "cuerpo": [
-    "Seis aspirantes del cuartel de Bomberos de Rawson, tres mujeres y tres varones, terminaron su formación y se convirtieron en bomberos voluntarios.",
-    "La práctica final de la Escuela de Capacitación de Bomberos Nivel I se hizo el sábado 12 y el domingo 13 de diciembre, a nivel regional, con la participación de los cuarteles de Dolavon, Gaiman, Rawson, Puerto Madryn y Puerto Pirámides.",
-    "A lo largo del año, los aspirantes cursaron clases teóricas y prácticas profesionalizantes, con más de 400 horas de capacitación y el aval del Centro de Formación Profesional de Puerto Madryn. Desde la institución los felicitaron por el compromiso y el esfuerzo sostenidos durante todo el año."
-   ],
-   "arte": "humo",
-   "tema": "Bomberos voluntarios"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
