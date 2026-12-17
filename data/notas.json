@@ -77,6 +77,55 @@
  ],
  "notas": [
   {
+   "id": "pronostico-comodoro-jueves-17",
+   "fecha": "2026-12-16T23:06:55-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro tendrá un jueves fresco, con viento en baja y posibles lluvias desde la tarde",
+   "bajada": "La máxima será de 17°C y la mínima de 12°C, tras una madrugada con ráfagas de hasta 69 km/h.",
+   "cuerpo": [
+    "La jornada del jueves en Comodoro Rivadavia estará marcada por abundante nubosidad, un descenso térmico y viento en disminución. La madrugada arrancará con 14°C y viento del oeste de 42 a 50 km/h, con ráfagas de entre 60 y 69 km/h.",
+    "Durante la mañana el termómetro llegará a 17°C, la máxima del día, mientras el viento rotará al sudoeste y perderá fuerza, con ráfagas de 42 a 50 km/h.",
+    "Desde la tarde empeorarán las condiciones, con posibles lluvias aisladas (probabilidad del 10% al 40%), 16°C y viento del este. Hacia la noche la temperatura bajará a 12°C y el viento rotará al sudeste, de 23 a 31 km/h."
+   ],
+   "arte": "mar",
+   "tema": "Clima",
+   "lugar": "lado"
+  },
+  {
+   "id": "corte-luz-esquel-jueves-17",
+   "fecha": "2026-12-16T23:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel tendrá un corte de luz programado este jueves de 5 a 7",
+   "bajada": "Habrá mantenimiento en la línea de alta tensión de 132 KV. No afectará a Trevelin.",
+   "cuerpo": [
+    "La Cooperativa 16 de Octubre informó que este jueves 17 de diciembre, de 5 a 7, se interrumpirá el servicio eléctrico en Esquel y sus zonas rurales. La empresa TRANSPA S.A. realizará tareas de mantenimiento programado en la línea de alta tensión de 132 KV.",
+    "Según el aviso, los trabajos son imprescindibles para garantizar el correcto funcionamiento del servicio de transporte de energía. La localidad de Trevelin no será afectada.",
+    "La realización de las tareas depende de las condiciones climáticas y en algunos sectores de la ciudad el corte podría extenderse hasta las 8, hasta completar las maniobras para restablecer el servicio. La cooperativa pidió tomar los recaudos necesarios para minimizar los inconvenientes."
+   ],
+   "arte": "noche",
+   "tema": "Cortes de luz",
+   "lugar": "lado"
+  },
+  {
+   "id": "torres-reeleccion-despierta-chubut-legislatura",
+   "fecha": "2026-12-16T23:06:53-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Torres ratificó que va por la reelección y reveló nombres para la Legislatura de Despierta Chubut",
+   "bajada": "El gobernador confirmó que competirá en las elecciones provinciales del 21 de marzo de 2027 y descartó una candidatura nacional.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres ratificó en una entrevista que buscará la reelección en los comicios provinciales del 21 de marzo de 2027 y descartó versiones sobre una eventual postulación a nivel nacional. Sostuvo que Chubut necesita discutir su propia agenda y consolidar un espacio de identidad provincial.",
+    "Al repasar el armado del frente Despierta Chubut, mencionó para la Legislatura a dirigentes e intendentes como Gustavo Sastre, Damián Biss, Alfredo Béliz, Sebastián Balochi y Daniel Hollmann, y destacó también a otros jefes comunales, entre ellos Oscar Currilén.",
+    "En el balance de 2026, Torres afirmó que la provincia alcanzó una deuda financiera de cero pesos con la Nación mediante acuerdos de compensación por obras viales, eléctricas y de gas. Dijo además que en alfabetización Chubut pasó de los últimos puestos al tercer lugar del país y adelantó que los docentes en actividad recibirán un tercer medio aguinaldo.",
+    "Sobre la relación con la administración nacional, valoró el rol de Diego Santilli para destrabar la garantía soberana del acueducto de Comodoro Rivadavia y agilizar proyectos del RIGI por US$ 100 millones, aunque reclamó el traspaso de tramos de rutas nacionales. También destacó la Subzona Franca, con exención de impuestos provinciales y municipales."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "pecom-ingeniero-contaminantes-mar-adentro",
    "fecha": "2026-12-16T22:06:33-03:00",
    "sec": "cuenca",
@@ -195,8 +244,7 @@
     "En paralelo, la empresa duplicó las cuadrillas de limpieza y saneamiento en la desembocadura y aguas arriba del cauce, coordinadas por Cleansea, firma habilitada por la Prefectura Naval Argentina. PECOM dijo que informará periódicamente los avances y que trabajará con las autoridades competentes."
    ],
    "arte": "petroleo",
-   "tema": "PECOM",
-   "lugar": "lead"
+   "tema": "PECOM"
   },
   {
    "id": "robo-barrio-america-madryn-detenidos",
@@ -633,8 +681,7 @@
     "La cooperativa aclaró que estos cortes no se deben a fallas en sus instalaciones, sino que los solicita la transportista. La magnitud de la reducción de carga depende de la temperatura y de la demanda, y se esperan instrucciones de Transpa sobre cuándo cesará."
    ],
    "arte": "noche",
-   "tema": "Servicios",
-   "lugar": "lado"
+   "tema": "Servicios"
   },
   {
    "id": "mercado-concentrador-madryn-abre-21-diciembre",
@@ -649,8 +696,7 @@
     "En esta etapa inicial no habrá locales fijos: los puestos serán espacios delimitados y numerados en el piso. Se ofrecerán frutas y verduras de chacareros de Gaiman y el Valle Inferior del Río Chubut y de productores de Villa Regina, Río Negro, con la idea de sumar rubros más adelante."
    ],
    "arte": "ciudad",
-   "tema": "Puerto Madryn",
-   "lugar": "lado"
+   "tema": "Puerto Madryn"
   },
   {
    "id": "orgullo-mayor-plan-personas-mayores-cfi",
@@ -1297,52 +1343,6 @@
    ],
    "arte": "ciudad",
    "tema": "Paro nacional"
-  },
-  {
-   "id": "fernandez-vecino-democracia-interna-pj",
-   "fecha": "2026-12-16T01:07:19-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Fernández Vecino reclamó más democracia interna en los partidos de cara a las elecciones del 21 de marzo",
-   "bajada": "El dirigente justicialista cuestionó que los cronogramas de elecciones partidarias se definan pocas semanas antes de los comicios.",
-   "cuerpo": [
-    "Alejandro Fernández Vecino se refirió a la situación interna del Partido Justicialista de Chubut y al escenario de las elecciones provinciales del 21 de marzo. Sostuvo que los partidos deben recuperar espacios de participación y fortalecer sus mecanismos de democracia interna.",
-    "«Yo hubiera querido que, no solamente en mi partido, sino en el resto de los partidos, hubiera un proceso de democracia interna elaborado con tiempo y de buena fe», expresó. Consideró que los cronogramas internos deben fijarse con anticipación y no resolverse pocas semanas antes de la elección.",
-    "Según explicó, contar con reglas claras y plazos adecuados permite desarrollar la actividad militante, recorrer los barrios, dialogar con los vecinos y presentar propuestas."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "deportivo-madryn-colon-entradas-horario",
-   "fecha": "2026-12-16T01:07:18-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn–Colón: el sábado a las 17:30, con 22.000 populares y 1.800 plateas",
-   "bajada": "La revancha que define el segundo ascenso a Primera ya tiene horario confirmado, esquema de venta de entradas y operativo de ingreso.",
-   "cuerpo": [
-    "Deportivo Madryn y Colón de Santa Fe jugarán el sábado a las 17:30 el partido que definirá el segundo ascenso a Primera División. El horario se ajustó para no superponerse con la final del Trofeo de Campeones entre River Plate y Belgrano, prevista para las 19:30. El árbitro será Nazareno Arasa.",
-    "Se habilitarán 22.000 populares y 1.800 plateas, con los mismos valores que durante todo el torneo. La venta comenzó este martes en la sede social del club (avenida Roca 516) y seguirá miércoles, jueves y viernes de 9 a 12 y de 16 a 20. El sábado habrá venta por la mañana en la sede y en la boletería del estadio.",
-    "Las puertas del estadio se abrirán a las 14:30 para facilitar el ingreso. Además, se gestiona con la Administración Portuaria de Puerto Madryn usar como estacionamiento el playón frente al predio del club, una alternativa que ya funcionó bien durante la Fiesta Nacional del Cordero."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "rada-tilly-hidrocarburos-bajada-20",
-   "fecha": "2026-12-16T01:07:17-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly detectó hidrocarburos en el mar en la bajada 20 y mantiene la restricción de ingreso",
-   "bajada": "Los primeros análisis del monitoreo ambiental mostraron valores admisibles en tres de los cuatro puntos de agua y en el aire, pero no en la bajada 20.",
-   "cuerpo": [
-    "El Municipio de Rada Tilly dio a conocer los resultados de las muestras tomadas un día después del incendio en la planta industrial de PECOM, en Comodoro Rivadavia. En la bajada 20 se hallaron hidrocarburos totales y grasas por encima de los niveles guía para uso recreativo, mientras que las bajadas 1, 10 y 30 están dentro del rango admisible según el Decreto Provincial 1540.",
-    "Los estudios de calidad del aire, realizados en dos puntos, arrojaron valores dentro de los parámetros de referencia. Los análisis estuvieron a cargo de un laboratorio certificado y forman parte del Plan de Monitoreo Ambiental dispuesto por el Ejecutivo municipal.",
-    "Ante estos resultados, el Municipio resolvió mantener la restricción de ingreso al mar y continuar el monitoreo, con muestras cada 72 horas. El servicio de guardavidas funcionará con guardias y no comenzará el Sistema de Estacionamiento Medido. Los informes de laboratorio quedarán a disposición pública.",
-    "«Recibimos estos resultados con enorme preocupación. Quienes vivimos en Rada Tilly sabemos lo que significa el mar para nuestra comunidad», expresó la intendente Mariel Peralta."
-   ],
-   "arte": "playa",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
