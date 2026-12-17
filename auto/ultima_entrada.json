@@ -1,89 +1,85 @@
 {
  "notas": [
   {
-   "id": "trelew-concejo-terreno-caps-planta-de-gas",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Concejo de Trelew",
-   "titulo": "El Concejo de Trelew tratará la cesión de un terreno para un CAPS en Planta de Gas",
-   "bajada": "La última sesión del año, prevista para el 22 de diciembre, incluirá también beneficios impositivos para el comercio y un régimen de promoción industrial y logística.",
+   "id": "rada-tilly-impulsa-balance",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Rada Tilly",
+   "titulo": "\"Rada Tilly Impulsa\" cerró su primera etapa con más de 40 emprendedores y comercios",
+   "bajada": "El programa municipal de apoyo a la economía local tuvo diez encuentros de capacitación y sus contenidos quedaron disponibles en video.",
    "cuerpo": [
-    "La presidenta del Concejo Deliberante de Trelew, Claudia Solís, confirmó que en la última sesión de 2026, el 22 de diciembre, ingresará un proyecto para ceder un inmueble al Ministerio de Salud. El objetivo es construir un Centro de Atención Primaria de la Salud (CAPS) en el barrio Planta de Gas.",
-    "El temario incluye además un régimen especial de beneficios impositivos para el comercio, un esquema de promoción industrial y logística y la prórroga de la Emergencia Económica. Según explicó Solís, la promoción industrial busca incentivar la radicación, ampliación y modernización de establecimientos en el Parque Industrial y en el futuro Distrito Logístico.",
-    "La iniciativa prevé exenciones de hasta el 100% en ingresos brutos y en la tasa de inspección de seguridad e higiene para ciertas actividades que se instalen en el Distrito Logístico, como la elaboración de jugos naturales, la molienda de trigo o la fabricación de papel ondulado y aberturas. La concejala sostuvo que estas herramientas apuntan a atraer inversiones y generar empleo privado.",
-    "Solís también anticipó que seguirá al frente del Concejo durante 2027 y que Vanesa Panellao asumirá la presidencia del bloque oficialista, por un acuerdo interno de alternancia."
+    "El Municipio de Rada Tilly hizo un balance de \"Rada Tilly Impulsa\", la propuesta del área de Desarrollo Económico Local que arrancó a principios de año para acompañar a emprendedores, comerciantes y otros actores de la economía local. Se organizó en tres ejes: alivio fiscal, capacitación y desarrollo comercial, y regularización administrativa.",
+    "Más de 40 emprendedores, comercios y empresas adhirieron. En diez encuentros presenciales se trabajaron temas como gestión de emprendimientos, ventas, marketing, finanzas, costos, aspectos impositivos e inteligencia artificial.",
+    "El secretario de Deporte, Turismo y Desarrollo Económico Local, Jorge Mérida, destacó que el programa generó \"un espacio de encuentro e intercambio\" y que no se trató solo de acercar herramientas, sino también de compartir experiencias y aprender unos de otros.",
+    "Las cápsulas audiovisuales de las capacitaciones ya están disponibles en el canal oficial de YouTube del Municipio, para quienes no pudieron asistir o quieran repasar los contenidos."
    ],
-   "foto": "legislatura",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "foto": "comercio",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-16-21-18-0-el-concejo-tratara-la-cesion-de-un-terreno-para-construir-un-caps-en-planta-de-gas"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/428925/economia/rada_tilly_impulsa_cerro_su_primera_etapa_de_capacitacion"
   },
   {
-   "id": "fiscal-rodriguez-denuncia-jueza-breckle-prevaricato",
+   "id": "foco-320-estudiantes-certificados",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Educación",
+   "titulo": "Escuelas FoCo: 320 estudiantes de 21 secundarias certificaron capacidades en su primer año",
+   "bajada": "El Ministerio de Educación hizo el balance del programa de formación complementaria, que llegó a 13 localidades de la provincia.",
+   "cuerpo": [
+    "El Gobierno del Chubut, a través del Ministerio de Educación, presentó los resultados del primer año del programa \"Escuelas Secundarias con Formación Complementaria\" (FoCo), que ofrece trayectos para desarrollar y acreditar capacidades específicas. Se emitieron 320 certificados para estudiantes de 6° año de 21 escuelas de 13 localidades.",
+    "Los estudiantes cursaron \"Operador de Herramientas Informáticas para Procesos Administrativos\", de 54 horas reloj, en nueve orientaciones del Bachillerato.",
+    "Por localidad, Comodoro Rivadavia tuvo 84 certificados y Trelew 61, seguidas por Sarmiento (31), Rada Tilly (25) y Trevelin (23). También participaron instituciones de Gaiman, El Hoyo, Puerto Madryn, Rawson, Río Mayo, Tecka, Epuyén y Esquel.",
+    "Por orientación, Ciencias Sociales y Humanidades concentró 80 certificados y Ciencias Naturales 78, cerca de la mitad del total."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-16-21-16-0-escuelas-foco-mas-de-320-estudiantes-secundarios-certificaron-capacidades-a-traves-del-programa-de-formacion-complementaria"
+  },
+  {
+   "id": "gaiman-justificar-voto-formulario",
+   "sec": "politica",
+   "ciudad": "Gaiman",
+   "tema": "Elecciones 2027",
+   "titulo": "Habilitan un formulario online para justificar la no emisión del voto en Gaiman",
+   "bajada": "El trámite se hace desde el Portal Electoral de Chubut y tiene un plazo de 60 días posteriores a la elección.",
+   "cuerpo": [
+    "El Portal Electoral de Chubut tiene una sección para quienes no pudieron votar y necesitan justificar su ausencia, según lo previsto en el Código Electoral Provincial y en la Ley XII Nro 21. Se ingresa a electoralchubut.gob.ar, se completan los datos personales, se indica dónde estaba la persona el día del comicio y se elige la causal.",
+    "Hay que adjuntar copia del DNI (frente y dorso) y la documentación que acredite el motivo, además de un teléfono y un correo electrónico para posibles comunicaciones de la Secretaría Electoral Permanente.",
+    "El artículo 177 del Código Electoral fija un plazo de 60 días posteriores al comicio para justificar, y el artículo 14 define quiénes están exentos de sufragar."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-16-21-15-0-habilitan-formulario-para-justificar-la-no-emision-del-voto-en-gaiman"
+  },
+  {
+   "id": "planta-de-gas-disparos-egreso-escolar",
    "sec": "policiales",
    "ciudad": "Trelew",
-   "tema": "Caso Quiroga",
-   "titulo": "El fiscal Rodríguez denunció por prevaricato a la jueza Breckle por la sentencia a favor de Quiroga",
-   "bajada": "El fiscal cuestiona que la magistrada haya afirmado que la investigación contra el dirigente de ATE se montó sobre una denuncia falsa.",
+   "tema": "Seguridad escolar",
+   "titulo": "Disparos y piedrazos tras un acto de cierre escolar en el barrio Planta de Gas: un policía fue agredido",
+   "bajada": "Hubo estruendos durante el acto, tres casquillos hallados en una esquina y un procedimiento policial con incidentes. La policía reforzará la presencia hasta el viernes.",
    "cuerpo": [
-    "El fiscal Omar Rodríguez denunció por prevaricato a la jueza Ana Karina Breckle, a raíz de su fallo en el juicio contra el dirigente de ATE Guillermo Quiroga, quien resultó absuelto de todos los delitos que se le imputaban, entre ellos enriquecimiento ilícito.",
-    "En su sentencia, la jueza había señalado que la Fiscalía avanzó con una investigación sabiendo de antemano que las denuncias de afiliados del gremio no tenían fundamento, y que se intentó \"sacar de la cancha\" a Quiroga, entonces candidato en las elecciones de ATE del período 2023-2027.",
-    "Rodríguez sostiene que la magistrada hizo valoraciones de \"hechos y circunstancias totalmente inexistentes\" y que sus afirmaciones carecen de respaldo y de prueba. \"La jueza hizo afirmaciones falsas en el camino que la llevó a decidir de la manera en que lo hizo\", expresó en su presentación.",
-    "El fiscal también cuestionó que, si la denuncia fue falsa como dijo la jueza, no se haya condenado en costas a los supuestos denunciantes, y mencionó el artículo 245 del Código Penal, que tipifica la falsa denuncia."
+    "Cuando el acto de cierre del ciclo lectivo de una escuela del barrio Planta de Gas aún reunía a las familias, se escucharon estruendos que al principio se confundieron con pirotecnia. El director, Mario Mercado, encontró tres casquillos de bala en una esquina cercana y pidió la intervención de la Seccional Segunda.",
+    "Según los primeros testimonios, el presunto autor de los disparos entró a una vivienda frente al colegio. Al ser retirado por los efectivos hubo piedrazos contra el patrullero y un policía fue agredido.",
+    "Mercado aclaró que el hecho no tuvo relación con la actividad escolar y pidió que las disputas personales o familiares queden fuera de la escuela: \"la violencia nunca es la solución a ningún conflicto\".",
+    "Las autoridades acordaron mantener la presencia policial en las inmediaciones hasta este viernes, como resguardo para la comunidad educativa."
    ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/chubut/el-fiscal-rodriguez-denuncio-a-la-jueza-breckle-por-prevaricato-en-el-juicio-contra-guillermo-quiroga-2323/"
-  },
-  {
-   "id": "diputados-ley-malvinas-debate-cambios",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Ley Malvinas",
-   "titulo": "Diputados debatió la \"Ley Malvinas\" con cambios sobre injerencia extranjera y libertad de expresión",
-   "bajada": "El proyecto de Defensa de la Soberanía Nacional prevé sanciones de hasta 20 años de prisión por la explotación ilegal de recursos en las islas.",
-   "cuerpo": [
-    "La Cámara de Diputados debatió en el recinto el proyecto de Defensa de la Soberanía Nacional, conocido como \"Ley Malvinas\", con un texto que incorporó modificaciones antes de la votación. Mantiene un régimen sancionatorio contra la explotación ilegal de recursos en las Islas Malvinas y una política de defensa frente a amenazas externas.",
-    "La miembro informante del dictamen de mayoría, Silvana Giudici, detalló que no constituirán campaña de injerencia extranjera la actividad diplomática, el ejercicio periodístico, la investigación académica ni la expresión pública de opiniones, y que no será punible quien difunda esos contenidos sin actuar por cuenta de un Estado o agente extranjero.",
-    "El régimen contempla decomisos, multas y penas de hasta 20 años de prisión para quienes exploren o exploten recursos como hidrocarburos y minería, o integren su cadena de proveedores, e incluye el juicio en ausencia. Quedan exceptuados los accionistas con participaciones de hasta el 2%.",
-    "La oposición cuestionó la creación de un Consejo de Asuntos Estratégicos, el eventual condicionamiento a ONG y la mezcla entre defensa, seguridad interior e inteligencia. El debate se dio tras el rechazo del Tribunal Internacional del Derecho del Mar a las medidas cautelares pedidas por Argentina contra el proyecto Sea Lion."
-   ],
-   "foto": "legislatura",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/ley-malvinas-diputados-cambios-injerencia-extranjera-debate-recursos-atlantico-sur.html"
-  },
-  {
-   "id": "caputo-trimestre-flojo-descarta-plan-platita",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Economía nacional",
-   "titulo": "Caputo admitió un \"trimestre flojo\" y descartó un \"plan platita\" de cara a las elecciones",
-   "bajada": "El ministro de Economía ratificó el rumbo fiscal y monetario pese al retroceso del PBI en el tercer trimestre.",
-   "cuerpo": [
-    "El ministro de Economía, Luis Caputo, reconoció que el desempeño económico del último período fue un \"trimestre flojo\" y rechazó los pedidos de emitir dinero o lanzar un \"plan platita\" para asegurar resultados electorales.",
-    "\"Un trimestre flojo y ya todos pidiendo emitir o 'plan platita' para 'asegurar' las elecciones\", escribió en sus redes. Remarcó además su sintonía con el presidente Javier Milei, a quien valora \"porque no pierde sus convicciones\".",
-    "\"No vinimos acá a ganar una elección. Vinimos a gobernar bien, y solo así ganaremos una elección\", afirmó. Con estas declaraciones, el Gobierno busca transmitir que no habrá cambios en la disciplina fiscal ni monetaria, a pesar de la caída del PBI en el tercer trimestre."
-   ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-4.png",
-   "arte": "banco",
-   "origen": "https://cholilaonline.ar/2026/12/luis-caputo-trimestre-flojo-caida-pbi-plan-platita.html"
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://cholilaonline.ar/2026/12/disparos-piedrazos-policia-agredido-acto-escolar-barrio-planta-de-gas-chubut.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428939/deportes/el_increible_tatuaje_de_velasco_por_los_tres_titulos",
-  "https://www.diariojornada.com.ar/428940/deportes/lejos_de_las_canchas_el_importante_anuncio_de_icardi_sobre_su_futuro",
-  "https://www.diariojornada.com.ar/428938/deportes/con_gol_del_cuti_romero_atletico_de_madrid_paso_a_octavos_de_final",
-  "https://www.diariojornada.com.ar/428934/internacional/claudia_sheinbaum_responde_comentarios_despectivos_de_trump",
-  "https://www.elchubut.com.ar/regionales/2026-12-16-21-21-0-fallo-a-favor-de-chubut-pecom-debera-remediar-el-dano-ambiental-y-costear-una-pericia-independiente",
-  "https://www.elchubut.com.ar/regionales/2026-12-16-21-20-0-la-camara-de-diputados-aprobo-la-suspension-de-las-paso-y-la-incorporacion-de-ficha-limpia",
-  "https://www.elchubut.com.ar/regionales/2026-12-16-21-19-0-el-intendente-merino-presento-cinco-nuevos-vehiculos-0-km-destinados-a-guardia-urbana",
-  "https://www.eldiarioweb.com/2026/12/diputados-aprobo-al-reforma-electoral-con-la-suspension-de-las-paso/",
-  "https://www.eldiarioweb.com/2026/12/pecom-debera-remediar-el-dano-ambiental/",
-  "https://www.eldiarioweb.com/2026/12/un-crimen-violento-dos-hermanos-detenidos-y-una-investigacion-en-proceso/",
-  "https://www.eldiarioweb.com/2026/12/mercado-de-carbono-expres/",
-  "https://cholilaonline.ar/2026/12/fiorentina-elimino-a-napoli-copa-italia-penales.html",
-  "https://cholilaonline.ar/2026/12/tatuaje-de-alan-velasco-en-boca-tres-titulos.html"
+  "https://www.diariojornada.com.ar/428914/internacional/el_vicepresidente_palestino_esta_dispuesto_a_trabajar_con_el_gobierno_israeli",
+  "https://www.diariojornada.com.ar/428911/internacional/leon_xiv_vuelve_a_advertir_sobre_el_uso_militar_de_la_ia",
+  "https://www.diariojornada.com.ar/428905/internacional/la_fiscalia_de_nueva_york_investiga_a_los_ejecutivos_de_nvidia",
+  "https://www.elchubut.com.ar/regionales/2026-12-16-21-17-0-el-gobierno-del-chubut-implementa-un-plan-integral-de-personas-mayores-con-el-acompanamiento-del-cfi",
+  "https://www.elchubut.com.ar/regionales/2026-12-16-21-16-0-chubut-contara-con-cinco-aeronaves-para-combatir-incendios-forestales",
+  "https://www.eldiarioweb.com/2026/12/la-camara-baja-aprobo-la-ley-malvinas/",
+  "https://www.eldiarioweb.com/2026/12/el-pami-bajo-la-lupa/",
+  "https://www.eldiarioweb.com/2026/12/la-ue-e-india-desafian-los-aranceles-de-trump/",
+  "https://cholilaonline.ar/2026/12/reforma-electoral-dos-votos-a-favor-dos-en-contra-ausencia-diputados-chubut.html",
+  "https://cholilaonline.ar/2026/12/insolito-momento-en-diputados-rossi-llevo-un-caballo-de-troya-al-recinto.html",
+  "https://cholilaonline.ar/2026/12/todos-los-cambios-de-la-nueva-reforma-electoral.html"
  ]
 }
