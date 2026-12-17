@@ -1,100 +1,24 @@
-{
- "notas": [
-  {
-   "id": "sprinter-petroleros-incendio-quirno-costa",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendios",
-   "titulo": "Se incendió una camioneta que transportaba personal petrolero en Comodoro",
-   "bajada": "El fuego destruyó por completo una Mercedes-Benz Sprinter en el barrio Quirno Costa durante la madrugada. No hubo heridos.",
-   "cuerpo": [
-    "Una Mercedes-Benz Sprinter utilizada para trasladar personal petrolero quedó completamente destruida por un incendio durante la madrugada de este jueves en el barrio Quirno Costa de Comodoro Rivadavia.",
-    "Los Bomberos Voluntarios intervinieron rápidamente, controlaron las llamas y aseguraron la zona. Según se pudo constatar, el siniestro dejó únicamente pérdidas materiales totales y no se reportaron personas lesionadas.",
-    "Por el momento no trascendieron las causas que originaron el fuego."
-   ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/428945/policiales/un_transporte_de_petroleros_se_incendio_durante_la_madrugada"
-  },
-  {
-   "id": "luque-diputados-crisis-ambiental-pecom",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "PECOM",
-   "titulo": "Luque llevó a Diputados la crisis ambiental y social de Chubut y apuntó contra Torres",
-   "bajada": "El diputado nacional dijo que todavía se desconocen los químicos que había en la planta de PECOM incendiada y cuestionó el silencio del gobernador.",
-   "cuerpo": [
-    "El diputado nacional Juan Pablo Luque expuso este miércoles ante la Cámara de Diputados la situación ambiental, económica y social de Chubut. Calificó el incendio de la planta química de PECOM como una de las mayores catástrofes ambientales de la historia de Comodoro Rivadavia, Rada Tilly y la Cuenca del Golfo San Jorge.",
-    "\"Todavía al día de hoy no sabemos, 14 días después, qué productos químicos son los que estaban adentro de esa planta, que luego cayeron al arroyo La Mata y el arroyo La Mata los depositó en el mar argentino\", expresó. Además, cuestionó que no haya escuchado \"una palabra\" del gobernador Ignacio Torres y sostuvo que lo único que le importa son las cuestiones electorales, en referencia al adelantamiento de las elecciones provinciales al 21 de marzo.",
-    "Luque criticó los beneficios otorgados a PECOM tras recibir los yacimientos que antes explotaba YPF. Dijo que trajeron pérdida de más de 8.900 puestos de trabajo y la desaparición de más de 50 empresas de servicios petroleros. También mencionó que los equipos de perforación pasaron de 21 a siete en un año y medio, que los pozos perforados por mes bajaron de casi 30 a 13 y que las inversiones cayeron 45%.",
-    "Agregó que Chubut atraviesa también una catástrofe social: \"No sabemos el aire que respiramos. Nuestros pescadores artesanales no pueden pescar en nuestras costas\". Reclamó explicaciones por los incendios en la cordillera y recordó denuncias por presuntas coimas vinculadas a la expropiación de plantas pesqueras."
-   ],
-   "foto": "legislatura",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.eldiarioweb.com/2026/12/luque-hablo-en-el-congreso-de-la-crisis-ambiental-y-social-en-chubut/"
-  },
-  {
-   "id": "trelew-corte-luz-los-pinos-poda",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Cortes de luz",
-   "titulo": "Corte de energía este jueves en Los Pinos y tres chacras de Trelew",
-   "bajada": "Será de 14:30 a 15:30 por tareas de poda solicitadas por un usuario de la Chacra 87.",
-   "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew informó que este jueves 17 de diciembre, entre las 14:30 y las 15:30, habrá un corte de energía en el tramo del Distribuidor 13,2 kV N.º 1, dependiente de la SET N.º 1.",
-    "Afectará el suministro de las subestaciones urbanas del barrio Los Pinos y de las chacras 76, 86 y 87.",
-    "La interrupción se realizará a pedido de un usuario de la Chacra 87 para efectuar tareas de poda y queda sujeta a las condiciones climáticas o a motivos de fuerza mayor."
-   ],
-   "foto": "electricidad",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/428943/magazine/corte_de_energia_por_poda_de_arboles"
-  },
-  {
-   "id": "escuela-165-trelew-cierre-ciclo-lectivo",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Fin de clases",
-   "titulo": "La Escuela 165 de Trelew cerró el ciclo lectivo con música y un desfile de personajes",
-   "bajada": "La institución del barrio Constitución despidió el año con una jornada artística junto a alumnos y docentes.",
-   "cuerpo": [
-    "La Escuela N.º 165 del barrio Constitución de Trelew realizó el cierre del ciclo lectivo 2026 con una jornada marcada por las expresiones artísticas, la música y la participación de alumnos y docentes.",
-    "Hubo canciones, interpretaciones con instrumentos musicales y propuestas de actividades plásticas. Uno de los momentos destacados fue el desfile de personajes, que mostró parte de los trabajos desarrollados.",
-    "La celebración tuvo un clima festivo, con palmas, bailes y risas, y sirvió para despedir el año escolar."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-16-20-58-0-mucho-color-y-alegria-en-el-cierre-del-ciclo-lectivo-de-la-escuela-165"
-  },
-  {
-   "id": "clima-chubut-jueves-ventoso-lluvias",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Clima",
-   "titulo": "Jueves inestable en Chubut: lluvias por la tarde y ráfagas de hasta 69 km/h en el sur",
-   "bajada": "El pronóstico anticipa viento en toda la provincia, con probabilidad de lluvias en el valle y la costa y un día fresco en la cordillera.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional prevé una jornada inestable en Chubut, con cielo cubierto, viento intenso y tormentas aisladas. En la costa y el valle la máxima rondará los 25 °C, mientras que en la cordillera apenas llegará a 14 °C.",
-    "En Trelew, Gaiman y Dolavon hay 70% de probabilidad de lluvias hacia la tarde, con viento del noreste y ráfagas de hasta 50 km/h. En Puerto Madryn la chance es de 65%, con temperaturas entre 16 y 23 °C.",
-    "En Comodoro Rivadavia y Rada Tilly la jornada será parcialmente soleada, con máxima de 26 °C, pero con vientos del sudeste y ráfagas de hasta 69 km/h. En Esquel y Trevelin, entre 9 y 14 °C, con 30% de probabilidad de lluvias aisladas.",
-    "Se recomienda conducir con precaución ante el viento y el asfalto mojado."
-   ],
-   "foto": "lluvia",
-   "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/vuelve-el-mal-tiempo-a-chubut-rafagas-de-69-km-h-y-lluvias-este-jueves.html"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/428946/policiales/quedo_detenido_por_intentar_quemar_viva_a_su_pareja",
-  "https://www.diariojornada.com.ar/428944/policiales/fueron_a_tomar_mate_al_rio_y_encontraron_un_feretro_de_bebe",
-  "https://www.elchubut.com.ar/trelew/2026-12-17-8-13-0-corte-de-energia-en-trelew-este-jueves-a-que-zonas-afectara",
-  "https://www.elchubut.com.ar/nacionales/2026-12-17-8-52-0-anses-quienes-cobran-este-jueves-17-de-diciembre-y-cuales-son-los-montos-actualizados",
-  "https://www.elchubut.com.ar/policiales/2026-12-17-8-41-0-detuvieron-a-dos-adolescentes-de-17-anos-por-un-robo-en-una-vivienda-de-puerto-madryn",
-  "https://www.eldiarioweb.com/2026/12/el-senado-sesiona-este-jueves-con-foco-en-el-presupuesto-2027/",
-  "https://www.madrynahora.com/puerto-madryn/dos-adolescentes-de-17-anos-fueron-detenidos-por-un-robo-en-una-vivienda-de-puerto-madryn/",
-  "https://www.madrynahora.com/chubut/trelew-habra-un-corte-de-energia-en-barrio-los-pinos-y-tres-chacras/",
-  "https://cholilaonline.ar/2026/12/trelew-sin-luz-jueves-1430-1530-zonas-alcanzadas-corte.html",
-  "https://cholilaonline.ar/2026/12/alerta-sanitaria-anmat-productos-anza-azba-prohibidos.html"
- ]
-}
+{"notas":[
+{"id":"bomberos-trelew-cinco-incendios","sec":"policiales","ciudad":"Trelew","tema":"Bomberos","titulo":"Bomberos de Trelew atendieron cinco incendios en una sola jornada","bajada":"Hubo dos incendios de vehículos, uno de una moto y dos de pastizales entre la mañana y la tarde de este miércoles.","cuerpo":["El Cuerpo Activo de Bomberos Voluntarios de Trelew tuvo un miércoles de mucha actividad, con cinco salidas de emergencia. El primer llamado llegó a las 7, por el incendio de una motocicleta en calle 28 de Julio, entre Corrientes y Santa Fe.","Al mediodía debieron actuar por un auto en llamas en la intersección de calle Joseph Jones y la Ruta Nacional 3, y cerca de las 18 por otro incendio vehicular en pleno centro, sobre calle Roca, entre Belgrano y Fontana.","En el medio, las dotaciones atendieron dos quemas de pastizales en apenas doce minutos: una en Oris de Roa y 25 de Mayo y otra en 25 de Mayo y Gobernador Costa."],"foto":"bomberos","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"humo","origen":"https://www.diariojornada.com.ar/428950/magazine/bomberos_sofocaron_cinco_incendios_en_un_dia"},
+{"id":"jubilado-comodoro-perdio-dinero","sec":"ultimas","ciudad":"Comodoro Rivadavia","tema":"Comodoro","titulo":"Un jubilado de Comodoro perdió unos 800 mil pesos y su familia pide ayuda para recuperarlos","bajada":"Habría perdido el dinero del haber y el aguinaldo cerca de una panadería del barrio Abel Amaya; una mujer en bicicleta lo habría recogido.","cuerpo":["Un jubilado de Comodoro Rivadavia perdió cerca de 800 mil pesos, correspondientes a su haber y al aguinaldo, después de retirarlos del banco. Ocurrió el martes alrededor de las 10, en inmediaciones del barrio Abel Amaya.","Según se supo, el hombre se detuvo en una panadería de calle Lisandro de la Torre. Allí alguien le preguntó si había perdido dinero; al revisar sus bolsillos y su camioneta comprobó que los billetes ya no estaban. Le indicaron que una mujer en bicicleta los habría levantado del suelo y se habría ido hacia la Escuela Provincial 723.","La familia pide a vecinos y comerciantes de la zona que aporten datos o registros que permitan identificar a la mujer, ya que ese dinero es indispensable para el sustento del hombre."],"foto":"banco","arte":"ciudad","origen":"https://www.diariojornada.com.ar/428951/policiales/cobro_la_jubilacion_y_el_aguinaldo_se_le_cayo_el_dinero_y_una_mujer_en_bici_se_lo_llevo"},
+{"id":"torres-rutas-3-y-25-traspaso","sec":"politica","ciudad":"Provincia","tema":"Rutas","titulo":"Torres insiste en que Nación traspase a Chubut las rutas 3 y 25 para repararlas","bajada":"El gobernador advirtió que una concesión privada de esos tramos quedaría desierta por el poco tránsito y ofreció sumarlos al convenio de compensación de deuda.","cuerpo":["El gobernador Ignacio Torres volvió a reclamar a la Nación que transfiera a la Provincia los tramos de las rutas nacionales 3 y 25 que necesitan reparación. Sostuvo que la concesión privada que analiza el Gobierno nacional difícilmente sea viable por el escaso tránsito que tienen esos sectores.","\"Las concesiones sirven cuando tenés un tránsito de vehículos suficiente que te hace rentable esa concesión. No es el caso\", afirmó, y agregó que existe un estudio que respalda la postura provincial y que ya fue presentado ante Nación. Vaticinó que, si se licita, \"va a quedar desierta\".","Torres contrastó las obras que ejecuta la Provincia, como la doble vía Trelew-Puerto Madryn y la Ruta 40 en el tramo de Tamarisco, con las que dependen de Nación, la Ruta 25 y el tramo este de la Ruta 3. Dijo que, si se las traspasan, Chubut las incorporaría al convenio de compensación de deuda para ejecutarlas rápido.","El mandatario reconoció que el primer planteo recibió una negativa, pero se mostró optimista: \"Yo por lo menos soy optimista de que vamos a poder llegar a un acuerdo\"."],"foto":"ruta","arte":"ruta","origen":"https://canal12web.com/chubut-insistira-a-nacion-que-le-transfiera-las-rutas-3-y-25-para-arreglarlas"},
+{"id":"orsep-simulacro-presa-ameghino","sec":"ultimas","ciudad":"Provincia","tema":"Presa Ameghino","titulo":"Hicieron un simulacro de emergencia en la presa Florentino Ameghino","bajada":"El ejercicio de gabinete del martes simuló una alerta amarilla para evaluar los procedimientos y la comunicación entre los responsables.","cuerpo":["El martes 15 de diciembre se realizó el ejercicio del Plan de Acción Durante Emergencias (PADE) de la presa Florentino Ameghino. Participó el ORSEP, a través de los ingenieros Hugo Antón y Oscar Salinas, de la Dirección Regional Patagonia.","El simulacro planteó un escenario de alerta amarilla: durante la recorrida diaria de inspección, el personal de mantenimiento de la concesionaria detectaba una situación inusual. A partir de allí se trabajó en clasificar el evento, definir el nivel de alerta, activar el plan y aplicar el diagrama de comunicaciones.","Se destacó la importancia de estas prácticas para que todo el personal conozca los procedimientos y para verificar los mecanismos de respuesta ante situaciones que puedan comprometer la seguridad de las obras."],"foto":"agua","arte":"valle","origen":"https://www.elchubut.com.ar/regionales/2026-12-17-9-19-0-el-orsep-evaluo-el-plan-de-emergencias-de-florentino-ameghino"},
+{"id":"blancuntre-prision-preventiva-violencia-genero","sec":"policiales","ciudad":"Aldea Blancuntre","tema":"Violencia de género","titulo":"Prisión preventiva por tres meses para un hombre acusado de prender fuego a su pareja en Aldea Blancuntre","bajada":"Fue imputado por homicidio agravado en grado de tentativa; la mujer sufrió quemaduras en cerca del 67% del cuerpo y sigue internada.","cuerpo":["Un hombre quedó detenido con prisión preventiva por tres meses, acusado de rociar con combustible a su pareja y prenderle fuego el 11 de diciembre en Aldea Blancuntre, a unos 460 kilómetros de Puerto Madryn. Fue imputado por homicidio agravado por el vínculo y por mediar violencia de género, en grado de tentativa.","Según la Fiscalía, el hecho ocurrió cerca de las 16:30, en la casa que compartían con sus dos hijos, tras una discusión. La mujer sufrió quemaduras que comprometen aproximadamente el 67% de su superficie corporal y permanece internada. La acusación sostiene que el ataque se dio en un contexto de violencia de género sostenida.","La audiencia se realizó ante la jueza penal Patricia Asaro. El fiscal general Ezequiel Castro Albornoz formuló los cargos y pidió la prisión preventiva, que la magistrada concedió mientras sigue la investigación. Por ser tentativa, la pena prevista va de 10 a 15 años de prisión."],"foto":"justicia","arte":"noche","origen":"https://www.eldiarioweb.com/2026/12/intento-quemar-viva-a-su-pareja-y-fue-detenido/"},
+{"id":"esquel-diplomatura-criminologia-certificados","sec":"ultimas","ciudad":"Esquel","tema":"Universidad","titulo":"Entregaron certificados de la Diplomatura en Criminología Jurídica en la sede Esquel de la UNPSJB","bajada":"La Facultad de Ciencias Jurídicas celebró el cierre del trayecto de formación junto a quienes lo completaron.","cuerpo":["La Facultad de Ciencias Jurídicas de la Universidad Nacional de la Patagonia San Juan Bosco, sede Esquel, entregó los certificados de la Diplomatura Universitaria en Criminología Jurídica. Participaron el secretario de Extensión y Bienestar Estudiantil, Facundo Nahuel Castro, el subsecretario de Extensión de Rectorado, Alexis Pantaenius, y la subsecretaria de Planificación e Innovación, Ana Gabriela De Palma.","La diplomatura cierra un trayecto orientado a fortalecer los conocimientos para abordar la criminología desde una perspectiva jurídica e interdisciplinaria. Desde la Facultad celebraron \"el compromiso, la dedicación y el esfuerzo\" de quienes terminaron la propuesta."],"foto":"universidad","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","arte":"escuela","origen":"https://www.elchubut.com.ar/esquel/2026-12-16-21-8-0-entregaron-certificados-de-la-diplomatura-universitaria-en-criminologia-juridica"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/428952/espectaculos/bombazo_atomico_la_china_suarez_esta_embarazada",
+"https://www.diariojornada.com.ar/428949/genero/provocaron_el_suicidio_de_denisse_aguero_y_ahora_pasaran_las_fiestas_con_sus_familias",
+"https://www.adnsur.com.ar/nam/zapallitos-rellenos-con-carne-para-una-cena-sin-apuro_a6b12acfbfb2f2a8cca462b17",
+"https://www.elchubut.com.ar/rawson/2026-12-17-9-36-0-encontraron-vidrios-rotos-en-playa-union-y-alertaron-por-el-peligro-para-los-visitantes",
+"https://www.elchubut.com.ar/regionales/2026-12-17-9-12-0-luque-hablo-en-el-congreso-de-la-crisis-ambiental-en-la-provincia",
+"https://www.eldiarioweb.com/2026/12/en-octubre-los-salarios-volvieron-a-perder-contra-la-inflacion/",
+"https://www.madrynahora.com/chubut/aldea-blancuntre-intento-quemar-viva-a-su-pareja-y-seguira-detenido-por-tres-meses/",
+"https://canal12web.com/aldea-blancuntre-intento-quemar-viva-a-su-pareja-y-seguira-detenido-mientras-avanza-la-causa/",
+"https://canal12web.com/torres-anticipo-nombres-de-peso-para-la-lista-de-diputados-de-despierta-chubut-sastre-biss-beliz-balochi-y-hollmann/",
+"https://canal12web.com/el-fiscal-rodriguez-denuncio-a-la-jueza-breckle-por-la-absolucion-de-quiroga/",
+"https://cholilaonline.ar/2026/12/noche-especial-en-el-mef-de-trelew-musica-en-vivo.html",
+"https://cholilaonline.ar/2026/12/prision-preventiva-para-el-acusado-de-quemar-viva-a-su-pareja.html",
+"https://cholilaonline.ar/2026/12/robo-en-un-comercio-de-comodoro-rivadavia-detenido.html",
+"https://cholilaonline.ar/2026/12/consejo-seguridad-onu-grossi-tercero-once-rondas-mando-interino.html"
+]}
