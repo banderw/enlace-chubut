@@ -77,6 +77,69 @@
  ],
  "notas": [
   {
+   "id": "madryn-tercer-detenido-robo-barrio-america",
+   "fecha": "2026-12-17T17:07:08-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: detuvieron a un tercer joven por el robo en banda en el barrio América",
+   "bajada": "Tras tres allanamientos se recuperaron un televisor, una notebook, una bicicleta y herramientas.",
+   "cuerpo": [
+    "Un tercer joven fue detenido por el robo en poblado y en banda ocurrido en la madrugada del miércoles en una vivienda del barrio América de Puerto Madryn. Los delincuentes entraron mientras una mujer dormía y, según la investigación, la violencia fue extrema.",
+    "Un día antes, efectivos de la DPI habían detenido a dos jóvenes de 17 años que circulaban cerca de la casa y llevaban uno de los objetos denunciados. Con los elementos reunidos se pidieron tres órdenes de allanamiento.",
+    "En esos procedimientos se secuestraron un televisor, una bicicleta, una notebook y herramientas que la víctima había denunciado como robadas. El tercer detenido también es menor de edad."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "silba-final-deportivo-madryn-colon",
+   "fecha": "2026-12-17T17:07:07-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Silba, de cara a la final con Colón: \"Hay que dejar la vida y defender el escudo\"",
+   "bajada": "El delantero de Deportivo Madryn habló de la ilusión del plantel de lograr el ascenso a la Liga Profesional.",
+   "cuerpo": [
+    "Luis \"Tanque\" Silba, goleador de Deportivo Madryn, palpitó la final ante Colón de Santa Fe, que definirá el segundo ascenso a la Liga Profesional. \"Es una emoción y una felicidad muy grande estar nuevamente en una final\", expresó.",
+    "El delantero valoró el trabajo de todo el año: \"Hemos recorrido miles y miles de kilómetros y hoy estamos viendo el fruto de ese trabajo\". Dijo que no la ve como una revancha sino como \"otra posibilidad que nos da la vida\" de disfrutar una definición.",
+    "Silba también destacó el cambio que, según contó, impulsó la llegada de Luis García al banco de suplentes en la mentalidad y la forma de entrenar del equipo, y dejó claro cuál será la actitud en la serie: entrega absoluta, con la ilusión de darle una alegría a toda la ciudad."
+   ],
+   "arte": "cancha",
+   "tema": "Final por el ascenso"
+  },
+  {
+   "id": "inflacion-patagonia-noviembre-2026",
+   "fecha": "2026-12-17T17:07:06-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "La Patagonia lideró la inflación de noviembre con un 2,2%, por encima del promedio nacional",
+   "bajada": "Según el INDEC, los precios en la región que integra Chubut subieron más que en el resto del país, con los servicios como principal impulso.",
+   "cuerpo": [
+    "Los precios en la región patagónica aumentaron 2,2% en noviembre, frente al 1,5% del promedio nacional, de acuerdo con el último informe del INDEC. Fue la mayor variación mensual entre las regiones: Gran Buenos Aires registró 1,8%, Cuyo 1,6% y la región Pampeana 1,4%, mientras que el Noreste y el Noroeste marcaron 0,6%.",
+    "En la Patagonia los servicios subieron 3,4% en el mes y los bienes 1,6%. Entre las divisiones con más aumentos se destacaron vivienda, agua, electricidad, gas y otros combustibles (4,6%), recreación y cultura (3,1%) y salud (2,7%). Alimentos y bebidas no alcohólicas treparon 1,7% y transporte 1,8%.",
+    "En lo que va del año, la inflación patagónica acumula 26,9% entre enero y noviembre y 30,2% interanual, valores inferiores a los del total del país, que llegan a 28,3% y 31,9%, respectivamente."
+   ],
+   "arte": "banco",
+   "tema": "Inflación"
+  },
+  {
+   "id": "frutos-del-valle-zona-franca-trelew",
+   "fecha": "2026-12-17T17:07:05-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Frutos del Valle se suma a la Zona Franca de Trelew y creará hasta 200 empleos",
+   "bajada": "La exportadora de cerezas invertirá más de $1.600 millones para instalar cuatro nuevas plantas y triplicar su capacidad de producción.",
+   "cuerpo": [
+    "La firma Frutos del Valle, dedicada desde hace dos décadas a producir y exportar cerezas en el Valle Inferior del Río Chubut, adhirió al régimen de la Zona Franca de Trelew. Con una inversión superior a los $1.600 millones, proyecta instalar cuatro nuevas plantas, incorporar maquinaria de última generación y triplicar su capacidad instalada.",
+    "El gobernador Ignacio Torres y el intendente de Trelew, Gerardo Merino, recorrieron este jueves las instalaciones de la empresa familiar, junto al ministro de Producción, Julio Kresteff, y al propietario de la firma, Omar Salinas. La ampliación generará entre 150 y 200 puestos de trabajo.",
+    "Torres destacó que \"cada vez son más las empresas que adhieren al régimen\" y que se trata de una firma \"que empezó con una inversión muy pequeña hace muchos años\". Explicó que, una vez que esté instalada y operativa la balanza de la Aduana, las empresas del predio podrán acceder a exenciones en tasas municipales, Ingresos Brutos y aranceles de importación.",
+    "El mandatario también remarcó la ventaja de la cercanía de la Zona Franca con el aeropuerto de Trelew para quienes buscan llegar a mercados internacionales."
+   ],
+   "arte": "valle",
+   "gacetilla": true,
+   "tema": "Zona Franca",
+   "lugar": "lead"
+  },
+  {
    "id": "telebingo-navideno-rawson-400-millones",
    "fecha": "2026-12-17T16:07:32-03:00",
    "sec": "ultimas",
@@ -104,8 +167,7 @@
     "El estudio fue voluntario y 16 profesionales, en su mayoría doctores y especialistas en salud ambiental, revisaron los datos y los criterios antes de elevar recomendaciones formales al Estado."
    ],
    "arte": "petroleo",
-   "tema": "Incendio PECOM",
-   "lugar": "lead"
+   "tema": "Incendio PECOM"
   },
   {
    "id": "trelew-noche-comercios-medio-maraton",
@@ -1295,67 +1357,6 @@
    ],
    "arte": "valle",
    "tema": "Servicios"
-  },
-  {
-   "id": "ultima-luna-playa-union-superluna",
-   "fecha": "2026-12-16T21:07:08-03:00",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "titulo": "\"La Última Luna\": observación de la Superluna en Playa Unión el 23 de diciembre",
-   "bajada": "La actividad libre y gratuita será en el Parador Galash, con astronomía guiada y música junto al mar.",
-   "cuerpo": [
-    "El miércoles 23 de diciembre, a las 20, el Parador Galash de Playa Unión será escenario de \"La Última Luna\", abierta a toda la comunidad. La protagonista será la última Luna llena del año, que además será una Superluna.",
-    "Acrux Astroturismo ofrecerá una propuesta de divulgación para conocer curiosidades de la Luna y observarla desde la costa. La jornada contará además con la musicalización del DJ Cristian Thomas.",
-    "Los organizadores la presentan como una oportunidad para conocer más sobre este fenómeno en un entorno privilegiado frente al mar."
-   ],
-   "arte": "playa",
-   "tema": "Playa Unión"
-  },
-  {
-   "id": "russo-clasificacion-jadar-2027-canotaje",
-   "fecha": "2026-12-16T21:07:07-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "El palista rawsense Alessandro Russo se clasificó a los JADAR 2027",
-   "bajada": "El deportista del Club Regatas Rawson logró el pase a los Juegos Argentinos de Alto Rendimiento en el Selectivo Nacional de Velocidad.",
-   "cuerpo": [
-    "El Selectivo Nacional de Velocidad de canotaje se disputó el último fin de semana en General Villegas, Buenos Aires, y el Club Regatas Rawson tuvo representantes. Alessandro Russo, en K1 Sub 23, consiguió la clasificación a los JADAR 2027.",
-    "En los 500 metros fue primero en su serie y sexto en la final. En los 300 metros fue tercero en la serie, tercero en la semifinal y octavo en la final A.",
-    "También compitió Lisandro Granieri, en K1 Junior: fue cuarto en los 500 metros y noveno en la semifinal, y en los 300 metros terminó sexto en la serie y octavo en la semifinal."
-   ],
-   "arte": "playa",
-   "tema": "Canotaje"
-  },
-  {
-   "id": "cinco-aviones-afe-incendios-chubut",
-   "fecha": "2026-12-16T21:07:06-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut contará con cinco aviones de la Nación y tres contratados para combatir incendios forestales",
-   "bajada": "La Agencia Federal de Emergencias desplegó 14 medios aéreos en la Patagonia y cinco de ellos operarán en la provincia, que sumará tres aeronaves propias desde el 1 de enero.",
-   "cuerpo": [
-    "Los aviones realizarán vuelos preventivos y patrullajes sobre sectores de riesgo, con carga de agua y capacidad de intervenir de inmediato ante un foco ígneo. Según se explicó, esta modalidad permite reducir los tiempos de respuesta y actuar en las primeras etapas del fuego.",
-    "A los medios nacionales se sumarán tres aeronaves contratadas por el Gobierno del Chubut: dos aviones anfibios y uno de reconocimiento, que empezarán a operar el 1 de enero. Inicialmente estarán en los aeropuertos de Esquel y El Bolsón, aunque podrán redistribuirse según el nivel de riesgo.",
-    "El operativo se complementa con Brigadas Nacionales, equipos de alerta temprana y la capacitación de brigadistas y bomberos de la provincia. Además, Chubut mantiene un convenio con Río Negro y Neuquén que prevé un Comando Unificado Regional de la Patagonia Norte.",
-    "La Provincia destinó $350 millones a silvicultura y tratamiento de residuos vegetales, y se probarán 5.000 litros de líquido ignífugo en las zonas de interfase de la Comarca Andina."
-   ],
-   "arte": "cordillera",
-   "tema": "Incendios forestales"
-  },
-  {
-   "id": "pecom-erm-diagnostico-arroyo-la-mata",
-   "fecha": "2026-12-16T20:07:03-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "PECOM sumó una consultora internacional y duplicó las cuadrillas de limpieza en el arroyo La Mata",
-   "bajada": "La empresa prevé un diagnóstico ambiental en cinco zonas, desde la planta hasta el mar, tras el incidente en su planta del Parque Industrial de Comodoro.",
-   "cuerpo": [
-    "PECOM informó que avanza con un plan de remediación ambiental en Comodoro Rivadavia, con especialistas argentinos e internacionales. Incorporó a Environmental Resources Management (ERM), consultora con más de 50 años de trayectoria y presencia en 39 países.",
-    "El relevamiento abarcará la planta industrial, la barda y el área de escurrimiento hacia el arroyo, el cauce del arroyo La Mata, la zona costera de la desembocadura y el sector mar adentro. Incluirá análisis de suelo, aguas superficiales y subterráneas, calidad del aire, sedimentos, y flora y fauna terrestre, acuática y marina.",
-    "En paralelo, la empresa duplicó las cuadrillas de limpieza y saneamiento en la desembocadura y aguas arriba del cauce, coordinadas por Cleansea, firma habilitada por la Prefectura Naval Argentina. PECOM dijo que informará periódicamente los avances y que trabajará con las autoridades competentes."
-   ],
-   "arte": "petroleo",
-   "tema": "PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
