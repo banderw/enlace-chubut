@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "pecom-ingeniero-contaminantes-mar-adentro",
+   "fecha": "2026-12-16T22:06:33-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Un ingeniero químico advierte que los contaminantes de PECOM estarían mar adentro",
+   "bajada": "Propone ampliar los estudios en el Golfo San Jorge. Rada Tilly informó que el inventario de la planta suma 306 materiales.",
+   "cuerpo": [
+    "A dos semanas de la explosión y el incendio en la planta de PECOM, el ingeniero químico Carlos Luis do Nascimento planteó ampliar los estudios ambientales en el Golfo San Jorge. Por las corrientes, las mareas y la solubilidad de los compuestos, estimó que los contaminantes estarían hoy mar adentro y no en la costa, y propuso tomar muestras de arena a distintas profundidades y distancias.",
+    "Remarcó que las fichas técnicas describen cada producto por separado pero no qué ocurre cuando se mezclan y se exponen al fuego, por lo que consideró indispensable conocer qué productos y volúmenes había almacenados. Sobre los hidrocarburos hallados en la bajada 20 de Rada Tilly, dijo que podrían no estar vinculados al derrame.",
+    "El secretario de Ambiente de Rada Tilly, Hernán Marraco, confirmó que el inventario entregado a los laboratorios tiene 306 registros de materiales de uso petrolero, como biocidas, solventes e inhibidores de corrosión, y que se desconoce qué proporción se quemó o derramó. Anticipó un mapeo por áreas y reiteró la recomendación de no ingresar al mar hasta tener resultados."
+   ],
+   "arte": "mar",
+   "tema": "PECOM"
+  },
+  {
+   "id": "rawson-limpieza-ruta-interbalnearia",
+   "fecha": "2026-12-16T22:06:32-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson limpió la Ruta Interbalnearia y cerró caminos clandestinos usados para tirar basura",
+   "bajada": "El operativo retiró lavarropas, cocinas, termotanques y colchones de ambos márgenes de la ruta.",
+   "cuerpo": [
+    "La Dirección de Higiene Urbana de Rawson realizó una limpieza integral de los márgenes de la Ruta Interbalnearia y cerró caminos clandestinos que se usaban para arrojar residuos.",
+    "Se retiraron objetos voluminosos como lavarropas, cocinas, termotanques y colchones. El secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, explicó: \"Hemos limpiado toda la margen derecha e izquierda de la Ruta Interbalnearia y procedimos al cierre de algunos caminos clandestinos\", que también usaban algunos vecinos para ese fin.",
+    "El Municipio recordó que está prohibido tirar basura en ese sector, como indica la cartelería instalada, y pidió respetar los espacios comunes."
+   ],
+   "arte": "ruta",
+   "tema": "Ambiente"
+  },
+  {
+   "id": "madryn-final-colon-expectativa-entradas",
+   "fecha": "2026-12-16T22:06:31-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn vive la previa de la final por el ascenso con 24.000 entradas en venta",
+   "bajada": "Deportivo Madryn recibirá a Colón el sábado a las 14.30 en el \"Abel Sastre\" y, ante la falta de ventaja deportiva, un empate en los 90 minutos se definiría por penales.",
+   "cuerpo": [
+    "La ciudad espera con ansiedad el duelo de vuelta del Reducido, en el que el Aurinegro puede alcanzar el logro más importante de su historia centenaria. El plantel completa sus últimas prácticas por las mañanas en el Complejo Polideportivo Leopoldo Remussi y, según se prevé, el técnico Luis García repetiría por quinta vez consecutiva la formación que viene jugando desde la serie de cuartos de final ante Gimnasia de Jujuy.",
+    "La venta de entradas anticipadas marcha a buen ritmo en la sede del club y se espera un marco inédito, con el estadio lleno. Se pusieron a disposición 24.000 tickets y se sumó un punto de venta en pleno centro de Trelew: unas 150 se agotaron rápido y se habilitarán otras 400.",
+    "Si el partido termina igualado en los 90 minutos, el ascenso se definirá desde el punto penal. Hace décadas que un club patagónico no juega en Primera división: el último de Chubut fue Huracán de Comodoro Rivadavia, en 1976, y el último de la región, Cipolletti, en 1985."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
    "id": "sistema-lagunar-trelew-rawson-prohibido-ingreso",
    "fecha": "2026-12-16T21:07:09-03:00",
    "sec": "ultimas",
@@ -1298,51 +1343,6 @@
    ],
    "arte": "playa",
    "tema": "Incendio PECOM"
-  },
-  {
-   "id": "riesgo-pais-975-g20-inflacion",
-   "fecha": "2026-12-16T00:07:13-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nación",
-   "titulo": "El riesgo país bajó a unos 975 puntos tras la cumbre del G20 y el dato de inflación",
-   "bajada": "Los mercados reaccionaron bien a las reuniones de Caputo en Miami y a la inflación de noviembre, de 1,5%.",
-   "cuerpo": [
-    "El riesgo país retrocedió este martes hasta unos 975 puntos básicos, con rebote de los títulos públicos, tras las reuniones de alto nivel del presidente Javier Milei y del ministro de Economía, Luis Caputo, en la cumbre del G20 en Miami y la difusión del dato de inflación de noviembre, de 1,5%, informado por el INDEC.",
-    "En Wall Street, los ADR operaron mayormente en alza, con Banco Supervielle (+8,3%) y Central Puerto (+6,4%) a la cabeza, y el S&P Merval subió 2,6% en pesos.",
-    "Caputo se reunió con el secretario del Tesoro de Estados Unidos, Scott Bessent, para analizar la relación financiera bilateral y posibles mecanismos de respaldo, y celebró: «Excelente reunión. Más tarde daremos precisiones». También se reunió con el secretario de Energía, Chris Wright, para acelerar inversiones vinculadas con Vaca Muerta."
-   ],
-   "arte": "banco",
-   "tema": "Economía"
-  },
-  {
-   "id": "trelew-disparos-escuela-744-detenido",
-   "fecha": "2026-12-16T00:07:12-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Detuvieron a un hombre que disparó cerca de la Escuela 744 de Trelew",
-   "bajada": "Tras un allanamiento, la Policía secuestró una pistola calibre 9 milímetros que sería la usada en el episodio.",
-   "cuerpo": [
-    "Un hombre mayor de edad fue aprehendido este martes tras efectuar detonaciones con un arma de fuego en las inmediaciones de la Escuela N° 744 de Trelew. El episodio generó alarma entre los vecinos y un rápido despliegue policial.",
-    "Pasadas las 12:30, personal de la Subcomisaría Guayra y de la Comisaría Distrito Segunda acudió al lugar tras reiterados llamados al 911. Los propios vecinos señalaron al sospechoso, que fue detenido y quedó a disposición de la Justicia. En la escena se secuestraron tres vainas calibre 9x19 milímetros y una moto Corven blanca.",
-    "Durante la tarde se realizó un allanamiento en un domicilio donde el hombre habría descartado el arma. Allí se incautó una pistola calibre 9 milímetros, que quedó incorporada a la causa como la presunta usada en el hecho."
-   ],
-   "arte": "noche",
-   "tema": "Seguridad"
-  },
-  {
-   "id": "trelew-cuarto-gimnasio-municipal",
-   "fecha": "2026-12-16T00:07:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew proyecta un cuarto gimnasio municipal y gestionará los fondos",
-   "bajada": "El intendente Gerardo Merino dijo que el proyecto ya tiene planificación técnica, un render y un cálculo aproximado de inversión.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, confirmó que el Municipio tiene elaborado un proyecto para construir un cuarto gimnasio municipal y que comenzará a gestionar los recursos para concretarlo.",
-    "Entre las posibles ubicaciones mencionó el predio del Cedetre, en el sector este de la ciudad, aunque aclaró que todavía deben analizarse alternativas. La iniciativa fue desarrollada por la Secretaría de Desarrollo Urbano y responde, según explicó, al crecimiento de la actividad deportiva y a la necesidad de más espacio para entrenamientos y competencias locales, nacionales e internacionales.",
-    "Para el financiamiento, el jefe comunal indicó que buscará distintas vías, como el Plan Galina o aportes del Gobierno provincial. «Es un proyecto muy ambicioso», reconoció."
-   ],
-   "arte": "cancha",
-   "tema": "Deporte local"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
