@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "rotary-rawson-cena-cierre-2026",
+   "fecha": "2026-12-17T03:06:37-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Rotary Club de Rawson cerró el año con una cena y un balance de sus actividades",
+   "bajada": "En la Casa de la Amistad, su presidente repasó las acciones de 2026, entre ellas la entrega de unos 20.000 ladrillos de papel para calefacción.",
+   "cuerpo": [
+    "El Rotary Club de Rawson realizó en su sede, la Casa de la Amistad, la tradicional cena de despedida de año, en la que se hizo un balance de lo realizado en 2026. Participaron integrantes de la comisión directiva e invitados, entre ellos la asistente del gobernador de distrito, Elba Domínguez, y jóvenes del programa de intercambio estudiantil.",
+    "El presidente, José Chavez, detalló las acciones del año: la celebración del Día del Niño en Las Plumas, para la cual se elaboraron facturas en la cocina de la Unidad 6 del Servicio Penitenciario Federal, y la continuidad de la entrega de ladrillos de papel para calefacción, con unas 20.000 unidades. También mencionó el programa \"Toma la Voz\", que se desarrolló en tres establecimientos educativos de Rawson.",
+    "Luego una joven de intercambio proveniente de Brasil presentó su lugar de origen, su familia y su escuela, y se realizó el brindis por el año próximo."
+   ],
+   "arte": "ciudad",
+   "tema": "Rotary Rawson",
+   "lugar": "lado"
+  },
+  {
+   "id": "esquel-concejo-presupuesto-2027-viernes",
+   "fecha": "2026-12-17T03:06:36-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "El Concejo de Esquel votará el viernes el presupuesto 2027 y las ordenanzas tarifaria y tributaria",
+   "bajada": "La sesión será el 18 de diciembre desde las 8.30, una hora antes de lo habitual, por la extensión prevista del debate.",
+   "cuerpo": [
+    "El presidente del Concejo Deliberante de Esquel, Rubén Alvarez, confirmó que en la próxima sesión se pondrá a votación el presupuesto municipal 2027, junto con las ordenanzas tarifaria y tributaria.",
+    "El encuentro será este viernes 18 de diciembre a las 8.30, una hora antes del horario habitual, en el marco de la extensión del período ordinario de sesiones. Alvarez explicó que se prevé \"una jornada extensa debido a la complejidad y al tiempo que demandará el debate\" de las herramientas fiscales y presupuestarias.",
+    "Además, se sumará el tratamiento de asuntos particulares e iniciativas remitidas por el Departamento Ejecutivo Municipal que esperan análisis en el recinto.",
+    "La Comisión de Hacienda trabajó en el despacho correspondiente, con el objetivo de que el proyecto llegue en condiciones de ser debatido y votado durante la sesión."
+   ],
+   "arte": "ciudad",
+   "tema": "Presupuesto municipal",
+   "lugar": "lead"
+  },
+  {
    "id": "ima-rawson-cierre-areas-especiales",
    "fecha": "2026-12-17T02:06:31-03:00",
    "sec": "ultimas",
@@ -261,8 +294,7 @@
     "La realización de las tareas depende de las condiciones climáticas y en algunos sectores de la ciudad el corte podría extenderse hasta las 8, hasta completar las maniobras para restablecer el servicio. La cooperativa pidió tomar los recaudos necesarios para minimizar los inconvenientes."
    ],
    "arte": "noche",
-   "tema": "Cortes de luz",
-   "lugar": "lado"
+   "tema": "Cortes de luz"
   },
   {
    "id": "torres-reeleccion-despierta-chubut-legislatura",
@@ -278,8 +310,7 @@
     "Sobre la relación con la administración nacional, valoró el rol de Diego Santilli para destrabar la garantía soberana del acueducto de Comodoro Rivadavia y agilizar proyectos del RIGI por US$ 100 millones, aunque reclamó el traspaso de tramos de rutas nacionales. También destacó la Subzona Franca, con exención de impuestos provinciales y municipales."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lead"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "pecom-ingeniero-contaminantes-mar-adentro",
@@ -1318,35 +1349,6 @@
    ],
    "arte": "banco",
    "tema": "Aguinaldo"
-  },
-  {
-   "id": "esquel-unpsjb-taccetta-agenda-2027",
-   "fecha": "2026-12-16T06:06:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel y la UNPSJB acuerdan sostener una agenda de trabajo conjunta para 2027",
-   "bajada": "El intendente Matías Taccetta recibió a la delegada zonal de la Universidad de la Patagonia San Juan Bosco, María de las Nieves González, para analizar nuevos proyectos de cooperación.",
-   "cuerpo": [
-    "La delegada zonal de la Universidad Nacional de la Patagonia San Juan Bosco, la abogada María de las Nieves González, se reunió con el intendente de Esquel, Matías Taccetta. Repasaron las actividades que ambas instituciones desarrollan en conjunto y coincidieron en darles continuidad.",
-    "Entre los temas centrales estuvo la necesidad de seguir difundiendo la oferta académica de la Sede Esquel, para acercar las carreras a más vecinos, en especial a los jóvenes que están definiendo su futuro educativo y profesional. También plantearon avanzar en acciones que acompañen el crecimiento de la universidad y mejoren sus condiciones de funcionamiento.",
-    "Ambas partes remarcaron que una universidad pública activa y vinculada con las necesidades de la ciudad es una herramienta clave para el desarrollo educativo, social y cultural de Esquel, y ratificaron la importancia de sostener una agenda compartida durante 2027."
-   ],
-   "arte": "escuela",
-   "tema": "Universidad"
-  },
-  {
-   "id": "rawson-ornamentacion-navidena-plaza-municipalidad",
-   "fecha": "2026-12-16T05:06:35-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson ya muestra su ornamentación navideña en la plaza central y la Municipalidad",
-   "bajada": "Luces cálidas, moños rojos y un túnel luminoso cambiaron la postal del centro de la capital provincial.",
-   "cuerpo": [
-    "Rawson comenzó a lucir su ambientación navideña con luces en la plaza Guillermo Rawson y en el frente de la Municipalidad. La fachada del Palacio Municipal se ilumina con luces cálidas, grandes moños rojos y un árbol navideño en uno de los accesos.",
-    "En la plaza, el principal atractivo es una estructura en forma de túnel cubierta de pequeñas luces, con guirnaldas verdes, esferas doradas y rojas y un gran moño en la parte superior, integrada a los árboles y senderos del paseo céntrico."
-   ],
-   "arte": "noche",
-   "tema": "Navidad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

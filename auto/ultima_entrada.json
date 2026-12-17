@@ -1,48 +1,49 @@
 {
  "notas": [
   {
-   "id": "baudes-cuento-infantil-espana",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Cultura",
-   "titulo": "Un escritor de Rawson publicó en España su cuento infantil \"La hormiga, la abeja obrera y el zángano\"",
-   "bajada": "Jorge Baudés fue finalista de un concurso literario internacional y una editorial de Sevilla editó su obra en formato libro.",
+   "id": "esquel-concejo-presupuesto-2027-viernes",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Presupuesto municipal",
+   "lugar": "lead",
+   "titulo": "El Concejo de Esquel votará el viernes el presupuesto 2027 y las ordenanzas tarifaria y tributaria",
+   "bajada": "La sesión será el 18 de diciembre desde las 8.30, una hora antes de lo habitual, por la extensión prevista del debate.",
    "cuerpo": [
-    "El escritor rawsense Jorge Baudés sumó una nueva experiencia internacional: la editorial sevillana Babidi-Bú Libros, especializada en literatura infantil y juvenil, publicó su cuento \"La hormiga, la abeja obrera y el zángano\", que había resultado finalista de un certamen organizado por la propia casa editora.",
-    "El relato gira en torno al respeto por la identidad y la magia de compartir. El ejemplar impreso ya llegó desde España y está en manos de su autor. Además, la obra será incluida en la revista Sapos y Princesas, una publicación mensual que acompaña al diario español El Mundo, lo que ampliará su difusión entre lectores y familias.",
-    "Es la segunda participación de Baudés en certámenes literarios europeos. Antes había sido finalista en el concurso de microrelatos Javier Tomeo, en Aragón, con \"Puntos de Vista\", publicado en febrero de 2026 en la revista Cultura y Compromiso; entonces fue el único representante argentino seleccionado."
+    "El presidente del Concejo Deliberante de Esquel, Rubén Alvarez, confirmó que en la próxima sesión se pondrá a votación el presupuesto municipal 2027, junto con las ordenanzas tarifaria y tributaria.",
+    "El encuentro será este viernes 18 de diciembre a las 8.30, una hora antes del horario habitual, en el marco de la extensión del período ordinario de sesiones. Alvarez explicó que se prevé \"una jornada extensa debido a la complejidad y al tiempo que demandará el debate\" de las herramientas fiscales y presupuestarias.",
+    "Además, se sumará el tratamiento de asuntos particulares e iniciativas remitidas por el Departamento Ejecutivo Municipal que esperan análisis en el recinto.",
+    "La Comisión de Hacienda trabajó en el despacho correspondiente, con el objetivo de que el proyecto llegue en condiciones de ser debatido y votado durante la sesión."
    ],
-   "foto": null,
+   "foto": "esquel",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "escuela",
-   "origen": "https://www.diariojornada.com.ar/428936/espectaculos/publican_un_cuento_infantil_de_jorge_baudes_en_espana"
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-16-21-11-0-este-viernes-se-trata-el-presupuesto-2027-en-el-concejo-deliberante"
   },
   {
-   "id": "ima-rawson-cierre-areas-especiales",
+   "id": "rotary-rawson-cena-cierre-2026",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Educación",
-   "titulo": "El IMA de Rawson cerró el ciclo 2026 de sus áreas especiales y de extensión horaria",
-   "bajada": "La escuela realizó una jornada de arte y expresión con estudiantes, familias, docentes y equipos directivos.",
+   "tema": "Rotary Rawson",
+   "lugar": "lado",
+   "titulo": "El Rotary Club de Rawson cerró el año con una cena y un balance de sus actividades",
+   "bajada": "En la Casa de la Amistad, su presidente repasó las acciones de 2026, entre ellas la entrega de unos 20.000 ladrillos de papel para calefacción.",
    "cuerpo": [
-    "El IMA de Rawson vivió una jornada de color, arte y creatividad con el cierre del ciclo 2026 de las áreas especiales y de extensión horaria.",
-    "En los espacios de extensión horaria, los estudiantes participaron de actividades pedagógicas lúdicas que fortalecen la autonomía y las habilidades. Hubo trabajos en inglés, informática, cocina, música y arte, en los niveles inicial y primario, con protagonismo de los chicos, las familias, los docentes y los equipos directivos."
+    "El Rotary Club de Rawson realizó en su sede, la Casa de la Amistad, la tradicional cena de despedida de año, en la que se hizo un balance de lo realizado en 2026. Participaron integrantes de la comisión directiva e invitados, entre ellos la asistente del gobernador de distrito, Elba Domínguez, y jóvenes del programa de intercambio estudiantil.",
+    "El presidente, José Chavez, detalló las acciones del año: la celebración del Día del Niño en Las Plumas, para la cual se elaboraron facturas en la cocina de la Unidad 6 del Servicio Penitenciario Federal, y la continuidad de la entrega de ladrillos de papel para calefacción, con unas 20.000 unidades. También mencionó el programa \"Toma la Voz\", que se desarrolló en tres establecimientos educativos de Rawson.",
+    "Luego una joven de intercambio proveniente de Brasil presentó su lugar de origen, su familia y su escuela, y se realizó el brindis por el año próximo."
    ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-21-13-0-el-ima-realizo-el-cierre-de-ano-de-las-areas-especiales-y-de-extension-horaria"
+   "foto": "reunion",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-16-21-11-0-el-rotary-club-de-rawson-cerro-con-una-cena-sus-actividades-del-2026"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428882/economia/la_uia_se_diferencia_de_milei_y_pide_fortalecer_el_mercosur",
-  "https://www.diariojornada.com.ar/428884/economia/retrocede_el_riesgo_pais_luego_del_respaldo_financiero_de_bessent",
-  "https://www.diariojornada.com.ar/428897/economia/el_inta_suprimio_24_dependencias_y_creo_otra_gerencia_",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-17-1-23-0-la-china-suarez-y-mauro-icardi-anunciaron-que-esperan-su-primer-hijo",
-  "https://www.elchubut.com.ar/rawson/2026-12-16-21-14-0-avanza-el-adoquinado-en-el-anfiteatro-de-playa-union",
-  "https://www.elchubut.com.ar/rawson/2026-12-16-21-12-0-ambiente-va-a-tu-barrio-cierra-el-ano-en-el-area-21",
-  "https://cholilaonline.ar/2026/12/salarios-en-argentina-pierden-inflacion-octubre.html",
-  "https://cholilaonline.ar/2026/12/cierre-de-empresas-en-argentina-piso-desde-2007.html",
-  "https://cholilaonline.ar/2026/12/empleo-formal-en-argentina-caida-salarios-octubre.html",
-  "https://cholilaonline.ar/2026/12/calendario-anses-17-diciembre-2026-dni-jubilaciones-auh-asignaciones-progresar.html"
+  "https://www.diariojornada.com.ar/428888/espectaculos/un_corto_dirigido_por_un_argentino_preseleccionado_para_los_oscar",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-17-1-59-0-masterchef-celebrity-grego-ressello-fue-el-nuevo-eliminado-de-las-cocinas",
+  "https://www.elchubut.com.ar/regionales/2026-12-16-21-15-0-la-cicech-destaco-propuestas-de-la-ordenanza-tarifaria-en-trelew",
+  "https://cholilaonline.ar/2026/12/ciccra-consumo-carne-vacuna-cayo-44-4-kilos-habitante-ano-nivel-mas-bajo-2005.html",
+  "https://cholilaonline.ar/2026/12/golpe-judicial-por-el-rulo-cambiario-sigue-la-causa-contra-piccirillo.html",
+  "https://cholilaonline.ar/2026/12/argentina-lng-adjudico-mcdermott-ingenieria-planta-punta-colorada-movimiento-suelo-febrero-marzo.html",
+  "https://cholilaonline.ar/2026/12/ypf-record-vaca-muerta-pozo-8689-metros-rama-lateral-5264-metros.html"
  ]
 }
