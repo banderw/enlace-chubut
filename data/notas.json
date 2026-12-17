@@ -77,6 +77,64 @@
  ],
  "notas": [
   {
+   "id": "hospital-gaiman-desfibrilador-ambulancia",
+   "fecha": "2026-12-17T06:06:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Gaiman",
+   "titulo": "El Hospital de Gaiman compró un desfibrilador para su ambulancia",
+   "bajada": "El equipo se adquirió con fondos propios del hospital, provenientes del arancelamiento hospitalario.",
+   "cuerpo": [
+    "El Hospital de Gaiman incorporó un desfibrilador externo automático (DEA) que quedará en la ambulancia del nosocomio, para atender situaciones de emergencia.",
+    "La compra se hizo con recursos propios de la institución, provenientes del arancelamiento hospitalario: los ingresos que genera el cobro de ciertas prestaciones se reinvierten en equipamiento, infraestructura y calidad de atención.",
+    "Desde el hospital destacaron que el equipo será un recurso fundamental para las emergencias cardiovasculares y fortalecerá la asistencia prehospitalaria y la seguridad de los pacientes."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "escuela-787-planta-corradi-vecinal",
+   "fecha": "2026-12-17T06:06:23-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "La Escuela 787 donó plantas a la vecinal del barrio Corradi",
+   "bajada": "Las plantas y plantines salieron de la huerta agroecológica de la escuela y se repartieron entre los vecinos.",
+   "cuerpo": [
+    "La Asociación Vecinal del barrio Corradi realizó una «suelta de plantas»: entregó plantas y plantines a los vecinos que se acercaron a la sede barrial. Los ejemplares fueron donados por la Escuela 787 «Padre Lucio Sabatti».",
+    "El establecimiento, ubicado frente a la estación experimental del INTA, tiene alumnos que viven en Corradi. Las plantas se produjeron durante el año en el taller «Huerta Agroecológica», dentro del espacio «Producción Vegetal», y los vecinalistas las compartieron con los vecinos presentes."
+   ],
+   "arte": "valle",
+   "tema": "Educación"
+  },
+  {
+   "id": "escuela-751-trelew-promocion-2026",
+   "fecha": "2026-12-17T06:06:22-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "La Escuela 751 de Trelew despidió a su Promoción 2026",
+   "bajada": "El acto académico se hizo en el gimnasio del colegio, colmado de familias y estudiantes.",
+   "cuerpo": [
+    "La Escuela Nro 751, ex Comercial 1 de Trelew, despidió a los egresados de la Promoción 2026 en un acto académico realizado en el gimnasio del establecimiento, ubicado en 25 de Mayo y Ramón y Cajal.",
+    "Hubo ceremonia de cambio de abanderados y escoltas, reconocimientos, entrega de certificados y elección de los mejores compañeros."
+   ],
+   "arte": "escuela",
+   "tema": "Fin de clases"
+  },
+  {
+   "id": "legislatura-fondo-editorial-2026-siete-obras",
+   "fecha": "2026-12-17T06:06:21-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "La Legislatura evalúa siete obras del Fondo Editorial Permanente 2026",
+   "bajada": "El jurado comenzó el análisis de los trabajos presentados en la categoría «Investigación e innovación».",
+   "cuerpo": [
+    "La Legislatura del Chubut inició la evaluación de las obras de la edición 2026 del Fondo Editorial Permanente, una iniciativa creada por la Ley I Nro 329 para fomentar la producción intelectual y la publicación de obras inéditas de autores vinculados a la provincia.",
+    "Tras cerrar la inscripción el viernes 11 de diciembre, el jurado tuvo su primera reunión. Se recibieron nueve trabajos, todos bajo seudónimo como establece la ley, y siete cumplieron los requisitos del reglamento; los otros dos fueron desestimados.",
+    "El Comité Evaluador analizará ahora las obras admitidas y elegirá la que será premiada con su edición integral, que incluye diseño, corrección, impresión y encuadernación."
+   ],
+   "arte": "ciudad",
+   "tema": "Legislatura"
+  },
+  {
    "id": "choque-trelew-rawson-corrientes-lesionada",
    "fecha": "2026-12-17T05:06:33-03:00",
    "sec": "policiales",
@@ -1290,66 +1348,6 @@
    ],
    "arte": "humo",
    "tema": "Bomberos voluntarios"
-  },
-  {
-   "id": "celebrity-equinox-madryn-escala",
-   "fecha": "2026-12-16T08:07:22-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Celebrity Equinox llega a Madryn, la primera de siete escalas previstas hasta marzo",
-   "bajada": "El crucero de 317 metros permanecerá nueve horas en el puerto este miércoles.",
-   "cuerpo": [
-    "El Celebrity Equinox, un crucero de bandera maltesa y 317 metros de largo, tiene prevista una escala de nueve horas en Puerto Madryn este miércoles 16 de diciembre. Llega desde Punta Arenas, Chile, y a las 17:30 zarpa hacia Punta del Este, Uruguay.",
-    "El cronograma portuario estima unos 2.800 pasajeros y 1.200 tripulantes por visita. Si se cumplen las siete escalas previstas hasta marzo de 2027, el movimiento rondaría las 28.000 personas.",
-    "Volverá el miércoles 30 de diciembre; las siguientes visitas están previstas para el 13 y el 27 de enero, el 10 y el 24 de febrero y el 10 de marzo."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
-  },
-  {
-   "id": "aluar-servicoop-agua-respuesta",
-   "fecha": "2026-12-16T08:07:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Aluar respondió a Servicoop: dice que dejó de consumir 1,5 millones de litros diarios de agua de la red",
-   "bajada": "La empresa contestó la solicitada de la cooperativa y cuestionó el costo del servicio y el destino de sus ingresos.",
-   "cuerpo": [
-    "Aluar respondió a la solicitada que publicó Servicoop, que preguntaba dónde estaba el agua que la empresa había anunciado que liberaría para 1.500 familias. Según la firma, desde noviembre ya no consume un millón y medio de litros diarios de la red: «Es simple confirmarlo con los medidores de la cooperativa. Ese volumen adicional YA ESTÁ todos los días a disposición de Servicoop».",
-    "La empresa explicó que invirtió más de 8 millones de dólares en una planta desalinizadora propia por la falta de infraestructura que, afirmó, la cooperativa como concesionaria nunca atendió. Agregó que el proyecto se inició hace más de cinco años, con plan público y habilitaciones en regla.",
-    "Aluar también cuestionó la tarifa y la gestión del servicio: preguntó por qué Madryn tiene el agua más cara del país y aun así no alcanza, por qué la empresa paga una tarifa cinco veces más alta que el resto de los usuarios y en qué gasta Servicoop lo que cobra a sus socios."
-   ],
-   "arte": "ciudad",
-   "tema": "Agua en Madryn"
-  },
-  {
-   "id": "tango-toro-campeon-mundo-hereford",
-   "fecha": "2026-12-16T08:07:20-03:00",
-   "sec": "ultimas",
-   "ciudad": "Sarmiento",
-   "titulo": "Tango, el toro Hereford nacido en Sarmiento, fue campeón del mundo",
-   "bajada": "El reproductor logró 10 puntos en la final internacional y superó a los representantes de Dinamarca y Nueva Zelanda.",
-   "cuerpo": [
-    "Tango, un toro Hereford nacido en Sarmiento en diciembre de 2023, se consagró Champion of the World 2026, un certamen internacional en el que ningún reproductor argentino de la raza había conseguido hasta ahora el primer puesto. Los resultados se difundieron el lunes 14 de diciembre: obtuvo la medalla de oro con 10 puntos, seguido por Dinamarca con 7 y Nueva Zelanda con 3. Tres de los cuatro jurados votaron por el ejemplar argentino.",
-    "Fue criado en Cabaña San Marón, en Espartillar, provincia de Buenos Aires, y ya había sido Gran Campeón Macho Hereford en la Exposición Rural de Palermo.",
-    "Juan Gabriel Seleme, responsable de la cabaña, contó que ya venden dosis de semen a Uruguay. Dijo que el gran cambio para el establecimiento fue ganar en Palermo en julio: «Palermo nos cambió realmente»."
-   ],
-   "arte": "meseta",
-   "tema": "Campo"
-  },
-  {
-   "id": "gimnasia-bigua-bcla-triunfo",
-   "fecha": "2026-12-16T08:07:19-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Gimnasia venció a Biguá y cerró invicto su primera ventana en la Champions League Américas",
-   "bajada": "El equipo de Comodoro Rivadavia ganó 74-69 en Paysandú y sumó su segundo triunfo en el Grupo C.",
-   "cuerpo": [
-    "Gimnasia y Esgrima de Comodoro Rivadavia derrotó a Biguá de Uruguay por 74-69 en el estadio 8 de Junio de Paysandú, por la Basketball Champions League Américas. Con dos victorias, completó su participación en la primera ventana del Grupo C.",
-    "Emiliano Toretta fue el máximo anotador del Verde con 17 puntos, seguido por Cisneros con 15 y Dato con 14. En Biguá se destacó Donald Sims, con 29.",
-    "El conjunto dirigido por Pablo Favarel arrancó con gran efectividad y ganó el primer cuarto 30-21. Biguá reaccionó con un parcial de 20-8 en el segundo período y se fue al descanso arriba por 41-38. El tercer cuarto fue para Gimnasia (15-14), aunque llegó al cierre abajo por 56-55, y en los últimos diez minutos se quedó con el triunfo."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
