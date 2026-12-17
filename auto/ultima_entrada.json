@@ -1,106 +1,116 @@
 {
  "notas": [
   {
-   "id": "comodoro-allanamientos-armas-cocaina",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Allanamientos",
-   "titulo": "Allanamientos en Comodoro: secuestraron tres pistolas, una camioneta y cocaína",
-   "bajada": "Los procedimientos se hicieron por un ataque a tiros contra una vivienda del barrio René Favaloro ocurrido el 9 de diciembre.",
+   "id": "gen-caneo-candidato-gobernador",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "El Partido GEN llevaría al radical Gabriel Caneo como candidato a gobernador",
+   "bajada": "La lista \"Generación para un Encuentro Chubutense\" fue la única inscripta para las internas del partido y su referente sería Caneo, de cara a las elecciones del 21 de marzo de 2027.",
    "cuerpo": [
-    "La Policía del Chubut realizó este miércoles tres allanamientos y el registro de un vehículo en distintos sectores de Comodoro Rivadavia. Las diligencias estuvieron a cargo de la División Policial de Investigaciones, con apoyo del GEOP y de la División de Drogas Peligrosas.",
-    "Las medidas se originaron en un hecho del 9 de diciembre, cuando se efectuaron disparos de arma de fuego contra una vivienda del barrio René Favaloro. Tras tareas de investigación y con intervención del Ministerio Público Fiscal, se pidieron las órdenes judiciales.",
-    "Se secuestraron tres pistolas calibre 9 milímetros, municiones de distintos calibres, cargadores y una camioneta Ford Ranger que habría sido usada por los presuntos autores. En el vehículo también había envoltorios con una sustancia que las pruebas de campo identificaron como clorhidrato de cocaína, por lo que se dio intervención a la Justicia Federal.",
-    "La investigación continúa bajo la dirección de la Fiscalía para determinar las responsabilidades de los involucrados."
+    "El Partido GEN Distrito Chubut informó que el dirigente radical Gabriel Caneo sería su candidato a gobernador para las elecciones provinciales del 21 de marzo de 2027. La definición se conoció al cerrar el plazo para retirar la documentación necesaria para participar de las internas partidarias.",
+    "Según la Junta Electoral Provincial del partido, solo se presentó la lista \"Generación para un Encuentro Chubutense\". Todavía resta la presentación de los listados con las candidaturas y la documentación respaldatoria, tal como lo establece el reglamento electoral.",
+    "Una vez formalizadas las postulaciones, la Junta Electoral deberá verificar la documentación y proclamar a quienes representarán al espacio. Las candidaturas incluirán cargos provinciales, municipales, comunales y representantes ante el Consejo de la Magistratura."
    ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-17-10-9-0-allanamientos-en-comodoro-la-policia-secuestro-armas-de-fuego-municiones-y-cocaina"
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-17-11-33-0-el-partido-gen-chubut-presentara-al-radical-gabriel-caneo-como-candidato-a-gobernador"
   },
   {
-   "id": "colon-llega-trelew-final-madryn",
+   "id": "madryn-simulacro-emergencia-costera-21-dic",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Simulacro",
+   "titulo": "Puerto Madryn hará un simulacro de emergencia costera el lunes 21 cerca del Ecocentro",
+   "bajada": "El ejercicio, coordinado por Protección Civil, será a las 16 y pide a los vecinos no alarmarse por el despliegue de móviles.",
+   "cuerpo": [
+    "Puerto Madryn realizará el lunes 21 de diciembre, a las 16, un simulacro de emergencia costera en las inmediaciones del Ecocentro. Estará coordinado por la Dirección de Protección Civil y consistirá en activar una alerta para convocar a las instituciones de primera respuesta, que usarán las vías de evacuación sanitaria previamente diagramadas.",
+    "El objetivo es evaluar los tiempos de respuesta, analizar la eficacia de los protocolos internos de cada organismo y fortalecer el trabajo articulado. Participarán la Prefectura Naval Argentina, el Hospital Subzonal \"Dr. Andrés Ísola\", la Policía del Chubut, Bomberos Voluntarios, el Cuerpo de Guardavidas, Tránsito y Transporte y Control Urbano.",
+    "Se solicitó a la comunidad no alarmarse ante el despliegue, ya que es una práctica programada, y a los conductores que circulen por la zona, extremar la precaución y respetar las indicaciones de Tránsito y Policía."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": "costa",
+   "arte": "mar",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-11-9-0-se-realizara-un-simulacro-de-emergencia-costero"
+  },
+  {
+   "id": "trelew-recova-paseo-comercial",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Obras en Trelew",
+   "titulo": "La Recova de Trelew tendrá un paseo comercial con diez locales y una plaza seca",
+   "bajada": "El proyecto privado busca recuperar el espacio para uso público y prevé entre 18 y 24 meses de obra.",
+   "cuerpo": [
+    "La histórica Recova de Trelew tendrá una nueva etapa con un proyecto arquitectónico que la convertirá en un paseo comercial de uso público. Prevé diez locales, una plaza seca y un sector de estacionamiento, en una zona de la ciudad en crecimiento.",
+    "El arquitecto Martín De Michelis, del estudio Del Sur Arquitectura, explicó que la idea nació de la propuesta de un inversor y que busca que el espacio \"vuelva a ser de uso público\". Los locales, con entrepiso, tendrán entre 160 y 205 metros cuadrados; ya hay varios adquiridos y quedan disponibles algunos de los centrales.",
+    "La plaza seca funcionará además como estacionamiento, para evitar que los autos se detengan sobre la calzada. La obra está en sus primeras etapas, con el replanteo y las estructuras iniciales, y el plazo estimado de finalización es de entre 18 y 24 meses. El profesional anticipó un avance visible \"en las próximas semanas\"."
+   ],
+   "foto": "obra",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/la-recova-de-trelew-tendra-una-nueva-vida-con-un-paseo-comercial/"
+  },
+  {
+   "id": "madryn-ultimas-10-mil-entradas-final",
    "sec": "deportes",
    "ciudad": "Puerto Madryn",
    "tema": "Final por el ascenso",
-   "titulo": "Colón llegará el viernes a Madryn y se alojará en Trelew antes de la revancha",
-   "bajada": "El plantel de Iván Delfino viajará en vuelo chárter desde Santa Fe y repetirá una rutina que le dio resultado el año pasado.",
+   "titulo": "Deportivo Madryn puso a la venta las últimas 10 mil entradas para la final ante Colón",
+   "bajada": "Corresponden a los sectores Norte y Oeste; el presidente Ricardo Sastre espera agotarlas antes del sábado.",
    "cuerpo": [
-    "Colón de Santa Fe partirá el viernes a las 12.30 en un vuelo chárter y aterrizará alrededor de las 14 en el aeropuerto El Tehuelche de Puerto Madryn. Desde allí se trasladará a Trelew, donde esperará la revancha de la final del Reducido ante Deportivo Madryn, el sábado.",
-    "La elección de Trelew responde a una cábala del entrenador Iván Delfino: el año pasado, al frente de Estudiantes de Río Cuarto, se concentró en esa ciudad antes de enfrentar a Deportivo Madryn y terminó clasificando.",
-    "Delfino llegó a Colón en la fecha 24 y atraviesa una racha de 13 partidos sin derrotas. Como visitante, el equipo jugó 20 partidos en el torneo, con seis victorias, ocho empates y seis derrotas, con 18 goles a favor y 18 en contra."
+    "Deportivo Madryn habilitó las últimas 10 mil entradas para el partido decisivo del sábado ante Colón. Según el presidente del club, Ricardo Sastre, corresponden a los sectores Norte y Oeste y la venta sigue a buen ritmo: imagina que estarán agotadas antes del encuentro.",
+    "Sastre dijo tener \"sensaciones encontradas\" ante la final y valoró al árbitro designado, Arasa, como \"de primera\". También anticipó un operativo de seguridad \"pocas veces visto\", con efectivos adicionales."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "foto": "hinchada",
    "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-10-19-0-colon-llegara-este-viernes-y-se-instalara-en-trelew-por-cabala"
+   "origen": "https://canal12web.com/se-pusieron-a-la-venta-las-ultimas-10-mil-entradas-para-la-final-ante-colon/"
   },
   {
-   "id": "madryn-transpa-termino-mantenimiento",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cortes de energía",
-   "titulo": "Terminó el mantenimiento de Transpa y se normalizó la energía en Madryn",
-   "bajada": "Los trabajos finalizaron un día antes de lo previsto, por lo que no habrá cortes este jueves.",
-   "cuerpo": [
-    "Las tareas de mantenimiento de Transpa concluyeron en dos días, uno menos de lo planificado, y el servicio eléctrico quedó normalizado ayer a las 20:30. Hubo cortes simultáneos en las zonas norte, oeste y sur de la ciudad.",
-    "Francisco Rodríguez, gerente del servicio eléctrico de Servicoop, explicó que hubo coordinación permanente con Transpa para repartir los cortes en toda la comunidad. El orden se fue definiendo según la temperatura y la demanda, y por el clima debió ampliarse la cantidad de zonas afectadas a la vez.",
-    "El trabajo se hizo sobre el conmutador bajo carga de un transformador, una tarea de unas 12 horas que obliga a sacar la máquina de servicio. Mientras tanto, la ciudad se abasteció con un solo transformador y se aplicaron cortes rotativos para evitar un apagón masivo.",
-    "Rodríguez agregó que era una tarea que se venía pidiendo pero se había postergado. Servicoop aprovechó para hacer mantenimiento en el Distribuidor Norte 2."
-   ],
-   "foto": "energia",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-11-0-0-transpa-finalizo-con-las-tareas-de-mantenimiento-y-se-normalizo-el-servicio-de-energia-en-la-ciudad"
-  },
-  {
-   "id": "rawson-convocatoria-artistas-playa-union",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "tema": "Temporada de verano",
-   "titulo": "Rawson convoca a músicos para la temporada de verano en Playa Unión",
-   "bajada": "La inscripción es online y está abierta a artistas de cualquier género y estilo.",
-   "cuerpo": [
-    "La Municipalidad de Rawson abrió una convocatoria para músicos que quieran sumarse a las actividades y eventos de la temporada de verano 2026/2027 en Playa Unión. La propuesta es impulsada por la Secretaría de Educación, Cultura y Recreación.",
-    "Pueden anotarse artistas de cualquier género y estilo completando el formulario web habilitado para la inscripción.",
-    "Con esta iniciativa, la ciudad empieza a armar su agenda cultural estival e incorpora el talento local a la programación que acompañará la temporada turística."
-   ],
-   "foto": "playa",
-   "foto_archivo": "auto/fotos_candidatas/playa-union.jpg",
-   "arte": "playa",
-   "origen": "https://canal12web.com/playa-union-convoca-a-artistas-musicales-para-participar-de-la-temporada-de-verano-2026-2027/"
-  },
-  {
-   "id": "comodoro-detenido-comercio-heladeras",
-   "sec": "policiales",
+   "id": "comodoro-observatorio-oceanografico-boyas-2027",
+   "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales",
-   "titulo": "Comodoro: la Policía halló a un hombre escondido en un comercio donde entró a robar",
-   "bajada": "Un hombre de 42 años con antecedentes quedó detenido en el barrio Ceferino.",
+   "tema": "Observatorio oceanográfico",
+   "titulo": "El Observatorio Oceanográfico del Golfo San Jorge sumará sensores y una segunda boya en 2027",
+   "bajada": "Comodoro Conocimiento, la UNPSJB y el IIDEPyS hicieron el balance del año y trazaron la agenda del próximo.",
    "cuerpo": [
-    "Un hombre de 42 años fue detenido en la madrugada del miércoles tras ingresar por la fuerza a un comercio de avenida Rivadavia y Tabaré, en el barrio Ceferino de Comodoro Rivadavia. Efectivos de la Comisaría Cuarta acudieron a las 2:55 por un aviso del Centro de Monitoreo.",
-    "El local estaba cerrado pero tenía el vidrio de una ventana lateral roto. Con el dueño presente, los policías entraron y encontraron al sospechoso, que fue aprehendido de inmediato.",
-    "Detrás de las heladeras había un bolso con cigarrillos, bebidas y productos de higiene que presuntamente estaban preparados para llevarse. En el baño, sobre el cielo raso, hallaron dinero en efectivo.",
-    "Según el informe policial, el hombre tiene amplios antecedentes penales y quedó alojado en la Comisaría Cuarta."
+    "En la UNPSJB se realizó el encuentro de cierre de año del Observatorio Oceanográfico del Golfo San Jorge, impulsado por el Municipio a través de Comodoro Conocimiento junto con el IIDEPyS (CONICET–UNPSJB) y la Administración Portuaria. Se repasó lo hecho en 2026 y se proyectó volver al mar con nuevos sensores en la boya y sumar una segunda boya operativa, en reparación y prevista para mediados de 2027.",
+    "El presidente de Comodoro Conocimiento, Rubén Zárate, destacó que el observatorio \"permite generar información sobre nuestros recursos marinos y contar con herramientas para la toma de decisiones\". Para 2027 se prevé diseñar el Sistema Integrado de Gestión de Riesgos (SIGRAT) e incorporar a la Prefectura, la Armada, empresas y organizaciones civiles.",
+    "La idea del observatorio nació en 2011 y se retomó en 2023. Desde entonces se reacondicionaron equipos y se armó la serie de datos oceanográficos más extensa del golfo; hoy cuenta con dos boyas, estaciones en Caleta Córdova y acuerdos con la UNPSJB, el IIDEPyS, la Administración Portuaria y la CONAE, además de integrar la red ROMA."
    ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/chubut-entro-a-robar-en-un-comercio-y-la-policia-lo-encontro-escondido-entre-las-heladeras/"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "foto": "puerto",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/golpe-al-mar-en-comodoro-mas-boyas-y-datos-clave-para-2027.html"
+  },
+  {
+   "id": "trelew-filas-ocho-puestos-laborales",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Empleo",
+   "titulo": "Largas filas en Trelew para cubrir ocho puestos en un local mayorista",
+   "bajada": "Los postulantes superaron ampliamente la oferta y dejaron a la vista la necesidad laboral en la zona.",
+   "cuerpo": [
+    "Pese al calor de la tarde del miércoles, muchas personas se acercaron a Fontana y España, en Trelew, para dejar su currículum. La fila llegó a media cuadra sobre Fontana y luego se reacomodó sobre España para evitar el sol de frente.",
+    "En ese lugar se instalará un mayorista de ropa femenina que necesita cubrir ocho puestos. Los interesados superaron ampliamente esa cantidad."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "foto": "trabajadores",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/428964/economia/largas_filas_por_ocho_puestos_laborales"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428953/magazine/arribaron_a_ezeiza_los_dos_primeros_helicopteros_black_hawk",
-  "https://www.diariojornada.com.ar/428948/politica/la_cgt_realizara_un_paro_de_cuatro_horas_el_lunes",
-  "https://www.diariojornada.com.ar/428947/politica/caputo_admitio_que_fue_un_trimestre_flojo",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-10-32-0-un-hombre-quedo-detenido-por-intentar-quemar-viva-a-su-pareja-en-aldea-blancuntre",
-  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-secuestraron-45-semillas-de-cannabis-durante-un-control-policial/",
-  "https://www.madrynahora.com/puerto-madryn/homicidio-en-puerto-madryn-investigan-el-vinculo-entre-uno-de-los-acusados-y-la-victima/",
-  "https://www.madrynahora.com/argentina/muerte-de-denisse-aguero-autorizaron-que-los-adolescentes-detenidos-pasen-navidad-y-ano-nuevo-en-familia/",
-  "https://canal12web.com/chubut-insistira-a-nacion-que-le-transfiera-las-rutas-3-y-25-para-arreglarlas/",
-  "https://canal12web.com/tragedia-en-brasil-un-micro-con-53-turistas-argentinos-choco-contra-un-camion-y-murieron-dos-personas/",
-  "https://cholilaonline.ar/2026/12/pecom-sumo-erm-evaluar-cinco-zonas-comodoro-duplico-cuadrillas-arroyo-la-mata.html",
-  "https://cholilaonline.ar/2026/12/impactante-arribo-a-ezeiza-llegaron-los-black-hawk-del-ejercito.html",
-  "https://cholilaonline.ar/2026/12/apuesta-al-empleo-pettovello-graduo-a-mas-de-600-tecnicos-en-oficios.html",
-  "https://cholilaonline.ar/2026/12/nacho-torres-pide-nacion-traspaso-rutas-3-y-25-compensacion-deuda.html"
+  "https://www.diariojornada.com.ar/428954/policiales/policia_secuestro_armas_municiones_y_cocaina",
+  "https://www.diariojornada.com.ar/428966/policiales/secuestraron_45_semillas_de_cannabis",
+  "https://www.diariojornada.com.ar/428962/magazine/provincia_puso_en_funciones_a_la_nueva_directora_del_hospital_rural",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-12-1-0-a-los-afiliados-de-osde-y-a-la-comunidad-en-general",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-17-11-4-0-un-misterioso-drama-gotico-coreano-se-sumara-a-la-grilla-de-disney-en-enero",
+  "https://www.eldiarioweb.com/2026/12/secuestran-armas-de-fuego-municiones-y-cocaina-en-comodoro-rivadavia/",
+  "https://www.madrynahora.com/puerto-madryn/colon-llegara-este-viernes-a-puerto-madryn-y-se-alojara-en-trelew-por-cabala/",
+  "https://www.madrynahora.com/argentina/tragedia-en-brasil-dos-muertos-tras-el-choque-de-un-micro-con-turistas-argentinos/",
+  "https://canal12web.com/realizaran-un-simulacro-de-emergencia-costera-en-puerto-madryn-cuando-y-donde-sera/",
+  "https://canal12web.com/tendencia-cuales-son-los-10-juguetes-mas-buscados-en-argentina-en-2026/",
+  "https://cholilaonline.ar/2026/12/giros-impactantes-en-el-crimen-de-madryn-buscan-a-un-ciclista.html",
+  "https://cholilaonline.ar/2026/12/madryn-gran-simulacro-de-emergencia-frente-al-ecocentro.html",
+  "https://cholilaonline.ar/2026/12/golpe-policial-en-comodoro-caen-pistolas-cocaina-y-una-camioneta.html"
  ]
 }
