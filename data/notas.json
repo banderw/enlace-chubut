@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "esquel-final-regional-ciclismo-montana",
+   "fecha": "2026-12-17T18:07:03-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Esquel fue sede de la última fecha del Regional de Ciclismo de Montaña 2026",
+   "bajada": "La competencia se corrió en la Reserva Natural Urbana Laguna La Zeta, con ciclistas de más de 15 localidades de la región.",
+   "cuerpo": [
+    "Con el acompañamiento de Chubut Deportes, Esquel recibió la cuarta y última fecha del Campeonato Regional de Ciclismo de Montaña 2026. Los circuitos de la modalidad XCO (Cross Country Olímpico) se armaron en la Reserva Natural Urbana Laguna La Zeta.",
+    "El certamen había pasado antes por Gualjaina, El Maitén y Trevelin, y reunió categorías desde Pata-Pata e Infantiles hasta Juveniles, Mayores y Veteranos. Participaron ciclistas de Esquel, Trevelin, El Maitén, El Bolsón, Tecka, Cholila, Lago Puelo, Corcovado, Bariloche, Dina Huapi, Maquinchao, Jacobacci y otras localidades.",
+    "En la premiación estuvieron el gerente de la Delegación Regional de Chubut Deportes, Lucas De Godos, y el intendente Matías Taccetta. De Godos felicitó a los corredores y destacó la importancia de sostener este calendario regional para observar el rendimiento de ciclistas en edad de integrar un seleccionado provincial."
+   ],
+   "arte": "cordillera",
+   "tema": "Ciclismo de montaña"
+  },
+  {
+   "id": "comodoro-abrasoles-robo-campana-solidaria",
+   "fecha": "2026-12-17T18:07:02-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: robaron y destrozaron el centro AbraSoles y piden ayuda para repararlo",
+   "bajada": "Delincuentes rompieron los ventanales del centro de formación laboral para personas con discapacidad y se llevaron mercadería.",
+   "cuerpo": [
+    "El centro de formación laboral para personas con discapacidad AbraSoles, de Comodoro Rivadavia, sufrió un robo en la madrugada del miércoles. Los autores rompieron los ventanales para entrar, vandalizaron el lugar y se llevaron productos de la tienda.",
+    "A través de sus redes, la institución contó que los daños materiales son \"bastante grandes\", entre los vidrios y los artículos de la tienda.",
+    "Para reponer los cristales y recuperar la seguridad del local, lanzaron una campaña solidaria con el objetivo de reunir $500.000 y pidieron la colaboración de los vecinos."
+   ],
+   "arte": "noche",
+   "tema": "Robo en Comodoro"
+  },
+  {
+   "id": "madryn-concejo-violencia-politica-debate",
+   "fecha": "2026-12-17T18:07:01-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Concejo de Puerto Madryn: debate por la violencia política y la reforma del Reglamento Interno",
+   "bajada": "La concejal Lucila González respondió a su par Andrea Garachico y ofreció trabajar desde febrero en un reglamento con perspectiva de género.",
+   "cuerpo": [
+    "En la última sesión del Concejo Deliberante de Puerto Madryn, la concejal oficialista Lucila González respondió a Andrea Garachico, quien había denunciado violencia política en su contra. González apoyó modificar el Reglamento Interno con perspectiva de género, pero criticó el \"silencio selectivo\" ante episodios anteriores.",
+    "\"Durante todo el año todos miraron para otro lado\", afirmó la edil de Arriba Chubut. Sostuvo que las mujeres en la función pública sufren violencia política a diario y pidió un cambio de actitud que trascienda las pertenencias partidarias: \"Ojalá se pueda sostener esta solidaridad con todas las mujeres\".",
+    "González se puso a disposición para avanzar con la reforma del reglamento desde febrero, cuando comience el período ordinario de sesiones."
+   ],
+   "arte": "ciudad",
+   "tema": "Concejo de Madryn"
+  },
+  {
+   "id": "esquel-comedor-manos-solidarias-300-raciones",
+   "fecha": "2026-12-17T18:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: el comedor \"Manos solidarias\" entrega hasta 300 raciones cada jueves",
+   "bajada": "El comedor del barrio Ceferino cumplirá en enero un año y medio de funcionamiento y asegura que la demanda aumentó mucho.",
+   "cuerpo": [
+    "El comedor \"Manos solidarias\", del barrio Ceferino de Esquel, sigue repartiendo viandas con la cena a numerosas familias. Su referente, Ana Nahuelquir, contó que este jueves el menú será zapallitos rellenos, con el pan amasado por los propios colaboradores.",
+    "Según explicó, se entregan entre 250 y 300 raciones a familias del barrio y de otros sectores de la ciudad, y la demanda creció mucho. \"No le arreglamos la vida a nadie, pero cada jueves la gente espera su comida\", dijo. En enero el espacio cumplirá un año y medio de trabajo.",
+    "Nahuelquir aclaró que el comedor nunca perteneció a la Junta Vecinal ni es municipal: \"es un comedor solidario que tiene la ayuda del pueblo de Esquel\". También señaló que, cuando las donaciones no alcanzan para cocinar, los integrantes del grupo ponen dinero de su bolsillo, sobre todo para comprar la carne.",
+    "Para el 24 de diciembre preparan un almuerzo para las familias que retiran la cena cada semana: arrollado de pollo con ensalada rusa y jugo o gaseosa, para que lo compartan en sus casas."
+   ],
+   "arte": "ciudad",
+   "tema": "Comedor solidario"
+  },
+  {
    "id": "madryn-tercer-detenido-robo-barrio-america",
    "fecha": "2026-12-17T17:07:08-03:00",
    "sec": "policiales",
@@ -1297,66 +1358,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "pecom-ingeniero-contaminantes-mar-adentro",
-   "fecha": "2026-12-16T22:06:33-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Un ingeniero químico advierte que los contaminantes de PECOM estarían mar adentro",
-   "bajada": "Propone ampliar los estudios en el Golfo San Jorge. Rada Tilly informó que el inventario de la planta suma 306 materiales.",
-   "cuerpo": [
-    "A dos semanas de la explosión y el incendio en la planta de PECOM, el ingeniero químico Carlos Luis do Nascimento planteó ampliar los estudios ambientales en el Golfo San Jorge. Por las corrientes, las mareas y la solubilidad de los compuestos, estimó que los contaminantes estarían hoy mar adentro y no en la costa, y propuso tomar muestras de arena a distintas profundidades y distancias.",
-    "Remarcó que las fichas técnicas describen cada producto por separado pero no qué ocurre cuando se mezclan y se exponen al fuego, por lo que consideró indispensable conocer qué productos y volúmenes había almacenados. Sobre los hidrocarburos hallados en la bajada 20 de Rada Tilly, dijo que podrían no estar vinculados al derrame.",
-    "El secretario de Ambiente de Rada Tilly, Hernán Marraco, confirmó que el inventario entregado a los laboratorios tiene 306 registros de materiales de uso petrolero, como biocidas, solventes e inhibidores de corrosión, y que se desconoce qué proporción se quemó o derramó. Anticipó un mapeo por áreas y reiteró la recomendación de no ingresar al mar hasta tener resultados."
-   ],
-   "arte": "mar",
-   "tema": "PECOM"
-  },
-  {
-   "id": "rawson-limpieza-ruta-interbalnearia",
-   "fecha": "2026-12-16T22:06:32-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson limpió la Ruta Interbalnearia y cerró caminos clandestinos usados para tirar basura",
-   "bajada": "El operativo retiró lavarropas, cocinas, termotanques y colchones de ambos márgenes de la ruta.",
-   "cuerpo": [
-    "La Dirección de Higiene Urbana de Rawson realizó una limpieza integral de los márgenes de la Ruta Interbalnearia y cerró caminos clandestinos que se usaban para arrojar residuos.",
-    "Se retiraron objetos voluminosos como lavarropas, cocinas, termotanques y colchones. El secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, explicó: \"Hemos limpiado toda la margen derecha e izquierda de la Ruta Interbalnearia y procedimos al cierre de algunos caminos clandestinos\", que también usaban algunos vecinos para ese fin.",
-    "El Municipio recordó que está prohibido tirar basura en ese sector, como indica la cartelería instalada, y pidió respetar los espacios comunes."
-   ],
-   "arte": "ruta",
-   "tema": "Ambiente"
-  },
-  {
-   "id": "madryn-final-colon-expectativa-entradas",
-   "fecha": "2026-12-16T22:06:31-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn vive la previa de la final por el ascenso con 24.000 entradas en venta",
-   "bajada": "Deportivo Madryn recibirá a Colón el sábado a las 14.30 en el \"Abel Sastre\" y, ante la falta de ventaja deportiva, un empate en los 90 minutos se definiría por penales.",
-   "cuerpo": [
-    "La ciudad espera con ansiedad el duelo de vuelta del Reducido, en el que el Aurinegro puede alcanzar el logro más importante de su historia centenaria. El plantel completa sus últimas prácticas por las mañanas en el Complejo Polideportivo Leopoldo Remussi y, según se prevé, el técnico Luis García repetiría por quinta vez consecutiva la formación que viene jugando desde la serie de cuartos de final ante Gimnasia de Jujuy.",
-    "La venta de entradas anticipadas marcha a buen ritmo en la sede del club y se espera un marco inédito, con el estadio lleno. Se pusieron a disposición 24.000 tickets y se sumó un punto de venta en pleno centro de Trelew: unas 150 se agotaron rápido y se habilitarán otras 400.",
-    "Si el partido termina igualado en los 90 minutos, el ascenso se definirá desde el punto penal. Hace décadas que un club patagónico no juega en Primera división: el último de Chubut fue Huracán de Comodoro Rivadavia, en 1976, y el último de la región, Cipolletti, en 1985."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "sistema-lagunar-trelew-rawson-prohibido-ingreso",
-   "fecha": "2026-12-16T21:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Advierten que está prohibido ingresar al predio del sistema lagunar entre Trelew y Rawson",
-   "bajada": "La Cooperativa detectó personas no autorizadas y actos vandálicos que afectan la seguridad y la infraestructura del sistema.",
-   "cuerpo": [
-    "El martes se detectó la presencia de personas no autorizadas dentro del predio del sistema lagunar. La Cooperativa recordó que el ingreso está estrictamente prohibido por el riesgo para la integridad física de las personas y para el funcionamiento de las instalaciones.",
-    "Pese a las advertencias y la señalización, se registraron la rotura del portón de acceso y la sustracción del alambrado perimetral, hechos por los que se realizaron las actuaciones legales correspondientes.",
-    "Se pidió a la comunidad respetar la prohibición y las señales, para evitar situaciones de peligro y daños en instalaciones esenciales para los servicios."
-   ],
-   "arte": "valle",
-   "tema": "Servicios"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
