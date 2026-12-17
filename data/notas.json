@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "choque-trelew-rawson-corrientes-lesionada",
+   "fecha": "2026-12-17T05:06:33-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Una mujer fue trasladada al hospital tras un choque en el sudoeste de Trelew",
+   "bajada": "Una camioneta y un auto colisionaron en avenida Rawson y Corrientes, cerca del Cuartel de Bomberos Voluntarios.",
+   "cuerpo": [
+    "Una mujer sufrió traumatismos en distintas partes del cuerpo y fue llevada al hospital tras un choque ocurrido este miércoles alrededor de las 18.30 en la intersección de avenida Rawson y Corrientes, cerca del Cuartel de Bomberos Voluntarios, al sudoeste de Trelew.",
+    "Colisionaron un Volkswagen Fox, conducido por un hombre de 67 años, y una Fiat Toro, manejada por su propietaria, de 58, que fue la lesionada. La fiscalía dispuso la retención de ambos vehículos hasta conocer el tipo de lesiones; la Policía esperaba el informe médico para liberarlos o secuestrarlos judicialmente.",
+    "En el cruce no hay semáforos, pero la prioridad de paso la tiene siempre el vehículo que circula por la avenida, en este caso el Fox."
+   ],
+   "arte": "ruta",
+   "tema": "Policiales"
+  },
+  {
+   "id": "cafach-sombrillas-guardavidas-playa-union-2",
+   "fecha": "2026-12-17T05:06:32-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "La Cafach entregó 90 sombrillas a los guardavidas de Playa Unión",
+   "bajada": "La cámara de la flota amarilla renovó parte del equipamiento del cuerpo de cara a la temporada de verano.",
+   "cuerpo": [
+    "La Cámara de la Flota Amarilla (Cafach), a través de su presidente, Gustavo González, entregó este miércoles 90 sombrillas al cuerpo de Guardavidas de Playa Unión, para renovar parte del equipo con el que trabajan en la costa.",
+    "El acto se hizo en el galpón del cuerpo, sobre la playa, con la presencia del secretario de Gobierno y Seguridad Ciudadana municipal, Ricardo Furci, y del jefe del cuerpo, Luis Torres. «Nos solicitaron hace un tiempo que necesitaban renovar las sombrillas y el equipamiento. Con gusto lo hicimos para que estén más cómodos y resguardados del sol», expresó González.",
+    "El dirigente recordó que la entidad colabora todos los años con equipamiento: el año pasado había entregado indumentaria, y manifestó la voluntad de seguir acompañando la tarea del cuerpo durante el verano."
+   ],
+   "arte": "playa",
+   "tema": "Playa Unión"
+  },
+  {
+   "id": "juzgado-paz-aldea-epulef-inauguracion",
+   "fecha": "2026-12-17T05:06:31-03:00",
+   "sec": "ultimas",
+   "ciudad": "Aldea Epulef",
+   "titulo": "Inauguran el nuevo Juzgado de Paz de Aldea Epulef",
+   "bajada": "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, habilita este jueves la nueva sede, construida con paneles SIP y pensada para el clima de la zona.",
+   "cuerpo": [
+    "Giacomone inaugurará hoy el nuevo Juzgado de Paz de Aldea Epulef, en el departamento Languiñeo, que depende de la Circunscripción Judicial con asiento en Esquel. El espacio permitirá atender los trámites y las necesidades de la comunidad.",
+    "Lo acompañarán la jefa comunal, Paula Vanesa Ayilef, y la jueza de Paz local, Elida Epulef, además del secretario de Justicia de Paz e Interior, Diego Rodríguez, y el secretario de Infraestructura Judicial, Gustavo Aguilera. También se espera a empleados, autoridades y vecinos.",
+    "El edificio está en un terreno de 650 m² y tiene 44 m² cubiertos en una sola planta, organizada en dos módulos. Se levantó con construcción en seco mediante paneles SIP, un sistema que acortó los plazos de obra y ofrece alta eficiencia energética para las duras condiciones climáticas.",
+    "La dependencia cuenta con aberturas de alta prestación, climatización adaptada e iluminación y ventilación natural directa en todos los ambientes de trabajo."
+   ],
+   "arte": "valle",
+   "tema": "Justicia de Paz",
+   "lugar": "lado"
+  },
+  {
    "id": "trelew-enduro-acceso-sur-lesionado",
    "fecha": "2026-12-17T04:06:45-03:00",
    "sec": "policiales",
@@ -324,8 +371,7 @@
     "Desde la tarde empeorarán las condiciones, con posibles lluvias aisladas (probabilidad del 10% al 40%), 16°C y viento del este. Hacia la noche la temperatura bajará a 12°C y el viento rotará al sudeste, de 23 a 31 km/h."
    ],
    "arte": "mar",
-   "tema": "Clima",
-   "lugar": "lado"
+   "tema": "Clima"
   },
   {
    "id": "corte-luz-esquel-jueves-17",
@@ -1304,54 +1350,6 @@
    ],
    "arte": "cancha",
    "tema": "Básquet"
-  },
-  {
-   "id": "tenis-de-mesa-lago-puelo-torneo-comarcal",
-   "fecha": "2026-12-16T07:06:40-03:00",
-   "sec": "deportes",
-   "ciudad": "Lago Puelo",
-   "titulo": "Más de 80 deportistas jugaron el segundo Torneo Comarcal de Tenis de Mesa en Lago Puelo",
-   "bajada": "Llegaron delegaciones de la Comarca, Esquel, Trelew, Bariloche y hasta Buenos Aires. La próxima parada del circuito será Epuyén.",
-   "cuerpo": [
-    "El Gimnasio Municipal de Lago Puelo recibió a más de 80 deportistas en el segundo Torneo Comarcal de Tenis de Mesa, con participantes de Lago Puelo, Esquel, Epuyén, El Bolsón, San Carlos de Bariloche, Dina Huapi, Trelew y la Ciudad de Buenos Aires.",
-    "Se compitió en las categorías Promocionales Menores y Mayores, Tercera, Segunda y Primera, además de la modalidad Dobles.",
-    "El circuito comenzó en octubre en Esquel, tuvo su segunda fecha en Lago Puelo y seguirá en Epuyén. Cuenta con el respaldo de Chubut Deportes y de la Dirección de Deportes de Lago Puelo.",
-    "Los organizadores agradecieron además a los comerciantes y emprendedores que aportaron obsequios para los sorteos. En Promocionales Menores el podio lo encabezó Orión Tinnirello, de Esquel, y en Promocionales Mayores, Pablo Tello, también de Esquel."
-   ],
-   "arte": "cancha",
-   "tema": "Tenis de mesa"
-  },
-  {
-   "id": "veteranos-esquel-campeones-2026",
-   "fecha": "2026-12-16T07:06:39-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "Aldea Escolar, Independiente, Alvarado y Belgrano son los campeones 2026 del fútbol de veteranos en Esquel",
-   "bajada": "Las finales se jugaron en el estadio municipal «Dante Aristeo Brozzi» y cerraron la temporada de la Asociación de Fútbol de Veteranos.",
-   "cuerpo": [
-    "El estadio municipal «Dante Aristeo Brozzi» de Esquel fue escenario de las finales y de los partidos por el tercer puesto de la Asociación de Fútbol de Veteranos, con las categorías Super Máster, Máster, Maxi y Senior.",
-    "En Super Máster, Aldea Escolar ganó 1 a 0 a Don Bosco. En Máster, Independiente superó 3 a 1 a Los Alerces. En Maxi, Alvarado se impuso 1 a 0 sobre Frenos Quintín.",
-    "La última final fue la de Senior: Belgrano y Transporte Rolando igualaron y todo se definió por penales, con victoria de Belgrano.",
-    "El certamen contó con el acompañamiento de Chubut Deportes. El gerente de la Delegación Cordillerana, Lucas De Godos, participó junto al intendente Matías Taccetta de la premiación."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol de veteranos"
-  },
-  {
-   "id": "draig-goch-gaiman-cierre-de-temporada",
-   "fecha": "2026-12-16T07:06:38-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "Draig Goch cerró la temporada en Gaiman con entrega de distinciones a rugby y hockey",
-   "bajada": "El club gaimense reunió a las familias en un almuerzo y premió a todas las categorías de ambas disciplinas, con tres reconocimientos principales.",
-   "cuerpo": [
-    "Draig Goch Rugby Club cerró una temporada marcada por el crecimiento deportivo y el fortalecimiento institucional con una jornada que comenzó con un almuerzo a la canasta con las familias del club.",
-    "Luego se entregaron distinciones a todas las categorías de rugby y hockey: medallas a los jugadores «revelación», al jugador «integral» y al mejor compañero de cada división, desde pulguitas hasta primera.",
-    "Los premios más importantes fueron el «Stick de Plata», para Renzo Méndez, jugador de primera de hockey y goleador del último torneo; el Dragón de Plata de rugby, para Celeste Colicoy, de las Dragonas, que además entrena a una categoría infantil; y el «Superdragón», para el matrimonio de Ileana Frendo y Branko Marinov, que acompaña desde hace años a sus hijos en ambas disciplinas.",
-    "Desde la institución agradecieron a quienes colaboran para que el club siga creciendo como un espacio de disfrute para niños, jóvenes y adultos de Gaiman."
-   ],
-   "arte": "rugby",
-   "tema": "Rugby"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
