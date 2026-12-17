@@ -77,6 +77,84 @@
  ],
  "notas": [
   {
+   "id": "comodoro-detenido-comercio-heladeras",
+   "fecha": "2026-12-17T11:07:22-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: la Policía halló a un hombre escondido en un comercio donde entró a robar",
+   "bajada": "Un hombre de 42 años con antecedentes quedó detenido en el barrio Ceferino.",
+   "cuerpo": [
+    "Un hombre de 42 años fue detenido en la madrugada del miércoles tras ingresar por la fuerza a un comercio de avenida Rivadavia y Tabaré, en el barrio Ceferino de Comodoro Rivadavia. Efectivos de la Comisaría Cuarta acudieron a las 2:55 por un aviso del Centro de Monitoreo.",
+    "El local estaba cerrado pero tenía el vidrio de una ventana lateral roto. Con el dueño presente, los policías entraron y encontraron al sospechoso, que fue aprehendido de inmediato.",
+    "Detrás de las heladeras había un bolso con cigarrillos, bebidas y productos de higiene que presuntamente estaban preparados para llevarse. En el baño, sobre el cielo raso, hallaron dinero en efectivo.",
+    "Según el informe policial, el hombre tiene amplios antecedentes penales y quedó alojado en la Comisaría Cuarta."
+   ],
+   "arte": "noche",
+   "tema": "Policiales"
+  },
+  {
+   "id": "rawson-convocatoria-artistas-playa-union",
+   "fecha": "2026-12-17T11:07:21-03:00",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "titulo": "Rawson convoca a músicos para la temporada de verano en Playa Unión",
+   "bajada": "La inscripción es online y está abierta a artistas de cualquier género y estilo.",
+   "cuerpo": [
+    "La Municipalidad de Rawson abrió una convocatoria para músicos que quieran sumarse a las actividades y eventos de la temporada de verano 2026/2027 en Playa Unión. La propuesta es impulsada por la Secretaría de Educación, Cultura y Recreación.",
+    "Pueden anotarse artistas de cualquier género y estilo completando el formulario web habilitado para la inscripción.",
+    "Con esta iniciativa, la ciudad empieza a armar su agenda cultural estival e incorpora el talento local a la programación que acompañará la temporada turística."
+   ],
+   "arte": "playa",
+   "tema": "Temporada de verano"
+  },
+  {
+   "id": "madryn-transpa-termino-mantenimiento",
+   "fecha": "2026-12-17T11:07:20-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Terminó el mantenimiento de Transpa y se normalizó la energía en Madryn",
+   "bajada": "Los trabajos finalizaron un día antes de lo previsto, por lo que no habrá cortes este jueves.",
+   "cuerpo": [
+    "Las tareas de mantenimiento de Transpa concluyeron en dos días, uno menos de lo planificado, y el servicio eléctrico quedó normalizado ayer a las 20:30. Hubo cortes simultáneos en las zonas norte, oeste y sur de la ciudad.",
+    "Francisco Rodríguez, gerente del servicio eléctrico de Servicoop, explicó que hubo coordinación permanente con Transpa para repartir los cortes en toda la comunidad. El orden se fue definiendo según la temperatura y la demanda, y por el clima debió ampliarse la cantidad de zonas afectadas a la vez.",
+    "El trabajo se hizo sobre el conmutador bajo carga de un transformador, una tarea de unas 12 horas que obliga a sacar la máquina de servicio. Mientras tanto, la ciudad se abasteció con un solo transformador y se aplicaron cortes rotativos para evitar un apagón masivo.",
+    "Rodríguez agregó que era una tarea que se venía pidiendo pero se había postergado. Servicoop aprovechó para hacer mantenimiento en el Distribuidor Norte 2."
+   ],
+   "arte": "ciudad",
+   "tema": "Cortes de energía"
+  },
+  {
+   "id": "colon-llega-trelew-final-madryn",
+   "fecha": "2026-12-17T11:07:19-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Colón llegará el viernes a Madryn y se alojará en Trelew antes de la revancha",
+   "bajada": "El plantel de Iván Delfino viajará en vuelo chárter desde Santa Fe y repetirá una rutina que le dio resultado el año pasado.",
+   "cuerpo": [
+    "Colón de Santa Fe partirá el viernes a las 12.30 en un vuelo chárter y aterrizará alrededor de las 14 en el aeropuerto El Tehuelche de Puerto Madryn. Desde allí se trasladará a Trelew, donde esperará la revancha de la final del Reducido ante Deportivo Madryn, el sábado.",
+    "La elección de Trelew responde a una cábala del entrenador Iván Delfino: el año pasado, al frente de Estudiantes de Río Cuarto, se concentró en esa ciudad antes de enfrentar a Deportivo Madryn y terminó clasificando.",
+    "Delfino llegó a Colón en la fecha 24 y atraviesa una racha de 13 partidos sin derrotas. Como visitante, el equipo jugó 20 partidos en el torneo, con seis victorias, ocho empates y seis derrotas, con 18 goles a favor y 18 en contra."
+   ],
+   "arte": "cancha",
+   "tema": "Final por el ascenso"
+  },
+  {
+   "id": "comodoro-allanamientos-armas-cocaina",
+   "fecha": "2026-12-17T11:07:18-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Allanamientos en Comodoro: secuestraron tres pistolas, una camioneta y cocaína",
+   "bajada": "Los procedimientos se hicieron por un ataque a tiros contra una vivienda del barrio René Favaloro ocurrido el 9 de diciembre.",
+   "cuerpo": [
+    "La Policía del Chubut realizó este miércoles tres allanamientos y el registro de un vehículo en distintos sectores de Comodoro Rivadavia. Las diligencias estuvieron a cargo de la División Policial de Investigaciones, con apoyo del GEOP y de la División de Drogas Peligrosas.",
+    "Las medidas se originaron en un hecho del 9 de diciembre, cuando se efectuaron disparos de arma de fuego contra una vivienda del barrio René Favaloro. Tras tareas de investigación y con intervención del Ministerio Público Fiscal, se pidieron las órdenes judiciales.",
+    "Se secuestraron tres pistolas calibre 9 milímetros, municiones de distintos calibres, cargadores y una camioneta Ford Ranger que habría sido usada por los presuntos autores. En el vehículo también había envoltorios con una sustancia que las pruebas de campo identificaron como clorhidrato de cocaína, por lo que se dio intervención a la Justicia Federal.",
+    "La investigación continúa bajo la dirección de la Fiscalía para determinar las responsabilidades de los involucrados."
+   ],
+   "arte": "noche",
+   "tema": "Allanamientos"
+  },
+  {
    "id": "esquel-diplomatura-criminologia-certificados",
    "fecha": "2026-12-17T10:07:09-03:00",
    "sec": "ultimas",
@@ -1277,80 +1355,6 @@
    ],
    "arte": "ciudad",
    "tema": "Navidad"
-  },
-  {
-   "id": "corte-energia-zona-sur-madryn-transpa",
-   "fecha": "2026-12-16T14:07:45-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Cortes de energía en la zona sur de Madryn por tareas de mantenimiento de Transpa",
-   "bajada": "Servicoop desvinculó la Estación Transformadora Sur a pedido de la transportista; afecta al barrio Solana y a loteos al sur de la calle Hansen.",
-   "cuerpo": [
-    "Servicoop informó que debió desvincular la Estación Transformadora Sur de Puerto Madryn a pedido de Transpa, la empresa transportista de energía, que realiza tareas de mantenimiento en los transformadores de la estación transformadora DG. La medida afecta al barrio Solana y a los loteos y clubes ubicados al sur de la calle Hansen.",
-    "La cooperativa aclaró que estos cortes no se deben a fallas en sus instalaciones, sino que los solicita la transportista. La magnitud de la reducción de carga depende de la temperatura y de la demanda, y se esperan instrucciones de Transpa sobre cuándo cesará."
-   ],
-   "arte": "noche",
-   "tema": "Servicios"
-  },
-  {
-   "id": "mercado-concentrador-madryn-abre-21-diciembre",
-   "fecha": "2026-12-16T14:07:44-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Mercado Concentrador de Puerto Madryn abrirá el lunes 21 de diciembre",
-   "bajada": "Funcionará en dos galpones nuevos sobre la salida hacia Puerto Pirámides y comenzará con frutas y verduras frescas.",
-   "cuerpo": [
-    "El Mercado Concentrador de Puerto Madryn abrirá sus puertas el lunes 21 de diciembre en un predio con dos galpones nuevos, ubicado sobre la salida hacia Puerto Pirámides, unos doscientos metros antes de la ex pesquera San Lorenzo. Lo confirmó Adolfo Correa, responsable de la iniciativa, quien dijo que desde el jueves estará en el lugar ultimando la logística y entrevistando postulantes para tareas de carga y descarga.",
-    "El proyecto se concretó tras descartar la ex San Lorenzo y contó con el acompañamiento del municipio. Correa afirmó que el intendente Gustavo Sastre y su equipo agilizaron las habilitaciones: \"el apoyo es impresionante\".",
-    "En esta etapa inicial no habrá locales fijos: los puestos serán espacios delimitados y numerados en el piso. Se ofrecerán frutas y verduras de chacareros de Gaiman y el Valle Inferior del Río Chubut y de productores de Villa Regina, Río Negro, con la idea de sumar rubros más adelante."
-   ],
-   "arte": "ciudad",
-   "tema": "Puerto Madryn"
-  },
-  {
-   "id": "orgullo-mayor-plan-personas-mayores-cfi",
-   "fecha": "2026-12-16T14:07:43-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Chubut fue elegida por el CFI para un plan piloto de atención integral a personas mayores",
-   "bajada": "El plan \"Orgullo Mayor\" contará con respaldo técnico y financiero del Consejo Federal de Inversiones; la provincia integra el piloto junto a Mendoza y Entre Ríos.",
-   "cuerpo": [
-    "El Gobierno del Chubut obtuvo el apoyo técnico y financiero del Consejo Federal de Inversiones para poner en marcha el Plan Integral de Personas Mayores, llamado \"Orgullo Mayor\". La provincia fue seleccionada, junto con Mendoza y Entre Ríos, como una de las únicas tres jurisdicciones del país para desarrollar esta experiencia piloto.",
-    "El miércoles, en la Casa de Gobierno de Rawson, funcionarios provinciales recibieron a una comitiva del organismo encabezada por su jefa de Gabinete, Marcela Garavano, y mantuvieron una mesa de trabajo en la que expusieron las políticas que se desarrollan para este sector.",
-    "El plan reúne acciones de la Secretaría General de Gobierno, los ministerios de Desarrollo Humano y de Educación, la Secretaría de Salud, Chubut Deportes y el Instituto Provincial de la Vivienda. Surge a partir de la Ley de Promoción Integral de las Personas Mayores y de una propuesta que la provincia elevó al CFI."
-   ],
-   "arte": "ciudad",
-   "gacetilla": true,
-   "tema": "Adultos mayores"
-  },
-  {
-   "id": "samso-deja-cec-trelew",
-   "fecha": "2026-12-16T13:07:40-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Juan Samso dejó de ser el técnico del CEC tras el título del Apertura",
-   "bajada": "El entrenador anunció que cierra su ciclo en el club trelewense para asumir un desafío personal.",
-   "cuerpo": [
-    "Juan Samso dejó de ser el entrenador del CEC. Lo comunicó en un posteo en Instagram: \"Este año, este club y este grupo quedará guardado en mí para siempre\", escribió, y habló de un \"desafío personal muy importante\". Se comenta que habría recibido una propuesta de Nueva Zelanda.",
-    "Había asumido el 16 de enero y consiguió el histórico título del torneo Apertura y el subcampeonato en el Clausura de la Liga Valle del Chubut, lo que dejó al club sindical como el mejor de Trelew en la temporada."
-   ],
-   "arte": "cancha",
-   "tema": "Deporte local"
-  },
-  {
-   "id": "bichos-del-mar-estreno-puerto-madryn",
-   "fecha": "2026-12-16T13:07:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "\"Bichos del mar\", el documental sobre el streaming submarino, se estrena en Puerto Madryn",
-   "bajada": "Será el viernes 18 a las 21 en el Espacio Incaa, la última función del año en esa sala.",
-   "cuerpo": [
-    "El documental \"Bichos del mar\" tendrá su estreno nacional en Puerto Madryn este viernes 18 de diciembre, a las 21, en el Espacio Incaa (Paulina Escardó 187, dentro del Teatro de la Rosada). Recupera el fenómeno de una transmisión en vivo desde las profundidades del océano que empezó con unos 200 usuarios y superó las 90.000 conexiones, tras el hallazgo de una estrella de mar viral por su parecido con Patricio Estrella, de Bob Esponja.",
-    "La trama sigue al equipo encabezado por Daniel Lauretta, que logró 20 días a bordo del Falkor (too) con 23 biólogos, una geóloga y un artista. Dirigen Francisco Bendomir y Tatiana Lichtensztein.",
-    "La entrada general cuesta $5.000 y $2.500 para jubilados y estudiantes. La boletería abre 15 minutos antes, no hay reservas y las puertas se cierran al comenzar la función."
-   ],
-   "arte": "mar",
-   "tema": "Espectáculos"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
