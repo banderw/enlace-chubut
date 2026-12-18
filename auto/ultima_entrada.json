@@ -1,126 +1,128 @@
 {
  "notas": [
   {
-   "id": "paritaria-auxiliares-educacion-ipc-pase-planta",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Paritarias",
-   "lugar": "lead",
-   "titulo": "Auxiliares de la Educación: acuerdo con ATE y UPCN fija ajuste por IPC y pase a planta de 180 contratados",
-   "bajada": "El Gobierno del Chubut firmó en Rawson el acta paritaria con actualización mensual por inflación hasta abril de 2027, dos bonos extraordinarios y regularización laboral.",
-   "cuerpo": [
-    "El Gobierno del Chubut rubricó en Rawson un acuerdo paritario con ATE y UPCN para los auxiliares de la Educación. El acta garantiza una actualización salarial mensual según el IPC nacional, con vigencia hasta abril de 2027 inclusive. Por el Ejecutivo firmaron el ministro de Educación, José Luis Punta, y el secretario coordinador de Gabinete, Andrés Arbeletche.",
-    "El texto prevé además dos sumas extraordinarias: un bono de $450.000 este mes y otro de $500.000 en marzo de 2027, que coincidirá con el pago del tercer aguinaldo adicional del sector. También hay subas escalonadas en adicionales: el código 1283 pasará del 50% al 60% entre enero y marzo, y el ítem Zona del 90% al 110% en cuatro tramos, desde diciembre hasta marzo.",
-    "Para los auxiliares contratados, el acuerdo establece aumentos mensuales de $75.000 entre enero y abril de 2027, que acumulan un 33,3% y llevan los haberes de $975.000 a $1.200.000. Desde diciembre se suma un adicional mensual de $95.000 para 50 trabajadores de comedores y refrigerios escolares.",
-    "En materia de estabilidad laboral, el Ejecutivo se comprometió a pasar a planta permanente a 180 contratados durante el primer semestre de 2027. El acta no detalla el criterio de selección ni el cronograma mensual. Las partes acordaron además sostener mesas técnicas durante enero, febrero y marzo."
-   ],
-   "foto": "trabajadores",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/18/gobierno-del-chubut-acordo-paritarias-y-pase-a-planta-con-ate-y-upcn/"
-  },
-  {
-   "id": "plan-chubut-a-tiempo-infartos",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Salud",
-   "lugar": "lado",
-   "titulo": "Salud lanzó el Plan Chubut a Tiempo para reducir los tiempos de atención de infartos en toda la provincia",
-   "bajada": "Se presentó en el Hospital María Humphreys de Trelew y apunta a una red provincial con regionalización, telemedicina y gobernanza clínica.",
-   "cuerpo": [
-    "El Ministerio de Salud presentó el Plan Provincial Chubut a Tiempo, que busca optimizar la red de atención de patologías cardiovasculares y reforzar la prevención en todos los hospitales de la provincia. El lanzamiento fue en el Hospital de Alta Complejidad María Humphreys de Trelew, encabezado por el secretario de Salud, Sergio Wisky, junto a la subsecretaria de Hospitales, Romina Galarza, y el cardiólogo Horacio Iparraguirre, coordinador de la Red de Atención Provincial de Infarto Agudo de Miocardio (RAPIAM).",
-    "La red se organizará sobre tres ejes: regionalización, telemedicina y gobernanza clínica. La primera etapa consistirá en un análisis y relevamiento de los hospitales para hacer un diagnóstico amplio y preciso.",
-    "Wisky explicó que el objetivo es lograr equidad territorial: que ante un infarto haya los mismos tiempos y la misma calidad de atención en todas las localidades. \"Va a estar todo protocolizado, con infraestructura, conocimientos e insumos adecuados\", sostuvo, y agregó que en estos casos \"el tiempo significa vida\"."
-   ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.madrynahora.com/chubut/salud-presento-el-plan-provincial-chubut-a-tiempo/"
-  },
-  {
-   "id": "aeronaves-incendios-esquel-el-bolson",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Incendios forestales",
-   "lugar": "lado",
-   "titulo": "Esquel y El Bolsón serán la base de las tres aeronaves que contrató Chubut para la temporada de incendios",
-   "bajada": "A los cinco medios aéreos federales asignados a la provincia se sumarán dos aviones anfibios y una unidad de reconocimiento desde el 1 de enero.",
-   "cuerpo": [
-    "La Provincia y la Agencia Federal de Emergencias diagramaron un operativo conjunto con ocho medios aéreos para prevenir y combatir incendios forestales. El organismo nacional desplegó 14 aeronaves en la Patagonia, de las cuales cinco quedaron asignadas a Chubut.",
-    "A esa flota se sumarán tres aeronaves contratadas por el Gobierno provincial: dos aviones anfibios y una de reconocimiento. Empezarán a operar el 1 de enero con base inicial en los aeropuertos de Esquel y El Bolsón, y se redistribuirán según el nivel de riesgo de cada sector.",
-    "La Provincia destinó además $350 millones a trabajos de silvicultura y tratamiento de residuos vegetales junto con los municipios, con prioridad en zonas cercanas a viviendas. También incorporará 5.000 litros de líquido ignífugo para pruebas, con foco en la interfase de la Comarca Andina."
-   ],
-   "foto": "incendioforestal",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/18/esquel-y-el-bolson-seran-base-de-las-tres-aeronaves-que-contrato-chubut/"
-  },
-  {
-   "id": "sastre-lista-diputados-torres",
+   "id": "despierta-chubut-madryn-torres-encuentro",
    "sec": "politica",
    "ciudad": "Puerto Madryn",
    "tema": "Elecciones 2027",
-   "titulo": "Torres confirmó que Gustavo Sastre integrará su lista de candidatos a diputados provinciales",
-   "bajada": "El gobernador lo anunció desde Puerto Madryn; también estarán Damián Biss y Sebastián Balochi, entre otros.",
+   "titulo": "Torres reunió en Madryn a dirigentes de la UCR, el peronismo y el PRO en un acto de Despierta Chubut",
+   "bajada": "El gobernador encabezó un encuentro en el Comité Radical local y pidió que el frente trascienda su gestión.",
    "cuerpo": [
-    "El gobernador Ignacio Torres confirmó este jueves, desde Puerto Madryn, que Gustavo Sastre formará parte de su lista de candidatos a diputados provinciales, junto a Damián Biss y Sebastián Balochi, entre otros.",
-    "Trascendió que Sastre ocuparía el primer lugar del armado oficialista, lo que le aseguraría una banca más allá del resultado electoral. El frente que conforma Torres es muy amplio y todavía hay lugares que se negocian, mientras se definen los nombres y el orden en el armado de Puerto Madryn."
+    "El gobernador Ignacio Torres encabezó este jueves un encuentro de Despierta Chubut en el Comité Radical de Puerto Madryn, al que asistieron dirigentes de la UCR, del peronismo y del PRO, además de intendentes, legisladores y funcionarios provinciales.",
+    "Participaron el vicegobernador Gustavo Menna, el intendente de Trelew y titular de la UCR provincial, Gerardo Merino, y los jefes comunales Jorge Perversi (Puerto Pirámides) y Raúl Ferrero (Gaiman). También estuvieron los exgobernadores Carlos Maestro y José Luis Lizurume, los ministros José Luis Punta y Florencia Papaiani, y el referente del Frente Peronista en Trelew, Gustavo Mac Karthy.",
+    "Torres destacó la diversidad política de la convocatoria: «No es común que en un comité radical haya dirigentes del peronismo también», dijo. Sostuvo que la construcción del frente debe ir «más allá del gobierno de Nacho Torres» y que lo que une a sus integrantes es una agenda de desarrollo para Chubut que se debe sostener en el tiempo.",
+    "Según se informó, durante el acto algunas manifestaciones interrumpieron brevemente la actividad, y el gobernador llamó a priorizar el diálogo y la convivencia democrática."
    ],
-   "foto": "elecciones",
+   "foto": "reunion",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.eldiarioweb.com/2026/12/gustavo-sastre-ya-tiene-banca/"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-9-56-0-con-radicales-peronistas-y-el-pro-torres-encabezo-un-importante-encuentro-de-despierta-chubut-en-madryn"
   },
   {
-   "id": "mercado-concentrador-trelew-fiestas",
+   "id": "paro-ate-anac-vuelos-comodoro-esquel",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Fiestas de fin de año",
-   "titulo": "El Mercado Concentrador de Trelew mantendrá su horario habitual durante las fiestas",
-   "bajada": "Abrirá el 23, 24, 30 y 31 de diciembre, de 7 a 11, y cerrará solo en Navidad y Año Nuevo.",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Paro de ATE",
+   "titulo": "Paro de ATE en el aeropuerto: 36 vuelos de Comodoro y 2 de Esquel figuran en el cronograma",
+   "bajada": "La medida de fuerza está prevista entre el 22 y el 31 de diciembre; Trelew y Puerto Madryn no aparecen en el listado difundido.",
    "cuerpo": [
-    "El Mercado Concentrador Chubut atenderá en su horario habitual durante las semanas de Navidad y Año Nuevo, para facilitar las compras de comerciantes y familias. Según informó el Ministerio de Producción, abrirá el miércoles 23 y jueves 24 de diciembre, y el miércoles 30 y jueves 31.",
-    "Los únicos días de cierre serán el viernes 25 de diciembre y el viernes 1 de enero. En las jornadas de apertura el horario es de 7 a 11. El mercado está en 26 de Noviembre Norte 1651, en el Parque Industrial de Trelew, y desde Producción señalaron que permite organizar las compras de fiestas con productos frescos de la región."
+    "Comodoro Rivadavia es la terminal más afectada por el conflicto aeronáutico previsto entre el 22 y el 31 de diciembre, con 36 servicios incluidos en el cronograma difundido por ATE-ANAC. En total, el listado abarca alrededor de un centenar de vuelos en nueve aeropuertos del país.",
+    "De los 36 servicios de Comodoro, 31 son de Aerolíneas Argentinas, 3 de American Jet y 2 de JetSMART; hay cuatro vuelos el 25 de diciembre y un pico de seis el miércoles 30. En Esquel figuran dos frecuencias de Aerolíneas Argentinas: el vuelo 1817 del sábado 26 y el 1819 del lunes 28.",
+    "El secretario general de ATE, Rodolfo Aguiar, denunció que no hubo convocatoria oficial a audiencia, y el gremio definió su propio cronograma sobre el 25% restante de los servicios. Por su parte, el Ministerio de Capital Humano pidió coordinar una cobertura mínima del 75% de los servicios esenciales.",
+    "Figurar en la lista no implica una cancelación automática, pero anticipa posibles demoras o reprogramaciones. Se aconseja consultar el estado de cada vuelo con la aerolínea antes de ir al aeropuerto."
    ],
-   "foto": "comercio",
+   "foto": "avion",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-18-9-26-0-el-mercado-concentrador-de-trelew-funcionara-en-su-horario-habitual-durante-las-fiestas"
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/paro-ate-fiestas-comodoro-vuelos-afectados-esquel.html"
   },
   {
-   "id": "esquel-banco-chubut-financiacion-tasas",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Economía local",
-   "titulo": "Esquel lanzó con el Banco del Chubut un plan de cuotas sin interés para pagar tasas e impuestos",
-   "bajada": "Habrá tres cuotas en pagos presenciales y online, y hasta seis para adoquinado y cordón cuneta.",
+   "id": "capip-estiba-paritarias-zafra-langostino",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Pesca",
+   "titulo": "La cámara pesquera CAPIP cuestionó reabrir paritarias de la estiba en plena zafra de langostino",
+   "bajada": "Su presidente advirtió que cambiar las condiciones con la temporada en marcha es «poco serio» y altera los costos de las plantas.",
    "cuerpo": [
-    "La Municipalidad de Esquel, junto con el Banco del Chubut (Tarjeta Patagonia 365) y la empresa Fiserv, puso en marcha un esquema de financiación para pagar impuestos, tasas y contribuciones municipales. Quienes paguen de forma presencial podrán acceder todos los días a tres cuotas sin interés, y para adoquinado y cordón cuneta se habilitó financiación de hasta seis cuotas sin interés.",
-    "Quienes prefieran hacerlo online también tendrán tres cuotas sin interés: deben ingresar al portal de Economía del Municipio, economia.esquel.ar, y elegir la opción de pago mediante Fiserv. El beneficio está disponible todos los días."
+    "La Cámara Argentina Patagónica de Industrias Pesqueras (CAPIP) manifestó su preocupación por la reapertura de las negociaciones paritarias entre las empresas de estiba y el Sindicato Unidos Portuarios Argentinos (SUPA), en plena temporada de langostino en Rawson.",
+    "Su presidente, Agustín de la Fuente, dijo que «si en el medio del partido nos cambian las condiciones, creo que no es serio». Aclaró que no hay un conflicto generalizado ni una medida de fuerza que paralice la actividad: las diferencias surgieron por el cumplimiento de un acta firmada en junio.",
+    "De la Fuente explicó que la cámara no es parte del convenio, pero que los aumentos terminan trasladándose a las pesqueras que contratan el servicio: «Nosotros somos, en todo caso, los que pagamos la cuenta». Señaló que la temporada comenzó con costos previstos y que modificarlos ahora resulta «distorsivo e imprevisible».",
+    "La entidad espera que las empresas de servicios y el sindicato encuentren una salida a través del diálogo, sin trasladar mayores costos a las plantas."
    ],
-   "foto": "banco",
-   "arte": "banco",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-17-20-51-0-esquel-y-el-banco-del-chubut-lanzaron-un-nuevo-plan-de-financiacion-para-pago-de-tasas-e-impuestos"
+   "foto": "puerto",
+   "arte": "mar",
+   "origen": "https://canal12web.com/capip-cuestiono-una-potencial-reapertura-de-paritarias-con-la-estiba-en-plena-zafra-de-rawson/"
+  },
+  {
+   "id": "madryn-tercer-detenido-robo-pareja",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Seguridad",
+   "titulo": "Madryn: detuvieron a un tercer sospechoso por el violento robo a una pareja que dormía",
+   "bajada": "Es menor de edad y fue arrestado tras tres allanamientos; antes habían sido detenidos dos adolescentes de 17 años.",
+   "cuerpo": [
+    "La División Policial de Investigaciones (DPI) detuvo a un tercer sospechoso por el asalto a una pareja ocurrido en la madrugada del 16 de diciembre en una vivienda de la calle 8 de Marzo al 480, en Puerto Madryn.",
+    "Según la investigación, tres personas ingresaron a la casa mientras las víctimas dormían y escaparon con distintos objetos. Se informó además que uno de los asaltantes habría intentado asfixiar a la mujer con una almohada.",
+    "El miércoles se realizaron allanamientos en la calle Leleque al 1300 y en los barrios Nueva Chubut y Covimar 6, con participación de las divisiones Canes e Infantería y del Servicio de Operaciones Policiales. El arrestado, también menor de edad, quedó vinculado a una causa por robo agravado por haber sido cometido en poblado y en banda.",
+    "Con esta detención ya son tres los sospechosos arrestados; los dos primeros son adolescentes de 17 años."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-detuvieron-al-tercer-sospechoso-por-el-violento-robo-a-una-pareja-mientras-dormia/"
+  },
+  {
+   "id": "politecnica-702-rawson-olimpiadas-etp",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Educación",
+   "titulo": "Una escuela técnica de Rawson presentó un proyecto de hotel en Playa Unión en las Olimpíadas nacionales",
+   "bajada": "Estudiantes de la Politécnica N° 702 expusieron de forma virtual «Tonina Palace», un anteproyecto de hotel cinco estrellas.",
+   "cuerpo": [
+    "Un equipo de estudiantes de 7° año de la Escuela Politécnica N° 702 de Rawson participó, en modalidad virtual, de las Olimpíadas Nacionales de la Educación Técnico Profesional 2026 con el proyecto «Tonina Palace», de la especialidad Construcciones.",
+    "El trabajo, acompañado por los docentes Mario Sarachu y Cristian Misto, consistió en el anteproyecto de un hotel internacional de cinco estrellas para Playa Unión, pensado para fortalecer el turismo de la provincia con criterios de sustentabilidad, funcionalidad e inclusión.",
+    "El diseño propone dos edificios vinculados, con sectores diferenciados para alojamiento, actividades recreativas, gastronomía, administración y servicios, aprovechando las visuales al mar y al paisaje patagónico. Incluye croquis, planos, renders, documentación técnica, diseño estructural, instalaciones sanitarias y soluciones de eficiencia energética y energía solar.",
+    "Según se explicó, el proceso implicó repartir responsabilidades, investigar, tomar decisiones y trabajar en equipo, poniendo en práctica los conocimientos adquiridos durante la trayectoria escolar."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.diariojornada.com.ar/429027/magazine/una_escuela_de_rawson_en_las_olimpiadas_nacionales_de_educacion_tecnico_profesional"
+  },
+  {
+   "id": "gaiman-fc-cesped-sintetico-aberasturi",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "tema": "Fútbol local",
+   "titulo": "Gaiman Fútbol Club prioriza obras: césped sintético en la Villa Deportiva y cambio de entrenador",
+   "bajada": "El presidente Guillermo Krebs explicó que la salida de Isaías Aberasturi responde a una decisión de reducir costos.",
+   "cuerpo": [
+    "El presidente del Gaiman Fútbol Club, Guillermo Krebs, confirmó que el club no continuará con el entrenador de primera división, Isaías Aberasturi. «Se debe pura y exclusivamente a razones económicas, nada tiene que ver con su trabajo realizado», aclaró, y explicó que la institución decidió reducir costos para equilibrar sus cuentas mientras avanza con obras.",
+    "Sobre el reemplazo, indicó que hay conversaciones con un par de técnicos, pero que todavía no hay nada definido y que se resolvería pronto.",
+    "En cuanto a las obras, Krebs destacó que el club podrá contar con césped sintético en la Villa Deportiva, un objetivo largamente buscado que servirá para el trabajo formativo y para darle descanso a la cancha de césped natural. Estimó que estaría lista para fines de enero o comienzos de febrero, y que la alfombra debe traerse desde Buenos Aires, tal vez antes de las fiestas o en los primeros días de enero.",
+    "También se trabaja en el cerramiento de la cancha, que esperan terminar junto con la colocación del césped sintético."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-17-20-20-0-entre-obras-y-el-alejamiento-de-aberasturi"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429015/politica/desactivaron_un_paquete_de_explosivos_dirigido_al_ceo_de_ypf",
-  "https://www.diariojornada.com.ar/429008/deportes/a_cuatro_anos_de_la_tan_esperada_tercera_estrella",
-  "https://www.diariojornada.com.ar/429017/magazine/salud_presento_el_plan_provincial_chubut_a_tiempo",
-  "https://www.diariojornada.com.ar/429018/policiales/robaron_en_un_restaurante_y_se_llevaron_una_computadora_y_un_celular",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-21-1-0-la-camara-de-comercio-destaco-que-el-municipio-atendio-las-inquietudes-del-sector-comercial",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-20-29-0-dos-nuevas-egresadas",
-  "https://www.eldiarioweb.com/2026/12/ypf-desactivan-un-paquete-explosivo-en-el-edificio-de-la-empresa/",
-  "https://www.eldiarioweb.com/2026/12/buscan-a-dos-turistas-que-se-separaron-de-su-grupo-en-el-chalten/",
-  "https://www.eldiarioweb.com/2026/12/puerto-piramides-no-adelantara-las-elecciones-de-2027/",
-  "https://www.madrynahora.com/puerto-madryn/de-la-plaza-san-martin-a-la-galesa-asi-festejo-madryn-la-tercera-estrella-hace-cuatro-anos/",
-  "https://canal12web.com/el-solsticio-de-verano-y-la-ultima-luna-llena-de-2026-llegan-con-un-cierre-de-ano-cargado-de-energia/",
-  "https://canal12web.com/desactivaron-un-paquete-con-explosivos-dirigido-al-presidente-de-ypf-en-puerto-madero/",
-  "https://canal12web.com/trelew-juguetes-regalos-y-promociones-para-todos-los-gustos-en-abg/",
-  "https://canal12web.com/chubut-lanzo-un-plan-para-reducir-los-tiempos-de-respuesta-ante-infartos/",
-  "https://cholilaonline.ar/2026/12/despedida-de-tevez-cronograma-invitados-shows-bombonera.html",
-  "https://cholilaonline.ar/2026/12/recopa-sudamericana-2027-fechas-horarios-boca-palmeiras.html",
-  "https://cholilaonline.ar/2026/12/proyectos-de-inversion-publica-tope-5123-millones-2027.html",
-  "https://cholilaonline.ar/2026/12/aumento-jubilados-enero-2027-montos-bono-fechas-anses.html"
+  "https://www.diariojornada.com.ar/429024/policiales/un_conductor_acuso_al_otro_de_haber_cruzado_en_rojo",
+  "https://www.diariojornada.com.ar/429021/policiales/encontraron_a_un_hombre_sin_vida_a_metros_del_aeropuerto",
+  "https://www.diariojornada.com.ar/429015/politica/desactivaron_un_paquete_explosivo_dirigido_al_ceo_de_ypf",
+  "https://www.opisantacruz.com.ar/2026/12/18/vialidad-nacional-intimo-al-municipio-de-rio-turbio-a-reubicar-el-monumentos-de-nestor-kirchner-y-se-armo-un-escandalo-en-la-cuenca/",
+  "https://www.opisantacruz.com.ar/2026/12/18/se-cayo-la-sesion-por-el-presupuesto-2027-en-la-legislatura/",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-18-9-53-0-carmen-barbieri-debio-ser-internada-nuevamente",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-19-53-0-galeria-inquieta-tendra-su-primera-edicion-con-emprendedoras-locales",
+  "https://www.eldiarioweb.com/2026/12/glinski-hoy-torres-es-un-ejecutor-perfecto-de-la-politica-extractiva-de-saqueo-que-tiene-el-gobierno-de-milei/",
+  "https://www.eldiarioweb.com/2026/12/afirman-que-estados-unidos-planea-una-intervencion-militar-en-cuba/",
+  "https://www.eldiarioweb.com/2026/12/un-tornado-azoto-a-puerto-montt/",
+  "https://www.eldiarioweb.com/2026/12/despedida-de-tevez-todos-los-detalles-para-un-gran-evento/",
+  "https://www.madrynahora.com/argentina/tengo-tantas-cosas-para-preguntarle-pedro-rosemblat-desafio-a-milei-y-el-presidente-acepto/",
+  "https://canal12web.com/comodoro-fita-se-lanzo-para-intendente-con-sector-de-luque-y-macharashvili/",
+  "https://canal12web.com/como-evitar-que-las-mascotas-sufran-durante-los-festejos-de-navidad-y-ano-nuevo/",
+  "https://canal12web.com/a-cuatro-anos-de-la-gloria-argentina-y-el-recuerdo-imborrable-de-qatar-2022/",
+  "https://cholilaonline.ar/2026/12/despierta-chubut-puerto-madryn-torres-ucr-peronismo-pro.html",
+  "https://cholilaonline.ar/2026/12/ssuper-rigi-arancel-cero-proveedores-multas-100-compre-local-senado.html",
+  "https://cholilaonline.ar/2026/12/argentina-superara-a-kuwait-exportadores-de-petroleo-ypf.html"
  ]
 }
