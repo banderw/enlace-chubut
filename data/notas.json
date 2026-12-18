@@ -77,6 +77,71 @@
  ],
  "notas": [
   {
+   "id": "casacion-saca-tobillera-cristina-kirchner",
+   "fecha": "2026-12-18T03:06:46-03:00",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "titulo": "Casación dejó sin efecto la tobillera y las restricciones de visitas a Cristina Kirchner",
+   "bajada": "La Sala IV resolvió por mayoría hacer lugar a un recurso de la defensa; Hornos votó en disidencia.",
+   "cuerpo": [
+    "La Sala IV de la Cámara Federal de Casación Penal resolvió este jueves, por mayoría, dejar sin efecto las restricciones para recibir visitas en la prisión domiciliaria de Cristina Kirchner y el uso del dispositivo de vigilancia electrónica.",
+    "El fallo, firmado por Gustavo Hornos, Mariano Hernán Borinsky y Diego Barroetaveña, tuvo los votos coincidentes de Borinsky y Barroetaveña. Hornos votó en disidencia y rechazaba el planteo de la defensa.",
+    "La mayoría revocó la resolución del 30 de noviembre de 2026 del juez de ejecución penal del Tribunal Oral en lo Criminal Federal Nº 2, que había mantenido las reglas vigentes.",
+    "Como única limitación, deberá abstenerse de comportamientos que perturben la tranquilidad del vecindario o la convivencia entre sus habitantes."
+   ],
+   "arte": "ciudad",
+   "tema": "Justicia"
+  },
+  {
+   "id": "esquel-nunca-es-tarde-egreso-empleadas-municipales",
+   "fecha": "2026-12-18T03:06:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Siete empleadas municipales de Esquel terminaron la secundaria con el programa «Nunca es Tarde»",
+   "bajada": "El intendente Matías Taccetta acompañó el egreso de las trabajadoras en la EPJA Nº 7714.",
+   "cuerpo": [
+    "Siete empleadas de la Municipalidad de Esquel finalizaron sus estudios secundarios en la Escuela para Jóvenes y Adultos (EPJA) Nº 7714, a través del Programa Municipal «Nunca es Tarde». El intendente Matías Taccetta las acompañó y las felicitó por el esfuerzo.",
+    "Las egresadas trabajan en distintas áreas: cinco son auxiliares de jardines maternales municipales y las otras dos pertenecen a Protección Civil y a Capital Humano.",
+    "Taccetta dijo: «Sabemos que muchas veces no es fácil retomar los estudios y combinar las responsabilidades laborales y familiares, pero ustedes demostraron que siempre se puede»."
+   ],
+   "arte": "escuela",
+   "tema": "Educación",
+   "lugar": "lado"
+  },
+  {
+   "id": "ides-trelew-egreso-profes-educacion-fisica",
+   "fecha": "2026-12-18T03:06:44-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Con caravana y festejos, egresaron los nuevos profesores de Educación Física del IDES de Trelew",
+   "bajada": "Los alumnos de cuarto año celebraron el fin de la carrera tras rendir su última materia.",
+   "cuerpo": [
+    "Los alumnos de cuarto año del Profesorado de Educación Física del Instituto de Estudios Superiores (IDES) de Trelew celebraron este jueves el final de su carrera.",
+    "El festejo comenzó en las puertas del instituto, en Urquiza 356, donde tras rendir su última materia compartieron la emoción con familiares y seres queridos que fueron a acompañarlos.",
+    "Después, los nuevos profesores salieron en caravana por las calles de la ciudad."
+   ],
+   "arte": "escuela",
+   "tema": "Educación",
+   "lugar": "lado"
+  },
+  {
+   "id": "trelew-zoonosis-balance-castraciones-2026",
+   "fecha": "2026-12-18T03:06:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Zoonosis de Trelew cerró el año con más de 3.200 castraciones y 7.200 desparasitaciones",
+   "bajada": "El quirófano móvil municipal hizo su última jornada de 2026 en el barrio Moreira, donde se castraron más de 20 animales.",
+   "cuerpo": [
+    "El quirófano móvil de Zoonosis de la Municipalidad de Trelew realizó este jueves su última jornada de castración del año en el barrio Moreira. Estuvo destinada a vecinos de ese sector y de zonas cercanas, como Inta, Abel Amaya y Costanera, dentro de la campaña municipal 2026.",
+    "En la jornada se castraron más de 20 animales y hubo una importante concurrencia de vecinos que se acercaron con sus mascotas.",
+    "Desde el área destacaron que este año aumentó la demanda para castrar gatos: se acercaron más familias con felinos que con perros.",
+    "En el balance anual, Zoonosis concretó más de 3.200 castraciones y 7.200 desparasitaciones."
+   ],
+   "arte": "ciudad",
+   "tema": "Mascotas",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-exenciones-parque-industrial-distrito-logistico-2",
    "fecha": "2026-12-18T01:06:59-03:00",
    "sec": "politica",
@@ -197,8 +262,7 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027",
-   "sinFoto": true,
-   "lugar": "lead"
+   "sinFoto": true
   },
   {
    "id": "fr-alianza-pj-reglamento",
@@ -321,8 +385,7 @@
     "En Rada Tilly, los parámetros medidos en las bajadas 1, 15 y 30 también estuvieron dentro del rango admisible. Aun así, el Municipio sostiene como medida preventiva la recomendación de no entrar al mar, porque las precipitaciones recientes podrían haber alterado las condiciones del agua. Sumó la bajada 20 como punto fijo y toma muestras cada 72 horas."
    ],
    "arte": "mar",
-   "tema": "Incendio PECOM",
-   "lugar": "lado"
+   "tema": "Incendio PECOM"
   },
   {
    "id": "diputados-ley-defensa-soberania",
@@ -352,8 +415,7 @@
     "Como antecedente, Hardie mencionó un foco detectado en la Ruta 40, al norte de El Bolsón, cerca de la Cuesta del Ternero. La aeronave descargó agua y avisó al Servicio Provincial de Manejo del Fuego; con apoyo de otros medios aéreos y brigadistas el fuego se controló rápido y quedó extinguido al día siguiente."
    ],
    "arte": "humo",
-   "tema": "Incendios forestales",
-   "lugar": "lado"
+   "tema": "Incendios forestales"
   },
   {
    "id": "jardines-rawson-cierre-ciclo-lectivo",
@@ -1298,68 +1360,6 @@
    ],
    "arte": "valle",
    "tema": "Presa Ameghino"
-  },
-  {
-   "id": "torres-rutas-3-y-25-traspaso",
-   "fecha": "2026-12-17T10:07:06-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Torres insiste en que Nación traspase a Chubut las rutas 3 y 25 para repararlas",
-   "bajada": "El gobernador advirtió que una concesión privada de esos tramos quedaría desierta por el poco tránsito y ofreció sumarlos al convenio de compensación de deuda.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres volvió a reclamar a la Nación que transfiera a la Provincia los tramos de las rutas nacionales 3 y 25 que necesitan reparación. Sostuvo que la concesión privada que analiza el Gobierno nacional difícilmente sea viable por el escaso tránsito que tienen esos sectores.",
-    "\"Las concesiones sirven cuando tenés un tránsito de vehículos suficiente que te hace rentable esa concesión. No es el caso\", afirmó, y agregó que existe un estudio que respalda la postura provincial y que ya fue presentado ante Nación. Vaticinó que, si se licita, \"va a quedar desierta\".",
-    "Torres contrastó las obras que ejecuta la Provincia, como la doble vía Trelew-Puerto Madryn y la Ruta 40 en el tramo de Tamarisco, con las que dependen de Nación, la Ruta 25 y el tramo este de la Ruta 3. Dijo que, si se las traspasan, Chubut las incorporaría al convenio de compensación de deuda para ejecutarlas rápido.",
-    "El mandatario reconoció que el primer planteo recibió una negativa, pero se mostró optimista: \"Yo por lo menos soy optimista de que vamos a poder llegar a un acuerdo\"."
-   ],
-   "arte": "ruta",
-   "tema": "Rutas"
-  },
-  {
-   "id": "jubilado-comodoro-perdio-dinero",
-   "fecha": "2026-12-17T10:07:05-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Un jubilado de Comodoro perdió unos 800 mil pesos y su familia pide ayuda para recuperarlos",
-   "bajada": "Habría perdido el dinero del haber y el aguinaldo cerca de una panadería del barrio Abel Amaya; una mujer en bicicleta lo habría recogido.",
-   "cuerpo": [
-    "Un jubilado de Comodoro Rivadavia perdió cerca de 800 mil pesos, correspondientes a su haber y al aguinaldo, después de retirarlos del banco. Ocurrió el martes alrededor de las 10, en inmediaciones del barrio Abel Amaya.",
-    "Según se supo, el hombre se detuvo en una panadería de calle Lisandro de la Torre. Allí alguien le preguntó si había perdido dinero; al revisar sus bolsillos y su camioneta comprobó que los billetes ya no estaban. Le indicaron que una mujer en bicicleta los habría levantado del suelo y se habría ido hacia la Escuela Provincial 723.",
-    "La familia pide a vecinos y comerciantes de la zona que aporten datos o registros que permitan identificar a la mujer, ya que ese dinero es indispensable para el sustento del hombre."
-   ],
-   "arte": "ciudad",
-   "tema": "Comodoro"
-  },
-  {
-   "id": "bomberos-trelew-cinco-incendios",
-   "fecha": "2026-12-17T10:07:04-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Bomberos de Trelew atendieron cinco incendios en una sola jornada",
-   "bajada": "Hubo dos incendios de vehículos, uno de una moto y dos de pastizales entre la mañana y la tarde de este miércoles.",
-   "cuerpo": [
-    "El Cuerpo Activo de Bomberos Voluntarios de Trelew tuvo un miércoles de mucha actividad, con cinco salidas de emergencia. El primer llamado llegó a las 7, por el incendio de una motocicleta en calle 28 de Julio, entre Corrientes y Santa Fe.",
-    "Al mediodía debieron actuar por un auto en llamas en la intersección de calle Joseph Jones y la Ruta Nacional 3, y cerca de las 18 por otro incendio vehicular en pleno centro, sobre calle Roca, entre Belgrano y Fontana.",
-    "En el medio, las dotaciones atendieron dos quemas de pastizales en apenas doce minutos: una en Oris de Roa y 25 de Mayo y otra en 25 de Mayo y Gobernador Costa."
-   ],
-   "arte": "humo",
-   "tema": "Bomberos"
-  },
-  {
-   "id": "clima-chubut-jueves-ventoso-lluvias",
-   "fecha": "2026-12-17T09:07:07-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Jueves inestable en Chubut: lluvias por la tarde y ráfagas de hasta 69 km/h en el sur",
-   "bajada": "El pronóstico anticipa viento en toda la provincia, con probabilidad de lluvias en el valle y la costa y un día fresco en la cordillera.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional prevé una jornada inestable en Chubut, con cielo cubierto, viento intenso y tormentas aisladas. En la costa y el valle la máxima rondará los 25 °C, mientras que en la cordillera apenas llegará a 14 °C.",
-    "En Trelew, Gaiman y Dolavon hay 70% de probabilidad de lluvias hacia la tarde, con viento del noreste y ráfagas de hasta 50 km/h. En Puerto Madryn la chance es de 65%, con temperaturas entre 16 y 23 °C.",
-    "En Comodoro Rivadavia y Rada Tilly la jornada será parcialmente soleada, con máxima de 26 °C, pero con vientos del sudeste y ráfagas de hasta 69 km/h. En Esquel y Trevelin, entre 9 y 14 °C, con 30% de probabilidad de lluvias aisladas.",
-    "Se recomienda conducir con precaución ante el viento y el asfalto mojado."
-   ],
-   "arte": "noche",
-   "tema": "Clima"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
