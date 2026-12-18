@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "comodoro-las-torres-intento-robo-motos",
+   "fecha": "2026-12-18T09:07:01-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: un vecino frustró a los gritos un nuevo intento de robo de motos en el complejo Las Torres",
+   "bajada": "Ocurrió de madrugada y, según el damnificado, a la misma hora en que en septiembre le habían robado una moto 0 km.",
+   "cuerpo": [
+    "Los gritos de un vecino frustraron un intento de robo en el complejo de departamentos Las Torres, de Comodoro Rivadavia, alrededor de las 2.30 de este jueves. Los autores saltaron un portón, cortaron algunas cadenas de seguridad de las motos estacionadas y empezaron a revisar el interior de los autos.",
+    "El damnificado, al advertir la maniobra, gritó y los sospechosos huyeron. Luego avisó a la Policía, que le pidió los registros de las cámaras de seguridad del edificio.",
+    "Se trata del mismo horario en que, el 24 de septiembre, a este mismo propietario le habían sustraído una moto 0 km recién comprada. Sospecha que podría ser la misma banda, aunque aclaró que no puede confirmarlo."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "casino-club-trelew-sorteo-auto-0km",
+   "fecha": "2026-12-18T09:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Casino Club de Trelew sortea este viernes un auto 0 km",
+   "bajada": "El sorteo cierra una promoción de varios meses y comenzará alrededor de las 21:30, con un pequeño evento para acompañar el momento.",
+   "cuerpo": [
+    "Casino Club de Trelew realizará este viernes el sorteo de un Volkswagen 0 km, como cierre de una promoción que tuvo mucha participación de sus clientes en los últimos meses. La unidad está exhibida en el casino. El evento comenzará alrededor de las 21:30 e incluirá malabaristas, locución y un espectáculo para quienes se acerquen.",
+    "El gerente de Marketing, Gustavo Martín, agradeció el acompañamiento de los clientes y explicó que todavía se puede participar hasta el viernes: se suman chances escaneando los códigos QR disponibles en la sala y en el sector de gastronomía, y participando en los torneos de póker.",
+    "Martín también hizo un balance de 2026 y mencionó entre las novedades del año la inauguración del restaurante, el regreso de los espectáculos y la incorporación de simuladores."
+   ],
+   "arte": "ciudad",
+   "tema": "Agenda local",
+   "sinFoto": true
+  },
+  {
+   "id": "puerto-piramides-rechazo-elecciones-marzo",
+   "fecha": "2026-12-18T09:06:59-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Pirámides",
+   "titulo": "Puerto Pirámides no adhirió al calendario electoral provincial y votaría en otra fecha",
+   "bajada": "El Concejo Deliberante rechazó el proyecto del intendente para unificar las elecciones municipales con las provinciales del 21 de marzo, tras la ruptura de dos concejalas oficialistas.",
+   "cuerpo": [
+    "El intendente de Puerto Pirámides, Jorge Perversi, sufrió una derrota en el Concejo Deliberante: el proyecto del Ejecutivo para unificar los comicios locales con los provinciales del 21 de marzo obtuvo solo dos votos a favor y cinco en contra. Con ese resultado, la localidad no adhirió al decreto provincial de convocatoria electoral.",
+    "El resultado se explica por la salida de las concejalas Julieta Elis y Mirna Pazos del bloque oficialista, con el que conformaron un nuevo espacio llamado Identidad Pirámides. En una nota presentada ante la presidencia del Concejo, denunciaron «reiteradas presiones» del Departamento Ejecutivo sobre su labor.",
+    "Días atrás, Perversi había reclamado públicamente que los concejales de su espacio acompañaran la adhesión y había advertido sobre las consecuencias económicas y organizativas de organizar una elección por separado, cuyos costos quedarían a cargo del municipio.",
+    "Ahora la localidad deberá definir cómo elegirá a sus autoridades. Una alternativa es que los comicios municipales se realicen en octubre de 2027, junto con las elecciones nacionales; también queda abierta la posibilidad de que el Ejecutivo impulse otro mecanismo para fijar una fecha propia."
+   ],
+   "arte": "mar",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "bichitos-colorados-balance-2026",
    "fecha": "2026-12-18T08:06:40-03:00",
    "sec": "deportes",
@@ -1317,50 +1364,6 @@
    ],
    "arte": "noche",
    "tema": "Policiales"
-  },
-  {
-   "id": "trelew-exenciones-parque-industrial-distrito-logistico",
-   "fecha": "2026-12-17T13:07:27-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Trelew eximirá de Ingresos Brutos a las industrias del Parque Industrial desde enero",
-   "bajada": "El intendente Gerardo Merino anunció incentivos para el Parque Industrial y para las empresas que se radiquen en el futuro Distrito Logístico.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, anunció exenciones impositivas para fortalecer la actividad industrial y atraer inversiones logísticas. Las medidas entrarían en vigencia el 1 de enero de 2027 y forman parte de la política municipal para reducir la presión fiscal.",
-    "Las empresas que produzcan en el Parque Industrial quedarán exentas del impuesto sobre los Ingresos Brutos, según las condiciones que fije la ordenanza. El beneficio es para las industrias productivas y no alcanza a las firmas dedicadas solo al comercio o la logística dentro del predio.",
-    "Por su parte, las empresas que se radiquen en el futuro Distrito Logístico tendrán exención de Ingresos Brutos y de la Tasa de Seguridad e Higiene por tiempo indefinido. Tras la firma de la escritura del predio y de cara a la licitación, el municipio busca dar previsibilidad y seguridad jurídica a quienes quieran invertir."
-   ],
-   "arte": "ciudad",
-   "tema": "Trelew Industria"
-  },
-  {
-   "id": "trelew-filas-ocho-puestos-laborales",
-   "fecha": "2026-12-17T12:07:22-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Largas filas en Trelew para cubrir ocho puestos en un local mayorista",
-   "bajada": "Los postulantes superaron ampliamente la oferta y dejaron a la vista la necesidad laboral en la zona.",
-   "cuerpo": [
-    "Pese al calor de la tarde del miércoles, muchas personas se acercaron a Fontana y España, en Trelew, para dejar su currículum. La fila llegó a media cuadra sobre Fontana y luego se reacomodó sobre España para evitar el sol de frente.",
-    "En ese lugar se instalará un mayorista de ropa femenina que necesita cubrir ocho puestos. Los interesados superaron ampliamente esa cantidad."
-   ],
-   "arte": "ciudad",
-   "tema": "Empleo"
-  },
-  {
-   "id": "comodoro-observatorio-oceanografico-boyas-2027",
-   "fecha": "2026-12-17T12:07:21-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "El Observatorio Oceanográfico del Golfo San Jorge sumará sensores y una segunda boya en 2027",
-   "bajada": "Comodoro Conocimiento, la UNPSJB y el IIDEPyS hicieron el balance del año y trazaron la agenda del próximo.",
-   "cuerpo": [
-    "En la UNPSJB se realizó el encuentro de cierre de año del Observatorio Oceanográfico del Golfo San Jorge, impulsado por el Municipio a través de Comodoro Conocimiento junto con el IIDEPyS (CONICET–UNPSJB) y la Administración Portuaria. Se repasó lo hecho en 2026 y se proyectó volver al mar con nuevos sensores en la boya y sumar una segunda boya operativa, en reparación y prevista para mediados de 2027.",
-    "El presidente de Comodoro Conocimiento, Rubén Zárate, destacó que el observatorio \"permite generar información sobre nuestros recursos marinos y contar con herramientas para la toma de decisiones\". Para 2027 se prevé diseñar el Sistema Integrado de Gestión de Riesgos (SIGRAT) e incorporar a la Prefectura, la Armada, empresas y organizaciones civiles.",
-    "La idea del observatorio nació en 2011 y se retomó en 2023. Desde entonces se reacondicionaron equipos y se armó la serie de datos oceanográficos más extensa del golfo; hoy cuenta con dos boyas, estaciones en Caleta Córdova y acuerdos con la UNPSJB, el IIDEPyS, la Administración Portuaria y la CONAE, además de integrar la red ROMA."
-   ],
-   "arte": "mar",
-   "tema": "Observatorio oceanográfico"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
