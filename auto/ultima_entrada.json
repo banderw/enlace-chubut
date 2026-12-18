@@ -1,105 +1,118 @@
 {
  "notas": [
   {
-   "id": "pecom-cautelar-juez-comodoro",
+   "id": "trochita-12-salidas-enero",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "tema": "La Trochita",
+   "titulo": "La Trochita programó 12 salidas para enero desde la estación Esquel",
+   "bajada": "El Viejo Expreso Patagónico saldrá martes, jueves y sábados rumbo a Nahuelpán, con posibilidad de sumar viajes si crece la demanda.",
+   "cuerpo": [
+    "La estación Esquel dio a conocer las frecuencias de La Trochita para enero de 2027. La formación partirá los martes, jueves y sábados a las 10 hacia Nahuelpán, con regreso previsto a las 13.",
+    "En total son 12 las excursiones programadas para el mes. Como ocurre en cada temporada, si la demanda lo exige se agregarán viajes adicionales, que se informarán oportunamente.",
+    "Durante la temporada baja el tren siguió funcionando: en octubre transportó a numerosos turistas que llegaron a conocer el campo de tulipanes de Trevelin. Cuando disminuye el público, la máquina y la formación pasan a tareas de mantenimiento."
+   ],
+   "foto": "tren",
+   "arte": "tren",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://www.diariojornada.com.ar/429002/magazine/la_trochita_con_12_salidas_programadas_para_enero"
+  },
+  {
+   "id": "giardino-nuevo-dt-huracan-trelew",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Liga del Valle",
+   "titulo": "Alejandro Giardino será otra vez el entrenador de Huracán de Trelew",
+   "bajada": "El club confirmó al exarquero como técnico del plantel superior para la próxima temporada de la Liga de Fútbol Valle del Chubut.",
+   "cuerpo": [
+    "Huracán de Trelew confirmó a Alejandro Giardino como nuevo entrenador de la primera para las competencias de la próxima temporada en la Liga de Fútbol Valle del Chubut. Será su segundo ciclo al frente del equipo, cinco años después del primero, que comenzó en 2021.",
+    "Giardino, que fue arquero del Globito, trabaja desde hace varios años en las divisiones formativas del club y seguirá como coordinador de fútbol junto con la dirección técnica. En 2026 el cargo lo ocupó Juan Miguel Ruiz, tanto en el Apertura como en el Clausura.",
+    "La institución, que preside Tomás Maza, informó además que la Dirección Deportiva está a cargo de Gastón Papaiani."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-17-18-42-0-alejandro-giardino-vuelve-a-tomar-las-riendas-del-plantel-superior-de-huracan"
+  },
+  {
+   "id": "jardines-rawson-cierre-ciclo-lectivo",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Educación",
+   "titulo": "Los Jardines Municipales de Rawson cerraron el ciclo lectivo con muestras para las familias",
+   "bajada": "Los actos se hicieron en tres turnos en el Cine Teatro José Hernández; este año hubo 300 niños en las salas.",
+   "cuerpo": [
+    "Los Jardines Municipales de Rawson despidieron el ciclo lectivo 2026 con una muestra recreativa en el Cine Teatro José Hernández, a la que asistieron las familias de todas las salas.",
+    "La directora, Lidia Miguel, explicó que los actos se dividieron en tres turnos —maternal, infantes de la mañana e infantes de la tarde— para que todos pudieran disfrutar. La escenografía y la puesta en escena fueron obra del personal docente y auxiliar, con apoyo de las familias.",
+    "Miguel dijo que el año fue muy bueno, con 300 niños en las salas, y que para 2027 ya hay más de 300 solicitudes de vacante. \"Las familias nos siguen eligiendo\", señaló."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-17-18-26-0-las-familias-acompanaron-el-cierre-del-ciclo-lectivo-de-los-jardines-municipales-de-rawson"
+  },
+  {
+   "id": "aviones-patrullaje-ofensivo-patagonia",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Incendios forestales",
+   "titulo": "Patagonia: los aviones de patrullaje ahora podrán atacar focos con 3.000 litros de agua",
+   "bajada": "La temporada 2026-2027 suma 14 medios aéreos en la región, cinco de ellos en Chubut, con una modalidad de \"patrullaje ofensivo\".",
+   "cuerpo": [
+    "Los aviones que recorren las zonas de riesgo de la Patagonia ya no solo detectarán incendios: saldrán con agua para realizar un primer ataque apenas identifiquen un foco. Así lo explicó Santiago Hardie, director ejecutivo de la Agencia Federal de Emergencias, que depende del Ministerio de Seguridad de la Nación.",
+    "El despliegue para la temporada 2026-2027 incluye 14 medios aéreos en la región, cinco de ellos en Chubut. Los vuelos se programan para los días en que los indicadores anticipan riesgo: más de 30 grados, humedad inferior al 30%, viento y material combustible disponible. Pueden despegar dos, tres o cuatro aeronaves a la vez.",
+    "Como antecedente, Hardie mencionó un foco detectado en la Ruta 40, al norte de El Bolsón, cerca de la Cuesta del Ternero. La aeronave descargó agua y avisó al Servicio Provincial de Manejo del Fuego; con apoyo de otros medios aéreos y brigadistas el fuego se controló rápido y quedó extinguido al día siguiente."
+   ],
+   "foto": "incendioforestal",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-10.jpg",
+   "lugar": "lado",
+   "origen": "https://canal12web.com/incendios-forestales-los-aviones-que-patrullan-la-patagonia-ahora-podran-atacar-focos-con-3-000-litros-de-agua/"
+  },
+  {
+   "id": "diputados-ley-defensa-soberania",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "Soberanía",
+   "titulo": "Diputados aprobó la ley de Defensa de la Soberanía Nacional y ahora la tratará el Senado",
+   "bajada": "El proyecto obtuvo 138 votos a favor y 110 en contra; prevé sanciones por la explotación ilegal de recursos en el Atlántico Sur.",
+   "cuerpo": [
+    "La Cámara de Diputados aprobó, en una sesión de fuertes cruces políticos, el proyecto de Defensa de la Soberanía Nacional, impulsado por el Gobierno durante las sesiones extraordinarias. Obtuvo 138 votos a favor y 110 en contra, y pasa al Senado. El oficialismo aceptó antes modificaciones reclamadas por bloques aliados y de la oposición.",
+    "Un eje central es un régimen de sanciones penales y económicas para las empresas que participen en la exploración y explotación ilegal de recursos naturales, renovables o no, en la zona económica argentina del Atlántico Sur, en particular en torno a Malvinas. Alcanza a proveedoras, subsidiarias y operadores logísticos, con excepciones para accionistas de hasta el 2% y ciertos fondos de inversión.",
+    "El texto crea además un Consejo de Asuntos Estratégicos, bajo la conducción del presidente, que podrá reunirse de urgencia ante amenazas externas. La diputada Silvana Giudici, que presentó el dictamen de mayoría, defendió la iniciativa. Sectores opositores advirtieron sobre una posible concentración de poder en el Ejecutivo y la imprecisión de algunos conceptos."
+   ],
+   "foto": "legislatura",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/malvinas-petroleo-y-seguridad-que-cambia-con-la-nueva-ley-de-soberania-aprobada-en-diputados/"
+  },
+  {
+   "id": "pecom-analisis-agua-tendencia-favorable",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
    "tema": "Incendio PECOM",
-   "lugar": "lead",
-   "titulo": "Un juez ordenó a PECOM frenar los focos contaminantes y detallar los químicos liberados",
-   "bajada": "El Juzgado Contencioso Administrativo de Comodoro admitió el amparo ambiental del Gobierno del Chubut y fijó tres días hábiles para cumplir las medidas urgentes.",
+   "titulo": "Derrame en Comodoro: los análisis de agua muestran valores dentro de los niveles guía",
+   "bajada": "Rada Tilly mantiene igualmente la recomendación de no ingresar al mar por las lluvias recientes.",
    "cuerpo": [
-    "El juez Iván Alexandre Visser admitió el amparo ambiental presentado por la Secretaría de Ambiente y la Fiscalía de Estado de Chubut y dictó una medida cautelar contra PECOM Servicios de Energía tras el incendio y derrame químico del 2 de diciembre en su planta de Comodoro Rivadavia. La empresa tiene tres días hábiles desde la notificación, bajo apercibimiento de sanciones económicas y de una eventual intervención de la Justicia Penal.",
-    "La resolución obliga a PECOM a informar el tipo y la cantidad de sustancias liberadas, presentar un inventario previo y posterior al siniestro, frenar todo foco activo de contaminación dentro y fuera del predio y elevar un plan de monitoreo con plazos y responsables. También deberá costear una pericia ambiental interdisciplinaria e independiente para precisar la extensión del daño.",
-    "En lo operativo, deberá verificar la capacidad de los diques de contención ante lluvias, muestrear aguas subterráneas y retirar los residuos sólidos del incendio. El control de la calidad del aire se ampliará a la zona costera, el barrio Stella Maris y Rada Tilly.",
-    "Por otro lado, según informó la empresa, los análisis de agua del 7 y el 8 de diciembre en puntos entre Caleta Córdova y Playa El Límite se mantuvieron dentro de los niveles guía del Decreto provincial 1540 para uso recreativo. Las autoridades evaluarán esos datos para decidir cuándo levantar las medidas preventivas vigentes."
+    "Los análisis de las muestras de agua tomadas tras el derrame por el incendio en la planta de PECOM en Comodoro Rivadavia muestran una tendencia favorable. Según la empresa, los muestreos del 7 y 8 de diciembre entre Caleta Córdova y Playa El Límite se ubicaron dentro de los niveles guía del Decreto provincial 1540 para uso recreativo, mientras que los del 4 de diciembre, en la desembocadura del arroyo La Mata, habían superado esos valores en algunos parámetros.",
+    "La compañía enviará la información a las autoridades, que definirán cuándo y bajo qué condiciones se levantan las medidas preventivas. El monitoreo abarca 27 puntos a lo largo de más de 30 kilómetros de costa y sumará muestras del lecho marino tomadas por buzos. Los resultados demoran entre 2 y 12 días según el parámetro.",
+    "En Rada Tilly, los parámetros medidos en las bajadas 1, 15 y 30 también estuvieron dentro del rango admisible. Aun así, el Municipio sostiene como medida preventiva la recomendación de no entrar al mar, porque las precipitaciones recientes podrían haber alterado las condiciones del agua. Sumó la bajada 20 como punto fijo y toma muestras cada 72 horas."
    ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429001/politica/explosion_en_pecom_mejoraron_los_valores_de_los_analisis_de_agua"
-  },
-  {
-   "id": "manolo-velazquez-palista-2026",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Canotaje",
-   "titulo": "Manolo Velázquez cerró 2026 con un quinto puesto mundialista y dos podios argentinos",
-   "bajada": "El palista chubutense fue quinto en maratón en K2 en el Mundial y segundo en 500 y 200 metros en el Campeonato Argentino de Velocidad.",
-   "cuerpo": [
-    "Manolo Velázquez cerró un año de alto nivel: tuvo un gran Mundial en K2, con un quinto puesto en maratón, y en el Campeonato Argentino de Velocidad fue segundo en 500 y 200 metros en la final A, con lo que volvió al podio representando a Chubut.",
-    "Como entrenador, hoy tiene a dos palistas en el Seleccionado Nacional, entre ellas su hija Candela, a quien definió como la mejor del país. \"Voy a seguir entrenando en categoría Master hasta que el tiempo y mi cuerpo me acompañen. Como entrenador quiero mucho más\", dijo.",
-    "Velázquez contó que competir en el alto rendimiento no le da ingresos sino gastos, pero que es muy feliz haciéndolo, y agradeció el apoyo de Chubut Deportes y de la Asociación Canoas Trelew, sin el cual no hubieran podido cumplir con el calendario."
-   ],
-   "foto": "remo",
-   "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-17-20-41-0-manolo-velazquez-sigue-vigente-y-se-ilusiona-con-lo-que-viene"
-  },
-  {
-   "id": "club-andino-esquel-nacional-escalada-2027",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "tema": "Escalada",
-   "titulo": "El Club Andino Esquel será sede del Argentino juvenil de escalada del 30 de abril al 2 de mayo de 2027",
-   "bajada": "Será la modalidad Boulder para categorías juveniles; la institución ya había organizado el certamen en 2026.",
-   "cuerpo": [
-    "El Club Andino Esquel fue nominado nuevamente como sede del Campeonato Argentino de Escalada Deportiva, en la modalidad Boulder para la categoría juvenil, que se disputará del 30 de abril al 2 de mayo de 2027.",
-    "En 2026 el club organizó tres campeonatos: el clasificatorio provincial para los Juegos de la Integración Patagónica, el torneo regional y el Campeonato Argentino, que se jugó del 1 al 3 de mayo en la sede de la avenida Ameghino 1346 y reunió a más de 100 escaladores de 11 clubes de distintos puntos del país.",
-    "La designación impulsa el turismo deportivo en la región, ya que estos eventos movilizan delegaciones, familias, jueces y entrenadores, con impacto en el movimiento económico y hotelero de la zona."
-   ],
-   "foto": "escalada",
-   "arte": "cordillera",
+   "foto": "playa",
+   "arte": "mar",
    "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-17-19-40-0-el-club-andino-esquel-volvera-a-ser-sede-del-nacional-juvenil"
-  },
-  {
-   "id": "colegio-medico-madryn-osde-reintegro",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Salud",
-   "titulo": "Colegio Médico de Madryn: crecen los reclamos a obras sociales y OSDE sigue sin ofrecer una propuesta",
-   "bajada": "Su presidenta, Claudia Carcacha, dijo que los afiliados a OSDE llevan unos 40 días con reintegro porque no hay convenio vigente.",
-   "cuerpo": [
-    "Claudia Carcacha, presidenta del Colegio Médico de Puerto Madryn, advirtió que los reclamos a obras sociales y prepagas siguen creciendo en Chubut. Sobre OSDE, con la que no hay convenio vigente, explicó que los afiliados llevan alrededor de 40 días con la modalidad de reintegro. \"Hoy no hay un interlocutor que nos dé respuestas ni nos acerque una propuesta\", sostuvo.",
-    "Según indicó, otras prestadoras presentan planes para acercarse al valor mínimo de honorarios que los profesionales consideran necesario, pero OSDE es la única que hasta ahora no hizo ningún ofrecimiento. Dijo además que hay situaciones similares en otros puntos del país.",
-    "También manifestó preocupación por los afiliados a PAMI y las prestaciones de Prosate, tema que plantearon al secretario de Salud de Chubut. \"El adulto mayor no puede esperar\", expresó, y recomendó a quienes sufran maltrato que hagan las denuncias correspondientes."
-   ],
-   "foto": "salud",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://canal12web.com/crecen-los-reclamos-a-obras-sociales-y-prepagas-que-advirtio-el-colegio-medico-de-madryn/"
-  },
-  {
-   "id": "reservas-bcra-record-milei",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Economía",
-   "titulo": "Las reservas del BCRA llegaron a u$s51.574 millones, el nivel más alto de la gestión de Milei",
-   "bajada": "El salto del jueves se explicó por un giro de u$s845 millones del FMI, compras de divisas y la suba del oro.",
-   "cuerpo": [
-    "Las reservas brutas del Banco Central alcanzaron los u$s51.574 millones, su máximo durante el gobierno de Javier Milei y el más alto desde septiembre de 2019. Desde diciembre de 2023, cuando eran u$s21.017 millones, acumulan un alza de u$s30.557 millones, un 145,5%.",
-    "El BCRA compró divisas por tercera rueda consecutiva y suma u$s506 millones en diciembre. En el año acumula u$s17.002 millones, por encima del tope de u$s17.000 millones proyectado al inicio de 2026.",
-    "La suba del día respondió sobre todo a la acreditación de u$s845 millones del FMI tras aprobar las revisiones del acuerdo, a un alza del 2,6% del oro y a ajustes contables. El dólar mayorista cerró a $1.619, lejos del techo de la banda de $2.013, y el minorista en el Banco Nación a $1.645."
-   ],
-   "foto": "banco",
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/reservas-bcra-51574-millones-maximo-era-milei-fmi-compras-divisas.html"
+   "lugar": "lado",
+   "origen": "https://cholilaonline.ar/2026/12/derrame-comodoro-pecom-agua-apta-uso-recreativo-levantar-restricciones.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428997/magazine/muestra_de_fin_de_ano_de_los_talleres_de_la_fundacion_patagonia_tercer_milenio",
-  "https://www.diariojornada.com.ar/428984/deportes/colon_viaja_en_vuelo_charter_y_se_hospedara_en_trelew",
-  "https://www.diariojornada.com.ar/428982/deportes/la_liga_del_valle_campeona_del_nacional_de_futbol_playa",
-  "https://www.opisantacruz.com.ar/2026/12/17/exigen-a-pecom-frenar-focos-contaminantes-en-su-planta-de-comodoro/",
-  "https://www.elchubut.com.ar/nota/2026-12-17-20-31-0-gran-temporada-de-amparo-iralde-thierry-a-nivel-nacional",
-  "https://www.elchubut.com.ar/nota/2026-12-17-19-21-0-gaiman-fc-entre-obras-y-el-alejamiento-de-aberasturi",
-  "https://canal12web.com/crimen-de-ramiro-sosa-se-entrego-uno-de-los-menores-profugos-y-ya-son-tres-los-detenidos/",
-  "https://canal12web.com/suicidios-en-argentina-en-2025-hubo-casi-14-muertes-por-dia-y-un-aumento-del-45-en-dos-anos/",
-  "https://canal12web.com/puerto-madryn-garachico-denuncio-violencia-politica-de-genero-y-el-concejo-debatio-cambios-en-su-funcionamiento/",
-  "https://cholilaonline.ar/2026/12/nuevo-cartel-banco-central-articulo-3-carta-organica-bausili-milei.html",
-  "https://cholilaonline.ar/2026/12/cardenal-rossi-apunto-a-chiqui-tapia-por-el-juego-y-hablo-de-extorsion.html",
-  "https://cholilaonline.ar/2026/12/pedro-rosemblat-tras-la-invitacion-de-milei.html"
+  "https://www.diariojornada.com.ar/428979/deportes/independiente_rivadavia_debutara_ante_the_strongest_",
+  "https://www.diariojornada.com.ar/428992/magazine/la_navidad_nos_une_un_abrazo_de_luz_y_fuerza_que_recorre_toda_la_patagonia",
+  "https://www.diariojornada.com.ar/428981/magazine/pijamas_y_accesorios_para_disfrutar_todo_el_ano_en_pajaritos_en_la_cabeza",
+  "https://www.elchubut.com.ar/nota/2026-12-17-19-10-0-boca-ya-tiene-fechas-y-horarios-para-disputar-la-recopa-sudamericana",
+  "https://www.elchubut.com.ar/rawson/2026-12-17-18-42-0-el-parque-recreativo-municipal-se-prepara-para-un-domingo-de-musica-y-diversion",
+  "https://canal12web.com/tres-allanamientos-en-comodoro-secuestraron-pistolas-cocaina-y-una-camioneta-vinculada-a-un-ataque-a-tiros/",
+  "https://canal12web.com/crimen-en-madryn-buscan-identificar-a-una-tercera-persona-que-habria-estado-cerca-del-ataque/",
+  "https://cholilaonline.ar/2026/12/lluvias-caso-pecom-rada-tilly-no-entrar-mar-muestras-en-norma.html",
+  "https://cholilaonline.ar/2026/12/nuevo-cruce-milei-lula-miami-demonizar-empresarios-sacar-continente.html",
+  "https://cholilaonline.ar/2026/12/carlos-linares-celebro-retiro-tobillera-cristina-kirchner-restricciones-ridiculas.html"
  ]
 }
