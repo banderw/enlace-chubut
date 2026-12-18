@@ -1,98 +1,108 @@
 {
  "notas": [
   {
-   "id": "veda-marea-roja-golfo-san-jose-levantada",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Marea Roja",
-   "titulo": "Se levantó la veda por Marea Roja en el Golfo San José para todos los moluscos",
-   "bajada": "La Secretaría de Pesca dispuso que vuelvan a poder extraerse bivalvos y caracoles, tras dos muestreos consecutivos sin toxina detectable.",
-   "cuerpo": [
-    "El Gobierno del Chubut, a través de la Secretaría de Pesca, levantó mediante la Resolución N°762/26-SP la veda precautoria por Marea Roja en el Golfo San José. La medida alcanza a todas las especies de moluscos bivalvos y gasterópodos (caracoles).",
-    "La decisión se tomó con los resultados del Departamento de Bromatología del Laboratorio de Salud Ambiental, que no detectó toxina paralizante de moluscos en ninguna de las especies analizadas. Los muestreos se hicieron en Playa Larralde, Riacho San José y Playa Bengoa, y fueron favorables en dos controles seguidos.",
-    "Según los análisis, los productos cumplen con los parámetros de aptitud para el consumo humano del Código Alimentario Argentino. La Secretaría de Pesca seguirá con las campañas de monitoreo y aclaró que la vigencia del levantamiento dependerá de los resultados de los nuevos análisis."
-   ],
-   "foto": "mariscos",
-   "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-15-35-0-se-levanta-la-veda-por-marea-roja-en-el-golfo-san-jose"
-  },
-  {
-   "id": "epuyen-fiesta-deporte-2026-zicarelli",
-   "sec": "deportes",
-   "ciudad": "Epuyén",
-   "tema": "Deporte cordillerano",
-   "titulo": "Epuyén celebró la Fiesta del Deporte 2026 y eligió a Alón Ramil Zicarelli deportista del año",
-   "bajada": "El atleta de la Escuela Municipal, entrenado por el olímpico Leonardo Price, ganó dos títulos nacionales U14 en la temporada.",
-   "cuerpo": [
-    "La localidad de Epuyén realizó el jueves la Fiesta del Deporte 2026 en el gimnasio municipal, con deportistas, entrenadores, dirigentes, familias y autoridades. La organizó la Municipalidad a través de la Dirección de Deportes.",
-    "Alón Ramil Zicarelli, atleta de la Escuela Municipal entrenado por el olímpico Leonardo Price, fue elegido deportista del año. En la temporada consiguió dos títulos nacionales U14 y sumó medallas en los Juegos EPADE y en los Juegos Nacionales Evita.",
-    "El intendente José Contreras felicitó a la delegación local por haber ganado, por segundo año consecutivo, el campeonato provincial de los Juegos Comunales. El director de Deportes, Nahuel Ahmed, reconoció el esfuerzo de profesores, deportistas y trabajadores del área, y el acompañamiento de las familias. Por Chubut Deportes asistió el profesor Miguel Reyes, de la Delegación Regional Cordillerana."
-   ],
-   "foto": "corredores",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-18-15-43-0-alon-ramil-zicarelli-fue-elegido-deportista-del-ano-en-epuyen"
-  },
-  {
-   "id": "esquel-becas-deportivas-23-duplicaran-2027",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "tema": "Deporte cordillerano",
-   "titulo": "Esquel entregó 23 becas deportivas y por primera vez sumó atletismo adaptado",
-   "bajada": "El municipio otorgó 6 becas de alto rendimiento y 17 becas estímulo, y anunció que los montos se duplicarán en 2027.",
-   "cuerpo": [
-    "La Municipalidad de Esquel entregó 6 becas para deportistas de alto rendimiento y 17 becas estímulo, con el fin de acompañar a quienes representan a la ciudad en distintas competencias.",
-    "Como novedad, esta edición incorporó por primera vez becas para deportistas de atletismo adaptado. Los beneficiarios practican atletismo, ciclismo, vóley, escalada, natación, arquería, karate, hockey y handball, además de la disciplina adaptada.",
-    "La entrega fue encabezada por el intendente Matías Taccetta, junto al subsecretario de Deportes, Hernán Maciel; el director de Deportes, Roberto Fusiman; y Claudia Ferretti, del Fondo de Desarrollo Deportivo. En el acto se anunció además que los montos de las becas se duplicarán en 2027."
-   ],
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "foto": "corredores",
-   "arte": "cancha",
-   "origen": "https://cholilaonline.ar/2026/12/esquel-el-municipio-entrego-becas-deportivas-y-anuncio-que-se-duplicaran-en-2027.html"
-  },
-  {
-   "id": "sastre-final-deportivo-madryn-nueva-industria",
+   "id": "madryn-colon-final-ascenso-sabado",
    "sec": "deportes",
    "ciudad": "Puerto Madryn",
    "tema": "Deportivo Madryn",
-   "titulo": "Sastre: un ascenso de Deportivo Madryn \"generaría una nueva industria en la ciudad\"",
-   "bajada": "El intendente destacó el impacto turístico y económico que tendría llegar a Primera División y convocó a la comunidad a acompañar al equipo en la final con Colón.",
+   "titulo": "Deportivo Madryn recibe a Colón en la final por el ascenso a la Liga Profesional",
+   "bajada": "El partido de vuelta se juega el sábado 19 a las 17.30 en el Abel Sastre, tras el 1-1 de la ida; si sigue igualado, se define por penales.",
    "cuerpo": [
-    "Con la final entre Deportivo Madryn y Colón en puerta, el intendente de Puerto Madryn, Gustavo Sastre, analizó lo que significaría un eventual ascenso del Aurinegro, que llegaría por primera vez a la máxima categoría del fútbol argentino.",
-    "\"Lo vengo hablando hace días con integrantes del sector privado que están en la materia turística, en las agencias de viajes y de transporte, que esperan con ansias una posibilidad de estas porque indudablemente generaría una nueva industria en la ciudad\", señaló. Para el jefe comunal, la llegada de delegaciones, planteles e hinchas de todo el país beneficiaría al turismo, el comercio y los servicios.",
-    "Sastre fue presidente del club, que hoy conduce su hermano Ricardo, y recordó sus comienzos como dirigente, cuando el club carecía de infraestructura y empezaron, dijo, comprando un botiquín para ayudar a un cuerpo técnico. También convocó a toda la ciudad a acompañar al equipo."
+    "Deportivo Madryn afronta este sábado uno de los partidos más importantes de su historia: recibe a Colón de Santa Fe a las 17.30 en el estadio Abel Sastre, por la revancha de la final del Reducido de la Primera Nacional. La ida terminó 1-1 y el ganador se queda con el segundo ascenso a la Liga Profesional.",
+    "La serie no tiene ventaja deportiva ni gol de visitante: si después de los 90 minutos el global sigue empatado, no habrá tiempo suplementario y el ascenso se resolverá por penales. El árbitro será Nazareno Arasa, con Gabriel Chade y José Castelli como asistentes; en el VAR estará Hernán Mastrángelo. El estadio abrirá sus puertas a las 14.30 y el partido se verá por LPF Play.",
+    "El Aurinegro, dirigido por Luis García, terminó cuarto en la Zona A con 60 puntos, los mismos que Colón. En el Reducido eliminó a Deportivo Maipú, Gimnasia de Jujuy y Atlanta, y llega invicto a esta instancia. Si asciende, será el primer club de Puerto Madryn en la máxima categoría; los últimos equipos chubutenses en Primera fueron Huracán de Comodoro Rivadavia (1976) e Independiente de Trelew (1972)."
    ],
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
    "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "cancha",
-   "origen": "https://cholilaonline.ar/2026/12/sastre-y-la-final-de-deportivo-madryn-impacto-economico-en-la-ciudad.html"
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-18-16-20-0-deportivo-madryn-va-en-busca-del-ascenso-a-primera-ante-colon-de-santa-fe"
   },
   {
-   "id": "trelew-robo-local-indumentaria-rivadavia",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Robos",
-   "titulo": "Trelew: ladrones se llevaron más de 2 millones de pesos en mercadería de un local céntrico",
-   "bajada": "El robo ocurrió de madrugada en un negocio de indumentaria de Rivadavia casi 9 de Julio; la dueña ya hizo la denuncia.",
+   "id": "playa-union-apertura-temporada-verano",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "tema": "Temporada de verano",
+   "titulo": "Playa Unión abre la temporada de verano el domingo con música y danza",
+   "bajada": "La apertura será el 20 de diciembre desde las 20 en el Anfiteatro, con la presentación de los guardavidas, ballets locales y espectáculos.",
    "cuerpo": [
-    "Un local de indumentaria de la calle Rivadavia casi 9 de Julio, en Trelew, fue robado durante la madrugada de este viernes. Al abrir, a las 9, encontraron la puerta abierta, las cerraduras rotas y todo desparramado.",
-    "Según la propietaria, se llevaron ropa de hombre por unos 2 millones de pesos, entre prendas exhibidas y mercadería recién llegada que pensaba usar para las fiestas. También faltan un celular, una pava eléctrica y otros objetos, y los ladrones cargaron todo en bolsos y una valija dorada de gran tamaño.",
-    "La comerciante hizo la denuncia y la Policía fue al lugar a levantar huellas y revisar cámaras. Contó que abrió el local hace solo tres meses en esa zona, elegida por ser más céntrica y tener más cámaras."
+    "La temporada de verano 2026-2027 de Playa Unión tendrá su apertura oficial este domingo 20 de diciembre, desde las 20 horas, en el Anfiteatro. El secretario de Educación, Cultura y Recreación de Rawson, Daniel Tamame, detalló que la jornada comenzará con la presentación del cuerpo estable de guardavidas, que cubrirá la costa durante los próximos tres meses.",
+    "Después subirán al escenario el ballet Suyay Kalén y otras agrupaciones de danza de la ciudad, que mostrarán los números con los que representarán a Rawson en certámenes nacionales como Laborde, Carlos Paz y el Nacional de Malambo en Salta. A las 21 será el tradicional lanzamiento de la primera bola en el Casino Club y, en simultáneo, tocará el grupo Ñara, integrado por músicos de la comarca. Desde las 22.30 habrá una propuesta de cumbia para cerrar la noche.",
+    "Tamame señaló que el Anfiteatro funcionará los viernes, sábados y domingos de 20 a 1.30, con artistas locales, regionales y de otros puntos de la provincia, y géneros como folclore, bachata, rock, música melódica y tango."
    ],
-   "foto": "comercio",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/429049/policiales/le_robaron_mas_de__2_millones_en_mercaderia_de_su_local"
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "playa",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-18-16-45-0-playa-union-dara-inicio-a-la-temporada-de-verano-con-musica-y-danza"
+  },
+  {
+   "id": "madryn-simulacro-emergencia-costera-ecocentro",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Protección Civil",
+   "titulo": "Madryn hará un simulacro de emergencia costera el lunes cerca del Ecocentro",
+   "bajada": "Será el 21 de diciembre desde las 16, coordinado por Protección Civil; piden no alarmarse por las sirenas ni por el movimiento de patrulleros y ambulancias.",
+   "cuerpo": [
+    "Quienes pasen este lunes 21 de diciembre desde las 16 por las inmediaciones del Ecocentro, en Puerto Madryn, verán sirenas y unidades de emergencia en movimiento: se trata de un simulacro de emergencia costera coordinado por la Dirección de Protección Civil.",
+    "El ejercicio pondrá a prueba la reacción del sistema ante un escenario crítico. Se activará una alerta para convocar a los equipos de primera respuesta y se probarán las vías de evacuación sanitaria diagramadas con anterioridad. También se cronometrarán los tiempos de llegada y se revisarán los protocolos internos de cada área para ajustar la coordinación en el terreno.",
+    "Desde la organización pidieron a la comunidad no alarmarse y, a quienes circulen por el sector, hacerlo con precaución y respetar las indicaciones de Tránsito y Policía."
+   ],
+   "foto": "ambulancia",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.png",
+   "arte": "mar",
+   "origen": "https://www.madrynahora.com/puerto-madryn/sirenas-y-despliegue-en-la-costa-de-madryn-haran-un-simulacro-de-emergencia-cerca-del-ecocentro/"
+  },
+  {
+   "id": "madryn-horizonte-plan-turismo-2037",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Turismo Madryn",
+   "titulo": "Puerto Madryn presentó \"Horizonte Madryn\", su plan de turismo sostenible hasta 2037",
+   "bajada": "El plan 2027-2037 busca reducir la dependencia de la temporada alta, atraer inversiones y crear una plataforma de datos turísticos.",
+   "cuerpo": [
+    "Puerto Madryn presentó este jueves en el Ecocentro \"Horizonte Madryn\", su Plan Estratégico de Turismo Sostenible 2027-2037. El acto fue encabezado por el intendente Gustavo Sastre y el trabajo se hizo junto al Ente Mixto de Promoción Turística, con respaldo provincial y asesoramiento técnico del Grupo Singerman & Makón.",
+    "El documento se apoyó en un proceso participativo entre julio y diciembre de 2026, con más de 200 referentes de distintos sectores, nueve talleres, más de 50 entrevistas, recorridas por 40 establecimientos y atractivos, una encuesta a residentes y un relevamiento de mercado en cinco países.",
+    "Uno de los ejes es reducir la dependencia de las temporadas altas con propuestas que sostengan el movimiento de visitantes todo el año. Además prevé mejoras de infraestructura y servicios, campañas adaptadas a los nuevos hábitos de viaje, protección del patrimonio natural y cultural, y una Plataforma de Inteligencia Turística para reunir datos y orientar decisiones.",
+    "Sastre sostuvo que el plan ofrece una visión compartida para proyectar una de las actividades clave de la economía local. Participaron también el ministro de Turismo y Áreas Protegidas del Chubut, Diego Lapenna, y el secretario de Turismo municipal, Pablo Tedesco."
+   ],
+   "foto": "turistas",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "mar",
+   "origen": "https://www.madrynahora.com/puerto-madryn/turismo-todo-el-ano-y-datos-en-tiempo-real-puerto-madryn-presento-su-plan-estrategico-horizonte-madryn-hacia-2037/"
+  },
+  {
+   "id": "unpsjb-coro-concierto-cierre-domingo-20",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "UNPSJB",
+   "titulo": "El coro de la UNPSJB cierra el año con un concierto gratuito el domingo 20",
+   "bajada": "Será a las 20 en el auditorio de la universidad, con entrada libre, el coro infantil de la Escuela de la Costa y la Camerata de Cuerdas municipal.",
+   "cuerpo": [
+    "El coro de la Universidad Nacional de la Patagonia San Juan Bosco cerrará su temporada con un concierto este domingo 20 de diciembre a las 20 en el auditorio de la universidad, en Puerto Madryn. La entrada es libre y gratuita. La función estaba prevista para el sábado 19, pero se pasó al domingo para mayor comodidad del público.",
+    "Su director, Alejandro Sanabra, explicó que será una velada distinta a la coral tradicional: además del coro universitario y del coro infantil de la Escuela de la Costa, dirigido por Fernanda Rottenberg, participarán el guitarrista Luciano Palacios y la Camerata de Cuerdas de la Municipalidad de Puerto Madryn. Recomendó llegar con anticipación y adelantó que al final habrá un espacio de encuentro.",
+    "La secretaria académica, Daniela Catena, repasó un ciclo lectivo atípico por el incendio del 28 de abril que afectó a la Facultad de Ingeniería: el gas del edificio se restituyó hace cuatro días, el Laboratorio Cero quedó intacto y el resto de las cursadas se trasladó al edificio central. Para 2027 se proyecta instalar termotanques solares."
+   ],
+   "foto": "musica",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "escenario",
+   "origen": "https://cholilaonline.ar/2026/12/coro-de-la-unpsjb-cierra-el-ano-con-un-concierto-gratuito-en-madryn.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429056/policiales/deberan_repetir_el_jurado_contra_un_policia_acusado_de_doble_abuso",
-  "https://www.diariojornada.com.ar/429024/policiales/chocaron_y_un_conductor_acuso_al_otro_de_haber_cruzado_en_rojo",
-  "https://www.diariojornada.com.ar/429045/magazine/tenia_17_anos_y_se_quito_la_vida_tras_disparar_en_una_escuela",
-  "https://www.elchubut.com.ar/nota/2026-12-18-8-45-0-argentina-campeon-del-mundo-a-cuatro-anos-de-la-historica-final-contra-francia-en-qatar-2022",
-  "https://www.elchubut.com.ar/nota/2026-12-18-15-37-0-tevez-se-despide-con-un-partido-homenaje-en-la-bombonera",
-  "https://canal12web.com/historias-de-inmigrantes-venezolanos-libaneses-y-bolivianos-que-encontraron-un-nuevo-hogar-sin-olvidar-sus-raices/",
-  "https://canal12web.com/despues-de-dos-decadas-reabrio-el-astillero-de-comodoro-una-apuesta-por-la-industria-y-el-empleo/",
-  "https://canal12web.com/el-riesgo-pais-perforo-los-800-puntos-y-los-bonos-argentinos-registraron-nuevas-subas/",
-  "https://cholilaonline.ar/2026/12/la-reaccion-de-di-maria-al-recordar-su-gol-a-francia.html",
-  "https://cholilaonline.ar/2026/12/se-frena-el-pase-de-galarza-a-boca-por-la-deuda-de-cristian-pavon.html"
+  "https://www.diariojornada.com.ar/429020/deportes/el_momento_de_hacer_historia_madryn_va_por_el_ascenso_a_la_liga_profesional",
+  "https://www.diariojornada.com.ar/429065/magazine/luz_y_fuerza_que_ningun_sueno_quede_fuera_del_aula",
+  "https://www.diariojornada.com.ar/429052/politica/amenazaron_a_los_jueces_que_le_retiraron_la_tobillera_a_cfk",
+  "https://www.diariojornada.com.ar/429039/politica/libra_la_camara_rechazo_las_quejas_de_los_afectados",
+  "https://www.opisantacruz.com.ar/2026/12/18/de-comodoro-py-a-rio-gallegos-cuando-la-balanza-de-la-justicia-se-inclina-siempre-para-el-lado-de-la-casta-y-la-impunidad-es-politica-y-judicial/",
+  "https://www.elchubut.com.ar/nacionales/2026-12-18-16-51-0-el-ministerio-de-capital-humano-convoco-a-una-audiencia-con-ate-y-la-anac-para-garantizar-los-vuelos-durante-las-fiestas",
+  "https://www.elchubut.com.ar/nota/2026-12-18-17-42-0-eduardo-berizzo-es-el-nuevo-dt-de-newell-s-old-boys",
+  "https://www.madrynahora.com/puerto-madryn/identidad-con-sello-propio-38-emprendedores-y-prestadores-de-puerto-madryn-recibieron-el-sello-madryn/",
+  "https://www.madrynahora.com/chubut/vuelve-la-extraccion-en-el-golfo-san-jose-levantaron-la-veda-por-marea-roja/",
+  "https://canal12web.com/gustavo-sastre-palpito-la-final-de-deportivo-madryn-y-colon-generaria-una-nueva-industria-en-la-ciudad/",
+  "https://canal12web.com/facundo-giacopuzzi-ilusionado-antes-de-la-final-sentimos-que-este-puede-ser-el-ano/",
+  "https://canal12web.com/el-desempleo-subio-al-83-en-el-tercer-trimestre-de-2026-los-datos-de-las-provincias-patagonicas/",
+  "https://canal12web.com/encontraron-con-vida-a-la-pareja-de-turistas-que-desaparecieron-en-el-chalten/",
+  "https://cholilaonline.ar/2026/12/inmigrantes-en-puerto-madryn-el-legado-de-tres-comunidades.html",
+  "https://cholilaonline.ar/2026/12/ignacio-torres-denuncio-que-dos-patoteros-del-pj.html",
+  "https://cholilaonline.ar/2026/12/increparon-a-torres-en-madryn.html"
  ]
 }
