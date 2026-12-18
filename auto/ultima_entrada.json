@@ -1,66 +1,113 @@
 {
  "notas": [
   {
-   "id": "fr-alianza-pj-reglamento",
+   "id": "gimnasia-cierre-2026-liga-nacional",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Gimnasia de Comodoro",
+   "titulo": "Gimnasia busca cerrar 2026 entre los cuatro mejores de la Liga Nacional",
+   "bajada": "El conjunto comodorense visita a Olímpico de La Banda este sábado y a Quimsa el lunes 21, sus últimos dos partidos del año.",
+   "cuerpo": [
+    "Tras un destacado estreno en la Basketball Champions League Americas, con dos victorias en la primera ventana del Grupo C, Gimnasia y Esgrima de Comodoro Rivadavia retomó la Liga Nacional de Básquetbol. El plantel se entrena en Colón, Entre Ríos, antes de viajar a Santiago del Estero.",
+    "En Paysandú, Uruguay, el equipo dirigido por Pablo Favarel venció a Pinheiros de Brasil por 82-59 y luego a Biguá por 74-69, dos resultados que ratificaron su buen funcionamiento colectivo.",
+    "El primer desafío será este sábado 19 de diciembre, a las 11, frente a Olímpico de La Banda. El lunes 21 enfrentará a Quimsa. El objetivo es mantenerse entre los cuatro primeros de la fase regular."
+   ],
+   "foto": "basquet",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429007/deportes/gimnasia_busca_cerrar_el_ano_entre_los_cuatro_mejores"
+  },
+  {
+   "id": "autos-electricos-cupo-2027-sin-aranceles",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "tema": "Autos eléctricos",
+   "titulo": "El Gobierno asignó el cupo de 50.000 autos eléctricos que se importarán sin aranceles en 2027",
+   "bajada": "La Disposición 531/2026, publicada en el Boletín Oficial, distribuyó las unidades entre terminales automotrices e importadores.",
+   "cuerpo": [
+    "El Gobierno nacional asignó el cupo anual de 50.000 vehículos electrificados que podrán ingresar sin arancel durante 2027, mediante la Disposición 531/2026 publicada este jueves en el Boletín Oficial. Al cierre de la convocatoria, el 17 de noviembre, se habían recibido 43 presentaciones.",
+    "El cupo se dividió en dos categorías de 25.000 unidades cada una: las empresas terminales radicadas en el país agotaron el 100% de las suyas y las restantes se adjudicaron a importadores.",
+    "Entre los grandes importadores, BYD, el Grupo G1, el Grupo G3 y ZTY Motors obtuvieron 3.750 unidades cada uno. Tesla recibió 2.500, Kia Argentina y el Grupo NI 1 recibieron 1.050 cada uno, y BMW, Hyundai y Chery, 100 unidades cada una.",
+    "Las firmas con asignación sujeta a infraestructura de carga deberán constituir una garantía y acreditar la instalación y el funcionamiento de esa infraestructura a más tardar el 31 de enero de 2028."
+   ],
+   "foto": "electricidad",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.diariojornada.com.ar/428963/economia/en_2027_se_podran_importar_sin_aranceles_50000_autos_electricos"
+  },
+  {
+   "id": "rada-tilly-titin-naves-feria-danza",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Agenda cultural",
+   "titulo": "Rada Tilly: Titín Naves celebra 40 años de trayectoria, con feria navideña y talleres de danza",
+   "bajada": "La Secretaría de Cultura programó actividades entre el 19 y el 23 de diciembre en el Centro Cultural y el Taller de Arte Municipal.",
+   "cuerpo": [
+    "El sábado 19 de diciembre, a las 21, el Centro Cultural Rada Tilly recibirá a Titín Naves con su banda, Las Naves del Desierto, para festejar 40 años de carrera. El repertorio repasará desde las canciones de 113 Vicios, en coincidencia con los 30 años del disco Crudo, hasta temas de su etapa solista, y anticipará su próximo disco, Motor de Amor.",
+    "Los días domingo 20, lunes 21 y martes 22, de 15 a 21, se hará una nueva Feria de Artesanos y Emprendedores en el mismo centro cultural, con entrada libre y gratuita.",
+    "Además, habrá dos encuentros de danza contemporánea en el Taller de Arte Municipal: el primero, sobre la relación entre el cuerpo y el suelo, y el segundo, dedicado a la improvisación. Las propuestas forman parte de la programación cultural del Municipio."
+   ],
+   "foto": "musica",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.diariojornada.com.ar/428989/espectaculos/fiestas_con_musica_danza_y_una_feria_navidena"
+  },
+  {
+   "id": "partido-gen-caneo-candidato-gobernador",
    "sec": "politica",
    "ciudad": "Provincia",
    "tema": "Elecciones 2027",
-   "titulo": "El Frente Renovador trabaja con el PJ en un reglamento para una alianza electoral en Chubut",
-   "bajada": "El dirigente Cristian Ayala dijo que se elabora un reglamento consensuado para integrar a distintos espacios de cara a las elecciones del 21 de marzo.",
+   "titulo": "El Partido GEN presentaría al radical Gabriel Caneo como candidato a gobernador en 2027",
+   "bajada": "Una única lista se presentó a la interna del partido; falta aún la presentación formal de candidaturas y documentación.",
    "cuerpo": [
-    "El dirigente del Frente Renovador en Chubut, Cristian Ayala, manifestó la voluntad de su espacio de conformar una alianza electoral con el Partido Justicialista para los comicios del 21 de marzo. Explicó que se trabaja en un reglamento que represente a la alianza e integre a todos los sectores.",
-    "Ayala participa de las conversaciones junto con la presidenta del Frente Renovador en el distrito, Vanessa Abril. «Estamos decididos y convencidos de que se está llevando un buen camino», afirmó, y valoró que se hayan puesto a consideración distintos borradores con aportes de los partidos que dialogan.",
-    "Según contó, se están sumando partidos y adhesiones al frente, y los equipos técnicos trabajan con los aportes de cada referente. Espera que las conversaciones terminen en la firma de la alianza, aunque aclaró que dependerá de la voluntad de cada espacio y que no debería estar condicionada por las presiones de los tiempos electorales.",
-    "Ayala también respaldó la fórmula integrada por Juan Pablo Luque y Dante Bowen: «Me parece una muy buena fórmula, pero además me parece un muy buen proyecto el que se está trabajando, porque no son solamente los candidatos»."
+    "El Partido GEN Distrito Chubut informó que el dirigente radical Gabriel Caneo sería su candidato a gobernador para las elecciones provinciales previstas para el 21 de marzo de 2027. Se conoció cuando venció el plazo para retirar la documentación para las internas: solo se presentó una lista, denominada «Generación para un Encuentro Chubutense».",
+    "Desde la conducción partidaria aclararon que el procedimiento debe completar instancias administrativas: resta la presentación formal de los listados y de la documentación respaldatoria, tras lo cual la Junta Electoral deberá analizarla antes de proclamar a los postulantes.",
+    "El partido también deberá formalizar sus candidaturas para las elecciones provinciales, municipales, comunales y de Representantes Populares al Consejo de la Magistratura. El comunicado, fechado el 15 de diciembre, lleva las firmas de Ana Petersen, Eduardo González y Sandra Pinto Torres, de la Junta Electoral Provincial del partido."
    ],
-   "foto": null,
+   "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-17-21-5-0-ya-se-trabaja-en-un-reglamento-consensuado-para-integrar-a-distintos-espacios-en-una-alianza-con-el-pj"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-17-21-4-0-el-partido-gen-presentara-al-radical-gabriel-caneo-como-candidato-a-gobernador-en-2027"
   },
   {
-   "id": "comodoro-en-el-centro-fita",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Elecciones 2027",
-   "titulo": "Gustavo Fita lanzó «Comodoro en el Centro» con referentes de Luque y Othar Macharashvili",
-   "bajada": "El encuentro reunió a dirigentes de distintos sectores del peronismo local, con la mira puesta en la Intendencia de Comodoro Rivadavia.",
+   "id": "trelew-pista-atletismo-carpeta-asfaltica",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Obras en Trelew",
+   "titulo": "Avanza la renovación de la pista de atletismo «José Romano» de Trelew con la carpeta asfáltica",
+   "bajada": "La obra, con una inversión superior a los $2.900 millones, prepara la base donde irá el tartán.",
    "cuerpo": [
-    "Gustavo Fita lanzó la agrupación «Comodoro en el Centro» en un encuentro realizado a las 20 horas en Ele Multiespacio, en Comodoro Rivadavia. Fue el puntapié formal del espacio, tras meses de reuniones y debates para proyectar una mirada compartida sobre el futuro de la ciudad.",
-    "Asistieron integrantes del gabinete municipal de Othar Macharashvili, como Jordana Mrla, Hernán Martínez, Eduardo Carrasco y Bruno Hernández, y concejales cercanos a Juan Pablo Luque, entre ellos Maite Luque y Ezequiel Cufré. También participaron la diputada provincial Vanesa Abril y Christian Blotta.",
-    "Luque, que siguió el acto desde el Congreso, respaldó a Fita y pidió unidad: «Les mando un fuerte abrazo y les pido que estemos más unidos que nunca». Agregó que esa unidad ayudará a «volver a gobernar Comodoro, la provincia» y sostuvo que aspiran a gobernar el país.",
-    "Luque planteó además la ciudad que busca impulsar: «un Comodoro donde podamos volver a soñar, donde los jóvenes tengan progreso y donde las mujeres se sientan tenidas en cuenta»."
+    "El Gobierno del Chubut avanza con la renovación integral de la Pista Municipal de Atletismo «José Romano» de Trelew. Los trabajos se ejecutan en el marco del Plan Galina, a cargo de Vialidad Provincial y en coordinación con el Municipio, con una inversión superior a los $2.900 millones.",
+    "Completados el movimiento de suelo, la compactación y la imprimación, se coloca la carpeta asfáltica de cinco centímetros de espesor, para la que se necesitan 380 toneladas de material. Será la base del revestimiento sintético de tartán.",
+    "«Trelew tiene una enorme tradición en el atletismo y esta pista ha sido la cantera de grandes deportistas que nos representaron a nivel internacional», remarcó el gobernador Ignacio Torres, quien anticipó que se pondrá en valor todo el predio para los vecinos."
    ],
-   "foto": null,
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/referentes-luque-othar-macharashvili-gustavo-fita-lanzo-comodoro-en-el-centro-intendencia.html"
-  },
-  {
-   "id": "madryn-choque-moto-camioneta-villarino-jujuy",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Seguridad vial",
-   "titulo": "Puerto Madryn: un motociclista fue hospitalizado tras chocar con una camioneta en Villarino y Jujuy",
-   "bajada": "El siniestro ocurrió el jueves por la tarde. El conductor de la moto, de 28 años, sufrió dolores en la cadera y las piernas.",
-   "cuerpo": [
-    "Un motociclista de 28 años resultó lesionado el jueves 17 de diciembre, cerca de las 17:40, al chocar con una camioneta Chevrolet Montana en la intersección de las calles Villarino y Jujuy, en Puerto Madryn. Fue trasladado al hospital local por dolores en la cadera y las piernas.",
-    "La conductora de la camioneta, de 61 años, contó que al ver la moto no logró frenar. Al conductor de la moto, que circulaba en una Zanella RX150, el test de alcoholemia le dio 0,00 g/L. A ella no pudo hacérsele la prueba por una enfermedad pulmonar crónica.",
-    "La fiscal de turno, Carla Pecorini, dispuso el secuestro de ambos vehículos hasta que se certifique el grado de las lesiones, y se ordenó la intervención de la División Policía de Investigaciones. Además, se constató que el motociclista no tenía el seguro obligatorio y se labró un acta de infracción."
-   ],
-   "foto": "policia",
+   "foto": "obra",
    "arte": "ruta",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-un-motociclista-fue-hospitalizado-tras-un-choque-con-una-camioneta-2862/"
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-17-21-3-0-la-nueva-pista-de-atletismo-de-trelew-avanza-con-la-colocacion-de-la-carpeta-asfaltica-donde-ira-el-tartan"
+  },
+  {
+   "id": "trelew-exenciones-parque-industrial-distrito-logistico",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "tema": "Economía de Trelew",
+   "titulo": "Trelew: Merino anunció exenciones impositivas para el Parque Industrial y el futuro Distrito Logístico",
+   "bajada": "Los incentivos regirían desde el 1 de enero de 2027 para sostener industrias y atraer inversiones.",
+   "cuerpo": [
+    "El intendente Gerardo Merino anunció incentivos económicos para fortalecer la actividad industrial y promover inversiones en el sector logístico de Trelew. Las medidas entrarían en vigencia el 1 de enero de 2027.",
+    "Las empresas que produzcan en el Parque Industrial estarán exentas del impuesto sobre los Ingresos Brutos, según las condiciones que fije la ordenanza. El beneficio alcanza a las industrias y no a las empresas dedicadas solo a actividades comerciales o logísticas dentro del predio.",
+    "Las empresas que se radiquen en el futuro Distrito Logístico tendrán exención de Ingresos Brutos y de la Tasa de Seguridad e Higiene por tiempo indefinido. Desde el Municipio explicaron que la política busca sostener a las industrias actuales y generar condiciones para nuevas inversiones y empleo."
+   ],
+   "foto": "obra",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-17-21-2-0-merino-anuncio-exenciones-impositivas-para-el-parque-industrial-y-el-distrito-logistico-de-trelew"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429005/deportes/boca_vs_palmeiras_con_fecha_y_hora_confirmadas",
-  "https://www.diariojornada.com.ar/429006/deportes/la_dupla_orsigomez_vuelve_a_platense",
-  "https://www.diariojornada.com.ar/428957/internacional/caso_epstein_trump_veto_ley_que_exigia_divulgar_mas_archivos",
-  "https://www.diariojornada.com.ar/428955/internacional/espana_la_policia_allana_la_sede_de_vox_por_orden_de_la_fiscalia_europea",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-18-0-1-0-quienes-son-los-invitados-de-andy-kusnetzoff-para-este-sabado-19",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-21-7-0-torres-recorrio-la-empresa-frutos-del-valle-que-confirmo-su-adhesion-a-la-zona-franca-de-trelew",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-21-6-0-el-hospital-de-alta-complejidad-suma-tecnologia-de-ultima-generacion-y-nuevo-mobiliario-para-internacion-y-cirugia",
-  "https://cholilaonline.ar/2026/12/fotomultas-en-puerto-madryn-instalan-camaras-20-puntos.html",
-  "https://cholilaonline.ar/2026/12/sostener-base-2026-boca-mejoras-contrato-juveniles-europa.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6035"
+  "https://www.diariojornada.com.ar/429000/espectaculos/ltimo_concierto_del_ciclo_unpsjb_invita",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-18-0-27-0-jimena-baron-se-bautizo-a-los-39-anos",
+  "https://cholilaonline.ar/2026/12/congreso-juan-pablo-luque-gustavo-fita-lanzamiento-comodoro-en-el-centro-unidad.html",
+  "https://cholilaonline.ar/2026/12/ley-marcos-rojo-conmebol-cambios-copa-libertadores-2027.html",
+  "https://cholilaonline.ar/2026/12/gustavo-quinteros-en-velez-regresa-como-dt-hasta-2028.html",
+  "https://cholilaonline.ar/2026/12/challenger-de-rosario-fecha-confirmada-entradas-2027.html"
  ]
 }
