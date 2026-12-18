@@ -77,6 +77,70 @@
  ],
  "notas": [
   {
+   "id": "navidad-parroquia-guadalupe-trelew",
+   "fecha": "2026-12-18T04:06:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "La Parroquia Nuestra Señora de Guadalupe de Trelew prepara su celebración navideña",
+   "bajada": "El domingo a las 19 habrá misa, coro y pesebre viviente; además se bendecirán los «Niñitos Dios».",
+   "cuerpo": [
+    "La Parroquia Nuestra Señora de Guadalupe, en Emilio Frey 1439 (esquina Remedios de Escalada, barrio Sur), invitó a la comunidad a una celebración especial de Navidad este domingo. Comenzará a las 19 con la representación de María y José y la Santa Misa.",
+    "Participará el Coro Raigue Vocal Femenino y la jornada concluirá con un pesebre viviente en el patio de la parroquia.",
+    "También se hará la bendición de los «Niñitos Dios» de los pesebres familiares, en tres encuentros: el sábado a las 19 en el templo parroquial, el domingo a las 11 en la Capilla Santa Mónica y ese mismo día a las 19 en el templo. La invitación es abierta."
+   ],
+   "arte": "ciudad",
+   "tema": "Fiestas de fin de año"
+  },
+  {
+   "id": "parque-recreativo-rawson-cierre-anio",
+   "fecha": "2026-12-18T04:06:52-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Parque Recreativo de Rawson cierra el año con una jornada de música y juegos",
+   "bajada": "El domingo 20, desde las 12, habrá folclore en vivo, feria y actividades para las familias.",
+   "cuerpo": [
+    "El Parque Recreativo Municipal de Rawson hará el cierre de año el domingo 20 de diciembre, desde las 12, con una jornada de actividades para toda la familia. Walter Gallardo estará a cargo del sonido, la locución y la animación.",
+    "Habrá números artísticos y un show de folclore en vivo con artistas invitados, entre ellos Mario Méndez y Justo De Pulef.",
+    "El secretario de Ambiente y Desarrollo Sustentable municipal, Miguel Larrauri, dijo que será una jornada para toda la comunidad, con música, naturaleza, parrillas para cocinar y juegos para los niños. «Esperamos que la gente nos acompañe como lo hizo durante todo el año», expresó.",
+    "Los valores de ingreso al predio se mantienen."
+   ],
+   "arte": "valle",
+   "tema": "Fiestas de fin de año",
+   "lugar": "lado"
+  },
+  {
+   "id": "feria-navidena-gaiman-plaza",
+   "fecha": "2026-12-18T04:06:51-03:00",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman tendrá su Feria Navideña en la plaza central con artesanos, shows y Papá Noel",
+   "bajada": "Será este domingo de 12 a 20, con espectáculos en vivo y actividades para los más chicos.",
+   "cuerpo": [
+    "La plaza central de Gaiman será escenario este domingo de una Feria Navideña, de 12 a 20 horas, con propuestas para toda la familia: feria de artesanos, recetas navideñas, música en vivo y actividades para los chicos. Se recomendó llevar equipo de mate y reposeras.",
+    "La organiza la Comisión de Artesanos Feria de la Plaza. La programación artística incluirá, entre otros, al Ballet Duende Peñero, Las Voces de Gaiman y Viento Sureño.",
+    "Uno de los momentos destacados será la visita de Papá Noel, prevista para las 19, en una jornada que reunirá a artesanos, productores y familias antes de las celebraciones navideñas."
+   ],
+   "arte": "escenario",
+   "tema": "Fiestas de fin de año",
+   "lugar": "lado"
+  },
+  {
+   "id": "ruta-29-cortada-vialidad",
+   "fecha": "2026-12-18T04:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Cortan la Ruta Provincial 29 entre los empalmes con las rutas 48 y 27",
+   "bajada": "Protección Ciudadana informó que el tramo está cerrado a todo tipo de vehículos mientras Vialidad Provincial repara la calzada.",
+   "cuerpo": [
+    "La Subsecretaría de Protección Ciudadana del Gobierno del Chubut informó este jueves 17 de diciembre, a las 15:45, que la Ruta Provincial 29 permanece cortada al tránsito para todo tipo de vehículos.",
+    "La interrupción alcanza el tramo comprendido entre el empalme con la Ruta Provincial 48 y el empalme con la Ruta Provincial 27.",
+    "Personal de Vialidad Provincial se dirige al sector para realizar tareas de reacondicionamiento de la calzada. Ante cualquier consulta, está disponible la línea gratuita de Protección Ciudadana: 0800-666-2447."
+   ],
+   "arte": "ruta",
+   "tema": "Estado de rutas",
+   "lugar": "lead"
+  },
+  {
    "id": "casacion-saca-tobillera-cristina-kirchner",
    "fecha": "2026-12-18T03:06:46-03:00",
    "sec": "nacionales",
@@ -105,8 +169,7 @@
     "Taccetta dijo: «Sabemos que muchas veces no es fácil retomar los estudios y combinar las responsabilidades laborales y familiares, pero ustedes demostraron que siempre se puede»."
    ],
    "arte": "escuela",
-   "tema": "Educación",
-   "lugar": "lado"
+   "tema": "Educación"
   },
   {
    "id": "ides-trelew-egreso-profes-educacion-fisica",
@@ -121,8 +184,7 @@
     "Después, los nuevos profesores salieron en caravana por las calles de la ciudad."
    ],
    "arte": "escuela",
-   "tema": "Educación",
-   "lugar": "lado"
+   "tema": "Educación"
   },
   {
    "id": "trelew-zoonosis-balance-castraciones-2026",
@@ -138,8 +200,7 @@
     "En el balance anual, Zoonosis concretó más de 3.200 castraciones y 7.200 desparasitaciones."
    ],
    "arte": "ciudad",
-   "tema": "Mascotas",
-   "lugar": "lead"
+   "tema": "Mascotas"
   },
   {
    "id": "trelew-exenciones-parque-industrial-distrito-logistico-2",
@@ -1300,66 +1361,6 @@
    ],
    "arte": "cancha",
    "tema": "Final por el ascenso"
-  },
-  {
-   "id": "comodoro-allanamientos-armas-cocaina",
-   "fecha": "2026-12-17T11:07:18-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Allanamientos en Comodoro: secuestraron tres pistolas, una camioneta y cocaína",
-   "bajada": "Los procedimientos se hicieron por un ataque a tiros contra una vivienda del barrio René Favaloro ocurrido el 9 de diciembre.",
-   "cuerpo": [
-    "La Policía del Chubut realizó este miércoles tres allanamientos y el registro de un vehículo en distintos sectores de Comodoro Rivadavia. Las diligencias estuvieron a cargo de la División Policial de Investigaciones, con apoyo del GEOP y de la División de Drogas Peligrosas.",
-    "Las medidas se originaron en un hecho del 9 de diciembre, cuando se efectuaron disparos de arma de fuego contra una vivienda del barrio René Favaloro. Tras tareas de investigación y con intervención del Ministerio Público Fiscal, se pidieron las órdenes judiciales.",
-    "Se secuestraron tres pistolas calibre 9 milímetros, municiones de distintos calibres, cargadores y una camioneta Ford Ranger que habría sido usada por los presuntos autores. En el vehículo también había envoltorios con una sustancia que las pruebas de campo identificaron como clorhidrato de cocaína, por lo que se dio intervención a la Justicia Federal.",
-    "La investigación continúa bajo la dirección de la Fiscalía para determinar las responsabilidades de los involucrados."
-   ],
-   "arte": "noche",
-   "tema": "Allanamientos"
-  },
-  {
-   "id": "esquel-diplomatura-criminologia-certificados",
-   "fecha": "2026-12-17T10:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Entregaron certificados de la Diplomatura en Criminología Jurídica en la sede Esquel de la UNPSJB",
-   "bajada": "La Facultad de Ciencias Jurídicas celebró el cierre del trayecto de formación junto a quienes lo completaron.",
-   "cuerpo": [
-    "La Facultad de Ciencias Jurídicas de la Universidad Nacional de la Patagonia San Juan Bosco, sede Esquel, entregó los certificados de la Diplomatura Universitaria en Criminología Jurídica. Participaron el secretario de Extensión y Bienestar Estudiantil, Facundo Nahuel Castro, el subsecretario de Extensión de Rectorado, Alexis Pantaenius, y la subsecretaria de Planificación e Innovación, Ana Gabriela De Palma.",
-    "La diplomatura cierra un trayecto orientado a fortalecer los conocimientos para abordar la criminología desde una perspectiva jurídica e interdisciplinaria. Desde la Facultad celebraron \"el compromiso, la dedicación y el esfuerzo\" de quienes terminaron la propuesta."
-   ],
-   "arte": "escuela",
-   "tema": "Universidad"
-  },
-  {
-   "id": "blancuntre-prision-preventiva-violencia-genero",
-   "fecha": "2026-12-17T10:07:08-03:00",
-   "sec": "policiales",
-   "ciudad": "Aldea Blancuntre",
-   "titulo": "Prisión preventiva por tres meses para un hombre acusado de prender fuego a su pareja en Aldea Blancuntre",
-   "bajada": "Fue imputado por homicidio agravado en grado de tentativa; la mujer sufrió quemaduras en cerca del 67% del cuerpo y sigue internada.",
-   "cuerpo": [
-    "Un hombre quedó detenido con prisión preventiva por tres meses, acusado de rociar con combustible a su pareja y prenderle fuego el 11 de diciembre en Aldea Blancuntre, a unos 460 kilómetros de Puerto Madryn. Fue imputado por homicidio agravado por el vínculo y por mediar violencia de género, en grado de tentativa.",
-    "Según la Fiscalía, el hecho ocurrió cerca de las 16:30, en la casa que compartían con sus dos hijos, tras una discusión. La mujer sufrió quemaduras que comprometen aproximadamente el 67% de su superficie corporal y permanece internada. La acusación sostiene que el ataque se dio en un contexto de violencia de género sostenida.",
-    "La audiencia se realizó ante la jueza penal Patricia Asaro. El fiscal general Ezequiel Castro Albornoz formuló los cargos y pidió la prisión preventiva, que la magistrada concedió mientras sigue la investigación. Por ser tentativa, la pena prevista va de 10 a 15 años de prisión."
-   ],
-   "arte": "noche",
-   "tema": "Violencia de género"
-  },
-  {
-   "id": "orsep-simulacro-presa-ameghino",
-   "fecha": "2026-12-17T10:07:07-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Hicieron un simulacro de emergencia en la presa Florentino Ameghino",
-   "bajada": "El ejercicio de gabinete del martes simuló una alerta amarilla para evaluar los procedimientos y la comunicación entre los responsables.",
-   "cuerpo": [
-    "El martes 15 de diciembre se realizó el ejercicio del Plan de Acción Durante Emergencias (PADE) de la presa Florentino Ameghino. Participó el ORSEP, a través de los ingenieros Hugo Antón y Oscar Salinas, de la Dirección Regional Patagonia.",
-    "El simulacro planteó un escenario de alerta amarilla: durante la recorrida diaria de inspección, el personal de mantenimiento de la concesionaria detectaba una situación inusual. A partir de allí se trabajó en clasificar el evento, definir el nivel de alerta, activar el plan y aplicar el diagrama de comunicaciones.",
-    "Se destacó la importancia de estas prácticas para que todo el personal conozca los procedimientos y para verificar los mecanismos de respuesta ante situaciones que puedan comprometer la seguridad de las obras."
-   ],
-   "arte": "valle",
-   "tema": "Presa Ameghino"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
