@@ -1,118 +1,105 @@
 {
  "notas": [
   {
-   "id": "madryn-fotomultas-20-puntos",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Fotomultas",
-   "titulo": "Puerto Madryn instala entre 30 y 40 cámaras de fotomultas en unos 20 puntos fijos",
-   "bajada": "Los trabajos comenzaron esta semana en el acceso sur y, según el Municipio, demandarán unos 40 días.",
+   "id": "pecom-cautelar-juez-comodoro",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendio PECOM",
+   "lugar": "lead",
+   "titulo": "Un juez ordenó a PECOM frenar los focos contaminantes y detallar los químicos liberados",
+   "bajada": "El Juzgado Contencioso Administrativo de Comodoro admitió el amparo ambiental del Gobierno del Chubut y fijó tres días hábiles para cumplir las medidas urgentes.",
    "cuerpo": [
-    "Puerto Madryn empezó a instalar un sistema de entre 30 y 40 dispositivos de fotomultas, distribuidos en alrededor de 20 puntos fijos de la ciudad. Las tareas arrancaron el lunes por la mañana en el acceso sur, a cargo de una empresa tercerizada, y se estima que llevarán cerca de 40 días.",
-    "El director operativo de Tránsito y Transporte, Gustavo Fernández, explicó que en esta primera etapa se hacen cortes en la cinta asfáltica para colocar los sensores que permitirán el funcionamiento de los equipos. Cada punto tendrá una configuración propia, según las características de la vía.",
-    "El sistema no solo detectará excesos de velocidad: también identificará a motociclistas sin casco, cruces de semáforo en rojo, uso del celular al volante y faltas vinculadas al cinturón de seguridad. Los equipos irán sobre todo en avenidas y en sectores que Tránsito considera conflictivos según las estadísticas.",
-    "Fernández indicó que las infracciones se vincularán con el titular de cada vehículo, que en principio recibirá la notificación por correo electrónico y luego también en su domicilio."
+    "El juez Iván Alexandre Visser admitió el amparo ambiental presentado por la Secretaría de Ambiente y la Fiscalía de Estado de Chubut y dictó una medida cautelar contra PECOM Servicios de Energía tras el incendio y derrame químico del 2 de diciembre en su planta de Comodoro Rivadavia. La empresa tiene tres días hábiles desde la notificación, bajo apercibimiento de sanciones económicas y de una eventual intervención de la Justicia Penal.",
+    "La resolución obliga a PECOM a informar el tipo y la cantidad de sustancias liberadas, presentar un inventario previo y posterior al siniestro, frenar todo foco activo de contaminación dentro y fuera del predio y elevar un plan de monitoreo con plazos y responsables. También deberá costear una pericia ambiental interdisciplinaria e independiente para precisar la extensión del daño.",
+    "En lo operativo, deberá verificar la capacidad de los diques de contención ante lluvias, muestrear aguas subterráneas y retirar los residuos sólidos del incendio. El control de la calidad del aire se ampliará a la zona costera, el barrio Stella Maris y Rada Tilly.",
+    "Por otro lado, según informó la empresa, los análisis de agua del 7 y el 8 de diciembre en puntos entre Caleta Córdova y Playa El Límite se mantuvieron dentro de los niveles guía del Decreto provincial 1540 para uso recreativo. Las autoridades evaluarán esos datos para decidir cuándo levantar las medidas preventivas vigentes."
    ],
-   "foto": "transito",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/en-madryn-ya-instalan-entre-30-y-40-camaras-de-fotomultas-en-unos-20-puntos-de-la-ciudad/"
-  },
-  {
-   "id": "horizonte-madryn-plan-turismo-2027-2037",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Turismo Madryn",
-   "titulo": "Presentaron \"Horizonte Madryn\", el plan de turismo sostenible para 2027-2037",
-   "bajada": "El intendente Gustavo Sastre encabezó el acto de presentación de la herramienta de planificación a diez años.",
-   "cuerpo": [
-    "El intendente de Puerto Madryn, Gustavo Sastre, encabezó el acto de presentación del Plan Estratégico de Turismo Sostenible \"Horizonte Madryn\" 2027-2037. La iniciativa fue impulsada por el Municipio y el Ente Mixto de Promoción Turística, con apoyo del Gobierno del Chubut y asistencia técnica del Grupo Singerman & Makón.",
-    "El plan se elaboró entre julio y diciembre de este año con la participación de más de 200 actores del sector público y privado, instituciones académicas y científicas, organizaciones de la sociedad civil y vecinos. Incluyó nueve talleres participativos, más de 50 entrevistas, visitas técnicas a cuarenta establecimientos y atractivos, una encuesta a residentes y un estudio de mercado en cinco países.",
-    "Sastre sostuvo que es una herramienta para \"orientar las decisiones, articular los esfuerzos y fortalecer el compromiso colectivo\" con el desarrollo turístico de la ciudad durante la próxima década. En el acto estuvieron también el ministro de Turismo y Áreas Protegidas, Diego Lapenna, y el secretario de Turismo, Pablo Tedesco."
-   ],
+   "foto": "petroleo",
+   "arte": "petroleo",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "foto": "ballena",
-   "arte": "mar",
-   "origen": "https://www.madrynahora.com/puerto-madryn/se-presento-el-plan-estrategico-de-turismo-sostenible-horizonte-madryn-2027-2037/"
+   "origen": "https://www.diariojornada.com.ar/429001/politica/explosion_en_pecom_mejoraron_los_valores_de_los_analisis_de_agua"
   },
   {
-   "id": "liga-oeste-finales-fontana-trevelin",
-   "sec": "deportes",
-   "ciudad": "Trevelin",
-   "tema": "Liga del Oeste",
-   "titulo": "Las finales de la Liga del Oeste se jugarán este fin de semana en Fontana de Trevelin",
-   "bajada": "El estadio \"El Jardín\" será sede única de las definiciones del Apertura 2026, con entrada general de $5.000.",
-   "cuerpo": [
-    "La Liga de Fútbol del Oeste del Chubut confirmó la programación de las finales del Torneo Apertura 2026. Todos los partidos, de todas las categorías, se jugarán en el estadio \"El Jardín\" del Club Fontana de Trevelin, y no en el Estadio Municipal de Esquel, que había sido sede hasta el torneo pasado.",
-    "El sábado jugarán Defensores de Lago Puelo y Belgrano de Esquel (6° división, 13:00), Defensores y Frontera de Lago Puelo (7°, 15:00) y Fontana de Trevelin con Defensores de Lago Puelo (5°, 17:00). El domingo será el turno de Independiente y Belgrano de Esquel (9°, 12:00), San Martín de Esquel y Deportivo Tecka (femenino, 14:00) y, a las 16:30, la final de Primera entre Independiente Deportivo y Juventud Unida.",
-    "La entrada general costará $5.000 cada día y, en caso de empate, todos los campeones se definirán por tiros desde el punto penal."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-17-19-47-0-las-finales-de-la-liga-del-oeste-se-jugaran-en-fontana-de-trevelin"
-  },
-  {
-   "id": "huracan-trelew-club-mas-titulos-semestre",
+   "id": "manolo-velazquez-palista-2026",
    "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Huracán de Trelew",
-   "titulo": "Huracán de Trelew, el club con más títulos del semestre en la Liga del Valle",
-   "bajada": "Su presidente, Tomás Maza, hizo un balance del año y anticipó que el reemplazo del técnico de Primera saldrá de la estructura del club.",
+   "tema": "Canotaje",
+   "titulo": "Manolo Velázquez cerró 2026 con un quinto puesto mundialista y dos podios argentinos",
+   "bajada": "El palista chubutense fue quinto en maratón en K2 en el Mundial y segundo en 500 y 200 metros en el Campeonato Argentino de Velocidad.",
    "cuerpo": [
-    "El presidente de Huracán de Trelew, Tomás Maza, destacó que el Globo fue el club más ganador del último semestre de la Liga del Valle, sumando todas las categorías masculinas, de Primera a Infantiles. Salió campeón en 2012, 2014, Novena y Séptima.",
-    "\"Para nosotros los títulos no son lo más importante, sino que terminan siendo una consecuencia. Lo fundamental es lo que no se ve: las horas diarias de entrenamiento y todo ese trabajo subterráneo\", explicó el dirigente.",
-    "Según contó, el club tiene cerca de 20 jugadores en distintas instituciones de AFA y este año recibió la confirmación de tres o cuatro nuevas incorporaciones. Las visorías de clubes importantes del país ya son habituales en el predio.",
-    "Tras la salida de Juan Ruiz, que decidió tomarse un descanso, Huracán resolvió buscar al nuevo conductor del plantel superior dentro de su propia estructura."
+    "Manolo Velázquez cerró un año de alto nivel: tuvo un gran Mundial en K2, con un quinto puesto en maratón, y en el Campeonato Argentino de Velocidad fue segundo en 500 y 200 metros en la final A, con lo que volvió al podio representando a Chubut.",
+    "Como entrenador, hoy tiene a dos palistas en el Seleccionado Nacional, entre ellas su hija Candela, a quien definió como la mejor del país. \"Voy a seguir entrenando en categoría Master hasta que el tiempo y mi cuerpo me acompañen. Como entrenador quiero mucho más\", dijo.",
+    "Velázquez contó que competir en el alto rendimiento no le da ingresos sino gastos, pero que es muy feliz haciéndolo, y agradeció el apoyo de Chubut Deportes y de la Asociación Canoas Trelew, sin el cual no hubieran podido cumplir con el calendario."
    ],
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/428999/deportes/maza_estamos_muy_contentos_de_ser_el_club_con_mas_titulos_del_semestre"
-  },
-  {
-   "id": "ader-rawson-muestra-anual-2026",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "ADER Rawson",
-   "titulo": "ADER mostrará en Rawson sus adoquines ecológicos, hidroponia y aula de maquinaria 3D",
-   "bajada": "La agencia de desarrollo de Rawson hará su muestra anual y adelantó proyectos para 2027, como una cocina comunitaria.",
-   "cuerpo": [
-    "La Agencia de Desarrollo Económico de Rawson (ADER) hará su muestra anual abierta a toda la comunidad. Su gerente general, Fernando Vosecky, explicó que se verá cómo se fabrican los adoquines tradicionales y los ecológicos, además de la hidroponia, el aula de maquinaria 3D, las energías renovables y el invernáculo surgido del programa de entrega de semillas.",
-    "También se hablará de los convenios que la agencia firmará el año próximo con la Universidad del Chubut.",
-    "Vosecky adelantó los proyectos a analizar para 2027: una cocina comunitaria y el abastecimiento de agua en la chacra de Los Olivos, donde los emprendedores olivareros hoy carecen del servicio. \"En ese punto vamos a trabajar fuerte en el 2027\", dijo."
-   ],
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "foto": "chacra",
+   "foto": "remo",
    "arte": "valle",
-   "origen": "https://cholilaonline.ar/2026/12/muestra-anual-ader-rawson-adoquines-hidroponia-3d-energias-renovables.html"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-17-20-41-0-manolo-velazquez-sigue-vigente-y-se-ilusiona-con-lo-que-viene"
   },
   {
-   "id": "austral-fest-madryn-segunda-edicion",
+   "id": "club-andino-esquel-nacional-escalada-2027",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "tema": "Escalada",
+   "titulo": "El Club Andino Esquel será sede del Argentino juvenil de escalada del 30 de abril al 2 de mayo de 2027",
+   "bajada": "Será la modalidad Boulder para categorías juveniles; la institución ya había organizado el certamen en 2026.",
+   "cuerpo": [
+    "El Club Andino Esquel fue nominado nuevamente como sede del Campeonato Argentino de Escalada Deportiva, en la modalidad Boulder para la categoría juvenil, que se disputará del 30 de abril al 2 de mayo de 2027.",
+    "En 2026 el club organizó tres campeonatos: el clasificatorio provincial para los Juegos de la Integración Patagónica, el torneo regional y el Campeonato Argentino, que se jugó del 1 al 3 de mayo en la sede de la avenida Ameghino 1346 y reunió a más de 100 escaladores de 11 clubes de distintos puntos del país.",
+    "La designación impulsa el turismo deportivo en la región, ya que estos eventos movilizan delegaciones, familias, jueces y entrenadores, con impacto en el movimiento económico y hotelero de la zona."
+   ],
+   "foto": "escalada",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-17-19-40-0-el-club-andino-esquel-volvera-a-ser-sede-del-nacional-juvenil"
+  },
+  {
+   "id": "colegio-medico-madryn-osde-reintegro",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Agenda local",
-   "titulo": "Este viernes se realiza en Madryn la 2ª edición del Austral Fest, con coro y danza",
-   "bajada": "Será a las 20 en Ópera Rock, con Vocal Austral, el Coro de la UNPSJB, ballets locales y un dúo de tango.",
+   "tema": "Salud",
+   "titulo": "Colegio Médico de Madryn: crecen los reclamos a obras sociales y OSDE sigue sin ofrecer una propuesta",
+   "bajada": "Su presidenta, Claudia Carcacha, dijo que los afiliados a OSDE llevan unos 40 días con reintegro porque no hay convenio vigente.",
    "cuerpo": [
-    "Este viernes 18 de diciembre, a las 20, en Ópera Rock (9 de Julio 254) se hará la segunda edición del Austral Fest, un espectáculo que busca reunir la música coral y la danza en una noche más extensa que un concierto habitual.",
-    "Vocal Austral propone un repertorio que va de la música académica y los negro spirituals al folklore y el rock nacional. Se suman el Coro de la UNPSJB, los ballets madrynenses El Pampero y Patagonia y Danza, y el dúo de tango Aroz-Salgado.",
-    "Las puertas abrirán a las 20, habrá sorteos y otras sorpresas. Las entradas se consiguen en @vocalaustral o al 2804 724174."
+    "Claudia Carcacha, presidenta del Colegio Médico de Puerto Madryn, advirtió que los reclamos a obras sociales y prepagas siguen creciendo en Chubut. Sobre OSDE, con la que no hay convenio vigente, explicó que los afiliados llevan alrededor de 40 días con la modalidad de reintegro. \"Hoy no hay un interlocutor que nos dé respuestas ni nos acerque una propuesta\", sostuvo.",
+    "Según indicó, otras prestadoras presentan planes para acercarse al valor mínimo de honorarios que los profesionales consideran necesario, pero OSDE es la única que hasta ahora no hizo ningún ofrecimiento. Dijo además que hay situaciones similares en otros puntos del país.",
+    "También manifestó preocupación por los afiliados a PAMI y las prestaciones de Prosate, tema que plantearon al secretario de Salud de Chubut. \"El adulto mayor no puede esperar\", expresó, y recomendó a quienes sufran maltrato que hagan las denuncias correspondientes."
    ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-19-42-0-hoy-se-llevara-a-cabo-la-2-edicion-del-austral-fest"
+   "foto": "salud",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://canal12web.com/crecen-los-reclamos-a-obras-sociales-y-prepagas-que-advirtio-el-colegio-medico-de-madryn/"
+  },
+  {
+   "id": "reservas-bcra-record-milei",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "tema": "Economía",
+   "titulo": "Las reservas del BCRA llegaron a u$s51.574 millones, el nivel más alto de la gestión de Milei",
+   "bajada": "El salto del jueves se explicó por un giro de u$s845 millones del FMI, compras de divisas y la suba del oro.",
+   "cuerpo": [
+    "Las reservas brutas del Banco Central alcanzaron los u$s51.574 millones, su máximo durante el gobierno de Javier Milei y el más alto desde septiembre de 2019. Desde diciembre de 2023, cuando eran u$s21.017 millones, acumulan un alza de u$s30.557 millones, un 145,5%.",
+    "El BCRA compró divisas por tercera rueda consecutiva y suma u$s506 millones en diciembre. En el año acumula u$s17.002 millones, por encima del tope de u$s17.000 millones proyectado al inicio de 2026.",
+    "La suba del día respondió sobre todo a la acreditación de u$s845 millones del FMI tras aprobar las revisiones del acuerdo, a un alza del 2,6% del oro y a ajustes contables. El dólar mayorista cerró a $1.619, lejos del techo de la banda de $2.013, y el minorista en el Banco Nación a $1.645."
+   ],
+   "foto": "banco",
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/reservas-bcra-51574-millones-maximo-era-milei-fmi-compras-divisas.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/428994/policiales/intentaron_robar_un_camion_y_huyeron_en_una_moto_robada_un_detenido",
-  "https://www.diariojornada.com.ar/428996/deportes/somos_justos_finalistas_por_mas_que_se_digan_cosas_que_no_son",
-  "https://www.diariojornada.com.ar/428997/magazine/muestra_de_fin_de_ano_de_los_talleres_de_la_fundacion_patagonia_3m",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-19-41-0-puerto-piramides-no-adhirio-a-las-elecciones-provinciales-del-marzo",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-19-43-0-finalizo-el-ciclo-lectivo-2026-del-centro-de-formacion-profesional-n-659-en-rio-pico",
-  "https://canal12web.com/diciembre-de-2026-una-carta-desde-el-corazon-aurinegro/",
-  "https://canal12web.com/benicio-bastida-el-sueno-de-boca-y-un-ano-inolvidable-junto-a-messi-y-el-futbol-internacional/",
-  "https://canal12web.com/secuestraron-tres-armas-9-milimetros-en-allanamientos-por-un-ataque-a-tiros-en-comodoro/",
-  "https://cholilaonline.ar/2026/12/hospital-de-alta-complejidad-de-trelew-equipos-unops.html",
-  "https://cholilaonline.ar/2026/12/parque-recreativo-municipal-de-rawson-cierre-de-ano-20-de-diciembre.html",
-  "https://cholilaonline.ar/2026/12/horacio-marin-ypf-exportador-energetico-2027-balance-2026-vaca-muerta.html"
+  "https://www.diariojornada.com.ar/428997/magazine/muestra_de_fin_de_ano_de_los_talleres_de_la_fundacion_patagonia_tercer_milenio",
+  "https://www.diariojornada.com.ar/428984/deportes/colon_viaja_en_vuelo_charter_y_se_hospedara_en_trelew",
+  "https://www.diariojornada.com.ar/428982/deportes/la_liga_del_valle_campeona_del_nacional_de_futbol_playa",
+  "https://www.opisantacruz.com.ar/2026/12/17/exigen-a-pecom-frenar-focos-contaminantes-en-su-planta-de-comodoro/",
+  "https://www.elchubut.com.ar/nota/2026-12-17-20-31-0-gran-temporada-de-amparo-iralde-thierry-a-nivel-nacional",
+  "https://www.elchubut.com.ar/nota/2026-12-17-19-21-0-gaiman-fc-entre-obras-y-el-alejamiento-de-aberasturi",
+  "https://canal12web.com/crimen-de-ramiro-sosa-se-entrego-uno-de-los-menores-profugos-y-ya-son-tres-los-detenidos/",
+  "https://canal12web.com/suicidios-en-argentina-en-2025-hubo-casi-14-muertes-por-dia-y-un-aumento-del-45-en-dos-anos/",
+  "https://canal12web.com/puerto-madryn-garachico-denuncio-violencia-politica-de-genero-y-el-concejo-debatio-cambios-en-su-funcionamiento/",
+  "https://cholilaonline.ar/2026/12/nuevo-cartel-banco-central-articulo-3-carta-organica-bausili-milei.html",
+  "https://cholilaonline.ar/2026/12/cardenal-rossi-apunto-a-chiqui-tapia-por-el-juego-y-hablo-de-extorsion.html",
+  "https://cholilaonline.ar/2026/12/pedro-rosemblat-tras-la-invitacion-de-milei.html"
  ]
 }
