@@ -1,107 +1,117 @@
 {
  "notas": [
   {
-   "id": "ferrero-asumio-intendente-gaiman",
-   "sec": "politica",
-   "ciudad": "Gaiman",
-   "tema": "Elecciones 2027",
-   "lugar": "lead",
-   "titulo": "Raúl Ferrero juró como intendente de Gaiman y prometió gobernar para todos los vecinos",
-   "bajada": "Tras ganar las elecciones municipales del 13 de diciembre, Ferrero asumió en el Concejo Deliberante y completará el mandato iniciado en diciembre de 2023.",
-   "cuerpo": [
-    "Raúl Ferrero asumió este viernes por la mañana como intendente de Gaiman, luego de imponerse en las elecciones municipales del 13 de diciembre. La jura se realizó en el Concejo Deliberante, con la presencia del intendente de Trelew y presidente de la UCR Chubut, Gerardo Merino; el ministro de Gobierno provincial, Victoriano Eraso Parodi; los diputados Liliana Giordano y Sixto Bermejo, y todos los concejales. Antes juró la concejal Karina Pritchard, que ocupará la banca que dejó Ferrero.",
-    "En su primer discurso, Ferrero dijo que su gestión se centrará en escuchar a los vecinos y atender sus demandas: «A partir de hoy me comprometo a gobernar por todos, sin importar si me votaron o no». Aseguró que las diferencias políticas quedaron en la campaña y que completará el mandato iniciado en diciembre de 2023.",
-    "El intendente recordó que, con aportes del Gobierno provincial a través del Plan Galina, se aprobó el financiamiento de varias obras: la red cloacal del barrio 22 Viviendas, extensiones de gas en Günün a Küna y Rincón del Diablo, redes internas de gas en Altos del Baraibar, una extensión cloacal sobre calle 25 de Mayo y una ampliación de la red de gas en la zona rural. El Municipio prepara los pliegos para licitarlas.",
-    "Además, ya están en ejecución el adoquinado del barrio Docente, con fin previsto para marzo, y la red cloacal del barrio El Túnel. Ferrero agradeció a los equipos municipales, dirigentes, legisladores, intendentes y al gobernador Ignacio Torres."
-   ],
-   "foto": "gobierno",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-12-42-0-raul-ferrero-asumio-como-intendente-de-gaiman"
-  },
-  {
-   "id": "disparos-escuela-744-trelew-egresados",
-   "sec": "policiales",
+   "id": "senasa-mercado-concentrador-trelew",
+   "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Seguridad Trelew",
-   "lugar": "lado",
-   "titulo": "Disparos frente a la Escuela 744 de Trelew durante el acto de egresados",
-   "bajada": "Las detonaciones se escucharon en el barrio Planta de Gas minutos antes del corte de la torta; no se informó oficialmente si hubo heridos.",
+   "tema": "Producción local",
+   "titulo": "Técnicos del SENASA calificaron al Mercado Concentrador de Trelew como el mejor que visitaron",
+   "bajada": "Un equipo llegado desde Buenos Aires evaluó las instalaciones del Parque Industrial como parte de un programa de inspección nacional y destacó el orden, la limpieza y la documentación al día.",
    "cuerpo": [
-    "Se escucharon disparos de arma de fuego en la puerta de la Escuela N° 744 Ernesto Sabato, en el barrio Planta de Gas de Trelew, durante el acto de egresados de la promoción 2026, instantes antes del corte de la torta. Hasta ahora no hubo un parte policial oficial que precise el origen del hecho ni si hubo heridos o demorados.",
-    "Según relatos de asistentes, en la vereda del ingreso principal una persona habría ido a buscar a otra y en ese cruce se produjeron los tiros, mientras adentro había docentes, directivos, alumnos y familias. Tras la intervención policial, la comunidad educativa retomó el cierre previsto.",
-    "El Equipo de Gestión difundió un mensaje a los egresados: «un hecho de violencia, completamente ajeno a la institución y a nuestros queridos egresados, intentó empañar una jornada que debía ser de alegría, orgullo y celebración». Agregó que esto «no logrará que dejemos de educar, de enseñar, de acompañar y de formar» y que «educar también es resistir, sostener y volver a empezar»."
+    "Especialistas del Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) recorrieron días atrás el Mercado Concentrador de Chubut, en el Parque Industrial de Trelew, dentro de un programa de inspección que se realiza en unidades de todo el país. El establecimiento depende del Ministerio de Producción de la provincia.",
+    "La visita estuvo a cargo de los ingenieros Néstor Iglesias y José Mario Bevilacqua, del área de Frutas y Hortalizas de la Dirección Nacional de Inocuidad y Calidad Agroalimentaria. Recorrieron la nave junto al director de Operaciones, Federico Muñoz, y al técnico operativo del organismo, Pablo Pérez Cifuentes.",
+    "Verificaron las condiciones generales de funcionamiento, la higiene, la disposición de la mercadería y el cumplimiento de las normas sanitarias y de trazabilidad. Al terminar, Bevilacqua afirmó: \"Es, por lejos, el mejor mercado que hemos visitado en cuanto a orden, limpieza y papeles al día\"."
    ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://cholilaonline.ar/2026/12/relew-disparos-escuela-744-acto-egresados-repudio.html"
+   "foto": "comercio",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-13-44-0-tecnicos-del-senasa-resaltaron-el-funcionamiento-del-mercado-concentrador-de-chubut"
   },
   {
-   "id": "canasta-navidena-suba-40-por-ciento",
+   "id": "madryn-empadronamiento-extranjeros",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Elecciones 2027",
+   "titulo": "Madryn: los extranjeros pueden empadronarse hasta el 21 de diciembre para votar en las municipales",
+   "bajada": "El Tribunal Electoral Municipal realiza este viernes dos operativos barriales de inscripción, de 10 a 14, y el cierre del padrón específico es el lunes al mediodía.",
+   "cuerpo": [
+    "Los extranjeros que viven en Puerto Madryn tienen una nueva oportunidad de incorporarse al padrón para votar en las elecciones municipales, en las que se elegirán intendente, viceintendente y concejales. Este viernes, de 10 a 14, el Tribunal Electoral Municipal atiende en la sede de la Asociación Vecinal del barrio Perón y en el Centro Integral Municipal del barrio Nueva Chubut. Pueden acercarse residentes de cualquier barrio.",
+    "La Carta Orgánica municipal prevé un padrón específico para extranjeros. La inscripción es voluntaria y exige DNI y acreditar al menos dos años de residencia en la ciudad. Hoy hay unos 1.500 extranjeros empadronados, una cifra que, aclararon desde el Tribunal, no incluye a los descendientes de extranjeros.",
+    "Aunque la herramienta de empadronamiento digital está abierta todo el año, esta vez se unificó el cierre con el calendario electoral provincial: el plazo vence el 21 de diciembre a las 12. Quienes no puedan ir a los operativos pueden hacer el trámite en las oficinas del Tribunal, que atienden de 8 a 13. Los comicios municipales se realizarán en simultáneo con los provinciales."
+   ],
+   "foto": "elecciones",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/madryn-los-extranjeros-residentes-podran-empadronarse-para-votar-en-las-proximas-elecciones-municipales/"
+  },
+  {
+   "id": "trelew-noche-de-los-comercios-sabado-19",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Noche de los Comercios",
+   "titulo": "Trelew vive el sábado una nueva Noche de los Comercios con shows, descuentos y sorteo de una moto 0 km",
+   "bajada": "La propuesta de la Municipalidad y la CICECh arranca a las 17:30 en el centro y los locales atenderán hasta las 23.",
+   "cuerpo": [
+    "Este sábado 19 de diciembre se realizará en Trelew una nueva edición de La Noche de los Comercios, impulsada por la Municipalidad y la CICECh para fortalecer la actividad comercial y generar un espacio de encuentro durante las fiestas. A las 17:30 se presentará la Banda de Música de la Policía del Chubut en el Museo Pueblo de Luis, y luego habrá intervenciones musicales y artísticas en distintos puntos del Centro Comercial a Cielo Abierto.",
+    "Participarán, entre otros, Falsa Cubana, Sofía Muñoz, Las Leivas, Cellos del VIRCH, la Orquesta del Ejército de Salvación, Diego Evans, el coro Surazul y Juanjo del Prado. Habrá artistas callejeros y recorridas de Papá Noel. Los comercios abrirán hasta las 23 con promociones y los locales gastronómicos adheridos darán vouchers con 15% de descuento.",
+    "Quienes recorran los comercios podrán anotarse gratis en los sorteos con un código QR, sin necesidad de comprar. El domingo 20 a las 20, en el kiosco de la Plaza Independencia, se sortearán cuatro vouchers de combustible, cinco órdenes de compra de $100.000, dos vouchers de Aguada Hotel y una moto 0 km. Ese día también se conocerán las tres vidrieras ganadoras del concurso \"Vidrieras que Inspiran\", en el que participan más de 90 comercios, con premios de $2.000.000, $1.000.000 y $750.000."
+   ],
+   "foto": "comercio",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/trelew-la-noche-de-los-comercios-ofrecera-promociones-intervenciones-artisticas-y-grandes-premios.html"
+  },
+  {
+   "id": "navidad-solidaria-campanas-juguetes-chubut",
    "sec": "ultimas",
    "ciudad": "Provincia",
    "tema": "Fiestas de fin de año",
-   "lugar": "lado",
-   "titulo": "La canasta navideña subió cerca de 40% en el año, por encima de la inflación",
-   "bajada": "Un relevamiento del Observatorio de Economía muestra que turrones, garrapiñadas, pan dulces y sidras aumentaron más que los precios generales.",
+   "titulo": "Navidad solidaria: campañas de juguetes en Trelew, Rawson, Playa Unión y otras localidades",
+   "bajada": "Vecinales, fundaciones, clubes y comercios reciben donaciones para que ningún chico se quede sin regalo.",
    "cuerpo": [
-    "Los productos tradicionales del brindis de Navidad registraron un aumento cercano al 40% este año, por encima de una inflación estimada en torno al 30%. Lo explicó César Herrera, investigador del Observatorio de Economía, al presentar el relevamiento de precios de la canasta navideña, que incluye turrones, garrapiñadas, maní, pan dulces y distintas sidras.",
-    "«Los dos últimos años la canasta navideña está por encima de la inflación», sostuvo. El año pasado la suba había sido del 36%. Herrera señaló que el aumento coincide con el cobro de la segunda cuota del aguinaldo por parte de muchos trabajadores asalariados.",
-    "El estudio toma productos de primeras, segundas y terceras marcas, por lo que las diferencias son grandes: una sidra económica puede costar entre $4.000 y $5.000, mientras que opciones de marcas más reconocidas se acercan a los $10.000.",
-    "En paralelo, Ingrid Bain, referente de Ganadería del INTA, explicó cómo evolucionaron los precios de las carnes en la región: el organismo releva desde 2014 los valores que se pagan al productor en Neuquén, Río Negro, Chubut y Santa Cruz."
+    "Distintas campañas solidarias en Chubut juntan juguetes, golosinas y aportes para Navidad. Se desarrollan en Trelew, Rawson, Playa Unión, Puerto Madryn, Comodoro Rivadavia y Río Mayo, y reciben juguetes nuevos o usados en buen estado.",
+    "En Trelew, la sede vecinal del barrio Corradi lleva adelante «Segunda Vuelta» y recibe donaciones de lunes a viernes, de 9 a 21. Imola Automotores acepta juguetes hasta el 24 de diciembre en Hipólito Yrigoyen 1667, y la campaña «Pedrito» recibe juguetes y caramelos en Pasaje Alem 210.",
+    "La Fundación Sagrado Corazón completa una colecta para 250 chicos de Paso de Indios: recibe donaciones en Don Bosco 65, en Rawson, de 8 a 19, y también aportes por el alias sagrado.corazon.rw. La Biblioteca Popular Asencio Abeijón, de Playa Unión, funciona como punto anexo este viernes 18, de 9 a 13 y de 16 a 19. Además, el Colectivo Sin Raza y el Club Germinal organizan otra colecta para entregar juguetes en barrios de Rawson."
    ],
-   "foto": "comercio",
-   "arte": "banco",
-   "origen": "https://canal12web.com/el-cordero-baja-de-precio-en-chubut-mientras-la-canasta-navidena-registra-un-aumento-del-40/"
+   "foto": "chicos",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/navidad-solidaria-en-chubut-campanas-para-que-ningun-nino-se-quede-sin-su-regalo/"
   },
   {
-   "id": "leyendas-argentinas-ballet-pampero-madryn",
+   "id": "comodoro-alerta-carnets-manipulacion-alimentos-falsos",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Agenda local",
-   "titulo": "El Ballet El Pampero presenta «Leyendas Argentinas» el domingo en Puerto Madryn",
-   "bajada": "Unos 50 bailarines de distintas edades subirán al escenario del Cine Teatro Auditorium para cerrar el año con danza, teatro y tradición.",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Seguridad",
+   "titulo": "Comodoro: alertan por la venta de carnets falsos de manipulación de alimentos",
+   "bajada": "La Municipalidad advirtió que esos documentos no tienen validez y que usarlos puede traer sanciones en controles e inspecciones.",
    "cuerpo": [
-    "El Ballet El Pampero presentará «Leyendas Argentinas» el domingo 20 de diciembre, a las 21:30, en el Cine Teatro Auditorium de Puerto Madryn. Participarán alrededor de 50 bailarines, desde los 2 años, en el cierre de un año de trabajo de la institución.",
-    "Los profesores Érica Cámpora y Pablo Calixto contaron que el proyecto comenzó a principios de año, cuando cada grupo recibió una leyenda para trabajar. «Hay leyendas que son muy alegres, otras que tienen un tinte un poco más oscuro, pero siempre te dejan una enseñanza», dijo Cámpora.",
-    "Entre las historias figuran la de la flor del lirio blanco, a cargo del grupo juvenil; la del Crespín, vinculada a Santiago del Estero; y la de la Luz Mala, en una versión humorística sobre un sereno que termina en situaciones desopilantes al pasar por una pulpería."
+    "En Comodoro Rivadavia se detectaron ofertas irregulares de carnets de manipulación de alimentos, impulsadas por terceros y supuestos gestores que actúan fuera del circuito oficial. La situación implica un riesgo de estafa para trabajadores y comerciantes del rubro gastronómico que buscan regularizarse.",
+    "Desde la Municipalidad remarcaron que esos documentos apócrifos no tienen ninguna validez y que presentarlos ante controles o inspecciones puede derivar en sanciones. Pidieron desconfiar de publicaciones en redes sociales y de intermediarios no autorizados que prometan tramitar o vender el certificado."
    ],
-   "foto": "folclore",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/leyendas-argentinas-llega-a-puerto-madryn-con-50-bailarines-y-un-recorrido-por-las-historias-populares/"
+   "foto": "policia",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429042/policiales/alertan_por_venta_de_carnet_falsos_de_manipulacion_de_alimentos"
   },
   {
-   "id": "luminarias-led-club-germinal-rawson",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Fútbol local",
-   "titulo": "El Club Germinal de Rawson estrenó 12 reflectores LED en el predio Jano Camp",
-   "bajada": "La Cooperativa de Servicios Públicos hizo el cableado y la instalación, lo que permitirá entrenar con menos luz natural.",
+   "id": "banco-chubut-promo-felices-fiestas-30",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Fiestas de fin de año",
+   "titulo": "Banco del Chubut: 30% de descuento y 6 cuotas sin interés del 19 al 25 de diciembre",
+   "bajada": "La promoción \"Felices Fiestas\" es para clientes con la tarjeta Patagonia 365 y tiene un tope de devolución de $15.000.",
    "cuerpo": [
-    "La Cooperativa de Servicios Públicos instaló y puso en funcionamiento 12 reflectores LED en el predio Jano Camp del Club Germinal, en Rawson: seis de 400 watts y seis de 300 watts. La colaboración incluyó el cableado y la mano de obra.",
-    "La mejora permitirá entrenamientos y actividades deportivas en horarios de menor luz natural y amplía las posibilidades de uso de las instalaciones, según se informó."
+    "El Banco del Chubut lanzó la promoción \"Felices Fiestas\" para acompañar las compras de fin de año e impulsar el comercio de la provincia. Estará vigente del 19 al 25 de diciembre de 2026 inclusive.",
+    "Los clientes con Patagonia 365 tendrán 30% de descuento en compras hechas exclusivamente en 6 cuotas sin interés. El tope de devolución es de $15.000 por cuenta, por período y por comercio.",
+    "Los comercios adheridos y las bases y condiciones están en el sitio web oficial del banco. Quienes no tengan Patagonia 365 o Visa del Banco del Chubut pueden pedirlas online desde el apartado Tarjetas."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-18-11-23-0-la-cooperativa-acompano-al-club-germinal-con-nuevas-luminarias-en-el-predio-jano-camp"
+   "foto": "banco",
+   "arte": "banco",
+   "origen": "https://canal12web.com/el-banco-del-chubut-lanzo-una-promo-para-compras-de-navidad-con-30-de-descuento-y-6-cuotas-sin-interes/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429034/policiales/por_falta_de_acuerdo_un_acusado_de_abuso_sexual_tendra_nuevo_juicio",
-  "https://www.diariojornada.com.ar/429038/deportes/habra_250_efectivos_para_la_final_entre_deportivo_madryn_y_colon",
-  "https://www.diariojornada.com.ar/429036/politica/homenaje_al_exgobernador_nestor_perl",
-  "https://www.diariojornada.com.ar/429031/politica/guzman_contra_caputo_las_sanciones_que_evalua_karina",
-  "https://www.adnsur.com.ar/sociedad/pesca-suspendida--vecinos-de-caleta-cordova-advirtieron-que--nos-estamos-fundiendo-_a6b254be28995d9d33791fdd0",
-  "https://www.adnsur.com.ar/sociedad/un-dia-con-los-bomberos-voluntarios--asi-es-su-trabajo-desde-adentro_a6b2543a28995d9d33790d470",
-  "https://www.adnsur.com.ar/sociedad/un-grupo-de-delfines-australes-sorprendio-a-visitantes-en-las-costas-de-santa-cruz_a6b2547778995d9d337915333",
-  "https://www.opisantacruz.com.ar/2026/12/18/ypf-proyecta-superar-a-kuwait-y-exportar-17-millones-de-barriles-en-2032/",
-  "https://www.opisantacruz.com.ar/2026/12/18/lula-promete-ajustar-el-presupuesto-en-brasil-sin-tocar-planes-sociales/",
-  "https://www.elchubut.com.ar/nacionales/2026-12-18-11-9-0-asambleas-en-anses-podria-afectarse-la-atencion-el-lunes-21de-diciembre",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-18-13-1-0-productores-locales-recibieron-la-distincion-de-sello-madryn",
-  "https://canal12web.com/tener-un-hobby-tambien-es-cuidar-la-salud-emocional-y-recuperar-el-placer-de-vivir/",
-  "https://canal12web.com/abuso-sexual-agravado-en-rawson-habra-un-nuevo-juicio-porque-el-jurado-popular-no-llego-a-un-acuerdo/",
-  "https://cholilaonline.ar/2026/12/trelew-salud-presento-el-plan-provincial-chubut-a-tiempo.html",
-  "https://cholilaonline.ar/2026/12/gimnasio-ima-rawson-planos-aprobados-bases.html",
-  "https://cholilaonline.ar/2026/12/orgullo-escuela-politecnica-702-de-rawson-diseno-hotel-para-playa-union.html"
+  "https://www.diariojornada.com.ar/429047/politica/los_concejales_cerraron_el_ano_con_criticas_cruzadas",
+  "https://www.diariojornada.com.ar/429044/politica/la_ucr_madrynense_respalda_la_proyeccion_de_despierta_chubut_",
+  "https://www.diariojornada.com.ar/429043/politica/ingreso_la_denuncia_administrativa_contra_el_concejal_pereira",
+  "https://www.elchubut.com.ar/estilo-y-vida-/2026-12-18-13-9-0-horoscopo-de-navidad-y-ano-nuevo-2027-que-le-espera-a-cada-signo-y-una-propuesta-original-para-regalar",
+  "https://www.elchubut.com.ar/rawson/2026-12-18-13-24-0-las-alumnas-de-danzas-dew-del-club-roca-rindieron-danza-jazz",
+  "https://www.elchubut.com.ar/rawson/2026-12-18-13-8-0-estudiantes-representaron-a-chubut-en-las-olimpiadas-nacionales-de-educacion-tecnico-profesional",
+  "https://www.madrynahora.com/chubut/tecnicos-del-senasa-destacaron-el-orden-la-limpieza-y-la-organizacion-del-mercado-concentrador-de-chubut/",
+  "https://www.madrynahora.com/argentina/tragedia-en-la-ruta-9-un-hombre-murio-tras-un-choque-entre-dos-camiones-y-un-colectivo/",
+  "https://www.madrynahora.com/chubut/un-jurado-popular-no-llego-a-un-veredicto-y-deberan-juzgar-nuevamente-a-un-acusado-de-abuso-sexual/",
+  "https://www.madrynahora.com/chubut/el-banco-del-chubut-ofrece-30-de-descuento-y-6-cuotas-sin-interes-por-las-fiestas/",
+  "https://canal12web.com/buscan-intensamente-a-dos-turistas-desaparecidos-durante-una-travesia-en-el-chalten/",
+  "https://cholilaonline.ar/2026/12/abuso-sexual-agravado-en-rawson-repiten-el-juicio-por-falta-de-acuerdo.html",
+  "https://cholilaonline.ar/2026/12/madryn-vence-el-plazo-para-que-voten-los-extranjeros.html",
+  "https://cholilaonline.ar/2026/12/madryn-250-policias-y-cortes-por-la-final-entre-aurinegro-y-colon.html"
  ]
 }
