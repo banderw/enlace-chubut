@@ -1,128 +1,106 @@
 {
  "notas": [
   {
-   "id": "despierta-chubut-madryn-torres-encuentro",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Elecciones 2027",
-   "titulo": "Torres reunió en Madryn a dirigentes de la UCR, el peronismo y el PRO en un acto de Despierta Chubut",
-   "bajada": "El gobernador encabezó un encuentro en el Comité Radical local y pidió que el frente trascienda su gestión.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres encabezó este jueves un encuentro de Despierta Chubut en el Comité Radical de Puerto Madryn, al que asistieron dirigentes de la UCR, del peronismo y del PRO, además de intendentes, legisladores y funcionarios provinciales.",
-    "Participaron el vicegobernador Gustavo Menna, el intendente de Trelew y titular de la UCR provincial, Gerardo Merino, y los jefes comunales Jorge Perversi (Puerto Pirámides) y Raúl Ferrero (Gaiman). También estuvieron los exgobernadores Carlos Maestro y José Luis Lizurume, los ministros José Luis Punta y Florencia Papaiani, y el referente del Frente Peronista en Trelew, Gustavo Mac Karthy.",
-    "Torres destacó la diversidad política de la convocatoria: «No es común que en un comité radical haya dirigentes del peronismo también», dijo. Sostuvo que la construcción del frente debe ir «más allá del gobierno de Nacho Torres» y que lo que une a sus integrantes es una agenda de desarrollo para Chubut que se debe sostener en el tiempo.",
-    "Según se informó, durante el acto algunas manifestaciones interrumpieron brevemente la actividad, y el gobernador llamó a priorizar el diálogo y la convivencia democrática."
-   ],
-   "foto": "reunion",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-9-56-0-con-radicales-peronistas-y-el-pro-torres-encabezo-un-importante-encuentro-de-despierta-chubut-en-madryn"
-  },
-  {
-   "id": "paro-ate-anac-vuelos-comodoro-esquel",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Paro de ATE",
-   "titulo": "Paro de ATE en el aeropuerto: 36 vuelos de Comodoro y 2 de Esquel figuran en el cronograma",
-   "bajada": "La medida de fuerza está prevista entre el 22 y el 31 de diciembre; Trelew y Puerto Madryn no aparecen en el listado difundido.",
-   "cuerpo": [
-    "Comodoro Rivadavia es la terminal más afectada por el conflicto aeronáutico previsto entre el 22 y el 31 de diciembre, con 36 servicios incluidos en el cronograma difundido por ATE-ANAC. En total, el listado abarca alrededor de un centenar de vuelos en nueve aeropuertos del país.",
-    "De los 36 servicios de Comodoro, 31 son de Aerolíneas Argentinas, 3 de American Jet y 2 de JetSMART; hay cuatro vuelos el 25 de diciembre y un pico de seis el miércoles 30. En Esquel figuran dos frecuencias de Aerolíneas Argentinas: el vuelo 1817 del sábado 26 y el 1819 del lunes 28.",
-    "El secretario general de ATE, Rodolfo Aguiar, denunció que no hubo convocatoria oficial a audiencia, y el gremio definió su propio cronograma sobre el 25% restante de los servicios. Por su parte, el Ministerio de Capital Humano pidió coordinar una cobertura mínima del 75% de los servicios esenciales.",
-    "Figurar en la lista no implica una cancelación automática, pero anticipa posibles demoras o reprogramaciones. Se aconseja consultar el estado de cada vuelo con la aerolínea antes de ir al aeropuerto."
-   ],
-   "foto": "avion",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/paro-ate-fiestas-comodoro-vuelos-afectados-esquel.html"
-  },
-  {
-   "id": "capip-estiba-paritarias-zafra-langostino",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Pesca",
-   "titulo": "La cámara pesquera CAPIP cuestionó reabrir paritarias de la estiba en plena zafra de langostino",
-   "bajada": "Su presidente advirtió que cambiar las condiciones con la temporada en marcha es «poco serio» y altera los costos de las plantas.",
-   "cuerpo": [
-    "La Cámara Argentina Patagónica de Industrias Pesqueras (CAPIP) manifestó su preocupación por la reapertura de las negociaciones paritarias entre las empresas de estiba y el Sindicato Unidos Portuarios Argentinos (SUPA), en plena temporada de langostino en Rawson.",
-    "Su presidente, Agustín de la Fuente, dijo que «si en el medio del partido nos cambian las condiciones, creo que no es serio». Aclaró que no hay un conflicto generalizado ni una medida de fuerza que paralice la actividad: las diferencias surgieron por el cumplimiento de un acta firmada en junio.",
-    "De la Fuente explicó que la cámara no es parte del convenio, pero que los aumentos terminan trasladándose a las pesqueras que contratan el servicio: «Nosotros somos, en todo caso, los que pagamos la cuenta». Señaló que la temporada comenzó con costos previstos y que modificarlos ahora resulta «distorsivo e imprevisible».",
-    "La entidad espera que las empresas de servicios y el sindicato encuentren una salida a través del diálogo, sin trasladar mayores costos a las plantas."
-   ],
-   "foto": "puerto",
-   "arte": "mar",
-   "origen": "https://canal12web.com/capip-cuestiono-una-potencial-reapertura-de-paritarias-con-la-estiba-en-plena-zafra-de-rawson/"
-  },
-  {
-   "id": "madryn-tercer-detenido-robo-pareja",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Seguridad",
-   "titulo": "Madryn: detuvieron a un tercer sospechoso por el violento robo a una pareja que dormía",
-   "bajada": "Es menor de edad y fue arrestado tras tres allanamientos; antes habían sido detenidos dos adolescentes de 17 años.",
-   "cuerpo": [
-    "La División Policial de Investigaciones (DPI) detuvo a un tercer sospechoso por el asalto a una pareja ocurrido en la madrugada del 16 de diciembre en una vivienda de la calle 8 de Marzo al 480, en Puerto Madryn.",
-    "Según la investigación, tres personas ingresaron a la casa mientras las víctimas dormían y escaparon con distintos objetos. Se informó además que uno de los asaltantes habría intentado asfixiar a la mujer con una almohada.",
-    "El miércoles se realizaron allanamientos en la calle Leleque al 1300 y en los barrios Nueva Chubut y Covimar 6, con participación de las divisiones Canes e Infantería y del Servicio de Operaciones Policiales. El arrestado, también menor de edad, quedó vinculado a una causa por robo agravado por haber sido cometido en poblado y en banda.",
-    "Con esta detención ya son tres los sospechosos arrestados; los dos primeros son adolescentes de 17 años."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-detuvieron-al-tercer-sospechoso-por-el-violento-robo-a-una-pareja-mientras-dormia/"
-  },
-  {
-   "id": "politecnica-702-rawson-olimpiadas-etp",
+   "id": "ima-rawson-gimnasio-obra-avanza",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Educación",
-   "titulo": "Una escuela técnica de Rawson presentó un proyecto de hotel en Playa Unión en las Olimpíadas nacionales",
-   "bajada": "Estudiantes de la Politécnica N° 702 expusieron de forma virtual «Tonina Palace», un anteproyecto de hotel cinco estrellas.",
+   "tema": "Obras en Rawson",
+   "titulo": "Avanza la construcción del gimnasio del Instituto María Auxiliadora de Rawson",
+   "bajada": "La obra marcha a ritmo sostenido: ya se armaron parrillas de acero para las bases y en enero se hormigonarían.",
    "cuerpo": [
-    "Un equipo de estudiantes de 7° año de la Escuela Politécnica N° 702 de Rawson participó, en modalidad virtual, de las Olimpíadas Nacionales de la Educación Técnico Profesional 2026 con el proyecto «Tonina Palace», de la especialidad Construcciones.",
-    "El trabajo, acompañado por los docentes Mario Sarachu y Cristian Misto, consistió en el anteproyecto de un hotel internacional de cinco estrellas para Playa Unión, pensado para fortalecer el turismo de la provincia con criterios de sustentabilidad, funcionalidad e inclusión.",
-    "El diseño propone dos edificios vinculados, con sectores diferenciados para alojamiento, actividades recreativas, gastronomía, administración y servicios, aprovechando las visuales al mar y al paisaje patagónico. Incluye croquis, planos, renders, documentación técnica, diseño estructural, instalaciones sanitarias y soluciones de eficiencia energética y energía solar.",
-    "Según se explicó, el proceso implicó repartir responsabilidades, investigar, tomar decisiones y trabajar en equipo, poniendo en práctica los conocimientos adquiridos durante la trayectoria escolar."
+    "Desde el Instituto María Auxiliadora (IMA) de Rawson informaron que la construcción de su futuro gimnasio avanza a buen ritmo. Tras la demolición de los paredones lindantes, el movimiento de suelos y la colocación del cerco de obra para proteger a los peatones, ahora se trabaja en el doblado de hierros y el armado de parrillas de acero para las bases.",
+    "Según las estimaciones, el hormigonado de las bases se hará en enero y ya fue abonado a la empresa. También se pagó el tinglado completo del gimnasio, y el colegio cuenta con la aprobación definitiva de los planos por parte de la Municipalidad de Rawson.",
+    "La directora general de la institución, Raquel Zataraín, dijo que estos avances \"significan un gran paso para la comunidad educativa\", que sigue trabajando con compromiso y esperanza. El gimnasio permitirá ampliar las oportunidades educativas, deportivas y comunitarias de los estudiantes."
    ],
    "foto": "escuela",
    "arte": "escuela",
-   "origen": "https://www.diariojornada.com.ar/429027/magazine/una_escuela_de_rawson_en_las_olimpiadas_nacionales_de_educacion_tecnico_profesional"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-18-11-59-0-avanza-a-muy-buen-ritmo-la-construccion-del-gimnasio-del-ima-de-rawson"
   },
   {
-   "id": "gaiman-fc-cesped-sintetico-aberasturi",
+   "id": "madryn-250-policias-final-colon",
    "sec": "deportes",
-   "ciudad": "Gaiman",
-   "tema": "Fútbol local",
-   "titulo": "Gaiman Fútbol Club prioriza obras: césped sintético en la Villa Deportiva y cambio de entrenador",
-   "bajada": "El presidente Guillermo Krebs explicó que la salida de Isaías Aberasturi responde a una decisión de reducir costos.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Final Deportivo Madryn",
+   "titulo": "Madryn desplegará 250 policías, anillos de seguridad y cortes para la final con Colón",
+   "bajada": "El operativo comenzará a las 15 del sábado, dos horas y media antes del partido, que está previsto para las 17.30 en el estadio Abel Sastre.",
    "cuerpo": [
-    "El presidente del Gaiman Fútbol Club, Guillermo Krebs, confirmó que el club no continuará con el entrenador de primera división, Isaías Aberasturi. «Se debe pura y exclusivamente a razones económicas, nada tiene que ver con su trabajo realizado», aclaró, y explicó que la institución decidió reducir costos para equilibrar sus cuentas mientras avanza con obras.",
-    "Sobre el reemplazo, indicó que hay conversaciones con un par de técnicos, pero que todavía no hay nada definido y que se resolvería pronto.",
-    "En cuanto a las obras, Krebs destacó que el club podrá contar con césped sintético en la Villa Deportiva, un objetivo largamente buscado que servirá para el trabajo formativo y para darle descanso a la cancha de césped natural. Estimó que estaría lista para fines de enero o comienzos de febrero, y que la alfombra debe traerse desde Buenos Aires, tal vez antes de las fiestas o en los primeros días de enero.",
-    "También se trabaja en el cerramiento de la cancha, que esperan terminar junto con la colocación del césped sintético."
+    "Un total de 250 efectivos policiales estarán afectados el sábado al operativo de seguridad por la final entre Deportivo Madryn y Colón de Santa Fe. Lo confirmó el comisario inspector Víctor Castillo, jefe de la Comisaría Segunda de Puerto Madryn. De ese total, 150 serán personal convencional y 100 de grupos especiales, con agentes de Puerto Madryn, Rawson y Trelew.",
+    "El dispositivo tendrá tres anillos de control: el primero en el interior del campo de juego, el segundo en los accesos a plateas y tribunas y el tercero en las inmediaciones del estadio. Habrá cortes de calles junto con personal de Tránsito municipal y corredores seguros para que el público llegue caminando, por lo que quienes vayan en vehículo deberán estacionar a unas dos cuadras del predio.",
+    "También habrá controles en los accesos para verificar que cada asistente tenga su entrada. La planificación, basada en un análisis de riesgo, contempla además un operativo especial para posibles festejos si el equipo local consigue el ascenso a Primera División."
    ],
    "foto": "futbol",
    "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-17-20-20-0-entre-obras-y-el-alejamiento-de-aberasturi"
+   "origen": "https://canal12web.com/madryn-desplegara-250-policias-para-la-final-entre-el-aurinegro-y-colon-habra-cortes-y-anillos-de-seguridad/"
+  },
+  {
+   "id": "sello-madryn-distinciones-produccion-local",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Producción local",
+   "titulo": "Sastre entregó las distinciones del Sello Madryn a la producción local",
+   "bajada": "El intendente encabezó el acto en la Usina de Desarrollo Productivo de CAMAD, bajo el lema \"Identidad que nos une\".",
+   "cuerpo": [
+    "El intendente de Puerto Madryn, Gustavo Sastre, encabezó este viernes la entrega de distinciones del Sello Madryn, una iniciativa que reconoce y da visibilidad al trabajo de quienes impulsan la producción local. El acto se realizó a las 11 en la Usina de Desarrollo Productivo de CAMAD, con referentes vinculados al desarrollo productivo de la ciudad.",
+    "El sello busca poner en valor los productos, proyectos e iniciativas que representan la identidad de Puerto Madryn y aportan al crecimiento de su entramado económico, y acompañar a quienes apuestan por el desarrollo de la ciudad.",
+    "La propuesta se apoya en tres ejes: identidad, innovación y sustentabilidad, entendidos como bases para consolidar una producción con características propias y proyección a futuro."
+   ],
+   "foto": null,
+   "arte": "mar",
+   "origen": "https://canal12web.com/sastre-encabezo-la-entrega-de-distinciones-del-sello-madryn-para-reconocer-la-produccion-local/"
+  },
+  {
+   "id": "aceites-oliva-comodoro-medalla-plata",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Producción local",
+   "titulo": "Aceites de oliva de Comodoro ganaron medalla de plata en un concurso internacional",
+   "bajada": "Munaska y Laudato Si fueron premiados en la Buenos Aires International Olive Oil Competition 2026.",
+   "cuerpo": [
+    "Los aceites de oliva Munaska y Laudato Si, de Comodoro Rivadavia, obtuvieron la Medalla de Plata en la Buenos Aires International Olive Oil Competition (BAIOOC 2026), un certamen que reúne aceites de distintas regiones del mundo y los evalúa mediante catas a ciegas de especialistas.",
+    "Los productos se presentaron este jueves en una degustación de aceites de oliva virgen extra, junto con el balance del Programa de Aceite de Oliva 2026, en el restaurante Hilario. El programa lo implementa la Municipalidad a través de la Agencia Comodoro Conocimiento. En la ocasión también se presentó una propuesta de investigación sobre las propiedades del aceite, que se realiza junto a productores locales, empresas de tecnologías agropecuarias y el CONICET.",
+    "El titular de Comodoro Conocimiento, Rubén Zárate, dijo que \"esto demuestra la gran calidad del aceite que se puede producir en nuestra ciudad\" y que el producto puede ser parte de la diversificación económica local."
+   ],
+   "foto": null,
+   "arte": "valle",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/aceites-de-oliva-de-comodoro-rivadavia-obtuvieron-importantes-premios-internacionales.html"
+  },
+  {
+   "id": "menna-repudio-incidente-torres-madryn",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Elecciones 2027",
+   "titulo": "Menna repudió el incidente contra Torres en Madryn y habló de \"patotas\"",
+   "bajada": "El vicegobernador sostuvo que dos personas intentaron impedir que hablara el gobernador en una actividad de Despierta Chubut.",
+   "cuerpo": [
+    "El vicegobernador Gustavo Menna respondió en su cuenta de X al episodio ocurrido en una actividad de Despierta Chubut en Puerto Madryn, donde, según su relato, dos personas intentaron impedir que hablara el gobernador Ignacio Torres. Dijo que el cruce podría anticipar una estrategia de confrontación de cara al 21 de marzo.",
+    "Menna lo describió como una \"movida armada\" de \"dos violentos que insultaban para después difundir el videito\", mientras las más de 300 personas presentes los repudiaban. Lo vinculó con sectores de gestiones anteriores y enumeró el pago escalonado de sueldos, los días sin clases y las obras abandonadas como parte de ese pasado.",
+    "\"Ningún apriete, ninguna patoteada nos va a torcer el brazo ni va a impedir que la provincia siga avanzando\", afirmó."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/menna-cruce-torres-puerto-madryn-aprietes.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429024/policiales/un_conductor_acuso_al_otro_de_haber_cruzado_en_rojo",
-  "https://www.diariojornada.com.ar/429021/policiales/encontraron_a_un_hombre_sin_vida_a_metros_del_aeropuerto",
-  "https://www.diariojornada.com.ar/429015/politica/desactivaron_un_paquete_explosivo_dirigido_al_ceo_de_ypf",
-  "https://www.opisantacruz.com.ar/2026/12/18/vialidad-nacional-intimo-al-municipio-de-rio-turbio-a-reubicar-el-monumentos-de-nestor-kirchner-y-se-armo-un-escandalo-en-la-cuenca/",
-  "https://www.opisantacruz.com.ar/2026/12/18/se-cayo-la-sesion-por-el-presupuesto-2027-en-la-legislatura/",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-18-9-53-0-carmen-barbieri-debio-ser-internada-nuevamente",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-17-19-53-0-galeria-inquieta-tendra-su-primera-edicion-con-emprendedoras-locales",
-  "https://www.eldiarioweb.com/2026/12/glinski-hoy-torres-es-un-ejecutor-perfecto-de-la-politica-extractiva-de-saqueo-que-tiene-el-gobierno-de-milei/",
-  "https://www.eldiarioweb.com/2026/12/afirman-que-estados-unidos-planea-una-intervencion-militar-en-cuba/",
-  "https://www.eldiarioweb.com/2026/12/un-tornado-azoto-a-puerto-montt/",
-  "https://www.eldiarioweb.com/2026/12/despedida-de-tevez-todos-los-detalles-para-un-gran-evento/",
-  "https://www.madrynahora.com/argentina/tengo-tantas-cosas-para-preguntarle-pedro-rosemblat-desafio-a-milei-y-el-presidente-acepto/",
-  "https://canal12web.com/comodoro-fita-se-lanzo-para-intendente-con-sector-de-luque-y-macharashvili/",
-  "https://canal12web.com/como-evitar-que-las-mascotas-sufran-durante-los-festejos-de-navidad-y-ano-nuevo/",
-  "https://canal12web.com/a-cuatro-anos-de-la-gloria-argentina-y-el-recuerdo-imborrable-de-qatar-2022/",
-  "https://cholilaonline.ar/2026/12/despierta-chubut-puerto-madryn-torres-ucr-peronismo-pro.html",
-  "https://cholilaonline.ar/2026/12/ssuper-rigi-arancel-cero-proveedores-multas-100-compre-local-senado.html",
-  "https://cholilaonline.ar/2026/12/argentina-superara-a-kuwait-exportadores-de-petroleo-ypf.html"
+  "https://www.diariojornada.com.ar/429032/magazine/compras_con_patagonia_365_tendran_6_cuotas_y_30_de_descuento",
+  "https://www.diariojornada.com.ar/429027/magazine/una_escuela_de_rawson_en_las_olimpiadas_de_educacion_tecnico_profesional",
+  "https://www.diariojornada.com.ar/429022/economia/consumo_de_carne_vacuna_en_el_nivel_mas_bajo_444_kilos_por_habitante",
+  "https://www.diariojornada.com.ar/429014/politica/el_senado_aprobo_el_super_rigi_con_presuntos_cambios_para_proteger_a_la_industria_nacional",
+  "https://www.adnsur.com.ar/nam/salteado-de-cerdo-con-jengibre--la-cena-japonesa-que-se-hace-en-15-minutos_a6b1bbdc564a0ac6dc4d9ab9a",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-11-47-0-el-banco-del-chubut-celebra-las-fiestas-con-beneficios-para-las-familias-y-el-comercio-local",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-11-38-0-gustavo-fita-lanzo-su-candidatura-a-intendente-de-comodoro-rivadavia",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-11-26-0-salud-presento-el-plan-provincial-chubut-a-tiempo",
+  "https://www.eldiarioweb.com/2026/12/salud-presento-el-plan-provincial-chubut-a-tiempo/",
+  "https://www.eldiarioweb.com/2026/12/chubut-autoriza-el-traslado-de-mascotas-en-el-transporte-publico/",
+  "https://www.madrynahora.com/chubut/hallaron-a-un-hombre-muerto-en-inmediaciones-del-aeropuerto-de-comodoro/",
+  "https://www.madrynahora.com/chubut/estudiantes-de-rawson-representaron-a-chubut-en-las-olimpiadas-nacionales-de-educacion-tecnica/",
+  "https://www.madrynahora.com/argentina/preocupacion-en-el-chalten-buscan-a-dos-turistas-que-no-regresaron-de-una-excursion/",
+  "https://canal12web.com/que-hacer-en-trelew-este-fin-de-semana-con-ferias-musica-pesebres-y-deporte/",
+  "https://canal12web.com/concejales-de-piramides-rechazaron-la-fecha-de-marzo-para-elecciones-y-se-votaria-en-octubre-para-intendente/",
+  "https://cholilaonline.ar/2026/12/rawson-las-familias-acompanaron-el-cierre-del-ciclo-lectivo-de-los-jardines-municipales.html",
+  "https://cholilaonline.ar/2026/12/puerto-madryn-se-presento-el-plan-estrategico-de-turismo-sostenible-horizonte-madryn-2027-2037.html"
  ]
 }
