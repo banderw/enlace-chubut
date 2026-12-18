@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "trelew-detenido-pedido-captura-hurto",
+   "fecha": "2026-12-18T07:06:20-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: detuvieron a un hombre que estaba prófugo desde abril de 2025 por un hurto",
+   "bajada": "Tenía pedido de captura vigente y fue capturado el jueves por la mañana en la zona sudoeste de la ciudad.",
+   "cuerpo": [
+    "Un chapista de 32 años, prófugo de la Justicia de Trelew desde abril de 2025, fue detenido el jueves alrededor de las nueve de la mañana en las inmediaciones de Rawson y Corrientes, en la zona sudoeste.",
+    "La causa es por un hurto tentado. El hombre no se había presentado en tribunales tras varias citaciones, por lo que fue declarado en rebeldía y la jueza penal Ivana Gonzales ordenó su detención.",
+    "La Policía corroboró que el pedido seguía vigente y lo apresó cuando caminaba por la calle."
+   ],
+   "arte": "noche",
+   "tema": "Policiales",
+   "lugar": "lado"
+  },
+  {
+   "id": "pelota-paleta-finales-torneo-provincial",
+   "fecha": "2026-12-18T07:06:19-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Pelota paleta: se juegan las finales de la primera edición del Torneo Provincial",
+   "bajada": "Hoy y mañana se definen los títulos de tercera y segunda categoría en los trinquetes del Club Don Bosco y de Racing Club.",
+   "cuerpo": [
+    "Terminó la etapa previa de la primera edición del Torneo Provincial de Pelota Paleta, en la que participaron Typac de Comodoro Rivadavia, La Española de Esquel, Ferro de Puerto Madryn, Racing Club de Trelew y el Club Don Bosco de Rawson. Se jugó en segunda y tercera categoría.",
+    "Las dos primeras parejas de cada categoría llegaron a la final, y la que quedó primera juega de local. En tercera, hoy desde las 20 en el trinquete del Club Don Bosco, los capitalinos se miden con los representantes de Racing Club.",
+    "En segunda categoría, la gran final será mañana desde las 18 en el trinquete «Francisco Pérez» de Racing Club, entre el local y Ferro de Puerto Madryn."
+   ],
+   "arte": "cancha",
+   "tema": "Pelota paleta",
+   "lugar": "lado"
+  },
+  {
+   "id": "ciclismo-montana-esquel-cierre-campeonato",
+   "fecha": "2026-12-18T07:06:18-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Esquel cerró el Campeonato Regional de Ciclismo de Montaña 2026 en la Laguna La Zeta",
+   "bajada": "La cuarta y última fecha se corrió el domingo en la Reserva Natural Urbana Laguna La Zeta, con ciclistas de varias localidades de la región.",
+   "cuerpo": [
+    "Con el acompañamiento de Chubut Deportes, Esquel fue escenario de la cuarta y última fecha del Campeonato Regional de Ciclismo de Montaña 2026, que se desarrolló en la Reserva Natural Urbana Laguna La Zeta.",
+    "El certamen había pasado antes por Gualjaina, El Maitén y Trevelin. En el cierre en Esquel se disputaron pruebas de la modalidad XCO (Cross Country Olímpico), en circuitos que exigieron resistencia y habilidad técnica.",
+    "Participaron deportistas de distintas localidades de Chubut y de provincias vecinas, en categorías que fueron desde Pata-Pata e Infantiles hasta Juveniles, Mayores y Veteranos."
+   ],
+   "arte": "cordillera",
+   "tema": "Ciclismo de montaña",
+   "lugar": "lead"
+  },
+  {
    "id": "puerto-piramides-best-tourism-villages-onu",
    "fecha": "2026-12-18T05:06:31-03:00",
    "sec": "turismo",
@@ -151,8 +199,7 @@
     "Los valores de ingreso al predio se mantienen."
    ],
    "arte": "valle",
-   "tema": "Fiestas de fin de año",
-   "lugar": "lado"
+   "tema": "Fiestas de fin de año"
   },
   {
    "id": "feria-navidena-gaiman-plaza",
@@ -167,8 +214,7 @@
     "Uno de los momentos destacados será la visita de Papá Noel, prevista para las 19, en una jornada que reunirá a artesanos, productores y familias antes de las celebraciones navideñas."
    ],
    "arte": "escenario",
-   "tema": "Fiestas de fin de año",
-   "lugar": "lado"
+   "tema": "Fiestas de fin de año"
   },
   {
    "id": "ruta-29-cortada-vialidad",
@@ -183,8 +229,7 @@
     "Personal de Vialidad Provincial se dirige al sector para realizar tareas de reacondicionamiento de la calzada. Ante cualquier consulta, está disponible la línea gratuita de Protección Ciudadana: 0800-666-2447."
    ],
    "arte": "ruta",
-   "tema": "Estado de rutas",
-   "lugar": "lead"
+   "tema": "Estado de rutas"
   },
   {
    "id": "casacion-saca-tobillera-cristina-kirchner",
@@ -1315,52 +1360,6 @@
    ],
    "arte": "ciudad",
    "tema": "Obras en Trelew"
-  },
-  {
-   "id": "madryn-simulacro-emergencia-costera-21-dic",
-   "fecha": "2026-12-17T12:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn hará un simulacro de emergencia costera el lunes 21 cerca del Ecocentro",
-   "bajada": "El ejercicio, coordinado por Protección Civil, será a las 16 y pide a los vecinos no alarmarse por el despliegue de móviles.",
-   "cuerpo": [
-    "Puerto Madryn realizará el lunes 21 de diciembre, a las 16, un simulacro de emergencia costera en las inmediaciones del Ecocentro. Estará coordinado por la Dirección de Protección Civil y consistirá en activar una alerta para convocar a las instituciones de primera respuesta, que usarán las vías de evacuación sanitaria previamente diagramadas.",
-    "El objetivo es evaluar los tiempos de respuesta, analizar la eficacia de los protocolos internos de cada organismo y fortalecer el trabajo articulado. Participarán la Prefectura Naval Argentina, el Hospital Subzonal \"Dr. Andrés Ísola\", la Policía del Chubut, Bomberos Voluntarios, el Cuerpo de Guardavidas, Tránsito y Transporte y Control Urbano.",
-    "Se solicitó a la comunidad no alarmarse ante el despliegue, ya que es una práctica programada, y a los conductores que circulen por la zona, extremar la precaución y respetar las indicaciones de Tránsito y Policía."
-   ],
-   "arte": "mar",
-   "tema": "Simulacro"
-  },
-  {
-   "id": "gen-caneo-candidato-gobernador",
-   "fecha": "2026-12-17T12:07:17-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El Partido GEN llevaría al radical Gabriel Caneo como candidato a gobernador",
-   "bajada": "La lista \"Generación para un Encuentro Chubutense\" fue la única inscripta para las internas del partido y su referente sería Caneo, de cara a las elecciones del 21 de marzo de 2027.",
-   "cuerpo": [
-    "El Partido GEN Distrito Chubut informó que el dirigente radical Gabriel Caneo sería su candidato a gobernador para las elecciones provinciales del 21 de marzo de 2027. La definición se conoció al cerrar el plazo para retirar la documentación necesaria para participar de las internas partidarias.",
-    "Según la Junta Electoral Provincial del partido, solo se presentó la lista \"Generación para un Encuentro Chubutense\". Todavía resta la presentación de los listados con las candidaturas y la documentación respaldatoria, tal como lo establece el reglamento electoral.",
-    "Una vez formalizadas las postulaciones, la Junta Electoral deberá verificar la documentación y proclamar a quienes representarán al espacio. Las candidaturas incluirán cargos provinciales, municipales, comunales y representantes ante el Consejo de la Magistratura."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "comodoro-detenido-comercio-heladeras",
-   "fecha": "2026-12-17T11:07:22-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: la Policía halló a un hombre escondido en un comercio donde entró a robar",
-   "bajada": "Un hombre de 42 años con antecedentes quedó detenido en el barrio Ceferino.",
-   "cuerpo": [
-    "Un hombre de 42 años fue detenido en la madrugada del miércoles tras ingresar por la fuerza a un comercio de avenida Rivadavia y Tabaré, en el barrio Ceferino de Comodoro Rivadavia. Efectivos de la Comisaría Cuarta acudieron a las 2:55 por un aviso del Centro de Monitoreo.",
-    "El local estaba cerrado pero tenía el vidrio de una ventana lateral roto. Con el dueño presente, los policías entraron y encontraron al sospechoso, que fue aprehendido de inmediato.",
-    "Detrás de las heladeras había un bolso con cigarrillos, bebidas y productos de higiene que presuntamente estaban preparados para llevarse. En el baño, sobre el cielo raso, hallaron dinero en efectivo.",
-    "Según el informe policial, el hombre tiene amplios antecedentes penales y quedó alojado en la Comisaría Cuarta."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
