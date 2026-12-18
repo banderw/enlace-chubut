@@ -1,117 +1,102 @@
 {
  "notas": [
   {
-   "id": "senasa-mercado-concentrador-trelew",
+   "id": "astillero-patagonia-naval-syncrolift-comodoro",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Producción local",
-   "titulo": "Técnicos del SENASA calificaron al Mercado Concentrador de Trelew como el mejor que visitaron",
-   "bajada": "Un equipo llegado desde Buenos Aires evaluó las instalaciones del Parque Industrial como parte de un programa de inspección nacional y destacó el orden, la limpieza y la documentación al día.",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Astillero Comodoro",
+   "titulo": "Comodoro: el Astillero Patagonia Naval inauguró su Syncrolift con una inversión de más de 15 millones de dólares",
+   "bajada": "El sistema permite sacar barcos del agua para repararlos en tierra. El primero en subir fue el arrastrero «Maracala I».",
    "cuerpo": [
-    "Especialistas del Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) recorrieron días atrás el Mercado Concentrador de Chubut, en el Parque Industrial de Trelew, dentro de un programa de inspección que se realiza en unidades de todo el país. El establecimiento depende del Ministerio de Producción de la provincia.",
-    "La visita estuvo a cargo de los ingenieros Néstor Iglesias y José Mario Bevilacqua, del área de Frutas y Hortalizas de la Dirección Nacional de Inocuidad y Calidad Agroalimentaria. Recorrieron la nave junto al director de Operaciones, Federico Muñoz, y al técnico operativo del organismo, Pablo Pérez Cifuentes.",
-    "Verificaron las condiciones generales de funcionamiento, la higiene, la disposición de la mercadería y el cumplimiento de las normas sanitarias y de trazabilidad. Al terminar, Bevilacqua afirmó: \"Es, por lejos, el mejor mercado que hemos visitado en cuanto a orden, limpieza y papeles al día\"."
+    "El Astillero Patagonia Naval inauguró este viernes 18 su sistema de elevación y reparación de embarcaciones en seco en el puerto de Comodoro Rivadavia. La obra demandó una inversión superior a los 15 millones de dólares y, pese a la lluvia, la ceremonia marcó el inicio formal de las operaciones con el arrastrero «Maracala I», de cerca de 50 metros de eslora, ya izado sobre la plataforma.",
+    "El corazón del proyecto es el Syncrolift, un sistema de 12 elevadores sincrónicos que sacan los barcos del agua y los trasladan al área de reparación. Se colocaron alrededor de 400 pilotes de hormigón y se acondiciona el suelo para la losa de la zona de transferencia, donde correrán los carros sobre rieles que aún no llegaron.",
+    "La puesta en marcha arranca con dos espacios de trabajo simultáneos, mientras avanzan las gradas exteriores para llegar a cinco posiciones. Ya hay un segundo turno confirmado: el pesquero «Margot». Además, se espera que entre enero y marzo lleguen dos o tres poteros.",
+    "La concesión fue adjudicada en marzo de 2025 por 20 años y recupera instalaciones que estaban inactivas tras la quiebra del astillero anterior. Con cinco embarcaciones en simultáneo, la estimación oficial supera los 300 puestos de trabajo."
    ],
-   "foto": "comercio",
+   "foto": "puerto",
+   "arte": "mar",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-13-44-0-tecnicos-del-senasa-resaltaron-el-funcionamiento-del-mercado-concentrador-de-chubut"
+   "origen": "https://cholilaonline.ar/2026/12/maracala-i-elevador-astillero-patagonia-naval-poteros.html"
   },
   {
-   "id": "madryn-empadronamiento-extranjeros",
+   "id": "comodoro-79-luminarias-led",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Alumbrado público",
+   "titulo": "Comodoro instala 79 luminarias LED: terminó la avenida Chile y siguen Ducos, Malvinas y Código 748",
+   "bajada": "El municipio completó 19 luces sobre la avenida Chile y entre el 21 y el 24 de diciembre sumará otras 60 en tres frentes.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, junto con la SCPL, avanza con un operativo de recambio y ampliación del alumbrado público. Esta semana se completó la instalación de 19 luminarias LED de 180 watts sobre la mano noreste de la avenida Chile, entre Tomás Pedraza y Constituyentes.",
+    "El cronograma sigue entre el 21 y el 24 de diciembre con tres frentes simultáneos y 60 equipos más: 22 luminarias en la avenida Ducos (de Annie Grané a 9 de Julio), 12 en la plaza de Petroleros Privados del barrio Malvinas Argentinas y 26 en la calle Código 748 (de Padre Corti a la rotonda de Fracción 15).",
+    "La secretaria de Servicios Públicos y Control de Concesiones, Cintia Juárez, dijo que «cada luminaria que se incorpora mejora la vida cotidiana» y aseguró que se busca que las mejoras lleguen a más barrios."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/comodoro-79-luminarias-led-avenida-chile-ducos-malvinas-codigo-748.html"
+  },
+  {
+   "id": "volcan-activo-cierre-anual-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Agenda local",
+   "titulo": "Volcán Activo cierra el año con una noche de percusión y baile en Ópera Rock",
+   "bajada": "Será el sábado 19 a las 20 con los cuatro talleres del proyecto e invitados.",
+   "cuerpo": [
+    "El proyecto Volcán Activo, que dirigen Milo y Cami, despide el año el sábado 19 de diciembre a las 20 en Ópera Rock, en Puerto Madryn. Se presentarán los integrantes de sus cuatro talleres, enfocados en la batucada y la improvisación con señas, junto con artistas invitados.",
+    "La noche tendrá barra, buffet, un puesto con productos del grupo y un cierre para bailar. Las entradas anticipadas se consiguen con los integrantes, por Instagram en @volcanactivo.arte o al (11) 6259-4805, y también se venden en el lugar."
+   ],
+   "foto": "musica",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/volcan-activo-cierra-el-ano-a-pura-percusion-y-baile-en-puerto-madryn.html"
+  },
+  {
+   "id": "trelew-egresos-primaria-2026",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Egresos 2026",
+   "titulo": "Trelew: cientos de alumnos de sexto grado se despidieron de la primaria en actos de egreso",
+   "bajada": "Hubo números musicales, palabras a docentes y compañeros y traspaso de banderas a los nuevos abanderados.",
+   "cuerpo": [
+    "Este viernes los alumnos de sexto año de escuelas primarias de Trelew vistieron por última vez el guardapolvo blanco en los actos de egreso, antes de pasar a la secundaria. Participaron familias enteras.",
+    "Algunos egresados prepararon un último número musical y otros dedicaron palabras a su escuela, sus compañeros y sus docentes. También se traspasaron las banderas a los nuevos escoltas y abanderados, y varias escuelas compartieron las tradicionales tortas. Hubo actos, entre otras, en las escuelas 199, 189, 5 y 123 y en el jardín 442."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.diariojornada.com.ar/429046/magazine/egresaron_cientos_de_chicos_de_la_primaria"
+  },
+  {
+   "id": "ucr-madryn-sastre-candidato-despierta-chubut",
    "sec": "politica",
    "ciudad": "Puerto Madryn",
    "tema": "Elecciones 2027",
-   "titulo": "Madryn: los extranjeros pueden empadronarse hasta el 21 de diciembre para votar en las municipales",
-   "bajada": "El Tribunal Electoral Municipal realiza este viernes dos operativos barriales de inscripción, de 10 a 14, y el cierre del padrón específico es el lunes al mediodía.",
+   "titulo": "La UCR de Madryn respalda a Despierta Chubut y anticipa que Ricardo Sastre sería el candidato a intendente",
+   "bajada": "El presidente del comité local, Carlos Díaz, dijo que el radicalismo quiere tener injerencia directa en el armado.",
    "cuerpo": [
-    "Los extranjeros que viven en Puerto Madryn tienen una nueva oportunidad de incorporarse al padrón para votar en las elecciones municipales, en las que se elegirán intendente, viceintendente y concejales. Este viernes, de 10 a 14, el Tribunal Electoral Municipal atiende en la sede de la Asociación Vecinal del barrio Perón y en el Centro Integral Municipal del barrio Nueva Chubut. Pueden acercarse residentes de cualquier barrio.",
-    "La Carta Orgánica municipal prevé un padrón específico para extranjeros. La inscripción es voluntaria y exige DNI y acreditar al menos dos años de residencia en la ciudad. Hoy hay unos 1.500 extranjeros empadronados, una cifra que, aclararon desde el Tribunal, no incluye a los descendientes de extranjeros.",
-    "Aunque la herramienta de empadronamiento digital está abierta todo el año, esta vez se unificó el cierre con el calendario electoral provincial: el plazo vence el 21 de diciembre a las 12. Quienes no puedan ir a los operativos pueden hacer el trámite en las oficinas del Tribunal, que atienden de 8 a 13. Los comicios municipales se realizarán en simultáneo con los provinciales."
+    "El jueves por la noche el comité de la UCR de Puerto Madryn recibió un encuentro encabezado por el gobernador Ignacio Torres, con los exgobernadores Carlos Maestro y José Luis Lizurume, donde se presentó la propuesta de Despierta Chubut de cara a las elecciones del 21 de marzo.",
+    "El presidente del comité, Carlos Díaz, destacó la confluencia de partidos, asociaciones vecinales y sindicatos y contó que habló con Ricardo y Gustavo Sastre: «Entendemos que va a ser Ricardo Sastre el candidato. Por lo menos es lo que él me manifestó», dijo, aunque aclaró que falta conversar con el gobernador y con referentes locales.",
+    "Díaz reconoció que la conducción actual del comité no logró armar un candidato propio y que la eventual postulación de Sastre genera debate interno. Aseguró que el radicalismo no irá como mero acompañante sino con injerencia directa en el armado."
    ],
-   "foto": "elecciones",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": "politica",
    "arte": "ciudad",
-   "origen": "https://canal12web.com/madryn-los-extranjeros-residentes-podran-empadronarse-para-votar-en-las-proximas-elecciones-municipales/"
-  },
-  {
-   "id": "trelew-noche-de-los-comercios-sabado-19",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Noche de los Comercios",
-   "titulo": "Trelew vive el sábado una nueva Noche de los Comercios con shows, descuentos y sorteo de una moto 0 km",
-   "bajada": "La propuesta de la Municipalidad y la CICECh arranca a las 17:30 en el centro y los locales atenderán hasta las 23.",
-   "cuerpo": [
-    "Este sábado 19 de diciembre se realizará en Trelew una nueva edición de La Noche de los Comercios, impulsada por la Municipalidad y la CICECh para fortalecer la actividad comercial y generar un espacio de encuentro durante las fiestas. A las 17:30 se presentará la Banda de Música de la Policía del Chubut en el Museo Pueblo de Luis, y luego habrá intervenciones musicales y artísticas en distintos puntos del Centro Comercial a Cielo Abierto.",
-    "Participarán, entre otros, Falsa Cubana, Sofía Muñoz, Las Leivas, Cellos del VIRCH, la Orquesta del Ejército de Salvación, Diego Evans, el coro Surazul y Juanjo del Prado. Habrá artistas callejeros y recorridas de Papá Noel. Los comercios abrirán hasta las 23 con promociones y los locales gastronómicos adheridos darán vouchers con 15% de descuento.",
-    "Quienes recorran los comercios podrán anotarse gratis en los sorteos con un código QR, sin necesidad de comprar. El domingo 20 a las 20, en el kiosco de la Plaza Independencia, se sortearán cuatro vouchers de combustible, cinco órdenes de compra de $100.000, dos vouchers de Aguada Hotel y una moto 0 km. Ese día también se conocerán las tres vidrieras ganadoras del concurso \"Vidrieras que Inspiran\", en el que participan más de 90 comercios, con premios de $2.000.000, $1.000.000 y $750.000."
-   ],
-   "foto": "comercio",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/trelew-la-noche-de-los-comercios-ofrecera-promociones-intervenciones-artisticas-y-grandes-premios.html"
-  },
-  {
-   "id": "navidad-solidaria-campanas-juguetes-chubut",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Fiestas de fin de año",
-   "titulo": "Navidad solidaria: campañas de juguetes en Trelew, Rawson, Playa Unión y otras localidades",
-   "bajada": "Vecinales, fundaciones, clubes y comercios reciben donaciones para que ningún chico se quede sin regalo.",
-   "cuerpo": [
-    "Distintas campañas solidarias en Chubut juntan juguetes, golosinas y aportes para Navidad. Se desarrollan en Trelew, Rawson, Playa Unión, Puerto Madryn, Comodoro Rivadavia y Río Mayo, y reciben juguetes nuevos o usados en buen estado.",
-    "En Trelew, la sede vecinal del barrio Corradi lleva adelante «Segunda Vuelta» y recibe donaciones de lunes a viernes, de 9 a 21. Imola Automotores acepta juguetes hasta el 24 de diciembre en Hipólito Yrigoyen 1667, y la campaña «Pedrito» recibe juguetes y caramelos en Pasaje Alem 210.",
-    "La Fundación Sagrado Corazón completa una colecta para 250 chicos de Paso de Indios: recibe donaciones en Don Bosco 65, en Rawson, de 8 a 19, y también aportes por el alias sagrado.corazon.rw. La Biblioteca Popular Asencio Abeijón, de Playa Unión, funciona como punto anexo este viernes 18, de 9 a 13 y de 16 a 19. Además, el Colectivo Sin Raza y el Club Germinal organizan otra colecta para entregar juguetes en barrios de Rawson."
-   ],
-   "foto": "chicos",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/navidad-solidaria-en-chubut-campanas-para-que-ningun-nino-se-quede-sin-su-regalo/"
-  },
-  {
-   "id": "comodoro-alerta-carnets-manipulacion-alimentos-falsos",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Seguridad",
-   "titulo": "Comodoro: alertan por la venta de carnets falsos de manipulación de alimentos",
-   "bajada": "La Municipalidad advirtió que esos documentos no tienen validez y que usarlos puede traer sanciones en controles e inspecciones.",
-   "cuerpo": [
-    "En Comodoro Rivadavia se detectaron ofertas irregulares de carnets de manipulación de alimentos, impulsadas por terceros y supuestos gestores que actúan fuera del circuito oficial. La situación implica un riesgo de estafa para trabajadores y comerciantes del rubro gastronómico que buscan regularizarse.",
-    "Desde la Municipalidad remarcaron que esos documentos apócrifos no tienen ninguna validez y que presentarlos ante controles o inspecciones puede derivar en sanciones. Pidieron desconfiar de publicaciones en redes sociales y de intermediarios no autorizados que prometan tramitar o vender el certificado."
-   ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429042/policiales/alertan_por_venta_de_carnet_falsos_de_manipulacion_de_alimentos"
-  },
-  {
-   "id": "banco-chubut-promo-felices-fiestas-30",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Fiestas de fin de año",
-   "titulo": "Banco del Chubut: 30% de descuento y 6 cuotas sin interés del 19 al 25 de diciembre",
-   "bajada": "La promoción \"Felices Fiestas\" es para clientes con la tarjeta Patagonia 365 y tiene un tope de devolución de $15.000.",
-   "cuerpo": [
-    "El Banco del Chubut lanzó la promoción \"Felices Fiestas\" para acompañar las compras de fin de año e impulsar el comercio de la provincia. Estará vigente del 19 al 25 de diciembre de 2026 inclusive.",
-    "Los clientes con Patagonia 365 tendrán 30% de descuento en compras hechas exclusivamente en 6 cuotas sin interés. El tope de devolución es de $15.000 por cuenta, por período y por comercio.",
-    "Los comercios adheridos y las bases y condiciones están en el sitio web oficial del banco. Quienes no tengan Patagonia 365 o Visa del Banco del Chubut pueden pedirlas online desde el apartado Tarjetas."
-   ],
-   "foto": "banco",
-   "arte": "banco",
-   "origen": "https://canal12web.com/el-banco-del-chubut-lanzo-una-promo-para-compras-de-navidad-con-30-de-descuento-y-6-cuotas-sin-interes/"
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.diariojornada.com.ar/429044/politica/la_ucr_madrynense_respalda_la_proyeccion_de_despierta_chubut"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429047/politica/los_concejales_cerraron_el_ano_con_criticas_cruzadas",
-  "https://www.diariojornada.com.ar/429044/politica/la_ucr_madrynense_respalda_la_proyeccion_de_despierta_chubut_",
-  "https://www.diariojornada.com.ar/429043/politica/ingreso_la_denuncia_administrativa_contra_el_concejal_pereira",
-  "https://www.elchubut.com.ar/estilo-y-vida-/2026-12-18-13-9-0-horoscopo-de-navidad-y-ano-nuevo-2027-que-le-espera-a-cada-signo-y-una-propuesta-original-para-regalar",
-  "https://www.elchubut.com.ar/rawson/2026-12-18-13-24-0-las-alumnas-de-danzas-dew-del-club-roca-rindieron-danza-jazz",
-  "https://www.elchubut.com.ar/rawson/2026-12-18-13-8-0-estudiantes-representaron-a-chubut-en-las-olimpiadas-nacionales-de-educacion-tecnico-profesional",
-  "https://www.madrynahora.com/chubut/tecnicos-del-senasa-destacaron-el-orden-la-limpieza-y-la-organizacion-del-mercado-concentrador-de-chubut/",
-  "https://www.madrynahora.com/argentina/tragedia-en-la-ruta-9-un-hombre-murio-tras-un-choque-entre-dos-camiones-y-un-colectivo/",
-  "https://www.madrynahora.com/chubut/un-jurado-popular-no-llego-a-un-veredicto-y-deberan-juzgar-nuevamente-a-un-acusado-de-abuso-sexual/",
-  "https://www.madrynahora.com/chubut/el-banco-del-chubut-ofrece-30-de-descuento-y-6-cuotas-sin-interes-por-las-fiestas/",
-  "https://canal12web.com/buscan-intensamente-a-dos-turistas-desaparecidos-durante-una-travesia-en-el-chalten/",
-  "https://cholilaonline.ar/2026/12/abuso-sexual-agravado-en-rawson-repiten-el-juicio-por-falta-de-acuerdo.html",
-  "https://cholilaonline.ar/2026/12/madryn-vence-el-plazo-para-que-voten-los-extranjeros.html",
-  "https://cholilaonline.ar/2026/12/madryn-250-policias-y-cortes-por-la-final-entre-aurinegro-y-colon.html"
+  "https://www.diariojornada.com.ar/429038/deportes/habra_250_policias_para_la_final_entre_madryn_y_colon",
+  "https://www.diariojornada.com.ar/429048/politica/el_senado_debatira_el_martes_el_acuerdo_comercial_con_eeuu",
+  "https://www.opisantacruz.com.ar/2026/12/18/la-justicia-ordeno-a-caleta-olivia-y-el-calafate-transferir-aportes/",
+  "https://www.elchubut.com.ar/estilo-y-vida-/2026-12-18-13-0-0-horoscopo-que-les-espera-a-los-cuatro-elementos-antes-de-navidad-y-que-energia-trae-la-superluna-en-cancer",
+  "https://www.elchubut.com.ar/meseta-y-comarca/2026-12-18-12-18-0-carta-abierta-para-emily-oyarzun-en-el-dia-de-su-egreso-firmado-mama",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-18-11-58-0-diego-peretty-y-joaquin-furriel-protagonizan-la-comedia-consumidor-final",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-18-10-55-0-moria-casan-hablo-con-la-madre-de-tini-a-horas-de-la-boda-de-la-cantante",
+  "https://www.madrynahora.com/argentina/el-senado-aprobo-el-presupuesto-2027-las-universidades-recibiran-casi-9-3-billones/",
+  "https://canal12web.com/el-consumo-de-carne-vacuna-cayo-a-444-kilos-por-habitante-el-nivel-mas-bajo-desde-2005/",
+  "https://canal12web.com/transferencia-de-autos-y-motos-el-gobierno-habilitara-un-tramite-100-digital-desde-enero-de-2027/",
+  "https://canal12web.com/anses-quienes-cobran-este-viernes-18-de-diciembre-y-cuales-son-los-montos/",
+  "https://canal12web.com/la-justicia-declaro-culpable-al-chofer-de-colectivo-que-atropello-y-mato-a-un-peaton-en-km-3/",
+  "https://cholilaonline.ar/2026/12/leyendas-argentinas-llega-a-puerto-madryn-con-50-bailarines-en-escena.html"
  ]
 }
