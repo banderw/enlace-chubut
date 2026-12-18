@@ -1,106 +1,107 @@
 {
  "notas": [
   {
-   "id": "ima-rawson-gimnasio-obra-avanza",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Obras en Rawson",
-   "titulo": "Avanza la construcción del gimnasio del Instituto María Auxiliadora de Rawson",
-   "bajada": "La obra marcha a ritmo sostenido: ya se armaron parrillas de acero para las bases y en enero se hormigonarían.",
+   "id": "ferrero-asumio-intendente-gaiman",
+   "sec": "politica",
+   "ciudad": "Gaiman",
+   "tema": "Elecciones 2027",
+   "lugar": "lead",
+   "titulo": "Raúl Ferrero juró como intendente de Gaiman y prometió gobernar para todos los vecinos",
+   "bajada": "Tras ganar las elecciones municipales del 13 de diciembre, Ferrero asumió en el Concejo Deliberante y completará el mandato iniciado en diciembre de 2023.",
    "cuerpo": [
-    "Desde el Instituto María Auxiliadora (IMA) de Rawson informaron que la construcción de su futuro gimnasio avanza a buen ritmo. Tras la demolición de los paredones lindantes, el movimiento de suelos y la colocación del cerco de obra para proteger a los peatones, ahora se trabaja en el doblado de hierros y el armado de parrillas de acero para las bases.",
-    "Según las estimaciones, el hormigonado de las bases se hará en enero y ya fue abonado a la empresa. También se pagó el tinglado completo del gimnasio, y el colegio cuenta con la aprobación definitiva de los planos por parte de la Municipalidad de Rawson.",
-    "La directora general de la institución, Raquel Zataraín, dijo que estos avances \"significan un gran paso para la comunidad educativa\", que sigue trabajando con compromiso y esperanza. El gimnasio permitirá ampliar las oportunidades educativas, deportivas y comunitarias de los estudiantes."
+    "Raúl Ferrero asumió este viernes por la mañana como intendente de Gaiman, luego de imponerse en las elecciones municipales del 13 de diciembre. La jura se realizó en el Concejo Deliberante, con la presencia del intendente de Trelew y presidente de la UCR Chubut, Gerardo Merino; el ministro de Gobierno provincial, Victoriano Eraso Parodi; los diputados Liliana Giordano y Sixto Bermejo, y todos los concejales. Antes juró la concejal Karina Pritchard, que ocupará la banca que dejó Ferrero.",
+    "En su primer discurso, Ferrero dijo que su gestión se centrará en escuchar a los vecinos y atender sus demandas: «A partir de hoy me comprometo a gobernar por todos, sin importar si me votaron o no». Aseguró que las diferencias políticas quedaron en la campaña y que completará el mandato iniciado en diciembre de 2023.",
+    "El intendente recordó que, con aportes del Gobierno provincial a través del Plan Galina, se aprobó el financiamiento de varias obras: la red cloacal del barrio 22 Viviendas, extensiones de gas en Günün a Küna y Rincón del Diablo, redes internas de gas en Altos del Baraibar, una extensión cloacal sobre calle 25 de Mayo y una ampliación de la red de gas en la zona rural. El Municipio prepara los pliegos para licitarlas.",
+    "Además, ya están en ejecución el adoquinado del barrio Docente, con fin previsto para marzo, y la red cloacal del barrio El Túnel. Ferrero agradeció a los equipos municipales, dirigentes, legisladores, intendentes y al gobernador Ignacio Torres."
+   ],
+   "foto": "gobierno",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-12-42-0-raul-ferrero-asumio-como-intendente-de-gaiman"
+  },
+  {
+   "id": "disparos-escuela-744-trelew-egresados",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Seguridad Trelew",
+   "lugar": "lado",
+   "titulo": "Disparos frente a la Escuela 744 de Trelew durante el acto de egresados",
+   "bajada": "Las detonaciones se escucharon en el barrio Planta de Gas minutos antes del corte de la torta; no se informó oficialmente si hubo heridos.",
+   "cuerpo": [
+    "Se escucharon disparos de arma de fuego en la puerta de la Escuela N° 744 Ernesto Sabato, en el barrio Planta de Gas de Trelew, durante el acto de egresados de la promoción 2026, instantes antes del corte de la torta. Hasta ahora no hubo un parte policial oficial que precise el origen del hecho ni si hubo heridos o demorados.",
+    "Según relatos de asistentes, en la vereda del ingreso principal una persona habría ido a buscar a otra y en ese cruce se produjeron los tiros, mientras adentro había docentes, directivos, alumnos y familias. Tras la intervención policial, la comunidad educativa retomó el cierre previsto.",
+    "El Equipo de Gestión difundió un mensaje a los egresados: «un hecho de violencia, completamente ajeno a la institución y a nuestros queridos egresados, intentó empañar una jornada que debía ser de alegría, orgullo y celebración». Agregó que esto «no logrará que dejemos de educar, de enseñar, de acompañar y de formar» y que «educar también es resistir, sostener y volver a empezar»."
    ],
    "foto": "escuela",
    "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-18-11-59-0-avanza-a-muy-buen-ritmo-la-construccion-del-gimnasio-del-ima-de-rawson"
+   "origen": "https://cholilaonline.ar/2026/12/relew-disparos-escuela-744-acto-egresados-repudio.html"
   },
   {
-   "id": "madryn-250-policias-final-colon",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Final Deportivo Madryn",
-   "titulo": "Madryn desplegará 250 policías, anillos de seguridad y cortes para la final con Colón",
-   "bajada": "El operativo comenzará a las 15 del sábado, dos horas y media antes del partido, que está previsto para las 17.30 en el estadio Abel Sastre.",
+   "id": "canasta-navidena-suba-40-por-ciento",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Fiestas de fin de año",
+   "lugar": "lado",
+   "titulo": "La canasta navideña subió cerca de 40% en el año, por encima de la inflación",
+   "bajada": "Un relevamiento del Observatorio de Economía muestra que turrones, garrapiñadas, pan dulces y sidras aumentaron más que los precios generales.",
    "cuerpo": [
-    "Un total de 250 efectivos policiales estarán afectados el sábado al operativo de seguridad por la final entre Deportivo Madryn y Colón de Santa Fe. Lo confirmó el comisario inspector Víctor Castillo, jefe de la Comisaría Segunda de Puerto Madryn. De ese total, 150 serán personal convencional y 100 de grupos especiales, con agentes de Puerto Madryn, Rawson y Trelew.",
-    "El dispositivo tendrá tres anillos de control: el primero en el interior del campo de juego, el segundo en los accesos a plateas y tribunas y el tercero en las inmediaciones del estadio. Habrá cortes de calles junto con personal de Tránsito municipal y corredores seguros para que el público llegue caminando, por lo que quienes vayan en vehículo deberán estacionar a unas dos cuadras del predio.",
-    "También habrá controles en los accesos para verificar que cada asistente tenga su entrada. La planificación, basada en un análisis de riesgo, contempla además un operativo especial para posibles festejos si el equipo local consigue el ascenso a Primera División."
+    "Los productos tradicionales del brindis de Navidad registraron un aumento cercano al 40% este año, por encima de una inflación estimada en torno al 30%. Lo explicó César Herrera, investigador del Observatorio de Economía, al presentar el relevamiento de precios de la canasta navideña, que incluye turrones, garrapiñadas, maní, pan dulces y distintas sidras.",
+    "«Los dos últimos años la canasta navideña está por encima de la inflación», sostuvo. El año pasado la suba había sido del 36%. Herrera señaló que el aumento coincide con el cobro de la segunda cuota del aguinaldo por parte de muchos trabajadores asalariados.",
+    "El estudio toma productos de primeras, segundas y terceras marcas, por lo que las diferencias son grandes: una sidra económica puede costar entre $4.000 y $5.000, mientras que opciones de marcas más reconocidas se acercan a los $10.000.",
+    "En paralelo, Ingrid Bain, referente de Ganadería del INTA, explicó cómo evolucionaron los precios de las carnes en la región: el organismo releva desde 2014 los valores que se pagan al productor en Neuquén, Río Negro, Chubut y Santa Cruz."
+   ],
+   "foto": "comercio",
+   "arte": "banco",
+   "origen": "https://canal12web.com/el-cordero-baja-de-precio-en-chubut-mientras-la-canasta-navidena-registra-un-aumento-del-40/"
+  },
+  {
+   "id": "leyendas-argentinas-ballet-pampero-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Agenda local",
+   "titulo": "El Ballet El Pampero presenta «Leyendas Argentinas» el domingo en Puerto Madryn",
+   "bajada": "Unos 50 bailarines de distintas edades subirán al escenario del Cine Teatro Auditorium para cerrar el año con danza, teatro y tradición.",
+   "cuerpo": [
+    "El Ballet El Pampero presentará «Leyendas Argentinas» el domingo 20 de diciembre, a las 21:30, en el Cine Teatro Auditorium de Puerto Madryn. Participarán alrededor de 50 bailarines, desde los 2 años, en el cierre de un año de trabajo de la institución.",
+    "Los profesores Érica Cámpora y Pablo Calixto contaron que el proyecto comenzó a principios de año, cuando cada grupo recibió una leyenda para trabajar. «Hay leyendas que son muy alegres, otras que tienen un tinte un poco más oscuro, pero siempre te dejan una enseñanza», dijo Cámpora.",
+    "Entre las historias figuran la de la flor del lirio blanco, a cargo del grupo juvenil; la del Crespín, vinculada a Santiago del Estero; y la de la Luz Mala, en una versión humorística sobre un sereno que termina en situaciones desopilantes al pasar por una pulpería."
+   ],
+   "foto": "folclore",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/leyendas-argentinas-llega-a-puerto-madryn-con-50-bailarines-y-un-recorrido-por-las-historias-populares/"
+  },
+  {
+   "id": "luminarias-led-club-germinal-rawson",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Fútbol local",
+   "titulo": "El Club Germinal de Rawson estrenó 12 reflectores LED en el predio Jano Camp",
+   "bajada": "La Cooperativa de Servicios Públicos hizo el cableado y la instalación, lo que permitirá entrenar con menos luz natural.",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos instaló y puso en funcionamiento 12 reflectores LED en el predio Jano Camp del Club Germinal, en Rawson: seis de 400 watts y seis de 300 watts. La colaboración incluyó el cableado y la mano de obra.",
+    "La mejora permitirá entrenamientos y actividades deportivas en horarios de menor luz natural y amplía las posibilidades de uso de las instalaciones, según se informó."
    ],
    "foto": "futbol",
    "arte": "cancha",
-   "origen": "https://canal12web.com/madryn-desplegara-250-policias-para-la-final-entre-el-aurinegro-y-colon-habra-cortes-y-anillos-de-seguridad/"
-  },
-  {
-   "id": "sello-madryn-distinciones-produccion-local",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Producción local",
-   "titulo": "Sastre entregó las distinciones del Sello Madryn a la producción local",
-   "bajada": "El intendente encabezó el acto en la Usina de Desarrollo Productivo de CAMAD, bajo el lema \"Identidad que nos une\".",
-   "cuerpo": [
-    "El intendente de Puerto Madryn, Gustavo Sastre, encabezó este viernes la entrega de distinciones del Sello Madryn, una iniciativa que reconoce y da visibilidad al trabajo de quienes impulsan la producción local. El acto se realizó a las 11 en la Usina de Desarrollo Productivo de CAMAD, con referentes vinculados al desarrollo productivo de la ciudad.",
-    "El sello busca poner en valor los productos, proyectos e iniciativas que representan la identidad de Puerto Madryn y aportan al crecimiento de su entramado económico, y acompañar a quienes apuestan por el desarrollo de la ciudad.",
-    "La propuesta se apoya en tres ejes: identidad, innovación y sustentabilidad, entendidos como bases para consolidar una producción con características propias y proyección a futuro."
-   ],
-   "foto": null,
-   "arte": "mar",
-   "origen": "https://canal12web.com/sastre-encabezo-la-entrega-de-distinciones-del-sello-madryn-para-reconocer-la-produccion-local/"
-  },
-  {
-   "id": "aceites-oliva-comodoro-medalla-plata",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Producción local",
-   "titulo": "Aceites de oliva de Comodoro ganaron medalla de plata en un concurso internacional",
-   "bajada": "Munaska y Laudato Si fueron premiados en la Buenos Aires International Olive Oil Competition 2026.",
-   "cuerpo": [
-    "Los aceites de oliva Munaska y Laudato Si, de Comodoro Rivadavia, obtuvieron la Medalla de Plata en la Buenos Aires International Olive Oil Competition (BAIOOC 2026), un certamen que reúne aceites de distintas regiones del mundo y los evalúa mediante catas a ciegas de especialistas.",
-    "Los productos se presentaron este jueves en una degustación de aceites de oliva virgen extra, junto con el balance del Programa de Aceite de Oliva 2026, en el restaurante Hilario. El programa lo implementa la Municipalidad a través de la Agencia Comodoro Conocimiento. En la ocasión también se presentó una propuesta de investigación sobre las propiedades del aceite, que se realiza junto a productores locales, empresas de tecnologías agropecuarias y el CONICET.",
-    "El titular de Comodoro Conocimiento, Rubén Zárate, dijo que \"esto demuestra la gran calidad del aceite que se puede producir en nuestra ciudad\" y que el producto puede ser parte de la diversificación económica local."
-   ],
-   "foto": null,
-   "arte": "valle",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/aceites-de-oliva-de-comodoro-rivadavia-obtuvieron-importantes-premios-internacionales.html"
-  },
-  {
-   "id": "menna-repudio-incidente-torres-madryn",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "Elecciones 2027",
-   "titulo": "Menna repudió el incidente contra Torres en Madryn y habló de \"patotas\"",
-   "bajada": "El vicegobernador sostuvo que dos personas intentaron impedir que hablara el gobernador en una actividad de Despierta Chubut.",
-   "cuerpo": [
-    "El vicegobernador Gustavo Menna respondió en su cuenta de X al episodio ocurrido en una actividad de Despierta Chubut en Puerto Madryn, donde, según su relato, dos personas intentaron impedir que hablara el gobernador Ignacio Torres. Dijo que el cruce podría anticipar una estrategia de confrontación de cara al 21 de marzo.",
-    "Menna lo describió como una \"movida armada\" de \"dos violentos que insultaban para después difundir el videito\", mientras las más de 300 personas presentes los repudiaban. Lo vinculó con sectores de gestiones anteriores y enumeró el pago escalonado de sueldos, los días sin clases y las obras abandonadas como parte de ese pasado.",
-    "\"Ningún apriete, ninguna patoteada nos va a torcer el brazo ni va a impedir que la provincia siga avanzando\", afirmó."
-   ],
-   "foto": null,
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/menna-cruce-torres-puerto-madryn-aprietes.html"
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-18-11-23-0-la-cooperativa-acompano-al-club-germinal-con-nuevas-luminarias-en-el-predio-jano-camp"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429032/magazine/compras_con_patagonia_365_tendran_6_cuotas_y_30_de_descuento",
-  "https://www.diariojornada.com.ar/429027/magazine/una_escuela_de_rawson_en_las_olimpiadas_de_educacion_tecnico_profesional",
-  "https://www.diariojornada.com.ar/429022/economia/consumo_de_carne_vacuna_en_el_nivel_mas_bajo_444_kilos_por_habitante",
-  "https://www.diariojornada.com.ar/429014/politica/el_senado_aprobo_el_super_rigi_con_presuntos_cambios_para_proteger_a_la_industria_nacional",
-  "https://www.adnsur.com.ar/nam/salteado-de-cerdo-con-jengibre--la-cena-japonesa-que-se-hace-en-15-minutos_a6b1bbdc564a0ac6dc4d9ab9a",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-11-47-0-el-banco-del-chubut-celebra-las-fiestas-con-beneficios-para-las-familias-y-el-comercio-local",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-11-38-0-gustavo-fita-lanzo-su-candidatura-a-intendente-de-comodoro-rivadavia",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-11-26-0-salud-presento-el-plan-provincial-chubut-a-tiempo",
-  "https://www.eldiarioweb.com/2026/12/salud-presento-el-plan-provincial-chubut-a-tiempo/",
-  "https://www.eldiarioweb.com/2026/12/chubut-autoriza-el-traslado-de-mascotas-en-el-transporte-publico/",
-  "https://www.madrynahora.com/chubut/hallaron-a-un-hombre-muerto-en-inmediaciones-del-aeropuerto-de-comodoro/",
-  "https://www.madrynahora.com/chubut/estudiantes-de-rawson-representaron-a-chubut-en-las-olimpiadas-nacionales-de-educacion-tecnica/",
-  "https://www.madrynahora.com/argentina/preocupacion-en-el-chalten-buscan-a-dos-turistas-que-no-regresaron-de-una-excursion/",
-  "https://canal12web.com/que-hacer-en-trelew-este-fin-de-semana-con-ferias-musica-pesebres-y-deporte/",
-  "https://canal12web.com/concejales-de-piramides-rechazaron-la-fecha-de-marzo-para-elecciones-y-se-votaria-en-octubre-para-intendente/",
-  "https://cholilaonline.ar/2026/12/rawson-las-familias-acompanaron-el-cierre-del-ciclo-lectivo-de-los-jardines-municipales.html",
-  "https://cholilaonline.ar/2026/12/puerto-madryn-se-presento-el-plan-estrategico-de-turismo-sostenible-horizonte-madryn-2027-2037.html"
+  "https://www.diariojornada.com.ar/429034/policiales/por_falta_de_acuerdo_un_acusado_de_abuso_sexual_tendra_nuevo_juicio",
+  "https://www.diariojornada.com.ar/429038/deportes/habra_250_efectivos_para_la_final_entre_deportivo_madryn_y_colon",
+  "https://www.diariojornada.com.ar/429036/politica/homenaje_al_exgobernador_nestor_perl",
+  "https://www.diariojornada.com.ar/429031/politica/guzman_contra_caputo_las_sanciones_que_evalua_karina",
+  "https://www.adnsur.com.ar/sociedad/pesca-suspendida--vecinos-de-caleta-cordova-advirtieron-que--nos-estamos-fundiendo-_a6b254be28995d9d33791fdd0",
+  "https://www.adnsur.com.ar/sociedad/un-dia-con-los-bomberos-voluntarios--asi-es-su-trabajo-desde-adentro_a6b2543a28995d9d33790d470",
+  "https://www.adnsur.com.ar/sociedad/un-grupo-de-delfines-australes-sorprendio-a-visitantes-en-las-costas-de-santa-cruz_a6b2547778995d9d337915333",
+  "https://www.opisantacruz.com.ar/2026/12/18/ypf-proyecta-superar-a-kuwait-y-exportar-17-millones-de-barriles-en-2032/",
+  "https://www.opisantacruz.com.ar/2026/12/18/lula-promete-ajustar-el-presupuesto-en-brasil-sin-tocar-planes-sociales/",
+  "https://www.elchubut.com.ar/nacionales/2026-12-18-11-9-0-asambleas-en-anses-podria-afectarse-la-atencion-el-lunes-21de-diciembre",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-18-13-1-0-productores-locales-recibieron-la-distincion-de-sello-madryn",
+  "https://canal12web.com/tener-un-hobby-tambien-es-cuidar-la-salud-emocional-y-recuperar-el-placer-de-vivir/",
+  "https://canal12web.com/abuso-sexual-agravado-en-rawson-habra-un-nuevo-juicio-porque-el-jurado-popular-no-llego-a-un-acuerdo/",
+  "https://cholilaonline.ar/2026/12/trelew-salud-presento-el-plan-provincial-chubut-a-tiempo.html",
+  "https://cholilaonline.ar/2026/12/gimnasio-ima-rawson-planos-aprobados-bases.html",
+  "https://cholilaonline.ar/2026/12/orgullo-escuela-politecnica-702-de-rawson-diseno-hotel-para-playa-union.html"
  ]
 }
