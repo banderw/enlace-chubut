@@ -77,6 +77,97 @@
  ],
  "notas": [
   {
+   "id": "comodoro-allanamientos-pistolas-9mm-balacera",
+   "fecha": "2026-12-17T23:07:11-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: allanaron tres domicilios y secuestraron tres pistolas 9 mm por una balacera en el barrio Malvinas Argentinas",
+   "bajada": "Los procedimientos se hicieron en el marco de la causa por el ataque a tiros contra una vivienda del 9 de diciembre.",
+   "cuerpo": [
+    "La División de Investigaciones de la Policía del Chubut realizó allanamientos en tres domicilios de Comodoro Rivadavia —en zona norte, en el barrio 30 de Octubre y en Pueyrredón— y secuestró tres pistolas calibre 9 milímetros, además de cargadores y municiones.",
+    "Pablo Lobos, segundo jefe de la División, explicó que la causa es por abuso de armas y daños, por un hecho ocurrido el 9 de diciembre cerca de las 11 en el barrio Malvinas Argentinas: desde un vehículo en movimiento dispararon varias veces contra el frente de una casa y también resultó dañado un auto estacionado.",
+    "Los investigadores identificaron a los presuntos involucrados mediante el relevamiento de cámaras de seguridad y testimonios. Ahora la causa se centra en rastrear la procedencia de las armas y comprobar si tienen registración legal."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "trelew-persecucion-moto-robada-constitucion",
+   "fecha": "2026-12-17T23:07:10-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: persecución policial terminó con un joven de 18 años detenido y una moto sin patente",
+   "bajada": "Todo comenzó en una estación de servicio de la Ruta 3 y terminó en el barrio Constitución, donde el conductor perdió el control del rodado.",
+   "cuerpo": [
+    "El miércoles pasadas las 22.30, el Comando Radioeléctrico de Trelew recibió un alerta por dos hombres en una moto blanca que habrían intentado robar elementos de un camión estacionado en una estación de servicio sobre la Ruta Nacional 3. Minutos después, los efectivos los vieron escapar por la Ruta Provincial 25 hacia el barrio Constitución.",
+    "Tras una persecución con varios móviles, el conductor perdió el dominio de la moto en la calle Estados Árabes al 500 y los dos ocupantes huyeron a pie. Personal de la Comisaría Primera aprehendió al conductor, un joven de 18 años, que había saltado la reja de una vivienda para esconderse en el patio y, al verse rodeado, se resistió a golpes de puño y patadas.",
+    "La motocicleta circulaba sin chapa patente y, según el parte policial, fue sometida a revisión por efectivos especializados."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "juliana-asi-seleccion-argentina-voley",
+   "fecha": "2026-12-17T23:07:09-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "La voleibolista madrynense Juliana Así volvió a ser convocada a la Selección Argentina",
+   "bajada": "Integrante de la Escuela Madrynense de Vóley, participó de una concentración nacional en el CeNARD entre el 12 y el 15 de diciembre.",
+   "cuerpo": [
+    "Juliana Así, voleibolista de la Escuela Madrynense de Vóley, recibió por segunda vez el llamado de la Selección Argentina y participó de una concentración nacional en Buenos Aires, convocada por el entrenador Nicolás Efron. La actividad se desarrolló entre el 12 y el 15 de diciembre en el Centro Nacional de Alto Rendimiento Deportivo (CeNARD).",
+    "La joven cuenta con una destacada trayectoria en los seleccionados chubutenses y múltiples títulos provinciales. \"Recibir la convocatoria por segunda vez fue muy importante para mí, porque saber que me volvieron a tener en cuenta me hizo recuperar la confianza en mí misma\", expresó. La primera citación había sido en enero.",
+    "Juliana también destacó el valor de las competencias regionales, como los Juegos EPADE y los Juegos Binacionales de la Araucanía, y el acompañamiento de Chubut Deportes en su desarrollo como deportista."
+   ],
+   "arte": "cancha",
+   "tema": "Vóley"
+  },
+  {
+   "id": "alerta-amarilla-lluvias-chubut-viernes",
+   "fecha": "2026-12-17T23:07:08-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Alerta amarilla por lluvias en ocho departamentos de Chubut para la madrugada del viernes",
+   "bajada": "El Servicio Meteorológico Nacional prevé acumulados de entre 10 y 20 milímetros, con posibles valores mayores de forma localizada y tormentas ocasionales.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por lluvias para Chubut durante la madrugada del viernes 18 de diciembre. El aviso alcanza a ocho departamentos de la provincia.",
+    "Según el organismo, se esperan precipitaciones de variada intensidad, con acumulados de entre 10 y 20 milímetros, que podrían ser superados de manera puntual en algunas localidades. No se descarta la presencia de tormentas ocasionales.",
+    "El nivel amarillo implica la posibilidad de fenómenos con capacidad de generar inconvenientes. Se recomienda a la población tomar precauciones, evitar actividades al aire libre durante los períodos de mayor intensidad y seguir las actualizaciones oficiales."
+   ],
+   "arte": "noche",
+   "tema": "Alerta meteorológica"
+  },
+  {
+   "id": "trelew-mascotas-pacientes-internados",
+   "fecha": "2026-12-17T23:07:07-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew analiza permitir visitas de mascotas a pacientes con internaciones prolongadas",
+   "bajada": "La presidenta del Concejo Deliberante, Claudia Solís, presentó un proyecto para habilitar el acompañamiento de animales a personas en tratamientos largos o cuidados paliativos.",
+   "cuerpo": [
+    "La presidenta del Concejo Deliberante de Trelew, Claudia Solís, presentó en la última sesión un proyecto de ordenanza para permitir el acompañamiento emocional de mascotas a pacientes que atraviesan tratamientos médicos prolongados o están bajo cuidados paliativos.",
+    "\"Más allá de la medicina tradicional, es importante la contención afectiva y emocional a personas que tienen largo tratamiento\", señaló la concejal, y remarcó que la presencia de un animal puede ser especialmente significativa para quienes viven solos.",
+    "Las visitas no serían automáticas: estarían sujetas a protocolos de cuidado, higiene y seguridad. Solís aclaró que deberán fijarse condiciones tanto para el ingreso de los animales como para las instituciones de salud que decidan aceptar la modalidad, y que cada visita tendrá que contar con las autorizaciones correspondientes."
+   ],
+   "arte": "ciudad",
+   "tema": "Concejo de Trelew"
+  },
+  {
+   "id": "esquel-espacio-excombatientes-malvinas",
+   "fecha": "2026-12-17T23:07:06-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel construye un espacio propio para atender a excombatientes de Malvinas",
+   "bajada": "El municipio levanta un edificio con consultorio, sala de estar, cocina y baño para el Centro de Atención de Veteranos. Se prevé inaugurarlo antes del 2 de abril.",
+   "cuerpo": [
+    "La Municipalidad de Esquel avanza con la construcción de un espacio propio para el Centro de Atención de Veteranos de Malvinas, pensado para acompañar de manera integral a los excombatientes de la ciudad y la región. El intendente Matías Taccetta recorrió los trabajos y explicó que la obra surgió de un pedido de los propios veteranos.",
+    "\"Malvinas no es solamente una fecha, es todo el año y el acompañamiento es continuo\", expresó el jefe comunal. El edificio tendrá un consultorio, una sala de estar, una cocina y un baño, y allí se desarrollarán las consultas y tareas de acompañamiento profesional, entre ellas la atención psicológica.",
+    "Según detalló Taccetta, ya se ejecutó la platea y se levantaron las paredes. Se incorporaron además paneles de madera confeccionados por un excombatiente en la carpintería del Centro de Apoyo a la Producción de Esquel y la Comarca (CAPEC). Está previsto avanzar en enero, terminar en febrero y llegar al 2 de abril con el espacio inaugurado.",
+    "El presidente del Centro de Excombatientes, Marcelo Salonio, también valoró el trabajo conjunto entre la institución y el municipio."
+   ],
+   "arte": "ciudad",
+   "tema": "Veteranos de Malvinas"
+  },
+  {
    "id": "pecom-analisis-agua-tendencia-favorable",
    "fecha": "2026-12-17T22:07:33-03:00",
    "sec": "cuenca",
@@ -1265,94 +1356,6 @@
    ],
    "arte": "cancha",
    "tema": "Liga del Valle"
-  },
-  {
-   "id": "alerta-amarilla-lluvias-cordillera-jueves",
-   "fecha": "2026-12-17T08:06:45-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Rige una alerta amarilla por lluvias en la Cordillera para la tarde del jueves",
-   "bajada": "Protección Ciudadana informó que el aviso alcanza a cuatro departamentos cordilleranos, con acumulados de entre 10 y 20 milímetros.",
-   "cuerpo": [
-    "La Subsecretaría de Protección Ciudadana de Chubut informó que rige una alerta amarilla por lluvias para la tarde de este jueves, a partir de un aviso del Servicio Meteorológico Nacional. Alcanza a la Cordillera de Cushamen, Futaleufú, Languiñeo y Tehuelches.",
-    "Según el pronóstico, las lluvias serán de intensidad variable y dejarían acumulados de entre 10 y 20 milímetros, valores que podrían superarse de manera localizada. Tampoco se descartan tormentas ocasionales en las zonas incluidas en el aviso.",
-    "Se recomienda a la población mantenerse informada por los canales oficiales y seguir las actualizaciones del pronóstico. Para este jueves se espera una máxima de 24 °C con lluvias débiles hacia la tarde, y para el viernes 18 la máxima bajaría a 21 °C, con mayor probabilidad de precipitaciones y más humedad."
-   ],
-   "arte": "cordillera",
-   "tema": "Alerta por lluvias"
-  },
-  {
-   "id": "eclipse-anular-6-febrero-2027-esquel-trevelin",
-   "fecha": "2026-12-17T07:06:11-03:00",
-   "sec": "turismo",
-   "ciudad": "Esquel",
-   "titulo": "El \"anillo de fuego\" del 6 de febrero de 2027 podrá verse en Esquel y Trevelin",
-   "bajada": "Un eclipse solar anular cruzará el país y tendrá su franja de visibilidad en la cordillera chubutense, además de Río Negro y Buenos Aires.",
-   "cuerpo": [
-    "El sábado 6 de febrero de 2027 la Luna se interpondrá frente al Sol sin cubrirlo por completo y dejará a la vista un aro luminoso, el fenómeno conocido como \"anillo de fuego\". En Chubut, la franja de visibilidad incluye a Esquel y Trevelin; también abarca El Bolsón, Las Grutas, San Antonio Oeste y Viedma, en Río Negro, y Bahía Blanca, Necochea y Mar del Plata, en Buenos Aires.",
-    "Según las previsiones astronómicas, la fase parcial comenzará cerca de las 10:20, la anular empezará alrededor de las 11:50, llegará a su máximo a las 12:35 y terminará hacia las 14:42, con pequeñas variaciones según el punto de observación. Durante el tramo central el anillo se verá por más de siete minutos; el récord lo tendrá San Antonio Oeste, con unos 7 minutos y 47 segundos.",
-    "Los especialistas advierten que no hay que mirar el eclipse con anteojos de sol comunes ni filtros caseros: se necesitan lentes especiales certificados para eclipses o vidrio de soldador número 14, y solo por intervalos breves."
-   ],
-   "arte": "noche",
-   "tema": "Eclipse 2027"
-  },
-  {
-   "id": "hospital-gaiman-desfibrilador-ambulancia",
-   "fecha": "2026-12-17T06:06:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "titulo": "El Hospital de Gaiman compró un desfibrilador para su ambulancia",
-   "bajada": "El equipo se adquirió con fondos propios del hospital, provenientes del arancelamiento hospitalario.",
-   "cuerpo": [
-    "El Hospital de Gaiman incorporó un desfibrilador externo automático (DEA) que quedará en la ambulancia del nosocomio, para atender situaciones de emergencia.",
-    "La compra se hizo con recursos propios de la institución, provenientes del arancelamiento hospitalario: los ingresos que genera el cobro de ciertas prestaciones se reinvierten en equipamiento, infraestructura y calidad de atención.",
-    "Desde el hospital destacaron que el equipo será un recurso fundamental para las emergencias cardiovasculares y fortalecerá la asistencia prehospitalaria y la seguridad de los pacientes."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "escuela-787-planta-corradi-vecinal",
-   "fecha": "2026-12-17T06:06:23-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "La Escuela 787 donó plantas a la vecinal del barrio Corradi",
-   "bajada": "Las plantas y plantines salieron de la huerta agroecológica de la escuela y se repartieron entre los vecinos.",
-   "cuerpo": [
-    "La Asociación Vecinal del barrio Corradi realizó una «suelta de plantas»: entregó plantas y plantines a los vecinos que se acercaron a la sede barrial. Los ejemplares fueron donados por la Escuela 787 «Padre Lucio Sabatti».",
-    "El establecimiento, ubicado frente a la estación experimental del INTA, tiene alumnos que viven en Corradi. Las plantas se produjeron durante el año en el taller «Huerta Agroecológica», dentro del espacio «Producción Vegetal», y los vecinalistas las compartieron con los vecinos presentes."
-   ],
-   "arte": "valle",
-   "tema": "Educación"
-  },
-  {
-   "id": "escuela-751-trelew-promocion-2026",
-   "fecha": "2026-12-17T06:06:22-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "La Escuela 751 de Trelew despidió a su Promoción 2026",
-   "bajada": "El acto académico se hizo en el gimnasio del colegio, colmado de familias y estudiantes.",
-   "cuerpo": [
-    "La Escuela Nro 751, ex Comercial 1 de Trelew, despidió a los egresados de la Promoción 2026 en un acto académico realizado en el gimnasio del establecimiento, ubicado en 25 de Mayo y Ramón y Cajal.",
-    "Hubo ceremonia de cambio de abanderados y escoltas, reconocimientos, entrega de certificados y elección de los mejores compañeros."
-   ],
-   "arte": "escuela",
-   "tema": "Fin de clases"
-  },
-  {
-   "id": "legislatura-fondo-editorial-2026-siete-obras",
-   "fecha": "2026-12-17T06:06:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "La Legislatura evalúa siete obras del Fondo Editorial Permanente 2026",
-   "bajada": "El jurado comenzó el análisis de los trabajos presentados en la categoría «Investigación e innovación».",
-   "cuerpo": [
-    "La Legislatura del Chubut inició la evaluación de las obras de la edición 2026 del Fondo Editorial Permanente, una iniciativa creada por la Ley I Nro 329 para fomentar la producción intelectual y la publicación de obras inéditas de autores vinculados a la provincia.",
-    "Tras cerrar la inscripción el viernes 11 de diciembre, el jurado tuvo su primera reunión. Se recibieron nueve trabajos, todos bajo seudónimo como establece la ley, y siete cumplieron los requisitos del reglamento; los otros dos fueron desestimados.",
-    "El Comité Evaluador analizará ahora las obras admitidas y elegirá la que será premiada con su edición integral, que incluye diseño, corrección, impresión y encuadernación."
-   ],
-   "arte": "ciudad",
-   "tema": "Legislatura"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
