@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "giardino-nuevo-dt-huracan-trelew",
+   "fecha": "2026-12-19T17:06:57-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Alejandro Giardino vuelve a dirigir al plantel superior de Huracán de Trelew",
+   "bajada": "El ex arquero y coordinador de Fútbol del club tendrá su segundo ciclo como entrenador, cinco años después del primero.",
+   "cuerpo": [
+    "Huracán de Trelew confirmó a Alejandro Giardino como nuevo director técnico del plantel superior para la próxima temporada de la Liga de Fútbol Valle del Chubut. Será su segundo ciclo al frente del equipo: el primero había comenzado en 2021.",
+    "Giardino, ex arquero del Globito, se desempeña desde hace varios años en las divisiones formativas del club, con buenos resultados. Desde la institución indicaron que seguirá además como coordinador de Fútbol, junto con la conducción técnica del equipo principal.",
+    "Durante la temporada 2026, en los torneos Apertura y Clausura, el cargo de entrenador lo ocupó Juan Miguel Ruiz. El club, presidido por Tomás Maza, tiene a Gastón Papaiani a cargo de la Dirección Deportiva."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol Valle"
+  },
+  {
+   "id": "madryn-colon-final-vuelta-horario",
+   "fecha": "2026-12-19T17:06:56-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn y Colón definen desde las 17:30 el segundo ascenso a Primera",
+   "bajada": "La vuelta de la final del Reducido de la Primera Nacional se juega este sábado en Puerto Madryn, con la serie abierta tras el 1-1 de la ida.",
+   "cuerpo": [
+    "Deportivo Madryn y Colón de Santa Fe se miden este sábado 19 de diciembre, desde las 17:30, en la vuelta de la final del Reducido de la Primera Nacional. El ganador se quedará con el segundo ascenso a Primera División.",
+    "La serie llega completamente abierta: en el partido de ida ambos equipos igualaron 1 a 1. El Aurinegro tendrá la ventaja de jugar en su estadio y con su gente.",
+    "La previa se vivió en el predio del club, donde el plantel ultimó detalles con fútbol reducido mientras un centenar de hinchas armaba un banderazo con trompetas y cánticos. Para muchos socios, llegar a esta instancia es la coronación de años de crecimiento institucional: hace dos décadas el club jugaba en canchas de tierra y hoy cuenta con un predio moderno y un estadio que se llena en cada fecha."
+   ],
+   "arte": "cancha",
+   "tema": "Final Deportivo Madryn",
+   "lugar": "lead"
+  },
+  {
    "id": "fech-lanza-chubut-innova-fundacion",
    "fecha": "2026-12-19T16:07:31-03:00",
    "sec": "politica",
@@ -295,8 +326,7 @@
    ],
    "arte": "ciudad",
    "gacetilla": true,
-   "tema": "Viviendas",
-   "lugar": "lead"
+   "tema": "Viviendas"
   },
   {
    "id": "comodoro-horarios-comercios-24-31-diciembre",
@@ -1332,39 +1362,6 @@
    ],
    "arte": "petroleo",
    "tema": "Kilómetro 17"
-  },
-  {
-   "id": "frutos-del-valle-zona-franca-trelew-empleos",
-   "fecha": "2026-12-18T19:07:09-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Frutos del Valle invertirá más de $1.600 millones en la Zona Franca de Trelew y creará hasta 200 empleos",
-   "bajada": "La empresa productora y exportadora de cerezas instalará cuatro nuevas plantas y triplicará su capacidad instalada, según se informó durante una visita del gobernador.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres y el intendente de Trelew, Gerardo Merino, recorrieron este jueves las instalaciones de Frutos del Valle, una empresa familiar con más de dos décadas de trayectoria en el Valle Inferior del Río Chubut que adhirió al régimen de la Zona Franca de Trelew.",
-    "Con una inversión superior a los $1.600 millones, la firma proyecta instalar cuatro nuevas plantas, incorporar maquinaria de última generación y triplicar su capacidad instalada. Se estima que generará entre 150 y 200 nuevos puestos de trabajo.",
-    "Torres explicó que, una vez operativa la balanza de la Aduana, las empresas radicadas en la Zona Franca podrán acceder a exenciones en tasas municipales, Ingresos Brutos y aranceles de importación. También destacó que la cercanía del aeropuerto es una ventaja para exportar y anticipó que hay firmas de otros sectores interesadas en radicarse en el predio.",
-    "Participaron de la visita el ministro de Producción, Julio Kresteff, y el propietario de la empresa, Omar Salinas."
-   ],
-   "arte": "valle",
-   "tema": "Zona Franca"
-  },
-  {
-   "id": "sarmiento-primer-tomografo-hospital-regional",
-   "fecha": "2026-12-18T19:07:08-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Sarmiento tendrá su primer tomógrafo y el Hospital Regional de Comodoro suma un equipo de diagnóstico",
-   "bajada": "El gobernador Ignacio Torres confirmó la compra de un tomógrafo para el Hospital Rural de Sarmiento y entregó un termociclador de PCR en el Hospital Regional de Comodoro.",
-   "cuerpo": [
-    "Durante una recorrida por el Hospital Regional «Víctor Sanguinetti» de Comodoro Rivadavia, Torres entregó un nuevo termociclador de PCR en tiempo real para el Área de Biología Molecular del Servicio de Laboratorio. La compra demandó una inversión provincial de casi $62 millones.",
-    "El equipo permitirá sostener las prestaciones actuales, incorporar nuevos estudios y reducir los tiempos de respuesta en el diagnóstico de enfermedades infecciosas, especialmente en Pediatría.",
-    "El mandatario confirmó además la compra de un tomógrafo de última generación para el Hospital Rural de Sarmiento, el primero con el que contará la localidad. Según explicó, muchos vecinos de Sarmiento viajan hoy a Comodoro para hacerse estudios, por lo que el equipo evitará traslados y descomprimirá la demanda del Hospital Regional.",
-    "«Vamos a seguir trabajando con hechos y resultados concretos para modernizar los hospitales públicos», sostuvo Torres, que estuvo acompañado por el intendente de Sarmiento, Sebastián Balochi, y por autoridades del área de Salud."
-   ],
-   "arte": "ciudad",
-   "gacetilla": true,
-   "tema": "Salud"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
