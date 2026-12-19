@@ -1,53 +1,87 @@
 {
  "notas": [
   {
-   "id": "tedesco-temporada-verano-madryn",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Temporada de verano",
-   "lugar": "lead",
-   "titulo": "Madryn espera una temporada de verano igual o mejor que la del año pasado",
-   "bajada": "El secretario de Turismo, Pablo Tedesco, dijo que la ciudad está lista, aunque las reservas se definen muy sobre la hora y el clima por El Niño genera incertidumbre.",
+   "id": "pecom-comodoro-diagnostico-ambiental-erm",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incidente PECOM",
+   "titulo": "PECOM contrató una consultora internacional para evaluar el impacto ambiental del incidente en Comodoro",
+   "bajada": "El diagnóstico abarcará desde la planta del Parque Industrial hasta el sector mar adentro, mientras continúan las tareas de limpieza y saneamiento.",
    "cuerpo": [
-    "Puerto Madryn tiene planificadas actividades y propuestas para acompañar la temporada que comienza. Las miradas están puestas en el fenómeno de El Niño, que genera vaivenes e incertidumbre, aunque según el secretario de Turismo, Pablo Tedesco, \"todos los destinos estamos iguales\".",
-    "El funcionario explicó que en los últimos tiempos las reservas se concretan muy sobre la hora, por lo que todavía hay poca información firme. Aun así, estimó que puede ser una temporada \"parecida o mejor que el año pasado\".",
-    "Las expectativas se apoyan en lo ocurrido durante los últimos fines de semana largos, cuando la ocupación fue alta y en algunos casos superó lo esperado. \"Madryn está lista para el verano, los prestadores de servicios están listos\", concluyó Tedesco, aunque aclaró que la sensación deberá confirmarse en las próximas semanas."
+    "PECOM informó que sumó a la consultora internacional Environmental Resources Management (ERM) para realizar un diagnóstico ambiental integral en Comodoro Rivadavia. La medida apunta a determinar el alcance del incidente registrado el 2 de diciembre en la planta que la empresa opera en el Parque Industrial.",
+    "El programa tiene tres objetivos: evaluar el impacto del episodio, orientar las tareas de remediación y monitorear la evolución del entorno afectado. Se desarrolla en paralelo con las labores de limpieza y saneamiento que ya están en marcha, coordinadas por Cleansea, empresa contratada por PECOM y habilitada por la Prefectura Naval Argentina.",
+    "El plan divide el monitoreo en cinco áreas que siguen el posible recorrido del escurrimiento: las instalaciones de la planta, la barda y el sector hacia el arroyo, el cauce del arroyo La Mata, la zona costera en la desembocadura y el sector mar adentro. Se analizarán suelo, aguas superficiales y subterráneas, calidad del aire y sedimentos, además de la flora y la fauna terrestre, acuática, costera y marina.",
+    "El diseño y la validación de los muestreos se harán junto con las autoridades competentes, paso previo a definir las acciones correctivas necesarias. El informe de la empresa no detalla el monto de la inversión, los plazos ni la naturaleza técnica exacta del incidente, y adelantó que seguirá informando los avances."
    ],
-   "foto": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "playa",
-   "origen": "https://www.diariojornada.com.ar/429092/magazine/tedesco_confia_en_que_habra_una_buena_temporada_de_verano"
+   "foto": "petroleo",
+   "arte": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.webp",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/19/estudian-el-suelo-el-aire-y-el-mar-tras-el-incidente-de-pecom/"
   },
   {
-   "id": "trevelin-elecciones-21-marzo-2027",
-   "sec": "politica",
-   "ciudad": "Trevelin",
-   "tema": "Elecciones 2027",
-   "lugar": "lado",
-   "titulo": "Trevelin votará el 21 de marzo de 2027, junto con la elección provincial",
-   "bajada": "La Municipalidad adhirió al cronograma electoral de Chubut mediante la Ordenanza 2.787/2026, promulgada por el intendente Héctor Ingram.",
+   "id": "madryn-disco-bajo-las-estrellas-tercera-edicion",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Agenda local",
+   "titulo": "Disco Bajo las Estrellas reunió a una multitud en el Playón Recreativo de Madryn",
+   "bajada": "La tercera edición del encuentro con música de los años 80 y 90 sumó propuestas gastronómicas y producción local.",
    "cuerpo": [
-    "Trevelin realizará sus elecciones municipales el 21 de marzo de 2027, en simultáneo con los comicios de Chubut. La definición quedó formalizada con la Ordenanza 2.787/2026, promulgada por el intendente Héctor Ingram, que adhiere en todos sus términos al Decreto Provincial 1.872/26.",
-    "En la localidad cordillerana se elegirán intendente y diez concejales titulares, además de sus suplentes. La organización de la jornada estará a cargo del Tribunal Electoral Provincial, con participación del Tribunal Electoral Municipal."
+    "El Playón Recreativo de Puerto Madryn recibió anoche a una importante cantidad de vecinos y visitantes en la tercera edición de Disco Bajo las Estrellas, con la participación de Dj Pich, Beto Albaini y Nano Trespailhie.",
+    "La actividad empezó pasadas las 18 y se extendió hasta la medianoche. Además de la música, hubo un Patio Gastronómico y el aporte del Mercado Cultural, que este fin de semana celebra sus diez años.",
+    "Desde el Municipio, a través de sus distintas áreas, se ofreció a la comunidad una nueva oportunidad de disfrutar de la música, la gastronomía y la producción local en la previa de las celebraciones de fin de año."
+   ],
+   "foto": "musica",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-11-29-0-la-tercera-edicion-de-disco-bajo-las-estrellas-fue-una-fiesta"
+  },
+  {
+   "id": "lago-rosario-lanzamiento-temporada-verano",
+   "sec": "turismo",
+   "ciudad": "Trevelin",
+   "tema": "Temporada de verano",
+   "titulo": "Lago Rosario lanzó la temporada turística de verano 2026-2027",
+   "bajada": "El acto se hizo en el marco del 12° aniversario del museo escolar Ruka Folil, con prestadores de todos los parajes de Trevelin.",
+   "cuerpo": [
+    "En el marco del 12° aniversario del museo escolar Ruka Folil, de Lago Rosario, se celebró el lanzamiento de la temporada turística de verano 2026-2027.",
+    "Por la Municipalidad de Trevelin y sus Parajes estuvieron la secretaria de Turismo, Cintia Figueroa; el secretario de Cultura, Gustavo De Vera, y el coordinador de Parajes, Belarmino Álvarez.",
+    "También participaron prestadores turísticos, no solo del propio paraje sino del resto de los que forman el ejido municipal de Trevelin."
    ],
    "foto": "trevelin",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
    "arte": "cordillera",
-   "origen": "https://cholilaonline.ar/2026/12/elecciones-trevelin-2027-21-de-marzo-simultaneo-chubut.html"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-19-11-21-0-turismo-lanzamiento-de-temporada-en-lago-rosario"
+  },
+  {
+   "id": "karate-chubutense-cierre-2026-80-examenes",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "tema": "Karate",
+   "titulo": "El karate chubutense cerró 2026 con 80 exámenes y ya tiene agenda de verano",
+   "bajada": "La Asociación Chubutense de Karate Do Shotokan realizó una jornada provincial de evaluaciones con cinco dojos.",
+   "cuerpo": [
+    "La Asociación Chubutense de Karate Do Shotokan cerró la temporada 2026 con una jornada provincial de evaluaciones, con el acompañamiento de Chubut Deportes. El integrante de la Comisión Técnica de la Federación Argentina de Karate, Sensei Marcelo Campanella, evaluó a 80 practicantes.",
+    "Participaron alumnos de cinco dojos: Kuro Obi de Esquel, Hajimari de Rawson, la Escuela Municipal La Paz de Puerto Madryn, Kenkyo y el Instituto Bushido, también de Madryn. Entre los examinados se destacaron Ricardo López Mendoza y Sandro Vargas, que rindieron para graduarse como primer Dan (cinturón negro). Después hubo una cena de camaradería en Esquel.",
+    "Para el verano, el 5.º Torneo Provincial Karate Playa se disputará el sábado 9 de enero de 2027 en Puerto Madryn, dentro del festival Playa Olímpica. El 21 de enero comenzará la Concentración de Verano en la Planta Educativa del Parque Futalaufquen, bajo la dirección del Sensei 6.º Dan Héctor Agustinho."
+   ],
+   "foto": "chicos",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-18-20-9-0-el-karate-provincial-cerro-el-ano-con-80-examenes-y-ya-proyecta-su-calendario"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429085/politica/por_el_trato_que_recibio_en_la_u6_el_caso_rudnev_escala_a_nivel_internacional_",
-  "https://www.diariojornada.com.ar/429087/deportes/a_90_minutos_de_cambiar_la_historia_de_una_ciudad_y_de_toda_la_patagonia",
-  "https://www.diariojornada.com.ar/429091/sapiens/el_calor_puede_afectar_la_calidad_del_semen_de_los_hombres",
-  "https://www.elchubut.com.ar/policiales/2026-12-19-10-44-0-allanamientos-en-trelew-detuvieron-a-un-hombre-investigado-por-una-serie-de-robos-en-santa-cruz",
-  "https://www.elchubut.com.ar/nota/2026-12-19-10-6-0-la-lluvia-indecisa-el-tiempo-suspendido-de-mia-couto",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-20-38-0-tres-nuevas-tecnicas-en-analisis-quimico-biologico",
-  "https://www.elchubut.com.ar/deportes/2026-12-18-20-10-0-la-conmebol-confirmo-las-fechas-de-la-recopa-sudamericana-2027",
-  "https://www.madrynahora.com/puerto-madryn/violencia-de-genero-en-puerto-madryn-detuvieron-a-un-hombre-acusado-de-golpear-a-una-mujer/",
-  "https://canal12web.com/a-25-anos-del-19-de-diciembre-de-2001-el-estado-de-sitio-que-encendio-el-estallido-social/",
-  "https://cholilaonline.ar/2026/12/costa-serena-puerto-madryn-290-metros-escala-temporada-2026-2027.html",
-  "https://cholilaonline.ar/2026/12/sin-paso-en-2027-el-pj-debate-entre-acuerdo-de-cupulas-o-ir-a-interna.html",
-  "https://cholilaonline.ar/2026/12/salud-chubut-atrasos-pami-droguerias-reclamos-prepagas.html"
+  "https://www.diariojornada.com.ar/429081/policiales/violenta_detencion_de_un_vendedor_de_pan_en_el_ingreso_a_la_anonima",
+  "https://www.diariojornada.com.ar/429086/magazine/jornada_medios_cerro_el_ano_con_un_especial_y_distinguio_a_personalidades_e_instituciones_de_chubut",
+  "https://www.diariojornada.com.ar/429094/magazine/el_crucero_que_zarpo_de_tokio_visita_puerto_madryn",
+  "https://www.diariojornada.com.ar/429090/politica/el_pj_recalcula_tras_la_suspension_de_las_paso",
+  "https://www.adnsur.com.ar/nam/la-mujaddara-que-se-hace-en-una-sola-olla-y-rinde-para-dos-dias_a6b1282b6fb2f2a8cca407d2e",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-11-50-0-desde-australia-a-puerto-madryn-el-imponente-costa-serena-llego-por-primera-vez-a-chubut",
+  "https://canal12web.com/una-pareja-detenida-en-comodoro-rivadavia-por-robar-una-chapa-de-bronce-de-una-veterinaria/",
+  "https://canal12web.com/que-gane-madryn-que-gane-la-patagonia-el-sueno-de-un-ascenso-que-puede-cambiar-la-historia-del-deporte/",
+  "https://canal12web.com/femicidio-de-micaela-garcia-condenaron-a-prision-perpetua-a-nestor-pavon-y-cuestionaron-el-primer-juicio/",
+  "https://cholilaonline.ar/2026/12/draga-francesco-di-giorgio-via-navegable-troncal-parana.html",
+  "https://cholilaonline.ar/2026/12/alarma-por-el-desempleo-en-argentina-3-provincias-disparan-el-83.html",
+  "https://cholilaonline.ar/2026/12/deflacion-en-el-papel-cuanto-cuesta-comprar-la-canasta-basica-en-diciembre.html",
+  "https://cholilaonline.ar/2026/12/costos-de-geriatricos-y-cuidadoras-rebusque-familiar.html"
  ]
 }
