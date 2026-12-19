@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "trevelin-elecciones-21-marzo-2027",
+   "fecha": "2026-12-19T11:06:43-03:00",
+   "sec": "politica",
+   "ciudad": "Trevelin",
+   "titulo": "Trevelin votará el 21 de marzo de 2027, junto con la elección provincial",
+   "bajada": "La Municipalidad adhirió al cronograma electoral de Chubut mediante la Ordenanza 2.787/2026, promulgada por el intendente Héctor Ingram.",
+   "cuerpo": [
+    "Trevelin realizará sus elecciones municipales el 21 de marzo de 2027, en simultáneo con los comicios de Chubut. La definición quedó formalizada con la Ordenanza 2.787/2026, promulgada por el intendente Héctor Ingram, que adhiere en todos sus términos al Decreto Provincial 1.872/26.",
+    "En la localidad cordillerana se elegirán intendente y diez concejales titulares, además de sus suplentes. La organización de la jornada estará a cargo del Tribunal Electoral Provincial, con participación del Tribunal Electoral Municipal."
+   ],
+   "arte": "cordillera",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "tedesco-temporada-verano-madryn",
+   "fecha": "2026-12-19T11:06:42-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn espera una temporada de verano igual o mejor que la del año pasado",
+   "bajada": "El secretario de Turismo, Pablo Tedesco, dijo que la ciudad está lista, aunque las reservas se definen muy sobre la hora y el clima por El Niño genera incertidumbre.",
+   "cuerpo": [
+    "Puerto Madryn tiene planificadas actividades y propuestas para acompañar la temporada que comienza. Las miradas están puestas en el fenómeno de El Niño, que genera vaivenes e incertidumbre, aunque según el secretario de Turismo, Pablo Tedesco, \"todos los destinos estamos iguales\".",
+    "El funcionario explicó que en los últimos tiempos las reservas se concretan muy sobre la hora, por lo que todavía hay poca información firme. Aun así, estimó que puede ser una temporada \"parecida o mejor que el año pasado\".",
+    "Las expectativas se apoyan en lo ocurrido durante los últimos fines de semana largos, cuando la ocupación fue alta y en algunos casos superó lo esperado. \"Madryn está lista para el verano, los prestadores de servicios están listos\", concluyó Tedesco, aunque aclaró que la sensación deberá confirmarse en las próximas semanas."
+   ],
+   "arte": "playa",
+   "tema": "Temporada de verano",
+   "lugar": "lead"
+  },
+  {
    "id": "expo-navidena-predio-ferial-comodoro",
    "fecha": "2026-12-19T10:08:10-03:00",
    "sec": "cuenca",
@@ -445,8 +476,7 @@
     "El titular de San Maron, Juan Gabriel Seleme, destacó el valor simbólico del logro: «Lo importante de todo esto es que el Hereford de Argentina tiene clase mundial. La genética argentina es reconocida en el mundo»."
    ],
    "arte": "meseta",
-   "tema": "Ganadería",
-   "lugar": "lead"
+   "tema": "Ganadería"
   },
   {
    "id": "anillo-de-fuego-eclipse-trelew-la-esperanza",
@@ -810,8 +840,7 @@
     "El entrenador Iván Delfino no viajó con el grupo: por el casamiento de su hija llegará este sábado en un vuelo privado. En el plantel hay dudas por Darío Sarmiento, que salió con calambres en el partido del domingo pasado, aunque se descarta que haya variantes en la formación inicial respecto de la ida."
    ],
    "arte": "cancha",
-   "tema": "Final Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Final Deportivo Madryn"
   },
   {
    "id": "trelew-alivio-fiscal-comercio-concejo",
@@ -1323,37 +1352,6 @@
    ],
    "arte": "escenario",
    "tema": "Agenda local"
-  },
-  {
-   "id": "canasta-navidena-suba-40-por-ciento",
-   "fecha": "2026-12-18T13:07:20-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "La canasta navideña subió cerca de 40% en el año, por encima de la inflación",
-   "bajada": "Un relevamiento del Observatorio de Economía muestra que turrones, garrapiñadas, pan dulces y sidras aumentaron más que los precios generales.",
-   "cuerpo": [
-    "Los productos tradicionales del brindis de Navidad registraron un aumento cercano al 40% este año, por encima de una inflación estimada en torno al 30%. Lo explicó César Herrera, investigador del Observatorio de Economía, al presentar el relevamiento de precios de la canasta navideña, que incluye turrones, garrapiñadas, maní, pan dulces y distintas sidras.",
-    "«Los dos últimos años la canasta navideña está por encima de la inflación», sostuvo. El año pasado la suba había sido del 36%. Herrera señaló que el aumento coincide con el cobro de la segunda cuota del aguinaldo por parte de muchos trabajadores asalariados.",
-    "El estudio toma productos de primeras, segundas y terceras marcas, por lo que las diferencias son grandes: una sidra económica puede costar entre $4.000 y $5.000, mientras que opciones de marcas más reconocidas se acercan a los $10.000.",
-    "En paralelo, Ingrid Bain, referente de Ganadería del INTA, explicó cómo evolucionaron los precios de las carnes en la región: el organismo releva desde 2014 los valores que se pagan al productor en Neuquén, Río Negro, Chubut y Santa Cruz."
-   ],
-   "arte": "banco",
-   "tema": "Fiestas de fin de año"
-  },
-  {
-   "id": "disparos-escuela-744-trelew-egresados",
-   "fecha": "2026-12-18T13:07:19-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Disparos frente a la Escuela 744 de Trelew durante el acto de egresados",
-   "bajada": "Las detonaciones se escucharon en el barrio Planta de Gas minutos antes del corte de la torta; no se informó oficialmente si hubo heridos.",
-   "cuerpo": [
-    "Se escucharon disparos de arma de fuego en la puerta de la Escuela N° 744 Ernesto Sabato, en el barrio Planta de Gas de Trelew, durante el acto de egresados de la promoción 2026, instantes antes del corte de la torta. Hasta ahora no hubo un parte policial oficial que precise el origen del hecho ni si hubo heridos o demorados.",
-    "Según relatos de asistentes, en la vereda del ingreso principal una persona habría ido a buscar a otra y en ese cruce se produjeron los tiros, mientras adentro había docentes, directivos, alumnos y familias. Tras la intervención policial, la comunidad educativa retomó el cierre previsto.",
-    "El Equipo de Gestión difundió un mensaje a los egresados: «un hecho de violencia, completamente ajeno a la institución y a nuestros queridos egresados, intentó empañar una jornada que debía ser de alegría, orgullo y celebración». Agregó que esto «no logrará que dejemos de educar, de enseñar, de acompañar y de formar» y que «educar también es resistir, sostener y volver a empezar»."
-   ],
-   "arte": "escuela",
-   "tema": "Seguridad Trelew"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
