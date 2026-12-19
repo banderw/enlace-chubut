@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "jurado-lago-puelo-culpable-violencia-genero",
+   "fecha": "2026-12-18T22:08:35-03:00",
+   "sec": "policiales",
+   "ciudad": "Lago Puelo",
+   "titulo": "Jurado popular de Lago Puelo declaró culpable a un hombre en un juicio por violencia de género",
+   "bajada": "El veredicto, el del sexto y último juicio por jurados del año en esa Oficina Judicial, alcanzó siete de los ocho cargos. La cesura de pena será el lunes 21.",
+   "cuerpo": [
+    "Un jurado popular de doce personas dictó este viernes 18 de diciembre, en la Sala de Audiencias de la Oficina Judicial de Lago Puelo, un veredicto de culpabilidad contra un hombre acusado de delitos cometidos en contexto de violencia de género.",
+    "El acusado fue hallado culpable en siete de los ocho cargos: violación de domicilio, daño, lesiones leves agravadas, abuso sexual y privación ilegítima de la libertad, todos con el agravante de la relación de pareja preexistente. Fue declarado no culpable del cargo de desobediencia a una orden judicial. En uno de los dos hechos de abuso sexual con acceso carnal, el jurado lo halló culpable de abuso simple.",
+    "El juicio fue dirigido por el juez penal Carlos Richeri. La acusación estuvo a cargo de la fiscal Débora Barrionuevo y la defensa, del abogado particular Daniel Sandoval.",
+    "El hombre seguirá detenido en prisión preventiva hasta la audiencia de cesura de pena, fijada para el lunes 21 de diciembre."
+   ],
+   "arte": "ciudad",
+   "tema": "Juicio por jurados"
+  },
+  {
+   "id": "aberasturi-balance-gaiman-fc",
+   "fecha": "2026-12-18T22:08:34-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Aberasturi hizo balance de su paso por Gaiman FC y dice estar abierto a cualquier propuesta",
+   "bajada": "El entrenador explicó que su continuidad en el club no se concretó sobre todo por cuestiones económicas y destacó el crecimiento de la Liga del Valle.",
+   "cuerpo": [
+    "Isaías Aberasturi, que terminó su etapa como técnico de Gaiman FC, repasó su último ciclo y contó que no siguió principalmente por motivos económicos. Reconoció que le hubiera gustado tener otra oportunidad para desarrollar el proyecto que habían pensado.",
+    "Según relató, la idea acordada con el presidente era no sumar refuerzos en este semestre y trabajar con el plantel disponible, para encarar 2027 de otra manera y pelear con más protagonismo por el título local.",
+    "Gaiman terminó en mitad de tabla, pero para Aberasturi el equipo jugó \"de igual a igual\" con los protagonistas del torneo. \"Uno puede trabajar bien, pero después son cosas del fútbol. La pelota pega en el palo y se va para afuera\", sostuvo.",
+    "El técnico se fue sin reproches y con agradecimiento hacia la institución. Ahora atraviesa días de descanso, sin alejarse del fútbol, y aseguró que está con las puertas abiertas a toda propuesta."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol local"
+  },
+  {
    "id": "medio-maraton-pueblo-de-luis-4ta-edicion",
    "fecha": "2026-12-18T21:06:59-03:00",
    "sec": "deportes",
@@ -1322,37 +1354,6 @@
    ],
    "arte": "escenario",
    "tema": "Agenda cultural"
-  },
-  {
-   "id": "autos-electricos-cupo-2027-sin-aranceles",
-   "fecha": "2026-12-18T01:06:55-03:00",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "titulo": "El Gobierno asignó el cupo de 50.000 autos eléctricos que se importarán sin aranceles en 2027",
-   "bajada": "La Disposición 531/2026, publicada en el Boletín Oficial, distribuyó las unidades entre terminales automotrices e importadores.",
-   "cuerpo": [
-    "El Gobierno nacional asignó el cupo anual de 50.000 vehículos electrificados que podrán ingresar sin arancel durante 2027, mediante la Disposición 531/2026 publicada este jueves en el Boletín Oficial. Al cierre de la convocatoria, el 17 de noviembre, se habían recibido 43 presentaciones.",
-    "El cupo se dividió en dos categorías de 25.000 unidades cada una: las empresas terminales radicadas en el país agotaron el 100% de las suyas y las restantes se adjudicaron a importadores.",
-    "Entre los grandes importadores, BYD, el Grupo G1, el Grupo G3 y ZTY Motors obtuvieron 3.750 unidades cada uno. Tesla recibió 2.500, Kia Argentina y el Grupo NI 1 recibieron 1.050 cada uno, y BMW, Hyundai y Chery, 100 unidades cada una.",
-    "Las firmas con asignación sujeta a infraestructura de carga deberán constituir una garantía y acreditar la instalación y el funcionamiento de esa infraestructura a más tardar el 31 de enero de 2028."
-   ],
-   "arte": "ruta",
-   "tema": "Autos eléctricos"
-  },
-  {
-   "id": "gimnasia-cierre-2026-liga-nacional",
-   "fecha": "2026-12-18T01:06:54-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Gimnasia busca cerrar 2026 entre los cuatro mejores de la Liga Nacional",
-   "bajada": "El conjunto comodorense visita a Olímpico de La Banda este sábado y a Quimsa el lunes 21, sus últimos dos partidos del año.",
-   "cuerpo": [
-    "Tras un destacado estreno en la Basketball Champions League Americas, con dos victorias en la primera ventana del Grupo C, Gimnasia y Esgrima de Comodoro Rivadavia retomó la Liga Nacional de Básquetbol. El plantel se entrena en Colón, Entre Ríos, antes de viajar a Santiago del Estero.",
-    "En Paysandú, Uruguay, el equipo dirigido por Pablo Favarel venció a Pinheiros de Brasil por 82-59 y luego a Biguá por 74-69, dos resultados que ratificaron su buen funcionamiento colectivo.",
-    "El primer desafío será este sábado 19 de diciembre, a las 11, frente a Olímpico de La Banda. El lunes 21 enfrentará a Quimsa. El objetivo es mantenerse entre los cuatro primeros de la fase regular."
-   ],
-   "arte": "cancha",
-   "tema": "Gimnasia de Comodoro"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
