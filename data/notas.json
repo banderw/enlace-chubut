@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "milei-cadena-nacional-22-diciembre",
+   "fecha": "2026-12-19T00:06:57-03:00",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "titulo": "Milei hablará por cadena nacional el martes 22 de diciembre a las 20.30",
+   "bajada": "Será un mensaje de fin de año de unos 20 minutos, el primero en cadena desde el 3 de septiembre.",
+   "cuerpo": [
+    "El presidente Javier Milei anunció que se dirigirá al país por cadena nacional el martes 22 de diciembre a las 20.30, con un mensaje de fin de año de alrededor de 20 minutos.",
+    "El Gobierno no precisó el temario, aunque se espera un balance de gestión y las perspectivas económicas para 2027.",
+    "Además, el miércoles el mandatario recibirá en la Casa Rosada al conductor Pedro Rosemblat para una entrevista en vivo."
+   ],
+   "arte": "ciudad",
+   "tema": "Gobierno nacional"
+  },
+  {
+   "id": "bomberos-alto-rio-senguer-asamblea-igj",
+   "fecha": "2026-12-19T00:06:56-03:00",
+   "sec": "ultimas",
+   "ciudad": "Alto Río Senguer",
+   "titulo": "La IGJ convocó a asamblea en los Bomberos Voluntarios de Alto Río Senguer por irregularidades",
+   "bajada": "El organismo detectó falta de documentación que impide verificar la operatividad del cuartel.",
+   "cuerpo": [
+    "La Inspección General de Justicia de Chubut convocó a los socios de la Asociación de Bomberos Voluntarios de Alto Río Senguer a una asamblea, que se hará en la sede de avenida San Martín a las 14 en primera convocatoria y a las 15 en segunda, bajo la conducción de personal del organismo.",
+    "El caso comenzó con presentaciones de vecinos que denunciaron bajas de socios sin notificación y más de 50 pedidos de ingreso sin respuesta. La IGJ señaló que la conducción no entregó el registro de asociados ni las actas correspondientes.",
+    "Un informe de Protección Ciudadana indicó además que no se cumplió un acuerdo firmado en marzo y que el certificado provisorio de operatividad venció el 31 de julio con observaciones pendientes.",
+    "La IGJ ordenó incorporar como socios protectores a los vecinos del padrón anexo a la resolución publicada el 26 de noviembre; podrán votar sin pagar cuota social."
+   ],
+   "arte": "ciudad",
+   "tema": "Bomberos Voluntarios"
+  },
+  {
+   "id": "fita-comodoro-en-el-centro",
+   "fecha": "2026-12-19T00:06:55-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Fita presentó \"Comodoro en el Centro\" y confirmó que buscará la Intendencia",
+   "bajada": "El diputado provincial lanzó su espacio con dirigentes del peronismo local y un mensaje en video de Juan Pablo Luque.",
+   "cuerpo": [
+    "El diputado provincial Gustavo Fita formalizó su intención de competir por la Intendencia de Comodoro Rivadavia al presentar su espacio político, \"Comodoro en el Centro\", en un acto con dirigentes de distintos sectores del peronismo.",
+    "Asistieron funcionarios del gabinete municipal, concejales y legisladores. Fita explicó que el espacio busca reunir a distintos sectores del justicialismo local en torno a un proyecto con proyección electoral.",
+    "El diputado nacional Juan Pablo Luque, que estaba en Buenos Aires por una sesión del Congreso, envió un video de apoyo y pidió \"estar más unidos que nunca\"."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "plan-chubut-a-tiempo-cardiovascular",
+   "fecha": "2026-12-19T00:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Salud lanzó el Plan Chubut a Tiempo para mejorar la atención del infarto en toda la provincia",
+   "bajada": "El programa busca que cada localidad tenga los mismos tiempos y la misma calidad de atención en patologías cardiovasculares.",
+   "cuerpo": [
+    "El Ministerio de Salud presentó en el Hospital María Humphreys de Trelew el Plan Provincial Chubut a Tiempo, orientado a optimizar la red de atención de patologías cardiovasculares y reforzar la prevención en los hospitales de la provincia.",
+    "El plan se apoya en la Red de Atención Provincial de Infarto Agudo de Miocardio y trabajará sobre tres ejes: regionalización, telemedicina y gobernanza clínica. La primera etapa será un diagnóstico y relevamiento de los hospitales.",
+    "El secretario de Salud, Sergio Wisky, explicó que se busca \"homogeneizar la equidad territorial\": que si un vecino sufre un infarto, tenga los mismos tiempos y la misma calidad de atención en todas las localidades. \"El tiempo significa vida\", sostuvo."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "feria-navidena-rada-tilly",
+   "fecha": "2026-12-19T00:06:53-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Rada Tilly: feria navideña de artesanos y emprendedores del 20 al 22 de diciembre",
+   "bajada": "La Gran Feria Navideña se hará en el Centro Cultural de 15 a 21, con entrada libre y gratuita.",
+   "cuerpo": [
+    "El Centro Cultural de Rada Tilly será sede de una nueva feria navideña el domingo 20, lunes 21 y martes 22 de diciembre, de 15 a 21. La entrada es libre y gratuita.",
+    "La propuesta, impulsada por la Municipalidad a través de la Secretaría de Cultura, reunirá a artesanos y emprendedores de la ciudad con productos hechos a mano y diseños pensados para regalar en las fiestas.",
+    "Además de comprar, los visitantes podrán conocer a los creadores y conversar sobre los procesos de elaboración de sus piezas."
+   ],
+   "arte": "ciudad",
+   "tema": "Fiestas de fin de año"
+  },
+  {
    "id": "transporte-gratuito-discapacidad-cud-comodoro",
    "fecha": "2026-12-18T23:07:00-03:00",
    "sec": "cuenca",
@@ -1280,82 +1356,6 @@
    ],
    "arte": "escuela",
    "tema": "Educación"
-  },
-  {
-   "id": "ides-trelew-egreso-profes-educacion-fisica",
-   "fecha": "2026-12-18T03:06:44-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Con caravana y festejos, egresaron los nuevos profesores de Educación Física del IDES de Trelew",
-   "bajada": "Los alumnos de cuarto año celebraron el fin de la carrera tras rendir su última materia.",
-   "cuerpo": [
-    "Los alumnos de cuarto año del Profesorado de Educación Física del Instituto de Estudios Superiores (IDES) de Trelew celebraron este jueves el final de su carrera.",
-    "El festejo comenzó en las puertas del instituto, en Urquiza 356, donde tras rendir su última materia compartieron la emoción con familiares y seres queridos que fueron a acompañarlos.",
-    "Después, los nuevos profesores salieron en caravana por las calles de la ciudad."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "trelew-zoonosis-balance-castraciones-2026",
-   "fecha": "2026-12-18T03:06:43-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Zoonosis de Trelew cerró el año con más de 3.200 castraciones y 7.200 desparasitaciones",
-   "bajada": "El quirófano móvil municipal hizo su última jornada de 2026 en el barrio Moreira, donde se castraron más de 20 animales.",
-   "cuerpo": [
-    "El quirófano móvil de Zoonosis de la Municipalidad de Trelew realizó este jueves su última jornada de castración del año en el barrio Moreira. Estuvo destinada a vecinos de ese sector y de zonas cercanas, como Inta, Abel Amaya y Costanera, dentro de la campaña municipal 2026.",
-    "En la jornada se castraron más de 20 animales y hubo una importante concurrencia de vecinos que se acercaron con sus mascotas.",
-    "Desde el área destacaron que este año aumentó la demanda para castrar gatos: se acercaron más familias con felinos que con perros.",
-    "En el balance anual, Zoonosis concretó más de 3.200 castraciones y 7.200 desparasitaciones."
-   ],
-   "arte": "ciudad",
-   "tema": "Mascotas"
-  },
-  {
-   "id": "trelew-exenciones-parque-industrial-distrito-logistico-2",
-   "fecha": "2026-12-18T01:06:59-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: Merino anunció exenciones impositivas para el Parque Industrial y el futuro Distrito Logístico",
-   "bajada": "Los incentivos regirían desde el 1 de enero de 2027 para sostener industrias y atraer inversiones.",
-   "cuerpo": [
-    "El intendente Gerardo Merino anunció incentivos económicos para fortalecer la actividad industrial y promover inversiones en el sector logístico de Trelew. Las medidas entrarían en vigencia el 1 de enero de 2027.",
-    "Las empresas que produzcan en el Parque Industrial estarán exentas del impuesto sobre los Ingresos Brutos, según las condiciones que fije la ordenanza. El beneficio alcanza a las industrias y no a las empresas dedicadas solo a actividades comerciales o logísticas dentro del predio.",
-    "Las empresas que se radiquen en el futuro Distrito Logístico tendrán exención de Ingresos Brutos y de la Tasa de Seguridad e Higiene por tiempo indefinido. Desde el Municipio explicaron que la política busca sostener a las industrias actuales y generar condiciones para nuevas inversiones y empleo."
-   ],
-   "arte": "ciudad",
-   "tema": "Economía de Trelew"
-  },
-  {
-   "id": "trelew-pista-atletismo-carpeta-asfaltica",
-   "fecha": "2026-12-18T01:06:58-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Avanza la renovación de la pista de atletismo «José Romano» de Trelew con la carpeta asfáltica",
-   "bajada": "La obra, con una inversión superior a los $2.900 millones, prepara la base donde irá el tartán.",
-   "cuerpo": [
-    "El Gobierno del Chubut avanza con la renovación integral de la Pista Municipal de Atletismo «José Romano» de Trelew. Los trabajos se ejecutan en el marco del Plan Galina, a cargo de Vialidad Provincial y en coordinación con el Municipio, con una inversión superior a los $2.900 millones.",
-    "Completados el movimiento de suelo, la compactación y la imprimación, se coloca la carpeta asfáltica de cinco centímetros de espesor, para la que se necesitan 380 toneladas de material. Será la base del revestimiento sintético de tartán.",
-    "«Trelew tiene una enorme tradición en el atletismo y esta pista ha sido la cantera de grandes deportistas que nos representaron a nivel internacional», remarcó el gobernador Ignacio Torres, quien anticipó que se pondrá en valor todo el predio para los vecinos."
-   ],
-   "arte": "ruta",
-   "tema": "Obras en Trelew"
-  },
-  {
-   "id": "partido-gen-caneo-candidato-gobernador",
-   "fecha": "2026-12-18T01:06:57-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El Partido GEN presentaría al radical Gabriel Caneo como candidato a gobernador en 2027",
-   "bajada": "Una única lista se presentó a la interna del partido; falta aún la presentación formal de candidaturas y documentación.",
-   "cuerpo": [
-    "El Partido GEN Distrito Chubut informó que el dirigente radical Gabriel Caneo sería su candidato a gobernador para las elecciones provinciales previstas para el 21 de marzo de 2027. Se conoció cuando venció el plazo para retirar la documentación para las internas: solo se presentó una lista, denominada «Generación para un Encuentro Chubutense».",
-    "Desde la conducción partidaria aclararon que el procedimiento debe completar instancias administrativas: resta la presentación formal de los listados y de la documentación respaldatoria, tras lo cual la Junta Electoral deberá analizarla antes de proclamar a los postulantes.",
-    "El partido también deberá formalizar sus candidaturas para las elecciones provinciales, municipales, comunales y de Representantes Populares al Consejo de la Magistratura. El comunicado, fechado el 15 de diciembre, lleva las firmas de Ana Petersen, Eduardo González y Sandra Pinto Torres, de la Junta Electoral Provincial del partido."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

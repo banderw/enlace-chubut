@@ -1,34 +1,100 @@
 {
  "notas": [
   {
-   "id": "transporte-gratuito-discapacidad-cud-comodoro",
+   "id": "feria-navidena-rada-tilly",
    "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Transporte Comodoro",
-   "titulo": "Comodoro: el pasaje gratuito para personas con discapacidad durará lo mismo que el CUD",
-   "bajada": "El beneficio en la tarjeta SUBE quedará atado a la vigencia del Certificado Único de Discapacidad, por lo que ya no habrá que renovarlo cada año.",
+   "ciudad": "Rada Tilly",
+   "tema": "Fiestas de fin de año",
+   "titulo": "Rada Tilly: feria navideña de artesanos y emprendedores del 20 al 22 de diciembre",
+   "bajada": "La Gran Feria Navideña se hará en el Centro Cultural de 15 a 21, con entrada libre y gratuita.",
    "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia puso en marcha una nueva modalidad para el acceso gratuito al transporte público de personas con discapacidad. El beneficio en la SUBE quedará vinculado a la vigencia del CUD y se elimina la renovación anual.",
-    "La secretaria de Servicios Públicos y Control de Concesiones, Cinthia Juárez, explicó que más de 3.000 personas están registradas en el sistema. \"Si una persona tiene un certificado con vigencia por cinco años, durante esos cinco años no tendrá que volver a realizar el trámite de renovación del beneficio\", señaló.",
-    "La medida ya está vigente y el beneficio sigue cubriendo el 100% del pasaje, tanto para el titular como para el acompañante cuando el certificado lo establezca.",
-    "Para pasar al nuevo sistema hay que hacer un trámite personal y presencial con el CUD, el DNI original y la tarjeta SUBE registrada a nombre del usuario. La atención es de 8:30 a 14:30 en la Dirección General de Transporte (avenida Tehuelches 420, Kilómetro 3) y en la Terminal de Ómnibus.",
-    "Juárez agregó que el Municipio reacondiciona paradas y coloca garitas disponibles, y que avanza en la compra de 70 garitas nuevas."
+    "El Centro Cultural de Rada Tilly será sede de una nueva feria navideña el domingo 20, lunes 21 y martes 22 de diciembre, de 15 a 21. La entrada es libre y gratuita.",
+    "La propuesta, impulsada por la Municipalidad a través de la Secretaría de Cultura, reunirá a artesanos y emprendedores de la ciudad con productos hechos a mano y diseños pensados para regalar en las fiestas.",
+    "Además de comprar, los visitantes podrán conocer a los creadores y conversar sobre los procesos de elaboración de sus piezas."
    ],
-   "foto": "colectivo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "foto": "fiesta",
    "arte": "ciudad",
-   "lugar": "lead",
-   "origen": "https://www.diariojornada.com.ar/429064/magazine/discapacidad_el_transporte_gratuito_tendra_la_misma_vigencia_que_el_cud"
+   "foto_url": "https://www.diariojornada.com.ar/imagenes/2026/12/18/429061_1_16545558a3_raw.jpg",
+   "origen": "https://www.diariojornada.com.ar/429061/magazine/tres_dias_para_encontrar_regalos_unicos_y_especiales"
+  },
+  {
+   "id": "plan-chubut-a-tiempo-cardiovascular",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Salud",
+   "titulo": "Salud lanzó el Plan Chubut a Tiempo para mejorar la atención del infarto en toda la provincia",
+   "bajada": "El programa busca que cada localidad tenga los mismos tiempos y la misma calidad de atención en patologías cardiovasculares.",
+   "cuerpo": [
+    "El Ministerio de Salud presentó en el Hospital María Humphreys de Trelew el Plan Provincial Chubut a Tiempo, orientado a optimizar la red de atención de patologías cardiovasculares y reforzar la prevención en los hospitales de la provincia.",
+    "El plan se apoya en la Red de Atención Provincial de Infarto Agudo de Miocardio y trabajará sobre tres ejes: regionalización, telemedicina y gobernanza clínica. La primera etapa será un diagnóstico y relevamiento de los hospitales.",
+    "El secretario de Salud, Sergio Wisky, explicó que se busca \"homogeneizar la equidad territorial\": que si un vecino sufre un infarto, tenga los mismos tiempos y la misma calidad de atención en todas las localidades. \"El tiempo significa vida\", sostuvo."
+   ],
+   "foto": "hospital",
+   "arte": "ciudad",
+   "foto_url": "https://www.diariojornada.com.ar/imagenes/2026/12/18/429051_1_14592046ec_raw.jpg",
+   "origen": "https://www.diariojornada.com.ar/429051/magazine/salud_presento_el_plan_provincial_chubut_a_tiempo"
+  },
+  {
+   "id": "fita-comodoro-en-el-centro",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Elecciones 2027",
+   "titulo": "Fita presentó \"Comodoro en el Centro\" y confirmó que buscará la Intendencia",
+   "bajada": "El diputado provincial lanzó su espacio con dirigentes del peronismo local y un mensaje en video de Juan Pablo Luque.",
+   "cuerpo": [
+    "El diputado provincial Gustavo Fita formalizó su intención de competir por la Intendencia de Comodoro Rivadavia al presentar su espacio político, \"Comodoro en el Centro\", en un acto con dirigentes de distintos sectores del peronismo.",
+    "Asistieron funcionarios del gabinete municipal, concejales y legisladores. Fita explicó que el espacio busca reunir a distintos sectores del justicialismo local en torno a un proyecto con proyección electoral.",
+    "El diputado nacional Juan Pablo Luque, que estaba en Buenos Aires por una sesión del Congreso, envió un video de apoyo y pidió \"estar más unidos que nunca\"."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "foto_url": "https://pxbcdn.elchubut.com.ar/chubut/122026/1797639085978.jpg?&cw=600&ch=365",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-21-10-0-fita-presento-su-espacio-politico-y-confirmo-que-buscara-la-intendencia-de-comodoro"
+  },
+  {
+   "id": "bomberos-alto-rio-senguer-asamblea-igj",
+   "sec": "ultimas",
+   "ciudad": "Alto Río Senguer",
+   "tema": "Bomberos Voluntarios",
+   "titulo": "La IGJ convocó a asamblea en los Bomberos Voluntarios de Alto Río Senguer por irregularidades",
+   "bajada": "El organismo detectó falta de documentación que impide verificar la operatividad del cuartel.",
+   "cuerpo": [
+    "La Inspección General de Justicia de Chubut convocó a los socios de la Asociación de Bomberos Voluntarios de Alto Río Senguer a una asamblea, que se hará en la sede de avenida San Martín a las 14 en primera convocatoria y a las 15 en segunda, bajo la conducción de personal del organismo.",
+    "El caso comenzó con presentaciones de vecinos que denunciaron bajas de socios sin notificación y más de 50 pedidos de ingreso sin respuesta. La IGJ señaló que la conducción no entregó el registro de asociados ni las actas correspondientes.",
+    "Un informe de Protección Ciudadana indicó además que no se cumplió un acuerdo firmado en marzo y que el certificado provisorio de operatividad venció el 31 de julio con observaciones pendientes.",
+    "La IGJ ordenó incorporar como socios protectores a los vecinos del padrón anexo a la resolución publicada el 26 de noviembre; podrán votar sin pagar cuota social."
+   ],
+   "foto": "bomberos",
+   "arte": "ciudad",
+   "foto_url": "https://www.diariojornada.com.ar/imagenes/2026/12/18/429057_1_162304134c_raw.png",
+   "origen": "https://www.diariojornada.com.ar/429057/magazine/caos_institucional_en_los_bomberos_de_rio_senguer"
+  },
+  {
+   "id": "milei-cadena-nacional-22-diciembre",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "tema": "Gobierno nacional",
+   "titulo": "Milei hablará por cadena nacional el martes 22 de diciembre a las 20.30",
+   "bajada": "Será un mensaje de fin de año de unos 20 minutos, el primero en cadena desde el 3 de septiembre.",
+   "cuerpo": [
+    "El presidente Javier Milei anunció que se dirigirá al país por cadena nacional el martes 22 de diciembre a las 20.30, con un mensaje de fin de año de alrededor de 20 minutos.",
+    "El Gobierno no precisó el temario, aunque se espera un balance de gestión y las perspectivas económicas para 2027.",
+    "Además, el miércoles el mandatario recibirá en la Casa Rosada al conductor Pedro Rosemblat para una entrevista en vivo."
+   ],
+   "foto": "gobierno",
+   "arte": "ciudad",
+   "foto_url": "https://cholilaonline.ar/wp-content/uploads/2026/12/Milei-vuelve-a-la-cadena-nacional-tras-el-G20-dia-hora-y-que-temas-podria-abordar.jpeg",
+   "origen": "https://cholilaonline.ar/2026/12/milei-cadena-nacional-g20-dia-hora-temas.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429037/deportes/gustavo_quinteros_volvera_a_ser_el_director_tecnico_del_fortin",
-  "https://www.diariojornada.com.ar/429079/magazine/agenda_de__fin_de_semana_en_el_pueblo_de_luis",
-  "https://www.diariojornada.com.ar/429078/magazine/la_comunidad_cristiana_ya_vive_la_navidad",
-  "https://www.eldiarioweb.com/2026/12/banderazo-para-alentar-a-deportivo-madryn/",
-  "https://cholilaonline.ar/2026/12/diego-maradona-jr-veredicto.html",
-  "https://cholilaonline.ar/2026/12/concurso-de-pesca-en-playa-union-sec-cierre-2026.html",
-  "https://cholilaonline.ar/2026/12/multitud-recibio-a-river-en-cordoba-antes-del-trofeo-de-campeones.html",
-  "https://cholilaonline.ar/2026/12/apuestas-en-adolescentes-las-senales-de-alerta-que-marco-el-clinicas.html"
+  "https://www.diariojornada.com.ar/429059/magazine/se_levanta_la_veda_por_marea_roja_en_el_golfo_san_jose",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-21-13-0-torres-entrego-equipamiento-de-ultima-generacion-al-hospital-de-comodoro-y-confirmo-llegada-de-tomografo-a-sarmiento",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-21-12-0-raul-ferrero-asumio-como-intendente-de-gaiman-y-puso-el-foco-en-las-obras-de-infraestructura",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-21-11-0-lizurume-celebro-que-torres-no-hiciera-una-alianza-con-la-libertad-avanza",
+  "https://www.madrynahora.com/puerto-madryn/puerto-madryn-una-conductora-de-78-anos-atropello-a-una-peatona/",
+  "https://cholilaonline.ar/2026/12/lucas-beltran-river-belgrano-hay-que-ganar-todo.html",
+  "https://cholilaonline.ar/2026/12/circulo-policial-y-mutual-chubut-nueva-comision.html",
+  "https://cholilaonline.ar/2026/12/capital-humano-cita-a-ate-y-anac-para-garantizar-vuelos-ante-el-paro.html"
  ]
 }
