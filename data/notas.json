@@ -77,6 +77,55 @@
  ],
  "notas": [
   {
+   "id": "controles-viales-esquel-trevelin-fiestas",
+   "fecha": "2026-12-19T20:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel y Trevelin tendrán controles viales sorpresivos en Navidad y Año Nuevo",
+   "bajada": "Los operativos se harán el 24, 25 y 31 de diciembre y el 1.º de enero, con puestos rotativos y test de alcoholemia.",
+   "cuerpo": [
+    "La policía de Esquel y Trevelin prepara un operativo de seguridad vial para las fiestas, con puestos rotativos y sorpresivos los días 24, 25 y 31 de diciembre y el 1.º de enero. Participarán la Unidad Regional, dependencias policiales y personal de Tránsito municipal.",
+    "El comisario Gabriel Miranda explicó que la base de Esquel cuenta con nueve efectivos y seis preventores, encargados de los tests de alcoholemia. Los controles no tendrán puntos fijos.",
+    "Se exigirá licencia de conducir vigente para la categoría, cédula de identificación del vehículo y seguro vigente. La documentación digital solo será válida si se muestra dentro de la aplicación Mi Argentina, no con fotos ni capturas. Quien maneje un vehículo que no esté a su nombre deberá llevar la cédula física, porque la versión digital suele no figurar para terceros."
+   ],
+   "arte": "ruta",
+   "tema": "Fiestas",
+   "lugar": "lado"
+  },
+  {
+   "id": "campo-de-rosales-rawson-brisa-de-mar",
+   "fecha": "2026-12-19T20:06:54-03:00",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "titulo": "Rawson estrenó un campo con 413 rosales, el rosedal más grande de la provincia",
+   "bajada": "El nuevo paseo, impulsado por el vivero Brisa de Mar, suma una propuesta turística para la capital chubutense.",
+   "cuerpo": [
+    "Rawson inauguró un campo de rosales con 413 plantas, pensado como espacio para conectar con la naturaleza y disfrutar de los colores y aromas de las rosas. Participaron del acto el secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, el gerente general del Ente Mixto Rawson Turístico, Federico Simboli, y la directora de Costera, Mariela Saibene.",
+    "El dueño del vivero, John Williams, recordó que la idea nació hace nueve años y destacó que todos los ejemplares son rosales de la variedad Rosauer. También agradeció a sus clientes y al Municipio, que compra plantas en el vivero desde hace años.",
+    "Simboli señaló que \"en Chubut no hay un rosedal tan grande como este\" y que el Ente acompañará la experiencia para posicionarla a nivel nacional. La Municipalidad de Rawson respalda la iniciativa como parte de la ampliación de la oferta turística local."
+   ],
+   "arte": "valle",
+   "tema": "Turismo Rawson",
+   "lugar": "lado"
+  },
+  {
+   "id": "deportivo-madryn-ascenso-primera-division",
+   "fecha": "2026-12-19T20:06:53-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Histórico: Deportivo Madryn venció 3-2 a Colón y ascendió por primera vez a Primera División",
+   "bajada": "El Aurinegro ganó la revancha en el Abel Sastre, selló un global de 4-3 y jugará en la Liga Profesional 2027.",
+   "cuerpo": [
+    "Deportivo Madryn superó a Colón de Santa Fe por 3 a 2 en un estadio Abel Sastre colmado, por la final de vuelta del Reducido de la Primera Nacional, y consiguió el segundo ascenso a la Liga Profesional. Con el 1-1 de la ida, el global quedó 4-3 y el club jugará por primera vez en la máxima categoría del fútbol argentino.",
+    "El equipo dirigido por Luis García golpeó apenas comenzó el partido: Nazareno Solís convirtió el 1-0 en el primer minuto. Colón lo igualó a los 35 minutos con un gol de Alan Bonansea, tras una falla defensiva local, y antes del descanso quedó con diez por la expulsión de Mauro Peinipil.",
+    "En el complemento, Madryn aprovechó su ventaja numérica. A los 7 minutos, un centro de Solís terminó en el arco propio por una desviación de Nicolás Thaller, y a los 16 Luis Silba estiró la diferencia a 3-1. Julián Marcioni descontó para los santafesinos, pero el local sostuvo el resultado hasta el final y estalló la fiesta en las tribunas.",
+    "El ascenso pone a Puerto Madryn por primera vez en la élite del fútbol nacional y devuelve a Chubut a Primera División, un hito para todo el deporte provincial. Se espera que la presencia de los clubes más importantes del país en la ciudad tenga impacto en el turismo y la economía local."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lead"
+  },
+  {
    "id": "issys-certificado-escolaridad-2026",
    "fecha": "2026-12-19T19:06:53-03:00",
    "sec": "politica",
@@ -196,8 +245,7 @@
     "La previa se vivió en el predio del club, donde el plantel ultimó detalles con fútbol reducido mientras un centenar de hinchas armaba un banderazo con trompetas y cánticos. Para muchos socios, llegar a esta instancia es la coronación de años de crecimiento institucional: hace dos décadas el club jugaba en canchas de tierra y hoy cuenta con un predio moderno y un estadio que se llena en cada fecha."
    ],
    "arte": "cancha",
-   "tema": "Final Deportivo Madryn",
-   "lugar": "lead"
+   "tema": "Final Deportivo Madryn"
   },
   {
    "id": "fech-lanza-chubut-innova-fundacion",
@@ -339,8 +387,7 @@
     "Desde el sector pesquero indicaron que esas personas nunca fueron trabajadores efectivos de Alpesca, sino relevos que cumplían tareas temporales."
    ],
    "arte": "ciudad",
-   "tema": "Política",
-   "lugar": "lado"
+   "tema": "Política"
   },
   {
    "id": "andres-iglesias-deja-germinal",
@@ -478,8 +525,7 @@
     "El intendente Taccetta explicó que la avenida estuvo 40 años sin el mantenimiento necesario y que en los últimos tres años se invirtieron recursos municipales en bacheo. \"Sabíamos que necesitábamos una solución definitiva. Hoy estamos dando ese paso\", dijo, y agradeció al gobernador Ignacio Torres por el acompañamiento."
    ],
    "arte": "ruta",
-   "tema": "Obras Esquel",
-   "lugar": "lado"
+   "tema": "Obras Esquel"
   },
   {
    "id": "uber-esquel-no-esta-prohibido",
@@ -1319,51 +1365,6 @@
    ],
    "arte": "cancha",
    "tema": "Final Deportivo Madryn"
-  },
-  {
-   "id": "trelew-alivio-fiscal-comercio-concejo",
-   "fecha": "2026-12-18T20:07:05-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Concejales de Trelew avanzan con el Régimen de Alivio Fiscal para el sector comercial",
-   "bajada": "Recibieron al asesor legal del municipio para analizar el proyecto de ordenanza, y también trataron la adhesión a la ley provincial que prorroga la emergencia económica.",
-   "cuerpo": [
-    "Concejales de Trelew recibieron este viernes por la mañana al asesor legal de la Municipalidad, Javier Caucigh, para avanzar con el proyecto de ordenanza que crea el Régimen de Alivio Fiscal, destinado exclusivamente al sector comercial de la ciudad.",
-    "Participaron la presidente del cuerpo, Claudia Solís, y los ediles Vanesa Panellao, Leonardo Ferrelli, Claudia Monají, Daniel Asciutto, Belén Baskovc y Alicia Severich, junto al asesor contable del Concejo, Carlos Abraham.",
-    "En la reunión también se abordó el expediente para adherir a la Ley Provincial VII N° 105, que prorroga el Estado de Emergencia Económica, Financiera y Administrativa."
-   ],
-   "arte": "ciudad",
-   "tema": "Concejo Deliberante"
-  },
-  {
-   "id": "banderazo-deportivo-madryn-final-colon",
-   "fecha": "2026-12-18T20:07:04-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Banderazo de los hinchas de Deportivo Madryn en la previa de la final con Colón",
-   "bajada": "El plantel de Luis García hizo su última práctica en la cancha auxiliar Walter Casado, con el aliento de los simpatizantes. El partido es este sábado a las 17.30.",
-   "cuerpo": [
-    "Los hinchas de Deportivo Madryn realizaron este viernes por la tarde un banderazo para acompañar al plantel en la última práctica antes de la revancha de la final del Reducido frente a Colón de Santa Fe. Fue en la cancha auxiliar Walter Casado, con banderas y cantos, durante el entrenamiento del equipo que conduce Luis García.",
-    "El Aurinegro jugará este sábado desde las 17.30 en el Abel Sastre. Durante el viernes se formaron largas filas de simpatizantes para conseguir entradas, y se espera un estadio colmado.",
-    "Madryn está a un partido de llegar a la máxima categoría del fútbol argentino."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "bichos-del-mar-espacio-incaa-madryn",
-   "fecha": "2026-12-18T20:07:03-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "«Bichos del mar» cierra el año del Espacio INCAA en Madryn con científicos del CENPAT",
-   "bajada": "La función especial será este viernes 18 a las 21 en el Teatro de la Rosada, con investigadores del CONICET-CENPAT.",
-   "cuerpo": [
-    "El Espacio INCAA de Puerto Madryn cerrará el año con el estreno del documental «Bichos del mar», dirigido por Francisco Bendomir y Tatiana Lichtensztein, este viernes 18 de diciembre a las 21 en el Teatro de la Rosada (Paulina Escardó 187). Habrá un intercambio con investigadores del CONICET-CENPAT vinculados al proyecto.",
-    "El film muestra una expedición científica argentina a bordo de un buque oceanográfico, a 300 kilómetros de la costa de Mar del Plata, que recolecta muestras de fauna marina en las profundidades del Atlántico.",
-    "Las entradas cuestan $5.000 para el público general y $2.500 para jubilados y estudiantes. No hay reservas previas: el acceso será por orden de llegada hasta completar la sala."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
