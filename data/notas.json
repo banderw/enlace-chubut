@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "issys-certificado-escolaridad-2026",
+   "fecha": "2026-12-19T19:06:53-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Jubilados y pensionados del Chubut deben presentar el certificado de escolaridad 2026",
+   "bajada": "El ISSyS habilitó la recepción por correo electrónico o de manera presencial para quienes cobran asignaciones familiares.",
+   "cuerpo": [
+    "El Instituto de Seguridad Social y Seguros del Chubut (ISSyS) recordó que ya recibe los certificados de finalización de escolaridad del ciclo lectivo 2026 de los hijos o menores bajo tutela por los que se perciben asignaciones familiares.",
+    "Se pueden enviar a sueldos_jub@issys.gov.ar, indicando en el asunto el número de beneficio o el DNI sin puntos y adjuntando el certificado emitido por la escuela. Es útil para quienes viven fuera de la provincia o no pueden acercarse a las oficinas.",
+    "Quienes prefieran pueden entregar el certificado en papel en la delegación del ISSyS más cercana a su domicilio."
+   ],
+   "arte": "banco",
+   "tema": "ISSyS"
+  },
+  {
+   "id": "rawson-ambiente-barrio-castraciones",
+   "fecha": "2026-12-19T19:06:52-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "\"Ambiente va a tu barrio\" cerró el año en Rawson con más de 50 castraciones y 60 vacunas",
+   "bajada": "La última edición del programa municipal se hizo en el barrio 120 Viviendas del Área 21.",
+   "cuerpo": [
+    "El programa municipal \"Ambiente va a tu barrio\" cerró su edición anual en el barrio 120 Viviendas del Área 21 de Rawson, con más de 50 castraciones y 60 vacunas antirrábicas gratuitas durante el viernes y el sábado.",
+    "El operativo incluyó atención veterinaria en el quirófano móvil, limpieza y desmalezado, volquetes para residuos, recorridas de inspectores ambientales, el punto limpio móvil y una feria itinerante.",
+    "El secretario de Ambiente, Miguel Larrauri, calificó el balance como \"sumamente positivo\" y destacó el trabajo con la Asociación Vecinal. La concejal Norma Medina entregó la declaración de interés municipal a la feria."
+   ],
+   "arte": "ciudad",
+   "tema": "Mascotas"
+  },
+  {
+   "id": "rawson-clausura-pesquera-allanamiento",
+   "fecha": "2026-12-19T19:06:51-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Clausuraron un establecimiento pesquero del Puerto de Rawson tras un allanamiento",
+   "bajada": "El procedimiento se hizo en Comodoro Laserre 2500 y se detectaron irregularidades documentales y fallas sanitarias y de seguridad.",
+   "cuerpo": [
+    "Personal de Abasto y Bromatología de la Municipalidad de Rawson participó este sábado de un allanamiento judicial en un establecimiento de Comodoro Laserre 2500, en el Puerto, junto con la Policía del Chubut y la Secretaría de Pesca.",
+    "La coordinadora del área, Johana Araujo, explicó que en una primera inspección el titular no estaba y se negó a permitir el ingreso. La documentación comercial que presentó no acreditaba una habilitación vigente y se labró la infracción.",
+    "Durante el procedimiento judicial se verificaron fallas higiénico-sanitarias y de seguridad para manipular productos pesqueros, además de irregularidades en la documentación de la mercadería. Pesca incautó los productos y Abasto dispuso la clausura.",
+    "Araujo destacó el trabajo articulado entre los organismos, que permitió detectar varios lugares que funcionaban sin habilitación, y aseguró que se seguirá actuando \"en resguardo de la salud pública\"."
+   ],
+   "arte": "mar",
+   "tema": "Puerto de Rawson"
+  },
+  {
+   "id": "madryn-colon-final-vuelta-3-1",
+   "fecha": "2026-12-19T19:06:50-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn se imponía 3 a 1 a Colón en la final de vuelta por el ascenso",
+   "bajada": "Con un gran partido de Nazareno Solís, el Aurinegro se ponía en ventaja en la serie por el segundo ascenso a Primera.",
+   "cuerpo": [
+    "Deportivo Madryn le ganaba 3 a 1 a Colón de Santa Fe en la final de vuelta por el ascenso. Nazareno Solís abrió el marcador a los 40 segundos de juego.",
+    "El goleador sabalero Alan Bonansea igualó a los 34 minutos y, sobre el final del primer tiempo, el visitante Mauro Peinipil fue expulsado.",
+    "En el complemento, otra vez en su primer ataque, Madryn volvió a ponerse arriba: Solís armó la jugada por la izquierda, tiró el centro y Nicolás Thaller marcó en contra. Luis Silba también convirtió para el Aurinegro, que se acerca al sueño de jugar en Primera."
+   ],
+   "arte": "cancha",
+   "tema": "Ascenso a Primera"
+  },
+  {
    "id": "llego-con-el-viento-teatro-cervantes-trelew",
    "fecha": "2026-12-19T18:06:36-03:00",
    "sec": "ultimas",
@@ -1303,66 +1364,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "madryn-comestible-50-convocatoria",
-   "fecha": "2026-12-18T20:07:02-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Abren la convocatoria para el primer Madryn Comestible de enero",
-   "bajada": "La 50ª edición del paseo de sabores se hará el 8 y 9 de enero en el Playón del Muelle Piedra Buena. La inscripción de gastronómicos cierra el 29 de diciembre.",
-   "cuerpo": [
-    "La Secretaría de Turismo de Puerto Madryn abrió la convocatoria pública para participar de la 50ª edición de «Madryn Comestible, Un paseo de Sabores», que tendrá espectáculos en el escenario mayor. Se realizará el sábado 8 y el domingo 9 de enero, de 18 a 1, en el Playón Recreativo del Muelle Piedra Buena.",
-    "Se invita a cubrir 14 espacios para vehículos gastronómicos (10 de comida y 4 de bebidas) y 4 espacios de carpas o gazebos con productos que no requieran manipulación ni cocción en el lugar.",
-    "La convocatoria seguirá abierta hasta el martes 29 de diciembre a las 12.30. Los interesados deben completar los formularios disponibles en madryn.gob.ar y presentarlos con la documentación en la Mesa de Entradas municipal."
-   ],
-   "arte": "playa",
-   "tema": "Madryn Comestible"
-  },
-  {
-   "id": "ceph-26-medidas-yacimientos-convencionales",
-   "fecha": "2026-12-18T20:07:01-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Petroleras proponen 26 medidas para recuperar la rentabilidad de los yacimientos convencionales",
-   "bajada": "La Cámara de Exploración y Producción de Hidrocarburos plantea un régimen permanente de competitividad para frenar el declino de las cuencas maduras, como las de Chubut y Santa Cruz.",
-   "cuerpo": [
-    "La Cámara de Exploración y Producción de Hidrocarburos (CEPH) elaboró una propuesta de 26 medidas fiscales, cambiarias, regulatorias y laborales para establecer un régimen permanente de competitividad, con participación de la Nación, las provincias y los municipios.",
-    "Según el documento, el costo de extracción del petróleo convencional oscila entre 35 y 45 dólares por barril, y el del gas natural entre 2,5 y 3 dólares por millón de BTU, a lo que se suman regalías, impuestos y retenciones. Juan Schamber, director ejecutivo de la cámara, explicó que el país pasó de unos 850.000 barriles diarios de crudo convencional en 1998 a cerca de 270.000 en la actualidad.",
-    "La participación de las cuencas maduras en la inversión total del sector cayó del 64% en 2015 al 27% en 2024. Aun así, el petróleo convencional representa el 38% de la producción nacional de crudo y el 40% de las reservas probadas."
-   ],
-   "arte": "petroleo",
-   "tema": "Petróleo"
-  },
-  {
-   "id": "vinos-del-valle-2026-trelew",
-   "fecha": "2026-12-18T20:07:00-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Vinos del Valle 2026: la producción vitivinícola de Trelew llegaría a 15.000 botellas este año",
-   "bajada": "El encuentro en la sala de elaboración del INTA mostró 36 hectáreas implantadas y 19 marcas comerciales. El intendente Merino planteó ampliar la exportación.",
-   "cuerpo": [
-    "La Municipalidad de Trelew participó de la organización de «Vinos del Valle 2026», una jornada sobre producción, tecnología y desarrollo vitivinícola realizada en la sala de elaboración del INTA, junto al Ministerio de Producción del Chubut. Reunió a productores, equipos técnicos, referentes comerciales y gastronómicos.",
-    "La actividad cuenta hoy con 36 hectáreas implantadas, 19 marcas comerciales y una producción estimada de 15.000 botellas para este año. El intendente Gerardo Merino comparó esa cifra con las 466 botellas de 2011 y se mostró «gratamente sorprendido del crecimiento» de los productores, de los vinos y de los premios obtenidos.",
-    "Hubo una presentación técnica de la enóloga Belén Pugh y una degustación de vinos regionales a cargo de sus propios elaboradores. Merino vinculó el crecimiento del sector con la construcción de la Zona Franca, que permitiría reducir costos de importación de maquinaria y facilitar la exportación de productos con valor agregado."
-   ],
-   "arte": "valle",
-   "tema": "Vitivinicultura"
-  },
-  {
-   "id": "rawson-castracion-antirrabica-area-21",
-   "fecha": "2026-12-18T19:07:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: la campaña de castración y vacunación antirrábica sigue el sábado en el Área 21",
-   "bajada": "El operativo gratuito continuará de 8 a 14 en el barrio 120 Viviendas, con los turnos ya asignados.",
-   "cuerpo": [
-    "La campaña del programa «Ambiente va a tu barrio» comenzó este viernes y continuará el sábado 19 de diciembre, de 8 a 14, en calle Provincia de La Pampa 575, barrio 120 Viviendas (Área 21). Se atenderá con turnos previamente asignados.",
-    "El operativo incluye atención veterinaria en el quirófano móvil municipal, limpieza y desmalezado, volquetes para residuos, recorridas de inspectores ambientales y el punto limpio móvil. Por el clima, la primera jornada priorizó la castración de felinos y los turnos de perros pasaron al sábado.",
-    "El director de Veterinaria y Saneamiento, Sergio Villagrán, señaló que se habían solicitado unos 60 turnos y que quienes quedaron en espera podrán acercarse durante la semana a la oficina del área. Resta una última edición anual en otro barrio, aún sin fecha."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud animal"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
