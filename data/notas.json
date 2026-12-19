@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "tetratlon-gaiman-2026",
+   "fecha": "2026-12-19T08:06:47-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman recibe una nueva edición del tetratlón con natación, canotaje, bici y atletismo",
+   "bajada": "La prueba se disputa este sábado desde las 10 en las instalaciones del Club Camwy Kayak.",
+   "cuerpo": [
+    "Este sábado desde las 10 se disputará una nueva edición del tetratlón «Gaiman 2026», organizada por el Camwy Kayak Gaiman, la Agrupación Las Nutrias, la Unión de Ciclismo de Montaña y la Unión de Atletismo de la localidad. El punto de encuentro es el Club Camwy Kayak.",
+    "La competencia combina natación (1 kilómetro), canotaje (2 o 3 kilómetros según la categoría), mountain bike (15 kilómetros) y atletismo (4 kilómetros). En la modalidad élite se utiliza bote olímpico de 5,20 metros; en las promocionales, botes de plástico de hasta 4 metros.",
+    "La inscripción cuesta 20.000 pesos por participante y se abona por transferencia."
+   ],
+   "arte": "valle",
+   "tema": "Tetratlón"
+  },
+  {
+   "id": "emergencia-economica-chubut-2028",
+   "fecha": "2026-12-19T08:06:46-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Chubut prorrogó la emergencia económica, financiera y administrativa hasta 2028",
+   "bajada": "El gobernador Ignacio Torres promulgó la ley que extiende por 18 meses las facultades especiales del Ejecutivo provincial.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres promulgó, mediante el Decreto 2039/2026, la Ley VII N.º 105, que prorroga por otros 18 meses la emergencia económica, financiera y administrativa del Estado provincial.",
+    "La norma le otorga al Ejecutivo facultades para reestructurar partidas presupuestarias, suspender el pago de deudas anteriores al 9 de diciembre de 2023 y renegociar deudas y contratos. También habilita suspender la ejecución de sentencias judiciales contra el Estado, conforme al régimen legal, y mantiene la cobertura de vacantes bajo la ley del 3×1, con las excepciones previstas.",
+    "La ley no impide las negociaciones paritarias e invita a municipios y comunas rurales a adherir. La emergencia, declarada en diciembre de 2023, se extenderá durante todo el mandato actual de Torres y los primeros seis meses del próximo período de gobierno."
+   ],
+   "arte": "ciudad",
+   "tema": "Emergencia económica"
+  },
+  {
+   "id": "detenido-trelew-robos-santa-cruz",
+   "fecha": "2026-12-19T08:06:45-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: detuvieron a un hombre con pedido de captura vinculado a robos en Santa Cruz",
+   "bajada": "Un allanamiento en Trelew, derivado de una investigación por un robo en Puerto Deseado, terminó con un detenido y un auto secuestrado.",
+   "cuerpo": [
+    "Una investigación por un robo cometido en Puerto Deseado, Santa Cruz, derivó en una serie de allanamientos en Trelew, donde la Policía detuvo a un hombre y secuestró un automóvil que sería de interés para la causa.",
+    "Durante las tareas de vigilancia, los investigadores localizaron a uno de los sospechosos. Al notar la presencia policial intentó escapar, pero fue reducido rápidamente. El hombre tenía además un pedido de captura vigente por otra causa judicial en Caleta Olivia.",
+    "Participaron efectivos de la División Policial de Investigaciones de Trelew, el grupo especial GEOP y la Comisaría Distrito Tercera. La investigación continúa para determinar responsabilidades y su posible vínculo con otros hechos delictivos."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
    "id": "mascotas-fiestas-pirotecnia-consejos",
    "fecha": "2026-12-19T07:06:31-03:00",
    "sec": "ultimas",
@@ -1306,54 +1351,6 @@
    ],
    "arte": "cancha",
    "tema": "Fútbol local"
-  },
-  {
-   "id": "politecnica-702-rawson-olimpiadas-etp",
-   "fecha": "2026-12-18T11:07:33-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Una escuela técnica de Rawson presentó un proyecto de hotel en Playa Unión en las Olimpíadas nacionales",
-   "bajada": "Estudiantes de la Politécnica N° 702 expusieron de forma virtual «Tonina Palace», un anteproyecto de hotel cinco estrellas.",
-   "cuerpo": [
-    "Un equipo de estudiantes de 7° año de la Escuela Politécnica N° 702 de Rawson participó, en modalidad virtual, de las Olimpíadas Nacionales de la Educación Técnico Profesional 2026 con el proyecto «Tonina Palace», de la especialidad Construcciones.",
-    "El trabajo, acompañado por los docentes Mario Sarachu y Cristian Misto, consistió en el anteproyecto de un hotel internacional de cinco estrellas para Playa Unión, pensado para fortalecer el turismo de la provincia con criterios de sustentabilidad, funcionalidad e inclusión.",
-    "El diseño propone dos edificios vinculados, con sectores diferenciados para alojamiento, actividades recreativas, gastronomía, administración y servicios, aprovechando las visuales al mar y al paisaje patagónico. Incluye croquis, planos, renders, documentación técnica, diseño estructural, instalaciones sanitarias y soluciones de eficiencia energética y energía solar.",
-    "Según se explicó, el proceso implicó repartir responsabilidades, investigar, tomar decisiones y trabajar en equipo, poniendo en práctica los conocimientos adquiridos durante la trayectoria escolar."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "madryn-tercer-detenido-robo-pareja",
-   "fecha": "2026-12-18T11:07:32-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn: detuvieron a un tercer sospechoso por el violento robo a una pareja que dormía",
-   "bajada": "Es menor de edad y fue arrestado tras tres allanamientos; antes habían sido detenidos dos adolescentes de 17 años.",
-   "cuerpo": [
-    "La División Policial de Investigaciones (DPI) detuvo a un tercer sospechoso por el asalto a una pareja ocurrido en la madrugada del 16 de diciembre en una vivienda de la calle 8 de Marzo al 480, en Puerto Madryn.",
-    "Según la investigación, tres personas ingresaron a la casa mientras las víctimas dormían y escaparon con distintos objetos. Se informó además que uno de los asaltantes habría intentado asfixiar a la mujer con una almohada.",
-    "El miércoles se realizaron allanamientos en la calle Leleque al 1300 y en los barrios Nueva Chubut y Covimar 6, con participación de las divisiones Canes e Infantería y del Servicio de Operaciones Policiales. El arrestado, también menor de edad, quedó vinculado a una causa por robo agravado por haber sido cometido en poblado y en banda.",
-    "Con esta detención ya son tres los sospechosos arrestados; los dos primeros son adolescentes de 17 años."
-   ],
-   "arte": "noche",
-   "tema": "Seguridad"
-  },
-  {
-   "id": "capip-estiba-paritarias-zafra-langostino",
-   "fecha": "2026-12-18T11:07:31-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "La cámara pesquera CAPIP cuestionó reabrir paritarias de la estiba en plena zafra de langostino",
-   "bajada": "Su presidente advirtió que cambiar las condiciones con la temporada en marcha es «poco serio» y altera los costos de las plantas.",
-   "cuerpo": [
-    "La Cámara Argentina Patagónica de Industrias Pesqueras (CAPIP) manifestó su preocupación por la reapertura de las negociaciones paritarias entre las empresas de estiba y el Sindicato Unidos Portuarios Argentinos (SUPA), en plena temporada de langostino en Rawson.",
-    "Su presidente, Agustín de la Fuente, dijo que «si en el medio del partido nos cambian las condiciones, creo que no es serio». Aclaró que no hay un conflicto generalizado ni una medida de fuerza que paralice la actividad: las diferencias surgieron por el cumplimiento de un acta firmada en junio.",
-    "De la Fuente explicó que la cámara no es parte del convenio, pero que los aumentos terminan trasladándose a las pesqueras que contratan el servicio: «Nosotros somos, en todo caso, los que pagamos la cuenta». Señaló que la temporada comenzó con costos previstos y que modificarlos ahora resulta «distorsivo e imprevisible».",
-    "La entidad espera que las empresas de servicios y el sindicato encuentren una salida a través del diálogo, sin trasladar mayores costos a las plantas."
-   ],
-   "arte": "mar",
-   "tema": "Pesca"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,61 +1,64 @@
 {
  "notas": [
   {
-   "id": "boxeo-femenino-chubut-reyes-delegacion",
-   "sec": "deportes",
+   "id": "detenido-trelew-robos-santa-cruz",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Seguridad",
+   "titulo": "Trelew: detuvieron a un hombre con pedido de captura vinculado a robos en Santa Cruz",
+   "bajada": "Un allanamiento en Trelew, derivado de una investigación por un robo en Puerto Deseado, terminó con un detenido y un auto secuestrado.",
+   "cuerpo": [
+    "Una investigación por un robo cometido en Puerto Deseado, Santa Cruz, derivó en una serie de allanamientos en Trelew, donde la Policía detuvo a un hombre y secuestró un automóvil que sería de interés para la causa.",
+    "Durante las tareas de vigilancia, los investigadores localizaron a uno de los sospechosos. Al notar la presencia policial intentó escapar, pero fue reducido rápidamente. El hombre tenía además un pedido de captura vigente por otra causa judicial en Caleta Olivia.",
+    "Participaron efectivos de la División Policial de Investigaciones de Trelew, el grupo especial GEOP y la Comisaría Distrito Tercera. La investigación continúa para determinar responsabilidades y su posible vínculo con otros hechos delictivos."
+   ],
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "noche",
+   "origen": "https://www.diariojornada.com.ar/429080/policiales/cayo_un_peligroso_delincuente_vinculado_a_robos_en_santa_cruz"
+  },
+  {
+   "id": "emergencia-economica-chubut-2028",
+   "sec": "politica",
    "ciudad": "Provincia",
-   "tema": "Boxeo femenino",
-   "titulo": "Las cuatro boxeadoras de Chubut subieron al podio en el Nacional Femenino",
-   "bajada": "La delegación provincial cosechó una medalla de oro, dos de plata y una de bronce en el torneo disputado entre el 7 y el 12 de diciembre.",
+   "tema": "Emergencia económica",
+   "titulo": "Chubut prorrogó la emergencia económica, financiera y administrativa hasta 2028",
+   "bajada": "El gobernador Ignacio Torres promulgó la ley que extiende por 18 meses las facultades especiales del Ejecutivo provincial.",
    "cuerpo": [
-    "El presidente de Chubut Deportes, Milton Reyes, y el gerente de Relaciones Institucionales, Agustín Landau, recibieron a integrantes de la delegación provincial que tuvo una actuación histórica en el Torneo Nacional de Boxeo Femenino, realizado en la sede de la Federación Argentina de Boxeo.",
-    "Estuvieron los entrenadores Paulo Corro, Gabriel Arévalo y Raúl «Pampa» Ducid, junto a la boxeadora Nazarena Roca, ganadora de la medalla de bronce. Las cuatro representantes chubutenses llegaron al podio: una medalla dorada, dos plateadas y una de bronce.",
-    "La consagración mayor fue la de Morena Chiquichano, campeona argentina Juvenil de hasta 54 kg tras vencer por puntos a la entrerriana Uma Moledo, además distinguida como la mejor púgil juvenil del torneo. Rebecca Chiquichano fue subcampeona argentina en Juveniles de hasta 57 kg, al caer en la final ante la mendocina Melanie Acevedo. En Mayores, Milagros González ganó la plata en hasta 57 kg.",
-    "En el encuentro compartieron impresiones sobre la experiencia y coincidieron en que los resultados reflejan el crecimiento del boxeo femenino en la provincia. También comenzaron a delinear los objetivos de trabajo para la próxima temporada."
+    "El gobernador Ignacio Torres promulgó, mediante el Decreto 2039/2026, la Ley VII N.º 105, que prorroga por otros 18 meses la emergencia económica, financiera y administrativa del Estado provincial.",
+    "La norma le otorga al Ejecutivo facultades para reestructurar partidas presupuestarias, suspender el pago de deudas anteriores al 9 de diciembre de 2023 y renegociar deudas y contratos. También habilita suspender la ejecución de sentencias judiciales contra el Estado, conforme al régimen legal, y mantiene la cobertura de vacantes bajo la ley del 3×1, con las excepciones previstas.",
+    "La ley no impide las negociaciones paritarias e invita a municipios y comunas rurales a adherir. La emergencia, declarada en diciembre de 2023, se extenderá durante todo el mandato actual de Torres y los primeros seis meses del próximo período de gobierno."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-18-20-10-0-reyes-recibio-a-parte-de-la-delegacion-que-brillo-en-el-nacional-femenino-de-boxeo"
-  },
-  {
-   "id": "trelew-escuelas-123-189-actos-egresados",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Fin de clases",
-   "titulo": "Las escuelas 123 y 189 cerraron el ciclo lectivo 2026 con sus actos académicos",
-   "bajada": "Hubo entrega de medallas y certificados y despedida de egresados, con las familias acompañando a los estudiantes.",
-   "cuerpo": [
-    "Las comunidades educativas de las escuelas 123 y 189 cerraron el ciclo lectivo 2026 con actos académicos cargados de emoción, alegría y reconocimientos. Las familias se acercaron a acompañar a los estudiantes.",
-    "En la Escuela 189 «Maestro Alejandro Valle», del barrio Etchepare, el día anterior se había realizado el acto artístico y luego llegó la despedida de los egresados, con entrega de medallas y presentes. En la Escuela 123 también se hizo el acto académico y la despedida de quienes terminaron la primaria."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-20-14-0-actos-academicos-en-las-escuelas-123-y-189"
-  },
-  {
-   "id": "mascotas-fiestas-pirotecnia-consejos",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Mascotas y pirotecnia",
-   "titulo": "Fiestas y mascotas: veterinarios recomiendan prevenir escapes e intoxicaciones",
-   "bajada": "La pirotecnia genera estrés severo en perros y gatos; los especialistas piden anticiparse desde la tarde del 24 y el 31.",
-   "cuerpo": [
-    "Con Navidad y Año Nuevo cerca, veterinarios y autoridades piden anticipar los cuidados para perros y gatos, que perciben los sonidos con mucha más intensidad que las personas y no entienden qué ocurre. El miedo suele terminar en escapes, accidentes domésticos o intoxicaciones.",
-    "El coordinador de Inspecciones de la Municipalidad de Trelew, Sebastián Suquía, advirtió que los estruendos y las luces afectan a los animales y también a personas con ciertas patologías. Lo ideal, dijo, es acompañar a las mascotas y tenerlas cerca, en una habitación tranquila y segura, libre de objetos peligrosos.",
-    "Los profesionales sugieren no esperar a último momento: si el perro suele estar en el patio, conviene entrarlo a la casa, porque en pánico puede saltar tapiales. Si debe quedar afuera, hay que revisar y bloquear las vías de escape y cuidar puertas y ventanas de vidrio, ya que hubo animales que las rompieron al chocarlas.",
-    "Ante cuadros de nerviosismo extremo, la regla es no dar sedantes ni gotas sin indicación profesional. El veterinario Brunetti recomendó consultar antes con el profesional de confianza y advirtió que algunos fármacos antiguos dejan al animal relajado pero consciente de todo lo que escucha."
-   ],
-   "foto": "chicos",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": "gobierno",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/mascotas-en-las-fiestas-guia-clave-para-evitar-sustos-y-peligros.html"
+   "origen": "https://www.eldiarioweb.com/2026/12/chubut-prorrogo-la-emergencia-economica-hasta-2028/"
+  },
+  {
+   "id": "tetratlon-gaiman-2026",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "tema": "Tetratlón",
+   "titulo": "Gaiman recibe una nueva edición del tetratlón con natación, canotaje, bici y atletismo",
+   "bajada": "La prueba se disputa este sábado desde las 10 en las instalaciones del Club Camwy Kayak.",
+   "cuerpo": [
+    "Este sábado desde las 10 se disputará una nueva edición del tetratlón «Gaiman 2026», organizada por el Camwy Kayak Gaiman, la Agrupación Las Nutrias, la Unión de Ciclismo de Montaña y la Unión de Atletismo de la localidad. El punto de encuentro es el Club Camwy Kayak.",
+    "La competencia combina natación (1 kilómetro), canotaje (2 o 3 kilómetros según la categoría), mountain bike (15 kilómetros) y atletismo (4 kilómetros). En la modalidad élite se utiliza bote olímpico de 5,20 metros; en las promocionales, botes de plástico de hasta 4 metros.",
+    "La inscripción cuesta 20.000 pesos por participante y se abona por transferencia."
+   ],
+   "foto": "corredores",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-18-20-7-0-tiempo-de-una-nueva-edicion-del-tetratlon"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-12-18-20-12-0-river-y-belgrano-se-enfrentan-por-el-titulo-en-el-trofeo-de-campeones",
-  "https://www.elchubut.com.ar/deportes/2026-12-18-20-11-0-despedida-de-tevez-cronograma-invitados-y-todos-los-detalles",
-  "https://cholilaonline.ar/2026/12/muse-whatsapp-agente-ia-meta-como-desconectarlo.html",
-  "https://cholilaonline.ar/2026/12/inteligencia-artificial-en-neuquen-inversion-pampa-energia-firebird.html"
+  "https://www.elchubut.com.ar/espectaculos/2026-12-18-14-39-0-argentina-de-pelicula-emitira-asi-hablo-el-cambista",
+  "https://www.elchubut.com.ar/deportes/2026-12-18-20-6-0-el-sec-presenta-el-ultimo-concurso-de-pesca-del-ano",
+  "https://www.elchubut.com.ar/deportes/2026-12-18-20-5-0-el-mountain-bike-despide-el-ano",
+  "https://www.eldiarioweb.com/2026/12/desplegaran-250-policias-para-la-final-entre-el-aurinegro-y-colon/",
+  "https://www.eldiarioweb.com/2026/12/se-levanta-la-veda-por-marea-roja-en-el-golfo-san-jose/",
+  "https://canal12web.com/madryn-y-colon-cara-a-cara-por-el-ultimo-ascenso-el-abel-sastre-se-prepara-para-una-final-historica/",
+  "https://canal12web.com/un-dia-como-hoy-de-1946-se-sanciono-la-ley-que-ratifico-la-gobernacion-militar-de-comodoro-rivadavia/",
+  "https://canal12web.com/a-25-anos-de-diciembre-de-2001-como-se-vivio-el-estallido-social-en-trelew-y-chubut-en-medio-de-la-crisis-nacional/",
+  "https://canal12web.com/la-estafa-de-los-seis-digitos-como-pueden-robarte-la-cuenta-de-whatsapp-con-una-falsa-entrega/"
  ]
 }
