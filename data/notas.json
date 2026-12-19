@@ -77,6 +77,24 @@
  ],
  "notas": [
   {
+   "id": "transporte-gratuito-discapacidad-cud-comodoro",
+   "fecha": "2026-12-18T23:07:00-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: el pasaje gratuito para personas con discapacidad durará lo mismo que el CUD",
+   "bajada": "El beneficio en la tarjeta SUBE quedará atado a la vigencia del Certificado Único de Discapacidad, por lo que ya no habrá que renovarlo cada año.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia puso en marcha una nueva modalidad para el acceso gratuito al transporte público de personas con discapacidad. El beneficio en la SUBE quedará vinculado a la vigencia del CUD y se elimina la renovación anual.",
+    "La secretaria de Servicios Públicos y Control de Concesiones, Cinthia Juárez, explicó que más de 3.000 personas están registradas en el sistema. \"Si una persona tiene un certificado con vigencia por cinco años, durante esos cinco años no tendrá que volver a realizar el trámite de renovación del beneficio\", señaló.",
+    "La medida ya está vigente y el beneficio sigue cubriendo el 100% del pasaje, tanto para el titular como para el acompañante cuando el certificado lo establezca.",
+    "Para pasar al nuevo sistema hay que hacer un trámite personal y presencial con el CUD, el DNI original y la tarjeta SUBE registrada a nombre del usuario. La atención es de 8:30 a 14:30 en la Dirección General de Transporte (avenida Tehuelches 420, Kilómetro 3) y en la Terminal de Ómnibus.",
+    "Juárez agregó que el Municipio reacondiciona paradas y coloca garitas disponibles, y que avanza en la compra de 70 garitas nuevas."
+   ],
+   "arte": "ciudad",
+   "tema": "Transporte Comodoro",
+   "lugar": "lead"
+  },
+  {
    "id": "jurado-lago-puelo-culpable-violencia-genero",
    "fecha": "2026-12-18T22:08:35-03:00",
    "sec": "policiales",
@@ -351,8 +369,7 @@
    ],
    "arte": "ciudad",
    "gacetilla": true,
-   "tema": "Salud",
-   "lugar": "lead"
+   "tema": "Salud"
   },
   {
    "id": "unpsjb-coro-concierto-cierre-domingo-20",
@@ -1339,21 +1356,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "rada-tilly-titin-naves-feria-danza",
-   "fecha": "2026-12-18T01:06:56-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly: Titín Naves celebra 40 años de trayectoria, con feria navideña y talleres de danza",
-   "bajada": "La Secretaría de Cultura programó actividades entre el 19 y el 23 de diciembre en el Centro Cultural y el Taller de Arte Municipal.",
-   "cuerpo": [
-    "El sábado 19 de diciembre, a las 21, el Centro Cultural Rada Tilly recibirá a Titín Naves con su banda, Las Naves del Desierto, para festejar 40 años de carrera. El repertorio repasará desde las canciones de 113 Vicios, en coincidencia con los 30 años del disco Crudo, hasta temas de su etapa solista, y anticipará su próximo disco, Motor de Amor.",
-    "Los días domingo 20, lunes 21 y martes 22, de 15 a 21, se hará una nueva Feria de Artesanos y Emprendedores en el mismo centro cultural, con entrada libre y gratuita.",
-    "Además, habrá dos encuentros de danza contemporánea en el Taller de Arte Municipal: el primero, sobre la relación entre el cuerpo y el suelo, y el segundo, dedicado a la improvisación. Las propuestas forman parte de la programación cultural del Municipio."
-   ],
-   "arte": "escenario",
-   "tema": "Agenda cultural"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

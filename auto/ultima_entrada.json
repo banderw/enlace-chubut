@@ -1,53 +1,34 @@
 {
  "notas": [
   {
-   "id": "aberasturi-balance-gaiman-fc",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "tema": "Fútbol local",
-   "titulo": "Aberasturi hizo balance de su paso por Gaiman FC y dice estar abierto a cualquier propuesta",
-   "bajada": "El entrenador explicó que su continuidad en el club no se concretó sobre todo por cuestiones económicas y destacó el crecimiento de la Liga del Valle.",
+   "id": "transporte-gratuito-discapacidad-cud-comodoro",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Transporte Comodoro",
+   "titulo": "Comodoro: el pasaje gratuito para personas con discapacidad durará lo mismo que el CUD",
+   "bajada": "El beneficio en la tarjeta SUBE quedará atado a la vigencia del Certificado Único de Discapacidad, por lo que ya no habrá que renovarlo cada año.",
    "cuerpo": [
-    "Isaías Aberasturi, que terminó su etapa como técnico de Gaiman FC, repasó su último ciclo y contó que no siguió principalmente por motivos económicos. Reconoció que le hubiera gustado tener otra oportunidad para desarrollar el proyecto que habían pensado.",
-    "Según relató, la idea acordada con el presidente era no sumar refuerzos en este semestre y trabajar con el plantel disponible, para encarar 2027 de otra manera y pelear con más protagonismo por el título local.",
-    "Gaiman terminó en mitad de tabla, pero para Aberasturi el equipo jugó \"de igual a igual\" con los protagonistas del torneo. \"Uno puede trabajar bien, pero después son cosas del fútbol. La pelota pega en el palo y se va para afuera\", sostuvo.",
-    "El técnico se fue sin reproches y con agradecimiento hacia la institución. Ahora atraviesa días de descanso, sin alejarse del fútbol, y aseguró que está con las puertas abiertas a toda propuesta."
+    "La Municipalidad de Comodoro Rivadavia puso en marcha una nueva modalidad para el acceso gratuito al transporte público de personas con discapacidad. El beneficio en la SUBE quedará vinculado a la vigencia del CUD y se elimina la renovación anual.",
+    "La secretaria de Servicios Públicos y Control de Concesiones, Cinthia Juárez, explicó que más de 3.000 personas están registradas en el sistema. \"Si una persona tiene un certificado con vigencia por cinco años, durante esos cinco años no tendrá que volver a realizar el trámite de renovación del beneficio\", señaló.",
+    "La medida ya está vigente y el beneficio sigue cubriendo el 100% del pasaje, tanto para el titular como para el acompañante cuando el certificado lo establezca.",
+    "Para pasar al nuevo sistema hay que hacer un trámite personal y presencial con el CUD, el DNI original y la tarjeta SUBE registrada a nombre del usuario. La atención es de 8:30 a 14:30 en la Dirección General de Transporte (avenida Tehuelches 420, Kilómetro 3) y en la Terminal de Ómnibus.",
+    "Juárez agregó que el Municipio reacondiciona paradas y coloca garitas disponibles, y que avanza en la compra de 70 garitas nuevas."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/429063/deportes/aberasturi_estamos_con_las_puertas_abiertas_a_toda_propuesta"
-  },
-  {
-   "id": "jurado-lago-puelo-culpable-violencia-genero",
-   "sec": "policiales",
-   "ciudad": "Lago Puelo",
-   "tema": "Juicio por jurados",
-   "titulo": "Jurado popular de Lago Puelo declaró culpable a un hombre en un juicio por violencia de género",
-   "bajada": "El veredicto, el del sexto y último juicio por jurados del año en esa Oficina Judicial, alcanzó siete de los ocho cargos. La cesura de pena será el lunes 21.",
-   "cuerpo": [
-    "Un jurado popular de doce personas dictó este viernes 18 de diciembre, en la Sala de Audiencias de la Oficina Judicial de Lago Puelo, un veredicto de culpabilidad contra un hombre acusado de delitos cometidos en contexto de violencia de género.",
-    "El acusado fue hallado culpable en siete de los ocho cargos: violación de domicilio, daño, lesiones leves agravadas, abuso sexual y privación ilegítima de la libertad, todos con el agravante de la relación de pareja preexistente. Fue declarado no culpable del cargo de desobediencia a una orden judicial. En uno de los dos hechos de abuso sexual con acceso carnal, el jurado lo halló culpable de abuso simple.",
-    "El juicio fue dirigido por el juez penal Carlos Richeri. La acusación estuvo a cargo de la fiscal Débora Barrionuevo y la defensa, del abogado particular Daniel Sandoval.",
-    "El hombre seguirá detenido en prisión preventiva hasta la audiencia de cesura de pena, fijada para el lunes 21 de diciembre."
-   ],
-   "foto": "tribunales",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "foto": "colectivo",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
    "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2026/12/jurado-popular-declaro-culpable-a-acusado-de-abuso-lesiones-y-privacion-de-la-libertad/"
+   "lugar": "lead",
+   "origen": "https://www.diariojornada.com.ar/429064/magazine/discapacidad_el_transporte_gratuito_tendra_la_misma_vigencia_que_el_cud"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429075/deportes/lazio_goleo_a_frosinone_para_seguir_comodo_en_la_cima",
-  "https://www.diariojornada.com.ar/429066/deportes/eduardo_berizzo_es_el_nuevo_dt_de_newells_y_volvera_a_dirigir_en_argentina_tras_15_anos",
-  "https://www.diariojornada.com.ar/429062/deportes/bilardo_se_tomo_una_foto_con_algunos_campeones_del_mundo_de_1986",
-  "https://www.elchubut.com.ar/regionales/2026-12-17-21-1-0-chubut-entre-las-provincias-con-menor-mortalidad-infantil-del-pais",
-  "https://www.eldiarioweb.com/2026/12/el-desempleo-subio-y-hay-casi-2-millones-de-desocupados-en-argentina/",
-  "https://www.eldiarioweb.com/2026/12/ordenaron-profundizar-una-investigacion-por-la-venta-de-tierras-en-la-frontera-entre-argentina-y-chile/",
-  "https://www.eldiarioweb.com/2026/12/raul-ferrero-asumio-como-intendente-de-gaiman/",
-  "https://cholilaonline.ar/2026/12/horacio-rosatti-se-doctoro-en-filosofia-con-honores-en-la-uca.html",
-  "https://cholilaonline.ar/2026/12/horacio-marin-paquete-explosivo-ypf-no-tengo-miedo.html",
-  "https://cholilaonline.ar/2026/12/transferir-autos-usados-sera-100-digital-en-enero-con-runa-ciudadano.html",
-  "https://cholilaonline.ar/2026/12/villar-analiza-llevar-a-la-corte-el-fin-de-la-tobillera-de-cristina.html"
+  "https://www.diariojornada.com.ar/429037/deportes/gustavo_quinteros_volvera_a_ser_el_director_tecnico_del_fortin",
+  "https://www.diariojornada.com.ar/429079/magazine/agenda_de__fin_de_semana_en_el_pueblo_de_luis",
+  "https://www.diariojornada.com.ar/429078/magazine/la_comunidad_cristiana_ya_vive_la_navidad",
+  "https://www.eldiarioweb.com/2026/12/banderazo-para-alentar-a-deportivo-madryn/",
+  "https://cholilaonline.ar/2026/12/diego-maradona-jr-veredicto.html",
+  "https://cholilaonline.ar/2026/12/concurso-de-pesca-en-playa-union-sec-cierre-2026.html",
+  "https://cholilaonline.ar/2026/12/multitud-recibio-a-river-en-cordoba-antes-del-trofeo-de-campeones.html",
+  "https://cholilaonline.ar/2026/12/apuestas-en-adolescentes-las-senales-de-alerta-que-marco-el-clinicas.html"
  ]
 }
