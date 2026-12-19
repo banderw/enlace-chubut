@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "esquel-becas-deportivas-duplicaran-2027",
+   "fecha": "2026-12-19T05:07:12-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Esquel entregó becas deportivas y las duplicará desde febrero de 2027",
+   "bajada": "El intendente Matías Taccetta encabezó la entrega de 6 becas de alto rendimiento y 17 becas estímulo; por primera vez hay becas de atletismo adaptado.",
+   "cuerpo": [
+    "La Municipalidad de Esquel entregó becas deportivas para acompañar a deportistas locales y el intendente Matías Taccetta anunció que en febrero de 2027 los montos se duplicarán.",
+    "Se otorgaron 6 becas para deportistas de alto rendimiento y 17 becas estímulo. Como novedad, por primera vez se incorporaron becas para atletas de atletismo adaptado. Los beneficiarios practican atletismo, ciclismo, vóley, escalada, natación, arquería, karate, hockey y handball, además de la modalidad adaptada.",
+    "La entrega fue encabezada por Taccetta junto al subsecretario de Deportes, Hernán Maciel; el director de Deportes, Roberto Fusiman, y Claudia Ferretti, del Fondo de Desarrollo Deportivo."
+   ],
+   "arte": "cancha",
+   "tema": "Becas deportivas"
+  },
+  {
+   "id": "ima-rawson-avanza-gimnasio",
+   "fecha": "2026-12-19T05:07:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Avanza la obra del gimnasio del Instituto María Auxiliadora de Rawson",
+   "bajada": "Se arman las estructuras de acero de las bases y el hormigonado está previsto para enero.",
+   "cuerpo": [
+    "Autoridades del Instituto María Auxiliadora (IMA) de Rawson informaron avances en la construcción del gimnasio. Tras el movimiento de suelos y la colocación del cerco de obra para proteger a los peatones, ahora se trabaja en el doblado de hierros y el armado de parrillas de acero para las bases.",
+    "Según las estimaciones, el hormigonado de las bases se hará en enero y ya fue abonado a la empresa, igual que el tinglado completo del gimnasio. Además, el colegio cuenta con la aprobación definitiva de los planos por parte de la Municipalidad de Rawson.",
+    "«Estos avances significan un gran paso para la comunidad educativa que continúa trabajando con compromiso y esperanza para concretar este sueño», dijo la directora general, Raquel Zataraín. El gimnasio permitirá ampliar las oportunidades educativas, deportivas y comunitarias de los estudiantes."
+   ],
+   "arte": "escuela",
+   "tema": "Obras escolares"
+  },
+  {
+   "id": "escuela-167-rawson-egreso-75-alumnos",
+   "fecha": "2026-12-19T05:07:10-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "La Escuela 167 de Rawson cerró el ciclo lectivo con el egreso de 75 alumnos",
+   "bajada": "El acto contó con la presencia de la Municipalidad, que apadrina a la institución y colaboró también con los egresos de las escuelas 202 y 185.",
+   "cuerpo": [
+    "La Escuela Nº 167 «Crucero ARA General Belgrano» de Rawson realizó este viernes por la mañana el acto de cierre del ciclo lectivo 2026, con estudiantes, docentes, directivos y familiares. Los protagonistas fueron los 75 egresados.",
+    "En representación del Municipio participó la directora general de Acción Educativa, Formal y No Formal, Gabriela Locaso, quien acompañó a los chicos en la despedida del año. La torta que se cortó en el acto fue donada por la Municipalidad. «Desde la dirección celebramos junto a los egresados este importante logro académico y los felicitamos por cerrar esta etapa», dijo la funcionaria.",
+    "El acompañamiento municipal se extendió a otras escuelas de la ciudad: para los egresos de las escuelas 202 y 185 aportó medallas para los estudiantes, elaboradas por la Agencia de Desarrollo Económico de Rawson (ADER)."
+   ],
+   "arte": "escuela",
+   "tema": "Fin de clases"
+  },
+  {
+   "id": "playa-union-apertura-temporada-20-diciembre",
+   "fecha": "2026-12-19T05:07:09-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Playa Unión abre este domingo la temporada de verano con guardavidas, danza y música",
+   "bajada": "La apertura oficial será el 20 de diciembre desde las 20 en el Anfiteatro, con una noche de espectáculos y el lanzamiento de la primera bola en el Casino Club.",
+   "cuerpo": [
+    "La temporada de verano 2026-2027 de Playa Unión comenzará oficialmente este domingo 20 de diciembre, desde las 20, en el Anfiteatro y otros espacios de la villa balnearia.",
+    "El secretario de Educación, Cultura y Recreación de Rawson, Daniel Tamame, explicó que la noche arrancará con la presentación del cuerpo estable de guardavidas, que cubrirá la seguridad en la costa durante los próximos tres meses. Después subirá al escenario el ballet Suyay Kalén junto a otras agrupaciones de danza de la ciudad, con los números con los que representarán a Rawson en competencias nacionales como Laborde, Carlos Paz y el Nacional de Malambo, en Salta.",
+    "A las 21 se hará el tradicional lanzamiento de la primera bola en el Casino Club y, en simultáneo, el grupo Ñara, integrado por músicos de la comarca, abrirá la programación musical. Desde las 22:30 habrá una propuesta de cumbia para cerrar la jornada.",
+    "Tamame señaló que el Anfiteatro funcionará los viernes, sábados y domingos de 20 a 1:30, con artistas locales, regionales y de distintos puntos de la provincia, y géneros como folclore, bachata, rock, música melódica y tango."
+   ],
+   "arte": "playa",
+   "tema": "Temporada de verano"
+  },
+  {
    "id": "clima-fin-de-semana-chubut-19-20-diciembre",
    "fecha": "2026-12-19T04:06:42-03:00",
    "sec": "ultimas",
@@ -1290,69 +1351,6 @@
    ],
    "arte": "ciudad",
    "tema": "Salud"
-  },
-  {
-   "id": "paritaria-auxiliares-educacion-ipc-pase-planta",
-   "fecha": "2026-12-18T10:07:21-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Auxiliares de la Educación: acuerdo con ATE y UPCN fija ajuste por IPC y pase a planta de 180 contratados",
-   "bajada": "El Gobierno del Chubut firmó en Rawson el acta paritaria con actualización mensual por inflación hasta abril de 2027, dos bonos extraordinarios y regularización laboral.",
-   "cuerpo": [
-    "El Gobierno del Chubut rubricó en Rawson un acuerdo paritario con ATE y UPCN para los auxiliares de la Educación. El acta garantiza una actualización salarial mensual según el IPC nacional, con vigencia hasta abril de 2027 inclusive. Por el Ejecutivo firmaron el ministro de Educación, José Luis Punta, y el secretario coordinador de Gabinete, Andrés Arbeletche.",
-    "El texto prevé además dos sumas extraordinarias: un bono de $450.000 este mes y otro de $500.000 en marzo de 2027, que coincidirá con el pago del tercer aguinaldo adicional del sector. También hay subas escalonadas en adicionales: el código 1283 pasará del 50% al 60% entre enero y marzo, y el ítem Zona del 90% al 110% en cuatro tramos, desde diciembre hasta marzo.",
-    "Para los auxiliares contratados, el acuerdo establece aumentos mensuales de $75.000 entre enero y abril de 2027, que acumulan un 33,3% y llevan los haberes de $975.000 a $1.200.000. Desde diciembre se suma un adicional mensual de $95.000 para 50 trabajadores de comedores y refrigerios escolares.",
-    "En materia de estabilidad laboral, el Ejecutivo se comprometió a pasar a planta permanente a 180 contratados durante el primer semestre de 2027. El acta no detalla el criterio de selección ni el cronograma mensual. Las partes acordaron además sostener mesas técnicas durante enero, febrero y marzo."
-   ],
-   "arte": "ciudad",
-   "tema": "Paritarias"
-  },
-  {
-   "id": "comodoro-las-torres-intento-robo-motos",
-   "fecha": "2026-12-18T09:07:01-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: un vecino frustró a los gritos un nuevo intento de robo de motos en el complejo Las Torres",
-   "bajada": "Ocurrió de madrugada y, según el damnificado, a la misma hora en que en septiembre le habían robado una moto 0 km.",
-   "cuerpo": [
-    "Los gritos de un vecino frustraron un intento de robo en el complejo de departamentos Las Torres, de Comodoro Rivadavia, alrededor de las 2.30 de este jueves. Los autores saltaron un portón, cortaron algunas cadenas de seguridad de las motos estacionadas y empezaron a revisar el interior de los autos.",
-    "El damnificado, al advertir la maniobra, gritó y los sospechosos huyeron. Luego avisó a la Policía, que le pidió los registros de las cámaras de seguridad del edificio.",
-    "Se trata del mismo horario en que, el 24 de septiembre, a este mismo propietario le habían sustraído una moto 0 km recién comprada. Sospecha que podría ser la misma banda, aunque aclaró que no puede confirmarlo."
-   ],
-   "arte": "noche",
-   "tema": "Seguridad"
-  },
-  {
-   "id": "casino-club-trelew-sorteo-auto-0km",
-   "fecha": "2026-12-18T09:07:00-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Casino Club de Trelew sortea este viernes un auto 0 km",
-   "bajada": "El sorteo cierra una promoción de varios meses y comenzará alrededor de las 21:30, con un pequeño evento para acompañar el momento.",
-   "cuerpo": [
-    "Casino Club de Trelew realizará este viernes el sorteo de un Volkswagen 0 km, como cierre de una promoción que tuvo mucha participación de sus clientes en los últimos meses. La unidad está exhibida en el casino. El evento comenzará alrededor de las 21:30 e incluirá malabaristas, locución y un espectáculo para quienes se acerquen.",
-    "El gerente de Marketing, Gustavo Martín, agradeció el acompañamiento de los clientes y explicó que todavía se puede participar hasta el viernes: se suman chances escaneando los códigos QR disponibles en la sala y en el sector de gastronomía, y participando en los torneos de póker.",
-    "Martín también hizo un balance de 2026 y mencionó entre las novedades del año la inauguración del restaurante, el regreso de los espectáculos y la incorporación de simuladores."
-   ],
-   "arte": "ciudad",
-   "tema": "Agenda local",
-   "sinFoto": true
-  },
-  {
-   "id": "puerto-piramides-rechazo-elecciones-marzo",
-   "fecha": "2026-12-18T09:06:59-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Pirámides",
-   "titulo": "Puerto Pirámides no adhirió al calendario electoral provincial y votaría en otra fecha",
-   "bajada": "El Concejo Deliberante rechazó el proyecto del intendente para unificar las elecciones municipales con las provinciales del 21 de marzo, tras la ruptura de dos concejalas oficialistas.",
-   "cuerpo": [
-    "El intendente de Puerto Pirámides, Jorge Perversi, sufrió una derrota en el Concejo Deliberante: el proyecto del Ejecutivo para unificar los comicios locales con los provinciales del 21 de marzo obtuvo solo dos votos a favor y cinco en contra. Con ese resultado, la localidad no adhirió al decreto provincial de convocatoria electoral.",
-    "El resultado se explica por la salida de las concejalas Julieta Elis y Mirna Pazos del bloque oficialista, con el que conformaron un nuevo espacio llamado Identidad Pirámides. En una nota presentada ante la presidencia del Concejo, denunciaron «reiteradas presiones» del Departamento Ejecutivo sobre su labor.",
-    "Días atrás, Perversi había reclamado públicamente que los concejales de su espacio acompañaran la adhesión y había advertido sobre las consecuencias económicas y organizativas de organizar una elección por separado, cuyos costos quedarían a cargo del municipio.",
-    "Ahora la localidad deberá definir cómo elegirá a sus autoridades. Una alternativa es que los comicios municipales se realicen en octubre de 2027, junto con las elecciones nacionales; también queda abierta la posibilidad de que el Ejecutivo impulse otro mecanismo para fijar una fecha propia."
-   ],
-   "arte": "mar",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
