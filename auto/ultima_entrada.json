@@ -1,64 +1,65 @@
 {
  "notas": [
   {
-   "id": "documental-orquesta-inta-colon",
+   "id": "toro-tango-campeon-mundo-sarmiento",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Orquesta del INTA",
-   "titulo": "Rawson estrena el documental de la Orquesta del INTA en el Teatro Colón",
-   "bajada": "La proyección será el lunes 21 de diciembre a las 20 en la Peatonal Casa de Gobierno.",
+   "ciudad": "Sarmiento",
+   "tema": "Ganadería",
+   "titulo": "Tango, un Hereford nacido en Sarmiento, fue elegido campeón del mundo 2026",
+   "bajada": "El toro de la cabaña San Maron obtuvo la medalla de oro en el certamen internacional Champion of the World; es la primera vez que un Hereford argentino logra el título.",
    "cuerpo": [
-    "El lunes 21 de diciembre a las 20 se estrenará en la Peatonal Casa de Gobierno de Rawson el documental sobre la Orquesta Infanto Juvenil del Barrio INTA de Trelew y su paso por el Teatro Colón.",
-    "La agrupación se presentó en el Salón Dorado del histórico teatro porteño el 18 de septiembre de 2026, en el marco de sus 25 años de trayectoria.",
-    "A partir de esa experiencia se armó un proyecto audiovisual que repasa la historia de la orquesta y el viaje a la Ciudad de Buenos Aires para actuar en uno de los escenarios más reconocidos del país."
+    "«Tango», el toro que este año ya había sido Gran Campeón en la Exposición Rural de Palermo, fue distinguido como Campeón del Mundo 2026 en el certamen internacional Champion of the World, donde consiguió la medalla de oro con 10 puntos. Es la primera vez que un reproductor Hereford argentino alcanza este reconocimiento.",
+    "El ejemplar nació en Sarmiento, donde la cabaña San Maron mantiene su núcleo genético más importante, y se crió en el establecimiento que la firma tiene en Espartillar, en el sudoeste bonaerense. El certamen, que se realiza desde hace unos 20 años, evalúa mediante fotografías y videos a los mejores ejemplares de cada raza consagrados en las grandes exposiciones.",
+    "Tango se impuso primero en el campeonato sudamericano, por delante de dos reproductores uruguayos, y luego en la final mundial, superando a los representantes de Dinamarca y Nueva Zelanda. Tiene tres años y su genética ya está disponible para criadores.",
+    "El titular de San Maron, Juan Gabriel Seleme, destacó el valor simbólico del logro: «Lo importante de todo esto es que el Hereford de Argentina tiene clase mundial. La genética argentina es reconocida en el mundo»."
    ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://www.diariojornada.com.ar/429077/espectaculos/se_estrena_el_documental_de_la_orquesta_del_inta_en_el_colon"
+   "foto": "campo",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "meseta",
+   "lugar": "lead",
+   "origen": "https://cholilaonline.ar/2026/12/toro-hereford-nacido-en-chubut.html"
   },
   {
-   "id": "sendero-evolutivo-jardin-botanico-madryn",
+   "id": "sello-madryn-38-productores",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Jardín Botánico",
-   "titulo": "El Jardín Botánico de Puerto Madryn elegió cuatro proyectos artísticos para su sendero evolutivo",
-   "bajada": "Las obras unirán arte y ciencia para contar la historia de las plantas y comenzarán a concretarse en 2027.",
+   "tema": "Producción local",
+   "titulo": "Sello Madryn: 38 productores locales recibieron su distinción",
+   "bajada": "El acto se hizo en la Cámara de Industria, Comercio, Producción y Turismo y lo encabezó el intendente Gustavo Sastre.",
    "cuerpo": [
-    "El Jardín Botánico de la Patagonia Extraandina, en Puerto Madryn y dependiente del IPEEC-CONICET, seleccionó cuatro propuestas del concurso \"El sendero evolutivo de las plantas – Historias de cooperación, adaptación y persistencia\". Las obras corresponden a cuatro de las seis estaciones previstas para el recorrido interpretativo al aire libre; las otras dos quedaron vacantes en esta convocatoria.",
-    "Los proyectos elegidos son los del Grupo de Taller Mural – Cooperativa Talleres Murales Spencer (estación 1, \"La alianza original\"), de Natalia Ruocco (estación 3, \"Crecer hacia el cielo: el transporte interno\"), del colectivo Barro & Tinta, de Trelew (estación 4, \"Semillas: viajar, resistir, sobrevivir\") y de Graciela Sarsa Lopez (estación 5, \"Flores y frutos: el lenguaje de la atracción\").",
-    "Cada estación aborda un momento clave de la evolución vegetal. La primera narra el origen de los organismos fotosintéticos con núcleo, a partir de una antigua asociación entre una célula eucariota y una bacteria que dio origen a los cloroplastos. Las intervenciones comenzarán a hacerse realidad durante 2027."
+    "Treinta y ocho productores locales registrados recibieron la distinción del programa Sello Madryn, un reconocimiento que busca visibilizar y premiar la calidad, la mejora continua y el compromiso de quienes construyen la identidad productiva de la ciudad.",
+    "El intendente Gustavo Sastre puso en valor el rol de los emprendedores: dijo que, además de las grandes industrias como la pesca, el aluminio, el turismo, el pórfido o la construcción, hay «un tejido social que fortalece a una comunidad». Aseguró que seguirá acompañando al sector.",
+    "El secretario de Producción, Innovación y Empleo, Eduardo Arzani, explicó que el sello es «una distinción oficial» y «una garantía para el vecino y el visitante» de que detrás de cada producto hay trabajo, calidad y compromiso."
    ],
-   "foto": "museo",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "valle",
-   "origen": "https://www.diariojornada.com.ar/429013/sapiens/un_sendero_artistico_para_recorrer_millones_de_anos_de_evolucion_vegetal"
+   "foto": "comercio",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ciudad",
+   "lugar": "lado",
+   "origen": "https://cholilaonline.ar/2026/12/sello-madryn-38-productores-locales-distincion.html"
   },
   {
-   "id": "anillo-de-fuego-eclipse-trelew-la-esperanza",
-   "sec": "turismo",
-   "ciudad": "Trelew",
-   "tema": "Eclipse 2027",
-   "titulo": "Anillo de Fuego Patagónico: una propuesta para vivir el eclipse anular del 6 de febrero en Chubut",
-   "bajada": "Una empresa de Trelew organiza una experiencia de campamento y astroturismo en el refugio de vida silvestre La Esperanza, a 200 metros del mar.",
+   "id": "clima-fin-de-semana-chubut-19-20-diciembre",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Clima",
+   "titulo": "Clima del fin de semana en Chubut: sábado con chaparrones y viento, domingo sin lluvias",
+   "bajada": "Se espera una mejora generalizada el domingo 20, sin probabilidad de precipitaciones en las principales ciudades.",
    "cuerpo": [
-    "El 6 de febrero un eclipse solar anular cruzará el territorio de Chubut y, desde Trelew, la empresa Acrux Turismo ya prepara una propuesta para verlo en plena naturaleza: el Anillo de Fuego Patagónico, en el refugio de vida silvestre La Esperanza.",
-    "Habrá dos modalidades. La primera arranca el día previo, con llegada al refugio a las 16 y la posibilidad de acampar, entrar con motor home o alojarse en las casitas de los voluntarios. El itinerario incluye una visita a la colonia de lobos marinos de la estancia, una comida campestre, astroturismo bajo un cielo sin contaminación lumínica y una fogata con leyendas e historias sobre eclipses.",
-    "El 6 de febrero las actividades comenzarán temprano con una charla informativa antes de esperar el fenómeno."
+    "El sábado 19 habrá chaparrones y viento fuerte en buena parte de la provincia. En el Valle y en Puerto Madryn las temperaturas irán de 15 a 28 °C, con viento de 23 a 31 km/h y ráfagas de hasta 59 km/h en la primera mitad del día.",
+    "En Comodoro Rivadavia el sábado será mayormente nublado, con baja probabilidad de lluvia, entre 15 y 23 °C, y viento del oeste con ráfagas de entre 70 y 78 km/h hacia la tarde y la noche.",
+    "El domingo 20 las condiciones serán más estables: sin lluvias, con máximas de 26 °C en el Valle y Puerto Madryn y de 24 °C en Comodoro, y viento del oeste que irá perdiendo fuerza."
    ],
-   "foto": "eclipse",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
-   "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/chubut-prepara-el-anillo-de-fuego-como-vivir-el-eclipse-solar-anular.html"
+   "foto": "lluvia",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/asi-estara-el-clima-este-fin-de-semana-en-chubut-lluvias-y-mejora.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429016/economia/2026_el_ano_en_que_la_patagonia_extrema_gano_proyeccion_global_y_trama_institucional",
-  "https://www.diariojornada.com.ar/429055/espectaculos/trascendieron_primeros_detalles_del_007_de_robert_pattinson",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-20-56-0-cierre-de-ano-en-la-escuela-207-del-inta",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-20-55-0-acto-de-fin-de-ano-en-el-jardin-442",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-20-54-0-un-sueno-cumplido",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-20-53-0-flamantes-profes-de-musica",
-  "https://cholilaonline.ar/2026/12/ley-27829-discapacidad-prestaciones-implementacion.html",
-  "https://cholilaonline.ar/2026/12/sesion-clave-en-diputados-tratan-el-presupuesto-2027-y-el-super-rigi.html"
+  "https://www.diariojornada.com.ar/429030/sapiens/chubut_presente_en_el_encuentro_sobre_vacunacion_contra_el_virus_sincicial_respiratorio",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-20-53-0-alumnas-de-la-escuela-de-danzas-dew-fueron-evaluadas-por-el-conservatorio-fracassi",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-20-50-0-danna-torrez-se-recibio-de-profe-de-artes-visuales",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-20-50-0-es-de-trelew-y-se-recibio-en-la-plata",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-20-49-0-nueva-analista-programadora",
+  "https://cholilaonline.ar/2026/12/paro-en-aeropuertos-en-las-fiestas-38-vuelos-afectados-en-chubut.html"
  ]
 }

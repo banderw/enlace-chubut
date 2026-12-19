@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "clima-fin-de-semana-chubut-19-20-diciembre",
+   "fecha": "2026-12-19T04:06:42-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Clima del fin de semana en Chubut: sábado con chaparrones y viento, domingo sin lluvias",
+   "bajada": "Se espera una mejora generalizada el domingo 20, sin probabilidad de precipitaciones en las principales ciudades.",
+   "cuerpo": [
+    "El sábado 19 habrá chaparrones y viento fuerte en buena parte de la provincia. En el Valle y en Puerto Madryn las temperaturas irán de 15 a 28 °C, con viento de 23 a 31 km/h y ráfagas de hasta 59 km/h en la primera mitad del día.",
+    "En Comodoro Rivadavia el sábado será mayormente nublado, con baja probabilidad de lluvia, entre 15 y 23 °C, y viento del oeste con ráfagas de entre 70 y 78 km/h hacia la tarde y la noche.",
+    "El domingo 20 las condiciones serán más estables: sin lluvias, con máximas de 26 °C en el Valle y Puerto Madryn y de 24 °C en Comodoro, y viento del oeste que irá perdiendo fuerza."
+   ],
+   "arte": "mar",
+   "tema": "Clima"
+  },
+  {
+   "id": "sello-madryn-38-productores",
+   "fecha": "2026-12-19T04:06:41-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Sello Madryn: 38 productores locales recibieron su distinción",
+   "bajada": "El acto se hizo en la Cámara de Industria, Comercio, Producción y Turismo y lo encabezó el intendente Gustavo Sastre.",
+   "cuerpo": [
+    "Treinta y ocho productores locales registrados recibieron la distinción del programa Sello Madryn, un reconocimiento que busca visibilizar y premiar la calidad, la mejora continua y el compromiso de quienes construyen la identidad productiva de la ciudad.",
+    "El intendente Gustavo Sastre puso en valor el rol de los emprendedores: dijo que, además de las grandes industrias como la pesca, el aluminio, el turismo, el pórfido o la construcción, hay «un tejido social que fortalece a una comunidad». Aseguró que seguirá acompañando al sector.",
+    "El secretario de Producción, Innovación y Empleo, Eduardo Arzani, explicó que el sello es «una distinción oficial» y «una garantía para el vecino y el visitante» de que detrás de cada producto hay trabajo, calidad y compromiso."
+   ],
+   "arte": "ciudad",
+   "tema": "Producción local",
+   "lugar": "lado"
+  },
+  {
+   "id": "toro-tango-campeon-mundo-sarmiento",
+   "fecha": "2026-12-19T04:06:40-03:00",
+   "sec": "ultimas",
+   "ciudad": "Sarmiento",
+   "titulo": "Tango, un Hereford nacido en Sarmiento, fue elegido campeón del mundo 2026",
+   "bajada": "El toro de la cabaña San Maron obtuvo la medalla de oro en el certamen internacional Champion of the World; es la primera vez que un Hereford argentino logra el título.",
+   "cuerpo": [
+    "«Tango», el toro que este año ya había sido Gran Campeón en la Exposición Rural de Palermo, fue distinguido como Campeón del Mundo 2026 en el certamen internacional Champion of the World, donde consiguió la medalla de oro con 10 puntos. Es la primera vez que un reproductor Hereford argentino alcanza este reconocimiento.",
+    "El ejemplar nació en Sarmiento, donde la cabaña San Maron mantiene su núcleo genético más importante, y se crió en el establecimiento que la firma tiene en Espartillar, en el sudoeste bonaerense. El certamen, que se realiza desde hace unos 20 años, evalúa mediante fotografías y videos a los mejores ejemplares de cada raza consagrados en las grandes exposiciones.",
+    "Tango se impuso primero en el campeonato sudamericano, por delante de dos reproductores uruguayos, y luego en la final mundial, superando a los representantes de Dinamarca y Nueva Zelanda. Tiene tres años y su genética ya está disponible para criadores.",
+    "El titular de San Maron, Juan Gabriel Seleme, destacó el valor simbólico del logro: «Lo importante de todo esto es que el Hereford de Argentina tiene clase mundial. La genética argentina es reconocida en el mundo»."
+   ],
+   "arte": "meseta",
+   "tema": "Ganadería",
+   "lugar": "lead"
+  },
+  {
    "id": "anillo-de-fuego-eclipse-trelew-la-esperanza",
    "fecha": "2026-12-19T03:06:49-03:00",
    "sec": "turismo",
@@ -331,8 +379,7 @@
     "Juárez agregó que el Municipio reacondiciona paradas y coloca garitas disponibles, y que avanza en la compra de 70 garitas nuevas."
    ],
    "arte": "ciudad",
-   "tema": "Transporte Comodoro",
-   "lugar": "lead"
+   "tema": "Transporte Comodoro"
   },
   {
    "id": "jurado-lago-puelo-culpable-violencia-genero",
@@ -591,8 +638,7 @@
     "Participaron de la visita el ministro de Producción, Julio Kresteff, y el propietario de la empresa, Omar Salinas."
    ],
    "arte": "valle",
-   "tema": "Zona Franca",
-   "lugar": "lado"
+   "tema": "Zona Franca"
   },
   {
    "id": "sarmiento-primer-tomografo-hospital-regional",
@@ -1307,51 +1353,6 @@
    ],
    "arte": "mar",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "bichitos-colorados-balance-2026",
-   "fecha": "2026-12-18T08:06:40-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "La escuelita Bichitos Colorados despide 2026 con dos terceros puestos en el mundialito de Puerto Madryn",
-   "bajada": "La escuela de fútbol, que jugó en la Liga del Valle, el baby y el semillero, destacó el comportamiento de sus chicos por sobre los resultados.",
-   "cuerpo": [
-    "La Escuelita de Fútbol Bichitos Colorados cerró 2026 tras participar en los torneos de la Liga de Fútbol Valle del Chubut, en el baby y en el semillero. En el mundialito de Puerto Madryn, la categoría 2018 fue tercera en la Copa de Plata y la 2019 terminó tercera en la Copa de Oro.",
-    "Su responsable, Pablo Sil, dijo que lo que más valoran no son los resultados sino el comportamiento en todas las canchas, que calificó de «ejemplar». También destacó el trabajo en equipo, el compañerismo, el compromiso y la responsabilidad como valores a seguir fortaleciendo a través del deporte.",
-    "La escuelita agradeció a técnicos, padres, delegados y jugadores, y espera un 2027 «lleno de trabajo e ilusión»."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol infantil"
-  },
-  {
-   "id": "ajedrez-esquel-asamblea-torneo-fin-de-anio",
-   "fecha": "2026-12-18T08:06:39-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "El Círculo de Ajedrez de Esquel renueva autoridades y cierra el año con un torneo en su nueva sede",
-   "bajada": "La asamblea general ordinaria será este domingo 20 de diciembre a las 16 en Miguens 40, y después habrá comida y torneo de fin de año.",
-   "cuerpo": [
-    "La Asociación Civil Círculo de Ajedrez de Esquel convocó a sus socios a la asamblea general ordinaria del domingo 20 de diciembre, a las 16, en su nueva sede de Miguens 40. La convocatoria lleva la firma del presidente, Randall Williams, y del secretario, Gerónimo Rossi.",
-    "En el orden del día figuran la consideración de memorias y balances de los ejercicios 2024 y 2025, la definición de las cuotas sociales para el año próximo y la elección de la Comisión Directiva y del órgano de fiscalización por finalización de mandatos. La asamblea sesionará con la mitad más uno de los socios o, media hora después, con los presentes.",
-    "Tras la reunión, los ajedrecistas compartirán una comida y un torneo para despedir 2026. Rossi pidió a la comunidad ajedrecística sumarse y aportar: «Como todo club deportivo y cultural, esta institución solo cobra vida y puede subsistir gracias a la participación activa de sus socios», dijo, y remarcó que el espacio fue cedido al club y que sostenerlo demanda recursos."
-   ],
-   "arte": "escenario",
-   "tema": "Ajedrez"
-  },
-  {
-   "id": "trelew-detenido-pedido-captura-hurto",
-   "fecha": "2026-12-18T07:06:20-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: detuvieron a un hombre que estaba prófugo desde abril de 2025 por un hurto",
-   "bajada": "Tenía pedido de captura vigente y fue capturado el jueves por la mañana en la zona sudoeste de la ciudad.",
-   "cuerpo": [
-    "Un chapista de 32 años, prófugo de la Justicia de Trelew desde abril de 2025, fue detenido el jueves alrededor de las nueve de la mañana en las inmediaciones de Rawson y Corrientes, en la zona sudoeste.",
-    "La causa es por un hurto tentado. El hombre no se había presentado en tribunales tras varias citaciones, por lo que fue declarado en rebeldía y la jueza penal Ivana Gonzales ordenó su detención.",
-    "La Policía corroboró que el pedido seguía vigente y lo apresó cuando caminaba por la calle."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
