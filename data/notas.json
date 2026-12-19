@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "esquel-renuncia-jefe-bromatologia",
+   "fecha": "2026-12-19T15:06:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: el intendente pidió la renuncia al jefe de Bromatología tras el operativo a un vendedor ambulante",
+   "bajada": "Matías Taccetta cuestionó la falta de empatía de los agentes y se comunicó con el vendedor; la Provincia investigará el accionar policial.",
+   "cuerpo": [
+    "El intendente de Esquel, Matías Taccetta, pidió la renuncia al responsable del área de Bromatología municipal por el operativo del viernes a la noche frente a un supermercado de la avenida Holdich, cuyo video se viralizó y generó indignación. \"La empatía, el buen trato, el diálogo con el vecino y garantizar la paz social son condición indispensable para quienes nos desempeñamos como servidores públicos\", sostuvo.",
+    "Taccetta habló personalmente con el vendedor, oriundo de Salta y residente en Bariloche. Se acordó devolverle el canasto y sus elementos de trabajo, con autorización de la jueza interviniente. La mercadería seguirá retenida hasta que Bromatología de la Provincia realice los controles sanitarios, previstos para la próxima semana con fecha a confirmar.",
+    "El ministro de Seguridad de Chubut, Héctor Iturrioz, informó al Municipio que se hará una investigación interna sobre el accionar del personal policial. El intendente dijo que no comparte la violencia y que la intención no es impedir que nadie trabaje, sino garantizar que lo haga dentro del marco normativo."
+   ],
+   "arte": "ciudad",
+   "tema": "Venta ambulante"
+  },
+  {
+   "id": "hinchas-madryn-fila-final-colon",
+   "fecha": "2026-12-19T15:06:44-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Cientos de hinchas hacen fila en el predio de Madryn antes de la final con Colón",
+   "bajada": "Comenzó el operativo de seguridad en torno al Club Social y Deportivo Madryn, con tres sectores de control.",
+   "cuerpo": [
+    "Cientos de hinchas con camisetas y banderas se acercaron al predio del Club Social y Deportivo Madryn a la espera de ingresar a la cancha. Personal de Tránsito y de la Policía ya trabaja en la zona.",
+    "El dispositivo se organiza en tres sectores: el interior del campo de juego, los accesos a plateas y tribunas, y las inmediaciones del estadio.",
+    "Se recuerda a quienes lleguen en vehículo que deberán estacionar a unas dos cuadras del predio y completar el trayecto a pie."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "hospital-madryn-primera-endarterectomia",
+   "fecha": "2026-12-19T15:06:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Hospital de Puerto Madryn hizo por primera vez una cirugía para prevenir ACV",
+   "bajada": "Se trató de una endarterectomía carotídea, de alta complejidad, practicada a una mujer de 60 años que recibió el alta a las 48 horas.",
+   "cuerpo": [
+    "El equipo de cirujanos del Hospital Zonal Dr. Andrés Ísola realizó por primera vez una endarterectomía carotídea, intervención que permite prevenir accidentes cerebrovasculares. La paciente, una mujer de 60 años, evolucionó favorablemente y fue dada de alta a las 48 horas.",
+    "La cirugía estuvo a cargo del neurocirujano Pablo Galván junto con Sebastián Neme y Horacio Pecci, cirujanos vascular y general, y el equipo de instrumentadores y enfermeros de Quirófano. Para esta primera vez fue necesario gestionar material quirúrgico específico.",
+    "Galván explicó que el procedimiento consiste en abrir la arteria carótida para retirar la placa acumulada en su interior y favorecer la circulación hacia el cerebro. La paciente tenía una estenosis completa de la carótida derecha y antecedentes de un ACV isquémico, y por su anatomía no podía recibir un stent.",
+    "Desde el hospital destacaron que la práctica suma capacidad de resolución y fortalece el abordaje de una patología cuyo diagnóstico y tratamiento oportunos son clave para reducir el riesgo de ACV."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "rada-tilly-monitoreo-ambiental-pecom",
+   "fecha": "2026-12-19T15:06:42-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Rada Tilly puso en marcha un plan de monitoreo ambiental por el derrame de PECOM",
+   "bajada": "El Municipio analiza agua de mar, arena y aire para documentar el impacto del vertido que llegó desde el arroyo La Mata hasta la costa.",
+   "cuerpo": [
+    "La Municipalidad de Rada Tilly lanzó un Plan de Monitoreo Ambiental para conocer el alcance de la afectación en la ciudad tras el incendio en la planta de PECOM en Comodoro Rivadavia y el posterior vertido de líquidos, que afectó al arroyo La Mata y llegó a la zona costera. El objetivo es contar con información técnica propia y tener fundamentos para reclamar medidas y exigir responsabilidades.",
+    "Los análisis de agua de mar y arena comenzaron el 4 de diciembre y se repiten cada 72 horas: ya se hicieron cinco muestreos en distintos sectores de la playa, y también se tomaron muestras mar adentro junto con el Gobierno provincial. Los resultados de laboratorio pueden demorar unos diez días.",
+    "En cuanto al aire, hubo monitoreos el 4 de diciembre en la bajada 30 y el 10 en las bajadas 26 y 30, cerca de la desembocadura del arroyo. Algunas mediciones dan resultados el mismo día y otras pueden tardar alrededor de 21 días.",
+    "Además, autoridades municipales recorren a diario los sectores afectados y el Municipio mantiene contacto con la empresa y con la Secretaría de Ambiente provincial. Los informes de laboratorio se pueden consultar en el sitio oficial radatilly.gob.ar."
+   ],
+   "arte": "playa",
+   "tema": "Incidente PECOM"
+  },
+  {
    "id": "torres-increpado-puerto-madryn-comite-ucr",
    "fecha": "2026-12-19T14:07:01-03:00",
    "sec": "politica",
@@ -1300,66 +1362,6 @@
    ],
    "arte": "playa",
    "tema": "Temporada de verano"
-  },
-  {
-   "id": "madryn-colon-final-ascenso-sabado",
-   "fecha": "2026-12-18T18:07:25-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn recibe a Colón en la final por el ascenso a la Liga Profesional",
-   "bajada": "El partido de vuelta se juega el sábado 19 a las 17.30 en el Abel Sastre, tras el 1-1 de la ida; si sigue igualado, se define por penales.",
-   "cuerpo": [
-    "Deportivo Madryn afronta este sábado uno de los partidos más importantes de su historia: recibe a Colón de Santa Fe a las 17.30 en el estadio Abel Sastre, por la revancha de la final del Reducido de la Primera Nacional. La ida terminó 1-1 y el ganador se queda con el segundo ascenso a la Liga Profesional.",
-    "La serie no tiene ventaja deportiva ni gol de visitante: si después de los 90 minutos el global sigue empatado, no habrá tiempo suplementario y el ascenso se resolverá por penales. El árbitro será Nazareno Arasa, con Gabriel Chade y José Castelli como asistentes; en el VAR estará Hernán Mastrángelo. El estadio abrirá sus puertas a las 14.30 y el partido se verá por LPF Play.",
-    "El Aurinegro, dirigido por Luis García, terminó cuarto en la Zona A con 60 puntos, los mismos que Colón. En el Reducido eliminó a Deportivo Maipú, Gimnasia de Jujuy y Atlanta, y llega invicto a esta instancia. Si asciende, será el primer club de Puerto Madryn en la máxima categoría; los últimos equipos chubutenses en Primera fueron Huracán de Comodoro Rivadavia (1976) e Independiente de Trelew (1972)."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "trelew-robo-local-indumentaria-rivadavia",
-   "fecha": "2026-12-18T16:07:01-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: ladrones se llevaron más de 2 millones de pesos en mercadería de un local céntrico",
-   "bajada": "El robo ocurrió de madrugada en un negocio de indumentaria de Rivadavia casi 9 de Julio; la dueña ya hizo la denuncia.",
-   "cuerpo": [
-    "Un local de indumentaria de la calle Rivadavia casi 9 de Julio, en Trelew, fue robado durante la madrugada de este viernes. Al abrir, a las 9, encontraron la puerta abierta, las cerraduras rotas y todo desparramado.",
-    "Según la propietaria, se llevaron ropa de hombre por unos 2 millones de pesos, entre prendas exhibidas y mercadería recién llegada que pensaba usar para las fiestas. También faltan un celular, una pava eléctrica y otros objetos, y los ladrones cargaron todo en bolsos y una valija dorada de gran tamaño.",
-    "La comerciante hizo la denuncia y la Policía fue al lugar a levantar huellas y revisar cámaras. Contó que abrió el local hace solo tres meses en esa zona, elegida por ser más céntrica y tener más cámaras."
-   ],
-   "arte": "noche",
-   "tema": "Robos"
-  },
-  {
-   "id": "sastre-final-deportivo-madryn-nueva-industria",
-   "fecha": "2026-12-18T16:07:00-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Sastre: un ascenso de Deportivo Madryn \"generaría una nueva industria en la ciudad\"",
-   "bajada": "El intendente destacó el impacto turístico y económico que tendría llegar a Primera División y convocó a la comunidad a acompañar al equipo en la final con Colón.",
-   "cuerpo": [
-    "Con la final entre Deportivo Madryn y Colón en puerta, el intendente de Puerto Madryn, Gustavo Sastre, analizó lo que significaría un eventual ascenso del Aurinegro, que llegaría por primera vez a la máxima categoría del fútbol argentino.",
-    "\"Lo vengo hablando hace días con integrantes del sector privado que están en la materia turística, en las agencias de viajes y de transporte, que esperan con ansias una posibilidad de estas porque indudablemente generaría una nueva industria en la ciudad\", señaló. Para el jefe comunal, la llegada de delegaciones, planteles e hinchas de todo el país beneficiaría al turismo, el comercio y los servicios.",
-    "Sastre fue presidente del club, que hoy conduce su hermano Ricardo, y recordó sus comienzos como dirigente, cuando el club carecía de infraestructura y empezaron, dijo, comprando un botiquín para ayudar a un cuerpo técnico. También convocó a toda la ciudad a acompañar al equipo."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "esquel-becas-deportivas-23-duplicaran-2027",
-   "fecha": "2026-12-18T16:06:59-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "Esquel entregó 23 becas deportivas y por primera vez sumó atletismo adaptado",
-   "bajada": "El municipio otorgó 6 becas de alto rendimiento y 17 becas estímulo, y anunció que los montos se duplicarán en 2027.",
-   "cuerpo": [
-    "La Municipalidad de Esquel entregó 6 becas para deportistas de alto rendimiento y 17 becas estímulo, con el fin de acompañar a quienes representan a la ciudad en distintas competencias.",
-    "Como novedad, esta edición incorporó por primera vez becas para deportistas de atletismo adaptado. Los beneficiarios practican atletismo, ciclismo, vóley, escalada, natación, arquería, karate, hockey y handball, además de la disciplina adaptada.",
-    "La entrega fue encabezada por el intendente Matías Taccetta, junto al subsecretario de Deportes, Hernán Maciel; el director de Deportes, Roberto Fusiman; y Claudia Ferretti, del Fondo de Desarrollo Deportivo. En el acto se anunció además que los montos de las becas se duplicarán en 2027."
-   ],
-   "arte": "cancha",
-   "tema": "Deporte cordillerano"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

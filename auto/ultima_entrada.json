@@ -1,118 +1,87 @@
 {
  "notas": [
   {
-   "id": "torres-entrega-17-viviendas-trelew-ex-procrear",
-   "sec": "politica",
-   "lugar": "lead",
-   "gacetilla": true,
-   "ciudad": "Trelew",
-   "tema": "Viviendas",
-   "foto": "barrio",
+   "id": "rada-tilly-monitoreo-ambiental-pecom",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Incidente PECOM",
+   "titulo": "Rada Tilly puso en marcha un plan de monitoreo ambiental por el derrame de PECOM",
+   "bajada": "El Municipio analiza agua de mar, arena y aire para documentar el impacto del vertido que llegó desde el arroyo La Mata hasta la costa.",
+   "cuerpo": [
+    "La Municipalidad de Rada Tilly lanzó un Plan de Monitoreo Ambiental para conocer el alcance de la afectación en la ciudad tras el incendio en la planta de PECOM en Comodoro Rivadavia y el posterior vertido de líquidos, que afectó al arroyo La Mata y llegó a la zona costera. El objetivo es contar con información técnica propia y tener fundamentos para reclamar medidas y exigir responsabilidades.",
+    "Los análisis de agua de mar y arena comenzaron el 4 de diciembre y se repiten cada 72 horas: ya se hicieron cinco muestreos en distintos sectores de la playa, y también se tomaron muestras mar adentro junto con el Gobierno provincial. Los resultados de laboratorio pueden demorar unos diez días.",
+    "En cuanto al aire, hubo monitoreos el 4 de diciembre en la bajada 30 y el 10 en las bajadas 26 y 30, cerca de la desembocadura del arroyo. Algunas mediciones dan resultados el mismo día y otras pueden tardar alrededor de 21 días.",
+    "Además, autoridades municipales recorren a diario los sectores afectados y el Municipio mantiene contacto con la empresa y con la Secretaría de Ambiente provincial. Los informes de laboratorio se pueden consultar en el sitio oficial radatilly.gob.ar."
+   ],
+   "foto": "playa",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429100/magazine/rada_tilly_monitorea_el_impacto_ambiental_del_derrame_de_pecom"
+  },
+  {
+   "id": "hospital-madryn-primera-endarterectomia",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Salud",
+   "titulo": "El Hospital de Puerto Madryn hizo por primera vez una cirugía para prevenir ACV",
+   "bajada": "Se trató de una endarterectomía carotídea, de alta complejidad, practicada a una mujer de 60 años que recibió el alta a las 48 horas.",
+   "cuerpo": [
+    "El equipo de cirujanos del Hospital Zonal Dr. Andrés Ísola realizó por primera vez una endarterectomía carotídea, intervención que permite prevenir accidentes cerebrovasculares. La paciente, una mujer de 60 años, evolucionó favorablemente y fue dada de alta a las 48 horas.",
+    "La cirugía estuvo a cargo del neurocirujano Pablo Galván junto con Sebastián Neme y Horacio Pecci, cirujanos vascular y general, y el equipo de instrumentadores y enfermeros de Quirófano. Para esta primera vez fue necesario gestionar material quirúrgico específico.",
+    "Galván explicó que el procedimiento consiste en abrir la arteria carótida para retirar la placa acumulada en su interior y favorecer la circulación hacia el cerebro. La paciente tenía una estenosis completa de la carótida derecha y antecedentes de un ACV isquémico, y por su anatomía no podía recibir un stent.",
+    "Desde el hospital destacaron que la práctica suma capacidad de resolución y fortalece el abordaje de una patología cuyo diagnóstico y tratamiento oportunos son clave para reducir el riesgo de ACV."
+   ],
+   "foto": "hospital",
    "arte": "ciudad",
-   "titulo": "Torres entregó 17 viviendas a trabajadores de la salud en Trelew y anticipó créditos hipotecarios para 2027",
-   "bajada": "El gobernador y el intendente Gerardo Merino encabezaron la entrega en el ex Procrear. En dos meses, la Provincia entregó más de 400 viviendas.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres encabezó, junto al intendente de Trelew, Gerardo Merino, la entrega de 17 viviendas a trabajadores de la salud en el desarrollo urbanístico del ex Procrear. Con esa entrega, otras 17 familias podrán pasar las fiestas de fin de año en su casa propia.",
-    "El complejo había quedado paralizado tras la suspensión de la obra pública nacional y fue terminado por la Provincia con recursos propios, a través del Instituto Provincial de la Vivienda y Desarrollo Urbano.",
-    "Torres destacó que en los últimos dos meses más de 400 familias chubutenses accedieron a la casa propia. Confirmó que la próxima semana se entregarán otras 68 unidades a trabajadores de la educación.",
-    "Además, anticipó que en 2027 el Banco del Chubut implementará un nuevo programa de créditos hipotecarios."
-   ],
-   "origen": "https://noticias.chubut.gob.ar/gacetilla/6042"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-14-42-0-el-hospital-de-puerto-madryn-realizo-por-primera-vez-una-intervencion-para-prevenir-un-acv"
   },
   {
-   "id": "capip-rechazo-paritarias-estiba-rawson",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Pesca",
-   "foto": "puerto",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "titulo": "Las pesqueras rechazaron abrir paritarias en la estiba en plena temporada en Rawson",
-   "bajada": "La Cámara Argentina Patagónica de Industrias Pesqueras advirtió que la estructura de costos del sector \"llegó a su límite\".",
-   "cuerpo": [
-    "La Cámara Argentina Patagónica de Industrias Pesqueras (CAPIP) rechazó el intento de abrir una negociación paritaria en los servicios de estiba mientras transcurre la temporada de pesca en el puerto de Rawson.",
-    "En un comunicado, la entidad empresaria sostuvo que el sector atraviesa un escenario de \"extrema exigencia económica y financiera\" y que las empresas hacen un esfuerzo para sostener la operación y los puestos de trabajo, en tierra y a bordo.",
-    "Para la cámara, es una \"verdadera incoherencia\" modificar las reglas y los valores operativos con la zafra ya iniciada. Planteó que los acuerdos y costos estructurales deben cerrarse antes del comienzo de cada temporada."
-   ],
-   "origen": "https://www.diariojornada.com.ar/429093/economia/la_capip_rechazo_el_intento_de_abrir_paritarias_en_la_estiba"
-  },
-  {
-   "id": "butch-cassidy-cabana-cholila-puesta-en-valor",
-   "sec": "turismo",
-   "ciudad": "Cholila",
-   "tema": "Turismo",
-   "foto": "cordillera",
-   "arte": "cordillera",
-   "titulo": "El Gobierno avanzará con la puesta en valor de la cabaña de Butch Cassidy en Cholila",
-   "bajada": "El ministro de Turismo, Diego Lapenna, confirmó mejoras junto al sector privado y proyectó un verano muy favorable.",
-   "cuerpo": [
-    "El ministro de Turismo y Áreas Protegidas del Chubut, Diego Lapenna, confirmó que el Gobierno avanzará con la puesta en valor de la histórica cabaña de Butch Cassidy en Cholila, mediante un trabajo conjunto con el sector privado.",
-    "El plan contempla mejoras en cartelería, iluminación y cámaras de seguridad, además de fortalecer el heliesquí como atractivo en la cordillera.",
-    "La cartera turística proyecta una temporada de verano muy favorable en toda la provincia, respaldada por el nivel de consultas y reservas. Habrá respaldo oficial a la Fiesta del Asado, la Fiesta del Tren a Vapor y la Fiesta de la Fruta Fina, y un operativo conjunto de Gobierno, Turismo y Cultura para asistir a las localidades."
-   ],
-   "origen": "https://www.diariojornada.com.ar/429088/sapiens/renovaran_la_historica_cabana_del_bandolero_butch_cassidy"
-  },
-  {
-   "id": "medio-maraton-pueblo-de-luis-trelew",
+   "id": "hinchas-madryn-fila-final-colon",
    "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Atletismo",
-   "foto": "corredores",
-   "arte": "ruta",
-   "titulo": "Más de 350 atletas largan el Medio Maratón \"Pueblo de Luis\" en Trelew",
-   "bajada": "Habrá pruebas de 21, 10 y 5 kilómetros y una caminata recreativa de 2K, con largada y llegada en el Museo Pueblo de Luis.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Cientos de hinchas hacen fila en el predio de Madryn antes de la final con Colón",
+   "bajada": "Comenzó el operativo de seguridad en torno al Club Social y Deportivo Madryn, con tres sectores de control.",
    "cuerpo": [
-    "Este sábado desde las 8 se disputa una nueva edición del Medio Maratón \"Pueblo de Luis\", con más de 350 inscriptos de distintos puntos de la región. Las distancias son 21K, 10K y 5K, además de una caminata recreativa de 2K.",
-    "La largada y la llegada serán en el Museo Pueblo de Luis, en Fontana y Lewis Jones. La acreditación se hizo el viernes de 12 a 17 en el Hotel La Aguada.",
-    "El trazado de la prueba principal incluye la avenida Fontana, Hipólito Yrigoyen, Capitán Murga, la Ruta 7 y el puente Hendre, con regreso al museo. Tránsito y Guardia Urbana resguardarán el recorrido.",
-    "La organiza Eventos Deportivos Trelew, con apoyo de la Coordinación de Deportes municipal. Entre los confirmados están Martín León, Luciano Galván, Carlos Colinecul y Evangelina Vanshi Thomas."
+    "Cientos de hinchas con camisetas y banderas se acercaron al predio del Club Social y Deportivo Madryn a la espera de ingresar a la cancha. Personal de Tránsito y de la Policía ya trabaja en la zona.",
+    "El dispositivo se organiza en tres sectores: el interior del campo de juego, los accesos a plateas y tribunas, y las inmediaciones del estadio.",
+    "Se recuerda a quienes lleguen en vehículo que deberán estacionar a unas dos cuadras del predio y completar el trayecto a pie."
    ],
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-18-20-4-0-es-la-hora-del-medio-maraton-pueblo-de-luis"
-  },
-  {
-   "id": "andres-iglesias-deja-germinal",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Fútbol",
    "foto": "futbol",
    "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "titulo": "Andrés Iglesias dejó de ser el director técnico de Germinal",
-   "bajada": "El entrenador lo anunció en sus redes sociales y agradeció al presidente Alejandro Yaniez y a todo el club.",
-   "cuerpo": [
-    "Andrés Iglesias no continuará como director técnico de Germinal. Lo anunció en su cuenta de Instagram: \"Hoy cierro mi etapa en Germinal. Gracias a Alejandro Yaniez, presidente, por la oportunidad\".",
-    "Bajo su conducción, el equipo capitalino no tuvo sobresaltos con la permanencia y estuvo cerca de clasificar a la segunda fase, con uno de los presupuestos más bajos de la categoría.",
-    "Germinal jugará en un grupo distinto en la primera fase. Respecto de la zona de este año, no estarán Sol de Mayo ni Santamarina, que descendieron al Argentino del Interior."
-   ],
-   "origen": "https://www.diariojornada.com.ar/429099/deportes/andres_iglesias_no_continuara_como_dt_de_germinal"
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-14-24-0-los-hinchas-ya-hacen-fila-fuera-del-predio-del-club-madryn"
   },
   {
-   "id": "torres-increpado-puerto-madryn-comite-ucr",
-   "sec": "politica",
-   "lugar": "lado",
-   "ciudad": "Puerto Madryn",
-   "tema": "Política",
-   "foto": "reunion",
-   "arte": "ciudad",
-   "titulo": "Torres fue increpado por tres hombres durante un encuentro político en Puerto Madryn",
-   "bajada": "El episodio ocurrió el jueves en el comité radical. Desde el sector pesquero dicen que los involucrados no eran trabajadores efectivos de Alpesca.",
+   "id": "esquel-renuncia-jefe-bromatologia",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Venta ambulante",
+   "titulo": "Esquel: el intendente pidió la renuncia al jefe de Bromatología tras el operativo a un vendedor ambulante",
+   "bajada": "Matías Taccetta cuestionó la falta de empatía de los agentes y se comunicó con el vendedor; la Provincia investigará el accionar policial.",
    "cuerpo": [
-    "El gobernador Ignacio Torres fue increpado el jueves por la noche por tres hombres durante un encuentro político en el comité de la UCR de Puerto Madryn. Cuando tomó el micrófono al final de la reunión, dos de ellos se le acercaron y le reclamaron por su situación laboral y por ingresar a trabajar a la planta de Red Chamber. Todo quedó filmado y circuló en redes.",
-    "Algunos funcionarios intervinieron para calmar la situación y conversaron con el grupo, entre ellos el referente del peronismo de Trelew Gustavo Mac Karthy.",
-    "El presidente del comité, Carlos Díaz, dijo que el episodio parecía planificado, aunque luego le restó gravedad.",
-    "Desde el sector pesquero indicaron que esas personas nunca fueron trabajadores efectivos de Alpesca, sino relevos que cumplían tareas temporales."
+    "El intendente de Esquel, Matías Taccetta, pidió la renuncia al responsable del área de Bromatología municipal por el operativo del viernes a la noche frente a un supermercado de la avenida Holdich, cuyo video se viralizó y generó indignación. \"La empatía, el buen trato, el diálogo con el vecino y garantizar la paz social son condición indispensable para quienes nos desempeñamos como servidores públicos\", sostuvo.",
+    "Taccetta habló personalmente con el vendedor, oriundo de Salta y residente en Bariloche. Se acordó devolverle el canasto y sus elementos de trabajo, con autorización de la jueza interviniente. La mercadería seguirá retenida hasta que Bromatología de la Provincia realice los controles sanitarios, previstos para la próxima semana con fecha a confirmar.",
+    "El ministro de Seguridad de Chubut, Héctor Iturrioz, informó al Municipio que se hará una investigación interna sobre el accionar del personal policial. El intendente dijo que no comparte la violencia y que la intención no es impedir que nadie trabaje, sino garantizar que lo haga dentro del marco normativo."
    ],
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-18-19-57-0-los-que-increparon-al-gobernador-nunca-habrian-presentado-la-acreditacion-de-ser-trabajadores-efectivos-de-alpesca"
+   "foto": "policia",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429103/magazine/echaron_al_jefe_de_bromatologia_tras_la_violenta_detencion_del_vendedor"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429089/economia/los_salarios_universitarios_cayeron_248_real_desde_2023",
-  "https://www.elchubut.com.ar/trelew/2026-12-19-13-14-0-mas-de-400-viviendas-en-dos-meses-torres-encabezo-una-nueva-entrega-de-casas-en-trelew-y-anticipo-un-programa-de-creditos-hipotecarios-para-2027",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-18-15-10-0-ray-gunn-de-brad-bird-ya-esta-disponible-en-netflix",
-  "https://canal12web.com/entrega-de-viviendas-a-trabajadores-de-la-salud-en-trelew-y-nuevas-obras-en-el-ex-procrear/",
-  "https://cholilaonline.ar/2026/12/viviendas-en-trelew-torres-entrego-casas-creditos-2027.html",
-  "https://cholilaonline.ar/2026/12/puerto-madryn-por-primera-vez-chubut-recibio-al-costa-serena-en-su-travesia-desde-australia.html",
-  "https://cholilaonline.ar/2026/12/comodoro-30-anos-del-cpb-don-bosco-el-municipio-celebro-su-historia-y-destaco-el-trabajo-en-territorio.html",
-  "https://cholilaonline.ar/2026/12/trump-cumbre-kim-jong-un-2027-corea-del-sur-tropas-comercio.html"
+  "https://www.diariojornada.com.ar/429102/deportes/tevez_y_sus_invitados_revolucionaron_fuerte_apache_",
+  "https://www.diariojornada.com.ar/429104/magazine/murio_luis_landriscina_en_el_dia_de_su_cumpleanos",
+  "https://www.elchubut.com.ar/deportes/2026-12-18-20-8-0-referentes-de-la-gimnasia-artistica-ya-ponen-foco-en-la-temporada-2027",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-18-19-51-0-la-pastoral-juvenil-sagrado-corazon-realizo-el-ultimo-encuentro-del-ano",
+  "https://canal12web.com/murio-luis-landriscina-el-maestro-que-hizo-del-humor-y-la-palabra-un-patrimonio-argentino/",
+  "https://canal12web.com/a-35-anos-de-la-despedida-de-ricardo-bochini-el-eterno-idolo-de-independiente/",
+  "https://canal12web.com/con-prision-preventiva-elevaron-a-juicio-oral-a-los-dos-detenidos-por-el-intento-de-robo-a-rosatti/",
+  "https://canal12web.com/marcello-mastroianni-a-30-anos-de-la-muerte-de-un-icono-del-cine-italiano/",
+  "https://cholilaonline.ar/2026/12/diablos-rojos-cerro-un-ano-con-titulos-y-podios-para-puerto-madryn.html",
+  "https://cholilaonline.ar/2026/12/taccetta-renuncia-jefe-bromatologia-esquel-chubut-investigara-operativo-policial.html",
+  "https://cholilaonline.ar/2026/12/murio-luis-landriscina-91-anos-maestro-cuento-humor-argentino.html",
+  "https://cholilaonline.ar/2026/12/ricardo-delgado-no-habra-crisis-cambiaria-en-2027-pero-la-economia-se-movera-muy-poco.html"
  ]
 }
