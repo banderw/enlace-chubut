@@ -1,97 +1,118 @@
 {
  "notas": [
   {
-   "id": "uber-esquel-no-esta-prohibido",
+   "id": "torres-entrega-17-viviendas-trelew-ex-procrear",
    "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Transporte Esquel",
-   "titulo": "Esquel: un dictamen legal indica que Uber no está prohibido y se considera habilitado",
-   "bajada": "El asesor legal del Concejo Deliberante opinó que no hay norma que impida el servicio. El cuerpo analiza el proyecto para regular taxis, remises y aplicaciones.",
-   "cuerpo": [
-    "En el Concejo Deliberante de Esquel se encuentra en estudio el proyecto del Ejecutivo municipal para regular los servicios de taxis, remises y otros transportes de pasajeros, entre ellos Uber y otras aplicaciones.",
-    "Durante la sesión del viernes, el concejal Rafael Crea, de Juntos por el Cambio, informó que la comisión de transporte recibió un dictamen del asesor legal del cuerpo. Según ese texto, Uber no está prohibido en la ciudad y, por lo tanto, se lo considera habilitado.",
-    "Crea sostuvo que es un deber del Concejo dar un marco jurídico tanto a los choferes como a los usuarios de los autos de aplicación, y convocó a trabajar en la comisión para avanzar con la regulación y dar mayor seguridad a estos servicios."
-   ],
-   "foto": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429095/politica/uber_no_esta_prohibido_en_esquel"
-  },
-  {
-   "id": "esquel-repavimentacion-avenida-ameghino",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Obras Esquel",
-   "titulo": "Comenzó la repavimentación de la avenida Ameghino de Esquel",
-   "bajada": "Las tareas, a cargo de la empresa Rigel, se hacen junto al Gobierno provincial e incluyen también sectores de las rutas nacionales 40 y 259.",
-   "cuerpo": [
-    "El miércoles comenzaron los primeros trabajos de repavimentación de la avenida Ameghino, en Esquel. La obra la lleva adelante el municipio junto al Gobierno provincial y también contempla sectores de las rutas nacionales 40 y 259.",
-    "En esta primera etapa, la empresa Rigel limpió el pavimento existente para avanzar con el sellado de fisuras. Los paños con deterioro muy importante serán retirados por completo para reconstruir la base y colocar una nueva carpeta asfáltica; en el resto se colocará carpeta nueva sobre el pavimento actual.",
-    "El intendente Taccetta explicó que la avenida estuvo 40 años sin el mantenimiento necesario y que en los últimos tres años se invirtieron recursos municipales en bacheo. \"Sabíamos que necesitábamos una solución definitiva. Hoy estamos dando ese paso\", dijo, y agradeció al gobernador Ignacio Torres por el acompañamiento."
-   ],
-   "foto": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ruta",
-   "lugar": "lado",
-   "origen": "https://www.diariojornada.com.ar/429097/magazine/comenzo_la_repavimentacion_de_la_avenida_ameghino"
-  },
-  {
-   "id": "trelew-transporte-horario-verano-21-diciembre",
-   "sec": "ultimas",
+   "lugar": "lead",
+   "gacetilla": true,
    "ciudad": "Trelew",
-   "tema": "Transporte Trelew",
-   "titulo": "Trelew: el transporte urbano pasa al horario de verano desde el 21 de diciembre",
-   "bajada": "De lunes a viernes, los colectivos funcionarán con las frecuencias de los sábados.",
-   "cuerpo": [
-    "La empresa de transporte urbano de pasajeros de Trelew informó que a partir del 21 de diciembre comenzará a regir el horario de verano.",
-    "Durante este período, los servicios de lunes a viernes funcionarán con las frecuencias correspondientes a los días sábados. La medida busca adecuar el servicio a la modalidad de la temporada estival.",
-    "Se recomienda a los usuarios tener en cuenta el cambio y planificar sus viajes con anticipación para evitar inconvenientes."
-   ],
-   "foto": "colectivo",
+   "tema": "Viviendas",
+   "foto": "barrio",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-19-12-38-0-transporte-el-22-modifica-sus-horarios-por-el-inicio-de-la-temporada-de-verano"
+   "titulo": "Torres entregó 17 viviendas a trabajadores de la salud en Trelew y anticipó créditos hipotecarios para 2027",
+   "bajada": "El gobernador y el intendente Gerardo Merino encabezaron la entrega en el ex Procrear. En dos meses, la Provincia entregó más de 400 viviendas.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres encabezó, junto al intendente de Trelew, Gerardo Merino, la entrega de 17 viviendas a trabajadores de la salud en el desarrollo urbanístico del ex Procrear. Con esa entrega, otras 17 familias podrán pasar las fiestas de fin de año en su casa propia.",
+    "El complejo había quedado paralizado tras la suspensión de la obra pública nacional y fue terminado por la Provincia con recursos propios, a través del Instituto Provincial de la Vivienda y Desarrollo Urbano.",
+    "Torres destacó que en los últimos dos meses más de 400 familias chubutenses accedieron a la casa propia. Confirmó que la próxima semana se entregarán otras 68 unidades a trabajadores de la educación.",
+    "Además, anticipó que en 2027 el Banco del Chubut implementará un nuevo programa de créditos hipotecarios."
+   ],
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/6042"
   },
   {
-   "id": "madryn-hombre-detenido-violencia-genero",
-   "sec": "policiales",
+   "id": "capip-rechazo-paritarias-estiba-rawson",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Pesca",
+   "foto": "puerto",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "titulo": "Las pesqueras rechazaron abrir paritarias en la estiba en plena temporada en Rawson",
+   "bajada": "La Cámara Argentina Patagónica de Industrias Pesqueras advirtió que la estructura de costos del sector \"llegó a su límite\".",
+   "cuerpo": [
+    "La Cámara Argentina Patagónica de Industrias Pesqueras (CAPIP) rechazó el intento de abrir una negociación paritaria en los servicios de estiba mientras transcurre la temporada de pesca en el puerto de Rawson.",
+    "En un comunicado, la entidad empresaria sostuvo que el sector atraviesa un escenario de \"extrema exigencia económica y financiera\" y que las empresas hacen un esfuerzo para sostener la operación y los puestos de trabajo, en tierra y a bordo.",
+    "Para la cámara, es una \"verdadera incoherencia\" modificar las reglas y los valores operativos con la zafra ya iniciada. Planteó que los acuerdos y costos estructurales deben cerrarse antes del comienzo de cada temporada."
+   ],
+   "origen": "https://www.diariojornada.com.ar/429093/economia/la_capip_rechazo_el_intento_de_abrir_paritarias_en_la_estiba"
+  },
+  {
+   "id": "butch-cassidy-cabana-cholila-puesta-en-valor",
+   "sec": "turismo",
+   "ciudad": "Cholila",
+   "tema": "Turismo",
+   "foto": "cordillera",
+   "arte": "cordillera",
+   "titulo": "El Gobierno avanzará con la puesta en valor de la cabaña de Butch Cassidy en Cholila",
+   "bajada": "El ministro de Turismo, Diego Lapenna, confirmó mejoras junto al sector privado y proyectó un verano muy favorable.",
+   "cuerpo": [
+    "El ministro de Turismo y Áreas Protegidas del Chubut, Diego Lapenna, confirmó que el Gobierno avanzará con la puesta en valor de la histórica cabaña de Butch Cassidy en Cholila, mediante un trabajo conjunto con el sector privado.",
+    "El plan contempla mejoras en cartelería, iluminación y cámaras de seguridad, además de fortalecer el heliesquí como atractivo en la cordillera.",
+    "La cartera turística proyecta una temporada de verano muy favorable en toda la provincia, respaldada por el nivel de consultas y reservas. Habrá respaldo oficial a la Fiesta del Asado, la Fiesta del Tren a Vapor y la Fiesta de la Fruta Fina, y un operativo conjunto de Gobierno, Turismo y Cultura para asistir a las localidades."
+   ],
+   "origen": "https://www.diariojornada.com.ar/429088/sapiens/renovaran_la_historica_cabana_del_bandolero_butch_cassidy"
+  },
+  {
+   "id": "medio-maraton-pueblo-de-luis-trelew",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Atletismo",
+   "foto": "corredores",
+   "arte": "ruta",
+   "titulo": "Más de 350 atletas largan el Medio Maratón \"Pueblo de Luis\" en Trelew",
+   "bajada": "Habrá pruebas de 21, 10 y 5 kilómetros y una caminata recreativa de 2K, con largada y llegada en el Museo Pueblo de Luis.",
+   "cuerpo": [
+    "Este sábado desde las 8 se disputa una nueva edición del Medio Maratón \"Pueblo de Luis\", con más de 350 inscriptos de distintos puntos de la región. Las distancias son 21K, 10K y 5K, además de una caminata recreativa de 2K.",
+    "La largada y la llegada serán en el Museo Pueblo de Luis, en Fontana y Lewis Jones. La acreditación se hizo el viernes de 12 a 17 en el Hotel La Aguada.",
+    "El trazado de la prueba principal incluye la avenida Fontana, Hipólito Yrigoyen, Capitán Murga, la Ruta 7 y el puente Hendre, con regreso al museo. Tránsito y Guardia Urbana resguardarán el recorrido.",
+    "La organiza Eventos Deportivos Trelew, con apoyo de la Coordinación de Deportes municipal. Entre los confirmados están Martín León, Luciano Galván, Carlos Colinecul y Evangelina Vanshi Thomas."
+   ],
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-18-20-4-0-es-la-hora-del-medio-maraton-pueblo-de-luis"
+  },
+  {
+   "id": "andres-iglesias-deja-germinal",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Fútbol",
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "titulo": "Andrés Iglesias dejó de ser el director técnico de Germinal",
+   "bajada": "El entrenador lo anunció en sus redes sociales y agradeció al presidente Alejandro Yaniez y a todo el club.",
+   "cuerpo": [
+    "Andrés Iglesias no continuará como director técnico de Germinal. Lo anunció en su cuenta de Instagram: \"Hoy cierro mi etapa en Germinal. Gracias a Alejandro Yaniez, presidente, por la oportunidad\".",
+    "Bajo su conducción, el equipo capitalino no tuvo sobresaltos con la permanencia y estuvo cerca de clasificar a la segunda fase, con uno de los presupuestos más bajos de la categoría.",
+    "Germinal jugará en un grupo distinto en la primera fase. Respecto de la zona de este año, no estarán Sol de Mayo ni Santamarina, que descendieron al Argentino del Interior."
+   ],
+   "origen": "https://www.diariojornada.com.ar/429099/deportes/andres_iglesias_no_continuara_como_dt_de_germinal"
+  },
+  {
+   "id": "torres-increpado-puerto-madryn-comite-ucr",
+   "sec": "politica",
+   "lugar": "lado",
    "ciudad": "Puerto Madryn",
-   "tema": "Seguridad",
-   "titulo": "Puerto Madryn: detuvieron a un hombre de 51 años por agredir a una mujer",
-   "bajada": "Ocurrió esta madrugada en la zona oeste. El agresor se entregó a la policía y quedará detenido hasta la audiencia.",
-   "cuerpo": [
-    "Cerca de las 6 de la mañana, una mujer pidió ayuda en la vía pública, sobre la calle Moreno, en la zona oeste de Puerto Madryn, y denunció haber sido agredida. Desde el Centro de Monitoreo se alertó a la policía, que llegó rápidamente.",
-    "Los efectivos constataron que la mujer tenía manchas de sangre y lesiones visibles en los brazos. Ella contó que había sido golpeada en el rostro y la cabeza por un hombre que seguía dentro de su domicilio.",
-    "El hombre, de 51 años, salió voluntariamente y fue detenido. Ingresó a la dependencia policial por lesiones en contexto de violencia de género y permanecerá detenido hasta la audiencia de control de detención. La mujer fue trasladada a la Comisaría de la Mujer, donde radicó la denuncia."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-12-24-0-un-hombre-detenido-por-agredir-a-una-mujer"
-  },
-  {
-   "id": "comodoro-horarios-comercios-24-31-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Fiestas",
-   "titulo": "Comodoro: los comercios cerrarían a las 17 el 24 y a las 16 el 31 de diciembre",
-   "bajada": "El Centro de Empleados de Comercio buscará sostener el convenio vigente con la Cámara de Comercio y reclama además un bono de fin de año.",
-   "cuerpo": [
-    "El Centro de Empleados de Comercio de Comodoro Rivadavia buscará mantener el acuerdo con la Cámara de Comercio local para las fiestas: comercios y supermercados cerrarían a las 17 el jueves 24 de diciembre y a las 16 el jueves 31, para que los trabajadores puedan celebrar con sus familias.",
-    "El secretario gremial, Matías Silva, señaló que en principio se respetará el convenio vigente desde 2015, que alcanza a todos los locales sin afectar a quienes ya cierran antes. El gremio seguirá atento antes de cada jornada. El 25 de diciembre y el 1 de enero son feriados nacionales: quienes sean convocados a trabajar deben cobrar las horas con un recargo del 100%.",
-    "En paralelo, el sindicato impulsa un bono extraordinario de fin de año, sin monto definido aún. Silva indicó que dialoga con el cuerpo de delegados para elevar un escrito a las empresas, en un 2026 marcado por la caída del consumo, el cierre de locales y más de 2.500 puestos de trabajo perdidos en el comercio comodorense."
-   ],
-   "foto": "comercio",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "tema": "Política",
+   "foto": "reunion",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/comercios-comodoro-rivadavia-horarios-24-31-diciembre-feriados-bono.html"
+   "titulo": "Torres fue increpado por tres hombres durante un encuentro político en Puerto Madryn",
+   "bajada": "El episodio ocurrió el jueves en el comité radical. Desde el sector pesquero dicen que los involucrados no eran trabajadores efectivos de Alpesca.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres fue increpado el jueves por la noche por tres hombres durante un encuentro político en el comité de la UCR de Puerto Madryn. Cuando tomó el micrófono al final de la reunión, dos de ellos se le acercaron y le reclamaron por su situación laboral y por ingresar a trabajar a la planta de Red Chamber. Todo quedó filmado y circuló en redes.",
+    "Algunos funcionarios intervinieron para calmar la situación y conversaron con el grupo, entre ellos el referente del peronismo de Trelew Gustavo Mac Karthy.",
+    "El presidente del comité, Carlos Díaz, dijo que el episodio parecía planificado, aunque luego le restó gravedad.",
+    "Desde el sector pesquero indicaron que esas personas nunca fueron trabajadores efectivos de Alpesca, sino relevos que cumplían tareas temporales."
+   ],
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-18-19-57-0-los-que-increparon-al-gobernador-nunca-habrian-presentado-la-acreditacion-de-ser-trabajadores-efectivos-de-alpesca"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429098/magazine/jornada_despidio_el_ano_a_puro_asado_agua_y_karaoke",
-  "https://www.diariojornada.com.ar/429096/politica/trevelin_adhirio_a_las_elecciones_de_marzo",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-18-15-55-0-las-reglas-del-boxeador-llegara-con-romance-y-peleas-clandestinas-a-disney",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-18-15-31-0-el-ultimo-programa-de-mirtha-legrand-se-emitira-el-lunes-21",
-  "https://cholilaonline.ar/2026/12/cayo-una-pareja-en-comodoro-rivadavia-tras-robar-una-chapa-de-bronce.html",
-  "https://cholilaonline.ar/2026/12/un-dia-como-hoy-de-1946-se-sanciono-la-gobernacion-militar-de-comodoro-rivadavia.html",
-  "https://cholilaonline.ar/2026/12/river-belgrano-trofeo-campeones-posible-formacion-hora-montiel.html"
+  "https://www.diariojornada.com.ar/429089/economia/los_salarios_universitarios_cayeron_248_real_desde_2023",
+  "https://www.elchubut.com.ar/trelew/2026-12-19-13-14-0-mas-de-400-viviendas-en-dos-meses-torres-encabezo-una-nueva-entrega-de-casas-en-trelew-y-anticipo-un-programa-de-creditos-hipotecarios-para-2027",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-18-15-10-0-ray-gunn-de-brad-bird-ya-esta-disponible-en-netflix",
+  "https://canal12web.com/entrega-de-viviendas-a-trabajadores-de-la-salud-en-trelew-y-nuevas-obras-en-el-ex-procrear/",
+  "https://cholilaonline.ar/2026/12/viviendas-en-trelew-torres-entrego-casas-creditos-2027.html",
+  "https://cholilaonline.ar/2026/12/puerto-madryn-por-primera-vez-chubut-recibio-al-costa-serena-en-su-travesia-desde-australia.html",
+  "https://cholilaonline.ar/2026/12/comodoro-30-anos-del-cpb-don-bosco-el-municipio-celebro-su-historia-y-destaco-el-trabajo-en-territorio.html",
+  "https://cholilaonline.ar/2026/12/trump-cumbre-kim-jong-un-2027-corea-del-sur-tropas-comercio.html"
  ]
 }
