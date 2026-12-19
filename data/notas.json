@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "anillo-de-fuego-eclipse-trelew-la-esperanza",
+   "fecha": "2026-12-19T03:06:49-03:00",
+   "sec": "turismo",
+   "ciudad": "Trelew",
+   "titulo": "Anillo de Fuego Patagónico: una propuesta para vivir el eclipse anular del 6 de febrero en Chubut",
+   "bajada": "Una empresa de Trelew organiza una experiencia de campamento y astroturismo en el refugio de vida silvestre La Esperanza, a 200 metros del mar.",
+   "cuerpo": [
+    "El 6 de febrero un eclipse solar anular cruzará el territorio de Chubut y, desde Trelew, la empresa Acrux Turismo ya prepara una propuesta para verlo en plena naturaleza: el Anillo de Fuego Patagónico, en el refugio de vida silvestre La Esperanza.",
+    "Habrá dos modalidades. La primera arranca el día previo, con llegada al refugio a las 16 y la posibilidad de acampar, entrar con motor home o alojarse en las casitas de los voluntarios. El itinerario incluye una visita a la colonia de lobos marinos de la estancia, una comida campestre, astroturismo bajo un cielo sin contaminación lumínica y una fogata con leyendas e historias sobre eclipses.",
+    "El 6 de febrero las actividades comenzarán temprano con una charla informativa antes de esperar el fenómeno."
+   ],
+   "arte": "noche",
+   "tema": "Eclipse 2027"
+  },
+  {
+   "id": "sendero-evolutivo-jardin-botanico-madryn",
+   "fecha": "2026-12-19T03:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Jardín Botánico de Puerto Madryn elegió cuatro proyectos artísticos para su sendero evolutivo",
+   "bajada": "Las obras unirán arte y ciencia para contar la historia de las plantas y comenzarán a concretarse en 2027.",
+   "cuerpo": [
+    "El Jardín Botánico de la Patagonia Extraandina, en Puerto Madryn y dependiente del IPEEC-CONICET, seleccionó cuatro propuestas del concurso \"El sendero evolutivo de las plantas – Historias de cooperación, adaptación y persistencia\". Las obras corresponden a cuatro de las seis estaciones previstas para el recorrido interpretativo al aire libre; las otras dos quedaron vacantes en esta convocatoria.",
+    "Los proyectos elegidos son los del Grupo de Taller Mural – Cooperativa Talleres Murales Spencer (estación 1, \"La alianza original\"), de Natalia Ruocco (estación 3, \"Crecer hacia el cielo: el transporte interno\"), del colectivo Barro & Tinta, de Trelew (estación 4, \"Semillas: viajar, resistir, sobrevivir\") y de Graciela Sarsa Lopez (estación 5, \"Flores y frutos: el lenguaje de la atracción\").",
+    "Cada estación aborda un momento clave de la evolución vegetal. La primera narra el origen de los organismos fotosintéticos con núcleo, a partir de una antigua asociación entre una célula eucariota y una bacteria que dio origen a los cloroplastos. Las intervenciones comenzarán a hacerse realidad durante 2027."
+   ],
+   "arte": "valle",
+   "tema": "Jardín Botánico"
+  },
+  {
+   "id": "documental-orquesta-inta-colon",
+   "fecha": "2026-12-19T03:06:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson estrena el documental de la Orquesta del INTA en el Teatro Colón",
+   "bajada": "La proyección será el lunes 21 de diciembre a las 20 en la Peatonal Casa de Gobierno.",
+   "cuerpo": [
+    "El lunes 21 de diciembre a las 20 se estrenará en la Peatonal Casa de Gobierno de Rawson el documental sobre la Orquesta Infanto Juvenil del Barrio INTA de Trelew y su paso por el Teatro Colón.",
+    "La agrupación se presentó en el Salón Dorado del histórico teatro porteño el 18 de septiembre de 2026, en el marco de sus 25 años de trayectoria.",
+    "A partir de esa experiencia se armó un proyecto audiovisual que repasa la historia de la orquesta y el viaje a la Ciudad de Buenos Aires para actuar en uno de los escenarios más reconocidos del país."
+   ],
+   "arte": "escenario",
+   "tema": "Orquesta del INTA"
+  },
+  {
    "id": "marin-ypf-exportador-petroleo-2032",
    "fecha": "2026-12-19T02:06:35-03:00",
    "sec": "nacionales",
@@ -1307,52 +1352,6 @@
    ],
    "arte": "noche",
    "tema": "Policiales"
-  },
-  {
-   "id": "pelota-paleta-finales-torneo-provincial",
-   "fecha": "2026-12-18T07:06:19-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Pelota paleta: se juegan las finales de la primera edición del Torneo Provincial",
-   "bajada": "Hoy y mañana se definen los títulos de tercera y segunda categoría en los trinquetes del Club Don Bosco y de Racing Club.",
-   "cuerpo": [
-    "Terminó la etapa previa de la primera edición del Torneo Provincial de Pelota Paleta, en la que participaron Typac de Comodoro Rivadavia, La Española de Esquel, Ferro de Puerto Madryn, Racing Club de Trelew y el Club Don Bosco de Rawson. Se jugó en segunda y tercera categoría.",
-    "Las dos primeras parejas de cada categoría llegaron a la final, y la que quedó primera juega de local. En tercera, hoy desde las 20 en el trinquete del Club Don Bosco, los capitalinos se miden con los representantes de Racing Club.",
-    "En segunda categoría, la gran final será mañana desde las 18 en el trinquete «Francisco Pérez» de Racing Club, entre el local y Ferro de Puerto Madryn."
-   ],
-   "arte": "cancha",
-   "tema": "Pelota paleta"
-  },
-  {
-   "id": "ciclismo-montana-esquel-cierre-campeonato",
-   "fecha": "2026-12-18T07:06:18-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "Esquel cerró el Campeonato Regional de Ciclismo de Montaña 2026 en la Laguna La Zeta",
-   "bajada": "La cuarta y última fecha se corrió el domingo en la Reserva Natural Urbana Laguna La Zeta, con ciclistas de varias localidades de la región.",
-   "cuerpo": [
-    "Con el acompañamiento de Chubut Deportes, Esquel fue escenario de la cuarta y última fecha del Campeonato Regional de Ciclismo de Montaña 2026, que se desarrolló en la Reserva Natural Urbana Laguna La Zeta.",
-    "El certamen había pasado antes por Gualjaina, El Maitén y Trevelin. En el cierre en Esquel se disputaron pruebas de la modalidad XCO (Cross Country Olímpico), en circuitos que exigieron resistencia y habilidad técnica.",
-    "Participaron deportistas de distintas localidades de Chubut y de provincias vecinas, en categorías que fueron desde Pata-Pata e Infantiles hasta Juveniles, Mayores y Veteranos."
-   ],
-   "arte": "cordillera",
-   "tema": "Ciclismo de montaña"
-  },
-  {
-   "id": "puerto-piramides-best-tourism-villages-onu",
-   "fecha": "2026-12-18T05:06:31-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Pirámides",
-   "titulo": "Puerto Pirámides fue distinguida por ONU Turismo y Chubut suma tres pueblos premiados",
-   "bajada": "Junto a Gaiman y Trevelin, la localidad convirtió a Chubut en la única provincia argentina con tres pueblos reconocidos en el programa Best Tourism Villages.",
-   "cuerpo": [
-    "Chubut se convirtió en la única provincia argentina con tres localidades reconocidas por el programa Best Tourism Villages de ONU Turismo, tras la distinción a Puerto Pirámides como uno de los mejores pueblos turísticos del mundo. Gaiman y Trevelin habían sido premiadas en 2024.",
-    "El encuentro internacional se celebró por primera vez en la Argentina, con sedes en el Palacio Libertad y el Cine Teatro Tango Porteño, en la Ciudad de Buenos Aires.",
-    "El ministro de Turismo y Áreas Protegidas, Diego Lapenna, destacó el rol de la Ley de Incentivos a la Inversión Turística impulsada por el gobernador Ignacio Torres y dijo que «en un contexto económico complejo, se han logrado generar más de 60 millones de dólares en inversiones turísticas en la provincia».",
-    "La subsecretaria de Turismo, Magalí Volpi, remarcó que el reconocimiento permite integrar una red global de excelencia y abrir vías de financiamiento e inversión, y el intendente Jorge Perversi sostuvo que la distinción corona el esfuerzo de toda la comunidad."
-   ],
-   "arte": "playa",
-   "tema": "Turismo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
