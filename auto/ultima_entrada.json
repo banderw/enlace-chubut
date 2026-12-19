@@ -1,95 +1,62 @@
 {
  "notas": [
   {
-   "id": "juzgado-paz-aldea-epulef",
-   "sec": "ultimas",
-   "ciudad": "Aldea Epulef",
-   "tema": "Justicia de Paz",
-   "titulo": "Inauguraron el nuevo Juzgado de Paz de Aldea Epulef",
-   "bajada": "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, habilitó las nuevas instalaciones en la localidad del departamento Languiñeo.",
+   "id": "sec-cierre-anual-trelew-madryn",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Club de Comercio",
+   "titulo": "El Club de Comercio cierra el año con encuentros en Trelew y Puerto Madryn",
+   "bajada": "El CEC y el Sindicato de Empleados de Comercio convocaron a la familia deportiva a las jornadas de cierre 2026, con la presencia del gobernador Ignacio Torres y del intendente Gerardo Merino.",
    "cuerpo": [
-    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, inauguró este jueves el nuevo Juzgado de Paz de Aldea Epulef, en un acto con autoridades locales y vecinos. El espacio atenderá las consultas y trámites de esa comunidad del departamento Languiñeo, que integra la Circunscripción Judicial con asiento en Esquel.",
-    "La ceremonia se hizo junto a la jefa comunal, Paula Vanesa Ayilef, y la jueza de paz de la localidad, Elida Epulef. Giacomone sostuvo que «la Justicia de Paz hace patente la relación de cercanía que el Poder Judicial tiene que tener con cada uno de los vecinos».",
-    "Para el titular del máximo tribunal, el edificio «demuestra mucho más que un edificio nuevo: demuestra la importancia que creemos que tiene el trabajo de la Justicia de Paz». Una vez habilitadas las instalaciones, Giacomone y el secretario de Justicia de Paz entregaron nuevo equipamiento de trabajo a la jueza."
+    "Los encuentros se realizan hoy en el Polideportivo de Trelew y mañana en el Camping SEC de Puerto Madryn, ambos a partir del mediodía. Habrá actividades recreativas, almuerzos, reconocimientos y presentaciones.",
+    "Participarán deportistas, profesores, familias y dirigentes de las distintas disciplinas de la institución: fútbol, básquet, vóley y newcom.",
+    "Desde el club destacaron que se trata de una institución joven que sigue creciendo en participación, resultados y formación de nuevos talentos, con el acompañamiento de las familias."
    ],
-   "foto": "justicia",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-21-4-0-el-superior-tribunal-de-justicia-inauguro-el-nuevo-juzgado-de-paz-de-aldea-epulef"
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-20-59-0-el-sec-cierra-el-ano-con-actividades-en-trelew-y-madryn"
   },
   {
-   "id": "gen-caneo-candidato-gobernador",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "El GEN confirmó a Gabriel Caneo como candidato a gobernador",
-   "bajada": "Oscar Petersen anticipó que Eduardo González o Rubén Anido podrían encabezar la lista de diputados provinciales para las elecciones del 21 de marzo.",
-   "cuerpo": [
-    "El dirigente del GEN en Chubut, Oscar Petersen, confirmó que Gabriel Caneo será el candidato a gobernador del espacio para las elecciones del 21 de marzo. Según explicó, la decisión se tomó entre quienes trabajan en el armado provincial, que demora otras definiciones porque aún no se sabe cuántos municipios adhieren a la convocatoria.",
-    "Para la lista de diputados provinciales mencionó a Eduardo González y a Rubén Anido como los dos nombres con posibilidades de encabezarla, aunque aclaró que no hay definición final. «Estamos viendo de compaginar la lista con nombres de distintos lugares de la provincia», dijo. Petersen también anticipó que tiene un 80% de posibilidades de integrar alguna candidatura.",
-    "En el plano municipal, aseguró que Federico Massoni sigue siendo el candidato previsto para la intendencia de Trelew, aunque su postulación espera definiciones. Por ahora, el GEN planea presentarse sin alianzas, salvo que prospere el entendimiento con el partido municipal Vida, de Trelew."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-21-3-0-petersen-confirmo-a-caneo-como-candidato-a-gobernador-y-eduardo-gonzalez-y-ruben-anido-como-posibles-candidatos-a-diputado"
-  },
-  {
-   "id": "merino-bombos-leguero-huenu-lafquen",
+   "id": "escuelas-157-207-trelew-fin-de-curso",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Cultura Trelew",
-   "titulo": "Merino entregó 25 bombos legüeros a la escuela de ballet Huenu Lafquen",
-   "bajada": "La escuela funciona en el Centro de Promoción Social del barrio Inta, un espacio recuperado por el Municipio para actividades comunitarias.",
+   "tema": "Fin de clases",
+   "titulo": "Trelew: las escuelas 157 y 207 despidieron a sus egresados de sexto grado",
+   "bajada": "Ambos establecimientos realizaron los actos de fin de curso, con entrega de diplomas y certificados a quienes terminaron la primaria.",
    "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, entregó 25 bombos legüeros a la escuela de ballet «Huenu Lafquen», que funciona en el Centro de Promoción Social del barrio Inta. Los instrumentos serán usados por los chicos para aprender a tocarlos y seguir con sus actividades artísticas.",
-    "Merino explicó que se involucró por una historia que lo movilizó: «la historia me tocó el corazón y lo hice por mi ciudad, por los chicos y la cultura». El vínculo con la escuela empezó semanas atrás, cuando en la Marcha de los Bombos los organizadores le regalaron un bombo legüero al intendente.",
-    "El jefe comunal destacó además la función social de los centros de promoción como lugares de participación y contención para las familias. «Este espacio lo hemos recuperado para esto, es un Centro de Promoción Social, y la familia esté acá acompañando a los chicos», señaló."
+    "La Escuela 157 «Gobernador Jorge José Galina», del barrio Villa Italia, realizó su acto con familiares y vecinos. Hubo ingreso de banderas de ceremonias, himno, traspaso de abanderados y escoltas y palabras de la directora y los docentes, que alentaron a los egresados a continuar sus estudios en la educación pública.",
+    "En la Escuela 207 del barrio Inta, con toda la comunidad educativa presente, también se entregaron diplomas a los mejores promedios y certificados de egreso del nivel primario, con las puertas abiertas al nivel secundario."
    ],
-   "foto": "folclore",
-   "arte": "escenario",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-21-2-0-merino-entrego-25-bombos-legueros-a-la-escuela-de-ballet-huenu-lafquen-en-el-inta"
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-18-20-58-0-colorido-acto-de-finalizacion-de-ciclo-lectivo-en-la-escuela-157"
   },
   {
-   "id": "esquel-operativo-vendedor-ambulante",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Venta ambulante",
-   "titulo": "Esquel: polémica por la detención de un vendedor ambulante en un operativo municipal",
-   "bajada": "El procedimiento, con inspectores de Bromatología y la Policía, se hizo sobre la avenida Holdich y generó críticas por su proporcionalidad.",
+   "id": "marin-ypf-exportador-petroleo-2032",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "Petróleo",
+   "titulo": "Marín proyecta que Argentina esté entre los diez mayores exportadores de petróleo en 2032",
+   "bajada": "El presidente de YPF estimó que el país superará a Kuwait y los 1,7 millones de barriles diarios.",
    "cuerpo": [
-    "Un operativo de inspectores de Bromatología de la Municipalidad de Esquel y efectivos de la Policía del Chubut terminó con la detención de un vendedor ambulante y generó polémica a pocos días de Navidad. Ocurrió durante la tarde, en el acceso a un supermercado de la avenida Holdich, por una presunta venta ambulante de alimentos.",
-    "Según las imágenes aportadas por vecinos, el hombre, que llevaba un canasto con alimentos, habría ofrecido resistencia, por lo que fue reducido entre varios policías y luego detenido. En el video también se ve a una inspectora municipal presente durante el procedimiento.",
-    "El episodio provocó indignación y reavivó el debate sobre los criterios y la proporcionalidad de los operativos contra vendedores ambulantes, en un contexto de dificultades económicas y en vísperas de las fiestas."
+    "Durante el brindis de fin de año de la compañía, Horacio Marín dijo que la Argentina sumará 400.000 barriles diarios: 300.000 asociados a la demanda de la industria petrolera y 100.000 vinculados a Argentina LNG.",
+    "«Yo personalmente creo que vamos a estar entre los diez. Argentina va a superar a Kuwait», afirmó, y recordó que de chico le hablaban de ese país como «la meca petrolera».",
+    "Con la decisión final de inversión ya firmada para el proyecto de gas natural licuado, sostuvo que la nueva etapa depende de la ejecución local: «Ya no depende de los externos. Nos queda ejecutar»."
    ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/chubut/a-dias-de-navidad-indignacion-por-el-operativo-contra-un-vendedor-ambulante-en-esquel/"
-  },
-  {
-   "id": "desempleo-chubut-indec-tercer-trimestre",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Desempleo",
-   "titulo": "Desempleo: Comodoro y Rawson–Trelew superan el promedio patagónico, según el INDEC",
-   "bajada": "La desocupación llegó al 8,9% en Comodoro–Rada Tilly y al 8,2% en Rawson–Trelew en el tercer trimestre de 2026; el país marcó 8,3%.",
-   "cuerpo": [
-    "El INDEC difundió los datos de la Encuesta Permanente de Hogares del tercer trimestre de 2026: la desocupación en los 31 aglomerados urbanos del país subió al 8,3%, 1,7 puntos más que un año atrás. La tasa de empleo cayó al 44,6%, por el retroceso del empleo formal.",
-    "Patagonia cerró con 7,0% de desempleo, pero los dos aglomerados chubutenses quedaron por encima. Comodoro Rivadavia–Rada Tilly registró 8,9% (unas 10.000 personas sin trabajo) y Rawson–Trelew 8,2% (cerca de 6.000). El organismo advierte que ambas estimaciones tienen un margen de error alto y deben tomarse con cautela.",
-    "El cambio de tendencia es fuerte en Comodoro: había tocado un mínimo histórico de 1,3% en el primer trimestre de 2025, subió a 4,7% a fines de ese año, bajó a 2,7% a comienzos de 2026 y se disparó a 9,2% en el segundo trimestre, antes de quedar en 8,9%."
-   ],
-   "foto": "trabajadores",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": null,
    "arte": "petroleo",
-   "origen": "https://cholilaonline.ar/2026/12/desempleo-en-chubut-datos-indec-patagonia-2026.html"
+   "origen": "https://www.diariojornada.com.ar/429028/economia/para_marin_argentina_estara_entre_los_mayores_exportadores_de_petroleo"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429033/magazine/autos_del_sur_presento_la_nueva_toyota_hilux",
-  "https://www.diariojornada.com.ar/429053/internacional/israel_vivio_una_noche_de_violencia_y_acusan_a_netanyahu",
-  "https://www.diariojornada.com.ar/429071/economia/merino_propuso_ampliar_la_exportacion_vitivinicola",
-  "https://www.diariojornada.com.ar/429023/economia/la_actividad_metalurgica_cayo_19_en_noviembre",
-  "https://www.elchubut.com.ar/regionales/2026-12-18-21-1-0-el-banco-del-chubut-celebra-las-fiestas-con-beneficios-para-las-familias-y-el-comercio-local",
-  "https://cholilaonline.ar/2026/12/homicidio-culposo-km-3-chofer-patagonia-argentina-juan-carlos-traba.html",
-  "https://cholilaonline.ar/2026/12/puerto-madero-paquete-explosivos-horacio-marin-torre-ypf.html",
-  "https://cholilaonline.ar/2026/12/aguinaldo-en-chubut.html"
+  "https://www.diariojornada.com.ar/429041/economia/suben_los_bonos_y_el_riesgo_pais_por_debajo_de_los_800_puntos",
+  "https://www.diariojornada.com.ar/429026/economia/el_nuevo_auxilio_de_eeuu_es_sintoma_de_debilidad_opina_melconian",
+  "https://www.diariojornada.com.ar/429035/economia/cordoba_coloco_deuda_por_el_equivalente_a_us_177_millones",
+  "https://www.elchubut.com.ar/regionales/2026-12-18-20-57-0-khaterina-suarez-es-tecnica-en-administracion-publica",
+  "https://cholilaonline.ar/2026/12/venta-de-tierras-en-la-frontera-ordenan-investigar-a-exfuncionarios.html",
+  "https://cholilaonline.ar/2026/12/39-6-rio-negro-poliducto-vaca-muerta-estabilidad-fiscal-empleo-local.html",
+  "https://cholilaonline.ar/2026/12/fiesta-nacional-del-lupulo-extienden-plazo-artistas.html",
+  "https://cholilaonline.ar/2026/12/rural-bike-en-la-virgencita-cierre-temporada-2026.html"
  ]
 }
