@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "trelew-policia-franco-detuvo-ladron-auto",
+   "fecha": "2026-12-20T06:06:51-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Un policía de franco atrapó en Trelew a un ladrón que le robó a dos mujeres dentro de su auto",
+   "bajada": "El hecho ocurrió el viernes a la noche en la zona sudoeste; el detenido tiene 39 años y antecedentes.",
+   "cuerpo": [
+    "Dos mujeres bajaron de su auto para comprar en un mercado de un barrio de la zona sudoeste de Trelew y, apenas entraron al local, un ladrón se metió al vehículo, un Peugeot 408, y les robó dinero y un teléfono celular. Fue el viernes, alrededor de las 21, cerca de 25 de Mayo y Simón de Alcazaba.",
+    "Un sargento primero que estaba de franco y que prestaría servicio en la Comisaría Tercera vio lo que pasaba, salió a perseguir al delincuente y lo atrapó a unos 50 metros, en 25 de Mayo al 1700. El detenido es un desocupado de 39 años que, según las autoridades, tiene antecedentes y ya estuvo preso por otros delitos.",
+    "La fiscalía autorizó que se le devolvieran a la denunciante las pertenencias que le habían sustraído."
+   ],
+   "arte": "ciudad",
+   "tema": "Policiales"
+  },
+  {
+   "id": "detenido-trelew-robo-puerto-deseado",
+   "fecha": "2026-12-20T06:06:50-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Policía de Santa Cruz capturó en Trelew a un prófugo vinculado a un robo millonario en Puerto Deseado",
+   "bajada": "El hombre, de 30 años, tenía pedido de captura desde 2024 y está sospechado de un asalto ocurrido el 24 de octubre.",
+   "cuerpo": [
+    "Investigadores de la Policía de Santa Cruz llegaron a Trelew y, tras una serie de procedimientos en sectores del oeste de la ciudad, con apoyo logístico de autoridades locales, capturaron a un prófugo de la Justicia de esa provincia. Al hombre, de 30 años, también lo vinculan con el violento asalto del 24 de octubre en Puerto Deseado, donde tres delincuentes redujeron y ataron a los moradores de una vivienda y se llevaron una importante suma de dinero.",
+    "Según las autoridades, tiene un extenso historial delictivo, principalmente en el sur del país, y habría integrado una banda responsable de una veintena de robos en un paseo de compras de Caleta Olivia. Tenía un pedido de captura de 2024 por robo calificado, y durante los procedimientos intentó escapar antes de que allanaran su vivienda. Le secuestraron un Volkswagen Fox.",
+    "La comitiva policial buscaba a dos sospechosos de Trelew por el caso, pero el segundo no habría sido ubicado. En las próximas horas el detenido sería trasladado a Caleta Olivia, donde tiene el pedido de captura, y luego sería requerido por el fiscal que investiga el asalto de Puerto Deseado."
+   ],
+   "arte": "noche",
+   "tema": "Policiales",
+   "lugar": "lado"
+  },
+  {
+   "id": "lago-rosario-lanzamiento-temporada-ruka-folil",
+   "fecha": "2026-12-20T06:06:49-03:00",
+   "sec": "turismo",
+   "ciudad": "Trevelin",
+   "titulo": "Lago Rosario lanzó la temporada de verano en el aniversario del museo escolar Ruka Folil",
+   "bajada": "El paraje de Trevelin dio inicio a la temporada turística 2026-2027 en el marco del 12º aniversario del museo escolar.",
+   "cuerpo": [
+    "En el marco del 12º aniversario del museo escolar «Ruka Folil», en Lago Rosario, se realizó el lanzamiento de la Temporada Turística de Verano 2026-2027. Por la Municipalidad de Trevelin participaron la secretaria de Turismo, Cintia Figueroa; el secretario de Cultura, Gustavo De Vera, y el coordinador de Parajes, Belarmino Alvarez. También estuvieron prestadores turísticos del paraje y del resto de los parajes del ejido.",
+    "Figueroa abrió el acto destacando los atractivos naturales y el patrimonio cultural de la comunidad de Lago Rosario y Sierra Colorada, que se convirtió en sí mismo en un producto turístico. Agradeció a los prestadores de Trevelin y de los cuatro parajes por cuidar y proteger el lugar: «El camino ya está marcado y reconocido, ahora es momento de seguirlo y nunca perder el foco».",
+    "La jornada comenzó con la entrega de reconocimientos del personal del museo a vecinos e instituciones que colaboran con «Ruka Folil» durante el año. Figueroa felicitó a las autoridades y al personal de la Escuela Nº 114, de la que depende el museo, y señaló que es un espacio que reúne historia y elementos que se siguen usando, con guías que comparten esos testimonios con turistas y vecinos."
+   ],
+   "arte": "cordillera",
+   "tema": "Temporada de verano",
+   "lugar": "lado"
+  },
+  {
    "id": "instituto-integral-arte-esquel-fin-de-curso",
    "fecha": "2026-12-20T05:06:55-03:00",
    "sec": "ultimas",
@@ -212,8 +259,7 @@
     "El ascenso también tiene un fuerte peso simbólico: el nombre de la ciudad y de la Patagonia llegará a cada estadio del país, y los simpatizantes de la región podrán ver de cerca a clubes de gran convocatoria."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "dolavon-interrumpe-potabilizacion-turbiedad-rio",
@@ -243,8 +289,7 @@
     "El contrato del defensor con Colón vence en doce días."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "marbrazo-rada-tilly-segundo-abrazo-al-mar",
@@ -1319,51 +1364,6 @@
    ],
    "arte": "meseta",
    "tema": "Ganadería"
-  },
-  {
-   "id": "anillo-de-fuego-eclipse-trelew-la-esperanza",
-   "fecha": "2026-12-19T03:06:49-03:00",
-   "sec": "turismo",
-   "ciudad": "Trelew",
-   "titulo": "Anillo de Fuego Patagónico: una propuesta para vivir el eclipse anular del 6 de febrero en Chubut",
-   "bajada": "Una empresa de Trelew organiza una experiencia de campamento y astroturismo en el refugio de vida silvestre La Esperanza, a 200 metros del mar.",
-   "cuerpo": [
-    "El 6 de febrero un eclipse solar anular cruzará el territorio de Chubut y, desde Trelew, la empresa Acrux Turismo ya prepara una propuesta para verlo en plena naturaleza: el Anillo de Fuego Patagónico, en el refugio de vida silvestre La Esperanza.",
-    "Habrá dos modalidades. La primera arranca el día previo, con llegada al refugio a las 16 y la posibilidad de acampar, entrar con motor home o alojarse en las casitas de los voluntarios. El itinerario incluye una visita a la colonia de lobos marinos de la estancia, una comida campestre, astroturismo bajo un cielo sin contaminación lumínica y una fogata con leyendas e historias sobre eclipses.",
-    "El 6 de febrero las actividades comenzarán temprano con una charla informativa antes de esperar el fenómeno."
-   ],
-   "arte": "noche",
-   "tema": "Eclipse 2027"
-  },
-  {
-   "id": "sendero-evolutivo-jardin-botanico-madryn",
-   "fecha": "2026-12-19T03:06:48-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Jardín Botánico de Puerto Madryn elegió cuatro proyectos artísticos para su sendero evolutivo",
-   "bajada": "Las obras unirán arte y ciencia para contar la historia de las plantas y comenzarán a concretarse en 2027.",
-   "cuerpo": [
-    "El Jardín Botánico de la Patagonia Extraandina, en Puerto Madryn y dependiente del IPEEC-CONICET, seleccionó cuatro propuestas del concurso \"El sendero evolutivo de las plantas – Historias de cooperación, adaptación y persistencia\". Las obras corresponden a cuatro de las seis estaciones previstas para el recorrido interpretativo al aire libre; las otras dos quedaron vacantes en esta convocatoria.",
-    "Los proyectos elegidos son los del Grupo de Taller Mural – Cooperativa Talleres Murales Spencer (estación 1, \"La alianza original\"), de Natalia Ruocco (estación 3, \"Crecer hacia el cielo: el transporte interno\"), del colectivo Barro & Tinta, de Trelew (estación 4, \"Semillas: viajar, resistir, sobrevivir\") y de Graciela Sarsa Lopez (estación 5, \"Flores y frutos: el lenguaje de la atracción\").",
-    "Cada estación aborda un momento clave de la evolución vegetal. La primera narra el origen de los organismos fotosintéticos con núcleo, a partir de una antigua asociación entre una célula eucariota y una bacteria que dio origen a los cloroplastos. Las intervenciones comenzarán a hacerse realidad durante 2027."
-   ],
-   "arte": "valle",
-   "tema": "Jardín Botánico"
-  },
-  {
-   "id": "documental-orquesta-inta-colon",
-   "fecha": "2026-12-19T03:06:47-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson estrena el documental de la Orquesta del INTA en el Teatro Colón",
-   "bajada": "La proyección será el lunes 21 de diciembre a las 20 en la Peatonal Casa de Gobierno.",
-   "cuerpo": [
-    "El lunes 21 de diciembre a las 20 se estrenará en la Peatonal Casa de Gobierno de Rawson el documental sobre la Orquesta Infanto Juvenil del Barrio INTA de Trelew y su paso por el Teatro Colón.",
-    "La agrupación se presentó en el Salón Dorado del histórico teatro porteño el 18 de septiembre de 2026, en el marco de sus 25 años de trayectoria.",
-    "A partir de esa experiencia se armó un proyecto audiovisual que repasa la historia de la orquesta y el viaje a la Ciudad de Buenos Aires para actuar en uno de los escenarios más reconocidos del país."
-   ],
-   "arte": "escenario",
-   "tema": "Orquesta del INTA"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
