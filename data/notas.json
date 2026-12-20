@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "hospital-isola-primera-endarterectomia-carotidea",
+   "fecha": "2026-12-20T14:06:35-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Hospital Ísola de Puerto Madryn realizó su primera cirugía de carótida",
+   "bajada": "Se trata de una endarterectomía carotídea, una intervención de alta complejidad que previene accidentes cerebrovasculares. La paciente, de 60 años, recibió el alta a las 48 horas.",
+   "cuerpo": [
+    "El Hospital Zonal «Dr. Andrés Ísola» de Puerto Madryn realizó por primera vez una endarterectomía carotídea, una operación de alta complejidad destinada a prevenir ACV. La práctica fue informada por la Secretaría de Salud del Chubut.",
+    "La cirugía se hizo a una mujer de 60 años con antecedentes de ACV isquémico. Evolucionó favorablemente, recibió el alta a las 48 horas y la técnica permitió evitar la colocación de un stent.",
+    "El procedimiento estuvo a cargo del neurocirujano Pablo Galván, junto al cirujano vascular Sebastián Neme y al cirujano general Horacio Pecci, con instrumentadores y enfermeros del servicio de Quirófano. Desde el hospital indicaron que para concretarla fue necesario gestionar material quirúrgico específico fuera de la provisión habitual.",
+    "Galván explicó que la operación consiste en abrir la arteria carótida para retirar la placa de ateroma acumulada en su interior y favorecer la circulación hacia el cerebro. Señaló que esa patología se asocia a factores de riesgo como la hipertensión, el colesterol alto, la obesidad y el sedentarismo."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud en Chubut"
+  },
+  {
    "id": "seminario-salud-metabolica-pediatrica-madryn",
    "fecha": "2026-12-20T13:06:55-03:00",
    "sec": "ultimas",
@@ -1351,21 +1367,6 @@
    ],
    "arte": "escuela",
    "tema": "Fin de clases"
-  },
-  {
-   "id": "costa-serena-puerto-madryn",
-   "fecha": "2026-12-19T10:08:06-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El crucero Costa Serena llegó a Puerto Madryn con más de 3.000 personas a bordo",
-   "bajada": "El buque de bandera italiana amarró en el Muelle Piedra Buena y se quedará en la ciudad hasta las 18. Es su única escala de la temporada 2026-2027.",
-   "cuerpo": [
-    "El crucero Costa Serena arribó a las 8 a Puerto Madryn tras su paso por Ushuaia. Amarró en el lado norte del Muelle Comandante Luis Piedra Buena, con más de 3.000 pasajeros y tripulantes a bordo.",
-    "El buque, de bandera italiana y 290 metros de eslora, permanecerá en la ciudad hasta las 18, cuando zarpará rumbo a Buenos Aires. Es la primera y única visita de este navío a la costa madrynense en la Temporada de Cruceros 2026-2027.",
-    "Durante la jornada, los cruceristas podrán recorrer la ciudad, sumarse a excursiones por los atractivos naturales de la región y probar la gastronomía local."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
