@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "dolavon-interrumpe-potabilizacion-turbiedad-rio",
+   "fecha": "2026-12-20T01:07:18-03:00",
+   "sec": "ultimas",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon interrumpió la potabilización de agua por la turbiedad del río Chubut",
+   "bajada": "La Municipalidad pidió a los vecinos un uso responsable del agua mientras dure la suspensión, que podría extenderse hasta el mediodía de hoy.",
+   "cuerpo": [
+    "La elevada turbiedad del río Chubut obligó a interrumpir de manera temporal el proceso de potabilización de agua en Dolavon, informó la Municipalidad. La suspensión comenzó a las 22 del sábado.",
+    "Según el comunicado oficial, el tratamiento podría retomarse hoy al mediodía, siempre que las condiciones del río lo permitan. Hasta entonces, el municipio pidió a los vecinos evitar el derroche y priorizar el agua para las actividades esenciales."
+   ],
+   "arte": "valle",
+   "tema": "Río Chubut"
+  },
+  {
+   "id": "peinipil-colon-amenazas-final-reducido",
+   "fecha": "2026-12-20T01:07:17-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Mauro Peinipil, el madrynense expulsado en la final ante Deportivo Madryn, cerró sus redes tras las críticas",
+   "bajada": "El lateral de Colón, nacido en Puerto Madryn y exjugador del Aurinegro, recibió reproches de los hinchas y habría sufrido amenazas luego de la derrota en la final del Reducido.",
+   "cuerpo": [
+    "Mauro Peinipil quedó en el centro de las críticas de los simpatizantes de Colón después de la derrota ante Deportivo Madryn en la final del Reducido de la Primera Nacional. El lateral derecho fue expulsado al cierre del primer tiempo, una acción que condicionó al equipo santafesino.",
+    "Tras el partido, el jugador cerró sus cuentas en redes sociales. Según trascendió, se difundieron datos de su domicilio y tanto él como su familia habrían recibido amenazas. Un video mostró además a un hincha increpándolo cara a cara cuando subía al micro.",
+    "Peinipil nació en Puerto Madryn, se formó en las inferiores de Deportivo Madryn y disputó más de cien partidos con la camiseta aurinegra. Su primo Juan Peinipil integra el plantel actual del club, que logró el ascenso.",
+    "El contrato del defensor con Colón vence en doce días."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lado"
+  },
+  {
+   "id": "marbrazo-rada-tilly-segundo-abrazo-al-mar",
+   "fecha": "2026-12-20T01:07:16-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Rada Tilly: convocan a un segundo «Marbrazo» para reclamar por la contaminación del mar",
+   "bajada": "Vecinos y referentes ambientales se reúnen este domingo a las 10 en la Bajada 30 para exigir información sobre el estado del agua tras el incendio en la planta de PECOM.",
+   "cuerpo": [
+    "Vecinos y referentes ambientales convocaron a una nueva jornada de abrazo simbólico al mar para este domingo a las 10, en la Bajada 30 de Rada Tilly. La iniciativa se llama «Marbrazo».",
+    "El reclamo busca visibilizar la contaminación detectada en la costa tras el incendio de la planta de PECOM y exigir información clara sobre el estado del agua y las medidas de saneamiento.",
+    "La primera edición se había realizado el 13 de diciembre sobre la Costanera de Comodoro Rivadavia. Mientras tanto, el municipio de Rada Tilly mantiene de manera preventiva la recomendación de no ingresar al mar."
+   ],
+   "arte": "mar",
+   "tema": "PECOM",
+   "lugar": "lead"
+  },
+  {
    "id": "conarpesa-rawson-fuga-amoniaco",
    "fecha": "2026-12-20T00:06:45-03:00",
    "sec": "policiales",
@@ -241,8 +288,7 @@
     "Simboli señaló que \"en Chubut no hay un rosedal tan grande como este\" y que el Ente acompañará la experiencia para posicionarla a nivel nacional. La Municipalidad de Rawson respalda la iniciativa como parte de la ampliación de la oferta turística local."
    ],
    "arte": "valle",
-   "tema": "Turismo Rawson",
-   "lugar": "lado"
+   "tema": "Turismo Rawson"
   },
   {
    "id": "deportivo-madryn-ascenso-primera-division",
@@ -258,8 +304,7 @@
     "El ascenso pone a Puerto Madryn por primera vez en la élite del fútbol nacional y devuelve a Chubut a Primera División, un hito para todo el deporte provincial. Se espera que la presencia de los clubes más importantes del país en la ciudad tenga impacto en el turismo y la economía local."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lead"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "issys-certificado-escolaridad-2026",
@@ -1316,52 +1361,6 @@
    ],
    "arte": "ciudad",
    "tema": "Gobierno nacional"
-  },
-  {
-   "id": "bomberos-alto-rio-senguer-asamblea-igj",
-   "fecha": "2026-12-19T00:06:56-03:00",
-   "sec": "ultimas",
-   "ciudad": "Alto Río Senguer",
-   "titulo": "La IGJ convocó a asamblea en los Bomberos Voluntarios de Alto Río Senguer por irregularidades",
-   "bajada": "El organismo detectó falta de documentación que impide verificar la operatividad del cuartel.",
-   "cuerpo": [
-    "La Inspección General de Justicia de Chubut convocó a los socios de la Asociación de Bomberos Voluntarios de Alto Río Senguer a una asamblea, que se hará en la sede de avenida San Martín a las 14 en primera convocatoria y a las 15 en segunda, bajo la conducción de personal del organismo.",
-    "El caso comenzó con presentaciones de vecinos que denunciaron bajas de socios sin notificación y más de 50 pedidos de ingreso sin respuesta. La IGJ señaló que la conducción no entregó el registro de asociados ni las actas correspondientes.",
-    "Un informe de Protección Ciudadana indicó además que no se cumplió un acuerdo firmado en marzo y que el certificado provisorio de operatividad venció el 31 de julio con observaciones pendientes.",
-    "La IGJ ordenó incorporar como socios protectores a los vecinos del padrón anexo a la resolución publicada el 26 de noviembre; podrán votar sin pagar cuota social."
-   ],
-   "arte": "ciudad",
-   "tema": "Bomberos Voluntarios"
-  },
-  {
-   "id": "fita-comodoro-en-el-centro",
-   "fecha": "2026-12-19T00:06:55-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Fita presentó \"Comodoro en el Centro\" y confirmó que buscará la Intendencia",
-   "bajada": "El diputado provincial lanzó su espacio con dirigentes del peronismo local y un mensaje en video de Juan Pablo Luque.",
-   "cuerpo": [
-    "El diputado provincial Gustavo Fita formalizó su intención de competir por la Intendencia de Comodoro Rivadavia al presentar su espacio político, \"Comodoro en el Centro\", en un acto con dirigentes de distintos sectores del peronismo.",
-    "Asistieron funcionarios del gabinete municipal, concejales y legisladores. Fita explicó que el espacio busca reunir a distintos sectores del justicialismo local en torno a un proyecto con proyección electoral.",
-    "El diputado nacional Juan Pablo Luque, que estaba en Buenos Aires por una sesión del Congreso, envió un video de apoyo y pidió \"estar más unidos que nunca\"."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "plan-chubut-a-tiempo-cardiovascular",
-   "fecha": "2026-12-19T00:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Salud lanzó el Plan Chubut a Tiempo para mejorar la atención del infarto en toda la provincia",
-   "bajada": "El programa busca que cada localidad tenga los mismos tiempos y la misma calidad de atención en patologías cardiovasculares.",
-   "cuerpo": [
-    "El Ministerio de Salud presentó en el Hospital María Humphreys de Trelew el Plan Provincial Chubut a Tiempo, orientado a optimizar la red de atención de patologías cardiovasculares y reforzar la prevención en los hospitales de la provincia.",
-    "El plan se apoya en la Red de Atención Provincial de Infarto Agudo de Miocardio y trabajará sobre tres ejes: regionalización, telemedicina y gobernanza clínica. La primera etapa será un diagnóstico y relevamiento de los hospitales.",
-    "El secretario de Salud, Sergio Wisky, explicó que se busca \"homogeneizar la equidad territorial\": que si un vecino sufre un infarto, tenga los mismos tiempos y la misma calidad de atención en todas las localidades. \"El tiempo significa vida\", sostuvo."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
