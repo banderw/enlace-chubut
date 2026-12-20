@@ -1,15 +1,71 @@
-{"notas":[
-{"id":"costa-serena-primera-visita-madryn","sec":"turismo","ciudad":"Puerto Madryn","tema":"Cruceros","lugar":"lead",
-"titulo":"El crucero Costa Serena visitó por primera vez Puerto Madryn en su viaje desde Sídney",
-"bajada":"El buque italiano amarró en el muelle Piedra Buena con 1.834 pasajeros y 1.045 tripulantes, en una travesía que une Australia con Buenos Aires.",
-"cuerpo":["El buque de pasajeros Costa Serena, de bandera italiana y 290 metros de eslora, amarró en la madrugada de este sábado en el lado norte del muelle Comandante Luis Piedra Buena, en Puerto Madryn. Es la primera vez que visita la provincia.","Llegó desde Ushuaia con 1.834 pasajeros y 1.045 tripulantes, dentro de una extensa travesía internacional que conecta la ciudad australiana de Sídney con la capital argentina.","El arribo estaba previsto para las 8, pero una urgencia médica de uno de los pasajeros obligó a adelantar el ingreso, y la maniobra de amarre se concretó a la 1:30.","La incorporación de nuevos buques a los itinerarios que pasan por Chubut es un indicador del atractivo de la provincia para el mercado internacional de cruceros, por su patrimonio natural y por la infraestructura y los servicios portuarios."],
-"foto":"puerto","arte":"mar","foto_archivo":"auto/fotos_candidatas/cand-1.jpg",
-"origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-19-20-42-0-por-primera-vez-madryn-recibio-al-costa-serena-en-su-travesia-desde-australia"},
-{"id":"darsena-servicios-madryn-inversion-privada","sec":"turismo","ciudad":"Puerto Madryn","tema":"Dársena Madryn","lugar":"lado",
-"titulo":"Piden sumar inversión privada para concretar la Dársena de Servicios de Puerto Madryn",
-"bajada":"El presidente de Camad celebró que el proyecto, incluido en el plan «Horizonte Madryn», vuelva a la agenda y estimó que generaría unos mil puestos de trabajo.",
-"cuerpo":["La Dársena de Servicios fue incluida en el Plan Estratégico de Turismo Sostenible «Horizonte Madryn». Santiago Arnoldi, ex presidente del Club Náutico Atlántico Sud y actual presidente de Camad, celebró que el tema vuelva a estar en discusión: «Va a ser un antes y un después para la ciudad», dijo.","Aclaró que el proyecto es una dársena de servicios y no solo deportiva. Según explicó, una obra de este tipo genera alrededor de mil puestos de trabajo directos e indirectos, y los servicios turísticos vinculados al mar están en crecimiento en todo el mundo.","Arnoldi se refirió al proyecto presentado en 2010, con la salvedad de que la infraestructura se fue modernizando. También señaló que se estima que unas 3.000 embarcaciones por año pasan frente a Península Valdés sin entrar, por falta de lugar donde resguardarse y de soluciones ante problemas mecánicos o técnicos.","Por eso pidió sumar inversiones privadas para poder concretar la obra."],
-"foto":"puerto","arte":"mar","foto_archivo":"auto/fotos_candidatas/cand-3.jpg",
-"origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-19-20-43-0-arnoldi-pidio-sumar-inversiones-privadas-para-concretar-la-darsena-de-servicios"}
-],
-"descartadas":["https://www.elchubut.com.ar/deportes/2026-12-19-22-19-0-alvarez-sera-el-nuevo-entrenador-de-independiente","https://www.elchubut.com.ar/puerto-madryn/2026-12-19-20-46-0-el-hospital-isola-realizo-por-primera-vez-una-intervencion-para-prevenir-un-acv","https://canal12web.com/deportivo-madryn-ya-tiene-su-lugar-entre-los-30-equipos-de-primera-el-sorteo-sera-el-22-de-diciembre/","https://canal12web.com/las-horas-de-una-princesa-que-mostro-su-lado-mas-humano-en-chubut/"]}
+{
+ "notas": [
+  {
+   "id": "paro-aeronautico-comodoro-36-vuelos",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Paro aeronáutico",
+   "titulo": "Paro aeronáutico de ATE: 36 vuelos de Comodoro podrían verse afectados entre el 22 y el 31 de diciembre",
+   "bajada": "El gremio difundió el cronograma de las operaciones alcanzadas por la medida de fuerza, en un reclamo salarial que abarca 101 vuelos en todo el país.",
+   "cuerpo": [
+    "La Asociación Trabajadores del Estado (ATE) anunció un paro aeronáutico para los últimos diez días del año, del 22 al 31 de diciembre, en el marco de un reclamo salarial. De los 101 vuelos alcanzados en el país, 36 corresponden al aeropuerto de Comodoro Rivadavia, lo que puede complicar los viajes de Navidad y Año Nuevo.",
+    "Las operaciones involucran a Aerolíneas Argentinas, JetSMART y American Jet. El 22 de diciembre están programados los vuelos 1823, 1833 y 1831 de Aerolíneas y el 515 de American Jet; el 25, los 1829, 1833 y 1835 de Aerolíneas y el 3032 de JetSMART; el 29, los 1823, 1431, 1833 y 1831 de Aerolíneas y el 515 de American Jet; y el 30, los 1837, 1823, 1431, 1833 y 1835 de Aerolíneas y el 517 de American Jet.",
+    "Desde el gremio aseguraron que se garantizará el 75% de los servicios, como establece la normativa vigente, y pidieron a las autoridades que informen con anticipación a los pasajeros sobre el estado de cada partida y arribo. Se recomienda consultar con las aerolíneas antes de ir a la terminal para confirmar el estado de cada vuelo y las eventuales reprogramaciones."
+   ],
+   "foto": "avion",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/paro-aeronautico-ate-22-31-diciembre-36-vuelos-comodoro-rivadavia.html"
+  },
+  {
+   "id": "macroplasticos-arroyos-chubut-ciemep",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Ambiente",
+   "titulo": "Investigadores de Esquel hallaron macroplásticos en diez arroyos de Chubut y Río Negro",
+   "bajada": "Un relevamiento de un año del CIEMEP detectó residuos de más de 2,5 centímetros en todos los tramos estudiados, incluso en sitios con poca intervención humana.",
+   "cuerpo": [
+    "Un equipo del Centro de Investigación Esquel de Montaña y Estepa Patagónica (CIEMEP), que depende del CONICET y de la Universidad Nacional de la Patagonia San Juan Bosco, encontró macroplásticos en diez cursos de agua de Chubut y Río Negro. El trabajo, publicado en la revista Environmental Management, estudió seis arroyos urbanos (Esquel, Percy, Chubut, Jaramillo, Huemul y Quemquemtreu) y cuatro sitios de referencia (Nant y Fall, Buenos Aires Chico, Lepa y Baguilt).",
+    "Entre junio de 2022 y mayo de 2023 visitaron los lugares en las cuatro estaciones, juntaron a mano los plásticos visibles de las orillas y luego los lavaron, secaron, contaron y midieron. El 64,2% de los objetos apareció en los tramos urbanos, dominados por plásticos de un solo uso, como bolsas y envoltorios de alimentos. Los picos se registraron en primavera, cuando aumentan las actividades recreativas al aire libre.",
+    "“Detectamos macroplásticos en todos los tramos estudiados, incluso en los sitios con mínima perturbación humana”, explicó Sebastián Andrade-Muñoz, becario doctoral y primer autor. Los investigadores sugieren retirar los residuos de forma focalizada tras los períodos de mayor acumulación, a fines de otoño y principios del invierno, y sumar campañas de prevención y concientización para reducir el consumo de plásticos de un solo uso."
+   ],
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "valle",
+   "origen": "https://www.diariojornada.com.ar/429121/magazine/tras_relevamiento_de_un_ano_hallan_macroplasticos_en_arroyos_de_chubut"
+  },
+  {
+   "id": "colegio-abogados-madryn-alternancia-stj",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Superior Tribunal",
+   "titulo": "El Colegio de Abogados de Madryn cuestionó que Giacomone siga al frente del STJ otro año",
+   "bajada": "La entidad habló de “gravedad institucional” por la decisión del Superior Tribunal de que su actual presidente continúe en el cargo hasta marzo de 2028.",
+   "cuerpo": [
+    "El Colegio Público de Abogados de Puerto Madryn difundió un comunicado en el que remarcó la “gravedad institucional” de la resolución del Superior Tribunal de Justicia (STJ), del 9 de diciembre, que dispone que el actual presidente, Giacomone, continúe en el cargo desde el 1 de abril de 2027 hasta el 31 de marzo de 2028. Así, cumpliría dos períodos consecutivos. Antes de él había ocupado la presidencia Javier Raidan.",
+    "“La Constitución de la Provincia no deja lugar a dudas”, sostuvieron. El artículo 163 establece que “la presidencia del Superior Tribunal de Justicia se turna anualmente entre sus miembros”. Para la entidad, un cargo que se turna no puede quedar “en cabeza de uno solo” período tras período, y la rotación busca que funciones que inciden en la selección de jueces, el control de otros poderes y la organización de las elecciones no se concentren en una sola persona.",
+    "El Colegio expresó su preocupación por la confianza de la ciudadanía en el Poder Judicial y aseguró que “no permanecerá indiferente frente a decisiones que comprometan la institucionalidad de la Provincia”."
+   ],
+   "foto": "justicia",
+   "arte": "banco",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-20-30-0-el-colegio-de-abogados-advierte-la-gravedad-de-no-respetar-la-alternancia-en-la-presidencia-del-stj"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/429120/policiales/condenado_tras_protagonizar_una_noche_de_terror_en_trelew",
+  "https://www.adnsur.com.ar/turismo/eclipse-360--en-villa-la-angostura--anillo-de-fuego--ciencia-y-musica-el-6-de-febrero_a6b2684ca8995d9d337b5cef3",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-20-35-0-historico-deportivo-madryn-ascendio-a-la-primera-division",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-20-34-0-estadio-repleto-y-fiesta-aurinegra",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-19-20-31-0-el-barrio-630-viviendas-espero-la-final-con-el-corazon-amarillo-y-negro",
+  "https://www.eldiarioweb.com/2026/12/luis-caputo-recibe-a-la-uia/",
+  "https://www.eldiarioweb.com/2026/12/ucrania-ataco-el-puente-de-crimea-con-mas-de-200-drones-y-misiles/",
+  "https://www.eldiarioweb.com/2026/12/river-goleo-4-0-a-belgrano-y-se-quedo-con-el-titulo-en-el-trofeo-de-campeones/",
+  "https://canal12web.com/domingo-con-rafagas-en-el-sur-y-la-cordillera-en-chubut/",
+  "https://canal12web.com/fuga-de-amoniaco-en-una-planta-pesquera-de-puerto-rawson/",
+  "https://canal12web.com/la-liga-profesional-cambia-de-formato-en-2027-como-se-jugaran-el-apertura-y-el-clausura/",
+  "https://canal12web.com/eugenio-rubio-patino-el-temible-bandolero-que-sembro-el-terror-en-la-patagonia-y-termino-preso-en-rawson/",
+  "https://cholilaonline.ar/2026/12/laliga-real-madrid-atletico-domingo-horarios-partidos.html",
+  "https://cholilaonline.ar/2026/12/serie-a-italiana-atalanta-napoli-domingo-partidos.html",
+  "https://cholilaonline.ar/2026/12/inflacion-mayorista-cero-noviembre-milei-objetivo.html"
+ ]
+}

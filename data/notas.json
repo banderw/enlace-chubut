@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "colegio-abogados-madryn-alternancia-stj",
+   "fecha": "2026-12-20T10:07:20-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Colegio de Abogados de Madryn cuestionó que Giacomone siga al frente del STJ otro año",
+   "bajada": "La entidad habló de “gravedad institucional” por la decisión del Superior Tribunal de que su actual presidente continúe en el cargo hasta marzo de 2028.",
+   "cuerpo": [
+    "El Colegio Público de Abogados de Puerto Madryn difundió un comunicado en el que remarcó la “gravedad institucional” de la resolución del Superior Tribunal de Justicia (STJ), del 9 de diciembre, que dispone que el actual presidente, Giacomone, continúe en el cargo desde el 1 de abril de 2027 hasta el 31 de marzo de 2028. Así, cumpliría dos períodos consecutivos. Antes de él había ocupado la presidencia Javier Raidan.",
+    "“La Constitución de la Provincia no deja lugar a dudas”, sostuvieron. El artículo 163 establece que “la presidencia del Superior Tribunal de Justicia se turna anualmente entre sus miembros”. Para la entidad, un cargo que se turna no puede quedar “en cabeza de uno solo” período tras período, y la rotación busca que funciones que inciden en la selección de jueces, el control de otros poderes y la organización de las elecciones no se concentren en una sola persona.",
+    "El Colegio expresó su preocupación por la confianza de la ciudadanía en el Poder Judicial y aseguró que “no permanecerá indiferente frente a decisiones que comprometan la institucionalidad de la Provincia”."
+   ],
+   "arte": "banco",
+   "tema": "Superior Tribunal"
+  },
+  {
+   "id": "macroplasticos-arroyos-chubut-ciemep",
+   "fecha": "2026-12-20T10:07:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Investigadores de Esquel hallaron macroplásticos en diez arroyos de Chubut y Río Negro",
+   "bajada": "Un relevamiento de un año del CIEMEP detectó residuos de más de 2,5 centímetros en todos los tramos estudiados, incluso en sitios con poca intervención humana.",
+   "cuerpo": [
+    "Un equipo del Centro de Investigación Esquel de Montaña y Estepa Patagónica (CIEMEP), que depende del CONICET y de la Universidad Nacional de la Patagonia San Juan Bosco, encontró macroplásticos en diez cursos de agua de Chubut y Río Negro. El trabajo, publicado en la revista Environmental Management, estudió seis arroyos urbanos (Esquel, Percy, Chubut, Jaramillo, Huemul y Quemquemtreu) y cuatro sitios de referencia (Nant y Fall, Buenos Aires Chico, Lepa y Baguilt).",
+    "Entre junio de 2022 y mayo de 2023 visitaron los lugares en las cuatro estaciones, juntaron a mano los plásticos visibles de las orillas y luego los lavaron, secaron, contaron y midieron. El 64,2% de los objetos apareció en los tramos urbanos, dominados por plásticos de un solo uso, como bolsas y envoltorios de alimentos. Los picos se registraron en primavera, cuando aumentan las actividades recreativas al aire libre.",
+    "“Detectamos macroplásticos en todos los tramos estudiados, incluso en los sitios con mínima perturbación humana”, explicó Sebastián Andrade-Muñoz, becario doctoral y primer autor. Los investigadores sugieren retirar los residuos de forma focalizada tras los períodos de mayor acumulación, a fines de otoño y principios del invierno, y sumar campañas de prevención y concientización para reducir el consumo de plásticos de un solo uso."
+   ],
+   "arte": "valle",
+   "tema": "Ambiente"
+  },
+  {
+   "id": "paro-aeronautico-comodoro-36-vuelos",
+   "fecha": "2026-12-20T10:07:18-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Paro aeronáutico de ATE: 36 vuelos de Comodoro podrían verse afectados entre el 22 y el 31 de diciembre",
+   "bajada": "El gremio difundió el cronograma de las operaciones alcanzadas por la medida de fuerza, en un reclamo salarial que abarca 101 vuelos en todo el país.",
+   "cuerpo": [
+    "La Asociación Trabajadores del Estado (ATE) anunció un paro aeronáutico para los últimos diez días del año, del 22 al 31 de diciembre, en el marco de un reclamo salarial. De los 101 vuelos alcanzados en el país, 36 corresponden al aeropuerto de Comodoro Rivadavia, lo que puede complicar los viajes de Navidad y Año Nuevo.",
+    "Las operaciones involucran a Aerolíneas Argentinas, JetSMART y American Jet. El 22 de diciembre están programados los vuelos 1823, 1833 y 1831 de Aerolíneas y el 515 de American Jet; el 25, los 1829, 1833 y 1835 de Aerolíneas y el 3032 de JetSMART; el 29, los 1823, 1431, 1833 y 1831 de Aerolíneas y el 515 de American Jet; y el 30, los 1837, 1823, 1431, 1833 y 1835 de Aerolíneas y el 517 de American Jet.",
+    "Desde el gremio aseguraron que se garantizará el 75% de los servicios, como establece la normativa vigente, y pidieron a las autoridades que informen con anticipación a los pasajeros sobre el estado de cada partida y arribo. Se recomienda consultar con las aerolíneas antes de ir a la terminal para confirmar el estado de cada vuelo y las eventuales reprogramaciones."
+   ],
+   "arte": "ciudad",
+   "tema": "Paro aeronáutico"
+  },
+  {
    "id": "darsena-servicios-madryn-inversion-privada",
    "fecha": "2026-12-20T09:06:35-03:00",
    "sec": "turismo",
@@ -1320,52 +1365,6 @@
    ],
    "arte": "ciudad",
    "tema": "Seguridad"
-  },
-  {
-   "id": "trelew-motociclista-herido-ecuador-mitre",
-   "fecha": "2026-12-19T06:06:29-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: un motociclista de 22 años terminó en el hospital tras chocar con un auto",
-   "bajada": "El choque ocurrió el viernes a la tarde en Ecuador y Mitre, junto al Gimnasio Municipal 1.",
-   "cuerpo": [
-    "Un joven de 22 años que viajaba en una moto de 110 cc resultó lesionado y fue trasladado al hospital tras chocar con un auto en la zona alta de Trelew. El siniestro fue el viernes, cerca de las 17.30, en la esquina de Ecuador y Mitre.",
-    "La moto colisionó con un Fiat Mini conducido por una jubilada de 76 años, que salió ilesa. El auto sufrió daños en la parte delantera. El motociclista cayó con fuerza y acusaba fuertes dolores en un hombro y en las piernas.",
-    "En el lugar se presumía que uno de los conductores no respetó la prioridad de paso. A ambos les hicieron el test de alcoholemia y dio negativo."
-   ],
-   "arte": "ruta",
-   "tema": "Siniestros viales"
-  },
-  {
-   "id": "esquel-presupuesto-2027-aprobado",
-   "fecha": "2026-12-19T06:06:28-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "El Concejo de Esquel aprobó el Presupuesto 2027 con seis votos a favor y tres en contra",
-   "bajada": "El cálculo de recursos prevé 60 viviendas, 50 cuadras de cordón cuneta y 100 conexiones de gas, entre otras obras.",
-   "cuerpo": [
-    "El Concejo Deliberante de Esquel aprobó por mayoría el presupuesto municipal 2027, que contempla recursos por más de $64.561 millones. La iniciativa del Ejecutivo reunió seis votos afirmativos del oficialismo y tres negativos de la oposición, en una sesión con cruces por la ejecución de obras y el destino de algunas partidas.",
-    "Antes de la votación se introdujeron cambios al proyecto original a partir de sugerencias opositoras, sobre todo en las áreas de educación y discapacidad.",
-    "El plan de inversiones incluye la construcción de 60 viviendas (con posibilidad de ampliar el cupo en 15 más), 50 cuadras de cordón cuneta y 100 redes y conexiones de gas. También se proyectan la compra de maquinaria municipal, la finalización del Gimnasio Municipal Nº 2 en el barrio Chanico Navarro, el Parque Lineal, un parque de skate y otras intervenciones en espacios públicos.",
-    "Al fundamentar su voto, el concejal Rafael Crea del Blanco defendió la herramienta financiera del municipio."
-   ],
-   "arte": "ciudad",
-   "tema": "Esquel"
-  },
-  {
-   "id": "esquel-becas-deportivas-duplicaran-2027",
-   "fecha": "2026-12-19T05:07:12-03:00",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "titulo": "Esquel entregó becas deportivas y las duplicará desde febrero de 2027",
-   "bajada": "El intendente Matías Taccetta encabezó la entrega de 6 becas de alto rendimiento y 17 becas estímulo; por primera vez hay becas de atletismo adaptado.",
-   "cuerpo": [
-    "La Municipalidad de Esquel entregó becas deportivas para acompañar a deportistas locales y el intendente Matías Taccetta anunció que en febrero de 2027 los montos se duplicarán.",
-    "Se otorgaron 6 becas para deportistas de alto rendimiento y 17 becas estímulo. Como novedad, por primera vez se incorporaron becas para atletas de atletismo adaptado. Los beneficiarios practican atletismo, ciclismo, vóley, escalada, natación, arquería, karate, hockey y handball, además de la modalidad adaptada.",
-    "La entrega fue encabezada por Taccetta junto al subsecretario de Deportes, Hernán Maciel; el director de Deportes, Roberto Fusiman, y Claudia Ferretti, del Fondo de Desarrollo Deportivo."
-   ],
-   "arte": "cancha",
-   "tema": "Becas deportivas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
