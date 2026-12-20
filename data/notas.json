@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "exportaciones-mineras-record-2026-bbva",
+   "fecha": "2026-12-20T04:06:50-03:00",
+   "sec": "nacionales",
+   "ciudad": "Provincia",
+   "titulo": "Las exportaciones mineras cerrarían 2026 con un récord de US$ 9.000 millones",
+   "bajada": "Un informe de BBVA Research proyecta un crecimiento de 48% frente a 2025, impulsado por el oro y el litio.",
+   "cuerpo": [
+    "Argentina cerraría 2026 con exportaciones mineras récord de unos US$ 9.000 millones, un 48% más que en 2025, según un informe de BBVA Research. El salto responde a precios internacionales elevados y a la demanda de minerales estratégicos.",
+    "En 2025 las ventas externas del sector habían sumado US$ 6.075 millones, el 7,2% de las exportaciones nacionales. El estudio atribuye el crecimiento sobre todo al precio del oro y al avance de las exportaciones de litio.",
+    "Según el informe, el oro y la plata siguen generando más divisas, aunque sus yacimientos muestran signos de madurez, mientras que el litio y el cobre serán los motores del próximo ciclo. Hay 13 proyectos mineros aprobados en el RIGI, con inversiones previstas por US$ 27.624 millones, y otros 7 en evaluación por unos US$ 19.100 millones."
+   ],
+   "arte": "meseta",
+   "tema": "Minería"
+  },
+  {
+   "id": "nucleoelectrica-licita-reactor-smr-atucha",
+   "fecha": "2026-12-20T04:06:49-03:00",
+   "sec": "nacionales",
+   "ciudad": "Zárate",
+   "titulo": "Nucleoeléctrica licita un reactor modular con inversión privada junto a Atucha",
+   "bajada": "El proyecto prevé una central SMR de entre 200 y 400 MWe en Lima, partido de Zárate, que construirá y operará un inversor privado.",
+   "cuerpo": [
+    "Nucleoeléctrica convocará a una licitación que se publicará en el Boletín Oficial para desarrollar, construir, poner en marcha y operar un reactor modular pequeño (SMR) de entre 200 y 400 MWe, cuya obra quedará en manos de un inversor privado.",
+    "La empresa ofrecerá servicios remunerados de asistencia técnica durante el desarrollo y conservará un derecho de preferencia para la operación y el mantenimiento de la futura planta. El llamado tiene como antecedente una iniciativa privada de Meitner Energy, que propuso un reactor ACR-300 en el mismo predio; esa firma podrá igualar la mejor oferta si la brecha económica es de hasta 10%.",
+    "El reactor se levantará en un predio de Nucleoeléctrica, donde se constituirá un derecho real de superficie por 70 años. La compañía aclaró que el proyecto quedará sujeto al cumplimiento de las normas nucleares, ambientales y de seguridad y a la obtención de las licencias exigidas."
+   ],
+   "arte": "ciudad",
+   "tema": "Energía nuclear"
+  },
+  {
+   "id": "patagonia-porcina-carnicerias-trelew-playa-union",
+   "fecha": "2026-12-20T04:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Patagonia Porcina abrió carnicerías en Trelew y Playa Unión y pronto llegará a Madryn",
+   "bajada": "El emprendimiento de Alejandro Cordero produce y vende carne de cerdo criada en una chacra de la Ruta 7, entre Trelew y Gaiman.",
+   "cuerpo": [
+    "Patagonia Porcina lanzó su red de carnicerías con locales en Trelew y Playa Unión, y en pocos días abrirá otro en Puerto Madryn. Toda la mercadería proviene del propio criadero, ubicado sobre la Ruta 7, entre Trelew y Gaiman.",
+    "El proyecto, impulsado por Alejandro Cordero, comenzó en diciembre de 2024 con la idea de desarrollar en Chubut un criadero modelo y comercializar carne fresca y derivados. Para eso incorporó animales de Brasil, con genética de élite y libres de enfermedades, lo que según su impulsor otorgó a la empresa un estatus sanitario «sin precedentes en Chubut».",
+    "La inversión incluyó la compra de una chacra, la construcción de instalaciones y un equipo especializado, además de una planta de alimentos y elaboración de embutidos. «Lo más importante para mí es la visión de adónde quiero llegar: tener el mejor criadero de cerdos de la Patagonia», afirmó Cordero."
+   ],
+   "arte": "valle",
+   "tema": "Producción local"
+  },
+  {
+   "id": "sarmiento-primer-tomografo-hospital",
+   "fecha": "2026-12-20T04:06:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Sarmiento",
+   "titulo": "Sarmiento tendrá su primer tomógrafo: Torres confirmó la compra para el hospital local",
+   "bajada": "El gobernador anunció la adquisición de un equipo de última generación para el Hospital Rural, que permitirá evitar traslados a Comodoro Rivadavia.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres confirmó la compra del primer tomógrafo para el Hospital Rural de Sarmiento. El anuncio lo hizo durante una recorrida por el Hospital Regional de Comodoro Rivadavia.",
+    "Hoy parte de la demanda de estudios de alta complejidad de Sarmiento se traslada a Comodoro, lo que implica viajes para los pacientes y mayor carga para la guardia del hospital comodorense. «Vamos a hacer que el hospital de Sarmiento tenga su primer tomógrafo, como se merece», dijo Torres.",
+    "El intendente Sebastián Balochi valoró la decisión provincial por su impacto directo en la atención cotidiana. Por su parte, el jefe del Servicio de Traumatología del Hospital Regional, Julián Federico Petrolito, destacó que el equipo aliviará la cantidad de estudios que hoy se realizan en la cabecera regional."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud en Chubut",
+   "lugar": "lead"
+  },
+  {
    "id": "playa-union-apertura-temporada-2026",
    "fecha": "2026-12-20T03:06:42-03:00",
    "sec": "turismo",
@@ -168,8 +229,7 @@
     "La primera edición se había realizado el 13 de diciembre sobre la Costanera de Comodoro Rivadavia. Mientras tanto, el municipio de Rada Tilly mantiene de manera preventiva la recomendación de no ingresar al mar."
    ],
    "arte": "mar",
-   "tema": "PECOM",
-   "lugar": "lead"
+   "tema": "PECOM"
   },
   {
    "id": "conarpesa-rawson-fuga-amoniaco",
@@ -1303,66 +1363,6 @@
    ],
    "arte": "escuela",
    "tema": "Fin de clases"
-  },
-  {
-   "id": "sec-cierre-anual-trelew-madryn",
-   "fecha": "2026-12-19T02:06:33-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El Club de Comercio cierra el año con encuentros en Trelew y Puerto Madryn",
-   "bajada": "El CEC y el Sindicato de Empleados de Comercio convocaron a la familia deportiva a las jornadas de cierre 2026, con la presencia del gobernador Ignacio Torres y del intendente Gerardo Merino.",
-   "cuerpo": [
-    "Los encuentros se realizan hoy en el Polideportivo de Trelew y mañana en el Camping SEC de Puerto Madryn, ambos a partir del mediodía. Habrá actividades recreativas, almuerzos, reconocimientos y presentaciones.",
-    "Participarán deportistas, profesores, familias y dirigentes de las distintas disciplinas de la institución: fútbol, básquet, vóley y newcom.",
-    "Desde el club destacaron que se trata de una institución joven que sigue creciendo en participación, resultados y formación de nuevos talentos, con el acompañamiento de las familias."
-   ],
-   "arte": "cancha",
-   "tema": "Club de Comercio"
-  },
-  {
-   "id": "desempleo-chubut-indec-tercer-trimestre",
-   "fecha": "2026-12-19T01:07:33-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Desempleo: Comodoro y Rawson–Trelew superan el promedio patagónico, según el INDEC",
-   "bajada": "La desocupación llegó al 8,9% en Comodoro–Rada Tilly y al 8,2% en Rawson–Trelew en el tercer trimestre de 2026; el país marcó 8,3%.",
-   "cuerpo": [
-    "El INDEC difundió los datos de la Encuesta Permanente de Hogares del tercer trimestre de 2026: la desocupación en los 31 aglomerados urbanos del país subió al 8,3%, 1,7 puntos más que un año atrás. La tasa de empleo cayó al 44,6%, por el retroceso del empleo formal.",
-    "Patagonia cerró con 7,0% de desempleo, pero los dos aglomerados chubutenses quedaron por encima. Comodoro Rivadavia–Rada Tilly registró 8,9% (unas 10.000 personas sin trabajo) y Rawson–Trelew 8,2% (cerca de 6.000). El organismo advierte que ambas estimaciones tienen un margen de error alto y deben tomarse con cautela.",
-    "El cambio de tendencia es fuerte en Comodoro: había tocado un mínimo histórico de 1,3% en el primer trimestre de 2025, subió a 4,7% a fines de ese año, bajó a 2,7% a comienzos de 2026 y se disparó a 9,2% en el segundo trimestre, antes de quedar en 8,9%."
-   ],
-   "arte": "petroleo",
-   "tema": "Desempleo"
-  },
-  {
-   "id": "esquel-operativo-vendedor-ambulante",
-   "fecha": "2026-12-19T01:07:32-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: polémica por la detención de un vendedor ambulante en un operativo municipal",
-   "bajada": "El procedimiento, con inspectores de Bromatología y la Policía, se hizo sobre la avenida Holdich y generó críticas por su proporcionalidad.",
-   "cuerpo": [
-    "Un operativo de inspectores de Bromatología de la Municipalidad de Esquel y efectivos de la Policía del Chubut terminó con la detención de un vendedor ambulante y generó polémica a pocos días de Navidad. Ocurrió durante la tarde, en el acceso a un supermercado de la avenida Holdich, por una presunta venta ambulante de alimentos.",
-    "Según las imágenes aportadas por vecinos, el hombre, que llevaba un canasto con alimentos, habría ofrecido resistencia, por lo que fue reducido entre varios policías y luego detenido. En el video también se ve a una inspectora municipal presente durante el procedimiento.",
-    "El episodio provocó indignación y reavivó el debate sobre los criterios y la proporcionalidad de los operativos contra vendedores ambulantes, en un contexto de dificultades económicas y en vísperas de las fiestas."
-   ],
-   "arte": "ciudad",
-   "tema": "Venta ambulante"
-  },
-  {
-   "id": "merino-bombos-leguero-huenu-lafquen",
-   "fecha": "2026-12-19T01:07:31-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Merino entregó 25 bombos legüeros a la escuela de ballet Huenu Lafquen",
-   "bajada": "La escuela funciona en el Centro de Promoción Social del barrio Inta, un espacio recuperado por el Municipio para actividades comunitarias.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, entregó 25 bombos legüeros a la escuela de ballet «Huenu Lafquen», que funciona en el Centro de Promoción Social del barrio Inta. Los instrumentos serán usados por los chicos para aprender a tocarlos y seguir con sus actividades artísticas.",
-    "Merino explicó que se involucró por una historia que lo movilizó: «la historia me tocó el corazón y lo hice por mi ciudad, por los chicos y la cultura». El vínculo con la escuela empezó semanas atrás, cuando en la Marcha de los Bombos los organizadores le regalaron un bombo legüero al intendente.",
-    "El jefe comunal destacó además la función social de los centros de promoción como lugares de participación y contención para las familias. «Este espacio lo hemos recuperado para esto, es un Centro de Promoción Social, y la familia esté acá acompañando a los chicos», señaló."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura Trelew"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
