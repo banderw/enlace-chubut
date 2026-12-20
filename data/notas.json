@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "madryn-primera-desafio-turistico-economico",
+   "fecha": "2026-12-20T02:07:03-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El ascenso de Deportivo Madryn a Primera pone a Puerto Madryn ante un desafío turístico y económico",
+   "bajada": "La ciudad espera la llegada de hinchas y delegaciones de todo el país y se prepara para organizar alojamiento, movilidad y seguridad.",
+   "cuerpo": [
+    "El salto de Deportivo Madryn a la máxima categoría trasciende lo deportivo: Puerto Madryn espera recibir a miles de visitantes, delegaciones e hinchas, con un impacto que se sentirá en la economía regional.",
+    "La ciudad llega a este momento con experiencia en grandes eventos turísticos, culturales y deportivos, además de capacidad hotelera, oferta gastronómica y un comercio acostumbrado a atender visitantes durante todo el año.",
+    "Aun así, la Primera División exigirá planificar y articular acciones entre el club, el Municipio, el sector comercial y turístico y las instituciones locales. El alojamiento, la movilidad urbana, la seguridad y la recepción de cada delegación estarán bajo la lupa.",
+    "El ascenso también tiene un fuerte peso simbólico: el nombre de la ciudad y de la Patagonia llegará a cada estadio del país, y los simpatizantes de la región podrán ver de cerca a clubes de gran convocatoria."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lado"
+  },
+  {
    "id": "dolavon-interrumpe-potabilizacion-turbiedad-rio",
    "fecha": "2026-12-20T01:07:18-03:00",
    "sec": "ultimas",
@@ -272,8 +289,7 @@
     "Se exigirá licencia de conducir vigente para la categoría, cédula de identificación del vehículo y seguro vigente. La documentación digital solo será válida si se muestra dentro de la aplicación Mi Argentina, no con fotos ni capturas. Quien maneje un vehículo que no esté a su nombre deberá llevar la cédula física, porque la versión digital suele no figurar para terceros."
    ],
    "arte": "ruta",
-   "tema": "Fiestas",
-   "lugar": "lado"
+   "tema": "Fiestas"
   },
   {
    "id": "campo-de-rosales-rawson-brisa-de-mar",
@@ -1346,21 +1362,6 @@
    ],
    "arte": "escuela",
    "tema": "Justicia de Paz"
-  },
-  {
-   "id": "milei-cadena-nacional-22-diciembre",
-   "fecha": "2026-12-19T00:06:57-03:00",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "titulo": "Milei hablará por cadena nacional el martes 22 de diciembre a las 20.30",
-   "bajada": "Será un mensaje de fin de año de unos 20 minutos, el primero en cadena desde el 3 de septiembre.",
-   "cuerpo": [
-    "El presidente Javier Milei anunció que se dirigirá al país por cadena nacional el martes 22 de diciembre a las 20.30, con un mensaje de fin de año de alrededor de 20 minutos.",
-    "El Gobierno no precisó el temario, aunque se espera un balance de gestión y las perspectivas económicas para 2027.",
-    "Además, el miércoles el mandatario recibirá en la Casa Rosada al conductor Pedro Rosemblat para una entrevista en vivo."
-   ],
-   "arte": "ciudad",
-   "tema": "Gobierno nacional"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
