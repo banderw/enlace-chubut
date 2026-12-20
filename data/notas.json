@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "trelew-detenido-ingreso-casa-epuyen",
+   "fecha": "2026-12-20T16:06:57-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: detuvieron a un hombre de 32 años que entró a una casa y tenía dos pedidos de captura",
+   "bajada": "El hecho ocurrió en la jurisdicción de la subcomisaría del barrio INTA; el sospechoso fue interceptado a pocos metros.",
+   "cuerpo": [
+    "Personal de la Comisaría Segunda acudió en apoyo de la subcomisaría del barrio INTA tras tomarse conocimiento de que un hombre habría ingresado sin autorización a un domicilio de Epuyén y Ecuador, en Trelew. Al llegar, vieron que otros uniformados perseguían al sospechoso, que intentaba huir caminando.",
+    "Fue interceptado a escasos metros y aprehendido sin resistencia. Se trata de un hombre de 32 años que registraba dos pedidos de captura vigentes. Quedó alojado en dependencias policiales hasta la audiencia de control de detención."
+   ],
+   "arte": "noche",
+   "tema": "Policiales Trelew",
+   "lugar": "lado"
+  },
+  {
+   "id": "bigornia-club-cierre-de-ano-balance",
+   "fecha": "2026-12-20T16:06:56-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Bigornia cerró el año con un balance deportivo \"muy positivo\" y un nuevo proyecto",
+   "bajada": "El club de Rawson realizó su encuentro de fin de temporada, que se había reprogramado por el pronóstico de lluvias.",
+   "cuerpo": [
+    "El presidente de Bigornia, Carlos Liñeyro, explicó que la jornada de cierre estaba prevista para la semana anterior y se reprogramó por el pronóstico de lluvias, que finalmente no se concretaron, y por el torneo de campeones que se disputó en las instalaciones del club. \"La gente llega de a poco y se trata de compartir un momento, entregar algunos presentes y tratar de cerrar el año\", señaló.",
+    "Al repasar la temporada, Liñeyro la calificó como \"muy positiva\". En rugby destacó una sólida primera mitad del año, con el equipo llegando a la final de un exigente torneo regional. En remo, subrayó la actualidad de los deportistas que compiten en Mar del Plata, además de un encuentro de canotaje y un acampe nocturno con observación astronómica.",
+    "El dirigente también adelantó un nuevo proyecto del club para la próxima temporada."
+   ],
+   "arte": "rugby",
+   "tema": "Clubes",
+   "lugar": "lado"
+  },
+  {
+   "id": "universidades-inclusivas-ciclo-udc-unpsjb",
+   "fecha": "2026-12-20T16:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "La UDC y la UNPSJB cerraron el segundo módulo de su ciclo sobre educación inclusiva y accesibilidad",
+   "bajada": "La propuesta reúne a integrantes de las dos universidades de la provincia y tendrá continuidad durante el primer semestre de 2027.",
+   "cuerpo": [
+    "La Universidad del Chubut (UDC) y la Universidad Nacional de la Patagonia “San Juan Bosco” (UNPSJB) finalizaron el Módulo II del Ciclo de Sensibilización en Educación Inclusiva, Accesibilidad y Acompañamiento de Trayectorias, una iniciativa aprobada por la Resolución Rectoral Nº 464/2026 de la UDC.",
+    "El ciclo es organizado en conjunto por las Coordinaciones Generales de Extensión Universitaria y de Bienestar, Asuntos Estudiantiles y Graduados de ambas casas de estudio, y cuenta con la participación de la comunidad.",
+    "Los organizadores anticiparon que la propuesta continuará durante el primer semestre de 2027."
+   ],
+   "arte": "escuela",
+   "tema": "Educación inclusiva",
+   "lugar": "lead"
+  },
+  {
    "id": "furia-patagonica-tetratlon-gaiman",
    "fecha": "2026-12-20T15:06:47-03:00",
    "sec": "deportes",
@@ -181,8 +228,7 @@
     "Después del Maracala I, el pesquero Margot tiene turno para reparación y se esperan entre dos y tres poteros entre enero y marzo. La proyección oficial difundida en abril habla de más de 300 empleos directos e indirectos a plena capacidad, y ya hubo capacitaciones locales en soldadura, electricidad y mecánica naval."
    ],
    "arte": "faro",
-   "tema": "Astillero Comodoro",
-   "lugar": "lado"
+   "tema": "Astillero Comodoro"
   },
   {
    "id": "pronostico-chubut-nochebuena-navidad",
@@ -198,8 +244,7 @@
     "En Comodoro Rivadavia las máximas se ubicarán mayormente entre 22 y 25 grados, con condiciones parcialmente soleadas. La excepción será el lunes 21, con una jornada lluviosa."
    ],
    "arte": "valle",
-   "tema": "Clima",
-   "lugar": "lado"
+   "tema": "Clima"
   },
   {
    "id": "madryn-operativo-verano-corredores-emergencia",
@@ -215,8 +260,7 @@
     "El objetivo es garantizar cobertura las 24 horas y prevenir maniobras indebidas que afectan la seguridad vial y la convivencia. La Prefectura Naval tendrá presencia náutica preventiva y el servicio municipal de Guardavidas contará con dos embarcaciones, una en El Golfito y otra en el Club Náutico."
    ],
    "arte": "playa",
-   "tema": "Temporada de verano",
-   "lugar": "lead"
+   "tema": "Temporada de verano"
   },
   {
    "id": "allanamiento-pecom-comodoro-derrame",
@@ -1319,51 +1363,6 @@
    ],
    "arte": "petroleo",
    "tema": "Incidente PECOM"
-  },
-  {
-   "id": "trevelin-elecciones-21-marzo-2027",
-   "fecha": "2026-12-19T11:06:43-03:00",
-   "sec": "politica",
-   "ciudad": "Trevelin",
-   "titulo": "Trevelin votará el 21 de marzo de 2027, junto con la elección provincial",
-   "bajada": "La Municipalidad adhirió al cronograma electoral de Chubut mediante la Ordenanza 2.787/2026, promulgada por el intendente Héctor Ingram.",
-   "cuerpo": [
-    "Trevelin realizará sus elecciones municipales el 21 de marzo de 2027, en simultáneo con los comicios de Chubut. La definición quedó formalizada con la Ordenanza 2.787/2026, promulgada por el intendente Héctor Ingram, que adhiere en todos sus términos al Decreto Provincial 1.872/26.",
-    "En la localidad cordillerana se elegirán intendente y diez concejales titulares, además de sus suplentes. La organización de la jornada estará a cargo del Tribunal Electoral Provincial, con participación del Tribunal Electoral Municipal."
-   ],
-   "arte": "cordillera",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "tedesco-temporada-verano-madryn",
-   "fecha": "2026-12-19T11:06:42-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn espera una temporada de verano igual o mejor que la del año pasado",
-   "bajada": "El secretario de Turismo, Pablo Tedesco, dijo que la ciudad está lista, aunque las reservas se definen muy sobre la hora y el clima por El Niño genera incertidumbre.",
-   "cuerpo": [
-    "Puerto Madryn tiene planificadas actividades y propuestas para acompañar la temporada que comienza. Las miradas están puestas en el fenómeno de El Niño, que genera vaivenes e incertidumbre, aunque según el secretario de Turismo, Pablo Tedesco, \"todos los destinos estamos iguales\".",
-    "El funcionario explicó que en los últimos tiempos las reservas se concretan muy sobre la hora, por lo que todavía hay poca información firme. Aun así, estimó que puede ser una temporada \"parecida o mejor que el año pasado\".",
-    "Las expectativas se apoyan en lo ocurrido durante los últimos fines de semana largos, cuando la ocupación fue alta y en algunos casos superó lo esperado. \"Madryn está lista para el verano, los prestadores de servicios están listos\", concluyó Tedesco, aunque aclaró que la sensación deberá confirmarse en las próximas semanas."
-   ],
-   "arte": "playa",
-   "tema": "Temporada de verano"
-  },
-  {
-   "id": "expo-navidena-predio-ferial-comodoro",
-   "fecha": "2026-12-19T10:08:10-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro tiene su primera Expo Navideña en el Predio Ferial hasta el domingo",
-   "bajada": "Reúne entre 120 y 150 expositores, con entrada libre y gratuita, bandas en vivo y actividades para chicos.",
-   "cuerpo": [
-    "Comodoro Rivadavia vive este fin de semana su primera Expo Navideña en el Predio Ferial. Empezó el viernes y sigue hasta el domingo 20 de diciembre, con entrada libre y gratuita.",
-    "La organizadora, Ángeles Alaniz, contó que participan entre 120 y 150 expositores, entre productores, artesanos y emprendedores, y que esperan unas 5.000 personas por día. Dijo que la idea fue \"darles la posibilidad a todos los emprendedores en el mes de diciembre\", cuando tienen sus mejores ventas.",
-    "Habrá una banda invitada cada hora, con grupos de Caleta Olivia, además de oferta gastronómica. Para los chicos habrá juegos, Papá Noel y el Grinch para sacarse fotos, y un buzón para dejar su cartita.",
-    "Alaniz reconoció que armar la expo en el mayor espacio ferial de la ciudad fue un desafío logístico, y que todavía quedan lugares para emprendedores locales que quieran sumarse con un stand."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
