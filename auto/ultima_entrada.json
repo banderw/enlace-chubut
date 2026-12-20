@@ -1,37 +1,65 @@
 {
  "notas": [
   {
-   "id": "hospital-isola-primera-endarterectomia-carotidea",
+   "id": "perrita-ciega-adoptada-trelew",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Salud en Chubut",
-   "titulo": "El Hospital Ísola de Puerto Madryn realizó su primera cirugía de carótida",
-   "bajada": "Se trata de una endarterectomía carotídea, una intervención de alta complejidad que previene accidentes cerebrovasculares. La paciente, de 60 años, recibió el alta a las 48 horas.",
+   "ciudad": "Trelew",
+   "tema": "Adopciones",
+   "titulo": "La perrita ciega de Zoonosis de Trelew fue adoptada y ahora vive en una chacra",
+   "bajada": "Tras meses de espera en el canil, la perra adulta ciega encontró hogar. Zoonosis lanzó una campaña para que el resto de los animales sean adoptados antes de Navidad.",
    "cuerpo": [
-    "El Hospital Zonal «Dr. Andrés Ísola» de Puerto Madryn realizó por primera vez una endarterectomía carotídea, una operación de alta complejidad destinada a prevenir ACV. La práctica fue informada por la Secretaría de Salud del Chubut.",
-    "La cirugía se hizo a una mujer de 60 años con antecedentes de ACV isquémico. Evolucionó favorablemente, recibió el alta a las 48 horas y la técnica permitió evitar la colocación de un stent.",
-    "El procedimiento estuvo a cargo del neurocirujano Pablo Galván, junto al cirujano vascular Sebastián Neme y al cirujano general Horacio Pecci, con instrumentadores y enfermeros del servicio de Quirófano. Desde el hospital indicaron que para concretarla fue necesario gestionar material quirúrgico específico fuera de la provisión habitual.",
-    "Galván explicó que la operación consiste en abrir la arteria carótida para retirar la placa de ateroma acumulada en su interior y favorecer la circulación hacia el cerebro. Señaló que esa patología se asocia a factores de riesgo como la hipertensión, el colesterol alto, la obesidad y el sedentarismo."
+    "Después de varias publicaciones de Zoonosis y de meses de espera, fue adoptada la perrita adulta ciega que había sido encontrada en Trelew. Las imágenes que mostraban cómo se chocaba con las paredes y las rejas de su canil, ansiosa por recibir mimos, se difundieron y a los pocos días apareció quien la adoptó.",
+    "Ahora vive en una chacra junto a otros perros y puede moverse con libertad. Tiene unos 8 años, por lo que pasará esta etapa de su vida en libertad y rodeada de cariño.",
+    "Zoonosis aprovechó el caso para lanzar una campaña con la información de cada mascota y el pedido de que consigan hogar antes de Navidad. Se las puede ver en el Facebook Adopción Responsable Trelew. Además, se recuerda que los martes el horario se extiende hasta las 17 para adopciones o paseos."
    ],
-   "foto": "hospital",
+   "foto": null,
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/20/el-hospital-isola-de-puerto-madryn-realizo-su-primera-cirugia-carotidea/"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429134/magazine/la_perrita_ciega_fue_adoptada_y_es_feliz_en_una_chacra"
+  },
+  {
+   "id": "media-maraton-pueblo-de-luis-trelew-2026",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Atletismo",
+   "titulo": "Galván y Thomas ganaron los 21K de la Media Maratón Pueblo de Luis en Trelew",
+   "bajada": "Más de 350 atletas participaron de la cuarta edición, que se corrió con un circuito homologado a nivel nacional.",
+   "cuerpo": [
+    "Luciano Galván y Evangelina Thomas se quedaron con los 21K de la cuarta edición de la Media Maratón Pueblo de Luis, en Trelew. En caballeros, Wilson Jaldin fue segundo y Martín León tercero; en damas, Mariela Perales terminó segunda y Yanina Creton tercera.",
+    "La jornada también incluyó carreras de 10K y 5K y una caminata recreativa de 2K. Todas tuvieron largada y llegada en el Museo Pueblo de Luis, en Fontana y Lewis Jones. La prueba principal recorrió la avenida Fontana, Hipólito Yrigoyen y Capitán Murga, tomó la Ruta 7, cruzó el Puente Hendre y volvió al museo.",
+    "La organización estuvo a cargo de Eventos Deportivos Trelew, con apoyo de la Municipalidad. El intendente Gerardo Merino destacó la homologación nacional del circuito: \"es un logro deportivo central en esta cuarta edición\", dijo, y remarcó que la certificación garantiza distancias oficiales."
+   ],
+   "foto": "corredores",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/media-maraton-pueblo-de-luis-trelew-350-atletas.html"
+  },
+  {
+   "id": "furia-patagonica-tetratlon-gaiman",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "tema": "Tetratlón",
+   "titulo": "\"Furia Patagónica\" se quedó con el Tetratlón de Gaiman",
+   "bajada": "El equipo formado por cuatro deportistas de distintas disciplinas ganó la competencia, en una edición con viento en contra y un tramo de ciclismo muy exigente.",
+   "cuerpo": [
+    "El equipo \"Furia Patagónica\" ganó el Tetratlón de Gaiman, una prueba por postas que reúne a cuatro deportistas de distintas disciplinas. Jonathan Vidal, a cargo del tramo de ciclismo, destacó el esfuerzo grupal y la dureza del recorrido.",
+    "Vidal contó que el equipo se armó casi a último momento: se sumaron Junior Mancilla como nadador y Franco, de Dolavon, en la parte de trote, mientras que el kayakista estuvo desde el comienzo. Es la tercera edición que arman juntos; antes habían terminado segundos y terceros.",
+    "Sobre el circuito, explicó que el tramo de bici fue \"muy explosivo\", con la subida al cementerio y viento en contra en la segunda vuelta. Aun así, dijo que la jornada estuvo \"muy linda\" y atribuyó el triunfo al mérito de sus compañeros."
+   ],
+   "foto": "ciclismo",
+   "arte": "valle",
+   "origen": "https://canal12web.com/furia-patagonica-primero-en-el-tetratlon-de-gaiman/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429135/politica/esquel_el_soeme_y_zo_va_al_paro",
-  "https://www.diariojornada.com.ar/429138/politica/diplomacia_en_llamas_la_disruptiva_politica_internacional_de_milei",
-  "https://www.diariojornada.com.ar/429139/economia/luis_caputo_recibe_a_la_uia_con_tres_temas_en_agenda",
-  "https://www.diariojornada.com.ar/429133/economia/el_record_energetico_y_los_precios_empujan_el_superavit_comercial",
-  "https://www.adnsur.com.ar/ambiente-y-salud-/estres-de-las-fiestas--consejos-de-psicologos-para-manejar-la-ansiedad--el-duelo-y-los-conflictos-familiares_a6b27e0608995d9d337dbe295",
-  "https://www.opisantacruz.com.ar/2026/12/20/la-tasa-de-mortalidad-infantil-de-chubut-quedo-por-debajo-del-8-nacional/",
-  "https://canal12web.com/ramon-carrillo-a-70-anos-de-la-muerte-del-medico-que-transformo-la-salud-publica-argentina/",
-  "https://canal12web.com/othar-vamos-a-seguir-generando-condiciones-para-que-mas-empresas-generen-empleo/",
-  "https://cholilaonline.ar/2026/12/elecciones-comodoro-othar-21-marzo-plazo-adhesion.html",
-  "https://cholilaonline.ar/2026/12/lady-di-en-chubut-el-dia-que-se-olvido-del-protocolo-y-toco-el-alma.html",
-  "https://cholilaonline.ar/2026/12/81-anos-del-aguinaldo-obligatorio-el-decreto-que-cambio-el-trabajo.html",
-  "https://cholilaonline.ar/2026/12/del-pla-fulmino-la-reforma-electoral-y-acuso-al-pj-de-allanar-a-milei.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6050"
+  "https://www.diariojornada.com.ar/429144/politica/el_aguinaldo_no_es_un_regalo_fue_una_conquista_del_pueblo_trabajador",
+  "https://www.diariojornada.com.ar/429141/politica/torres_inauguro_el_astillero_y_esperan_crear_mas_de_300_empleos",
+  "https://www.diariojornada.com.ar/429142/politica/lacunza_no_podra_ser_candidato_avisa_ritondo",
+  "https://canal12web.com/carlos-lineyro-presidente-de-bigornia-realizo-el-balance-del-ano/",
+  "https://canal12web.com/paro-de-la-cgt-que-servicios-y-actividades-estaran-afectados-este-21-de-diciembre/",
+  "https://canal12web.com/superclasicos-confirmados-boca-y-river-ya-tienen-dos-finales-y-dos-cruces-de-liga-para-2027/",
+  "https://cholilaonline.ar/2026/12/galvan-y-thomas-ganaron-los-21k-de-la-media-maraton-en-trelew.html",
+  "https://cholilaonline.ar/2026/12/la-misa-de-1951-en-la-unidad-6-de-rawson-secretos-de-un-penal-clave.html",
+  "https://cholilaonline.ar/2026/12/madryn-fue-sede-del-primer-seminario-provincial-de-salud-metabolica.html"
  ]
 }

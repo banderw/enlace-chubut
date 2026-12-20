@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "furia-patagonica-tetratlon-gaiman",
+   "fecha": "2026-12-20T15:06:47-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "\"Furia Patagónica\" se quedó con el Tetratlón de Gaiman",
+   "bajada": "El equipo formado por cuatro deportistas de distintas disciplinas ganó la competencia, en una edición con viento en contra y un tramo de ciclismo muy exigente.",
+   "cuerpo": [
+    "El equipo \"Furia Patagónica\" ganó el Tetratlón de Gaiman, una prueba por postas que reúne a cuatro deportistas de distintas disciplinas. Jonathan Vidal, a cargo del tramo de ciclismo, destacó el esfuerzo grupal y la dureza del recorrido.",
+    "Vidal contó que el equipo se armó casi a último momento: se sumaron Junior Mancilla como nadador y Franco, de Dolavon, en la parte de trote, mientras que el kayakista estuvo desde el comienzo. Es la tercera edición que arman juntos; antes habían terminado segundos y terceros.",
+    "Sobre el circuito, explicó que el tramo de bici fue \"muy explosivo\", con la subida al cementerio y viento en contra en la segunda vuelta. Aun así, dijo que la jornada estuvo \"muy linda\" y atribuyó el triunfo al mérito de sus compañeros."
+   ],
+   "arte": "valle",
+   "tema": "Tetratlón"
+  },
+  {
+   "id": "media-maraton-pueblo-de-luis-trelew-2026",
+   "fecha": "2026-12-20T15:06:46-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Galván y Thomas ganaron los 21K de la Media Maratón Pueblo de Luis en Trelew",
+   "bajada": "Más de 350 atletas participaron de la cuarta edición, que se corrió con un circuito homologado a nivel nacional.",
+   "cuerpo": [
+    "Luciano Galván y Evangelina Thomas se quedaron con los 21K de la cuarta edición de la Media Maratón Pueblo de Luis, en Trelew. En caballeros, Wilson Jaldin fue segundo y Martín León tercero; en damas, Mariela Perales terminó segunda y Yanina Creton tercera.",
+    "La jornada también incluyó carreras de 10K y 5K y una caminata recreativa de 2K. Todas tuvieron largada y llegada en el Museo Pueblo de Luis, en Fontana y Lewis Jones. La prueba principal recorrió la avenida Fontana, Hipólito Yrigoyen y Capitán Murga, tomó la Ruta 7, cruzó el Puente Hendre y volvió al museo.",
+    "La organización estuvo a cargo de Eventos Deportivos Trelew, con apoyo de la Municipalidad. El intendente Gerardo Merino destacó la homologación nacional del circuito: \"es un logro deportivo central en esta cuarta edición\", dijo, y remarcó que la certificación garantiza distancias oficiales."
+   ],
+   "arte": "ciudad",
+   "tema": "Atletismo"
+  },
+  {
+   "id": "perrita-ciega-adoptada-trelew",
+   "fecha": "2026-12-20T15:06:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "La perrita ciega de Zoonosis de Trelew fue adoptada y ahora vive en una chacra",
+   "bajada": "Tras meses de espera en el canil, la perra adulta ciega encontró hogar. Zoonosis lanzó una campaña para que el resto de los animales sean adoptados antes de Navidad.",
+   "cuerpo": [
+    "Después de varias publicaciones de Zoonosis y de meses de espera, fue adoptada la perrita adulta ciega que había sido encontrada en Trelew. Las imágenes que mostraban cómo se chocaba con las paredes y las rejas de su canil, ansiosa por recibir mimos, se difundieron y a los pocos días apareció quien la adoptó.",
+    "Ahora vive en una chacra junto a otros perros y puede moverse con libertad. Tiene unos 8 años, por lo que pasará esta etapa de su vida en libertad y rodeada de cariño.",
+    "Zoonosis aprovechó el caso para lanzar una campaña con la información de cada mascota y el pedido de que consigan hogar antes de Navidad. Se las puede ver en el Facebook Adopción Responsable Trelew. Además, se recuerda que los martes el horario se extiende hasta las 17 para adopciones o paseos."
+   ],
+   "arte": "ciudad",
+   "tema": "Adopciones"
+  },
+  {
    "id": "hospital-isola-primera-endarterectomia-carotidea",
    "fecha": "2026-12-20T14:06:35-03:00",
    "sec": "ultimas",
@@ -1319,54 +1364,6 @@
    ],
    "arte": "ciudad",
    "tema": "Fiestas"
-  },
-  {
-   "id": "ciefap-red-idera",
-   "fecha": "2026-12-19T10:08:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "El Ciefap de Esquel se incorporó a la red nacional de datos espaciales Idera",
-   "bajada": "El centro vinculará sus mapas y geoservicios con los de otros organismos del país para facilitar la planificación territorial y la gestión ambiental.",
-   "cuerpo": [
-    "El Centro de Investigación y Extensión Forestal Andino Patagónico (Ciefap) anunció su incorporación a la Infraestructura de Datos Espaciales de la República Argentina (Idera), una red que reúne a organismos públicos, universidades y al Instituto Geográfico Nacional para estandarizar y publicar información geoespacial.",
-    "Con esta integración, la institución buscará vincular sus geoservicios a través de Mapas Ciefap, su geoportal desarrollado sobre la plataforma GeoNode. Allí ofrece, de forma abierta, datos, mapas interactivos, tableros y narrativas cartográficas de la región andino patagónica.",
-    "Desde el centro explicaron que el principal beneficio es la interoperabilidad: su información podrá articularse con las bases de otros organismos nacionales y provinciales, lo que facilita decisiones de planificación territorial y gestión ambiental.",
-    "La geógrafa y becaria doctoral Iris Manzo será la referente del Ciefap en los grupos de trabajo de Idera."
-   ],
-   "arte": "cordillera",
-   "tema": "Ciencia"
-  },
-  {
-   "id": "ferias-navidenas-trelew-fin-de-semana",
-   "fecha": "2026-12-19T10:08:08-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Ocho ferias navideñas se suman en Trelew hasta el 24 de diciembre",
-   "bajada": "Habrá propuestas en la Plaza Independencia, la Escuela 712, el Centro de Jubilados, Casa Madre y la Asociación San David, además de las ferias tradicionales.",
-   "cuerpo": [
-    "Ocho ferias funcionarán en Trelew desde este fin de semana y hasta el 24 de diciembre. A las tradicionales de la Sociedad Rural Valle del Chubut y de los barrios Inta y San Martín se suman otras cinco propuestas.",
-    "La feria Zona Emprendedora ocupa el gimnasio de la Escuela 712 hasta el 23, de 15 a 22, con más de 100 stands por día y sorteos; el 24 abre de 10 a 16. En el Centro de Jubilados Trelew, en Ameghino y Primera Junta, está \"La Bartola\", con entrada libre y gratuita: hoy y mañana de 15 a 22, y del 21 al 23 de 16 a 22.",
-    "La Feria Navideña de los Artesanos, organizada por la Asociación de Artesanos de Plaza Independencia, que preside Fernando Pucci, empieza mañana y sigue hasta el miércoles 23. Tendrá 60 artesanos de distintos puntos del país, desde las 12, y shows musicales a partir de las 17.",
-    "Mañana, desde las 14, Casa Madre (Moreno 1163) hará \"Casa Abierta\", con emprendedores, música, micrófono abierto y arte. El martes 22 y el miércoles 23 habrá una nueva edición del Salón de Emprendedores en la Asociación San David. La feria Paseo Trelew, en diciembre, abre hasta las 15."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas"
-  },
-  {
-   "id": "iset-820-colacion-primera-promocion",
-   "fecha": "2026-12-19T10:08:07-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El ISET 820 de Trelew entregó diplomas a la primera promoción de su etapa independiente",
-   "bajada": "El acto de colación 2026 reunió a egresados de cinco tecnicaturas en un SUM colmado de familiares y docentes.",
-   "cuerpo": [
-    "El Instituto Superior de Educación Técnica (ISET) 820 de Trelew realizó el jueves por la noche su acto de colación 2026. El SUM estuvo tan lleno que muchas personas siguieron la ceremonia de pie.",
-    "Se entregaron diplomas a quienes terminaron sus estudios en las tecnicaturas de Producción de Multimedios, Confección de Indumentaria y Productos Textiles, Gestión Administrativa Orientada a la Producción, Logística y Gestión Integrada a la Calidad. También se hizo el tradicional cambio de abanderados.",
-    "Varios egresados tomaron la palabra para agradecer a la institución, destacar la calidad de la formación y la calidez de la comunidad educativa, y valorar la educación pública y gratuita.",
-    "Estuvieron la directora Doris Chifflet, el vicedirector Norberto Murillo y la secretaria académica Jessica Zorrilla. Fue la primera promoción que egresa desde que el ISET 820 alcanzó su independencia institucional del Instituto 812 de Comodoro."
-   ],
-   "arte": "escuela",
-   "tema": "Fin de clases"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
