@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "instituto-integral-arte-esquel-fin-de-curso",
+   "fecha": "2026-12-20T05:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "El Instituto Integral de Arte de Esquel cerró el año con su recital de fin de curso",
+   "bajada": "La velada reunió a alumnos, docentes y familias en el Gimnasio Municipal, con un recorrido por las disciplinas que se dictan en la institución.",
+   "cuerpo": [
+    "El Instituto Integral de Arte de Esquel cerró el ciclo lectivo 2026 con su tradicional Recital de Fin de Curso, realizado en el Gimnasio Municipal ante estudiantes, docentes y familias.",
+    "Las alumnas de Danza Clásica y Española subieron al escenario para mostrar el trabajo de varios meses de preparación, con el crecimiento técnico y los objetivos pedagógicos alcanzados durante el año.",
+    "Desde el instituto celebraron el resultado: «Nuestros alumnos de Danza Clásica y Española brillaron, disfrutaron y mostraron todos los aprendizajes y objetivos logrados», expresaron, y agradecieron a las familias y maestras que acompañan el proyecto."
+   ],
+   "arte": "escenario",
+   "tema": "Esquel"
+  },
+  {
+   "id": "punto-digital-esquel-atencion-verano",
+   "fecha": "2026-12-20T05:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "El Punto Digital de Esquel seguirá atendiendo durante todo el verano, con horario reducido",
+   "bajada": "El coordinador Claudio Echaury confirmó que los Puntos Digitales no cerrarán en enero y febrero por la demanda de trámites.",
+   "cuerpo": [
+    "El municipio de Esquel confirmó que el Punto Digital continuará abierto durante el verano, aunque con una reducción horaria en enero y febrero. Lo informó el coordinador, Claudio Echaury, quien explicó que diciembre y enero concentran muchos trámites y que en febrero se prevé nuevamente la gestión del boleto educativo chubutense.",
+    "Según detalló, en lo que va de diciembre ya pasaron por los puntos digitales más de 9 mil personas y la cifra crece cada año. Este mes, buena parte de la gente se acerca para tramitar la exención impositiva, que se solicita desde la página web de la Municipalidad y alcanza a bomberos, veteranos de guerra, jubilados, pensionados y personas con discapacidad, entre otros.",
+    "Echaury señaló que, aunque el trámite puede hacerse desde casa, la mayoría de los vecinos prefiere ir al Punto Digital para que los ayuden a iniciar la solicitud. El año pasado atendieron a unas 250 personas en diciembre y 190 en enero, y esperan números similares este año."
+   ],
+   "arte": "ciudad",
+   "tema": "Esquel"
+  },
+  {
    "id": "exportaciones-mineras-record-2026-bbva",
    "fecha": "2026-12-20T04:06:50-03:00",
    "sec": "nacionales",
@@ -1334,35 +1364,6 @@
    ],
    "arte": "escenario",
    "tema": "Orquesta del INTA"
-  },
-  {
-   "id": "marin-ypf-exportador-petroleo-2032",
-   "fecha": "2026-12-19T02:06:35-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nación",
-   "titulo": "Marín proyecta que Argentina esté entre los diez mayores exportadores de petróleo en 2032",
-   "bajada": "El presidente de YPF estimó que el país superará a Kuwait y los 1,7 millones de barriles diarios.",
-   "cuerpo": [
-    "Durante el brindis de fin de año de la compañía, Horacio Marín dijo que la Argentina sumará 400.000 barriles diarios: 300.000 asociados a la demanda de la industria petrolera y 100.000 vinculados a Argentina LNG.",
-    "«Yo personalmente creo que vamos a estar entre los diez. Argentina va a superar a Kuwait», afirmó, y recordó que de chico le hablaban de ese país como «la meca petrolera».",
-    "Con la decisión final de inversión ya firmada para el proyecto de gas natural licuado, sostuvo que la nueva etapa depende de la ejecución local: «Ya no depende de los externos. Nos queda ejecutar»."
-   ],
-   "arte": "petroleo",
-   "tema": "Petróleo"
-  },
-  {
-   "id": "escuelas-157-207-trelew-fin-de-curso",
-   "fecha": "2026-12-19T02:06:34-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: las escuelas 157 y 207 despidieron a sus egresados de sexto grado",
-   "bajada": "Ambos establecimientos realizaron los actos de fin de curso, con entrega de diplomas y certificados a quienes terminaron la primaria.",
-   "cuerpo": [
-    "La Escuela 157 «Gobernador Jorge José Galina», del barrio Villa Italia, realizó su acto con familiares y vecinos. Hubo ingreso de banderas de ceremonias, himno, traspaso de abanderados y escoltas y palabras de la directora y los docentes, que alentaron a los egresados a continuar sus estudios en la educación pública.",
-    "En la Escuela 207 del barrio Inta, con toda la comunidad educativa presente, también se entregaron diplomas a los mejores promedios y certificados de egreso del nivel primario, con las puertas abiertas al nivel secundario."
-   ],
-   "arte": "escuela",
-   "tema": "Fin de clases"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
