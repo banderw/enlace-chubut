@@ -77,6 +77,40 @@
  ],
  "notas": [
   {
+   "id": "pronostico-chubut-nochebuena-navidad",
+   "fecha": "2026-12-20T12:07:20-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Cómo estará el tiempo en Chubut para Nochebuena y Navidad en cada ciudad",
+   "bajada": "Calor en el Valle y la costa, más templado en Comodoro y fresco e inestable en la cordillera, según el pronóstico de la semana.",
+   "cuerpo": [
+    "La semana del 20 al 27 de diciembre tendrá marcados contrastes en la provincia: temperaturas de verano en el Valle y la costa, jornadas más templadas en Comodoro Rivadavia y un escenario más fresco y con algo de lluvia en la cordillera.",
+    "En Trelew y Rawson se esperan días mayormente despejados, con máximas de entre 26 y 29 grados. El lunes 21 podrían caer chaparrones aislados por la tarde. Para Nochebuena se prevé sol, con 27 de máxima y 16 de mínima; el viernes 25 estaría mayormente nublado, con 26 y 17 grados. El domingo 27 el calor volvería a intensificarse, con hasta 32°C.",
+    "En Puerto Madryn las máximas iniciales rondarían entre 28 y 30 grados, con predominio del sol. Para Nochebuena se espera una máxima cercana a 28°C y para Navidad de unos 25°C, con mínimas de entre 17 y 18. El viento será un factor a considerar para quienes planeen actividades al aire libre.",
+    "En Comodoro Rivadavia las máximas se ubicarán mayormente entre 22 y 25 grados, con condiciones parcialmente soleadas. La excepción será el lunes 21, con una jornada lluviosa."
+   ],
+   "arte": "valle",
+   "tema": "Clima",
+   "lugar": "lado"
+  },
+  {
+   "id": "madryn-operativo-verano-corredores-emergencia",
+   "fecha": "2026-12-20T12:07:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn define corredores de emergencia y más controles en la costa para el verano",
+   "bajada": "El municipio organizó un operativo de prevención con puestos policiales, guardavidas y presencia de Tránsito, y el lunes 21 hará un simulacro cerca del Ecocentro.",
+   "cuerpo": [
+    "El subsecretario de Prevención y Protección Ciudadana, Luis Báez, explicó que tras una reunión de coordinación se definieron corredores de emergencia sanitaria, mecanismos de asistencia ante eventuales intervenciones de Bomberos, la distribución de los puestos de guardavidas y los recursos humanos y logísticos que aportará la Policía.",
+    "El lunes 21, por la tarde, se realizará un simulacro de siniestro con traslado de heridos en la zona cercana al Ecocentro. Servirá para comprobar si los corredores seguros se ajustan a la demanda y a los tiempos de asistencia. La coordinación con la Policía será clave para abrirlos, por la habitual concentración de peatones y vehículos en los accesos a las playas.",
+    "El plan refuerza además los controles y el ordenamiento vehicular en la costa. En Playa Paraná habrá personal de Tránsito de manera permanente y en Playa Kaiser se prevé instalar una garita. También habrá un tráiler policial cerca del Punto de Deportes, un parador policial en el sector de Zara y un nuevo puesto de control de vehículos y motos frente al parador El Quijote.",
+    "El objetivo es garantizar cobertura las 24 horas y prevenir maniobras indebidas que afectan la seguridad vial y la convivencia. La Prefectura Naval tendrá presencia náutica preventiva y el servicio municipal de Guardavidas contará con dos embarcaciones, una en El Golfito y otra en el Club Náutico."
+   ],
+   "arte": "playa",
+   "tema": "Temporada de verano",
+   "lugar": "lead"
+  },
+  {
    "id": "allanamiento-pecom-comodoro-derrame",
    "fecha": "2026-12-20T11:07:24-03:00",
    "sec": "policiales",
@@ -228,8 +262,7 @@
     "La incorporación de nuevos buques a los itinerarios que pasan por Chubut es un indicador del atractivo de la provincia para el mercado internacional de cruceros, por su patrimonio natural y por la infraestructura y los servicios portuarios."
    ],
    "arte": "mar",
-   "tema": "Cruceros",
-   "lugar": "lead"
+   "tema": "Cruceros"
   },
   {
    "id": "tc-lucas-valle-probo-dodge-la-plata-2027",
@@ -321,8 +354,7 @@
     "La comitiva policial buscaba a dos sospechosos de Trelew por el caso, pero el segundo no habría sido ubicado. En las próximas horas el detenido sería trasladado a Caleta Olivia, donde tiene el pedido de captura, y luego sería requerido por el fiscal que investiga el asalto de Puerto Deseado."
    ],
    "arte": "noche",
-   "tema": "Policiales",
-   "lugar": "lado"
+   "tema": "Policiales"
   },
   {
    "id": "lago-rosario-lanzamiento-temporada-ruka-folil",
@@ -1335,36 +1367,6 @@
    ],
    "arte": "valle",
    "tema": "Tetratlón"
-  },
-  {
-   "id": "emergencia-economica-chubut-2028",
-   "fecha": "2026-12-19T08:06:46-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Chubut prorrogó la emergencia económica, financiera y administrativa hasta 2028",
-   "bajada": "El gobernador Ignacio Torres promulgó la ley que extiende por 18 meses las facultades especiales del Ejecutivo provincial.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres promulgó, mediante el Decreto 2039/2026, la Ley VII N.º 105, que prorroga por otros 18 meses la emergencia económica, financiera y administrativa del Estado provincial.",
-    "La norma le otorga al Ejecutivo facultades para reestructurar partidas presupuestarias, suspender el pago de deudas anteriores al 9 de diciembre de 2023 y renegociar deudas y contratos. También habilita suspender la ejecución de sentencias judiciales contra el Estado, conforme al régimen legal, y mantiene la cobertura de vacantes bajo la ley del 3×1, con las excepciones previstas.",
-    "La ley no impide las negociaciones paritarias e invita a municipios y comunas rurales a adherir. La emergencia, declarada en diciembre de 2023, se extenderá durante todo el mandato actual de Torres y los primeros seis meses del próximo período de gobierno."
-   ],
-   "arte": "ciudad",
-   "tema": "Emergencia económica"
-  },
-  {
-   "id": "detenido-trelew-robos-santa-cruz",
-   "fecha": "2026-12-19T08:06:45-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: detuvieron a un hombre con pedido de captura vinculado a robos en Santa Cruz",
-   "bajada": "Un allanamiento en Trelew, derivado de una investigación por un robo en Puerto Deseado, terminó con un detenido y un auto secuestrado.",
-   "cuerpo": [
-    "Una investigación por un robo cometido en Puerto Deseado, Santa Cruz, derivó en una serie de allanamientos en Trelew, donde la Policía detuvo a un hombre y secuestró un automóvil que sería de interés para la causa.",
-    "Durante las tareas de vigilancia, los investigadores localizaron a uno de los sospechosos. Al notar la presencia policial intentó escapar, pero fue reducido rápidamente. El hombre tenía además un pedido de captura vigente por otra causa judicial en Caleta Olivia.",
-    "Participaron efectivos de la División Policial de Investigaciones de Trelew, el grupo especial GEOP y la Comisaría Distrito Tercera. La investigación continúa para determinar responsabilidades y su posible vínculo con otros hechos delictivos."
-   ],
-   "arte": "noche",
-   "tema": "Seguridad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
