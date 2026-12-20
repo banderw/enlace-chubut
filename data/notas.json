@@ -77,6 +77,40 @@
  ],
  "notas": [
   {
+   "id": "darsena-servicios-madryn-inversion-privada",
+   "fecha": "2026-12-20T09:06:35-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Piden sumar inversión privada para concretar la Dársena de Servicios de Puerto Madryn",
+   "bajada": "El presidente de Camad celebró que el proyecto, incluido en el plan «Horizonte Madryn», vuelva a la agenda y estimó que generaría unos mil puestos de trabajo.",
+   "cuerpo": [
+    "La Dársena de Servicios fue incluida en el Plan Estratégico de Turismo Sostenible «Horizonte Madryn». Santiago Arnoldi, ex presidente del Club Náutico Atlántico Sud y actual presidente de Camad, celebró que el tema vuelva a estar en discusión: «Va a ser un antes y un después para la ciudad», dijo.",
+    "Aclaró que el proyecto es una dársena de servicios y no solo deportiva. Según explicó, una obra de este tipo genera alrededor de mil puestos de trabajo directos e indirectos, y los servicios turísticos vinculados al mar están en crecimiento en todo el mundo.",
+    "Arnoldi se refirió al proyecto presentado en 2010, con la salvedad de que la infraestructura se fue modernizando. También señaló que se estima que unas 3.000 embarcaciones por año pasan frente a Península Valdés sin entrar, por falta de lugar donde resguardarse y de soluciones ante problemas mecánicos o técnicos.",
+    "Por eso pidió sumar inversiones privadas para poder concretar la obra."
+   ],
+   "arte": "mar",
+   "tema": "Dársena Madryn",
+   "lugar": "lado"
+  },
+  {
+   "id": "costa-serena-primera-visita-madryn",
+   "fecha": "2026-12-20T09:06:34-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El crucero Costa Serena visitó por primera vez Puerto Madryn en su viaje desde Sídney",
+   "bajada": "El buque italiano amarró en el muelle Piedra Buena con 1.834 pasajeros y 1.045 tripulantes, en una travesía que une Australia con Buenos Aires.",
+   "cuerpo": [
+    "El buque de pasajeros Costa Serena, de bandera italiana y 290 metros de eslora, amarró en la madrugada de este sábado en el lado norte del muelle Comandante Luis Piedra Buena, en Puerto Madryn. Es la primera vez que visita la provincia.",
+    "Llegó desde Ushuaia con 1.834 pasajeros y 1.045 tripulantes, dentro de una extensa travesía internacional que conecta la ciudad australiana de Sídney con la capital argentina.",
+    "El arribo estaba previsto para las 8, pero una urgencia médica de uno de los pasajeros obligó a adelantar el ingreso, y la maniobra de amarre se concretó a la 1:30.",
+    "La incorporación de nuevos buques a los itinerarios que pasan por Chubut es un indicador del atractivo de la provincia para el mercado internacional de cruceros, por su patrimonio natural y por la infraestructura y los servicios portuarios."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros",
+   "lugar": "lead"
+  },
+  {
    "id": "tc-lucas-valle-probo-dodge-la-plata-2027",
    "fecha": "2026-12-20T08:06:45-03:00",
    "sec": "deportes",
@@ -182,8 +216,7 @@
     "La jornada comenzó con la entrega de reconocimientos del personal del museo a vecinos e instituciones que colaboran con «Ruka Folil» durante el año. Figueroa felicitó a las autoridades y al personal de la Escuela Nº 114, de la que depende el museo, y señaló que es un espacio que reúne historia y elementos que se siguen usando, con guías que comparten esos testimonios con turistas y vecinos."
    ],
    "arte": "cordillera",
-   "tema": "Temporada de verano",
-   "lugar": "lado"
+   "tema": "Temporada de verano"
   },
   {
    "id": "instituto-integral-arte-esquel-fin-de-curso",
@@ -273,8 +306,7 @@
     "El intendente Sebastián Balochi valoró la decisión provincial por su impacto directo en la atención cotidiana. Por su parte, el jefe del Servicio de Traumatología del Hospital Regional, Julián Federico Petrolito, destacó que el equipo aliviará la cantidad de estudios que hoy se realizan en la cabecera regional."
    ],
    "arte": "ciudad",
-   "tema": "Salud en Chubut",
-   "lugar": "lead"
+   "tema": "Salud en Chubut"
   },
   {
    "id": "playa-union-apertura-temporada-2026",
@@ -1334,36 +1366,6 @@
    ],
    "arte": "cancha",
    "tema": "Becas deportivas"
-  },
-  {
-   "id": "ima-rawson-avanza-gimnasio",
-   "fecha": "2026-12-19T05:07:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Avanza la obra del gimnasio del Instituto María Auxiliadora de Rawson",
-   "bajada": "Se arman las estructuras de acero de las bases y el hormigonado está previsto para enero.",
-   "cuerpo": [
-    "Autoridades del Instituto María Auxiliadora (IMA) de Rawson informaron avances en la construcción del gimnasio. Tras el movimiento de suelos y la colocación del cerco de obra para proteger a los peatones, ahora se trabaja en el doblado de hierros y el armado de parrillas de acero para las bases.",
-    "Según las estimaciones, el hormigonado de las bases se hará en enero y ya fue abonado a la empresa, igual que el tinglado completo del gimnasio. Además, el colegio cuenta con la aprobación definitiva de los planos por parte de la Municipalidad de Rawson.",
-    "«Estos avances significan un gran paso para la comunidad educativa que continúa trabajando con compromiso y esperanza para concretar este sueño», dijo la directora general, Raquel Zataraín. El gimnasio permitirá ampliar las oportunidades educativas, deportivas y comunitarias de los estudiantes."
-   ],
-   "arte": "escuela",
-   "tema": "Obras escolares"
-  },
-  {
-   "id": "escuela-167-rawson-egreso-75-alumnos",
-   "fecha": "2026-12-19T05:07:10-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "La Escuela 167 de Rawson cerró el ciclo lectivo con el egreso de 75 alumnos",
-   "bajada": "El acto contó con la presencia de la Municipalidad, que apadrina a la institución y colaboró también con los egresos de las escuelas 202 y 185.",
-   "cuerpo": [
-    "La Escuela Nº 167 «Crucero ARA General Belgrano» de Rawson realizó este viernes por la mañana el acto de cierre del ciclo lectivo 2026, con estudiantes, docentes, directivos y familiares. Los protagonistas fueron los 75 egresados.",
-    "En representación del Municipio participó la directora general de Acción Educativa, Formal y No Formal, Gabriela Locaso, quien acompañó a los chicos en la despedida del año. La torta que se cortó en el acto fue donada por la Municipalidad. «Desde la dirección celebramos junto a los egresados este importante logro académico y los felicitamos por cerrar esta etapa», dijo la funcionaria.",
-    "El acompañamiento municipal se extendió a otras escuelas de la ciudad: para los egresos de las escuelas 202 y 185 aportó medallas para los estudiantes, elaboradas por la Agencia de Desarrollo Económico de Rawson (ADER)."
-   ],
-   "arte": "escuela",
-   "tema": "Fin de clases"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
