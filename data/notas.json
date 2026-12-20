@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "laterito-comodoro-cierre-techo-laprida",
+   "fecha": "2026-12-19T22:06:32-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Cerró el Laterito en Comodoro con casi mil chicos y el anuncio de un techo para el playón de Laprida",
+   "bajada": "La 11.ª edición del torneo infantil reunió a 97 equipos de unos 27 clubes. El intendente adelantó que el proyecto para techar el playón de Laprida está listo.",
+   "cuerpo": [
+    "Este sábado se hizo el cierre y la entrega de premios de la 11.ª edición del torneo infantil Laterito, que empezó el 3 de octubre y organiza el Club Deportivo Las Latas junto con la Municipalidad de Comodoro Rivadavia, a través de Comodoro Deportes. Participaron cerca de mil chicos de las categorías 2014 a 2021, en 97 equipos de unos 27 clubes de zona norte y zona sur.",
+    "Del acto participaron el intendente Othar Macharashvili, el secretario de Ordenamiento Territorial Bruno Hernández y el diputado provincial Gustavo Fita, además de los organizadores Omar Carrizo y Félix Cotognini, fundador del club.",
+    "Macharashvili destacó la continuidad del certamen como espacio de encuentro y semillero para clubes y ligas, y anunció que ya está listo el proyecto para techar el playón de Laprida. La meta es montar la estructura en 2027 y completar el espacio, con vestuarios y sanitarios, en 2028, ya que el gimnasio actual, alquilado al Obispado, no tiene capacidad suficiente."
+   ],
+   "arte": "cancha",
+   "tema": "Deporte infantil"
+  },
+  {
+   "id": "solis-revancha-deportivo-madryn",
+   "fecha": "2026-12-19T22:06:31-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Nazareno Solís, la gran figura del ascenso: \"La cuarta final era la mía\"",
+   "bajada": "El volante de Deportivo Madryn, figura del 3-1 a Colón, contó cómo vivió la revancha tras perder tres finales.",
+   "cuerpo": [
+    "Nazareno Solís fue la gran figura de la final en Abel Sastre, donde Deportivo Madryn selló el ascenso a la Liga Profesional. Para el volante fue una revancha personal: venía de perder tres finales.",
+    "\"Vengo de perder tres finales, la cuarta, esta era. Sentía que esta tenía que ser. Obviamente no iba a ser fácil, pero lo logramos\", expresó. También dijo que \"parecía que había un país entero queriendo que no subamos, y aun así todos subimos\", y lo atribuyó a la unión del grupo.",
+    "Solís destacó el rol del técnico Luis García, que le transmitió confianza desde su llegada: \"En seis meses vas a volar y vamos a ser campeones. No le creí, hasta que me convenció y así fue\". Resumió la tarde como \"soñada\" y \"sufrida en algunos momentos, fue piña por piña\"."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
    "id": "elecciones-2027-autoridades-de-mesa-inscripcion",
    "fecha": "2026-12-19T21:06:39-03:00",
    "sec": "politica",
@@ -1337,36 +1367,6 @@
    ],
    "arte": "cancha",
    "tema": "Fútbol local"
-  },
-  {
-   "id": "medio-maraton-pueblo-de-luis-4ta-edicion",
-   "fecha": "2026-12-18T21:06:59-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Cuarta edición del Medio Maratón Pueblo de Luis: se corre el domingo con unos 350 atletas",
-   "bajada": "La largada y la llegada serán en el Museo Pueblo de Luis, a las 8, con pruebas de 21K, 10K, 5K y una caminata de 2K.",
-   "cuerpo": [
-    "El domingo desde las 8 se disputará la cuarta edición del Medio Maratón \"Pueblo de Luis\", organizada por Eventos Deportivos Trelew con el apoyo de la Coordinación de Deportes municipal. Se espera la participación de unos 350 atletas de distintos puntos de la región.",
-    "Habrá pruebas de 21, 10 y 5 kilómetros y una caminata recreativa de 2 kilómetros. La largada y la llegada serán en el Museo Pueblo de Luis, en Fontana y Lewis Jones. La acreditación es el sábado de 12 a 17 en el Hotel La Aguada, en Belgrano y San Martín.",
-    "El trazado de la prueba principal incluye la avenida Fontana, Hipólito Yrigoyen, Capitán Murga y la Ruta 7. Tránsito y Guardia Urbana resguardarán el recorrido."
-   ],
-   "arte": "ruta",
-   "tema": "Atletismo"
-  },
-  {
-   "id": "concurso-pesca-sec-playa-union",
-   "fecha": "2026-12-18T21:06:58-03:00",
-   "sec": "deportes",
-   "ciudad": "Playa Unión",
-   "titulo": "Concurso de pesca en Playa Unión: el domingo, último torneo del año",
-   "bajada": "Lo organiza el Sindicato Empleados de Comercio, con fiscalización del Club de Pesca Náutica y Caza Submarina de Trelew.",
-   "cuerpo": [
-    "Este domingo, de 13 a 17, se hará un concurso de pesca en el sector de los palos de Playa Unión. Participan las categorías élite, amateur, promocional y veteranos de más de 50 años.",
-    "La inscripción se hace poco antes de la competencia, de 12 a 12.30, y cuesta 20.000 pesos por pareja. El sorteo de estaca será a las 12.30 y habrá premios para el primero, segundo y tercero de cada categoría. La definición será por variedad y por pesca total.",
-    "Con esta edición, el sindicato cierra el año con un clásico que suele convocar a muchos pescadores."
-   ],
-   "arte": "playa",
-   "tema": "Pesca"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
