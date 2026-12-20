@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "playa-union-apertura-temporada-2026",
+   "fecha": "2026-12-20T03:06:42-03:00",
+   "sec": "turismo",
+   "ciudad": "Rawson",
+   "titulo": "Playa Unión abre hoy la temporada de verano con guardavidas, danza y música en vivo",
+   "bajada": "La apertura oficial será desde las 20 en el Anfiteatro, con la primera bola en el Casino Club a las 21.",
+   "cuerpo": [
+    "La temporada de verano 2026-2027 de Playa Unión tendrá su apertura oficial hoy, domingo 20 de diciembre, desde las 20, en el Anfiteatro y otros espacios de la villa balnearia. Lo detalló el secretario de Educación, Cultura y Recreación de Rawson, Daniel Tamame.",
+    "La noche comenzará con la presentación del cuerpo estable de guardavidas, que cubrirá la seguridad en la costa durante los próximos tres meses. Después actuarán el ballet Suyay Kalén y otras agrupaciones de danza locales, con los números con que representarán a Rawson en certámenes nacionales como Laborde, Carlos Paz y el Nacional de Malambo en Salta.",
+    "A las 21 se hará el tradicional lanzamiento de la primera bola en el Casino Club y, en simultáneo, subirá al escenario el grupo Ñara, de músicos de la comarca. Desde las 22:30 habrá cumbia para cerrar la jornada inaugural.",
+    "Tamame indicó que el Anfiteatro mantendrá su actividad los viernes, sábados y domingos de 20 a 1:30, con artistas locales, regionales y de otros puntos de la provincia, y géneros como folclore, bachata, rock, música melódica y tango."
+   ],
+   "arte": "playa",
+   "tema": "Temporada de verano"
+  },
+  {
+   "id": "gaiman-feria-navidena-plaza",
+   "fecha": "2026-12-20T03:06:41-03:00",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman celebra hoy su Feria Navideña en la plaza central, con shows y Papá Noel",
+   "bajada": "La propuesta es de 12 a 20 horas e incluye artesanos, música en vivo y actividades para los más chicos.",
+   "cuerpo": [
+    "La plaza central de Gaiman es escenario hoy de una Feria Navideña de 12 a 20 horas, con actividades para toda la familia. Está organizada por la Comisión de Artesanos Feria de la Plaza.",
+    "Durante toda la jornada funcionará la feria de artesanos, habrá recetas navideñas y espectáculos musicales en vivo. En la grilla artística figuran el Ballet Duende Peñero, Las Voces de Gaiman y Viento Sureño, además de propuestas para los chicos.",
+    "Uno de los momentos más esperados será la visita de Papá Noel, prevista para las 19. Se recomendó llevar equipo de mate y reposeras."
+   ],
+   "arte": "ciudad",
+   "tema": "Fiestas"
+  },
+  {
    "id": "madryn-primera-desafio-turistico-economico",
    "fecha": "2026-12-20T02:07:03-03:00",
    "sec": "deportes",
@@ -1332,36 +1363,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura Trelew"
-  },
-  {
-   "id": "gen-caneo-candidato-gobernador",
-   "fecha": "2026-12-19T01:07:30-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El GEN confirmó a Gabriel Caneo como candidato a gobernador",
-   "bajada": "Oscar Petersen anticipó que Eduardo González o Rubén Anido podrían encabezar la lista de diputados provinciales para las elecciones del 21 de marzo.",
-   "cuerpo": [
-    "El dirigente del GEN en Chubut, Oscar Petersen, confirmó que Gabriel Caneo será el candidato a gobernador del espacio para las elecciones del 21 de marzo. Según explicó, la decisión se tomó entre quienes trabajan en el armado provincial, que demora otras definiciones porque aún no se sabe cuántos municipios adhieren a la convocatoria.",
-    "Para la lista de diputados provinciales mencionó a Eduardo González y a Rubén Anido como los dos nombres con posibilidades de encabezarla, aunque aclaró que no hay definición final. «Estamos viendo de compaginar la lista con nombres de distintos lugares de la provincia», dijo. Petersen también anticipó que tiene un 80% de posibilidades de integrar alguna candidatura.",
-    "En el plano municipal, aseguró que Federico Massoni sigue siendo el candidato previsto para la intendencia de Trelew, aunque su postulación espera definiciones. Por ahora, el GEN planea presentarse sin alianzas, salvo que prospere el entendimiento con el partido municipal Vida, de Trelew."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "juzgado-paz-aldea-epulef",
-   "fecha": "2026-12-19T01:07:29-03:00",
-   "sec": "ultimas",
-   "ciudad": "Aldea Epulef",
-   "titulo": "Inauguraron el nuevo Juzgado de Paz de Aldea Epulef",
-   "bajada": "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, habilitó las nuevas instalaciones en la localidad del departamento Languiñeo.",
-   "cuerpo": [
-    "El presidente del Superior Tribunal de Justicia, Andrés Giacomone, inauguró este jueves el nuevo Juzgado de Paz de Aldea Epulef, en un acto con autoridades locales y vecinos. El espacio atenderá las consultas y trámites de esa comunidad del departamento Languiñeo, que integra la Circunscripción Judicial con asiento en Esquel.",
-    "La ceremonia se hizo junto a la jefa comunal, Paula Vanesa Ayilef, y la jueza de paz de la localidad, Elida Epulef. Giacomone sostuvo que «la Justicia de Paz hace patente la relación de cercanía que el Poder Judicial tiene que tener con cada uno de los vecinos».",
-    "Para el titular del máximo tribunal, el edificio «demuestra mucho más que un edificio nuevo: demuestra la importancia que creemos que tiene el trabajo de la Justicia de Paz». Una vez habilitadas las instalaciones, Giacomone y el secretario de Justicia de Paz entregaron nuevo equipamiento de trabajo a la jueza."
-   ],
-   "arte": "escuela",
-   "tema": "Justicia de Paz"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
