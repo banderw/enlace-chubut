@@ -1,70 +1,103 @@
 {
  "notas": [
   {
-   "id": "universidades-inclusivas-ciclo-udc-unpsjb",
+   "id": "liga-del-valle-mapa-afa-2027",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "El mapa de la Liga del Valle en el fútbol de AFA en 2027",
+   "bajada": "Con Deportivo Madryn en la Liga Profesional y Guillermo Brown y Germinal en el Federal A, el Valle seguirá con fuerte presencia en el fútbol nacional.",
+   "cuerpo": [
+    "Deportivo Madryn será el plato fuerte de la Liga del Valle en 2027: jugará en la Liga Profesional y será el primer equipo patagónico en Primera desde 1985.",
+    "Guillermo Brown y Germinal competirán en el Federal A. Así, la región mantiene tres equipos profesionales en el fútbol argentino, la mayor cantidad para una liga patagónica, algo que ocurre desde hace años.",
+    "Las plazas en el Argentino del Interior, el nuevo cuarto escalón, todavía no están definidas, y algún club liguista podría sumarse por licencia deportiva. Ese certamen tiene inicio previsto para abril.",
+    "En el Regional, que comenzará en el segundo semestre, ganaron plaza CEC y Dolavon; en el Patagónico, Racing Club y J.J. Moreno. Esos cupos pueden cambiar si alguno de esos equipos recibe licencia para el Argentino del Interior, lo que abriría lugar a otros clubes del Valle."
+   ],
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429148/deportes/tras_el_ascenso_de_madryn_el_gran_mapa_de_la_liga_del_valle_en_afa_en_2027"
+  },
+  {
+   "id": "telar-app-becario-conicet-chubut",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Educación inclusiva",
-   "lugar": "lead",
-   "titulo": "La UDC y la UNPSJB cerraron el segundo módulo de su ciclo sobre educación inclusiva y accesibilidad",
-   "bajada": "La propuesta reúne a integrantes de las dos universidades de la provincia y tendrá continuidad durante el primer semestre de 2027.",
+   "tema": "Ciencia y tecnología",
+   "titulo": "Un becario chubutense creó TELAR, una aplicación gratuita para investigadores",
+   "bajada": "Demian Suárez, becario doctoral del programa cofinanciado por el Gobierno del Chubut y el CONICET, presentó la herramienta en la sede Trelew de la UNPSJB.",
    "cuerpo": [
-    "La Universidad del Chubut (UDC) y la Universidad Nacional de la Patagonia “San Juan Bosco” (UNPSJB) finalizaron el Módulo II del Ciclo de Sensibilización en Educación Inclusiva, Accesibilidad y Acompañamiento de Trayectorias, una iniciativa aprobada por la Resolución Rectoral Nº 464/2026 de la UDC.",
-    "El ciclo es organizado en conjunto por las Coordinaciones Generales de Extensión Universitaria y de Bienestar, Asuntos Estudiantiles y Graduados de ambas casas de estudio, y cuenta con la participación de la comunidad.",
-    "Los organizadores anticiparon que la propuesta continuará durante el primer semestre de 2027."
+    "TELAR – Asistente de Investigación es una aplicación web progresiva (PWA) con patente del CONICET, pensada para facilitar el trabajo de investigadores, docentes y estudiantes. Su autor es Demian Suárez, becario doctoral cofinanciado por la Secretaría de Ciencia y Tecnología del Chubut y el CONICET.",
+    "La presentación se realizó días atrás en el Aula 27 de la sede Trelew de la Universidad Nacional de la Patagonia San Juan Bosco. La plataforma reúne en un solo lugar herramientas de análisis cuantitativo y cualitativo y garantiza la trazabilidad metodológica del proceso.",
+    "Funciona desde el navegador, puede instalarse en la computadora, procesa la información de forma local sin enviar archivos a servidores externos y se puede usar sin conexión a internet.",
+    "Entre sus funciones están la carga y revisión de bases de datos en distintos formatos, los gráficos automáticos, la detección de errores en los registros, el OCR, el análisis estadístico, la lectura de documentos Word, la codificación cualitativa y la gestión de bibliografía. La versión 1.0.0 está disponible de forma gratuita."
    ],
-   "foto": "escuela",
+   "foto": "universidad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-20-16-1-0-chubut-avanza-en-la-construccion-de-universidades-mas-inclusivas-y-accesibles"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-20-17-0-0-un-becario-chubutense-desarrollo-una-aplicacion-tecnologica-para-facilitar-el-trabajo-de-investigacion"
   },
   {
-   "id": "bigornia-club-cierre-de-ano-balance",
-   "sec": "deportes",
+   "id": "papa-noel-recorre-rawson-playa-union-magagna",
+   "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Clubes",
-   "lugar": "lado",
-   "titulo": "Bigornia cerró el año con un balance deportivo \"muy positivo\" y un nuevo proyecto",
-   "bajada": "El club de Rawson realizó su encuentro de fin de temporada, que se había reprogramado por el pronóstico de lluvias.",
+   "tema": "Navidad",
+   "titulo": "Papá Noel recorrerá este lunes los barrios de Rawson, Playa Unión y Magagna",
+   "bajada": "La salida será a las 18 desde la Plaza Guillermo Rawson, con cinco zonas de recorrido y paradas en centros comunitarios, plazas y playones.",
    "cuerpo": [
-    "El presidente de Bigornia, Carlos Liñeyro, explicó que la jornada de cierre estaba prevista para la semana anterior y se reprogramó por el pronóstico de lluvias, que finalmente no se concretaron, y por el torneo de campeones que se disputó en las instalaciones del club. \"La gente llega de a poco y se trata de compartir un momento, entregar algunos presentes y tratar de cerrar el año\", señaló.",
-    "Al repasar la temporada, Liñeyro la calificó como \"muy positiva\". En rugby destacó una sólida primera mitad del año, con el equipo llegando a la final de un exigente torneo regional. En remo, subrayó la actualidad de los deportistas que compiten en Mar del Plata, además de un encuentro de canotaje y un acampe nocturno con observación astronómica.",
-    "El dirigente también adelantó un nuevo proyecto del club para la próxima temporada."
+    "El lunes 21 de diciembre, desde las 18, Papá Noel visitará los barrios de Rawson, Playa Unión y Magagna. El recorrido se hará en vehículos y estará dividido en cinco zonas, para que las familias lo esperen cerca de sus casas.",
+    "Las paradas serán en centros comunitarios, plazas y playones barriales, donde permanecerá unos minutos antes de seguir. Los puntos y horarios de paso ya están publicados en las redes sociales de la Municipalidad de Rawson.",
+    "La coordinadora de Juventud, Florencia Di Napoli, explicó que la propuesta se realiza todos los años desde la Secretaría de Familia con la colaboración de otras áreas municipales: “Los niños podrán sacarse fotos con Papá Noel, que entregará golosinas y regalos”.",
+    "La jornada terminará en la Plaza Guillermo Rawson, con la decoración navideña. Desde el Municipio pidieron a los adultos prestar atención a los chicos, ya que Papá Noel circulará por la vía pública."
    ],
-   "foto": "rugby",
-   "arte": "rugby",
-   "origen": "https://cholilaonline.ar/2026/12/bigornia-cerro-el-ano-con-balance-deportivo-obras-y-un-nuevo-proyecto.html"
+   "foto": "plaza",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-20-16-50-0-papa-noel-recorrera-este-lunes-los-barrios-de-rawson-playa-union-y-magagna"
   },
   {
-   "id": "trelew-detenido-ingreso-casa-epuyen",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policiales Trelew",
-   "lugar": "lado",
-   "titulo": "Trelew: detuvieron a un hombre de 32 años que entró a una casa y tenía dos pedidos de captura",
-   "bajada": "El hecho ocurrió en la jurisdicción de la subcomisaría del barrio INTA; el sospechoso fue interceptado a pocos metros.",
+   "id": "fiesta-animador-destrezas-gauchas-gobernador-costa",
+   "sec": "ultimas",
+   "ciudad": "Gobernador Costa",
+   "tema": "Tradiciones",
+   "titulo": "Gobernador Costa celebró la sexta Fiesta del Animador de Destrezas Gauchas",
+   "bajada": "El acto oficial se realizó en el Predio Julio García, con payadores, animadores, guitarristas y autoridades provinciales y locales.",
    "cuerpo": [
-    "Personal de la Comisaría Segunda acudió en apoyo de la subcomisaría del barrio INTA tras tomarse conocimiento de que un hombre habría ingresado sin autorización a un domicilio de Epuyén y Ecuador, en Trelew. Al llegar, vieron que otros uniformados perseguían al sospechoso, que intentaba huir caminando.",
-    "Fue interceptado a escasos metros y aprehendido sin resistencia. Se trata de un hombre de 32 años que registraba dos pedidos de captura vigentes. Quedó alojado en dependencias policiales hasta la audiencia de control de detención."
+    "Este domingo al mediodía se realizó el acto oficial de la sexta edición de la Fiesta del Animador de Destrezas Gauchas, en el Predio Julio García de Gobernador Costa. Hubo banderas de ceremonia y público.",
+    "La conducción estuvo a cargo de Marisa Palleres y participaron payadores, animadores y guitarristas.",
+    "Acompañaron el intendente Miguel Gómez, el ministro de Gobierno, Victoriano Erazo Parodi, la presidenta del Concejo Deliberante, Milagros Larrauri, concejales y otras autoridades locales.",
+    "Desde el Municipio destacaron la continuidad de una fiesta que fortalece la identidad y mantiene vivas las tradiciones y costumbres de la región."
    ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/entro-a-una-casa-en-trelew-lo-descubrieron-y-fue-detenido/"
+   "foto": "folclore",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "meseta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-20-16-3-0-se-celebro-la-6-fiesta-del-animador-de-destrezas-gauchas-en-gobernador-costa"
+  },
+  {
+   "id": "esquel-soeme-paro-ctm-lunes-21",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Paro municipal",
+   "titulo": "Esquel: el gremio municipal adhiere al paro de la CTM este lunes de 10 a 14",
+   "bajada": "El SOEME y ZO lo resolvió por unanimidad en asamblea y reclamó por despidos de talleristas y recortes salariales en el Municipio.",
+   "cuerpo": [
+    "El Sindicato de Obreros y Empleados Municipales de Esquel y Zona Oeste (SOEME y ZO) resolvió por unanimidad, en asamblea de delegados, acatar la convocatoria de la Confederación de Trabajadores Municipales (CTM) y parar este lunes 21 de diciembre de 10 a 14.",
+    "En su comunicado, el gremio expresó su rechazo a las políticas económicas nacionales y advirtió sobre el cierre de comercios y fábricas y la situación de familias sin empleo en vísperas de las fiestas.",
+    "En el plano local, denunció que diez talleristas quedarán sin trabajo desde el 1.º de enero, que se evalúa eliminar adicionales, que algunos contratados cobrarán el bono en forma proporcional y que los aumentos se diluyen con la quita de conceptos y el recorte de horas extras. También repudió los controles a vendedores ambulantes.",
+    "El sindicato planteó la necesidad de construir una alternativa y sostuvo que “el pueblo organizado debe volver a tomar el control de los acontecimientos”."
+   ],
+   "foto": "protesta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/paro-municipal-esquel-soeme-zo-ctm-ajuste.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429150/policiales/intento_robar_en_una_casa_salto_el_paredon_y_lo_sorprendio_la_policia",
-  "https://www.diariojornada.com.ar/429149/economia/el_gasto_en_servicios_publicos_de_un_hogar_aumento_mas_del_1000_",
-  "https://www.diariojornada.com.ar/429145/politica/la_politica_exterior_de_milei_va_en_contra_del_interes_nacional",
-  "https://www.diariojornada.com.ar/429146/policiales/contaminacion_allanan_durante_tres_dias_la_planta_de_pecom",
-  "https://www.elchubut.com.ar/nota/2026-12-20-15-54-0-luciano-galvan-y-vanshi-thomas-cantaron-victoria-en-la-media-maraton-pueblo-de-luis",
-  "https://www.elchubut.com.ar/regionales/2026-12-20-15-31-0-torres-inauguro-el-astillero-de-comodoro-una-inversion-de-mas-de-15-millones-de-dolares-que-proyecta-mas-de-300-nuevos-puestos-de-trabajo",
-  "https://www.elchubut.com.ar/regionales/2026-12-20-15-44-0-puerto-madryn-fue-sede-del-primer-seminario-provincial-de-actualizacion-en-salud-metabolica-digestiva-y-cardiovascular",
-  "https://www.madrynahora.com/chubut/por-que-el-modelo-minero-de-santa-cruz-es-el-ejemplo-que-ninguna-provincia-deberia-copiar-us-3-162-millones-al-exterior-us-90-millones-en-regalias-y-municipios-afuera-del-reparto/",
-  "https://canal12web.com/trelew-realizo-la-media-maraton-pueblo-de-luis-merino-destaco-el-circuito-homologado-y-la-participacion-internacional/",
-  "https://canal12web.com/israel-45-detenidos-y-43-policias-heridos-durante-protestas-contra-el-gobierno-de-eisenkot/",
-  "https://cholilaonline.ar/2026/12/entro-a-una-casa-en-trelew-intento-escapar-y-tenia-dos-pedidos.html",
-  "https://cholilaonline.ar/2026/12/corte-de-agua-de-24-horas-en-puerto-madryn-que-zonas-se-quedan-sin-agua.html",
-  "https://cholilaonline.ar/2026/12/incendio-pecom-verona-dagotto-etapa-preparatoria-comodoro-rivadavia.html"
+  "https://www.diariojornada.com.ar/429113/deportes/quince_vueltas_al_mundo_para_llegar_a_la_cima",
+  "https://www.diariojornada.com.ar/429153/magazine/volco_camion_con_carne_en_la_pampa_y_los_vecinos_se_llevaron_todo",
+  "https://www.diariojornada.com.ar/429140/internacional/ordenan_en_chile_paralizar_operaciones_de_una_minera_por_contaminar",
+  "https://www.elchubut.com.ar/nota/2026-12-20-16-31-0-la-emocion-de-los-hermanos-sastre-por-el-ascenso-a-primera",
+  "https://www.madrynahora.com/puerto-madryn/dos-primos-y-una-final-inolvidable-uno-ascendio-a-primera-y-el-otro-fue-excluido-del-vuelo-de-regreso/",
+  "https://cholilaonline.ar/2026/12/zona-franca-comodoro-othar-macharashvili-costa-norte-puerto.html",
+  "https://cholilaonline.ar/2026/12/allanamiento-pecom-comodoro-quimicos-ducto-pvc-permisos-ambientales.html",
+  "https://cholilaonline.ar/2026/12/astillero-de-comodoro-rivadavia-inauguracion-300-empleos.html"
  ]
 }
