@@ -1,10 +1,76 @@
 {
- "notas": [],
+ "notas": [
+  {
+   "id": "pecom-sin-directora-sustentabilidad",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incidente PECOM",
+   "titulo": "PECOM no tenía directora de Sustentabilidad desde enero cuando se incendió su planta en Comodoro",
+   "bajada": "La petrolera comunicó a la CNV en enero la renuncia de la responsable del área y no designó reemplazo: sus funciones se repartieron entre otros ejecutivos.",
+   "cuerpo": [
+    "PECOM llevaba once meses sin directora de Sustentabilidad y Excelencia Operacional cuando se produjo el incendio del 2 de diciembre en su planta de tratamientos químicos del Parque Industrial de Comodoro Rivadavia. La vacante se originó con la renuncia de Gretel D'Amico, informada a la Comisión Nacional de Valores el 2 de enero por motivos personales.",
+    "En esa presentación la empresa anunció que no nombraría reemplazante y que repartiría las responsabilidades por una reorganización interna. La Gerencia de Medio Ambiente, a cargo de Marcos Luci, pasó a depender del director de Operaciones de Upstream, Jorge López Kessler. Auditoría y Compliance quedaron bajo la Dirección de Legales, y Excelencia Operativa, Sustentabilidad y Eficiencia se asignaron a Tomás Murray, que responde al gerente general, Horacio Bustillo.",
+    "El incendio provocó un derrame de líquidos que alcanzó el arroyo La Mata y llegó al mar, lo que derivó en restricciones preventivas para ingresar al agua en sectores de Comodoro Rivadavia y Rada Tilly. El Gobierno del Chubut inició un expediente judicial por el hecho."
+   ],
+   "foto": "petroleo",
+   "arte": "petroleo",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-20-0-1-0-pecom-llevaba-once-meses-sin-directora-de-sustentabilidad-cuando-se-produjo-el-incendio"
+  },
+  {
+   "id": "rada-tilly-hidrocarburos-siete-veces",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Incidente PECOM",
+   "titulo": "Rada Tilly: el mar tiene siete veces más hidrocarburos que el límite permitido",
+   "bajada": "Un análisis de una muestra tomada en la Bajada 20 detectó 2.100 microgramos por litro; la prohibición de ingresar al agua sigue vigente.",
+   "cuerpo": [
+    "La Municipalidad de Rada Tilly colocó un cartel en la playa para advertir que está prohibido ingresar al mar y realizar actividades náuticas. Según el protocolo Q 447421, una muestra tomada en la Bajada 20 arrojó 2.100 microgramos por litro de hidrocarburos totales, siete veces por encima del límite guía de 300.",
+    "El estudio también registró 6.600 microgramos por litro de aceites y materia grasa, con presencia de olor. Otros parámetros, como benceno, tolueno, solventes y metales pesados, siguen en análisis. La restricción se mantendrá hasta nuevo aviso."
+   ],
+   "foto": "petroleo",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-19-23-57-0-en-rada-tilly-el-mar-tiene-7-veces-mas-hidrocarburos-de-lo-permitido"
+  },
+  {
+   "id": "pami-deuda-farmacias-chubut",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Salud",
+   "titulo": "Farmacéuticos advierten que la deuda de Pami de cuatro meses complica la provisión de medicamentos",
+   "bajada": "El presidente del Colegio de Farmacéuticos del Chubut, Eduardo Molina, explicó que las droguerías cortan el crédito a los comercios con atrasos.",
+   "cuerpo": [
+    "Eduardo Molina, presidente del Colegio Profesional de Farmacéuticos del Chubut, advirtió que Pami mantiene una deuda de cuatro períodos de pago con las farmacias que atienden a sus afiliados. Dijo que la situación compromete la capacidad financiera de los comercios y empieza a generar dificultades para garantizar los medicamentos.",
+    "Las farmacias deben pagar a las droguerías en plazos de entre 15 y 21 días, mientras que los reintegros de la obra social acumulan meses de demora. «Cuando tenemos un atraso tan significativo, las droguerías nos cortan el crédito», describió. Algunas cobran intereses y, superado cierto límite, dejan de entregar mercadería. Los más afectados son los comercios pequeños, con menos stock y recursos.",
+    "Molina recordó que una deuda anterior se canceló con letras, cuyo pago se concretó aproximadamente en junio, y que en el caso de los pañales para adultos las farmacias esperaron hasta un año para cobrar. Remarcó que el principal riesgo es sanitario."
+   ],
+   "foto": "medico",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-19-23-49-0-pami-adeuda-cuatro-meses-a-las-farmacias-y-advierten-sobre-dificultades-para-garantizar-la-provision-de-medicamentos"
+  },
+  {
+   "id": "conarpesa-rawson-fuga-amoniaco",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Puerto de Rawson",
+   "titulo": "Fuga de amoníaco en una pesquera de Rawson: evacuaron la planta y hubo personas asistidas",
+   "bajada": "El escape se originó en una fisura de una cámara frigorífica de Conarpesa; los afectados se recuperaron y la empresa prevé retomar la actividad.",
+   "cuerpo": [
+    "Una fuga de gas amoníaco en la planta de Conarpesa en Rawson obligó a evacuar a todo el personal. El jefe de Bomberos Voluntarios, Mariano Izquierdo, explicó que el escape se originó en una pequeña fisura en una de las cámaras frigoríficas. Cuando llegó la primera dotación, la planta ya estaba evacuada, lo que evitó exponer a los operarios.",
+    "Trece bomberos, junto con Policía, Prefectura y personal del Hospital Santa Teresita, trabajaron en el lugar y ventilaron el interior con forzadores de aire. Tres personas con molestias respiratorias fueron trasladadas por precaución y quedaron fuera de peligro.",
+    "La empresa informó que el desperfecto fue solucionado, que una trabajadora con malestar y mareos ya fue dada de alta y que continuará con los controles de seguridad antes de retomar la producción."
+   ],
+   "foto": "bomberos",
+   "arte": "mar",
+   "origen": "https://www.madrynahora.com/puerto-madryn/operativo-de-emergencia-por-una-fuga-de-amoniaco-en-conarpesa-evacuaron-la-planta-y-tres-personas-fueron-trasladadas-al-hospital/"
+  }
+ ],
  "descartadas": [
-  "https://www.madrynahora.com/puerto-madryn/pidio-el-cambio-lo-echaron-y-estallo-el-mundo-colon-por-el-vinculo-de-peinipil-con-madryn-2338/",
-  "https://cholilaonline.ar/2026/12/viviendas-en-trelew-salud-ex-procrear-obras.html",
-  "https://cholilaonline.ar/2026/12/juan-bautista-mahiques-javier-milei-reeleccion-primera-vuelta-2027.html",
-  "https://cholilaonline.ar/2026/12/dolares-del-colchon-533000-argentinos-ganancias.html",
-  "https://cholilaonline.ar/2026/12/river-74-titulos-tres-boca-ranking-historico-futbol-argentino.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-19-23-47-0-la-fech-lanzo-una-fundacion-para-potenciar-la-formacion-de-personal-en-las-empresas",
+  "https://cholilaonline.ar/2026/12/comunicado-conarpesa-puerto-rawson-incidente-tecnico.html",
+  "https://cholilaonline.ar/2026/12/correa-river-dedicatoria-chacho-coudet-elogios-espindola.html",
+  "https://cholilaonline.ar/2026/12/ponzio-4-0-belgrano-river-en-lo-mas-alto.html",
+  "https://cholilaonline.ar/2026/12/plan-dolares-del-colchon.html"
  ]
 }

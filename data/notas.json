@@ -77,6 +77,65 @@
  ],
  "notas": [
   {
+   "id": "conarpesa-rawson-fuga-amoniaco",
+   "fecha": "2026-12-20T00:06:45-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Fuga de amoníaco en una pesquera de Rawson: evacuaron la planta y hubo personas asistidas",
+   "bajada": "El escape se originó en una fisura de una cámara frigorífica de Conarpesa; los afectados se recuperaron y la empresa prevé retomar la actividad.",
+   "cuerpo": [
+    "Una fuga de gas amoníaco en la planta de Conarpesa en Rawson obligó a evacuar a todo el personal. El jefe de Bomberos Voluntarios, Mariano Izquierdo, explicó que el escape se originó en una pequeña fisura en una de las cámaras frigoríficas. Cuando llegó la primera dotación, la planta ya estaba evacuada, lo que evitó exponer a los operarios.",
+    "Trece bomberos, junto con Policía, Prefectura y personal del Hospital Santa Teresita, trabajaron en el lugar y ventilaron el interior con forzadores de aire. Tres personas con molestias respiratorias fueron trasladadas por precaución y quedaron fuera de peligro.",
+    "La empresa informó que el desperfecto fue solucionado, que una trabajadora con malestar y mareos ya fue dada de alta y que continuará con los controles de seguridad antes de retomar la producción."
+   ],
+   "arte": "mar",
+   "tema": "Puerto de Rawson"
+  },
+  {
+   "id": "pami-deuda-farmacias-chubut",
+   "fecha": "2026-12-20T00:06:44-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Farmacéuticos advierten que la deuda de Pami de cuatro meses complica la provisión de medicamentos",
+   "bajada": "El presidente del Colegio de Farmacéuticos del Chubut, Eduardo Molina, explicó que las droguerías cortan el crédito a los comercios con atrasos.",
+   "cuerpo": [
+    "Eduardo Molina, presidente del Colegio Profesional de Farmacéuticos del Chubut, advirtió que Pami mantiene una deuda de cuatro períodos de pago con las farmacias que atienden a sus afiliados. Dijo que la situación compromete la capacidad financiera de los comercios y empieza a generar dificultades para garantizar los medicamentos.",
+    "Las farmacias deben pagar a las droguerías en plazos de entre 15 y 21 días, mientras que los reintegros de la obra social acumulan meses de demora. «Cuando tenemos un atraso tan significativo, las droguerías nos cortan el crédito», describió. Algunas cobran intereses y, superado cierto límite, dejan de entregar mercadería. Los más afectados son los comercios pequeños, con menos stock y recursos.",
+    "Molina recordó que una deuda anterior se canceló con letras, cuyo pago se concretó aproximadamente en junio, y que en el caso de los pañales para adultos las farmacias esperaron hasta un año para cobrar. Remarcó que el principal riesgo es sanitario."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud"
+  },
+  {
+   "id": "rada-tilly-hidrocarburos-siete-veces",
+   "fecha": "2026-12-20T00:06:43-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Rada Tilly: el mar tiene siete veces más hidrocarburos que el límite permitido",
+   "bajada": "Un análisis de una muestra tomada en la Bajada 20 detectó 2.100 microgramos por litro; la prohibición de ingresar al agua sigue vigente.",
+   "cuerpo": [
+    "La Municipalidad de Rada Tilly colocó un cartel en la playa para advertir que está prohibido ingresar al mar y realizar actividades náuticas. Según el protocolo Q 447421, una muestra tomada en la Bajada 20 arrojó 2.100 microgramos por litro de hidrocarburos totales, siete veces por encima del límite guía de 300.",
+    "El estudio también registró 6.600 microgramos por litro de aceites y materia grasa, con presencia de olor. Otros parámetros, como benceno, tolueno, solventes y metales pesados, siguen en análisis. La restricción se mantendrá hasta nuevo aviso."
+   ],
+   "arte": "playa",
+   "tema": "Incidente PECOM"
+  },
+  {
+   "id": "pecom-sin-directora-sustentabilidad",
+   "fecha": "2026-12-20T00:06:42-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "PECOM no tenía directora de Sustentabilidad desde enero cuando se incendió su planta en Comodoro",
+   "bajada": "La petrolera comunicó a la CNV en enero la renuncia de la responsable del área y no designó reemplazo: sus funciones se repartieron entre otros ejecutivos.",
+   "cuerpo": [
+    "PECOM llevaba once meses sin directora de Sustentabilidad y Excelencia Operacional cuando se produjo el incendio del 2 de diciembre en su planta de tratamientos químicos del Parque Industrial de Comodoro Rivadavia. La vacante se originó con la renuncia de Gretel D'Amico, informada a la Comisión Nacional de Valores el 2 de enero por motivos personales.",
+    "En esa presentación la empresa anunció que no nombraría reemplazante y que repartiría las responsabilidades por una reorganización interna. La Gerencia de Medio Ambiente, a cargo de Marcos Luci, pasó a depender del director de Operaciones de Upstream, Jorge López Kessler. Auditoría y Compliance quedaron bajo la Dirección de Legales, y Excelencia Operativa, Sustentabilidad y Eficiencia se asignaron a Tomás Murray, que responde al gerente general, Horacio Bustillo.",
+    "El incendio provocó un derrame de líquidos que alcanzó el arroyo La Mata y llegó al mar, lo que derivó en restricciones preventivas para ingresar al agua en sectores de Comodoro Rivadavia y Rada Tilly. El Gobierno del Chubut inició un expediente judicial por el hecho."
+   ],
+   "arte": "petroleo",
+   "tema": "Incidente PECOM"
+  },
+  {
    "id": "laterito-comodoro-cierre-techo-laprida",
    "fecha": "2026-12-19T22:06:32-03:00",
    "sec": "cuenca",
@@ -1303,70 +1362,6 @@
    ],
    "arte": "ciudad",
    "tema": "Salud"
-  },
-  {
-   "id": "feria-navidena-rada-tilly",
-   "fecha": "2026-12-19T00:06:53-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly: feria navideña de artesanos y emprendedores del 20 al 22 de diciembre",
-   "bajada": "La Gran Feria Navideña se hará en el Centro Cultural de 15 a 21, con entrada libre y gratuita.",
-   "cuerpo": [
-    "El Centro Cultural de Rada Tilly será sede de una nueva feria navideña el domingo 20, lunes 21 y martes 22 de diciembre, de 15 a 21. La entrada es libre y gratuita.",
-    "La propuesta, impulsada por la Municipalidad a través de la Secretaría de Cultura, reunirá a artesanos y emprendedores de la ciudad con productos hechos a mano y diseños pensados para regalar en las fiestas.",
-    "Además de comprar, los visitantes podrán conocer a los creadores y conversar sobre los procesos de elaboración de sus piezas."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas de fin de año"
-  },
-  {
-   "id": "transporte-gratuito-discapacidad-cud-comodoro",
-   "fecha": "2026-12-18T23:07:00-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: el pasaje gratuito para personas con discapacidad durará lo mismo que el CUD",
-   "bajada": "El beneficio en la tarjeta SUBE quedará atado a la vigencia del Certificado Único de Discapacidad, por lo que ya no habrá que renovarlo cada año.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia puso en marcha una nueva modalidad para el acceso gratuito al transporte público de personas con discapacidad. El beneficio en la SUBE quedará vinculado a la vigencia del CUD y se elimina la renovación anual.",
-    "La secretaria de Servicios Públicos y Control de Concesiones, Cinthia Juárez, explicó que más de 3.000 personas están registradas en el sistema. \"Si una persona tiene un certificado con vigencia por cinco años, durante esos cinco años no tendrá que volver a realizar el trámite de renovación del beneficio\", señaló.",
-    "La medida ya está vigente y el beneficio sigue cubriendo el 100% del pasaje, tanto para el titular como para el acompañante cuando el certificado lo establezca.",
-    "Para pasar al nuevo sistema hay que hacer un trámite personal y presencial con el CUD, el DNI original y la tarjeta SUBE registrada a nombre del usuario. La atención es de 8:30 a 14:30 en la Dirección General de Transporte (avenida Tehuelches 420, Kilómetro 3) y en la Terminal de Ómnibus.",
-    "Juárez agregó que el Municipio reacondiciona paradas y coloca garitas disponibles, y que avanza en la compra de 70 garitas nuevas."
-   ],
-   "arte": "ciudad",
-   "tema": "Transporte Comodoro"
-  },
-  {
-   "id": "jurado-lago-puelo-culpable-violencia-genero",
-   "fecha": "2026-12-18T22:08:35-03:00",
-   "sec": "policiales",
-   "ciudad": "Lago Puelo",
-   "titulo": "Jurado popular de Lago Puelo declaró culpable a un hombre en un juicio por violencia de género",
-   "bajada": "El veredicto, el del sexto y último juicio por jurados del año en esa Oficina Judicial, alcanzó siete de los ocho cargos. La cesura de pena será el lunes 21.",
-   "cuerpo": [
-    "Un jurado popular de doce personas dictó este viernes 18 de diciembre, en la Sala de Audiencias de la Oficina Judicial de Lago Puelo, un veredicto de culpabilidad contra un hombre acusado de delitos cometidos en contexto de violencia de género.",
-    "El acusado fue hallado culpable en siete de los ocho cargos: violación de domicilio, daño, lesiones leves agravadas, abuso sexual y privación ilegítima de la libertad, todos con el agravante de la relación de pareja preexistente. Fue declarado no culpable del cargo de desobediencia a una orden judicial. En uno de los dos hechos de abuso sexual con acceso carnal, el jurado lo halló culpable de abuso simple.",
-    "El juicio fue dirigido por el juez penal Carlos Richeri. La acusación estuvo a cargo de la fiscal Débora Barrionuevo y la defensa, del abogado particular Daniel Sandoval.",
-    "El hombre seguirá detenido en prisión preventiva hasta la audiencia de cesura de pena, fijada para el lunes 21 de diciembre."
-   ],
-   "arte": "ciudad",
-   "tema": "Juicio por jurados"
-  },
-  {
-   "id": "aberasturi-balance-gaiman-fc",
-   "fecha": "2026-12-18T22:08:34-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "Aberasturi hizo balance de su paso por Gaiman FC y dice estar abierto a cualquier propuesta",
-   "bajada": "El entrenador explicó que su continuidad en el club no se concretó sobre todo por cuestiones económicas y destacó el crecimiento de la Liga del Valle.",
-   "cuerpo": [
-    "Isaías Aberasturi, que terminó su etapa como técnico de Gaiman FC, repasó su último ciclo y contó que no siguió principalmente por motivos económicos. Reconoció que le hubiera gustado tener otra oportunidad para desarrollar el proyecto que habían pensado.",
-    "Según relató, la idea acordada con el presidente era no sumar refuerzos en este semestre y trabajar con el plantel disponible, para encarar 2027 de otra manera y pelear con más protagonismo por el título local.",
-    "Gaiman terminó en mitad de tabla, pero para Aberasturi el equipo jugó \"de igual a igual\" con los protagonistas del torneo. \"Uno puede trabajar bien, pero después son cosas del fútbol. La pelota pega en el palo y se va para afuera\", sostuvo.",
-    "El técnico se fue sin reproches y con agradecimiento hacia la institución. Ahora atraviesa días de descanso, sin alejarse del fútbol, y aseguró que está con las puertas abiertas a toda propuesta."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol local"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
