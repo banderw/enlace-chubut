@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "seminario-salud-metabolica-pediatrica-madryn",
+   "fecha": "2026-12-20T13:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn fue sede del primer seminario provincial de salud metabólica, digestiva y cardiovascular",
+   "bajada": "La jornada, sobre desafíos en la práctica pediátrica, se hizo en el Hospital Zonal con apoyo de la Secretaría de Salud y Chubut Crece.",
+   "cuerpo": [
+    "Se realizó en el Hospital Zonal de Puerto Madryn el I Seminario Provincial de Actualización en Salud Metabólica, Digestiva y Cardiovascular, bajo el lema \"Desafíos actuales en la práctica pediátrica\". Contó con el acompañamiento del Gobierno del Chubut, a través de la Secretaría de Salud y del Plan Provincial de Primera Infancia Chubut Crece.",
+    "La propuesta surgió del propio hospital y fue impulsada por la gastroenteróloga y nutricionista pediátrica Cristina Lorenzo y la cardióloga infantil Laura Sacchetti, con el apoyo de la Dirección Provincial de Maternidad, Infancia y Adolescencia.",
+    "Participaron profesionales locales e invitados, que abordaron la hipertensión arterial, el riesgo cardiometabólico, los hábitos saludables, la práctica deportiva segura y los riesgos del consumo de suplementos nutricionales y de las dietas restrictivas en la infancia y la adolescencia. El objetivo fue fortalecer la formación continua de los equipos de salud, ya que muchos factores de riesgo de enfermedades crónicas del adulto se originan en las primeras etapas de la vida."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud en Chubut"
+  },
+  {
+   "id": "bomberos-km8-zonas-silenciosas-panuelo-blanco",
+   "fecha": "2026-12-20T13:06:54-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Bomberos de Km 8 piden un pañuelo blanco para marcar \"zonas silenciosas\" en su recorrido navideño",
+   "bajada": "La iniciativa busca evitar molestias por sirenas y ruidos a personas con autismo o hipersensibilidad auditiva.",
+   "cuerpo": [
+    "El Destacamento N.º 2 \"Malvinas Argentinas\", de Km 8 y dependiente de los Bomberos Voluntarios de Comodoro Rivadavia, lanzó una convocatoria para sumar \"zonas silenciosas\" a su tradicional caravana navideña.",
+    "Pidió a las familias del barrio que convivan con personas con Trastorno del Espectro Autista (TEA), hipersensibilidad auditiva o dificultades de comunicación que coloquen un pañuelo blanco en un lugar visible de la vivienda, como la puerta, la reja o una ventana.",
+    "Con esa señal, el personal de las autobombas podrá identificar los domicilios de antemano y adaptar el paso del operativo para no generar sobrecarga con sirenas o ruidos intensos. \"La inclusión también es hacer que todos se sientan parte\", resumió el destacamento."
+   ],
+   "arte": "ciudad",
+   "tema": "Inclusión"
+  },
+  {
+   "id": "patagonia-naval-inauguro-astillero-comodoro",
+   "fecha": "2026-12-20T13:06:53-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro recupera su actividad naval con la inauguración del astillero Patagonia Naval",
+   "bajada": "La planta del puerto, inactiva durante dos décadas, se inauguró este domingo con una inversión superior a los 15 millones de dólares.",
+   "cuerpo": [
+    "El astillero Patagonia Naval quedó inaugurado oficialmente este domingo en el puerto de Comodoro Rivadavia, con un acto institucional desde las 11:30. La actividad naval vuelve así al predio tras unos veinte años de inactividad, luego de la quiebra del operador anterior.",
+    "La concesión fue adjudicada en marzo de 2025 a Patagonia Naval S.A. por 20 años y la inversión supera los 15 millones de dólares. El viernes 18, en un evento privado reprogramado por el clima, la empresa ya había activado el Syncrolift —un sistema de 12 elevadores sincrónicos para buques de hasta 2.000 toneladas y 78 metros de eslora— e izado su primer pesquero, el Maracala I. Su presidente, Gonzalo Devivo, lo definió como \"el corazón del astillero\".",
+    "La obra incluye el reacondicionamiento de motores, unos 400 pilotes de hormigón y un 70% de avance en el área de transferencia sobre rieles. La meta es completar la primera etapa, de dos gradas, antes de fin de febrero. A futuro, el astillero podrá atender hasta cinco embarcaciones en simultáneo.",
+    "Después del Maracala I, el pesquero Margot tiene turno para reparación y se esperan entre dos y tres poteros entre enero y marzo. La proyección oficial difundida en abril habla de más de 300 empleos directos e indirectos a plena capacidad, y ya hubo capacitaciones locales en soldadura, electricidad y mecánica naval."
+   ],
+   "arte": "faro",
+   "tema": "Astillero Comodoro",
+   "lugar": "lado"
+  },
+  {
    "id": "pronostico-chubut-nochebuena-navidad",
    "fecha": "2026-12-20T12:07:20-03:00",
    "sec": "ultimas",
@@ -245,8 +292,7 @@
     "Por eso pidió sumar inversiones privadas para poder concretar la obra."
    ],
    "arte": "mar",
-   "tema": "Dársena Madryn",
-   "lugar": "lado"
+   "tema": "Dársena Madryn"
   },
   {
    "id": "costa-serena-primera-visita-madryn",
@@ -1320,53 +1366,6 @@
    ],
    "arte": "mar",
    "tema": "Cruceros"
-  },
-  {
-   "id": "farmacias-atrasos-pami-chubut",
-   "fecha": "2026-12-19T09:07:01-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Farmacias advierten por atrasos de PAMI y médicos por demoras de obras sociales",
-   "bajada": "El Colegio de Farmacéuticos habló de cuatro atrasos de pago que ponen en riesgo la provisión de medicamentos; el Colegio Médico del Sur dijo que PAMI paga al día pero aplica topes.",
-   "cuerpo": [
-    "El sistema de salud de Chubut atraviesa una fuerte tensión financiera. El presidente del Colegio Profesional de Farmacéuticos, Eduardo Molina, advirtió que las farmacias acumulan cuatro atrasos de pagos de PAMI, lo que pone en riesgo la cadena de suministro.",
-    "Molina explicó que las farmacias deben pagar los medicamentos a las droguerías en plazos de 15 a 21 días, por lo que las demoras generan cortes de crédito y pérdida de capital operativo, sobre todo en las más pequeñas, que tienen menos stock. Según dijo, tras un pago se esperaba regularizar la situación, pero los atrasos volvieron a profundizarse.",
-    "Por su parte, el titular del Colegio Médico del Sur de Chubut, Alejandro Franco Russo, señaló que en el tramo médico PAMI está al día con los pagos, pero aplica topes a los afiliados. Agregó que hay prorrateos y demoras en otras obras sociales y prepagas, con atrasos adicionales de 10 a 15 días sobre plazos habituales de 45 a 60 días.",
-    "Los reclamos médicos se centran en la actualización de honorarios y el cumplimiento de las fechas de pago."
-   ],
-   "arte": "banco",
-   "tema": "Salud"
-  },
-  {
-   "id": "comodoro-detenidos-placa-bronce-veterinaria",
-   "fecha": "2026-12-19T09:07:00-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: detuvieron a una pareja por llevarse una placa de bronce de una veterinaria",
-   "bajada": "Una vecina alertó a la Policía y los sospechosos fueron identificados a pocas cuadras del comercio, sobre avenida Rivadavia.",
-   "cuerpo": [
-    "Una pareja fue detenida este viernes en Comodoro Rivadavia, acusada de haber sustraído una placa de bronce del frente de una veterinaria ubicada en calle Alem al 888.",
-    "El hecho se conoció por el llamado de una vecina, que avisó a la Policía sobre dos personas que estarían llevándose la chapa del comercio. Efectivos de la Comisaría Seccional Segunda llegaron al lugar y, minutos después, la testigo informó que la pareja se alejaba por avenida Rivadavia, cerca de calle Alvear.",
-    "Al ver a los uniformados, los dos intentaron escapar. En ese momento, una de las mujeres dejó caer una placa ovalada de bronce con numeración, que pertenecería al local afectado.",
-    "Por disposición de la Oficina Judicial, ambos quedaron detenidos y a disposición de la Justicia hasta la audiencia de control de detención."
-   ],
-   "arte": "ciudad",
-   "tema": "Policiales Comodoro"
-  },
-  {
-   "id": "tetratlon-gaiman-2026",
-   "fecha": "2026-12-19T08:06:47-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "Gaiman recibe una nueva edición del tetratlón con natación, canotaje, bici y atletismo",
-   "bajada": "La prueba se disputa este sábado desde las 10 en las instalaciones del Club Camwy Kayak.",
-   "cuerpo": [
-    "Este sábado desde las 10 se disputará una nueva edición del tetratlón «Gaiman 2026», organizada por el Camwy Kayak Gaiman, la Agrupación Las Nutrias, la Unión de Ciclismo de Montaña y la Unión de Atletismo de la localidad. El punto de encuentro es el Club Camwy Kayak.",
-    "La competencia combina natación (1 kilómetro), canotaje (2 o 3 kilómetros según la categoría), mountain bike (15 kilómetros) y atletismo (4 kilómetros). En la modalidad élite se utiliza bote olímpico de 5,20 metros; en las promocionales, botes de plástico de hasta 4 metros.",
-    "La inscripción cuesta 20.000 pesos por participante y se abona por transferencia."
-   ],
-   "arte": "valle",
-   "tema": "Tetratlón"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

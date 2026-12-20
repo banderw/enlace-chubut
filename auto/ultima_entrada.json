@@ -1,56 +1,15 @@
-{
- "notas": [
-  {
-   "id": "madryn-operativo-verano-corredores-emergencia",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Temporada de verano",
-   "lugar": "lead",
-   "titulo": "Madryn define corredores de emergencia y más controles en la costa para el verano",
-   "bajada": "El municipio organizó un operativo de prevención con puestos policiales, guardavidas y presencia de Tránsito, y el lunes 21 hará un simulacro cerca del Ecocentro.",
-   "cuerpo": [
-    "El subsecretario de Prevención y Protección Ciudadana, Luis Báez, explicó que tras una reunión de coordinación se definieron corredores de emergencia sanitaria, mecanismos de asistencia ante eventuales intervenciones de Bomberos, la distribución de los puestos de guardavidas y los recursos humanos y logísticos que aportará la Policía.",
-    "El lunes 21, por la tarde, se realizará un simulacro de siniestro con traslado de heridos en la zona cercana al Ecocentro. Servirá para comprobar si los corredores seguros se ajustan a la demanda y a los tiempos de asistencia. La coordinación con la Policía será clave para abrirlos, por la habitual concentración de peatones y vehículos en los accesos a las playas.",
-    "El plan refuerza además los controles y el ordenamiento vehicular en la costa. En Playa Paraná habrá personal de Tránsito de manera permanente y en Playa Kaiser se prevé instalar una garita. También habrá un tráiler policial cerca del Punto de Deportes, un parador policial en el sector de Zara y un nuevo puesto de control de vehículos y motos frente al parador El Quijote.",
-    "El objetivo es garantizar cobertura las 24 horas y prevenir maniobras indebidas que afectan la seguridad vial y la convivencia. La Prefectura Naval tendrá presencia náutica preventiva y el servicio municipal de Guardavidas contará con dos embarcaciones, una en El Golfito y otra en el Club Náutico."
-   ],
-   "foto": "playa",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.diariojornada.com.ar/429126/magazine/corredores_de_emergencia_y_refuerzo_de_controles_para_el_verano_de_madryn"
-  },
-  {
-   "id": "pronostico-chubut-nochebuena-navidad",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Clima",
-   "lugar": "lado",
-   "titulo": "Cómo estará el tiempo en Chubut para Nochebuena y Navidad en cada ciudad",
-   "bajada": "Calor en el Valle y la costa, más templado en Comodoro y fresco e inestable en la cordillera, según el pronóstico de la semana.",
-   "cuerpo": [
-    "La semana del 20 al 27 de diciembre tendrá marcados contrastes en la provincia: temperaturas de verano en el Valle y la costa, jornadas más templadas en Comodoro Rivadavia y un escenario más fresco y con algo de lluvia en la cordillera.",
-    "En Trelew y Rawson se esperan días mayormente despejados, con máximas de entre 26 y 29 grados. El lunes 21 podrían caer chaparrones aislados por la tarde. Para Nochebuena se prevé sol, con 27 de máxima y 16 de mínima; el viernes 25 estaría mayormente nublado, con 26 y 17 grados. El domingo 27 el calor volvería a intensificarse, con hasta 32°C.",
-    "En Puerto Madryn las máximas iniciales rondarían entre 28 y 30 grados, con predominio del sol. Para Nochebuena se espera una máxima cercana a 28°C y para Navidad de unos 25°C, con mínimas de entre 17 y 18. El viento será un factor a considerar para quienes planeen actividades al aire libre.",
-    "En Comodoro Rivadavia las máximas se ubicarán mayormente entre 22 y 25 grados, con condiciones parcialmente soleadas. La excepción será el lunes 21, con una jornada lluviosa."
-   ],
-   "foto": "playa",
-   "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-20-10-45-0-como-estara-el-tiempo-en-chubut-esta-semana-que-se-espera-para-nochebuena-y-navidad-en-cada-ciudad"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429130/espectaculos/tini_y_de_paul_se_casaron_con_una_ambientacion_inspirada_en_disney",
-  "https://www.diariojornada.com.ar/429129/magazine/desalojos_en_chubut_que_cambia_realmente_con_la_nueva_ley_nacional",
-  "https://www.diariojornada.com.ar/429127/magazine/volco_un_camion_con_carne_y_vecinos_vaciaron_la_carga",
-  "https://www.eldiarioweb.com/2026/12/un-documental-que-refleja-la-riqueza-natural-de-chubut-llega-a-plataformas-internacionales/",
-  "https://www.eldiarioweb.com/2026/12/volco-un-camion-con-carne-y-la-carga-desaparecio-en-minutos/",
-  "https://canal12web.com/deportivo-madryn-hizo-historia-las-imagenes-de-un-ascenso-que-quedara-para-siempre/",
-  "https://canal12web.com/carlos-tevez-tendra-su-despedida-sonada-en-la-bombonera-junto-a-messi-y-grandes-figuras-del-futbol-mundial/",
-  "https://canal12web.com/a-25-anos-de-2001-el-temor-que-te-queda-tras-esa-crisis-es-total-los-que-vivimos-esa-epoca-estamos-a-la-defensiva/",
-  "https://cholilaonline.ar/2026/12/mayoraz-aseguro-que-milei-puede-ganar-en-primera-vuelta-en-2027.html",
-  "https://cholilaonline.ar/2026/12/papa-leon-xiv-armas-excarcelaciones-cuba-angelus.html",
-  "https://cholilaonline.ar/2026/12/rosenkrantz-exigio-completar-la-corte-y-apunto-a-la-clase-politica.html",
-  "https://cholilaonline.ar/2026/12/lorenzetti-exigio-cambiar-la-seleccion-de-jueces-y-alerto-a-provincias.html"
- ]
-}
+{"notas":[
+{"id":"patagonia-naval-inauguro-astillero-comodoro","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Astillero Comodoro","titulo":"Comodoro recupera su actividad naval con la inauguración del astillero Patagonia Naval","bajada":"La planta del puerto, inactiva durante dos décadas, se inauguró este domingo con una inversión superior a los 15 millones de dólares.","cuerpo":["El astillero Patagonia Naval quedó inaugurado oficialmente este domingo en el puerto de Comodoro Rivadavia, con un acto institucional desde las 11:30. La actividad naval vuelve así al predio tras unos veinte años de inactividad, luego de la quiebra del operador anterior.","La concesión fue adjudicada en marzo de 2025 a Patagonia Naval S.A. por 20 años y la inversión supera los 15 millones de dólares. El viernes 18, en un evento privado reprogramado por el clima, la empresa ya había activado el Syncrolift —un sistema de 12 elevadores sincrónicos para buques de hasta 2.000 toneladas y 78 metros de eslora— e izado su primer pesquero, el Maracala I. Su presidente, Gonzalo Devivo, lo definió como \"el corazón del astillero\".","La obra incluye el reacondicionamiento de motores, unos 400 pilotes de hormigón y un 70% de avance en el área de transferencia sobre rieles. La meta es completar la primera etapa, de dos gradas, antes de fin de febrero. A futuro, el astillero podrá atender hasta cinco embarcaciones en simultáneo.","Después del Maracala I, el pesquero Margot tiene turno para reparación y se esperan entre dos y tres poteros entre enero y marzo. La proyección oficial difundida en abril habla de más de 300 empleos directos e indirectos a plena capacidad, y ya hubo capacitaciones locales en soldadura, electricidad y mecánica naval."],"foto":"puerto","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"faro","lugar":"lado","origen":"https://cholilaonline.ar/2026/12/patagonia-naval-inaugura-astillero-comodoro-20-anos-maracala-i.html"},
+{"id":"bomberos-km8-zonas-silenciosas-panuelo-blanco","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Inclusión","titulo":"Bomberos de Km 8 piden un pañuelo blanco para marcar \"zonas silenciosas\" en su recorrido navideño","bajada":"La iniciativa busca evitar molestias por sirenas y ruidos a personas con autismo o hipersensibilidad auditiva.","cuerpo":["El Destacamento N.º 2 \"Malvinas Argentinas\", de Km 8 y dependiente de los Bomberos Voluntarios de Comodoro Rivadavia, lanzó una convocatoria para sumar \"zonas silenciosas\" a su tradicional caravana navideña.","Pidió a las familias del barrio que convivan con personas con Trastorno del Espectro Autista (TEA), hipersensibilidad auditiva o dificultades de comunicación que coloquen un pañuelo blanco en un lugar visible de la vivienda, como la puerta, la reja o una ventana.","Con esa señal, el personal de las autobombas podrá identificar los domicilios de antemano y adaptar el paso del operativo para no generar sobrecarga con sirenas o ruidos intensos. \"La inclusión también es hacer que todos se sientan parte\", resumió el destacamento."],"foto":"bomberos","arte":"ciudad","origen":"https://cholilaonline.ar/2026/12/panuelo-blanco-km-8-bomberos-comodoro-zonas-silenciosas-tea-sensibilidad-auditiva.html"},
+{"id":"seminario-salud-metabolica-pediatrica-madryn","sec":"ultimas","ciudad":"Puerto Madryn","tema":"Salud en Chubut","titulo":"Puerto Madryn fue sede del primer seminario provincial de salud metabólica, digestiva y cardiovascular","bajada":"La jornada, sobre desafíos en la práctica pediátrica, se hizo en el Hospital Zonal con apoyo de la Secretaría de Salud y Chubut Crece.","cuerpo":["Se realizó en el Hospital Zonal de Puerto Madryn el I Seminario Provincial de Actualización en Salud Metabólica, Digestiva y Cardiovascular, bajo el lema \"Desafíos actuales en la práctica pediátrica\". Contó con el acompañamiento del Gobierno del Chubut, a través de la Secretaría de Salud y del Plan Provincial de Primera Infancia Chubut Crece.","La propuesta surgió del propio hospital y fue impulsada por la gastroenteróloga y nutricionista pediátrica Cristina Lorenzo y la cardióloga infantil Laura Sacchetti, con el apoyo de la Dirección Provincial de Maternidad, Infancia y Adolescencia.","Participaron profesionales locales e invitados, que abordaron la hipertensión arterial, el riesgo cardiometabólico, los hábitos saludables, la práctica deportiva segura y los riesgos del consumo de suplementos nutricionales y de las dietas restrictivas en la infancia y la adolescencia. El objetivo fue fortalecer la formación continua de los equipos de salud, ya que muchos factores de riesgo de enfermedades crónicas del adulto se originan en las primeras etapas de la vida."],"foto":"hospital","arte":"ciudad","origen":"https://www.diariojornada.com.ar/429131/magazine/se_realizo_el_primer_seminario_provincial_de_actualizacion_en_salud_metabolica_digestiva_y_cardiovascular"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/429132/economia/la_mitad_de_las_economias_regionales_sigue_peor_que_en_2023",
+"https://www.diariojornada.com.ar/429110/deportes/sueno_cumplido_deportivo_madryn_es_de_primera",
+"https://www.diariojornada.com.ar/429128/economia/asado_de_cerdo_cuesta_la_mitad_que_uno_de_vaca",
+"https://www.adnsur.com.ar/sociedad/-quien-es-la-misteriosa-comodorense-que-le-robo-el-corazon-al-viajero-ucraniano-_a6b25f1ac8995d9d337a62fa1",
+"https://www.opisantacruz.com.ar/2026/12/20/normalizan-el-juzgado-de-instruccion-n1-tras-nueve-meses-vacante/",
+"https://canal12web.com/el-senor-de-los-pinguinos-el-documental-filmado-en-chubut-desembarco-en-plataformas-streaming/",
+"https://cholilaonline.ar/2026/12/adolescentes-en-redes-parque-astra-cierre-jovenes.html",
+"https://cholilaonline.ar/2026/12/gonzalo-devivo-ccr-syncrolift-corazon-astillero.html"
+]}
