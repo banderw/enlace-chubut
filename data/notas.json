@@ -77,6 +77,102 @@
  ],
  "notas": [
   {
+   "id": "alerta-amarilla-lluvias-cordillera-22-23",
+   "fecha": "2026-12-21T19:10:17-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Alerta amarilla por lluvias en la cordillera de Chubut para el martes y el miércoles",
+   "bajada": "El Servicio Meteorológico Nacional prevé acumulados de entre 10 y 20 milímetros, con valores puntuales mayores.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por lluvias fuertes para sectores de Chubut, con foco en la cordillera, entre el martes 22 y el miércoles 23 de diciembre. Se esperan acumulados de entre 10 y 20 milímetros, con posibles registros puntuales superiores.",
+    "El martes habrá lluvias en la madrugada y de nuevo hacia la noche, en las cordilleras de Cushamen, Futaleufú, Tehuelches, Languiñeo y Río Senguer.",
+    "El miércoles la alerta se activará en horario nocturno y abarcará toda la región cordillerana, salvo Río Senguer. Se recomienda seguir las actualizaciones oficiales y extremar las precauciones en rutas y zonas expuestas."
+   ],
+   "arte": "cordillera",
+   "tema": "Clima"
+  },
+  {
+   "id": "comodoro-pecom-reunion-ejido-urbano",
+   "fecha": "2026-12-21T19:10:16-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro volvió a pedir a PECOM que traslade su actividad fuera del ejido urbano",
+   "bajada": "El intendente se reunió con directivos de la empresa para repasar los monitoreos posteriores al incendio y la contaminación del 2 de diciembre.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili mantuvo este lunes una nueva reunión con autoridades de PECOM para analizar el avance de las tareas, los monitoreos y los procedimientos a seguir. Participaron los secretarios Jordana Merla y Andrés Blanco, y Federico Monarca, gerente de Relaciones Institucionales de la firma.",
+    "PECOM informó que ya recibió todos los resultados de las mediciones hechas desde el 2 de diciembre, cuando comenzaron el incendio y la contaminación. Incluyen estudios submarinos con buzos, tomas en la playa y en el arroyo La Mata y relevamientos aéreos con drones. Todos fueron entregados a la Provincia, mientras se esperan los últimos datos de las muestras periódicas.",
+    "El intendente pidió extremar los cuidados y remediar correctamente el sitio del accidente, que sigue clausurado. También se reiteró el pedido de trasladar la actividad fuera del ejido urbano, algo que alcanzará a las futuras plantas de depósito de químicos."
+   ],
+   "arte": "petroleo",
+   "tema": "PECOM",
+   "lugar": "lead"
+  },
+  {
+   "id": "othar-recorrio-base-transporte-urbano",
+   "fecha": "2026-12-21T19:10:15-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Othar Macharashvili recorrió la base del transporte urbano y el nuevo control digital",
+   "bajada": "El intendente supervisó el taller, el nuevo lavadero de unidades y el centro de monitoreo de la empresa prestataria.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili recorrió las instalaciones de la empresa que presta el servicio de transporte público urbano de Comodoro Rivadavia para supervisar su funcionamiento, el taller y las nuevas tecnologías. Lo acompañaron los secretarios Cintia Juárez, Jordana Merla y Bruno Hernández.",
+    "Se destacaron el nuevo lavadero para las unidades, el sistema digitalizado de mantenimiento preventivo y el centro de monitoreo minuto a minuto.",
+    "\"Esto fue un cambio muy importante y estructural en este servicio público esencial\", dijo el intendente, y agregó que hay que seguir trabajando para dar un mejor servicio al vecino.",
+    "Juárez señaló que el Municipio dejó atrás los papeles y las declaraciones juradas: \"Hoy tenemos control sobre las unidades, sobre los kilómetros y hasta sobre los repuestos que se cambian en cada colectivo\"."
+   ],
+   "arte": "ciudad",
+   "tema": "Transporte urbano"
+  },
+  {
+   "id": "cuadernillo-ingresante-2027-chubut",
+   "fecha": "2026-12-21T19:10:14-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Educación presentó el Cuadernillo del Ingresante 2027 para los institutos de nivel superior",
+   "bajada": "El material sobre comprensión lectora se aplicará desde marzo en los Institutos de Educación Superior de la provincia.",
+   "cuerpo": [
+    "El Ministerio de Educación, a través de la Dirección General de Educación Superior, presentó el Cuadernillo del Ingresante 2027, titulado \"Leer para aprender: la comprensión lectora en el ingreso al Nivel Superior\". Acompañará el Trayecto Introductorio de quienes comiencen carreras de formación inicial en los institutos de Chubut.",
+    "Se aplicará en todas las instituciones desde marzo y llegará a los equipos directivos junto con un video complementario.",
+    "La nueva edición recupera la experiencia de 2026 y los aportes de un relevamiento del Equipo de Facilitadores del Plan Provincial Integral de Alfabetización. También se hicieron conversatorios entre institutos y un plenario el 20 de noviembre.",
+    "La propuesta parte de que leer es una práctica compleja que requiere enseñanza y acompañamiento sistemático."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "banco-chubut-guia-estafas-fiestas",
+   "fecha": "2026-12-21T19:10:13-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Estafas de fin de año: el Banco del Chubut difundió una guía para evitar fraudes digitales",
+   "bajada": "La entidad advirtió sobre tarjetas de felicitación falsas, campañas solidarias truchas y correos armados con inteligencia artificial.",
+   "cuerpo": [
+    "Con las fiestas y el aumento de las compras, el Banco del Chubut recordó la importancia de adoptar hábitos de seguridad digital. Entre las modalidades más frecuentes mencionó las tarjetas de felicitación con enlaces o adjuntos maliciosos y los pedidos de donaciones falsos que usan el nombre de instituciones.",
+    "Señaló además que la inteligencia artificial permite elaborar correos cada vez más convincentes que imitan a bancos y empresas. Recomendó revisar la dirección completa del remitente y desconfiar de los mensajes que apuran con bloqueos de cuenta, premios u ofertas por tiempo limitado.",
+    "La entidad pidió no compartir usuarios, contraseñas, PIN ni códigos de verificación, operar solo desde la App BCH o el sitio oficial, activar el doble factor de autenticación, mantener las aplicaciones actualizadas y revisar los movimientos con frecuencia.",
+    "Ante un mensaje u operación sospechosa, se puede consultar en las sucursales o llamar a Red Link, que atiende las 24 horas al 0800-888-5465."
+   ],
+   "arte": "banco",
+   "tema": "Estafas"
+  },
+  {
+   "id": "frente-por-chubut-alianza-2027",
+   "fecha": "2026-12-21T19:10:12-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "El Frente Por Chubut pidió su reconocimiento como alianza electoral con Hualpa a la cabeza",
+   "bajada": "El espacio reúne a Unidad Socialista, Por Trelew y el Frente Vecinal Esquel y presentó la solicitud ante la Justicia Electoral provincial.",
+   "cuerpo": [
+    "Este lunes 21 de diciembre, el Frente Por Chubut presentó ante la Justicia Electoral provincial la solicitud de reconocimiento como alianza electoral. Está integrado por Unidad Socialista, Por Trelew y el Frente Vecinal Esquel.",
+    "Eduardo Hualpa encabezará la lista de candidatos a diputados provinciales. El espacio busca llevar a la Legislatura una voz independiente de los oficialismos nacional y provincial.",
+    "Entre sus propuestas figura una nueva ley provincial de partidos políticos que facilite la organización de los vecinos y fortalezca a las fuerzas municipales. La plataforma común incluye además la defensa del trabajo y los derechos sociales y la soberanía económica y energética.",
+    "Durante el fin de semana, Hualpa y Juan Escobar, secretario general de Unidad Socialista de Chubut, participaron del festival Reimaginar Comodoro, en el Parque de la Ciudad, donde se debatió el futuro de la región ante la retirada de YPF."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
    "id": "uthgra-madryn-primera-turismo-empleo",
    "fecha": "2026-12-21T18:07:19-03:00",
    "sec": "deportes",
@@ -317,8 +413,7 @@
     "\"Ahí te das cuenta que priorizan la enemistad, antes que pensar en la gente\", afirmó. Taccetta adelantó que le informará la decisión del Concejo Deliberante a las autoridades del Poder Judicial de la Nación: \"La gente tiene que saberlo\", concluyó."
    ],
    "arte": "ciudad",
-   "tema": "Política Esquel",
-   "lugar": "lado"
+   "tema": "Política Esquel"
   },
   {
    "id": "playa-union-temporada-verano-2026-2027",
@@ -349,8 +444,7 @@
     "La ceremonia será este martes 22 de diciembre desde las 14 en el estadio de futsal del predio de la AFA en Ezeiza, y allí se conocerán los cruces de los 32avos de final, incluido el del Aurinegro."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lead"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "playa-union-farmacias-patagonicas-nuevo-local",
@@ -1270,98 +1364,6 @@
    ],
    "arte": "cancha",
    "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "papa-noel-comodoro-martes-22",
-   "fecha": "2026-12-20T19:07:05-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Papá Noel recorrerá barrios de Comodoro en una autobomba el martes 22",
-   "bajada": "La caravana de Bomberos Voluntarios saldrá a las 16 del Destacamento N.º 3 y terminará cerca de las 19:40 por avenida Tehuelches.",
-   "cuerpo": [
-    "Papá Noel recorrerá distintos barrios de Comodoro Rivadavia a bordo de una autobomba de Bomberos Voluntarios este martes 22 de diciembre. La caravana navideña partirá a las 16 desde el Destacamento N.º 3 y volverá alrededor de las 19:40 por avenida Tehuelches, para que las familias se acerquen a saludar antes de las fiestas.",
-    "Según el cronograma del destacamento, habrá paradas en puntos de encuentro vecinales: a las 17:40 en el barrio San Martín Este, en la plaza de calle Piloto Villarino, y a las 19:15 en la Unión Vecinal Castelli, con encuentros en barrio Castelli Este y en la plaza de calle Mariano Rodríguez.",
-    "Los bomberos pidieron extremar los cuidados, sobre todo con los chicos: permanecer sobre las veredas, mantener a los niños acompañados por un adulto, no acercarse a los vehículos en movimiento, no correr detrás de los móviles ni cruzar la calle durante el paso de la caravana."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
-  },
-  {
-   "id": "rawson-incendio-vivienda-palacios",
-   "fecha": "2026-12-20T19:07:04-03:00",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: un incendio dejó importantes daños en el quincho de una vivienda",
-   "bajada": "Tres dotaciones de Bomberos Voluntarios controlaron las llamas en calle Nicolás Palacios al 400. Los propietarios lograron evacuar.",
-   "cuerpo": [
-    "Un incendio se registró este domingo, alrededor de las 14:45, en una vivienda de calle Nicolás Palacios al 400, en Rawson. Tras el aviso de los propietarios, se enviaron tres dotaciones de Bomberos Voluntarios, coordinadas por el subcomandante Mariano Izquierdo, jefe del Cuerpo Activo.",
-    "Los bomberos contuvieron y extinguieron el fuego, que se concentraba principalmente en el quincho, donde hubo importantes daños materiales. El resto de la casa sufrió los efectos de las altas temperaturas y, sobre todo, del humo.",
-    "Desde el cuartel destacaron la rápida reacción de los dueños, que dieron aviso a la central y evacuaron el inmueble a tiempo."
-   ],
-   "arte": "humo",
-   "tema": "Incendios"
-  },
-  {
-   "id": "rv-racing-2027-categorias",
-   "fecha": "2026-12-20T19:07:03-03:00",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "titulo": "El RV Racing confirmó cinco autos para 2027 y todavía busca pilotos",
-   "bajada": "El equipo chubutense con base en Mar del Plata correrá en Turismo Carretera, TC Pick Up y TurCar 2000, tras la salida de Lucas Valle a BMW.",
-   "cuerpo": [
-    "El taller del RV Racing en Mar del Plata está parado hasta el 4 de enero por las vacaciones, pero el equipo ya definió su estructura para la temporada 2027. Contará con un Chevrolet Camaro y un Dodge Challenger en el Turismo Carretera, una Ford Ranger en el TC Pick Up y dos Ford Focus en el TurCar 2000.",
-    "La dirección técnica de los cinco vehículos estará a cargo de Braian Kissling, y los motores de los TC y del TC Pick Up, de Ezequiel Giustozzi. La definición llegó después de que Lucas Valle se sumara al Fispa Corse Ambrogio Racing para conducir un BMW M4.",
-    "Todavía no están confirmados los pilotos. \"Todavía no tengo ningún piloto confirmado. Recién ahora definimos cómo va a ser el año que viene con esto de Lucas. En estos días se tiene que resolver\", explicó Roberto Valle, que además adelantó que para el TC hay que alquilar los dos autos y que hay conversaciones poco definidas.",
-    "Valle también se refirió al TurCar 2000, que desde 2027 compartirá escenario con el TC Pick Up y el TC Mouras. Según dijo, fue un pedido del equipo, por la cercanía y los costos. Anticipó además que se disputarán 8 fechas en La Plata y 3 fuera del autódromo Roberto Mouras."
-   ],
-   "arte": "ruta",
-   "tema": "Turismo Carretera"
-  },
-  {
-   "id": "ajedrez-trelew-uzcudun-mejor-jugador",
-   "fecha": "2026-12-20T19:07:02-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Alfonso Uzcudun, elegido mejor jugador de la temporada, ganó el Torneo Clausura del Capablanca de Trelew",
-   "bajada": "El Maestro Nacional fue distinguido por la coordinación de Deportes municipal y cerró el año con un puntaje perfecto de 7 en 7.",
-   "cuerpo": [
-    "La Municipalidad de Trelew, a través de su coordinación de Deportes, entregó la semana pasada el premio al mejor jugador de la temporada al Maestro Nacional Alfonso Uzcudun. Se lo reconoció por el Campeonato Argentino Sub 12, su actuación en el Panamericano de Colombia en julio, el subcampeonato sudamericano en Chile de hace diez días y sus triunfos ante maestros en torneos nacionales, que le permitieron terminar el año con 2235 puntos de ELO.",
-    "En la terna también fueron reconocidos Camilo Loskin, el jugador que más ELO estándar subió en el país, y Ramiro Laurin. Además, el presidente del club, Marcos Pirola, fue elegido dirigente del año por la Federación Argentina de Ajedrez.",
-    "Para cerrar la temporada 2026, el Club de Ajedrez Capablanca de Trelew organizó el Torneo Clausura, del que participaron 39 jugadores de todas las categorías, junto con invitados del taller de Gaiman y del Círculo de Ajedrez de Rawson. Se jugó a siete rondas con ritmo de 5 minutos más 3 segundos de incremento.",
-    "Uzcudun ganó de punta a punta con 7 puntos en 7, seguido por Mateo Pistone e Ignacio Ventura. La jornada terminó con una cena compartida y reconocimientos para todos los participantes."
-   ],
-   "arte": "ciudad",
-   "tema": "Ajedrez"
-  },
-  {
-   "id": "rawson-descuento-20-impuestos-2027",
-   "fecha": "2026-12-20T18:06:57-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson ofrece 20% de descuento por pagar en diciembre los impuestos de 2027",
-   "bajada": "En enero la bonificación será del 15%, con hasta seis cuotas sin interés con tarjetas 365.",
-   "cuerpo": [
-    "La Municipalidad de Rawson habilitó durante diciembre una bonificación del 20% por el pago anticipado de las obligaciones tributarias de 2027, que incluye el Impuesto Inmobiliario, el Automotor y otros tributos de la modalidad. Para quienes paguen en enero, el descuento será del 15%.",
-    "Se puede cancelar en hasta seis cuotas sin interés con tarjetas 365. Para el resto de las tarjetas, el municipio gestiona ofrecer hasta tres cuotas sin interés; con más cuotas, los recargos dependen de cada banco.",
-    "Las boletas se generan y los montos se consultan desde la web municipal. Las dependencias de Hacienda en Rawson y Playa Unión atienden de lunes a viernes, de 8 a 16, y la Secretaría de Hacienda responde consultas por mensajería."
-   ],
-   "arte": "ciudad",
-   "tema": "Rawson"
-  },
-  {
-   "id": "concurso-pesca-sec-playa-union",
-   "fecha": "2026-12-20T18:06:56-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Más de 70 parejas participaron del concurso de pesca del SEC en Playa Unión",
-   "bajada": "La competencia se hizo en el sector de los palos y cerró con un asado para los pescadores.",
-   "cuerpo": [
-    "Este domingo, en el sector de los palos de Playa Unión, se realizó un concurso de pesca organizado por el Sindicato de Empleados de Comercio (SEC), con la fiscalización del Club de Pesca Náutica y Caza Submarina de Trelew.",
-    "Participaron más de 70 parejas, que largaron tras el sorteo de estacas. Con la despedida del año, el sindicato organizó otra edición de este clásico evento, que suele reunir a muchos pescadores.",
-    "Terminada la competencia y controlado el pesaje, los participantes compartieron un asado ofrecido por el SEC, en otro cierre de temporada con buen clima."
-   ],
-   "arte": "playa",
-   "tema": "Pesca deportiva"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

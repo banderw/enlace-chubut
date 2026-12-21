@@ -1,118 +1,121 @@
 {
  "notas": [
   {
-   "id": "noche-comercios-rawson-playa-union",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Noche de los Comercios",
-   "titulo": "Rawson y Playa Unión tendrán este martes la segunda Noche de los Comercios",
-   "bajada": "Será de 18 a 23 horas, con estaciones móviles, sorteos de vouchers y espectáculos en vivo.",
+   "id": "frente-por-chubut-alianza-2027",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "El Frente Por Chubut pidió su reconocimiento como alianza electoral con Hualpa a la cabeza",
+   "bajada": "El espacio reúne a Unidad Socialista, Por Trelew y el Frente Vecinal Esquel y presentó la solicitud ante la Justicia Electoral provincial.",
    "cuerpo": [
-    "Este martes 22 de diciembre, de 18 a 23, se hará la segunda edición de La Noche de los Comercios en Rawson y Playa Unión, una propuesta pensada para movilizar la actividad comercial de ambas localidades.",
-    "Habrá estaciones móviles sobre la avenida Sarmiento y dos puntos fijos: uno en Chacho Peñaloza y Murga, y otro en la avenida Juan Manuel de Rosas, en el ingreso a Playa Unión. Quienes compren en los comercios adheridos recibirán un número para sorteos de vouchers, que se podrán usar al día siguiente. Durante los shows también habrá sorteos en vivo con premios aportados por los propios comerciantes.",
-    "El director general de Comercio municipal, Alejo Williams, explicó que la iniciativa nació el año pasado del trabajo conjunto entre comerciantes, la Cámara de Comercio y el Municipio. \"Este año se vuelve a repetir y se sumaron más comercios y grandes empresas\", dijo, y mencionó a Farmacias Patagónicas y La Anónima."
+    "Este lunes 21 de diciembre, el Frente Por Chubut presentó ante la Justicia Electoral provincial la solicitud de reconocimiento como alianza electoral. Está integrado por Unidad Socialista, Por Trelew y el Frente Vecinal Esquel.",
+    "Eduardo Hualpa encabezará la lista de candidatos a diputados provinciales. El espacio busca llevar a la Legislatura una voz independiente de los oficialismos nacional y provincial.",
+    "Entre sus propuestas figura una nueva ley provincial de partidos políticos que facilite la organización de los vecinos y fortalezca a las fuerzas municipales. La plataforma común incluye además la defensa del trabajo y los derechos sociales y la soberanía económica y energética.",
+    "Durante el fin de semana, Hualpa y Juan Escobar, secretario general de Unidad Socialista de Chubut, participaron del festival Reimaginar Comodoro, en el Parque de la Ciudad, donde se debatió el futuro de la región ante la retirada de YPF."
    ],
-   "foto": "comercio",
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429235/politica/el_frente_por_chubut_formalizo_su_presentacion_para_el_2027"
+  },
+  {
+   "id": "banco-chubut-guia-estafas-fiestas",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Estafas",
+   "titulo": "Estafas de fin de año: el Banco del Chubut difundió una guía para evitar fraudes digitales",
+   "bajada": "La entidad advirtió sobre tarjetas de felicitación falsas, campañas solidarias truchas y correos armados con inteligencia artificial.",
+   "cuerpo": [
+    "Con las fiestas y el aumento de las compras, el Banco del Chubut recordó la importancia de adoptar hábitos de seguridad digital. Entre las modalidades más frecuentes mencionó las tarjetas de felicitación con enlaces o adjuntos maliciosos y los pedidos de donaciones falsos que usan el nombre de instituciones.",
+    "Señaló además que la inteligencia artificial permite elaborar correos cada vez más convincentes que imitan a bancos y empresas. Recomendó revisar la dirección completa del remitente y desconfiar de los mensajes que apuran con bloqueos de cuenta, premios u ofertas por tiempo limitado.",
+    "La entidad pidió no compartir usuarios, contraseñas, PIN ni códigos de verificación, operar solo desde la App BCH o el sitio oficial, activar el doble factor de autenticación, mantener las aplicaciones actualizadas y revisar los movimientos con frecuencia.",
+    "Ante un mensaje u operación sospechosa, se puede consultar en las sucursales o llamar a Red Link, que atiende las 24 horas al 0800-888-5465."
+   ],
+   "foto": "banco",
+   "arte": "banco",
+   "origen": "https://www.diariojornada.com.ar/429223/policiales/el_banco_del_chubut_brinda_guias_para_prevenir_estafas_digitales"
+  },
+  {
+   "id": "cuadernillo-ingresante-2027-chubut",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Educación",
+   "titulo": "Educación presentó el Cuadernillo del Ingresante 2027 para los institutos de nivel superior",
+   "bajada": "El material sobre comprensión lectora se aplicará desde marzo en los Institutos de Educación Superior de la provincia.",
+   "cuerpo": [
+    "El Ministerio de Educación, a través de la Dirección General de Educación Superior, presentó el Cuadernillo del Ingresante 2027, titulado \"Leer para aprender: la comprensión lectora en el ingreso al Nivel Superior\". Acompañará el Trayecto Introductorio de quienes comiencen carreras de formación inicial en los institutos de Chubut.",
+    "Se aplicará en todas las instituciones desde marzo y llegará a los equipos directivos junto con un video complementario.",
+    "La nueva edición recupera la experiencia de 2026 y los aportes de un relevamiento del Equipo de Facilitadores del Plan Provincial Integral de Alfabetización. También se hicieron conversatorios entre institutos y un plenario el 20 de noviembre.",
+    "La propuesta parte de que leer es una práctica compleja que requiere enseñanza y acompañamiento sistemático."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-18-19-0-educacion-superior-presento-el-cuadernillo-del-ingresante-2027"
+  },
+  {
+   "id": "othar-recorrio-base-transporte-urbano",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Transporte urbano",
+   "titulo": "Othar Macharashvili recorrió la base del transporte urbano y el nuevo control digital",
+   "bajada": "El intendente supervisó el taller, el nuevo lavadero de unidades y el centro de monitoreo de la empresa prestataria.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili recorrió las instalaciones de la empresa que presta el servicio de transporte público urbano de Comodoro Rivadavia para supervisar su funcionamiento, el taller y las nuevas tecnologías. Lo acompañaron los secretarios Cintia Juárez, Jordana Merla y Bruno Hernández.",
+    "Se destacaron el nuevo lavadero para las unidades, el sistema digitalizado de mantenimiento preventivo y el centro de monitoreo minuto a minuto.",
+    "\"Esto fue un cambio muy importante y estructural en este servicio público esencial\", dijo el intendente, y agregó que hay que seguir trabajando para dar un mejor servicio al vecino.",
+    "Juárez señaló que el Municipio dejó atrás los papeles y las declaraciones juradas: \"Hoy tenemos control sobre las unidades, sobre los kilómetros y hasta sobre los repuestos que se cambian en cada colectivo\"."
+   ],
+   "foto": "colectivo",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-21-17-3-0-este-martes-llega-a-rawson-y-playa-union-la-noche-de-los-comercios-con-sorteos-shows"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/macharashvili-base-mr-comodoro-monitoreo-digital-colectivos.html"
   },
   {
-   "id": "casa-vasca-rawsense-sede-playa-union",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Rawson",
-   "titulo": "La Casa Vasca rawsense avanza con su futura sede en Playa Unión",
-   "bajada": "Tendrá un salón para unas 80 personas, cocina con fogones y tres baños. El intendente Biss recibió a su presidente.",
+   "id": "comodoro-pecom-reunion-ejido-urbano",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "PECOM",
+   "titulo": "Comodoro volvió a pedir a PECOM que traslade su actividad fuera del ejido urbano",
+   "bajada": "El intendente se reunió con directivos de la empresa para repasar los monitoreos posteriores al incendio y la contaminación del 2 de diciembre.",
    "cuerpo": [
-    "La construcción de la sede de la Casa Vasca Rawsense sigue avanzando en Playa Unión. El intendente Damián Biss recibió este lunes a Salvador Bonachea, presidente de la entidad y del Tiro Federal Argentino \"General Conrado Villegas\", para repasar las etapas del año y los pasos que vienen.",
-    "La futura sede tendrá un salón principal con capacidad estimada para 80 personas, una cocina con fogones y tres baños, uno de ellos adaptado para personas con movilidad reducida. Bonachea agradeció el apoyo municipal en materiales y áridos y adelantó que pronto harán una recorrida con el intendente por el terreno.",
-    "En el encuentro también se hizo el balance anual del Tiro Federal, con foco en jóvenes que compiten a nivel federal. El club además construye un mini albergue de dos plantas para 80 personas, pensado para recibir visitantes del interior de la provincia e impulsar intercambios culturales y deportivos."
+    "El intendente Othar Macharashvili mantuvo este lunes una nueva reunión con autoridades de PECOM para analizar el avance de las tareas, los monitoreos y los procedimientos a seguir. Participaron los secretarios Jordana Merla y Andrés Blanco, y Federico Monarca, gerente de Relaciones Institucionales de la firma.",
+    "PECOM informó que ya recibió todos los resultados de las mediciones hechas desde el 2 de diciembre, cuando comenzaron el incendio y la contaminación. Incluyen estudios submarinos con buzos, tomas en la playa y en el arroyo La Mata y relevamientos aéreos con drones. Todos fueron entregados a la Provincia, mientras se esperan los últimos datos de las muestras periódicas.",
+    "El intendente pidió extremar los cuidados y remediar correctamente el sitio del accidente, que sigue clausurado. También se reiteró el pedido de trasladar la actividad fuera del ejido urbano, algo que alcanzará a las futuras plantas de depósito de químicos."
    ],
-   "foto": "reunion",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "playa",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-21-17-38-0-la-casa-vasca-rawsense-avanza-con-la-construccion-de-su-sede-en-playa-union"
-  },
-  {
-   "id": "fiesta-pescadores-del-sur-6-7-marzo",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "tema": "Pescadores del Sur",
-   "titulo": "Fiesta Nacional de los Pescadores del Sur: será el 6 y 7 de marzo en Playa Unión",
-   "bajada": "Biss se reunió con el SOMU para avanzar en la organización de la edición 2027 en el Anfiteatro.",
-   "cuerpo": [
-    "La Fiesta Nacional de los Pescadores del Sur se realizará los días 6 y 7 de marzo en el Anfiteatro de Playa Unión. Por eso, el intendente de Rawson, Damián Biss, se reunió este lunes con el delegado del Sindicato de Obreros Marítimos Unidos (SOMU), Daniel Cisterna.",
-    "En el encuentro se presentó la comisión organizadora y se conversó sobre los preparativos. Participaron también el secretario de Educación, Cultura y Recreación, Daniel Tamame, y otros representantes del gremio.",
-    "Cisterna valoró la predisposición del Municipio: \"Fue un encuentro más que positivo\", dijo. En los próximos días habrá nuevas reuniones para seguir con la planificación."
-   ],
-   "foto": "pesca",
+   "foto": "petroleo",
+   "arte": "petroleo",
    "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "playa",
-   "origen": "https://cholilaonline.ar/2026/12/fiesta-nacional-de-los-pescadores-del-sur-playa-union-marzo.html"
+   "origen": "https://cholilaonline.ar/2026/12/comodoro-rivadavia-pecom-sacar-planta-ejido-urbano-monitoreos-2-diciembre.html"
   },
   {
-   "id": "stj-anula-sobreseimiento-robo-rada-tilly",
-   "sec": "policiales",
-   "ciudad": "Rada Tilly",
-   "tema": "Justicia",
-   "titulo": "El STJ anuló el sobreseimiento de cinco acusados de un robo en Rada Tilly",
-   "bajada": "El Superior Tribunal ordenó una nueva audiencia preliminar ante otro tribunal y la causa sigue su curso.",
-   "cuerpo": [
-    "El Superior Tribunal de Justicia del Chubut revocó por unanimidad el sobreseimiento de cinco hombres acusados de participar en un robo agravado en una vivienda de Rada Tilly y dispuso una nueva audiencia preliminar ante otro tribunal.",
-    "Los ministros cuestionaron la resolución del juez penal de Comodoro Rivadavia Miguel Ángel Caviglia, dictada en octubre de 2025: entendieron que tenía contradicciones, no respondía varios argumentos de la Fiscalía y adelantaba valoraciones sobre pruebas que deben analizarse en un eventual juicio oral.",
-    "Según la acusación, el hecho ocurrió el 1° de noviembre de 2024. Dos sospechosos habrían entrado a la casa y otros tres intervinieron en la carga y custodia de lo robado. Ese mismo día, un operativo sobre la Ruta 3, a unos 80 kilómetros de Trelew, interceptó los vehículos y recuperó gran parte de los objetos.",
-    "La impugnación había sido presentada por la Fiscalía, que cuestionó que el juez sostuviera a la vez que faltaban pruebas y que los hechos no eran delito."
-   ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/el-stj-anulo-el-sobreseimiento-de-cinco-acusados-por-el-robo-y-persecucion-en-rada-tilly/"
-  },
-  {
-   "id": "cena-navidena-gratuita-madryn",
+   "id": "alerta-amarilla-lluvias-cordillera-22-23",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Navidad",
-   "titulo": "Una iglesia de Madryn organiza una cena de Nochebuena gratuita para quienes no tengan con quién celebrar",
-   "bajada": "Se llama \"Invitados a la cena\" y será este jueves a las 20 en la sede vecinal del barrio San Miguel.",
+   "ciudad": "Provincia",
+   "tema": "Clima",
+   "titulo": "Alerta amarilla por lluvias en la cordillera de Chubut para el martes y el miércoles",
+   "bajada": "El Servicio Meteorológico Nacional prevé acumulados de entre 10 y 20 milímetros, con valores puntuales mayores.",
    "cuerpo": [
-    "Integrantes del Centro Familiar Cristiano de Puerto Madryn organizan una cena navideña gratuita para personas con dificultades económicas, familias que no pueden afrontar los gastos de las fiestas y vecinos que no tienen con quién celebrar.",
-    "La propuesta, llamada \"Invitados a la cena\", se hará este jueves a las 20 en la sede vecinal del barrio San Miguel, en Vito Roca y Moreno. Todavía quedan lugares y quienes quieran participar pueden reservar al 2804 995995.",
-    "Andrea Jiménez y Alejandro Díaz, de la iglesia, explicaron que no se trata de entregar viandas: \"Se trata de que nosotros mismos, los que somos colaboradores, podamos sentarnos y compartir un plato de comida con ellos\"."
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por lluvias fuertes para sectores de Chubut, con foco en la cordillera, entre el martes 22 y el miércoles 23 de diciembre. Se esperan acumulados de entre 10 y 20 milímetros, con posibles registros puntuales superiores.",
+    "El martes habrá lluvias en la madrugada y de nuevo hacia la noche, en las cordilleras de Cushamen, Futaleufú, Tehuelches, Languiñeo y Río Senguer.",
+    "El miércoles la alerta se activará en horario nocturno y abarcará toda la región cordillerana, salvo Río Senguer. Se recomienda seguir las actualizaciones oficiales y extremar las precauciones en rutas y zonas expuestas."
    ],
-   "foto": "iglesia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/una-iglesia-de-madryn-preprara-una-cena-navidena-gratuita-para-que-nadie-pase-nochebuena-en-soledad/"
-  },
-  {
-   "id": "uthgra-madryn-primera-turismo-empleo",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Madryn en Primera",
-   "titulo": "UTHGRA prevé que Deportivo Madryn en Primera traiga más turismo, empleo e inversiones",
-   "bajada": "El gremio hotelero y gastronómico anticipa mayor demanda de hotelería, gastronomía y comercio en la ciudad.",
-   "cuerpo": [
-    "El secretario general de UTHGRA Puerto Madryn, Patricio Rosales, calificó el ascenso de Deportivo Madryn a la Liga Profesional 2027 como un \"acontecimiento extraordinario\" que movilizará a hinchas y visitantes del Valle, Comodoro y otras provincias patagónicas.",
-    "Según el dirigente, la llegada de clubes de Primera se traducirá en más demanda de hotelería, gastronomía y comercio, con impacto en el empleo. Como anticipo, recordó que en el partido del sábado mucha gente llegó desde el Valle y Comodoro, pernoctó y consumió en la ciudad.",
-    "Rosales sostuvo que Madryn está preparada para recibir más público gracias al trabajo entre el Municipio, la Cámara Empresaria, las agencias y los trabajadores, y se mostró optimista sobre nuevos emprendimientos. Además, confirmó que en enero regresan los talleres de \"cocineritos\"."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://canal12web.com/deportivo-madryn-en-primera-uthgra-anticipa-mas-trabajo-turismo-y-nuevas-inversiones-en-la-ciudad/"
+   "foto": "lluvia",
+   "arte": "cordillera",
+   "origen": "https://cholilaonline.ar/2026/12/chubut-alerta-amarilla-smn-lluvias-20-mm-cordillera-22-23.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429230/policiales/duras_criticas_de_una_camara_a_un_defensor_por_el_mal_uso_de_ia_en_un_escrito",
-  "https://www.diariojornada.com.ar/429228/policiales/rescataron_a_dos_pescadores_varados_en_el_dique_ameghino",
-  "https://www.diariojornada.com.ar/429231/policiales/intento_robar_un_auto_a_plena_luz_del_dia_y_quedo_grabado",
-  "https://www.diariojornada.com.ar/429184/policiales/volco_su_camioneta_en_la_ruta_3_y_termino_en_el_hospital",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-17-10-0-banco-del-chubut-brinda-recomendaciones-para-prevenir-estafas-digitales-durante-las-fiestas",
-  "https://www.madrynahora.com/chubut/manejaba-una-camioneta-con-2-51-de-alcohol-en-sangre-y-marco-el-record-del-fin-de-semana-en-el-valle/",
-  "https://www.madrynahora.com/chubut/un-turista-cordobes-dijo-que-no-podia-entrar-a-mi-argentina-pero-no-tenia-licencia-y-dio-1-35-de-alcohol-en-sangre/",
-  "https://www.madrynahora.com/chubut/un-mexicano-se-nego-a-soplar-en-rawson-y-otro-conductor-dio-1-25-de-alcohol-en-sangre-en-playa-union/",
-  "https://canal12web.com/oficializaron-un-incremento-del-15-en-los-aranceles-de-las-prestaciones-para-personas-con-discapacidad/",
-  "https://cholilaonline.ar/2026/12/trelew-inscripcion-online-colonias-vacaciones-2027-fechas-sedes-natatorio.html",
-  "https://cholilaonline.ar/2026/12/casa-vasca-rawsense-avanza-sede-playa-union.html",
-  "https://cholilaonline.ar/2026/12/noche-de-los-comercios-rawson-playa-union.html"
+  "https://www.diariojornada.com.ar/429234/politica/radio_con_vos_levanto_el_programa_de_bercovich_y_el_periodista_denuncio_persecucion_ideologica",
+  "https://www.diariojornada.com.ar/429177/policiales/una_madre_y_sus_dos_hijos_agredieron_a_policias_a_golpes_y_hebillazos",
+  "https://www.elchubut.com.ar/nacionales/2026-12-21-18-32-0-paro-aeronautico-el-gobierno-dicto-la-conciliacion-obligatoria-y-habra-vuelos-durante-las-fiestas",
+  "https://www.elchubut.com.ar/meseta-y-comarca/2026-12-21-18-17-0-carta-abierta-para-alem-aviles-castillo-egresado-de-la-escuela-727",
+  "https://www.elchubut.com.ar/rawson/2026-12-21-18-16-0-presentaron-la-comision-organizadora-de-la-fiesta-nacional-de-los-pescadores-del-sur",
+  "https://www.madrynahora.com/chubut/estafas-en-las-fiestas-el-banco-del-chubut-encendio-las-alarmas-por-mails-con-ia-y-dio-claves-para-cuidar-la-plata/",
+  "https://canal12web.com/reorganizan-la-anmat-por-decreto-evaluara-tecnologias-sanitarias-y-economia-asumira-controles-de-higiene/",
+  "https://canal12web.com/cuidados-de-la-piel-en-verano-que-elegir-como-reaplicar-el-protector-y-por-que-no-reemplazar-al-dermatologo-por-la-ia/",
+  "https://canal12web.com/dictaron-la-conciliacion-obligatoria-en-el-conflicto-con-ate-en-anac-y-se-suspende-el-paro-de-las-fiestas/",
+  "https://canal12web.com/regalos-de-navidad-y-reyes-en-puerto-madryn-18-cuotas-sin-interes-y-40-de-descuento-en-on-city/",
+  "https://cholilaonline.ar/2026/12/milei-lla-olivos-presupuesto-super-rigi-cadena-nacional-brindis.html"
  ]
 }
