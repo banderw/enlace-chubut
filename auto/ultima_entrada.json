@@ -1,50 +1,116 @@
 {
  "notas": [
   {
-   "id": "pesebre-viviente-catedral-trelew",
+   "id": "puesto-sanitario-las-golondrinas-reabre",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Navidad",
-   "titulo": "Niños de la Catequesis representaron un pesebre navideño en la Catedral de Trelew",
-   "bajada": "La puesta se hizo el viernes 18 de diciembre a las 20 en las escalinatas del templo, con música en vivo y villancicos.",
+   "ciudad": "Las Golondrinas",
+   "tema": "Salud",
+   "lugar": "lead",
+   "titulo": "Reabre el Puesto Sanitario de Las Golondrinas con turnos de seis especialidades",
+   "bajada": "Tras varios meses de trabajos y gestiones, la atención vuelve este lunes a la localidad. Habrá turnos y guardia de enfermería sin cita previa.",
    "cuerpo": [
-    "Las escalinatas de la Catedral de Trelew fueron escenario del Pesebre Navideño protagonizado por los niños y niñas de la Catequesis de la Parroquia María Auxiliadora. La representación recreó el nacimiento de Jesús en Belén, con los chicos vestidos de pastores, ángeles y los personajes del relato, y una escenografía armada para la ocasión.",
-    "La música en vivo acompañó toda la celebración y los participantes y asistentes cantaron juntos villancicos del programa anual de este acto religioso. Integrantes de la comunidad que habitualmente participa de las celebraciones en la Catedral siguieron la actividad.",
-    "Los pesebres vivientes son una de las expresiones tradicionales de la Navidad. En Trelew también se organizaron en la Capilla Nuestra Señora de Fátima, el Hogar de Cristo Virgen Peregrina de Luján, la Capilla Ceferino, la Comunidad Ángela Vallese, la Cuasi Parroquia Jesús Buen Pastor y Santa Teresita."
+    "El Puesto Sanitario de Las Golondrinas comenzará a atender este lunes y volverá a brindar servicios de salud a los vecinos, luego de varios meses de trabajos y gestiones.",
+    "En esta primera etapa se darán turnos para odontología, medicina clínica, psicología, pediatría y nutrición. La atención de enfermería será sin turno previo.",
+    "Para acceder a las consultas, los vecinos deberán presentarse con su DNI para empadronarse y gestionar los turnos. Por ahora, el único canal de comunicación habilitado es el teléfono fijo 447-1232."
    ],
-   "foto": "iglesia",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429166/magazine/el_nacimiento_de_jesus_representado_por_los_mas_pequenos_en_la_catedral"
+   "foto": "ambulancia",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-19-23-45-0-salud-pondra-manana-en-funcionamiento-el-puesto-sanitario-de-las-golondrinas"
   },
   {
-   "id": "iglesias-deja-germinal-rawson",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Germinal",
-   "titulo": "Andrés Iglesias dejó la dirección técnica de Germinal tras una temporada en el Federal A",
-   "bajada": "El entrenador madrynense anunció su salida con un mensaje de agradecimiento en redes sociales.",
+   "id": "trevelin-elecciones-21-marzo-2027",
+   "sec": "politica",
+   "ciudad": "Trevelin",
+   "tema": "Elecciones 2027",
+   "lugar": "lado",
+   "titulo": "Trevelin también votará el 21 de marzo de 2027, junto con la elección provincial",
+   "bajada": "El intendente Héctor Ingram promulgó la ordenanza que adhiere el municipio al decreto provincial que fijó la fecha de los comicios.",
    "cuerpo": [
-    "Andrés Iglesias se despidió de la dirección técnica del Club Atlético Germinal de Rawson. \"Hoy cierro mi etapa en Germinal. Gracias a Alejandro Yaniez, presidente, por la oportunidad. Siempre agradecido con toda la gente del Verde\", escribió el entrenador.",
-    "Su ciclo duró poco menos de un año: comenzó en febrero de 2026 con la pretemporada para el Torneo Federal A y el cierre competitivo fue el 20 de septiembre. En la fase inicial el equipo jugó 16 partidos, con 4 victorias, 6 empates y 6 derrotas, y terminó quinto entre nueve equipos.",
-    "En la segunda fase Germinal disputó 9 encuentros, con 3 victorias, 4 empates y 2 derrotas, y confirmó su permanencia. Para el próximo Federal A, con fechas tentativas de inicio el 14 y el 21 de marzo, el club tendrá que encarar la competencia con una nueva conducción técnica."
+    "Trevelin confirmó que sus elecciones municipales se realizarán el domingo 21 de marzo de 2027, en coincidencia con la convocatoria provincial. La decisión quedó oficializada mediante una ordenanza promulgada por el intendente Héctor Ingram.",
+    "La norma establece la adhesión del municipio al decreto provincial que fijó la fecha de los comicios en todo el territorio chubutense.",
+    "Los vecinos elegirán al próximo intendente y renovarán las diez bancas titulares del Concejo Deliberante, además de sus suplentes.",
+    "La normativa indica que el Tribunal Electoral Provincial tendrá a su cargo la conducción del proceso, con participación del Tribunal Electoral Municipal."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2026-12-20-17-26-0-andres-iglesias-dejo-la-direccion-tecnica-de-germinal"
+   "foto": "trevelin",
+   "arte": "cordillera",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-19-23-44-0-travelin-tambien-votara-el-21-de-marzo"
+  },
+  {
+   "id": "madryn-corte-agua-zona-3-lunes-21",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Agua Madryn",
+   "lugar": "lado",
+   "titulo": "Puerto Madryn: este lunes el corte de agua de 24 horas llega a la zona 3",
+   "bajada": "El Plan Verano continúa su cronograma: el servicio se interrumpirá de 00:00 a 24:00 en los sectores A3, B3 y C3 y barrios aledaños.",
+   "cuerpo": [
+    "Por los altos niveles de consumo y la turbiedad del río Chubut, que exige más tiempo para potabilizar, continúa el cronograma de cortes: este lunes 21 de diciembre le toca a la zona 3. El abastecimiento estará interrumpido de 00:00 a 24:00.",
+    "La zona 3 abarca los sectores A3, B3 y C3, además de las Quintas del Mirador, Solanas de la Patagonia, ProCreAr, Pioneros del Sur, loteos aledaños y la etapa 3 de El Doradillo. El sector C3 incluye el barrio San Miguel, el Presidente Perón y el área que circunda la ciudad.",
+    "A medianoche se abrirán las válvulas para abastecer a la zona 2. Se pidió a la comunidad un uso extremadamente responsable del agua para acelerar la recuperación de los niveles de reserva."
+   ],
+   "foto": "agua",
+   "arte": "mar",
+   "origen": "https://www.madrynahora.com/puerto-madryn/corte-de-agua-para-la-zona-3-plan-verano/"
+  },
+  {
+   "id": "despiste-rotonda-huracan-trelew",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Accidentes",
+   "titulo": "Un auto despistó en la rotonda del acceso sur de Trelew y su conductor salió ileso",
+   "bajada": "El hecho ocurrió el sábado cerca del complejo deportivo del Club Huracán. El joven de 20 años dio negativo en el test de alcoholemia.",
+   "cuerpo": [
+    "Un Volkswagen Vento despistó el sábado al ingresar a la rotonda cercana al complejo deportivo del Club Huracán, en el acceso sur de Trelew, donde confluyen la ruta 7 y la nacional 25, que conduce a Rawson. El auto quedó en un desnivel y costó sacarlo.",
+    "Su único ocupante, un estudiante de 20 años, salió ileso y rechazó asistencia médica. Los daños del vehículo fueron parciales y no graves, según evaluaron las autoridades.",
+    "El conductor atribuyó la pérdida de control al pavimento húmedo por la lluvia caída minutos antes. La prueba de alcoholemia dio negativo."
+   ],
+   "foto": "accidente",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-19-23-7-0-violento-despiste-de-un-auto-en-una-rotonda-de-acceso-a-trelew"
+  },
+  {
+   "id": "comodoro-cierre-agenda-navidena-centro-cultural",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Fiestas",
+   "titulo": "Comodoro cerró su agenda navideña en el Centro Cultural con el teatro y Papá Noel",
+   "bajada": "Familias de distintos barrios llenaron el espacio con música, danza y la obra «Una Navidad en apuros».",
+   "cuerpo": [
+    "Comodoro Rivadavia cerró su cronograma navideño en el Centro Cultural con una gran convocatoria. La propuesta reunió a familias de distintos barrios en una tarde de música, danza y teatro. El intendente Othar Macharashvili y la secretaria de Cultura, Liliana Peralta, compartieron el encuentro.",
+    "El eje fue «Una Navidad en apuros», producción llegada desde Buenos Aires. Antes de la función, los chicos entregaron sus cartitas a Papá Noel, escucharon villancicos de un dúo de piano y violín y del grupo Sembrando Tradiciones, y vieron la muestra de Alas Escuela de Danzas.",
+    "El cierre estuvo a cargo del Desfile Navideño Crisálida, de la Escuela de Modelos de Marina Teiguel. Peralta destacó el acompañamiento de las familias y la calidad artística: «Fue un cierre muy emotivo para los festejos de Navidad»."
+   ],
+   "foto": "fiesta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "escenario",
+   "origen": "https://cholilaonline.ar/2026/12/agenda-navidena-centro-cultural-comodoro-cierre-festivo.html"
+  },
+  {
+   "id": "solsticio-verano-2026-comodoro-luz",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Clima",
+   "titulo": "Comienza el verano: el solsticio será este lunes a las 17:50 y Comodoro tendrá casi 15 horas y 45 minutos de luz",
+   "bajada": "Es el día más largo del año. El SMN anticipa calor por encima de lo normal en el oeste y el sur de la Patagonia.",
+   "cuerpo": [
+    "El verano astronómico comienza este lunes 21 de diciembre a las 17:50, según el calendario del Servicio de Hidrografía Naval. Será el día más largo y la noche más corta del año.",
+    "En Comodoro Rivadavia el sol saldrá cerca de las 05:35 y se pondrá alrededor de las 21:20, con casi 15 horas y 45 minutos de luz: más que en Buenos Aires (14 h 28 min) y menos que en Ushuaia (17 h 20 min). Frente al solsticio de invierno, la diferencia supera las siete horas.",
+    "Con un episodio de El Niño de fuerte a muy fuerte en el Pacífico, el Servicio Meteorológico Nacional anticipa más lluvias en el centro y el norte del país y temperaturas por encima de lo normal en el oeste y el sur de la Patagonia."
+   ],
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "playa",
+   "origen": "https://cholilaonline.ar/2026/12/dia-mas-largo-comodoro-solsticio-el-nino-region.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429143/internacional/otra_derrota_para_trump_el_senado_bloqueo_la_ley_de_defensa_nacional",
-  "https://www.diariojornada.com.ar/429138/internacional/diplomacia_en_llamas_la_disruptiva_politica_internacional_de_milei",
-  "https://www.diariojornada.com.ar/429155/economia/bonificacion_de_impuestos_municipales_en_rawson",
-  "https://www.elchubut.com.ar/nota/2026-12-20-20-12-0-arsenal-supero-a-camioneros-por-penales-y-ascendio-a-primera-nacional",
-  "https://www.elchubut.com.ar/rawson/2026-12-20-17-16-0-los-contribuyentes-pueden-acceder-en-diciembre-a-un-20-de-descuento-en-impuestos-municipales",
-  "https://www.elchubut.com.ar/nota/2026-12-20-15-14-0-river-goleo-a-belgrano-y-se-quedo-con-el-trofeo-de-campeones",
-  "https://www.madrynahora.com/puerto-madryn/de-las-inferiores-a-primera-division-el-emotivo-reconocimiento-a-adriano-martinez/",
-  "https://cholilaonline.ar/2026/12/rawson-20-descuento-impuestos-2027-pago-anticipado-diciembre-cuotas.html",
-  "https://cholilaonline.ar/2026/12/telebingo-extraordinario-navideno-rawson-400-millones.html",
-  "https://cholilaonline.ar/2026/12/el-parque-recreativo-municipal-de-rawson-recibio-a-las-familias-con-artistas-locales-y-actividades.html",
-  "https://cholilaonline.ar/2026/12/papa-noel-rawson-playa-union-magagna-cinco-zonas-horarios-18.html"
+  "https://www.diariojornada.com.ar/429107/politica/de_boca_en_boca_y_satirita",
+  "https://www.diariojornada.com.ar/429128/economia/un_asado_de_cerdo_cuesta_la_mitad_que_uno_de_vaca",
+  "https://www.diariojornada.com.ar/429168/espectaculos/fito_paez_anuncia_una_pausa_en_2027_para_estudiar_direccion_orquestal",
+  "https://www.diariojornada.com.ar/429167/espectaculos/la_emotiva_despedida_de_familiares_amigos_y_publico_a_luis_landriscina",
+  "https://www.elchubut.com.ar/regionales/2026-12-19-23-27-0-escuela-165-despidio-a-sus-egresados",
+  "https://cholilaonline.ar/2026/12/llegaron-los-dolares-de-china-caputo-confirmo-us1-800-millones.html",
+  "https://cholilaonline.ar/2026/12/camiseta-maradona-1981-tevez-descuento-1-2-la-bombonera-rio-ferdinand.html"
  ]
 }
