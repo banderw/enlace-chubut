@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "pirotecnia-cero-comodoro-reunion-abierta",
+   "fecha": "2026-12-20T23:07:04-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: reunión abierta este lunes para debatir la iniciativa Pirotecnia Cero",
+   "bajada": "El bloque Despierta Comodoro convocó a vecinos, profesionales de la salud y proteccionistas a las 10 en el Concejo Deliberante.",
+   "cuerpo": [
+    "El bloque Despierta Comodoro, encabezado por la concejala Gimena Borquez, convocó a una reunión abierta para este lunes 21 de diciembre a las 10 en el Concejo Deliberante, en Pellegrini 776. También podrá seguirse en vivo por YouTube.",
+    "El objetivo es recoger testimonios y propuestas de los vecinos sobre la iniciativa Pirotecnia Cero, a pocos días de Navidad y Año Nuevo, con foco en la salud pública, el bienestar de las familias y el cuidado animal.",
+    "Fueron invitados profesionales de la salud, combatientes de Malvinas, organizaciones de la sociedad civil, proteccionistas y referentes de Padres TEA. Los vecinos podrán hacer preguntas, contar sus experiencias y proponer alternativas de celebración inclusivas.",
+    "Desde el bloque indicaron que los aportes se sistematizarán para alimentar la discusión legislativa sobre el tema en la ciudad."
+   ],
+   "arte": "ciudad",
+   "tema": "Pirotecnia Cero"
+  },
+  {
+   "id": "independiente-esquel-campeon-apertura",
+   "fecha": "2026-12-20T23:07:03-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Independiente de Esquel se consagró campeón del Apertura tras vencer 2-0 a Juventud de Gobernador Costa",
+   "bajada": "El equipo esquelense ganó la final disputada este domingo en Trevelin, con goles de Alexis Rodríguez y Edu Carbone.",
+   "cuerpo": [
+    "Independiente Deportivo de Esquel se proclamó campeón del torneo Apertura al imponerse por 2 a 0 a Juventud de Gobernador Costa en la final jugada este domingo.",
+    "Los goles fueron de Alexis Rodríguez y Edu Carbone. El partido se disputó en el estadio \"El Jardín\", del Club Coronel Fontana de Trevelin.",
+    "El equipo había perdido las dos finales anteriores y esta vez dominó el encuentro con autoridad hasta conseguir el título."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol de Esquel"
+  },
+  {
    "id": "solsticio-verano-2026-comodoro-luz",
    "fecha": "2026-12-20T22:07:29-03:00",
    "sec": "cuenca",
@@ -1331,37 +1362,6 @@
    ],
    "arte": "cancha",
    "tema": "Ascenso a Primera"
-  },
-  {
-   "id": "llego-con-el-viento-teatro-cervantes-trelew",
-   "fecha": "2026-12-19T18:06:36-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Una obra chubutense fue elegida por el Teatro Nacional Cervantes y se estrenará en Trelew",
-   "bajada": "\"Llegó con el viento\", de Dago Merino, se estrenará en septiembre de 2027. En julio habrá audiciones para conformar el elenco.",
-   "cuerpo": [
-    "El Gobierno del Chubut, a través de la Subsecretaría de Cultura, y el Teatro Nacional Cervantes anunciaron el proyecto seleccionado en la convocatoria federal del programa \"TNC Produce en el país\" para la temporada 2027. Es \"Llegó con el viento\", obra escrita y dirigida por Dago Merino.",
-    "El estreno será en septiembre de 2027 en Trelew y, como parte de la producción, en julio se abrirá una convocatoria a audiciones para armar el elenco.",
-    "Por el 20° aniversario del programa, el Cervantes realizó por primera vez tres convocatorias simultáneas de coproducción en Chubut, Entre Ríos y La Rioja, con el objetivo de federalizar las artes escénicas y retomar el trabajo conjunto con provincias que no participaban hace una década.",
-    "La preselección estuvo a cargo de un comité curatorial integrado por Victoria Lerario, Blas ArreseIgor y Carly Bastarrechea, y la decisión final correspondió a la Dirección General del Teatro Nacional Cervantes."
-   ],
-   "arte": "escenario",
-   "tema": "Teatro"
-  },
-  {
-   "id": "gimnasia-olimpico-la-banda-94-73",
-   "fecha": "2026-12-19T18:06:35-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Gimnasia de Comodoro goleó 94-73 a Olímpico de La Banda en la Liga Nacional",
-   "bajada": "El campeón vigente ganó de visitante en Santiago del Estero y llegó a 11 victorias en 14 partidos.",
-   "cuerpo": [
-    "Gimnasia y Esgrima de Comodoro Rivadavia venció este sábado como visitante a Olímpico de La Banda por 94 a 73, por la fase regular de la Liga Nacional de Básquetbol. Con el triunfo, el equipo comodorense alcanzó un récord de 11-3, mientras que el local quedó 7-6.",
-    "El campeón vigente arrancó abajo (15-17 en el primer cuarto), pero reaccionó en el segundo y se fue al descanso arriba, 47-38. Después amplió la ventaja a 64-57 al cierre del tercer parcial y definió con comodidad en el último.",
-    "Marcos Chacón fue la figura con 19 puntos, 7 asistencias y 5 rebotes, y el chileno Sebastián Carrasco aportó 16 puntos y 5 asistencias. En Olímpico, que no contó con el base lesionado Lucas Pérez, el mejor fue Richard Granberry, con 18 puntos y 9 rebotes."
-   ],
-   "arte": "cancha",
-   "tema": "Básquet"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
