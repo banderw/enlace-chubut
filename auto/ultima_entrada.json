@@ -1,105 +1,120 @@
 {
  "notas": [
   {
-   "id": "rawson-turbiedad-rio-chubut-presion",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Turbiedad río Chubut",
-   "titulo": "Rawson podría tener baja presión de agua por la turbiedad del río Chubut",
-   "bajada": "La Cooperativa de Rawson detectó una pluma de turbiedad con valores muy superiores a los habituales tras las últimas lluvias.",
-   "cuerpo": [
-    "La Cooperativa de Rawson informó que la turbiedad del río Chubut puede afectar la potabilización y reducir la presión del agua en algunos sectores de la ciudad.",
-    "Según el Servicio Sanitario, durante la madrugada de este lunes se detectó una importante pluma de turbiedad como consecuencia de las precipitaciones recientes. Los registros superan las 1.000 unidades, cuando lo habitual ronda las 15.",
-    "Por eso se pidió a los vecinos hacer un uso responsable del agua y evitar consumos innecesarios hasta que se normalicen las condiciones."
-   ],
-   "foto": "rio",
-   "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-21-12-13-0-turbiedad-en-el-rio-chubut-podria-registrarse-baja-presion-de-agua-en-algunos-sectores-de-rawson"
-  },
-  {
-   "id": "madryn-roque-saenz-pena-cano-cloacal",
-   "sec": "ultimas",
+   "id": "copa-argentina-2027-deportivo-madryn",
+   "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Servicoop",
-   "titulo": "Puerto Madryn: cortaron la calle Roque Sáenz Peña por la rotura de un caño cloacal",
-   "bajada": "Personal de Servicoop trabaja en el lugar y busca terminar la reparación durante el día.",
+   "tema": "Deportivo Madryn",
+   "titulo": "Copa Argentina 2027: Deportivo Madryn ya está entre los 64 clasificados",
+   "bajada": "El sorteo de los 32avos de final se hará este martes 22 de diciembre, a las 14, en el predio de la AFA en Ezeiza.",
    "cuerpo": [
-    "La calle Roque Sáenz Peña permanece cortada en Puerto Madryn por la rotura de un caño del sistema cloacal, que obligó a personal de Servicoop a intervenir en el sector.",
-    "Los operarios trabajan para detectar el fallo. No hay un tiempo estimado de finalización, aunque el objetivo es terminar hoy mismo.",
-    "Se pide circular con precaución: el tránsito está reducido sobre Roque Sáenz Peña, entre 25 de Mayo y la avenida Roca."
+    "La organización confirmó la lista de los 64 equipos que jugarán la decimoquinta edición de la Copa Argentina. Deportivo Madryn figura entre ellos y representará a la ciudad y a la Patagonia, aunque llega a la competencia como parte del grupo de la Primera Nacional pese a que ya ascendió a la Liga Profesional.",
+    "La edición reunirá a 30 clubes de la Liga Profesional, 15 de la Primera Nacional, cinco de la Primera B Metropolitana, cuatro de la Primera C y diez del Torneo Federal A. Boca Juniors, vigente campeón, abrirá el certamen con un partido cuyo rival se conocerá tras el sorteo.",
+    "La ceremonia será este martes 22 de diciembre desde las 14 en el estadio de futsal del predio de la AFA en Ezeiza, y allí se conocerán los cruces de los 32avos de final, incluido el del Aurinegro."
    ],
-   "foto": null,
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-21-9-19-0-servicoop-trabaja-en-la-reparacion-del-sistema-cloacal"
+   "foto": "futbol",
+   "arte": "cancha",
+   "lugar": "lead",
+   "origen": "https://canal12web.com/los-64-equipos-clasificados-a-la-copa-argentina-2027-deportivo-madryn-ya-conoce-a-sus-posibles-rivales/"
   },
   {
-   "id": "ate-esquel-renuncia-gonzalez",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Gremios",
-   "titulo": "Félix González renunció a la conducción de ATE Esquel tras jubilarse",
-   "bajada": "Mariela Oliva, hasta ahora adjunta, seguirá al frente de la seccional hasta el final del mandato.",
-   "cuerpo": [
-    "Félix González formalizó su renuncia como secretario general de ATE Seccional Esquel porque obtuvo la jubilación, que le impide seguir con la dedicación que exige el cargo.",
-    "En su nota agradeció a la comisión directiva y a los afiliados y anunció que continuará la lucha desde su nuevo lugar como afiliado.",
-    "La seccional le reconoció su liderazgo y trayectoria. La conducción quedará en manos de Mariela Oliva, quien era su adjunta, hasta que termine el mandato, y los lineamientos se mantendrán."
-   ],
-   "foto": null,
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/429209/politica/renuncio_gonzalez_a_la_conduccion_de_ate_esquel"
-  },
-  {
-   "id": "esquel-bromatologia-descargo-lobos",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Bromatología Esquel",
-   "titulo": "El ex coordinador de Bromatología de Esquel apuntó a la secretaria de Gobierno tras su despido",
-   "bajada": "Benjamín Lobos dijo que no participó del operativo sobre un vendedor ambulante y que se le ordenó aumentar inspecciones y decomisos.",
-   "cuerpo": [
-    "Benjamín Lobos, despedido como coordinador de Bromatología de Esquel, hizo un descargo por el procedimiento realizado sobre un vendedor ambulante. Aseguró que no participó de su planificación ni de su ejecución y que las inspectoras actuaron de manera normal.",
-    "Explicó que los vendedores de quesos y salamines habían sido notificados semanas atrás de que la normativa no permite habilitar la venta ambulante a quienes tienen menos de dos años de residencia en la ciudad, salvo excepciones.",
-    "Lobos sostuvo que la orden de aumentar inspecciones y decomisos la dio la secretaria de Gobierno, María Eugenia Estefanía, y se preguntó si Bromatología es \"una oficina de salud o una oficina de recaudación\". Citó mensajes del director general de Inspecciones, Mario Gonzales, como muestra de esa presión."
-   ],
-   "foto": null,
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429207/magazine/el_ex_coordinador_de_bromatologia_rompio_el_silencio_tras_su_despido"
-  },
-  {
-   "id": "playa-union-farmacias-patagonicas-nuevo-local",
-   "sec": "ultimas",
+   "id": "playa-union-temporada-verano-2026-2027",
+   "sec": "turismo",
    "ciudad": "Rawson",
-   "tema": "Playa Unión",
-   "titulo": "Farmacias Patagónicas inauguró un local más grande en Playa Unión",
-   "bajada": "Está en la Doble Trocha y Juan Manuel de Rosas 820 y atenderá de lunes a sábados de 8 a 24.",
+   "tema": "Temporada de verano",
+   "titulo": "Playa Unión inauguró la temporada de verano 2026-2027 con shows y la primera bola del casino",
+   "bajada": "La apertura fue el domingo 20 de diciembre, con la presentación de los guardavidas, espectáculos en el Anfiteatro y el tradicional lanzamiento en Casino Club.",
    "cuerpo": [
-    "Farmacias Patagónicas inauguró este lunes sus nuevas instalaciones en Playa Unión, junto al intendente de Rawson, Damián Biss, y los directivos Pablo Querol y Sergio Amoroso.",
-    "La firma ya tenía un local más chico en la villa balnearia. Querol explicó que se buscó mejorar el servicio para vecinos y turistas. Se conservó todo el personal y ya se sumaron entre tres y cuatro empleados; con el verano podrían incorporarse cinco o seis más.",
-    "La sucursal ofrece los mismos servicios que el resto de la cadena, de lunes a sábados de 8 a 24 horas."
+    "Playa Unión dio inicio oficial a la temporada de verano con una jornada cultural y recreativa. A las 20, en el Anfiteatro, se presentó el cuerpo de guardavidas, encabezado por su jefe, Luis Torres, que mostró la nueva indumentaria, el equipamiento, los sectores de cobertura y las recomendaciones preventivas para quienes visitan la costa.",
+    "Hubo además números artísticos del ballet Suyay Kalén, que representará a Rawson en un festival nacional en Córdoba, junto a Pañuelos al Viento, Laura Palomino y Paso Plan. La música quedó a cargo del grupo Ñara y el cierre, de Noches de Cumbia.",
+    "A las 21, en Casino Club, se hizo el lanzamiento de la primera bola, que fue el negro 22, con la presencia del intendente Damián Biss y otras autoridades. Para esta temporada el casino sumó otra vez mesas de ruleta y blackjack a las tragamonedas.",
+    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, adelantó que el Anfiteatro tendrá actividades los viernes, sábados y domingos durante el verano."
    ],
-   "foto": null,
+   "foto": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "playa",
+   "lugar": "lado",
+   "origen": "https://cholilaonline.ar/2026/12/playa-union-inauguro-la-temporada-de-verano-2026-2027-con-espectaculos-y-el-tradicional-lanzamiento-de-la-primera-bola.html"
+  },
+  {
+   "id": "esquel-taccetta-edificio-ministerio-publico-fiscal",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Política Esquel",
+   "titulo": "Taccetta cuestionó a los concejales que rechazaron ceder un terreno para un edificio del Ministerio Público Fiscal",
+   "bajada": "El intendente de Esquel dijo que la obra implicaba unos 50 puestos de trabajo y que comunicará la decisión a la Justicia federal.",
+   "cuerpo": [
+    "El intendente Matías Taccetta criticó a los concejales de la oposición que votaron en contra de la cesión de un terreno municipal para construir un edificio público destinado a la sede fiscal descentralizada del Ministerio Público Fiscal de la Nación.",
+    "El proyecto contemplaba una construcción de más de 1.000 metros cuadrados. A cambio del lote, la propuesta incluía obras de cordón cuneta y adoquinado. \"Era como cobrarles el terreno\", sostuvo el jefe comunal, que también destacó el impacto económico por los puestos de trabajo y la compra de materiales en la ciudad.",
+    "\"Ahí te das cuenta que priorizan la enemistad, antes que pensar en la gente\", afirmó. Taccetta adelantó que le informará la decisión del Concejo Deliberante a las autoridades del Poder Judicial de la Nación: \"La gente tiene que saberlo\", concluyó."
+   ],
+   "foto": "edificio",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/farmacias-patagonicas-en-playa-union-nuevo-local-horarios.html"
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-21-15-14-0-taccetta-cuestiono-a-los-concejales-que-rechazaron-la-construccion-de-un-edificio-publico-nacional-eran-50-puestos-de-trabajo-para-nuestros-vecinos"
+  },
+  {
+   "id": "trelew-choque-fontana-inmigrantes",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Accidentes",
+   "titulo": "Trelew: fuerte choque entre una combi y un auto en Fontana e Inmigrantes, sin heridos",
+   "bajada": "El impacto ocurrió pasadas las 14.30 de este lunes en una esquina con semáforos.",
+   "cuerpo": [
+    "Una combi Mercedes-Benz Sprinter y un Chevrolet Astra chocaron este lunes por la tarde en la esquina de Fontana e Inmigrantes, en Trelew. El choque ocurrió pasadas las 14.30.",
+    "Según se pudo reconstruir, la combi cruzaba la calle Fontana desde Honduras hacia Inmigrantes cuando impactó contra el lateral izquierdo del automóvil, que giró y quedó orientado en sentido contrario al que circulaba.",
+    "Pese a la violencia del impacto y a los daños, ninguno de los conductores resultó herido. La esquina cuenta con semáforos."
+   ],
+   "foto": "transito",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429215/policiales/fuerte_choque_en_la_esquina_de_siempre"
+  },
+  {
+   "id": "madryn-superluna-navidad-eclipse-patagonia-sky",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Astroturismo",
+   "titulo": "Superluna de Navidad en Punta Cuevas y salida especial para el eclipse anular de febrero",
+   "bajada": "Patagonia Sky organiza una observación gratuita el miércoles 23 de diciembre y una jornada en la Estancia El Pañuelo para el eclipse del 6 de febrero.",
+   "cuerpo": [
+    "La guía de Turismo Nani Pegoraro, de Patagonia Sky, anunció dos convocatorias abiertas. La primera es una observación gratuita de la última Luna llena de 2026, este miércoles 23 de diciembre a las 20:30 en Punta Cuevas, Puerto Madryn. La salida de la Luna está calculada para las 21:12 y habrá un telescopio disponible. Queda sujeta al clima.",
+    "Pegoraro aclaró que, aunque se trata de una Superluna, a simple vista la diferencia de tamaño es mínima. El efecto más lindo suele verse cuando asoma cerca del horizonte, por la llamada ilusión lunar.",
+    "La segunda propuesta es para el sábado 6 de febrero de 2027, cuando habrá un eclipse anular de Sol. En Puerto Madryn se verá de forma parcial; para ver el anillo completo hay que viajar unos 80 kilómetros al norte, hasta la Estancia El Pañuelo, antes de Puerto Lobos. Allí se hará la jornada \"Eclipse en Carnaval\", de 8:30 a 15:30."
+   ],
+   "foto": "eclipse",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "noche",
+   "origen": "https://cholilaonline.ar/2026/12/superluna-de-navidad-y-eclipse-solar-la-agenda-de-patagonia-sky.html"
+  },
+  {
+   "id": "sec-madryn-cancha-de-once",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Clubes",
+   "titulo": "El Club Empleados de Comercio proyecta tener su cancha de once en Puerto Madryn",
+   "bajada": "Lo anticiparon en el cierre de año deportivo del SEC, que reunió a más de 1.000 personas en su camping.",
+   "cuerpo": [
+    "En el tradicional encuentro de fin de año en el Camping SEC, la conducción confirmó que el club avanza con la idea de sumar una cancha de fútbol de once. Lo anticipó Alfredo Béliz: \"Vamos a hacer todas las gestiones posibles para que el Club Empleados de Comercio también tenga su cancha de once en Puerto Madryn\".",
+    "La entidad reúne a unos 2.000 deportistas en siete disciplinas que se practican todo el año. La concreción de la obra dependerá de las gestiones administrativas y de las condiciones necesarias para ejecutarla.",
+    "El secretario general del SEC, Damián Pérez, destacó el trabajo de la comisión directiva, los delegados, los colaboradores y las familias: \"Estamos muy felices, en nombre del gremio y del club, de poder cerrar el año de esta manera\"."
+   ],
+   "foto": "futbolinfantil",
+   "arte": "cancha",
+   "origen": "https://cholilaonline.ar/2026/12/el-sec-proyecta-construir-su-cancha-de-once-en-puerto-madryn.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429201/magazine/se_entregaron_nuevas_tarjetas_de_cuidado_integral_y_ya_reciben_el_beneficio_mas_de_150_jubilados",
-  "https://www.diariojornada.com.ar/429212/politica/kicillof_pidio_al_senado_que_rechace_el_acuerdo_con_estados_unidos",
-  "https://www.adnsur.com.ar/sociedad/comodoro-se-sumo-al-paro-nacional--gremios-se-movilizaron-en-la-rotonda-de-las-rutas-3-y-26_a6b2918298995d9d337fcb395",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-13-45-0-el-banco-del-chubut-brinda-recomendaciones-para-prevenir-estafas-digitales-durante-las-fiestas",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-21-10-16-0-plan-verano-corte-de-agua-para-la-zona-3",
-  "https://www.madrynahora.com/chubut/tragedia-en-la-ruta-40-murio-un-vecino-de-lago-puelo-tras-caer-por-un-barranco/",
-  "https://canal12web.com/el-verano-comienza-este-lunes-en-la-argentina-a-que-hora-sera-el-solsticio-y-como-se-vivira/",
-  "https://canal12web.com/causa-menocchio-el-circuito-de-la-droga-que-conectaba-a-chubut-con-el-norte-argentino/",
-  "https://canal12web.com/el-nino-golpea-al-litoral-miles-de-evacuados-y-preocupacion-por-nuevas-crecidas/",
-  "https://canal12web.com/horoscopo-semanal-la-luna-llena-y-el-solsticio-traen-cambios-emocionales-y-nuevas-decisiones/",
-  "https://cholilaonline.ar/2026/12/causa-menocchio-la-red-narco-que-unia-chubut-con-el-norte-argentino.html",
-  "https://cholilaonline.ar/2026/12/pescadores-varados-en-el-dique-florentino-ameghino-rescate.html",
-  "https://cholilaonline.ar/2026/12/deportivo-madryn-en-primera-preparan-nuevos-operativos-de-seguridad.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6056"
+  "https://www.diariojornada.com.ar/429208/politica/merino_no_se_cobrara_el_sem_dos_meses_y_analizaremos_su_continuidad",
+  "https://www.diariojornada.com.ar/429216/magazine/farmacias_patagonicas_abrio_su_nuevo_local_en_playa_union",
+  "https://www.diariojornada.com.ar/429206/politica/con_milei_tenemos_mas_desempleo_que_durante_la_pandemia",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-10-44-0-hasta-el-momento-comodoro-todavia-no-confirmo-su-adhesion-al-21-de-marzo",
+  "https://www.elchubut.com.ar/regionales/2026-12-20-20-38-0-papa-noel-recorre-hoy-barrios-de-rawson-playa-y-magagna",
+  "https://www.elchubut.com.ar/deportes/2026-12-20-19-48-0-tania-aymin-gallardo-se-consagro-deportista-del-ano-en-la-6ta-fiesta-del-deporte-de-el-maiten",
+  "https://www.madrynahora.com/puerto-madryn/cajas-navidenas-en-puerto-madryn-el-municipio-reforzo-la-asistencia-en-los-barrios-antes-de-las-fiestas/",
+  "https://canal12web.com/luis-garcia-desde-la-intimidad-de-su-hogar-es-maravilloso-ser-parte-de-algo-que-quedara-para-toda-la-vida/",
+  "https://canal12web.com/restricciones-de-agua-varias-localidades-por-alta-turbiedad-en-el-rio-chubut/",
+  "https://canal12web.com/el-gobierno-reordeno-el-presupuesto-recortes-en-programas-de-empleo-y-millones-para-otros-organismos/",
+  "https://cholilaonline.ar/2026/12/voces-orilleras-en-rawson-lanzan-grupo-de-canto-colectivo-femenino.html"
  ]
 }
