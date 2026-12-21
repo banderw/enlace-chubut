@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "trenes-de-carga-apertura-ofertas-privatizacion",
+   "fecha": "2026-12-21T00:06:27-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Se abren las ofertas para privatizar las líneas de trenes de carga Belgrano, San Martín y Urquiza",
+   "bajada": "Más de 20 empresas hicieron consultas sobre los pliegos, pero aún no está claro cuántas presentarán una oferta formal.",
+   "cuerpo": [
+    "Este lunes a las 10 se abren los sobres de la licitación para privatizar las vías y los inmuebles linderos de Belgrano Cargas, San Martín Cargas y Urquiza Cargas. El material rodante y los talleres ferroviarios no están incluidos: el Gobierno decidió licitarlos por separado.",
+    "La mayor incertidumbre pasa por el consorcio que integran AGD, Bunge, Cargill, Louis Dreyfus y la Asociación de Cooperativas Argentinas, el candidato natural por su volumen exportador, que sigue evaluando los números del negocio.",
+    "Un estudio de la Cámara Argentina de Empresas Mineras y la Bolsa de Comercio de Rosario proyecta cerca de 22 millones de toneladas anuales de nueva carga hacia 2035, con 13,2 millones del agro, 4,8 millones de la minería y 3,7 millones de insumos productivos.",
+    "Mientras tanto, el FMI recortó su previsión de ingresos por privatizaciones en el país para 2026-2027, de 4.000 a 2.350 millones de dólares."
+   ],
+   "arte": "tren",
+   "tema": "Trenes de carga"
+  },
+  {
+   "id": "milei-cadena-nacional-22-diciembre",
+   "fecha": "2026-12-21T00:06:26-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Milei hablará por cadena nacional el martes, el día en que Diputados define el Presupuesto 2027",
+   "bajada": "El mensaje de cierre de año será a las 20:30 y coincidirá con el tratamiento final del Presupuesto 2027 y el Súper RIGI en la Cámara baja.",
+   "cuerpo": [
+    "El presidente Javier Milei brindará este martes 22 de diciembre, a las 20:30, una cadena nacional de cierre de año. Desde la Casa Rosada mantienen hermetismo sobre el alcance del discurso, que no superaría los 20 minutos, y no descartan anuncios oficiales.",
+    "El mensaje buscará ordenar el balance de gestión en torno a la desaceleración de la inflación y los avances en el Congreso, aunque la recuperación del empleo y de los ingresos sigue siendo el principal frente pendiente de cara a 2027.",
+    "La cadena coincidirá con el tramo decisivo en Diputados, donde el oficialismo intentará convertir en ley el Presupuesto 2027 y el Súper RIGI, con los cambios introducidos por el Senado."
+   ],
+   "arte": "ciudad",
+   "tema": "Presupuesto 2027"
+  },
+  {
    "id": "pirotecnia-cero-comodoro-reunion-abierta",
    "fecha": "2026-12-20T23:07:04-03:00",
    "sec": "cuenca",
@@ -1331,37 +1362,6 @@
    ],
    "arte": "ciudad",
    "tema": "Mascotas"
-  },
-  {
-   "id": "rawson-clausura-pesquera-allanamiento",
-   "fecha": "2026-12-19T19:06:51-03:00",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "titulo": "Clausuraron un establecimiento pesquero del Puerto de Rawson tras un allanamiento",
-   "bajada": "El procedimiento se hizo en Comodoro Laserre 2500 y se detectaron irregularidades documentales y fallas sanitarias y de seguridad.",
-   "cuerpo": [
-    "Personal de Abasto y Bromatología de la Municipalidad de Rawson participó este sábado de un allanamiento judicial en un establecimiento de Comodoro Laserre 2500, en el Puerto, junto con la Policía del Chubut y la Secretaría de Pesca.",
-    "La coordinadora del área, Johana Araujo, explicó que en una primera inspección el titular no estaba y se negó a permitir el ingreso. La documentación comercial que presentó no acreditaba una habilitación vigente y se labró la infracción.",
-    "Durante el procedimiento judicial se verificaron fallas higiénico-sanitarias y de seguridad para manipular productos pesqueros, además de irregularidades en la documentación de la mercadería. Pesca incautó los productos y Abasto dispuso la clausura.",
-    "Araujo destacó el trabajo articulado entre los organismos, que permitió detectar varios lugares que funcionaban sin habilitación, y aseguró que se seguirá actuando \"en resguardo de la salud pública\"."
-   ],
-   "arte": "mar",
-   "tema": "Puerto de Rawson"
-  },
-  {
-   "id": "madryn-colon-final-vuelta-3-1",
-   "fecha": "2026-12-19T19:06:50-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn se imponía 3 a 1 a Colón en la final de vuelta por el ascenso",
-   "bajada": "Con un gran partido de Nazareno Solís, el Aurinegro se ponía en ventaja en la serie por el segundo ascenso a Primera.",
-   "cuerpo": [
-    "Deportivo Madryn le ganaba 3 a 1 a Colón de Santa Fe en la final de vuelta por el ascenso. Nazareno Solís abrió el marcador a los 40 segundos de juego.",
-    "El goleador sabalero Alan Bonansea igualó a los 34 minutos y, sobre el final del primer tiempo, el visitante Mauro Peinipil fue expulsado.",
-    "En el complemento, otra vez en su primer ataque, Madryn volvió a ponerse arriba: Solís armó la jugada por la izquierda, tiró el centro y Nicolás Thaller marcó en contra. Luis Silba también convirtió para el Aurinegro, que se acerca al sueño de jugar en Primera."
-   ],
-   "arte": "cancha",
-   "tema": "Ascenso a Primera"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
