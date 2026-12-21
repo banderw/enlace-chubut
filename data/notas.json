@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "iglesias-deja-germinal-rawson",
+   "fecha": "2026-12-20T21:06:37-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Andrés Iglesias dejó la dirección técnica de Germinal tras una temporada en el Federal A",
+   "bajada": "El entrenador madrynense anunció su salida con un mensaje de agradecimiento en redes sociales.",
+   "cuerpo": [
+    "Andrés Iglesias se despidió de la dirección técnica del Club Atlético Germinal de Rawson. \"Hoy cierro mi etapa en Germinal. Gracias a Alejandro Yaniez, presidente, por la oportunidad. Siempre agradecido con toda la gente del Verde\", escribió el entrenador.",
+    "Su ciclo duró poco menos de un año: comenzó en febrero de 2026 con la pretemporada para el Torneo Federal A y el cierre competitivo fue el 20 de septiembre. En la fase inicial el equipo jugó 16 partidos, con 4 victorias, 6 empates y 6 derrotas, y terminó quinto entre nueve equipos.",
+    "En la segunda fase Germinal disputó 9 encuentros, con 3 victorias, 4 empates y 2 derrotas, y confirmó su permanencia. Para el próximo Federal A, con fechas tentativas de inicio el 14 y el 21 de marzo, el club tendrá que encarar la competencia con una nueva conducción técnica."
+   ],
+   "arte": "cancha",
+   "tema": "Germinal"
+  },
+  {
+   "id": "pesebre-viviente-catedral-trelew",
+   "fecha": "2026-12-20T21:06:36-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Niños de la Catequesis representaron un pesebre navideño en la Catedral de Trelew",
+   "bajada": "La puesta se hizo el viernes 18 de diciembre a las 20 en las escalinatas del templo, con música en vivo y villancicos.",
+   "cuerpo": [
+    "Las escalinatas de la Catedral de Trelew fueron escenario del Pesebre Navideño protagonizado por los niños y niñas de la Catequesis de la Parroquia María Auxiliadora. La representación recreó el nacimiento de Jesús en Belén, con los chicos vestidos de pastores, ángeles y los personajes del relato, y una escenografía armada para la ocasión.",
+    "La música en vivo acompañó toda la celebración y los participantes y asistentes cantaron juntos villancicos del programa anual de este acto religioso. Integrantes de la comunidad que habitualmente participa de las celebraciones en la Catedral siguieron la actividad.",
+    "Los pesebres vivientes son una de las expresiones tradicionales de la Navidad. En Trelew también se organizaron en la Capilla Nuestra Señora de Fátima, el Hogar de Cristo Virgen Peregrina de Luján, la Capilla Ceferino, la Comunidad Ángela Vallese, la Cuasi Parroquia Jesús Buen Pastor y Santa Teresita."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad"
+  },
+  {
    "id": "rural-bike-virgencita-trelew-cierre",
    "fecha": "2026-12-20T20:06:49-03:00",
    "sec": "deportes",
@@ -1335,36 +1365,6 @@
    "arte": "cancha",
    "gacetilla": true,
    "tema": "Plan Galina"
-  },
-  {
-   "id": "esquel-renuncia-jefe-bromatologia",
-   "fecha": "2026-12-19T15:06:45-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: el intendente pidió la renuncia al jefe de Bromatología tras el operativo a un vendedor ambulante",
-   "bajada": "Matías Taccetta cuestionó la falta de empatía de los agentes y se comunicó con el vendedor; la Provincia investigará el accionar policial.",
-   "cuerpo": [
-    "El intendente de Esquel, Matías Taccetta, pidió la renuncia al responsable del área de Bromatología municipal por el operativo del viernes a la noche frente a un supermercado de la avenida Holdich, cuyo video se viralizó y generó indignación. \"La empatía, el buen trato, el diálogo con el vecino y garantizar la paz social son condición indispensable para quienes nos desempeñamos como servidores públicos\", sostuvo.",
-    "Taccetta habló personalmente con el vendedor, oriundo de Salta y residente en Bariloche. Se acordó devolverle el canasto y sus elementos de trabajo, con autorización de la jueza interviniente. La mercadería seguirá retenida hasta que Bromatología de la Provincia realice los controles sanitarios, previstos para la próxima semana con fecha a confirmar.",
-    "El ministro de Seguridad de Chubut, Héctor Iturrioz, informó al Municipio que se hará una investigación interna sobre el accionar del personal policial. El intendente dijo que no comparte la violencia y que la intención no es impedir que nadie trabaje, sino garantizar que lo haga dentro del marco normativo."
-   ],
-   "arte": "ciudad",
-   "tema": "Venta ambulante"
-  },
-  {
-   "id": "hinchas-madryn-fila-final-colon",
-   "fecha": "2026-12-19T15:06:44-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Cientos de hinchas hacen fila en el predio de Madryn antes de la final con Colón",
-   "bajada": "Comenzó el operativo de seguridad en torno al Club Social y Deportivo Madryn, con tres sectores de control.",
-   "cuerpo": [
-    "Cientos de hinchas con camisetas y banderas se acercaron al predio del Club Social y Deportivo Madryn a la espera de ingresar a la cancha. Personal de Tránsito y de la Policía ya trabaja en la zona.",
-    "El dispositivo se organiza en tres sectores: el interior del campo de juego, los accesos a plateas y tribunas, y las inmediaciones del estadio.",
-    "Se recuerda a quienes lleguen en vehículo que deberán estacionar a unas dos cuadras del predio y completar el trayecto a pie."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
