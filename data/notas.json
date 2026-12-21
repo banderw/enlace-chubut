@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "torres-hogar-dettori-festejo-navideno",
+   "fecha": "2026-12-21T05:06:14-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Torres y Papaiani compartieron el festejo navideño en el Hogar de Adultos Mayores Dettori",
+   "bajada": "El gobernador y la ministra de Desarrollo Humano participaron del cierre de año con residentes, familiares y personal de la institución trelewense.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres y la ministra de Desarrollo Humano, María Florencia Papaiani, participaron del festejo navideño y de cierre de año en el Hogar de Adultos Mayores Pedro Dettori, de Trelew. Compartieron la celebración con los residentes y el personal.",
+    "La actividad generó un espacio de encuentro en vísperas de las fiestas. También estuvieron el subsecretario de Desarrollo Humano, Cristian Aprosoff, y el director provincial de Políticas para Personas Mayores, Jorge Daniel Etchepareborda, además de personal del Banco del Chubut y de la Defensoría.",
+    "Se sumaron familiares de los adultos mayores y de los trabajadores, y durante la jornada se entregaron reconocimientos."
+   ],
+   "arte": "ciudad",
+   "tema": "Gobierno del Chubut",
+   "lugar": "lead"
+  },
+  {
+   "id": "mural-memoria-biblioteca-trevelin",
+   "fecha": "2026-12-21T05:06:13-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trevelin",
+   "titulo": "Trevelin: inauguraron un mural colectivo por la Memoria en la Biblioteca Popular",
+   "bajada": "La obra marcó el cierre de las actividades 2026 de la APDH de Esquel y Trevelin y de la Multisectorial por la Memoria, la Verdad y la Justicia.",
+   "cuerpo": [
+    "Se inauguró un nuevo mural en las instalaciones de la Biblioteca Popular de Trevelin, con la idea de mantener viva la Memoria y fomentar el encuentro comunitario. El diseño fue del artista local «Colo» Myers y la ejecución estuvo a cargo de un trabajo colectivo en el que participaron muchas personas.",
+    "Desde la organización destacaron que se trató de «muchas manos dando vida a una imagen que nos convoca cada vez más al encuentro».",
+    "En la inauguración, la Asamblea Permanente por los Derechos Humanos (APDH) hizo un balance del año: en 2026 se constituyó la Multisectorial por la Memoria, la Verdad y la Justicia, a 50 años del golpe, junto a otros organismos y asociaciones de Esquel y Trevelin, para impulsar acciones conjuntas en ambas ciudades.",
+    "Con esta intervención artística, las organizaciones cerraron una agenda cargada de actividades conmemorativas y de reflexión."
+   ],
+   "arte": "cordillera",
+   "tema": "Derechos Humanos",
+   "lugar": "lado"
+  },
+  {
    "id": "obispo-slaby-mensaje-navidad",
    "fecha": "2026-12-21T04:06:24-03:00",
    "sec": "ultimas",
@@ -183,8 +216,7 @@
     "De cara al próximo ciclo, López Olaciregui planteó reducir los costos de alimentación, encarar proyectos de mediano y largo plazo y promover cultivos como la remolacha forrajera para producir más alimento por hectárea."
    ],
    "arte": "valle",
-   "tema": "Ganadería",
-   "lugar": "lead"
+   "tema": "Ganadería"
   },
   {
    "id": "trenes-de-carga-apertura-ofertas-privatizacion",
@@ -306,8 +338,7 @@
     "A medianoche se abrirán las válvulas para abastecer a la zona 2. Se pidió a la comunidad un uso extremadamente responsable del agua para acelerar la recuperación de los niveles de reserva."
    ],
    "arte": "mar",
-   "tema": "Agua Madryn",
-   "lugar": "lado"
+   "tema": "Agua Madryn"
   },
   {
    "id": "trevelin-elecciones-21-marzo-2027",
@@ -323,8 +354,7 @@
     "La normativa indica que el Tribunal Electoral Provincial tendrá a su cargo la conducción del proceso, con participación del Tribunal Electoral Municipal."
    ],
    "arte": "cordillera",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "puesto-sanitario-las-golondrinas-reabre",
@@ -1335,37 +1365,6 @@
    "tema": "Deporte infantil"
   },
   {
-   "id": "solis-revancha-deportivo-madryn",
-   "fecha": "2026-12-19T22:06:31-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Nazareno Solís, la gran figura del ascenso: \"La cuarta final era la mía\"",
-   "bajada": "El volante de Deportivo Madryn, figura del 3-1 a Colón, contó cómo vivió la revancha tras perder tres finales.",
-   "cuerpo": [
-    "Nazareno Solís fue la gran figura de la final en Abel Sastre, donde Deportivo Madryn selló el ascenso a la Liga Profesional. Para el volante fue una revancha personal: venía de perder tres finales.",
-    "\"Vengo de perder tres finales, la cuarta, esta era. Sentía que esta tenía que ser. Obviamente no iba a ser fácil, pero lo logramos\", expresó. También dijo que \"parecía que había un país entero queriendo que no subamos, y aun así todos subimos\", y lo atribuyó a la unión del grupo.",
-    "Solís destacó el rol del técnico Luis García, que le transmitió confianza desde su llegada: \"En seis meses vas a volar y vamos a ser campeones. No le creí, hasta que me convenció y así fue\". Resumió la tarde como \"soñada\" y \"sufrida en algunos momentos, fue piña por piña\"."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "elecciones-2027-autoridades-de-mesa-inscripcion",
-   "fecha": "2026-12-19T21:06:39-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Abrió la inscripción para ser autoridad de mesa en las elecciones del 21 de marzo",
-   "bajada": "El registro de voluntarios estará habilitado hasta el 22 de enero de 2027 y se completa de forma online.",
-   "cuerpo": [
-    "La Secretaría Electoral Permanente de Chubut convocó a quienes quieran desempeñarse como autoridades de mesa en las elecciones provinciales del 21 de marzo de 2027. El registro, enmarcado en la Resolución 002/2026 del organismo, ya está habilitado y permanecerá abierto hasta el 22 de enero.",
-    "Quienes sean seleccionados recibirán un viático equivalente a un JUS, que se abonará dentro de los 30 días posteriores a los comicios. Los docentes en ejercicio que participen accederán además a un reconocimiento de puntaje.",
-    "Los aspirantes no deben estar afiliados a ningún partido político ni ser candidatos, apoderados o fiscales partidarios, y tienen que completar la capacitación obligatoria. La inscripción se hace en electoralchubut.gob.ar.",
-    "Las elecciones del 21 de marzo marcarán el estreno del nuevo Código Electoral propio de la provincia, que incorpora la Boleta Única de Papel, el debate obligatorio y la paridad de género."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
    "id": "formacion-profesional-cursos-verano-2027",
    "fecha": "2026-11-27T16:12:56-03:00",
    "sec": "ultimas",
@@ -1410,8 +1409,7 @@
     "Las autoridades electas asumirán el 10 de diciembre de 2027 y tendrán mandato hasta el 10 de diciembre de 2031. La decisión se da luego de que el gobernador Ignacio Torres anunciara el 21 de marzo como fecha de las elecciones generales de Chubut, con posibilidad de que los municipios adhieran para unificar calendarios."
    ],
    "arte": "mar",
-   "tema": "Elecciones 2027",
-   "lugar": "especial"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "trelew-concejo-aprueba-tarifaria-2027",
