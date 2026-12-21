@@ -77,6 +77,72 @@
  ],
  "notas": [
   {
+   "id": "vuelco-camioneta-ruta-3-rada-tilly-herradura",
+   "fecha": "2026-12-21T08:06:45-03:00",
+   "sec": "policiales",
+   "ciudad": "Rada Tilly",
+   "titulo": "Un hombre resultó herido al volcar su camioneta en la Ruta 3, cerca de Rada Tilly",
+   "bajada": "El accidente ocurrió el domingo por la tarde frente al barrio La Herradura. El conductor sufrió un traumatismo cervical.",
+   "cuerpo": [
+    "Un hombre resultó herido el domingo, alrededor de las 17, al volcar con su camioneta Chevrolet S10 en la Ruta Nacional 3, frente al barrio La Herradura, cerca de Rada Tilly. Sufrió un traumatismo cervical y fue trasladado al Hospital Regional de Comodoro Rivadavia.",
+    "Cuando llegó la Policía, el conductor estaba consciente junto al vehículo y era asistido por guardavidas y personal de seguridad del barrio. Una ambulancia de EMEC dispuso su traslado.",
+    "Según el personal de seguridad del barrio, la camioneta circulaba de norte a sur a alta velocidad y el conductor habría intentado sobrepasar a otro vehículo y perdió el control al retomar su carril. El informe policial indica que no hubo otros vehículos involucrados.",
+    "Los efectivos recorrieron la zona para identificar cámaras que pudieran haber registrado el hecho."
+   ],
+   "arte": "ruta",
+   "tema": "Ruta 3"
+  },
+  {
+   "id": "camion-gas-chileno-banquina-ruta-40-rio-mayo",
+   "fecha": "2026-12-21T08:06:44-03:00",
+   "sec": "policiales",
+   "ciudad": "Río Mayo",
+   "titulo": "Un camión de gas con patente chilena estuvo a punto de volcar en la Ruta 40, cerca de Río Mayo",
+   "bajada": "La banquina cedió cuando el conductor intentó detenerse a descansar en el sector El Faquico. Maquinaria vial permitió recuperar la unidad.",
+   "cuerpo": [
+    "Cerca de las 22:50 del domingo, un camión de patente chilena destinado al transporte de gas propano quedó peligrosamente inclinado sobre la Ruta Nacional 40, a unos 15 kilómetros de Río Mayo, en el sector El Faquico. Regresaba de Chile sin carga.",
+    "Según las primeras informaciones, el conductor intentó orillar para descansar y la banquina, debilitada por las lluvias de los últimos días, cedió bajo el peso del vehículo.",
+    "Automovilistas dieron aviso y acudieron la Comisaría de Río Mayo, Bomberos Voluntarios y Gendarmería Nacional. Por el tamaño del camión y la inestabilidad del terreno intervino con maquinaria vial personal de una empresa local, que logró estabilizarlo y retirarlo, evitando el vuelco.",
+    "Las lluvias habrían reducido la firmeza de las banquinas en distintos tramos de la Ruta 40, por lo que se pide precaución a los conductores."
+   ],
+   "arte": "ruta",
+   "tema": "Ruta 40"
+  },
+  {
+   "id": "madryn-primera-division-festejos-torres-tapia",
+   "fecha": "2026-12-21T08:06:43-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Torres y Tapia saludaron a Deportivo Madryn por su histórico ascenso a Primera División",
+   "bajada": "El gobernador se sumó a los festejos en la cancha y el presidente de la AFA felicitó al club y a su presidente, Ricardo Sastre.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres estuvo en el partido que le dio a Deportivo Madryn el ascenso a Primera División y se sumó a los festejos en pleno campo de juego, con la camiseta aurinegra. Recorrió las instalaciones del club y se abrazó con Ricardo y Gustavo Sastre.",
+    "«Hoy es un día histórico para Madryn y todos los chubutenses. El primer equipo en llegar a Primera después de 40 años», dijo Torres, y felicitó a jugadores, dirigentes e hinchas.",
+    "El presidente de la AFA, Claudio Tapia, también saludó al club por el ascenso logrado ante Colón. En su cuenta de X envió un abrazo a Ricardo Sastre, a la comisión directiva, al cuerpo técnico, al plantel y a los hinchas, y destacó que el Aurinegro llegó por primera vez en su historia a la máxima categoría.",
+    "El histórico dirigente Alfredo Barragán afirmó que «es algo que lo esperamos mucho tiempo y por fin llegó», y sostuvo que el club seguirá trabajando: «tiempo al tiempo»."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lado"
+  },
+  {
+   "id": "torres-adelanto-nombres-lista-diputados-despierta-chubut",
+   "fecha": "2026-12-21T08:06:42-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Torres adelantó nombres para la lista de diputados de Despierta Chubut y confirmó a Hollmann",
+   "bajada": "El gobernador mencionó a dirigentes que imagina en la futura lista legislativa, mientras este lunes vence el plazo para presentar alianzas electorales.",
+   "cuerpo": [
+    "Este lunes vence el plazo para presentar alianzas electorales en Chubut, el primer cierre formal de un calendario que tendrá su jornada central el 21 de marzo de 2027.",
+    "El gobernador Ignacio Torres mencionó a varios dirigentes que imagina integrando la lista de diputados provinciales de Despierta Chubut: Gustavo Sastre, Damián Biss, Alfredo Béliz y Sebastián Balochi. También confirmó a Daniel Hollmann, actual presidente del bloque oficialista: «Va a estar Hollmann».",
+    "Torres planteó una Legislatura con dirigentes de peso, que combine representación territorial, experiencia de gestión y capacidad de negociación. Quedó abierta la incógnita sobre quién será su compañero de fórmula.",
+    "Mientras tanto, con la fórmula provincial encaminada, el justicialismo discute los lugares de la lista legislativa. En Comodoro Rivadavia ya se lanzan candidatos, pero el intendente Othar Macharashvili mantiene distancia del calendario provincial."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "tetratlon-gaiman-furia-patagonica",
    "fecha": "2026-12-21T07:06:04-03:00",
    "sec": "deportes",
@@ -105,8 +171,7 @@
     "Se sumaron familiares de los adultos mayores y de los trabajadores, y durante la jornada se entregaron reconocimientos."
    ],
    "arte": "ciudad",
-   "tema": "Gobierno del Chubut",
-   "lugar": "lead"
+   "tema": "Gobierno del Chubut"
   },
   {
    "id": "mural-memoria-biblioteca-trevelin",
@@ -1305,65 +1370,6 @@
    ],
    "arte": "mar",
    "tema": "PECOM"
-  },
-  {
-   "id": "conarpesa-rawson-fuga-amoniaco",
-   "fecha": "2026-12-20T00:06:45-03:00",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "titulo": "Fuga de amoníaco en una pesquera de Rawson: evacuaron la planta y hubo personas asistidas",
-   "bajada": "El escape se originó en una fisura de una cámara frigorífica de Conarpesa; los afectados se recuperaron y la empresa prevé retomar la actividad.",
-   "cuerpo": [
-    "Una fuga de gas amoníaco en la planta de Conarpesa en Rawson obligó a evacuar a todo el personal. El jefe de Bomberos Voluntarios, Mariano Izquierdo, explicó que el escape se originó en una pequeña fisura en una de las cámaras frigoríficas. Cuando llegó la primera dotación, la planta ya estaba evacuada, lo que evitó exponer a los operarios.",
-    "Trece bomberos, junto con Policía, Prefectura y personal del Hospital Santa Teresita, trabajaron en el lugar y ventilaron el interior con forzadores de aire. Tres personas con molestias respiratorias fueron trasladadas por precaución y quedaron fuera de peligro.",
-    "La empresa informó que el desperfecto fue solucionado, que una trabajadora con malestar y mareos ya fue dada de alta y que continuará con los controles de seguridad antes de retomar la producción."
-   ],
-   "arte": "mar",
-   "tema": "Puerto de Rawson"
-  },
-  {
-   "id": "pami-deuda-farmacias-chubut",
-   "fecha": "2026-12-20T00:06:44-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Farmacéuticos advierten que la deuda de Pami de cuatro meses complica la provisión de medicamentos",
-   "bajada": "El presidente del Colegio de Farmacéuticos del Chubut, Eduardo Molina, explicó que las droguerías cortan el crédito a los comercios con atrasos.",
-   "cuerpo": [
-    "Eduardo Molina, presidente del Colegio Profesional de Farmacéuticos del Chubut, advirtió que Pami mantiene una deuda de cuatro períodos de pago con las farmacias que atienden a sus afiliados. Dijo que la situación compromete la capacidad financiera de los comercios y empieza a generar dificultades para garantizar los medicamentos.",
-    "Las farmacias deben pagar a las droguerías en plazos de entre 15 y 21 días, mientras que los reintegros de la obra social acumulan meses de demora. «Cuando tenemos un atraso tan significativo, las droguerías nos cortan el crédito», describió. Algunas cobran intereses y, superado cierto límite, dejan de entregar mercadería. Los más afectados son los comercios pequeños, con menos stock y recursos.",
-    "Molina recordó que una deuda anterior se canceló con letras, cuyo pago se concretó aproximadamente en junio, y que en el caso de los pañales para adultos las farmacias esperaron hasta un año para cobrar. Remarcó que el principal riesgo es sanitario."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud"
-  },
-  {
-   "id": "rada-tilly-hidrocarburos-siete-veces",
-   "fecha": "2026-12-20T00:06:43-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly: el mar tiene siete veces más hidrocarburos que el límite permitido",
-   "bajada": "Un análisis de una muestra tomada en la Bajada 20 detectó 2.100 microgramos por litro; la prohibición de ingresar al agua sigue vigente.",
-   "cuerpo": [
-    "La Municipalidad de Rada Tilly colocó un cartel en la playa para advertir que está prohibido ingresar al mar y realizar actividades náuticas. Según el protocolo Q 447421, una muestra tomada en la Bajada 20 arrojó 2.100 microgramos por litro de hidrocarburos totales, siete veces por encima del límite guía de 300.",
-    "El estudio también registró 6.600 microgramos por litro de aceites y materia grasa, con presencia de olor. Otros parámetros, como benceno, tolueno, solventes y metales pesados, siguen en análisis. La restricción se mantendrá hasta nuevo aviso."
-   ],
-   "arte": "playa",
-   "tema": "Incidente PECOM"
-  },
-  {
-   "id": "pecom-sin-directora-sustentabilidad",
-   "fecha": "2026-12-20T00:06:42-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "PECOM no tenía directora de Sustentabilidad desde enero cuando se incendió su planta en Comodoro",
-   "bajada": "La petrolera comunicó a la CNV en enero la renuncia de la responsable del área y no designó reemplazo: sus funciones se repartieron entre otros ejecutivos.",
-   "cuerpo": [
-    "PECOM llevaba once meses sin directora de Sustentabilidad y Excelencia Operacional cuando se produjo el incendio del 2 de diciembre en su planta de tratamientos químicos del Parque Industrial de Comodoro Rivadavia. La vacante se originó con la renuncia de Gretel D'Amico, informada a la Comisión Nacional de Valores el 2 de enero por motivos personales.",
-    "En esa presentación la empresa anunció que no nombraría reemplazante y que repartiría las responsabilidades por una reorganización interna. La Gerencia de Medio Ambiente, a cargo de Marcos Luci, pasó a depender del director de Operaciones de Upstream, Jorge López Kessler. Auditoría y Compliance quedaron bajo la Dirección de Legales, y Excelencia Operativa, Sustentabilidad y Eficiencia se asignaron a Tomás Murray, que responde al gerente general, Horacio Bustillo.",
-    "El incendio provocó un derrame de líquidos que alcanzó el arroyo La Mata y llegó al mar, lo que derivó en restricciones preventivas para ingresar al agua en sectores de Comodoro Rivadavia y Rada Tilly. El Gobierno del Chubut inició un expediente judicial por el hecho."
-   ],
-   "arte": "petroleo",
-   "tema": "Incidente PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
