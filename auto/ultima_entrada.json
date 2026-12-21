@@ -1,120 +1,54 @@
 {
  "notas": [
   {
-   "id": "trelew-restriccion-agua-turbiedad-rio",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Agua Trelew",
-   "titulo": "Trelew restringe el agua potable por la alta turbiedad del río Chubut",
-   "bajada": "Desde el 20 de diciembre el río registra picos de hasta 2.800 UNT en Dolavon, y la Planta N° 2 dejó de producir de manera preventiva.",
+   "id": "paro-cgt-comodoro-uocra-camioneros-rotonda",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Paro nacional",
+   "titulo": "Paro de la CGT: Camioneros y UOCRA se concentraron en la rotonda de las rutas 3 y 26 en Comodoro",
+   "bajada": "Los trabajadores pararon cuatro horas, sin cortar el tránsito, en adhesión a la medida de fuerza nacional de la CGT.",
    "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew informó que la alta turbiedad del río Chubut afecta la producción de agua potable. Los valores habituales rondan las 80 UNT, pero el monitoreo en la zona de Dolavon marca picos de hasta 2.800 unidades, una situación que excede la capacidad normal de las instalaciones.",
-    "Por eso la Planta Potabilizadora N° 2 suspendió su producción de forma preventiva, mientras que la Planta N° 1 sigue funcionando al 70 % de su capacidad, ya que está diseñada para potabilizar con niveles de hasta 1.500 unidades.",
-    "La restricción, con posibles interrupciones puntuales, alcanza en principio a la zona de Chacras, el Parque Industrial y los barrios Progreso, Corradi, Inta, Menfa, Banderitas, Moreira, Costanera, Amaya y Los Pensamientos.",
-    "Se pidió a los vecinos un uso muy racional del agua y cuidar las reservas domiciliarias para sostener la red y abastecer a la mayor cantidad de sectores posible. Las novedades se irán informando durante el día según evolucione la turbiedad."
+    "Trabajadores de Camioneros y de la UOCRA se concentraron este lunes 21 de diciembre en la rotonda que une las rutas nacionales 3 y 26, en Comodoro Rivadavia, como parte del paro nacional convocado por la CGT. La protesta se realizó sin interrumpir el tránsito, con un cese de actividades de cuatro horas desde las 9 y hasta cerca de las 14.",
+    "El secretario general de la UOCRA Comodoro, Raúl \"Conejo\" Silva, explicó que al terminar el reclamo los trabajadores de yacimiento volverían a sus puestos, mientras que el personal de ciudad completaría la jornada. Dijo que la adhesión responde al rechazo al rumbo económico del Gobierno nacional y a sus efectos sobre el empleo y los ingresos.",
+    "Silva sostuvo que la construcción es uno de los sectores más golpeados: \"Apenas arrancó este gobierno paró la obra pública: a nivel nacional perdimos más de 240 mil puestos laborales\". En el plano local, vinculó la crisis con la retracción petrolera y señaló que el gremio tiene más de 1.800 desocupados, una situación que, según afirmó, nunca había vivido desde que está al frente."
    ],
-   "foto": "agua",
+   "foto": "protesta",
+   "arte": "ruta",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "valle",
-   "lugar": "lado",
-   "origen": "https://www.diariojornada.com.ar/429187/magazine/restringen_el_agua_potable_por_altos_niveles_de_turbiedad_en_el_rio"
+   "origen": "https://www.diariojornada.com.ar/429191/politica/paro_nacional_uocra_y_camioneros_se_concentraron_en_la_rotonda_de_las_rutas_3_y_26"
   },
   {
-   "id": "trelew-estacionamiento-medido-gratis-verano",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Temporada de verano",
-   "titulo": "Trelew suspende el cobro del estacionamiento medido desde el 1 de enero",
-   "bajada": "La medida regirá en toda la zona donde funciona el sistema y se evaluará durante enero para definir cuándo se retoma el cobro.",
-   "cuerpo": [
-    "La Municipalidad de Trelew dejará de cobrar el Sistema de Estacionamiento Medido a partir del 1 de enero en toda el área donde funciona. El intendente Gerardo Merino la presentó como parte de las medidas económicas de su gestión, con el objetivo de facilitar el acceso a los comercios del centro e incentivar el consumo local durante el verano.",
-    "El secretario de Gobierno, Mario Romeo, explicó que es una modalidad ya aplicada en años anteriores, aunque no el verano pasado, y que enero y febrero son meses de menor circulación por el receso escolar. Aclaró que la suspensión no tiene fecha de fin definida: en enero se analizará el movimiento y luego el intendente resolverá cuándo se retoma el cobro, con el inicio de clases, previsto para el 22 de febrero, como referencia.",
-    "Mientras dure la suspensión, los trabajadores del servicio tendrán un horario modificado y cumplirán tareas de educación vial para reforzar la concientización sobre las normas de tránsito."
-   ],
-   "foto": "transito",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/desde-enero-no-se-cobrara-el-estacionamiento-medido-en-trelew/"
-  },
-  {
-   "id": "rawson-corte-energia-ruta-a26-martes",
+   "id": "voces-orilleras-canto-colectivo-rawson",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Rawson",
-   "titulo": "Rawson tendrá un corte de energía el martes por la obra de la Ruta A26",
-   "bajada": "Será de 8 a 11 y afectará las Áreas 12 y 13 y el barrio Luis Vernet; la ruta se cortará una hora.",
-   "cuerpo": [
-    "El Servicio Eléctrico de la Cooperativa de Rawson informó que este martes 22 de diciembre habrá un corte de energía de 8 a 11. Alcanzará a las Áreas 12 y 13 y al barrio Luis Vernet, y se hará para energizar la obra Entre Puentes de la Ruta A26.",
-    "Además, en algún momento del corte la Ruta A26 estará interrumpida durante una hora para realizar tareas que requieren el uso de la calzada."
-   ],
-   "foto": "electricidad",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-21-10-13-0-rawson-tendra-un-corte-de-energia-este-martes"
-  },
-  {
-   "id": "dique-ameghino-rescate-pescadores",
-   "sec": "policiales",
-   "ciudad": "Dique Florentino Ameghino",
-   "tema": "Pesca deportiva",
-   "titulo": "Dique Ameghino: buscan a un pescador tras una emergencia con su lancha",
-   "bajada": "Dos hombres quedaron varados cuando la embarcación se quedó sin combustible; uno ya fue hallado y el otro, con una lastimadura, espera ser rescatado.",
-   "cuerpo": [
-    "Dos pescadores que habían salido a navegar en el Dique Florentino Ameghino quedaron en una situación de emergencia cuando la lancha sufrió un desperfecto y se quedó sin combustible. El alerta se recibió alrededor de las 00:50, por el llamado de un hombre de Puerto Madryn, amigo de ambos.",
-    "Uno de ellos logró salir caminando, envió su ubicación y caminó toda la noche. A las 7:15 de este lunes los Bomberos Voluntarios del Dique iniciaron la búsqueda cerca de Campos del Valle y finalmente lo encontraron.",
-    "El segundo permanece en el lago con una lastimadura en una rodilla. Los bomberos tienen su ubicación exacta y las tareas de rescate continúan."
-   ],
-   "foto": "pesca",
-   "arte": "valle",
-   "origen": "https://canal12web.com/desesperada-busqueda-de-un-pescador-en-el-dique-florentino-ameghino/"
-  },
-  {
-   "id": "controles-viales-fin-de-semana-40-alcoholizados",
-   "sec": "policiales",
-   "ciudad": "Provincia",
-   "tema": "Seguridad vial",
-   "titulo": "Chubut controló más de 7.300 vehículos y detectó a 40 conductores alcoholizados",
-   "bajada": "Los operativos del fin de semana incluyeron 4.236 test de alcoholemia, 22 vehículos retenidos y 174 infracciones.",
-   "cuerpo": [
-    "El Ministerio de Seguridad y Justicia desplegó durante el fin de semana controles viales en distintos puntos de la provincia. La Subsecretaría de Seguridad Vial fiscalizó 7.333 vehículos, hizo 4.236 test de alcoholemia y retiró de circulación a 40 conductores alcoholizados. Se retuvieron 22 vehículos y se labraron 174 infracciones.",
-    "Las mayores graduaciones se registraron en Comodoro Rivadavia, con dos casos de 2,88 y 2,72 gramos de alcohol por litro de sangre. Allí se controlaron 1.661 vehículos y se detectaron 20 conductores alcoholizados.",
-    "En Trelew se verificaron 1.264 vehículos y hubo siete casos positivos; en Esquel, 1.641 vehículos y seis positivos; y en la Comarca Andina, 1.185 vehículos y cuatro casos. En Puerto Madryn se controlaron 266 vehículos, con 14 infracciones y 13 rodados retenidos."
-   ],
-   "foto": "transito",
-   "arte": "ruta",
-   "origen": "https://www.madrynahora.com/chubut/chubut-controlo-mas-de-7-300-vehiculos-y-detecto-a-40-conductores-alcoholizados/"
-  },
-  {
-   "id": "zamira-perea-martin-fierro-danza",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
    "tema": "Cultura chubutense",
-   "titulo": "Una bailarina comodorense ganó el Martín Fierro de la Danza 2026",
-   "bajada": "Zamira Perea recibió la estatuilla en el Golden Center de Buenos Aires y fue recibida por la secretaria de Cultura de Comodoro.",
+   "titulo": "Voces Orilleras: convocan en Rawson a mujeres para formar un grupo de canto colectivo",
+   "bajada": "La propuesta de la música Marcela Malén está abierta a mayores de 18 años, sin límite de edad ni experiencia previa.",
    "cuerpo": [
-    "La joven comodorense Zamira Perea se quedó con un Martín Fierro de la Danza 2026, en la ceremonia realizada en diciembre en el Golden Center de la Ciudad de Buenos Aires. El certamen, que cumplió su segunda edición, fue declarado de interés cultural por la capital del país. Para llegar a la final pasó por audiciones mediante el envío de videos; el año anterior había sido ternada sin lograr el premio.",
-    "La secretaria de Cultura de Comodoro, Liliana Peralta, la recibió y destacó su recorrido: \"Detrás de un premio como este hay disciplina, constancia y mucho amor por lo que se hace\".",
-    "Perea contó que baila desde los 4 años y que el reconocimiento representa más de 15 años de esfuerzo. \"Es un logro único para Comodoro y para la provincia\", dijo. Su deseo es seguir participando del evento y encontrar espacios para presentarse en la ciudad."
+    "La música Marcela Malén lanzó en Rawson Voces Orilleras, un espacio de canto colectivo femenino con convocatoria abierta a mujeres mayores de 18 años, sin necesidad de tener experiencia. Contó que la idea la tenía desde hacía muchos años y que finalmente decidió concretarla.",
+    "Explicó que muchas mujeres le dicen que quieren cantar pero les da vergüenza, y que la propuesta busca ofrecerles un entorno de acompañamiento y confianza. Los encuentros incluirán ejercicios de respiración, relajación y movimiento, además de herramientas que ella fue sumando en coros, talleres y seminarios.",
+    "Más de 20 mujeres ya se anotaron, entre ellas algunas con experiencia en dirección coral, y la invitación sigue abierta. El repertorio será principalmente folklórico, con canciones de autoras y compositoras como Violeta Parra, Eladia Blázquez y Teresa Parodi, y temas del repertorio de Mercedes Sosa."
    ],
-   "foto": "teatro",
+   "foto": "musica",
    "arte": "escenario",
-   "origen": "https://cholilaonline.ar/2026/12/martin-fierro-de-la-danza-2026-zamira-perea-comodoro.html",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg"
+   "origen": "https://canal12web.com/voces-orilleras-abre-la-convocatoria-en-rawson-para-formar-un-grupo-de-canto-colectivo-femenino/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429182/policiales/operacion_berlin_75_procesamientos_y__3800_millones_en_embargos",
-  "https://www.diariojornada.com.ar/429189/politica/sastre_y_su_candidatura_quiero_tomar_un_tiempo_y_ser_muy_cauto_con_esa_decision",
-  "https://www.diariojornada.com.ar/429188/economia/el_banco_central_ejecutara_el_swap_con_china_para_pagar_vencimientos",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-21-10-30-0-que-sucedio-durante-la-grabacion-del-programa-de-mirtha-legrand",
-  "https://www.eldiarioweb.com/2026/12/juzgados-de-paz-con-plena-conectividad/",
-  "https://www.eldiarioweb.com/2026/12/la-morosidad-empresarial-crecio-45-y-cheques-rechazados-se-dispararon-casi-87/",
-  "https://www.eldiarioweb.com/2026/12/el-indec-contradice-a-milei/",
-  "https://www.eldiarioweb.com/2026/12/el-pesebre-ensangrentado-de-africa-ante-la-ceguera-del-mundo/",
-  "https://www.madrynahora.com/chubut/el-negocio-narco-desde-la-carcel-de-rawson-cayeron-procesados-el-gusano-menocchio-sus-hijos-y-dos-guardiacarceles-federales/",
-  "https://canal12web.com/la-noche-de-los-comercios-convoco-a-trelew-con-espectaculos-descuentos-y-premios-millonarios/",
-  "https://canal12web.com/deportivo-madryn-conocera-el-martes-el-fixture-de-la-liga-profesional-2027/",
-  "https://cholilaonline.ar/2026/12/incendio-en-una-vivienda-de-rawson-bomberos.html",
-  "https://cholilaonline.ar/2026/12/uuocra-comodoro-raul-silva-1800-desocupados-paro-rutas-3-y-26.html",
-  "https://cholilaonline.ar/2026/12/elecciones-chubut-comodoro-no-adhirio-21-marzo-vencio-plazo.html"
+  "https://www.diariojornada.com.ar/429187/magazine/restringen_el_agua_potable_por_altos_niveles_de_turbiedad_",
+  "https://www.diariojornada.com.ar/429194/magazine/se_metio_en_la_pileta_del_vecino_y_se_re_pico_llego_a_bahia_y_te_cago_a_trompadas",
+  "https://www.diariojornada.com.ar/429185/magazine/messi_le_cuida_el_mango_a_tevez_miami_es_mas_baratin",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-12-3-0-comodoro-rivadavia-no-adhirio-a-las-elecciones-provinciales-del-21-de-marzo-de-2027",
+  "https://www.elchubut.com.ar/trelew/2026-12-21-10-33-0-restriccion-de-agua-potable-en-trelew-por-altos-niveles-de-turbiedad-en-el-rio",
+  "https://www.elchubut.com.ar/trelew/2026-12-21-10-50-0-a-partir-del-1-de-enero-la-municipalidad-de-trelew-no-cobrara-el-estacionamiento-medido",
+  "https://www.elchubut.com.ar/deportes/2026-12-21-11-58-0-una-pasion-heredada-y-un-sueno-hecho-realidad",
+  "https://canal12web.com/restringen-el-suministro-de-agua-potable-en-trelew-que-barrios-seran-afectados/",
+  "https://canal12web.com/operativo-berlin-procesaron-a-75-personas-por-narcotrafico-y-ordenaron-embargos-por-3-800-millones/",
+  "https://canal12web.com/tragedia-en-chubut-una-persona-murio-en-un-siniestro-vial-en-las-golondrinas/",
+  "https://cholilaonline.ar/2026/12/ate-bloqueo-aeropuerto-bariloche-negocia-anac-vuelos-fiestas.html",
+  "https://cholilaonline.ar/2026/12/murio-juan-pablo-baylac-vocero-presidencial-de-la-rua.html",
+  "https://cholilaonline.ar/2026/12/paro-cgt-cruces-puente-pueyrredon-acceso-oeste-crisis-comedores.html",
+  "https://cholilaonline.ar/2026/12/licitacion-amba-i-rigi-repago-1667-millones-tendido-vivorata-plomer.html",
+  "https://noticias.chubut.gob.ar/gacetilla/6054"
  ]
 }
