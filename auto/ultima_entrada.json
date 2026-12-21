@@ -1,31 +1,48 @@
 {
  "notas": [
   {
-   "id": "petroleo-convencional-chubut-cae-inversion-empleo",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Petróleo",
-   "titulo": "Petróleo convencional: la inversión cayó 70% en diez años y preocupa el empleo en Chubut",
-   "bajada": "Un informe del sector advierte que las inversiones en yacimientos maduros se desplomaron entre 2015 y 2025, mientras Cerro Dragón apuesta a un proyecto bajo el RIGI.",
+   "id": "senor-pinguinos-prime-video-cine-ar",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cultura",
+   "titulo": "\"El señor de los pingüinos\", el documental chubutense, ya está en Cine.ar y Prime Video",
+   "bajada": "La película del realizador chubutense Damián Martínez sobre el biólogo Pablo García Borboroglu se puede ver en todo el país por Cine.ar y en cuatro países por Amazon Prime Video.",
    "cuerpo": [
-    "Según un informe de la Cámara de Exploración y Producción de Hidrocarburos, las inversiones convencionales cayeron 70% entre 2015 y 2025, en un contexto de mayores costos operativos y descenso sostenido de los volúmenes. El avance de Vaca Muerta y la concentración de desembolsos en el petróleo no convencional aumentan la inquietud por las cuencas maduras, en particular en Chubut y Santa Cruz.",
-    "El golpe también llega a las arcas provinciales: la recaudación por regalías convencionales, con epicentro en Chubut, Mendoza y Santa Cruz, bajó más de 30% entre 2022 y 2025. En el plano laboral, el segmento convencional concentra el 11% del empleo privado formal de Chubut, y operadoras y referentes del sector advierten que la falta de reinversión o una baja del precio internacional del crudo podrían afectar la continuidad operativa y los puestos de trabajo.",
-    "Pan American Energy busca defender la producción de Cerro Dragón, el mayor yacimiento convencional del país, con unos 4.500 pozos y 75.000 barriles diarios. Su estrategia tiene dos patas: un proyecto bajo el RIGI de USD 1.200 millones para recuperación terciaria, con 100 nuevos pozos e intervención sobre otros 600 existentes, y un plan piloto de USD 250 millones para evaluar reservorios no convencionales en territorio chubutense.",
-    "Aun con esos proyectos en marcha, el futuro de la Cuenca del Golfo San Jorge sigue atado a la llegada de capitales, a la mejora de la ecuación económica en los campos maduros y a la defensa del empleo."
+    "El documental \"El señor de los pingüinos\", dirigido por Damián Martínez, ya está disponible en Cine.ar para todo el territorio argentino y, desde hace unos días, también en Amazon Prime Video en España, Francia, Reino Unido y Estados Unidos.",
+    "La coproducción argentino-neozelandesa dura 63 minutos y acompaña al conservacionista e investigador del CONICET Pablo García Borboroglu, fundador de la ONG Global Penguin Society, por Península Valdés y Nueva Zelanda. El relato combina la observación de fauna con la protección de las 18 especies de pingüinos del planeta.",
+    "El rodaje comenzó en 2021 en la Estancia San Lorenzo, dentro del área protegida Península Valdés, y siguió en Puerto Madryn y Punta Tombo. Contó con el acompañamiento del Gobierno del Chubut, a través de la Subsecretaría de Cultura y el Ministerio de Turismo y Áreas Protegidas, además del INCAA y la Municipalidad de Puerto Madryn.",
+    "Tuvo su estreno mundial en junio de 2024 en la India y el nacional en agosto de 2025 en Buenos Aires, con funciones también en Puerto Madryn y Trelew. Además, recibió menciones en festivales de México y Chile."
    ],
-   "foto": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "petroleo",
-   "origen": "https://cholilaonline.ar/2026/12/petroleo-convencional-chubut-cae-70-inversion-cerro-dragon-rigi-empleo.html"
+   "foto": "pinguinos",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/el-senor-de-los-pinguinos-prime-video-cine-ar-chubut-pablo-garcia-borboroglu.html"
+  },
+  {
+   "id": "ingresos-brutos-mayoristas-chubut-5-5",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Ingresos Brutos",
+   "titulo": "Chubut tiene la alícuota de Ingresos Brutos mayorista más alta del país: 5,5%",
+   "bajada": "Un mapa tributario de la cámara de distribuidores y mayoristas ubica a la provincia al tope del ranking nacional, por encima de las jurisdicciones que cobran 5%.",
+   "cuerpo": [
+    "Según un mapa tributario difundido por la Cámara Argentina de Distribuidores y Autoservicios Mayoristas, Chubut encabeza el ranking nacional de Ingresos Brutos sobre la distribución mayorista, con una alícuota efectiva máxima de 5,5%. El sector sostiene que ese esquema absorbe hasta la mitad del margen comercial de cada operación.",
+    "Detrás aparece un grupo de jurisdicciones con 5%, entre ellas Buenos Aires, la Ciudad de Buenos Aires, Córdoba, Santa Fe, Neuquén y Río Negro. Tierra del Fuego registra 4,72% y, en el otro extremo, San Juan (3,06%), Corrientes (2,73%) y Formosa (2,4%) tienen las cargas más bajas.",
+    "La cámara define a Ingresos Brutos como un tributo distorsivo y acumulativo, porque grava la facturación y no la rentabilidad, y genera un \"efecto cascada\" a medida que el producto pasa por industria, mayorista y minorista. Advirtió que la situación perjudica sobre todo a almacenes, autoservicios independientes y pequeños comercios de barrio.",
+    "El sector reclamó una baja progresiva del impuesto. Un relevamiento del Instituto Argentino de Análisis Fiscal ubicó la carga sobre el comercio mayorista en su máximo en 16 años, con un alza acumulada de 49,6% entre 2010 y 2026."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "banco",
+   "origen": "https://cholilaonline.ar/2026/12/chubut-lidera-ingresos-brutos-mayoristas-con-55-y-golpea-precios.html"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/espectaculos/2026-12-21-0-53-0-fallecio-lance-henriksen-el-actor-de-aliens-y-millennium",
-  "https://www.elchubut.com.ar/regionales/2026-12-20-20-52-0-los-egresados-celebran-sus-logros-en-la-puerta-de-el-chubut",
-  "https://www.elchubut.com.ar/regionales/2026-12-20-20-51-0-martina-se-recibio-de-medica-en-el-italiano",
-  "https://www.elchubut.com.ar/regionales/2026-12-20-20-50-0-agustin-es-profe-de-educacion-fisica",
-  "https://cholilaonline.ar/2026/12/golfo-san-matias-proyectos-energeticos-exigiran-servicios-25-anos.html",
-  "https://cholilaonline.ar/2026/12/record-petrolero-argentina-2026-millon-barriles-vaca-muerta.html",
-  "https://cholilaonline.ar/2026/12/paro-lunes-21-ate-24-horas-cgt-cuatro-horas-interna-sindical.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-20-20-49-0-nueva-enfermera-en-trelew",
+  "https://www.elchubut.com.ar/regionales/2026-12-20-20-48-0-jenifer-y-tatiana-ya-son-profes",
+  "https://www.elchubut.com.ar/regionales/2026-12-20-20-48-0-yasmin-munoz-celebro-en-el-chubut-su-titulo-de-profesora-de-artes-visuales",
+  "https://www.elchubut.com.ar/regionales/2026-12-20-20-47-0-una-abogada-en-la-familia-se-recibio-valentina",
+  "https://cholilaonline.ar/2026/12/chubut-impulsa-la-construccion-de-universidades-mas-inclusivas.html",
+  "https://cholilaonline.ar/2026/12/la-cgt-defendio-el-paro-y-confirmo-reunion-con-sandra-pettovello.html"
  ]
 }

@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "ingresos-brutos-mayoristas-chubut-5-5",
+   "fecha": "2026-12-21T03:06:27-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Chubut tiene la alícuota de Ingresos Brutos mayorista más alta del país: 5,5%",
+   "bajada": "Un mapa tributario de la cámara de distribuidores y mayoristas ubica a la provincia al tope del ranking nacional, por encima de las jurisdicciones que cobran 5%.",
+   "cuerpo": [
+    "Según un mapa tributario difundido por la Cámara Argentina de Distribuidores y Autoservicios Mayoristas, Chubut encabeza el ranking nacional de Ingresos Brutos sobre la distribución mayorista, con una alícuota efectiva máxima de 5,5%. El sector sostiene que ese esquema absorbe hasta la mitad del margen comercial de cada operación.",
+    "Detrás aparece un grupo de jurisdicciones con 5%, entre ellas Buenos Aires, la Ciudad de Buenos Aires, Córdoba, Santa Fe, Neuquén y Río Negro. Tierra del Fuego registra 4,72% y, en el otro extremo, San Juan (3,06%), Corrientes (2,73%) y Formosa (2,4%) tienen las cargas más bajas.",
+    "La cámara define a Ingresos Brutos como un tributo distorsivo y acumulativo, porque grava la facturación y no la rentabilidad, y genera un \"efecto cascada\" a medida que el producto pasa por industria, mayorista y minorista. Advirtió que la situación perjudica sobre todo a almacenes, autoservicios independientes y pequeños comercios de barrio.",
+    "El sector reclamó una baja progresiva del impuesto. Un relevamiento del Instituto Argentino de Análisis Fiscal ubicó la carga sobre el comercio mayorista en su máximo en 16 años, con un alza acumulada de 49,6% entre 2010 y 2026."
+   ],
+   "arte": "banco",
+   "tema": "Ingresos Brutos"
+  },
+  {
+   "id": "senor-pinguinos-prime-video-cine-ar",
+   "fecha": "2026-12-21T03:06:26-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "\"El señor de los pingüinos\", el documental chubutense, ya está en Cine.ar y Prime Video",
+   "bajada": "La película del realizador chubutense Damián Martínez sobre el biólogo Pablo García Borboroglu se puede ver en todo el país por Cine.ar y en cuatro países por Amazon Prime Video.",
+   "cuerpo": [
+    "El documental \"El señor de los pingüinos\", dirigido por Damián Martínez, ya está disponible en Cine.ar para todo el territorio argentino y, desde hace unos días, también en Amazon Prime Video en España, Francia, Reino Unido y Estados Unidos.",
+    "La coproducción argentino-neozelandesa dura 63 minutos y acompaña al conservacionista e investigador del CONICET Pablo García Borboroglu, fundador de la ONG Global Penguin Society, por Península Valdés y Nueva Zelanda. El relato combina la observación de fauna con la protección de las 18 especies de pingüinos del planeta.",
+    "El rodaje comenzó en 2021 en la Estancia San Lorenzo, dentro del área protegida Península Valdés, y siguió en Puerto Madryn y Punta Tombo. Contó con el acompañamiento del Gobierno del Chubut, a través de la Subsecretaría de Cultura y el Ministerio de Turismo y Áreas Protegidas, además del INCAA y la Municipalidad de Puerto Madryn.",
+    "Tuvo su estreno mundial en junio de 2024 en la India y el nacional en agosto de 2025 en Buenos Aires, con funciones también en Puerto Madryn y Trelew. Además, recibió menciones en festivales de México y Chile."
+   ],
+   "arte": "mar",
+   "tema": "Cultura"
+  },
+  {
    "id": "petroleo-convencional-chubut-cae-inversion-empleo",
    "fecha": "2026-12-21T02:06:41-03:00",
    "sec": "politica",
@@ -1333,36 +1365,6 @@
    ],
    "arte": "cancha",
    "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "controles-viales-esquel-trevelin-fiestas",
-   "fecha": "2026-12-19T20:06:55-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel y Trevelin tendrán controles viales sorpresivos en Navidad y Año Nuevo",
-   "bajada": "Los operativos se harán el 24, 25 y 31 de diciembre y el 1.º de enero, con puestos rotativos y test de alcoholemia.",
-   "cuerpo": [
-    "La policía de Esquel y Trevelin prepara un operativo de seguridad vial para las fiestas, con puestos rotativos y sorpresivos los días 24, 25 y 31 de diciembre y el 1.º de enero. Participarán la Unidad Regional, dependencias policiales y personal de Tránsito municipal.",
-    "El comisario Gabriel Miranda explicó que la base de Esquel cuenta con nueve efectivos y seis preventores, encargados de los tests de alcoholemia. Los controles no tendrán puntos fijos.",
-    "Se exigirá licencia de conducir vigente para la categoría, cédula de identificación del vehículo y seguro vigente. La documentación digital solo será válida si se muestra dentro de la aplicación Mi Argentina, no con fotos ni capturas. Quien maneje un vehículo que no esté a su nombre deberá llevar la cédula física, porque la versión digital suele no figurar para terceros."
-   ],
-   "arte": "ruta",
-   "tema": "Fiestas"
-  },
-  {
-   "id": "campo-de-rosales-rawson-brisa-de-mar",
-   "fecha": "2026-12-19T20:06:54-03:00",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "titulo": "Rawson estrenó un campo con 413 rosales, el rosedal más grande de la provincia",
-   "bajada": "El nuevo paseo, impulsado por el vivero Brisa de Mar, suma una propuesta turística para la capital chubutense.",
-   "cuerpo": [
-    "Rawson inauguró un campo de rosales con 413 plantas, pensado como espacio para conectar con la naturaleza y disfrutar de los colores y aromas de las rosas. Participaron del acto el secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, el gerente general del Ente Mixto Rawson Turístico, Federico Simboli, y la directora de Costera, Mariela Saibene.",
-    "El dueño del vivero, John Williams, recordó que la idea nació hace nueve años y destacó que todos los ejemplares son rosales de la variedad Rosauer. También agradeció a sus clientes y al Municipio, que compra plantas en el vivero desde hace años.",
-    "Simboli señaló que \"en Chubut no hay un rosedal tan grande como este\" y que el Ente acompañará la experiencia para posicionarla a nivel nacional. La Municipalidad de Rawson respalda la iniciativa como parte de la ampliación de la oferta turística local."
-   ],
-   "arte": "valle",
-   "tema": "Turismo Rawson"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
