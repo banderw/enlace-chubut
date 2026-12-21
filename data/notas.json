@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "obispo-slaby-mensaje-navidad",
+   "fecha": "2026-12-21T04:06:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "El obispo de Esquel llamó a vivir la Navidad con solidaridad y agradeció la ayuda comunitaria",
+   "bajada": "José Slaby difundió su saludo navideño junto a referentes de Cáritas Esquel y convocó a celebrar «con esperanza y compromiso solidario».",
+   "cuerpo": [
+    "A pocos días de la Nochebuena, el obispo de la Prelatura de Esquel, José Slaby, dio a conocer su mensaje en una rueda de prensa con la participación de referentes de Cáritas Esquel. Definió la fecha como un momento significativo y emocional del calendario cristiano y deseó que la presencia de Jesús llene de paz, amor, felicidad y esperanza los hogares.",
+    "Slaby vinculó el sentido religioso de la Navidad con la respuesta social ante las dificultades cotidianas y remarcó el trabajo solidario en el territorio, incluida la ayuda recibida de distintos supermercados y empresas.",
+    "Para cerrar, pidió que «la luz del niño Jesús ilumine nuestros días» y extendió su deseo de feliz Navidad a toda la comunidad."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad"
+  },
+  {
+   "id": "esquel-trevelin-acuerdo-planta-residuos",
+   "fecha": "2026-12-21T04:06:23-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: un concejal celebró el acuerdo con Trevelin por la planta de residuos y pidió regular Uber",
+   "bajada": "El concejal Rafael Crea del Blanco valoró el entendimiento alcanzado entre ambos municipios ante el Superior Tribunal de Justicia por el funcionamiento y el financiamiento de la planta.",
+   "cuerpo": [
+    "El edil de Juntos por el Cambio recordó las tensiones que se vivieron en el recinto cuando se debatió la ordenanza, en junio pasado. Según planteó, Trevelin terminó pidiendo al Superior Tribunal de Justicia que interviniera para llegar a un acuerdo con Esquel.",
+    "Crea del Blanco defendió los alcances económicos de la medida aprobada: dijo que gracias a esa ordenanza se pudo derogar el acuerdo marco anterior y lograr que Trevelin pague lo que le corresponde por el tratamiento de sus residuos, el 20% de la planta.",
+    "El concejal también cuestionó a los bloques minoritarios y pidió avanzar con la regulación del servicio de Uber en la ciudad."
+   ],
+   "arte": "ciudad",
+   "tema": "Residuos Esquel"
+  },
+  {
    "id": "ingresos-brutos-mayoristas-chubut-5-5",
    "fecha": "2026-12-21T03:06:27-03:00",
    "sec": "politica",
@@ -1334,37 +1364,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "lengua-de-senas-rawson-cierre-curso",
-   "fecha": "2026-12-19T21:06:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Ocho alumnos completaron el curso de Lengua de Señas en Rawson",
-   "bajada": "La capacitación, organizada por la Asociación de Sordos Chubutenses con acompañamiento del Municipio, cerró su cuarta edición.",
-   "cuerpo": [
-    "Este viernes se realizó el cierre de la cuarta edición del curso de Lengua de Señas en el Salón Multimedios del Complejo de Escuelas Especiales de Rawson. La capacitación fue organizada por la Asociación de Sordos Chubutenses, a cargo de Marilín Rodríguez, con el acompañamiento de la Municipalidad.",
-    "En representación del Municipio estuvo la directora general de Acción Educativa, Formal y No Formal, Gabriela Locaso, quien valoró el trabajo de la institución. \"Desde la Municipalidad siempre acompañamos estos cursos, proyectos y capacitaciones que hacen a la inclusión y a seguir derribando barreras, en este caso, las de la comunicación\", expresó.",
-    "El curso cerró una instancia de aprendizaje centrada no solo en incorporar una nueva forma de comunicación, sino también en generar mayor conciencia sobre accesibilidad e inclusión."
-   ],
-   "arte": "escuela",
-   "tema": "Inclusión"
-  },
-  {
-   "id": "liga-profesional-2027-fecha-inicio-madryn",
-   "fecha": "2026-12-19T21:06:37-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Liga Profesional 2027 arranca el 24 de enero y Deportivo Madryn ya espera su debut",
-   "bajada": "Tras el ascenso, el Aurinegro tendrá poco tiempo para prepararse para su estreno en la máxima categoría, con un torneo de 30 equipos todos contra todos.",
-   "cuerpo": [
-    "Deportivo Madryn logró el ascenso a Primera División después de 50 años de espera para el fútbol chubutense, y deberá preparar rápido el desafío más importante de sus 102 años de historia: el estreno en la máxima categoría.",
-    "La Liga Profesional 2027 comenzará el fin de semana del domingo 24 de enero con un nuevo formato: los 30 equipos jugarán todos contra todos. Las primeras 15 fechas corresponderán al Apertura y las 15 restantes al Clausura, y en ambos cortes habrá playoffs para definir campeones. El acumulado servirá para determinar al ganador de la Tabla Anual y a los clasificados a copas internacionales.",
-    "El Apertura se jugará del 24 de enero al 6 de junio y el Clausura, del 4 de julio al 12 de diciembre. Se mantendrán dos descensos a la Primera Nacional: uno por menor puntaje en la tabla anual y otro por promedio.",
-    "El sorteo del fixture está programado para el martes 22 de diciembre, a las 11, en el predio Lionel Andrés Messi de Ezeiza, donde también se sortearán la Copa Argentina y las categorías de ascenso."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
