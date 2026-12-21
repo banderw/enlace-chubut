@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "tetratlon-gaiman-furia-patagonica",
+   "fecha": "2026-12-21T07:06:04-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Furia Patagónica se quedó con el tetratlón disputado en Gaiman",
+   "bajada": "La competencia combinó natación, ciclismo, canotaje y pedestrismo, y fue organizada por entidades deportivas locales.",
+   "cuerpo": [
+    "Con una jornada ideal para el deporte al aire libre, Gaiman fue sede del tetratlón organizado por el Camwy Kayac, la Unión de Atletismo de Gaiman, la Agrupación Las Nutrias y la Unión de Ciclismo de Montaña de Gaiman.",
+    "La prueba se desarrolló en cuatro etapas consecutivas: natación, ciclismo, canotaje y, para cerrar, pedestrismo.",
+    "En la categoría élite masculina ganó el equipo Furia Patagónica, con un tiempo de 1h 03'45\". Detrás quedaron Los Flores (1h 07'14\") y Los Fugitivos (1h 07'50\"). Entre las damas élite se impuso «Las 4 Elementos», con 1h 15'40\".",
+    "En élite mixto, el primer puesto fue para Los Pro 2026 (1h 10'02\"), seguidos por Los Indecisos y Perfecto Desconocido."
+   ],
+   "arte": "valle",
+   "tema": "Deportes"
+  },
+  {
    "id": "torres-hogar-dettori-festejo-navideno",
    "fecha": "2026-12-21T05:06:14-03:00",
    "sec": "ultimas",
@@ -1348,21 +1364,6 @@
    ],
    "arte": "petroleo",
    "tema": "Incidente PECOM"
-  },
-  {
-   "id": "laterito-comodoro-cierre-techo-laprida",
-   "fecha": "2026-12-19T22:06:32-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Cerró el Laterito en Comodoro con casi mil chicos y el anuncio de un techo para el playón de Laprida",
-   "bajada": "La 11.ª edición del torneo infantil reunió a 97 equipos de unos 27 clubes. El intendente adelantó que el proyecto para techar el playón de Laprida está listo.",
-   "cuerpo": [
-    "Este sábado se hizo el cierre y la entrega de premios de la 11.ª edición del torneo infantil Laterito, que empezó el 3 de octubre y organiza el Club Deportivo Las Latas junto con la Municipalidad de Comodoro Rivadavia, a través de Comodoro Deportes. Participaron cerca de mil chicos de las categorías 2014 a 2021, en 97 equipos de unos 27 clubes de zona norte y zona sur.",
-    "Del acto participaron el intendente Othar Macharashvili, el secretario de Ordenamiento Territorial Bruno Hernández y el diputado provincial Gustavo Fita, además de los organizadores Omar Carrizo y Félix Cotognini, fundador del club.",
-    "Macharashvili destacó la continuidad del certamen como espacio de encuentro y semillero para clubes y ligas, y anunció que ya está listo el proyecto para techar el playón de Laprida. La meta es montar la estructura en 2027 y completar el espacio, con vestuarios y sanitarios, en 2028, ya que el gimnasio actual, alquilado al Obispado, no tiene capacidad suficiente."
-   ],
-   "arte": "cancha",
-   "tema": "Deporte infantil"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
