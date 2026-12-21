@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "lla-chubut-internas-10-enero",
+   "fecha": "2026-12-21T01:07:24-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "La Libertad Avanza convocó a internas en Chubut para el 10 de enero",
+   "bajada": "El partido definirá sus candidaturas para las elecciones provinciales del 21 de marzo de 2027 en una votación interna el domingo 10 de enero.",
+   "cuerpo": [
+    "La Libertad Avanza de Chubut formalizó la convocatoria a elecciones internas partidarias para el domingo 10 de enero de 2027. La medida fue oficializada por el Consejo Provincial a través de la Resolución Nº 02/2026.",
+    "El objetivo es seleccionar las candidaturas propias que representarán al partido en los comicios provinciales del 21 de marzo. Las internas abarcarán las categorías y cargos que fija el decreto provincial y en los que la agrupación resuelva competir. En los municipios, las candidaturas locales se definirán según las convocatorias que disponga cada localidad.",
+    "La Junta Electoral Partidaria dará a conocer próximamente el reglamento, el detalle de cargos y jurisdicciones y los plazos para presentar listas. La convocatoria lleva la firma del presidente del Consejo Provincial, César Hernán Treffinger, y de la apoderada del espacio, Vanesa Elizabeth Nieva."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "virch-engorde-bovino-caida-hacienda",
+   "fecha": "2026-12-21T01:07:23-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "El engorde bovino del Valle Inferior cierra 2026 con una caída de hasta 20% en el ingreso de hacienda",
+   "bajada": "Este año entraron entre 80.000 y 85.000 animales al Valle Inferior del Río Chubut, lejos de los 110.000 de hace tres años, por los costos del alimento y la competencia de Río Negro.",
+   "cuerpo": [
+    "Fernando López Olaciregui, titular del Clúster Bovino regional, explicó que el engorde en el Valle Inferior del Río Chubut atraviesa un escenario muy complejo. El volumen de animales que llegó a la zona bajó a un rango de entre 80.000 y 85.000 cabezas, mientras que el pico había sido de 110.000 tres años atrás.",
+    "El principal factor es el costo de la alimentación: el Valle produce solo cerca del 40% del alimento que consume la hacienda, sobre todo pasto y alfalfa. El 60% restante llega de otras provincias, con un flete que representa entre el 30% y el 35% del costo por tonelada. Eso deja en desventaja a los productores frente a los valles de Río Negro, donde hay maíz local y más infraestructura de riego, lo que les permite pagar mejores precios por la invernada.",
+    "A esto se suman el levantamiento de la barrera sanitaria, que permitió el ingreso de carne y cortes con hueso a precios competitivos, y el estancamiento de los valores de venta, que no suben desde hace 7 u 8 meses. Los productores chicos dejaron de encerrar ganado y se volcaron al forraje o a la producción ovina, por lo que la hacienda se concentra en establecimientos más grandes.",
+    "De cara al próximo ciclo, López Olaciregui planteó reducir los costos de alimentación, encarar proyectos de mediano y largo plazo y promover cultivos como la remolacha forrajera para producir más alimento por hectárea."
+   ],
+   "arte": "valle",
+   "tema": "Ganadería",
+   "lugar": "lead"
+  },
+  {
    "id": "trenes-de-carga-apertura-ofertas-privatizacion",
    "fecha": "2026-12-21T00:06:27-03:00",
    "sec": "nacionales",
@@ -229,8 +261,7 @@
     "Para acceder a las consultas, los vecinos deberán presentarse con su DNI para empadronarse y gestionar los turnos. Por ahora, el único canal de comunicación habilitado es el teléfono fijo 447-1232."
    ],
    "arte": "valle",
-   "tema": "Salud",
-   "lugar": "lead"
+   "tema": "Salud"
   },
   {
    "id": "iglesias-deja-germinal-rawson",
@@ -1332,36 +1363,6 @@
    ],
    "arte": "cancha",
    "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "issys-certificado-escolaridad-2026",
-   "fecha": "2026-12-19T19:06:53-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Jubilados y pensionados del Chubut deben presentar el certificado de escolaridad 2026",
-   "bajada": "El ISSyS habilitó la recepción por correo electrónico o de manera presencial para quienes cobran asignaciones familiares.",
-   "cuerpo": [
-    "El Instituto de Seguridad Social y Seguros del Chubut (ISSyS) recordó que ya recibe los certificados de finalización de escolaridad del ciclo lectivo 2026 de los hijos o menores bajo tutela por los que se perciben asignaciones familiares.",
-    "Se pueden enviar a sueldos_jub@issys.gov.ar, indicando en el asunto el número de beneficio o el DNI sin puntos y adjuntando el certificado emitido por la escuela. Es útil para quienes viven fuera de la provincia o no pueden acercarse a las oficinas.",
-    "Quienes prefieran pueden entregar el certificado en papel en la delegación del ISSyS más cercana a su domicilio."
-   ],
-   "arte": "banco",
-   "tema": "ISSyS"
-  },
-  {
-   "id": "rawson-ambiente-barrio-castraciones",
-   "fecha": "2026-12-19T19:06:52-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "\"Ambiente va a tu barrio\" cerró el año en Rawson con más de 50 castraciones y 60 vacunas",
-   "bajada": "La última edición del programa municipal se hizo en el barrio 120 Viviendas del Área 21.",
-   "cuerpo": [
-    "El programa municipal \"Ambiente va a tu barrio\" cerró su edición anual en el barrio 120 Viviendas del Área 21 de Rawson, con más de 50 castraciones y 60 vacunas antirrábicas gratuitas durante el viernes y el sábado.",
-    "El operativo incluyó atención veterinaria en el quirófano móvil, limpieza y desmalezado, volquetes para residuos, recorridas de inspectores ambientales, el punto limpio móvil y una feria itinerante.",
-    "El secretario de Ambiente, Miguel Larrauri, calificó el balance como \"sumamente positivo\" y destacó el trabajo con la Asociación Vecinal. La concejal Norma Medina entregó la declaración de interés municipal a la feria."
-   ],
-   "arte": "ciudad",
-   "tema": "Mascotas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
