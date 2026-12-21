@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "petroleo-convencional-chubut-cae-inversion-empleo",
+   "fecha": "2026-12-21T02:06:41-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Petróleo convencional: la inversión cayó 70% en diez años y preocupa el empleo en Chubut",
+   "bajada": "Un informe del sector advierte que las inversiones en yacimientos maduros se desplomaron entre 2015 y 2025, mientras Cerro Dragón apuesta a un proyecto bajo el RIGI.",
+   "cuerpo": [
+    "Según un informe de la Cámara de Exploración y Producción de Hidrocarburos, las inversiones convencionales cayeron 70% entre 2015 y 2025, en un contexto de mayores costos operativos y descenso sostenido de los volúmenes. El avance de Vaca Muerta y la concentración de desembolsos en el petróleo no convencional aumentan la inquietud por las cuencas maduras, en particular en Chubut y Santa Cruz.",
+    "El golpe también llega a las arcas provinciales: la recaudación por regalías convencionales, con epicentro en Chubut, Mendoza y Santa Cruz, bajó más de 30% entre 2022 y 2025. En el plano laboral, el segmento convencional concentra el 11% del empleo privado formal de Chubut, y operadoras y referentes del sector advierten que la falta de reinversión o una baja del precio internacional del crudo podrían afectar la continuidad operativa y los puestos de trabajo.",
+    "Pan American Energy busca defender la producción de Cerro Dragón, el mayor yacimiento convencional del país, con unos 4.500 pozos y 75.000 barriles diarios. Su estrategia tiene dos patas: un proyecto bajo el RIGI de USD 1.200 millones para recuperación terciaria, con 100 nuevos pozos e intervención sobre otros 600 existentes, y un plan piloto de USD 250 millones para evaluar reservorios no convencionales en territorio chubutense.",
+    "Aun con esos proyectos en marcha, el futuro de la Cuenca del Golfo San Jorge sigue atado a la llegada de capitales, a la mejora de la ecuación económica en los campos maduros y a la defensa del empleo."
+   ],
+   "arte": "petroleo",
+   "tema": "Petróleo"
+  },
+  {
    "id": "lla-chubut-internas-10-enero",
    "fecha": "2026-12-21T01:07:24-03:00",
    "sec": "politica",
@@ -1347,22 +1363,6 @@
    ],
    "arte": "valle",
    "tema": "Turismo Rawson"
-  },
-  {
-   "id": "deportivo-madryn-ascenso-primera-division",
-   "fecha": "2026-12-19T20:06:53-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Histórico: Deportivo Madryn venció 3-2 a Colón y ascendió por primera vez a Primera División",
-   "bajada": "El Aurinegro ganó la revancha en el Abel Sastre, selló un global de 4-3 y jugará en la Liga Profesional 2027.",
-   "cuerpo": [
-    "Deportivo Madryn superó a Colón de Santa Fe por 3 a 2 en un estadio Abel Sastre colmado, por la final de vuelta del Reducido de la Primera Nacional, y consiguió el segundo ascenso a la Liga Profesional. Con el 1-1 de la ida, el global quedó 4-3 y el club jugará por primera vez en la máxima categoría del fútbol argentino.",
-    "El equipo dirigido por Luis García golpeó apenas comenzó el partido: Nazareno Solís convirtió el 1-0 en el primer minuto. Colón lo igualó a los 35 minutos con un gol de Alan Bonansea, tras una falla defensiva local, y antes del descanso quedó con diez por la expulsión de Mauro Peinipil.",
-    "En el complemento, Madryn aprovechó su ventaja numérica. A los 7 minutos, un centro de Solís terminó en el arco propio por una desviación de Nicolás Thaller, y a los 16 Luis Silba estiró la diferencia a 3-1. Julián Marcioni descontó para los santafesinos, pero el local sostuvo el resultado hasta el final y estalló la fiesta en las tribunas.",
-    "El ascenso pone a Puerto Madryn por primera vez en la élite del fútbol nacional y devuelve a Chubut a Primera División, un hito para todo el deporte provincial. Se espera que la presencia de los clubes más importantes del país en la ciudad tenga impacto en el turismo y la economía local."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
