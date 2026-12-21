@@ -1,86 +1,103 @@
 {
  "notas": [
   {
-   "id": "comodoro-no-adhirio-elecciones-provinciales-marzo",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Elecciones 2027",
-   "titulo": "Comodoro Rivadavia no adhirió a las elecciones provinciales del 21 de marzo",
-   "bajada": "Venció el plazo para sumarse a los comicios provinciales y la ciudad no presentó su adhesión, según confirmó la Secretaría Electoral Permanente.",
+   "id": "operativo-berlin-75-procesados",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Narcotráfico",
+   "titulo": "Operativo Berlín: procesaron a 75 personas y ordenaron embargos por $3.800 millones",
+   "bajada": "La Justicia Federal de Rawson resolvió la situación procesal de los integrantes de una organización de drogas que, según la causa, era dirigida desde el interior de cárceles.",
    "cuerpo": [
-    "Los plazos para adherir a las elecciones de Chubut del 21 de marzo de 2027 cerraron este domingo y Comodoro Rivadavia no se sumó. Lo confirmó el secretario Electoral Permanente, Alejandro Tullio: \"Se vencieron los plazos y Comodoro no se presentó\".",
-    "Tullio es el encargado provincial de organizar los comicios convocados por el gobernador Ignacio Torres para esa fecha.",
-    "Horas antes, durante la inauguración de un astillero, el intendente Othar Macharashvili había sido consultado sobre una eventual adhesión. Evitó dar precisiones y dijo que lo consultaría con sus asesores."
+    "El Juzgado Federal N.º 2 de Rawson, a cargo del juez Gustavo Lleral, dictó el procesamiento de 75 personas por delitos vinculados con la organización, el financiamiento, el tráfico y la comercialización de estupefacientes. La causa se originó en una investigación de la Policía del Chubut y se ordenaron embargos por $3.800 millones.",
+    "Entre los procesados hay familiares del presunto líder, otros internos de establecimientos penitenciarios y dos agentes del Servicio Penitenciario Federal. Según la hipótesis judicial, la conducción operaba desde el interior de las cárceles; el señalado como principal responsable cumplía una condena en la Unidad Penitenciaria Federal N.º 6 de Rawson y, tras un pedido del gobernador Ignacio Torres, fue trasladado al Complejo Penitenciario Federal I de Ezeiza.",
+    "El procesamiento llegó después del megaoperativo del 15 de agosto, cuando la Policía del Chubut realizó 58 allanamientos simultáneos en distintas jurisdicciones del país. La investigación estuvo a cargo de la División Drogas Peligrosas y Leyes Especiales de Trelew, con la colaboración de la Policía Federal Argentina.",
+    "Las tareas se desarrollaron entre junio de 2025 y agosto de 2026 y comenzaron con el secuestro de una encomienda que contenía unos 11 kilos de marihuana. A partir de trabajo de campo, análisis de información e intervenciones telefónicas se reconstruyó la estructura de abastecimiento, distribución y financiamiento."
    ],
-   "foto": "elecciones",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429175/politica/alejandro_tullio_comodoro_no_adhirio_a_las_elecciones_provinciales_de_marzo"
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-21-9-54-0-operativo-berlin-la-investigacion-de-la-policia-del-chubut-derivo-en-75-procesamientos-y-embargos-por-3-800-millones"
   },
   {
-   "id": "desempleo-comodoro-trelew-rawson-indec-tercer-trimestre",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Empleo",
-   "titulo": "Comodoro y Trelew-Rawson tuvieron desocupación por encima de la media patagónica",
-   "bajada": "El Indec informó que en el tercer trimestre de 2026 el desempleo fue de 8,9% en Comodoro-Rada Tilly y de 8,2% en Rawson-Trelew.",
-   "cuerpo": [
-    "Según la Encuesta Permanente de Hogares del Indec, los aglomerados Comodoro Rivadavia-Rada Tilly y Rawson-Trelew mostraron en el tercer trimestre de 2026 una menor inserción laboral que la Patagonia y que el total del país.",
-    "La tasa de actividad fue de 41% en Comodoro-Rada Tilly y de 44,5% en Rawson-Trelew, frente a 46,2% en la región y 48,6% a nivel nacional. La tasa de empleo llegó a 37,4% en Comodoro y a 40,8% en Rawson-Trelew, con 43% en la Patagonia y 44,6% en el país.",
-    "La desocupación abierta fue de 8,9% en Comodoro-Rada Tilly, por encima del promedio nacional (8,3%), y de 8,2% en Rawson-Trelew. La media patagónica fue de 7%.",
-    "En subocupación hubo diferencias marcadas: 5,9% en Comodoro-Rada Tilly y 14,6% en Rawson-Trelew, contra 7,8% en la región y 11,5% en el país."
-   ],
-   "foto": "trabajadores",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-20-20-55-0-desempleo-en-comodoro-y-trelew-rawson-supero-la-media-regional"
-  },
-  {
-   "id": "vuelos-trelew-normales-paro-ate",
+   "id": "noche-de-los-comercios-trelew-premios",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Paro de ATE",
-   "titulo": "Paro de ATE: los vuelos entre Aeroparque y Trelew salieron con normalidad",
-   "bajada": "Pese a los bloqueos en aeropuertos de otras ciudades, los servicios hacia Trelew operaron sin inconvenientes en las primeras horas del lunes.",
+   "tema": "Fiestas",
+   "titulo": "Trelew cerró La Noche de los Comercios con más de $3.750.000 en premios",
+   "bajada": "La propuesta de la Municipalidad y la CICECh reunió descuentos, música y arte callejero durante el fin de semana, y el domingo se entregaron los premios del concurso de vidrieras.",
    "cuerpo": [
-    "Los vuelos que unen Aeroparque con Trelew funcionaron con normalidad en las primeras horas de este lunes, durante el paro nacional de 24 horas de ATE. Un vuelo de Aerolíneas Argentinas despegó a las 4 y otro de JetSMART a las 6:30, ambos hacia Trelew y sin problemas.",
-    "El gremio informó que comenzaron los bloqueos en los accesos a los aeropuertos de Bariloche, El Calafate, Córdoba y Perico, en Jujuy, y anunció una movilización en Costa Salguero, en la Ciudad de Buenos Aires, desde las 11.",
-    "ATE reclama recomposición salarial y jubilatoria, el pase a planta permanente de trabajadores precarizados y el rechazo a las privatizaciones. Durante el paro, los hospitales atienden con guardias mínimas."
+    "Trelew cerró este domingo una nueva edición de La Noche de los Comercios, organizada por la Municipalidad y la Cámara de Industria y Comercio del Este del Chubut (CICECh) para impulsar el consumo local en las fiestas de fin de año. Durante el sábado y el domingo hubo descuentos, propuestas gastronómicas con 15% de beneficio e intervenciones artísticas en el centro.",
+    "La apertura fue el sábado a las 17:30 en el Museo Pueblo de Luis, con el intendente Gerardo Merino y la Banda de Música de la Policía del Chubut. Hubo presentaciones de Falsa Cubana, Sofía Muñoz, Las Leivas, Cellos del VIRCH, la Orquesta del Ejército de Salvación, Diego Evans, José Ferrer, el coro Surazul y Juanjo del Prado, además de artistas callejeros y Papá Noel. Los comercios permanecieron abiertos hasta las 23.",
+    "El cierre fue en el kiosco de la Plaza Independencia, donde Merino y autoridades de la CICECh entregaron los premios del concurso “Vidrieras que Inspiran”, al que se sumaron más de 90 comercios. Se repartieron más de $3.750.000: el primer puesto, de $2.000.000, fue para Francesca, por una escenografía artesanal que recreó productos de panadería y pastelería en un ambiente navideño."
    ],
-   "foto": "avion",
+   "foto": "comercio",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "ciudad",
-   "origen": "https://canal12web.com/paro-de-ate-los-vuelos-a-trelew-operan-con-normalidad-pese-a-los-bloqueos-en-aeropuertos/"
+   "origen": "https://www.elchubut.com.ar/trelew/2026-12-21-9-3-0-trelew-cerro-la-noche-de-los-comercios-con-premios-y-sorteos"
   },
   {
-   "id": "comodoro-lluvia-rafagas-inicio-verano",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Clima",
-   "titulo": "Comodoro: lluvias y ráfagas de hasta 59 km/h en el inicio del verano",
-   "bajada": "El SMN prevé una tarde adversa este lunes, con probabilidad de lluvia de entre 70% y 100%, y un martes que irá mejorando.",
+   "id": "28-de-julio-32-lotes-con-servicios",
+   "sec": "ultimas",
+   "ciudad": "28 de Julio",
+   "tema": "Obra pública",
+   "titulo": "28 de Julio abrió las ofertas para la obra de 32 lotes con servicios",
+   "bajada": "La obra, con financiamiento asegurado a través del Plan Galina, empezaría en enero en una manzana de la zona sur del pueblo.",
    "cuerpo": [
-    "El verano comienza en Comodoro Rivadavia con nubosidad, lluvias y viento intenso. Este lunes habrá lluvias aisladas por la mañana, con unos 20 °C y ráfagas de 42 a 50 km/h.",
-    "En la segunda mitad del día la probabilidad de precipitación sube a entre 70% y 100%, con descenso a 17 °C y ráfagas de hasta 59 km/h. Por la noche seguirán las lluvias, con 16 °C.",
-    "El martes 22 arrancará con 13 °C y chances de lluvia en la madrugada, para pasar a chaparrones aislados y una máxima de 23 °C. El viento del oeste y noroeste tendrá ráfagas de 51 a 59 km/h por la tarde."
+    "La Municipalidad de 28 de Julio realizó la apertura de sobres para contratar la obra de infraestructura destinada a 32 lotes con servicios. El proyecto cuenta con todo el financiamiento asegurado a través del Plan Galina y se levantará sobre una manzana entera de la zona sur, terreno cedido por el propio Municipio.",
+    "Los trabajos contemplan el tendido de redes de gas y agua potable, la instalación de biodigestores y la construcción de cordones cuneta y badenes, para que las familias cuenten con la infraestructura básica.",
+    "En los próximos días se definirá la adjudicación a la empresa constructora y las tareas comenzarían en enero. Del acto participaron el intendente Luka Jones, la directora de Planeamiento y Desarrollo Sustentable, Meribel Castillo, y concejales."
    ],
-   "foto": "lluvia",
-   "arte": "mar",
-   "origen": "https://cholilaonline.ar/2026/12/verano-inestable-comodoro-rafagas-59-kmh-lunes-23-grados-martes.html"
+   "foto": "obra",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-9-39-0-la-municipalidad-de-28-de-julio-avanza-con-infraestructura-para-32-lotes-con-servicios"
+  },
+  {
+   "id": "choque-incendio-kennedy-cerro-chenque",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Accidentes",
+   "titulo": "Comodoro: un auto se incendió tras un fuerte choque en Kennedy y Cerro Chenque",
+   "bajada": "Dos acompañantes resultaron lesionados en el rostro; la Policía secuestró ambos vehículos y busca registros de cámaras.",
+   "cuerpo": [
+    "Un violento choque se registró este domingo en la esquina de avenida Kennedy y Cerro Chenque, en Comodoro Rivadavia. Una Ford EcoSport y un Chevrolet Onix colisionaron y este último se incendió. Intervinieron la Comisaría Tercera, Bomberos y dos ambulancias.",
+    "Al llegar, la Policía encontró los vehículos sin sus conductores; solo estaban los acompañantes, con lesiones en el rostro, que fueron trasladados al hospital para una evaluación. Minutos después se presentó el conductor del Onix, quien dijo que circulaba por Kennedy y que ambos rodados iban a alta velocidad.",
+    "Los autos fueron secuestrados y se constató que hay cámaras de seguridad en la zona que podrían aportar registros para esclarecer cómo ocurrió el choque."
+   ],
+   "foto": "accidente",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429180/policiales/fuerte_choque_e_incendio_de_un_auto"
+  },
+  {
+   "id": "abril-respondio-a-menna",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Política provincial",
+   "titulo": "Vanesa Abril le respondió a Menna tras los incidentes con Torres en Puerto Madryn",
+   "bajada": "La diputada cuestionó la gestión provincial luego de que el vicegobernador dijera que “ningún apriete ni patoteada” frenará el avance de la Provincia.",
+   "cuerpo": [
+    "Los incidentes del jueves en el comité radical de Puerto Madryn, donde trabajadores de Alpesca increparon al gobernador Ignacio Torres, generaron un nuevo cruce entre el oficialismo y la oposición. El vicegobernador Gustavo Menna aseguró que “ningún apriete ni patoteada va a impedir que la Provincia siga avanzando”.",
+    "La diputada provincial Vanesa Abril respondió en redes sociales: “¿De qué provincia está hablando? Chubut avanza en desocupación, pobreza, comercios y empresas que cierran sus puertas, en chubutenses endeudados, en inseguridad… ¿Que siga avanzando hacia dónde?”."
+   ],
+   "foto": "legislatura",
+   "arte": "ciudad",
+   "origen": "https://www.eldiarioweb.com/2026/12/vanesa-abril-cruzo-a-menna/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429173/politica/ate_comenzo_a_bloquear_algunos_aeropuertos_del_pais",
-  "https://www.diariojornada.com.ar/429174/magazine/asueto_para_empleados_publicos_nacionales_",
-  "https://www.elchubut.com.ar/policiales/2026-12-21-8-37-0-perdio-el-control-de-su-camioneta-y-volco-sobre-la-ruta-3-cerca-de-rada-tilly",
-  "https://www.elchubut.com.ar/rawson/2026-12-20-20-45-0-un-taller-sobre-finanzas-y-desarrollo-personal-anticipa-una-propuesta-de-formacion-para-2027",
-  "https://www.elchubut.com.ar/rawson/2026-12-20-20-44-0-telebingo-extraordinario-navideno-ofrecera-400-millones-en-premios-en-rawson",
-  "https://www.eldiarioweb.com/2026/12/el-gobierno-negocia-con-bancos-la-recompra-de-deuda-y-el-pago-a-bonistas/",
-  "https://www.madrynahora.com/chubut/volco-con-su-camioneta-en-la-ruta-3-cerca-de-rada-tilly-y-fue-hospitalizado/",
-  "https://www.madrynahora.com/argentina/un-camion-de-gas-chileno-estuvo-a-punto-de-volcar-sobre-la-ruta-40/",
-  "https://canal12web.com/mesa-adentro-o-afuera-el-pronostico-para-nochebuena-y-navidad-en-chubut/",
-  "https://canal12web.com/telebingo-navideno-en-rawson-con-400-millones-en-premios-y-show-de-candu-dominguez/",
-  "https://canal12web.com/arsenal-vencio-a-camioneros-por-penales-y-consiguio-el-ascenso-a-la-primera-nacional/",
-  "https://cholilaonline.ar/2026/12/carlos-tevez-despidio-la-bombonera-me-quedo-como-hincha.html",
-  "https://cholilaonline.ar/2026/12/paro-cgt-ate-21-de-diciembre-subte-bancos-anses-vuelos.html",
-  "https://cholilaonline.ar/2026/12/causa-ara-san-juan-ultima-audiencia-casacion-fallo-2027.html"
+  "https://www.diariojornada.com.ar/429179/internacional/tormenta_invernal_deja_a_unas_400000_personas_sin_electricidad",
+  "https://www.adnsur.com.ar/nam/con-la-heladera-casi-vacia--tarta-de-acelga-que-no-larga-agua_a6b12acf0fb2f2a8cca462acd",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-9-23-0-clima-en-chubut-como-estara-el-tiempo-este-lunes-21-de-diciembre",
+  "https://www.eldiarioweb.com/2026/12/a-quienes-alcanza-el-asueto-nacional-del-24-y-31-de-diciembre/",
+  "https://www.eldiarioweb.com/2026/12/comodoro-rivadavia-no-adhirio-a-las-elecciones-provinciales-de-marzo/",
+  "https://www.madrynahora.com/chubut/trelew-detuvieron-a-un-hombre-que-tenia-dos-pedidos-de-captura-vigentes/",
+  "https://www.madrynahora.com/chubut/trelew-detuvieron-a-un-joven-acusado-de-amenazar-a-su-madre-con-prenderle-fuego-la-casa/",
+  "https://canal12web.com/comodoro-no-adhirio-a-las-elecciones-provinciales-del-21-de-marzo-y-todavia-no-definio-cuando-elegira-intendente/",
+  "https://canal12web.com/estado-de-rutas-en-chubut-vialidad-nacional-advirtio-por-viento-lluvia-baches-y-desvios/",
+  "https://canal12web.com/el-senado-debatira-manana-el-acuerdo-comercial-entre-argentina-y-estados-unidos-que-contempla/",
+  "https://canal12web.com/puerto-madryn-dejo-su-camioneta-estacionada-y-alguien-le-destrozo-el-parabrisas-a-golpes/",
+  "https://cholilaonline.ar/2026/12/paro-comodoro-camioneros-uocra-rutas-3-y-26-hasta-las-14.html",
+  "https://cholilaonline.ar/2026/12/ate-bloquea-cuatro-aeropuertos-y-marcha-hoy-al-aeroparque.html"
  ]
 }
