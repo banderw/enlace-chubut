@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "comodoro-lluvia-rafagas-inicio-verano",
+   "fecha": "2026-12-21T09:06:46-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: lluvias y ráfagas de hasta 59 km/h en el inicio del verano",
+   "bajada": "El SMN prevé una tarde adversa este lunes, con probabilidad de lluvia de entre 70% y 100%, y un martes que irá mejorando.",
+   "cuerpo": [
+    "El verano comienza en Comodoro Rivadavia con nubosidad, lluvias y viento intenso. Este lunes habrá lluvias aisladas por la mañana, con unos 20 °C y ráfagas de 42 a 50 km/h.",
+    "En la segunda mitad del día la probabilidad de precipitación sube a entre 70% y 100%, con descenso a 17 °C y ráfagas de hasta 59 km/h. Por la noche seguirán las lluvias, con 16 °C.",
+    "El martes 22 arrancará con 13 °C y chances de lluvia en la madrugada, para pasar a chaparrones aislados y una máxima de 23 °C. El viento del oeste y noroeste tendrá ráfagas de 51 a 59 km/h por la tarde."
+   ],
+   "arte": "mar",
+   "tema": "Clima"
+  },
+  {
+   "id": "vuelos-trelew-normales-paro-ate",
+   "fecha": "2026-12-21T09:06:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Paro de ATE: los vuelos entre Aeroparque y Trelew salieron con normalidad",
+   "bajada": "Pese a los bloqueos en aeropuertos de otras ciudades, los servicios hacia Trelew operaron sin inconvenientes en las primeras horas del lunes.",
+   "cuerpo": [
+    "Los vuelos que unen Aeroparque con Trelew funcionaron con normalidad en las primeras horas de este lunes, durante el paro nacional de 24 horas de ATE. Un vuelo de Aerolíneas Argentinas despegó a las 4 y otro de JetSMART a las 6:30, ambos hacia Trelew y sin problemas.",
+    "El gremio informó que comenzaron los bloqueos en los accesos a los aeropuertos de Bariloche, El Calafate, Córdoba y Perico, en Jujuy, y anunció una movilización en Costa Salguero, en la Ciudad de Buenos Aires, desde las 11.",
+    "ATE reclama recomposición salarial y jubilatoria, el pase a planta permanente de trabajadores precarizados y el rechazo a las privatizaciones. Durante el paro, los hospitales atienden con guardias mínimas."
+   ],
+   "arte": "ciudad",
+   "tema": "Paro de ATE"
+  },
+  {
+   "id": "desempleo-comodoro-trelew-rawson-indec-tercer-trimestre",
+   "fecha": "2026-12-21T09:06:44-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Comodoro y Trelew-Rawson tuvieron desocupación por encima de la media patagónica",
+   "bajada": "El Indec informó que en el tercer trimestre de 2026 el desempleo fue de 8,9% en Comodoro-Rada Tilly y de 8,2% en Rawson-Trelew.",
+   "cuerpo": [
+    "Según la Encuesta Permanente de Hogares del Indec, los aglomerados Comodoro Rivadavia-Rada Tilly y Rawson-Trelew mostraron en el tercer trimestre de 2026 una menor inserción laboral que la Patagonia y que el total del país.",
+    "La tasa de actividad fue de 41% en Comodoro-Rada Tilly y de 44,5% en Rawson-Trelew, frente a 46,2% en la región y 48,6% a nivel nacional. La tasa de empleo llegó a 37,4% en Comodoro y a 40,8% en Rawson-Trelew, con 43% en la Patagonia y 44,6% en el país.",
+    "La desocupación abierta fue de 8,9% en Comodoro-Rada Tilly, por encima del promedio nacional (8,3%), y de 8,2% en Rawson-Trelew. La media patagónica fue de 7%.",
+    "En subocupación hubo diferencias marcadas: 5,9% en Comodoro-Rada Tilly y 14,6% en Rawson-Trelew, contra 7,8% en la región y 11,5% en el país."
+   ],
+   "arte": "ciudad",
+   "tema": "Empleo"
+  },
+  {
+   "id": "comodoro-no-adhirio-elecciones-provinciales-marzo",
+   "fecha": "2026-12-21T09:06:43-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro Rivadavia no adhirió a las elecciones provinciales del 21 de marzo",
+   "bajada": "Venció el plazo para sumarse a los comicios provinciales y la ciudad no presentó su adhesión, según confirmó la Secretaría Electoral Permanente.",
+   "cuerpo": [
+    "Los plazos para adherir a las elecciones de Chubut del 21 de marzo de 2027 cerraron este domingo y Comodoro Rivadavia no se sumó. Lo confirmó el secretario Electoral Permanente, Alejandro Tullio: \"Se vencieron los plazos y Comodoro no se presentó\".",
+    "Tullio es el encargado provincial de organizar los comicios convocados por el gobernador Ignacio Torres para esa fecha.",
+    "Horas antes, durante la inauguración de un astillero, el intendente Othar Macharashvili había sido consultado sobre una eventual adhesión. Evitó dar precisiones y dijo que lo consultaría con sus asesores."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "vuelco-camioneta-ruta-3-rada-tilly-herradura",
    "fecha": "2026-12-21T08:06:45-03:00",
    "sec": "policiales",
@@ -1309,67 +1370,6 @@
    ],
    "arte": "ciudad",
    "tema": "Fiestas"
-  },
-  {
-   "id": "madryn-primera-desafio-turistico-economico",
-   "fecha": "2026-12-20T02:07:03-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El ascenso de Deportivo Madryn a Primera pone a Puerto Madryn ante un desafío turístico y económico",
-   "bajada": "La ciudad espera la llegada de hinchas y delegaciones de todo el país y se prepara para organizar alojamiento, movilidad y seguridad.",
-   "cuerpo": [
-    "El salto de Deportivo Madryn a la máxima categoría trasciende lo deportivo: Puerto Madryn espera recibir a miles de visitantes, delegaciones e hinchas, con un impacto que se sentirá en la economía regional.",
-    "La ciudad llega a este momento con experiencia en grandes eventos turísticos, culturales y deportivos, además de capacidad hotelera, oferta gastronómica y un comercio acostumbrado a atender visitantes durante todo el año.",
-    "Aun así, la Primera División exigirá planificar y articular acciones entre el club, el Municipio, el sector comercial y turístico y las instituciones locales. El alojamiento, la movilidad urbana, la seguridad y la recepción de cada delegación estarán bajo la lupa.",
-    "El ascenso también tiene un fuerte peso simbólico: el nombre de la ciudad y de la Patagonia llegará a cada estadio del país, y los simpatizantes de la región podrán ver de cerca a clubes de gran convocatoria."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "dolavon-interrumpe-potabilizacion-turbiedad-rio",
-   "fecha": "2026-12-20T01:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "titulo": "Dolavon interrumpió la potabilización de agua por la turbiedad del río Chubut",
-   "bajada": "La Municipalidad pidió a los vecinos un uso responsable del agua mientras dure la suspensión, que podría extenderse hasta el mediodía de hoy.",
-   "cuerpo": [
-    "La elevada turbiedad del río Chubut obligó a interrumpir de manera temporal el proceso de potabilización de agua en Dolavon, informó la Municipalidad. La suspensión comenzó a las 22 del sábado.",
-    "Según el comunicado oficial, el tratamiento podría retomarse hoy al mediodía, siempre que las condiciones del río lo permitan. Hasta entonces, el municipio pidió a los vecinos evitar el derroche y priorizar el agua para las actividades esenciales."
-   ],
-   "arte": "valle",
-   "tema": "Río Chubut"
-  },
-  {
-   "id": "peinipil-colon-amenazas-final-reducido",
-   "fecha": "2026-12-20T01:07:17-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Mauro Peinipil, el madrynense expulsado en la final ante Deportivo Madryn, cerró sus redes tras las críticas",
-   "bajada": "El lateral de Colón, nacido en Puerto Madryn y exjugador del Aurinegro, recibió reproches de los hinchas y habría sufrido amenazas luego de la derrota en la final del Reducido.",
-   "cuerpo": [
-    "Mauro Peinipil quedó en el centro de las críticas de los simpatizantes de Colón después de la derrota ante Deportivo Madryn en la final del Reducido de la Primera Nacional. El lateral derecho fue expulsado al cierre del primer tiempo, una acción que condicionó al equipo santafesino.",
-    "Tras el partido, el jugador cerró sus cuentas en redes sociales. Según trascendió, se difundieron datos de su domicilio y tanto él como su familia habrían recibido amenazas. Un video mostró además a un hincha increpándolo cara a cara cuando subía al micro.",
-    "Peinipil nació en Puerto Madryn, se formó en las inferiores de Deportivo Madryn y disputó más de cien partidos con la camiseta aurinegra. Su primo Juan Peinipil integra el plantel actual del club, que logró el ascenso.",
-    "El contrato del defensor con Colón vence en doce días."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "marbrazo-rada-tilly-segundo-abrazo-al-mar",
-   "fecha": "2026-12-20T01:07:16-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly: convocan a un segundo «Marbrazo» para reclamar por la contaminación del mar",
-   "bajada": "Vecinos y referentes ambientales se reúnen este domingo a las 10 en la Bajada 30 para exigir información sobre el estado del agua tras el incendio en la planta de PECOM.",
-   "cuerpo": [
-    "Vecinos y referentes ambientales convocaron a una nueva jornada de abrazo simbólico al mar para este domingo a las 10, en la Bajada 30 de Rada Tilly. La iniciativa se llama «Marbrazo».",
-    "El reclamo busca visibilizar la contaminación detectada en la costa tras el incendio de la planta de PECOM y exigir información clara sobre el estado del agua y las medidas de saneamiento.",
-    "La primera edición se había realizado el 13 de diciembre sobre la Costanera de Comodoro Rivadavia. Mientras tanto, el municipio de Rada Tilly mantiene de manera preventiva la recomendación de no ingresar al mar."
-   ],
-   "arte": "mar",
-   "tema": "PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
