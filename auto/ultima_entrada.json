@@ -1,62 +1,105 @@
 {
  "notas": [
   {
-   "id": "pescadores-dique-ameghino-rescatados",
-   "sec": "policiales",
-   "ciudad": "Dique Ameghino",
-   "tema": "Dique Ameghino",
-   "titulo": "Rescataron a los dos pescadores que estaban varados en el Dique Florentino Ameghino",
-   "bajada": "Los dos hombres, oriundos de Puerto Madryn, fueron encontrados este lunes. Uno de ellos fue trasladado al hospital con insolación y deshidratación.",
+   "id": "rawson-turbiedad-rio-chubut-presion",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Turbiedad río Chubut",
+   "titulo": "Rawson podría tener baja presión de agua por la turbiedad del río Chubut",
+   "bajada": "La Cooperativa de Rawson detectó una pluma de turbiedad con valores muy superiores a los habituales tras las últimas lluvias.",
    "cuerpo": [
-    "La búsqueda de los dos pescadores que quedaron varados en el Dique Florentino Ameghino terminó este lunes 21 de diciembre con resultado positivo. La alerta se había activado durante la madrugada y ambos hombres son de Puerto Madryn.",
-    "El primero fue localizado alrededor de las 7:15 en una zona de campo, con la ayuda de un drone de la Subsecretaría de Protección Ciudadana y Gestión del Riesgo. Según se informó, caminó unas 14 horas, desde las 16 del domingo hasta las 6 de este lunes. Tenía golpes en una pierna, insolación y deshidratación, y quedó internado en observación en el hospital.",
-    "El segundo ocupante de la embarcación también fue hallado, en principio en buen estado de salud, y se dirigía hacia la costa del lago. Había permanecido en una de las márgenes junto a la lancha averiada.",
-    "En el operativo participaron Bomberos Voluntarios, personal policial del Dique y agentes de Protección Ciudadana, que ingresaron por el embarcadero hasta el lugar donde estaba el segundo hombre."
+    "La Cooperativa de Rawson informó que la turbiedad del río Chubut puede afectar la potabilización y reducir la presión del agua en algunos sectores de la ciudad.",
+    "Según el Servicio Sanitario, durante la madrugada de este lunes se detectó una importante pluma de turbiedad como consecuencia de las precipitaciones recientes. Los registros superan las 1.000 unidades, cuando lo habitual ronda las 15.",
+    "Por eso se pidió a los vecinos hacer un uso responsable del agua y evitar consumos innecesarios hasta que se normalicen las condiciones."
    ],
-   "foto": "lago",
+   "foto": "rio",
    "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-21-13-55-0-rescataron-a-los-dos-pescadores-varados-en-el-dique-florentino-ameghino"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-21-12-13-0-turbiedad-en-el-rio-chubut-podria-registrarse-baja-presion-de-agua-en-algunos-sectores-de-rawson"
   },
   {
-   "id": "tarjetas-cuidado-integral-trelew-83",
+   "id": "madryn-roque-saenz-pena-cano-cloacal",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Jubilados",
-   "titulo": "Entregaron 83 nuevas Tarjetas de Cuidado Integral a jubilados de Trelew",
-   "bajada": "El programa, impulsado por Provincia y el Municipio, ya supera los 150 beneficiarios y otorga $100.000 para comprar medicamentos.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicoop",
+   "titulo": "Puerto Madryn: cortaron la calle Roque Sáenz Peña por la rotura de un caño cloacal",
+   "bajada": "Personal de Servicoop trabaja en el lugar y busca terminar la reparación durante el día.",
    "cuerpo": [
-    "El Gobierno del Chubut, a través del Ministerio de Desarrollo Humano, entregó este lunes 83 nuevas Tarjetas de Cuidado Integral en Trelew. Con esta incorporación, ya son más de 150 las personas mayores que reciben el beneficio en la ciudad.",
-    "La tarjeta brinda una asistencia de $100.000 para comprar medicamentos y está dirigida a personas mayores con dificultades socioeconómicas. La ministra Florencia Papaiani explicó que puede usarse en Farmacias Patagónicas, Farmacias Sociales y Farmacias Sader, que los nuevos titulares pueden utilizarla de inmediato y que hay cupo para sumar más destinatarios.",
-    "Del acto participaron el vicegobernador Gustavo Menna, el intendente Gerardo Merino y representantes de centros de jubilados y de día. Menna sostuvo: \"Todos sabemos el costo que tienen los medicamentos, lo que han aumentado y la insuficiencia de las jubilaciones\", y dijo esperar que la iniciativa se replique en otras localidades.",
-    "Merino valoró el trabajo conjunto con la Provincia y aseguró que las políticas para este sector continuarán durante 2027."
+    "La calle Roque Sáenz Peña permanece cortada en Puerto Madryn por la rotura de un caño del sistema cloacal, que obligó a personal de Servicoop a intervenir en el sector.",
+    "Los operarios trabajan para detectar el fallo. No hay un tiempo estimado de finalización, aunque el objetivo es terminar hoy mismo.",
+    "Se pide circular con precaución: el tránsito está reducido sobre Roque Sáenz Peña, entre 25 de Mayo y la avenida Roca."
    ],
-   "foto": "jubilados",
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-21-9-19-0-servicoop-trabaja-en-la-reparacion-del-sistema-cloacal"
+  },
+  {
+   "id": "ate-esquel-renuncia-gonzalez",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Gremios",
+   "titulo": "Félix González renunció a la conducción de ATE Esquel tras jubilarse",
+   "bajada": "Mariela Oliva, hasta ahora adjunta, seguirá al frente de la seccional hasta el final del mandato.",
+   "cuerpo": [
+    "Félix González formalizó su renuncia como secretario general de ATE Seccional Esquel porque obtuvo la jubilación, que le impide seguir con la dedicación que exige el cargo.",
+    "En su nota agradeció a la comisión directiva y a los afiliados y anunció que continuará la lucha desde su nuevo lugar como afiliado.",
+    "La seccional le reconoció su liderazgo y trayectoria. La conducción quedará en manos de Mariela Oliva, quien era su adjunta, hasta que termine el mandato, y los lineamientos se mantendrán."
+   ],
+   "foto": null,
    "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-21-13-35-0-chubut-entrego-nuevas-tarjetas-de-cuidado-integral-en-trelew-y-ya-reciben-el-beneficio-mas-de-150-jubilados"
+   "origen": "https://www.diariojornada.com.ar/429209/politica/renuncio_gonzalez_a_la_conduccion_de_ate_esquel"
+  },
+  {
+   "id": "esquel-bromatologia-descargo-lobos",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Bromatología Esquel",
+   "titulo": "El ex coordinador de Bromatología de Esquel apuntó a la secretaria de Gobierno tras su despido",
+   "bajada": "Benjamín Lobos dijo que no participó del operativo sobre un vendedor ambulante y que se le ordenó aumentar inspecciones y decomisos.",
+   "cuerpo": [
+    "Benjamín Lobos, despedido como coordinador de Bromatología de Esquel, hizo un descargo por el procedimiento realizado sobre un vendedor ambulante. Aseguró que no participó de su planificación ni de su ejecución y que las inspectoras actuaron de manera normal.",
+    "Explicó que los vendedores de quesos y salamines habían sido notificados semanas atrás de que la normativa no permite habilitar la venta ambulante a quienes tienen menos de dos años de residencia en la ciudad, salvo excepciones.",
+    "Lobos sostuvo que la orden de aumentar inspecciones y decomisos la dio la secretaria de Gobierno, María Eugenia Estefanía, y se preguntó si Bromatología es \"una oficina de salud o una oficina de recaudación\". Citó mensajes del director general de Inspecciones, Mario Gonzales, como muestra de esa presión."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429207/magazine/el_ex_coordinador_de_bromatologia_rompio_el_silencio_tras_su_despido"
+  },
+  {
+   "id": "playa-union-farmacias-patagonicas-nuevo-local",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Playa Unión",
+   "titulo": "Farmacias Patagónicas inauguró un local más grande en Playa Unión",
+   "bajada": "Está en la Doble Trocha y Juan Manuel de Rosas 820 y atenderá de lunes a sábados de 8 a 24.",
+   "cuerpo": [
+    "Farmacias Patagónicas inauguró este lunes sus nuevas instalaciones en Playa Unión, junto al intendente de Rawson, Damián Biss, y los directivos Pablo Querol y Sergio Amoroso.",
+    "La firma ya tenía un local más chico en la villa balnearia. Querol explicó que se buscó mejorar el servicio para vecinos y turistas. Se conservó todo el personal y ya se sumaron entre tres y cuatro empleados; con el verano podrían incorporarse cinco o seis más.",
+    "La sucursal ofrece los mismos servicios que el resto de la cadena, de lunes a sábados de 8 a 24 horas."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/farmacias-patagonicas-en-playa-union-nuevo-local-horarios.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429187/magazine/restringieron_el_agua_potable_por_altos_niveles_de_turbiedad",
-  "https://www.diariojornada.com.ar/429193/politica/en_medio_del_paro_la_cgt_reclama_una_mesa_de_negociacion",
-  "https://www.diariojornada.com.ar/429178/politica/kicillof_supera_a_milei_en_los_cuatro_escenarios_presidenciales",
-  "https://www.diariojornada.com.ar/429205/policiales/detencion_del_vendedor_la_policia_dio_su_version_del_hecho",
-  "https://www.adnsur.com.ar/sociedad/los-vecinos-de-comodoro-hicieron-un-balance-del-ano-y-contaron-que-esperan-para-2027_a6b2944b48995d9d33702c6c7",
-  "https://www.adnsur.com.ar/sociedad/-lo-sufrimos-bastante---el-pedido-de-un-joven-con-tea-para-celebrar-las-fiestas-sin-pirotecnia_a6b294e388995d9d3370426c8",
-  "https://www.adnsur.com.ar/virales/-se-olvido-de-ser-malo--el-grinch-fiestero-que-se-volvio-viral-por-sus-pasos-de-baile_a6b294b658995d9d33703bf4a",
-  "https://www.adnsur.com.ar/deportes/martin-palermo-emociono-a-la-bombonera-con-una-ovacion-que-hizo-historia_a6b2949c68995d9d337037f74",
-  "https://www.opisantacruz.com.ar/2026/12/21/caputo-aprobo-dos-proyectos-del-rigi-por-mas-de-us6-000-millones/",
-  "https://www.elchubut.com.ar/rawson/2026-12-21-12-49-0-farmacias-patagonicas-inauguro-un-nuevo-local-en-el-acceso-a-playa-union",
-  "https://www.elchubut.com.ar/trelew/2026-12-21-13-19-0-provincia-y-el-municipio-de-trelew-capacitaran-a-choferes-del-transporte-urbano-en-materia-de-discapacidad",
-  "https://www.madrynahora.com/chubut/chubut-entrego-83-nuevas-tarjetas-para-la-compra-de-medicamentos-a-jubilados-de-trelew/",
-  "https://canal12web.com/encontraron-al-pescador-varado-en-el-dique-florentino-ameghino/",
-  "https://canal12web.com/cooperativa-de-estibajes-los-estibadores-somos-una-columna-fundamental-para-madryn/",
-  "https://canal12web.com/por-la-turbiedad-del-rio-chubut-trelew-tendra-baja-presion-de-agua-durante-todo-este-lunes/",
-  "https://canal12web.com/patagonia-sky-invita-a-observar-la-superluna-de-navidad-y-prepara-una-experiencia-para-el-eclipse-solar-de-febrero/",
-  "https://cholilaonline.ar/2026/12/jubilados-de-trelew-reciben-100-000-para-remedios-con-la-nueva-tarjeta.html",
-  "https://cholilaonline.ar/2026/12/paro-de-ate-los-vuelos-a-trelew-salen-normales-pese-a-bloqueos.html",
-  "https://cholilaonline.ar/2026/12/damian-biss-define-su-sucesor-en-rawson-y-aguarda-el-armado-provincial.html",
-  "https://cholilaonline.ar/2026/12/corte-de-luz-y-ruta-a26-en-rawson-por-la-obra-entre-puentes.html"
+  "https://www.diariojornada.com.ar/429201/magazine/se_entregaron_nuevas_tarjetas_de_cuidado_integral_y_ya_reciben_el_beneficio_mas_de_150_jubilados",
+  "https://www.diariojornada.com.ar/429212/politica/kicillof_pidio_al_senado_que_rechace_el_acuerdo_con_estados_unidos",
+  "https://www.adnsur.com.ar/sociedad/comodoro-se-sumo-al-paro-nacional--gremios-se-movilizaron-en-la-rotonda-de-las-rutas-3-y-26_a6b2918298995d9d337fcb395",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-13-45-0-el-banco-del-chubut-brinda-recomendaciones-para-prevenir-estafas-digitales-durante-las-fiestas",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-21-10-16-0-plan-verano-corte-de-agua-para-la-zona-3",
+  "https://www.madrynahora.com/chubut/tragedia-en-la-ruta-40-murio-un-vecino-de-lago-puelo-tras-caer-por-un-barranco/",
+  "https://canal12web.com/el-verano-comienza-este-lunes-en-la-argentina-a-que-hora-sera-el-solsticio-y-como-se-vivira/",
+  "https://canal12web.com/causa-menocchio-el-circuito-de-la-droga-que-conectaba-a-chubut-con-el-norte-argentino/",
+  "https://canal12web.com/el-nino-golpea-al-litoral-miles-de-evacuados-y-preocupacion-por-nuevas-crecidas/",
+  "https://canal12web.com/horoscopo-semanal-la-luna-llena-y-el-solsticio-traen-cambios-emocionales-y-nuevas-decisiones/",
+  "https://cholilaonline.ar/2026/12/causa-menocchio-la-red-narco-que-unia-chubut-con-el-norte-argentino.html",
+  "https://cholilaonline.ar/2026/12/pescadores-varados-en-el-dique-florentino-ameghino-rescate.html",
+  "https://cholilaonline.ar/2026/12/deportivo-madryn-en-primera-preparan-nuevos-operativos-de-seguridad.html",
+  "https://noticias.chubut.gob.ar/gacetilla/6056"
  ]
 }
