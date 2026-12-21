@@ -1,103 +1,120 @@
 {
  "notas": [
   {
-   "id": "operativo-berlin-75-procesados",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Narcotráfico",
-   "titulo": "Operativo Berlín: procesaron a 75 personas y ordenaron embargos por $3.800 millones",
-   "bajada": "La Justicia Federal de Rawson resolvió la situación procesal de los integrantes de una organización de drogas que, según la causa, era dirigida desde el interior de cárceles.",
-   "cuerpo": [
-    "El Juzgado Federal N.º 2 de Rawson, a cargo del juez Gustavo Lleral, dictó el procesamiento de 75 personas por delitos vinculados con la organización, el financiamiento, el tráfico y la comercialización de estupefacientes. La causa se originó en una investigación de la Policía del Chubut y se ordenaron embargos por $3.800 millones.",
-    "Entre los procesados hay familiares del presunto líder, otros internos de establecimientos penitenciarios y dos agentes del Servicio Penitenciario Federal. Según la hipótesis judicial, la conducción operaba desde el interior de las cárceles; el señalado como principal responsable cumplía una condena en la Unidad Penitenciaria Federal N.º 6 de Rawson y, tras un pedido del gobernador Ignacio Torres, fue trasladado al Complejo Penitenciario Federal I de Ezeiza.",
-    "El procesamiento llegó después del megaoperativo del 15 de agosto, cuando la Policía del Chubut realizó 58 allanamientos simultáneos en distintas jurisdicciones del país. La investigación estuvo a cargo de la División Drogas Peligrosas y Leyes Especiales de Trelew, con la colaboración de la Policía Federal Argentina.",
-    "Las tareas se desarrollaron entre junio de 2025 y agosto de 2026 y comenzaron con el secuestro de una encomienda que contenía unos 11 kilos de marihuana. A partir de trabajo de campo, análisis de información e intervenciones telefónicas se reconstruyó la estructura de abastecimiento, distribución y financiamiento."
-   ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-21-9-54-0-operativo-berlin-la-investigacion-de-la-policia-del-chubut-derivo-en-75-procesamientos-y-embargos-por-3-800-millones"
-  },
-  {
-   "id": "noche-de-los-comercios-trelew-premios",
+   "id": "trelew-restriccion-agua-turbiedad-rio",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Fiestas",
-   "titulo": "Trelew cerró La Noche de los Comercios con más de $3.750.000 en premios",
-   "bajada": "La propuesta de la Municipalidad y la CICECh reunió descuentos, música y arte callejero durante el fin de semana, y el domingo se entregaron los premios del concurso de vidrieras.",
+   "tema": "Agua Trelew",
+   "titulo": "Trelew restringe el agua potable por la alta turbiedad del río Chubut",
+   "bajada": "Desde el 20 de diciembre el río registra picos de hasta 2.800 UNT en Dolavon, y la Planta N° 2 dejó de producir de manera preventiva.",
    "cuerpo": [
-    "Trelew cerró este domingo una nueva edición de La Noche de los Comercios, organizada por la Municipalidad y la Cámara de Industria y Comercio del Este del Chubut (CICECh) para impulsar el consumo local en las fiestas de fin de año. Durante el sábado y el domingo hubo descuentos, propuestas gastronómicas con 15% de beneficio e intervenciones artísticas en el centro.",
-    "La apertura fue el sábado a las 17:30 en el Museo Pueblo de Luis, con el intendente Gerardo Merino y la Banda de Música de la Policía del Chubut. Hubo presentaciones de Falsa Cubana, Sofía Muñoz, Las Leivas, Cellos del VIRCH, la Orquesta del Ejército de Salvación, Diego Evans, José Ferrer, el coro Surazul y Juanjo del Prado, además de artistas callejeros y Papá Noel. Los comercios permanecieron abiertos hasta las 23.",
-    "El cierre fue en el kiosco de la Plaza Independencia, donde Merino y autoridades de la CICECh entregaron los premios del concurso “Vidrieras que Inspiran”, al que se sumaron más de 90 comercios. Se repartieron más de $3.750.000: el primer puesto, de $2.000.000, fue para Francesca, por una escenografía artesanal que recreó productos de panadería y pastelería en un ambiente navideño."
+    "La Cooperativa Eléctrica de Trelew informó que la alta turbiedad del río Chubut afecta la producción de agua potable. Los valores habituales rondan las 80 UNT, pero el monitoreo en la zona de Dolavon marca picos de hasta 2.800 unidades, una situación que excede la capacidad normal de las instalaciones.",
+    "Por eso la Planta Potabilizadora N° 2 suspendió su producción de forma preventiva, mientras que la Planta N° 1 sigue funcionando al 70 % de su capacidad, ya que está diseñada para potabilizar con niveles de hasta 1.500 unidades.",
+    "La restricción, con posibles interrupciones puntuales, alcanza en principio a la zona de Chacras, el Parque Industrial y los barrios Progreso, Corradi, Inta, Menfa, Banderitas, Moreira, Costanera, Amaya y Los Pensamientos.",
+    "Se pidió a los vecinos un uso muy racional del agua y cuidar las reservas domiciliarias para sostener la red y abastecer a la mayor cantidad de sectores posible. Las novedades se irán informando durante el día según evolucione la turbiedad."
    ],
-   "foto": "comercio",
+   "foto": "agua",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-21-9-3-0-trelew-cerro-la-noche-de-los-comercios-con-premios-y-sorteos"
-  },
-  {
-   "id": "28-de-julio-32-lotes-con-servicios",
-   "sec": "ultimas",
-   "ciudad": "28 de Julio",
-   "tema": "Obra pública",
-   "titulo": "28 de Julio abrió las ofertas para la obra de 32 lotes con servicios",
-   "bajada": "La obra, con financiamiento asegurado a través del Plan Galina, empezaría en enero en una manzana de la zona sur del pueblo.",
-   "cuerpo": [
-    "La Municipalidad de 28 de Julio realizó la apertura de sobres para contratar la obra de infraestructura destinada a 32 lotes con servicios. El proyecto cuenta con todo el financiamiento asegurado a través del Plan Galina y se levantará sobre una manzana entera de la zona sur, terreno cedido por el propio Municipio.",
-    "Los trabajos contemplan el tendido de redes de gas y agua potable, la instalación de biodigestores y la construcción de cordones cuneta y badenes, para que las familias cuenten con la infraestructura básica.",
-    "En los próximos días se definirá la adjudicación a la empresa constructora y las tareas comenzarían en enero. Del acto participaron el intendente Luka Jones, la directora de Planeamiento y Desarrollo Sustentable, Meribel Castillo, y concejales."
-   ],
-   "foto": "obra",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
    "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-9-39-0-la-municipalidad-de-28-de-julio-avanza-con-infraestructura-para-32-lotes-con-servicios"
+   "lugar": "lado",
+   "origen": "https://www.diariojornada.com.ar/429187/magazine/restringen_el_agua_potable_por_altos_niveles_de_turbiedad_en_el_rio"
   },
   {
-   "id": "choque-incendio-kennedy-cerro-chenque",
+   "id": "trelew-estacionamiento-medido-gratis-verano",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Temporada de verano",
+   "titulo": "Trelew suspende el cobro del estacionamiento medido desde el 1 de enero",
+   "bajada": "La medida regirá en toda la zona donde funciona el sistema y se evaluará durante enero para definir cuándo se retoma el cobro.",
+   "cuerpo": [
+    "La Municipalidad de Trelew dejará de cobrar el Sistema de Estacionamiento Medido a partir del 1 de enero en toda el área donde funciona. El intendente Gerardo Merino la presentó como parte de las medidas económicas de su gestión, con el objetivo de facilitar el acceso a los comercios del centro e incentivar el consumo local durante el verano.",
+    "El secretario de Gobierno, Mario Romeo, explicó que es una modalidad ya aplicada en años anteriores, aunque no el verano pasado, y que enero y febrero son meses de menor circulación por el receso escolar. Aclaró que la suspensión no tiene fecha de fin definida: en enero se analizará el movimiento y luego el intendente resolverá cuándo se retoma el cobro, con el inicio de clases, previsto para el 22 de febrero, como referencia.",
+    "Mientras dure la suspensión, los trabajadores del servicio tendrán un horario modificado y cumplirán tareas de educación vial para reforzar la concientización sobre las normas de tránsito."
+   ],
+   "foto": "transito",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/desde-enero-no-se-cobrara-el-estacionamiento-medido-en-trelew/"
+  },
+  {
+   "id": "rawson-corte-energia-ruta-a26-martes",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Rawson",
+   "titulo": "Rawson tendrá un corte de energía el martes por la obra de la Ruta A26",
+   "bajada": "Será de 8 a 11 y afectará las Áreas 12 y 13 y el barrio Luis Vernet; la ruta se cortará una hora.",
+   "cuerpo": [
+    "El Servicio Eléctrico de la Cooperativa de Rawson informó que este martes 22 de diciembre habrá un corte de energía de 8 a 11. Alcanzará a las Áreas 12 y 13 y al barrio Luis Vernet, y se hará para energizar la obra Entre Puentes de la Ruta A26.",
+    "Además, en algún momento del corte la Ruta A26 estará interrumpida durante una hora para realizar tareas que requieren el uso de la calzada."
+   ],
+   "foto": "electricidad",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-21-10-13-0-rawson-tendra-un-corte-de-energia-este-martes"
+  },
+  {
+   "id": "dique-ameghino-rescate-pescadores",
    "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Accidentes",
-   "titulo": "Comodoro: un auto se incendió tras un fuerte choque en Kennedy y Cerro Chenque",
-   "bajada": "Dos acompañantes resultaron lesionados en el rostro; la Policía secuestró ambos vehículos y busca registros de cámaras.",
+   "ciudad": "Dique Florentino Ameghino",
+   "tema": "Pesca deportiva",
+   "titulo": "Dique Ameghino: buscan a un pescador tras una emergencia con su lancha",
+   "bajada": "Dos hombres quedaron varados cuando la embarcación se quedó sin combustible; uno ya fue hallado y el otro, con una lastimadura, espera ser rescatado.",
    "cuerpo": [
-    "Un violento choque se registró este domingo en la esquina de avenida Kennedy y Cerro Chenque, en Comodoro Rivadavia. Una Ford EcoSport y un Chevrolet Onix colisionaron y este último se incendió. Intervinieron la Comisaría Tercera, Bomberos y dos ambulancias.",
-    "Al llegar, la Policía encontró los vehículos sin sus conductores; solo estaban los acompañantes, con lesiones en el rostro, que fueron trasladados al hospital para una evaluación. Minutos después se presentó el conductor del Onix, quien dijo que circulaba por Kennedy y que ambos rodados iban a alta velocidad.",
-    "Los autos fueron secuestrados y se constató que hay cámaras de seguridad en la zona que podrían aportar registros para esclarecer cómo ocurrió el choque."
+    "Dos pescadores que habían salido a navegar en el Dique Florentino Ameghino quedaron en una situación de emergencia cuando la lancha sufrió un desperfecto y se quedó sin combustible. El alerta se recibió alrededor de las 00:50, por el llamado de un hombre de Puerto Madryn, amigo de ambos.",
+    "Uno de ellos logró salir caminando, envió su ubicación y caminó toda la noche. A las 7:15 de este lunes los Bomberos Voluntarios del Dique iniciaron la búsqueda cerca de Campos del Valle y finalmente lo encontraron.",
+    "El segundo permanece en el lago con una lastimadura en una rodilla. Los bomberos tienen su ubicación exacta y las tareas de rescate continúan."
    ],
-   "foto": "accidente",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429180/policiales/fuerte_choque_e_incendio_de_un_auto"
+   "foto": "pesca",
+   "arte": "valle",
+   "origen": "https://canal12web.com/desesperada-busqueda-de-un-pescador-en-el-dique-florentino-ameghino/"
   },
   {
-   "id": "abril-respondio-a-menna",
-   "sec": "politica",
+   "id": "controles-viales-fin-de-semana-40-alcoholizados",
+   "sec": "policiales",
    "ciudad": "Provincia",
-   "tema": "Política provincial",
-   "titulo": "Vanesa Abril le respondió a Menna tras los incidentes con Torres en Puerto Madryn",
-   "bajada": "La diputada cuestionó la gestión provincial luego de que el vicegobernador dijera que “ningún apriete ni patoteada” frenará el avance de la Provincia.",
+   "tema": "Seguridad vial",
+   "titulo": "Chubut controló más de 7.300 vehículos y detectó a 40 conductores alcoholizados",
+   "bajada": "Los operativos del fin de semana incluyeron 4.236 test de alcoholemia, 22 vehículos retenidos y 174 infracciones.",
    "cuerpo": [
-    "Los incidentes del jueves en el comité radical de Puerto Madryn, donde trabajadores de Alpesca increparon al gobernador Ignacio Torres, generaron un nuevo cruce entre el oficialismo y la oposición. El vicegobernador Gustavo Menna aseguró que “ningún apriete ni patoteada va a impedir que la Provincia siga avanzando”.",
-    "La diputada provincial Vanesa Abril respondió en redes sociales: “¿De qué provincia está hablando? Chubut avanza en desocupación, pobreza, comercios y empresas que cierran sus puertas, en chubutenses endeudados, en inseguridad… ¿Que siga avanzando hacia dónde?”."
+    "El Ministerio de Seguridad y Justicia desplegó durante el fin de semana controles viales en distintos puntos de la provincia. La Subsecretaría de Seguridad Vial fiscalizó 7.333 vehículos, hizo 4.236 test de alcoholemia y retiró de circulación a 40 conductores alcoholizados. Se retuvieron 22 vehículos y se labraron 174 infracciones.",
+    "Las mayores graduaciones se registraron en Comodoro Rivadavia, con dos casos de 2,88 y 2,72 gramos de alcohol por litro de sangre. Allí se controlaron 1.661 vehículos y se detectaron 20 conductores alcoholizados.",
+    "En Trelew se verificaron 1.264 vehículos y hubo siete casos positivos; en Esquel, 1.641 vehículos y seis positivos; y en la Comarca Andina, 1.185 vehículos y cuatro casos. En Puerto Madryn se controlaron 266 vehículos, con 14 infracciones y 13 rodados retenidos."
    ],
-   "foto": "legislatura",
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2026/12/vanesa-abril-cruzo-a-menna/"
+   "foto": "transito",
+   "arte": "ruta",
+   "origen": "https://www.madrynahora.com/chubut/chubut-controlo-mas-de-7-300-vehiculos-y-detecto-a-40-conductores-alcoholizados/"
+  },
+  {
+   "id": "zamira-perea-martin-fierro-danza",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Cultura chubutense",
+   "titulo": "Una bailarina comodorense ganó el Martín Fierro de la Danza 2026",
+   "bajada": "Zamira Perea recibió la estatuilla en el Golden Center de Buenos Aires y fue recibida por la secretaria de Cultura de Comodoro.",
+   "cuerpo": [
+    "La joven comodorense Zamira Perea se quedó con un Martín Fierro de la Danza 2026, en la ceremonia realizada en diciembre en el Golden Center de la Ciudad de Buenos Aires. El certamen, que cumplió su segunda edición, fue declarado de interés cultural por la capital del país. Para llegar a la final pasó por audiciones mediante el envío de videos; el año anterior había sido ternada sin lograr el premio.",
+    "La secretaria de Cultura de Comodoro, Liliana Peralta, la recibió y destacó su recorrido: \"Detrás de un premio como este hay disciplina, constancia y mucho amor por lo que se hace\".",
+    "Perea contó que baila desde los 4 años y que el reconocimiento representa más de 15 años de esfuerzo. \"Es un logro único para Comodoro y para la provincia\", dijo. Su deseo es seguir participando del evento y encontrar espacios para presentarse en la ciudad."
+   ],
+   "foto": "teatro",
+   "arte": "escenario",
+   "origen": "https://cholilaonline.ar/2026/12/martin-fierro-de-la-danza-2026-zamira-perea-comodoro.html",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429179/internacional/tormenta_invernal_deja_a_unas_400000_personas_sin_electricidad",
-  "https://www.adnsur.com.ar/nam/con-la-heladera-casi-vacia--tarta-de-acelga-que-no-larga-agua_a6b12acf0fb2f2a8cca462acd",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-9-23-0-clima-en-chubut-como-estara-el-tiempo-este-lunes-21-de-diciembre",
-  "https://www.eldiarioweb.com/2026/12/a-quienes-alcanza-el-asueto-nacional-del-24-y-31-de-diciembre/",
-  "https://www.eldiarioweb.com/2026/12/comodoro-rivadavia-no-adhirio-a-las-elecciones-provinciales-de-marzo/",
-  "https://www.madrynahora.com/chubut/trelew-detuvieron-a-un-hombre-que-tenia-dos-pedidos-de-captura-vigentes/",
-  "https://www.madrynahora.com/chubut/trelew-detuvieron-a-un-joven-acusado-de-amenazar-a-su-madre-con-prenderle-fuego-la-casa/",
-  "https://canal12web.com/comodoro-no-adhirio-a-las-elecciones-provinciales-del-21-de-marzo-y-todavia-no-definio-cuando-elegira-intendente/",
-  "https://canal12web.com/estado-de-rutas-en-chubut-vialidad-nacional-advirtio-por-viento-lluvia-baches-y-desvios/",
-  "https://canal12web.com/el-senado-debatira-manana-el-acuerdo-comercial-entre-argentina-y-estados-unidos-que-contempla/",
-  "https://canal12web.com/puerto-madryn-dejo-su-camioneta-estacionada-y-alguien-le-destrozo-el-parabrisas-a-golpes/",
-  "https://cholilaonline.ar/2026/12/paro-comodoro-camioneros-uocra-rutas-3-y-26-hasta-las-14.html",
-  "https://cholilaonline.ar/2026/12/ate-bloquea-cuatro-aeropuertos-y-marcha-hoy-al-aeroparque.html"
+  "https://www.diariojornada.com.ar/429182/policiales/operacion_berlin_75_procesamientos_y__3800_millones_en_embargos",
+  "https://www.diariojornada.com.ar/429189/politica/sastre_y_su_candidatura_quiero_tomar_un_tiempo_y_ser_muy_cauto_con_esa_decision",
+  "https://www.diariojornada.com.ar/429188/economia/el_banco_central_ejecutara_el_swap_con_china_para_pagar_vencimientos",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-21-10-30-0-que-sucedio-durante-la-grabacion-del-programa-de-mirtha-legrand",
+  "https://www.eldiarioweb.com/2026/12/juzgados-de-paz-con-plena-conectividad/",
+  "https://www.eldiarioweb.com/2026/12/la-morosidad-empresarial-crecio-45-y-cheques-rechazados-se-dispararon-casi-87/",
+  "https://www.eldiarioweb.com/2026/12/el-indec-contradice-a-milei/",
+  "https://www.eldiarioweb.com/2026/12/el-pesebre-ensangrentado-de-africa-ante-la-ceguera-del-mundo/",
+  "https://www.madrynahora.com/chubut/el-negocio-narco-desde-la-carcel-de-rawson-cayeron-procesados-el-gusano-menocchio-sus-hijos-y-dos-guardiacarceles-federales/",
+  "https://canal12web.com/la-noche-de-los-comercios-convoco-a-trelew-con-espectaculos-descuentos-y-premios-millonarios/",
+  "https://canal12web.com/deportivo-madryn-conocera-el-martes-el-fixture-de-la-liga-profesional-2027/",
+  "https://cholilaonline.ar/2026/12/incendio-en-una-vivienda-de-rawson-bomberos.html",
+  "https://cholilaonline.ar/2026/12/uuocra-comodoro-raul-silva-1800-desocupados-paro-rutas-3-y-26.html",
+  "https://cholilaonline.ar/2026/12/elecciones-chubut-comodoro-no-adhirio-21-marzo-vencio-plazo.html"
  ]
 }
