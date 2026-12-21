@@ -77,6 +77,69 @@
  ],
  "notas": [
   {
+   "id": "san-miguel-viandas-solidarias",
+   "fecha": "2026-12-21T20:06:59-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Vecinos del barrio San Miguel de Madryn cocinaron viandas gratuitas para familias necesitadas",
+   "bajada": "Un grupo de amigos preparó pollo al disco y lo entregó en la Junta Vecinal, con aportes de comerciantes.",
+   "cuerpo": [
+    "Un grupo de vecinos del barrio San Miguel de Puerto Madryn se organizó para preparar pollo al disco y entregar viandas gratuitas a quienes necesitaran un plato de comida. Las porciones se repartieron desde las 20 en la sede de la Junta Vecinal.",
+    "La idea surgió entre amigos y trabajadores del barrio durante un asado. \"A nadie le gustaría irse a dormir con la panza vacía\", contó Luis Vera, uno de los impulsores, quien remarcó que no hay banderas políticas: \"Somos todos amigos, trabajadores\".",
+    "Colaboró la pollería Puro Pollo y se sumaron otros vecinos y comerciantes. También acompañó Verónica Proboste, recientemente elegida para integrar la Junta Vecinal, que celebró que el espacio sirva como punto de encuentro para actividades solidarias.",
+    "Vera, que nació y creció en San Miguel, insistió en que las sedes vecinales estén abiertas y disponibles para ayudar a quienes más lo necesitan."
+   ],
+   "arte": "ciudad",
+   "tema": "Solidaridad"
+  },
+  {
+   "id": "gaiman-reconocio-deportistas-becados",
+   "fecha": "2026-12-21T20:06:58-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman reconoció a sus cuatro deportistas becados y abrirá una nueva convocatoria en febrero",
+   "bajada": "El intendente Raúl Ferrero recibió a los atletas que integraron el programa municipal de becas durante 2026.",
+   "cuerpo": [
+    "Este lunes 21 de diciembre, en la Municipalidad de Gaiman, se realizó un encuentro de reconocimiento a los deportistas acompañados durante 2026 por el programa de becas de la Dirección de Deportes y Recreación. Participaron el intendente Raúl Ferrero y la directora del área, Noelia Bragoli.",
+    "Fueron distinguidos Zoe Franco, en tiro; Adriana Millaguala, en atletismo; Jonathan Vidal, en triatlón; y Benjamín Farías, en ciclismo. Contaron sus experiencias, mostraron las medallas obtenidas y repasaron el año, en el que superaron los objetivos y la cantidad de competencias previstas en sus proyectos.",
+    "Ferrero los felicitó por su esfuerzo y compromiso, y les entregaron un presente. Además, se anticipó que en febrero de 2027 se abrirá una nueva convocatoria para acceder a las becas, que buscan acompañar a los deportistas de la localidad en competencias y proyectos."
+   ],
+   "arte": "cancha",
+   "tema": "Becas deportivas"
+  },
+  {
+   "id": "madryn-pretemporada-4-de-enero-primera",
+   "fecha": "2026-12-21T20:06:57-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn volverá a entrenar el 4 de enero y no debutará antes de la tercera fecha",
+   "bajada": "El Aurinegro empezará la pretemporada para su primera temporada en Primera, y este martes se sortea el fixture de la Liga Profesional 2027.",
+   "cuerpo": [
+    "Tras los festejos por el histórico ascenso ante Colón, Deportivo Madryn comienza a planificar su estreno en la máxima categoría. El plantel volverá a los entrenamientos el lunes 4 de enero, a las 18, para iniciar la pretemporada de cara a la Liga Profesional 2027.",
+    "El campeonato está previsto para el fin de semana del 24 de enero, pero el equipo portuario deberá esperar, como mínimo, hasta la tercera fecha para hacer su debut.",
+    "En los próximos días habrá reuniones entre el cuerpo técnico y la dirigencia. La idea es sostener buena parte de la estructura que logró el ascenso y reforzarla. Varios futbolistas tienen contrato por al menos un año más, se esperan algunas salidas, pero no una renovación profunda del plantel.",
+    "El martes 22 de diciembre, desde las 11, se hará el sorteo del fixture en el predio de la AFA en Ezeiza, con los 30 equipos participantes. Allí se sabrá cuándo recibirá al primer rival en el estadio Abel Sastre."
+   ],
+   "arte": "cancha",
+   "tema": "Madryn en Primera"
+  },
+  {
+   "id": "pj-frente-unidos-por-chubut",
+   "fecha": "2026-12-21T20:06:56-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "El PJ anunció el frente Unidos por Chubut junto al Frente Renovador y fuerzas aliadas",
+   "bajada": "El peronismo chubutense confirmó la conformación de un frente electoral tras semanas de negociaciones entre distintos partidos.",
+   "cuerpo": [
+    "El Partido Justicialista de Chubut anunció la conformación de Unidos por Chubut, un frente político que, según la conducción partidaria, surgió después de varias semanas de conversaciones y acercamientos entre distintas fuerzas.",
+    "El espacio está integrado por el PJ, Chubut Somos Todos, el Frente Renovador, el Partido del Trabajo y del Pueblo, el Partido de la Victoria y el Partido de la Cultura, la Educación y el Trabajo, vinculado al líder de los Camioneros, Jorge Taboada.",
+    "\"Este frente no es el resultado de una sola voluntad, sino del esfuerzo compartido de muchísimos compañeros y compañeras, de distintas fuerzas políticas, que entendieron que Chubut es más grande que cualquier diferencia\", señala el comunicado difundido por el partido.",
+    "El anuncio busca mostrar una señal de unidad en medio de las discusiones internas que atravesó el peronismo provincial y de las negociaciones para construir un espacio opositor con proyección electoral."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "alerta-amarilla-lluvias-cordillera-22-23",
    "fecha": "2026-12-21T19:10:17-03:00",
    "sec": "ultimas",
@@ -1303,67 +1366,6 @@
    ],
    "arte": "ciudad",
    "tema": "Navidad"
-  },
-  {
-   "id": "rural-bike-virgencita-trelew-cierre",
-   "fecha": "2026-12-20T20:06:49-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Cerró el año el rural bike en el circuito de La Virgencita, en la zona de chacras de Trelew",
-   "bajada": "La prueba de mountain bike, organizada por Federico Lemarchand, tuvo varias categorías y distancias en ambas ramas.",
-   "cuerpo": [
-    "Con mucho éxito se disputó la competencia de mountain bike organizada por Federico Lemarchand y su grupo de colaboradores en el circuito de La Virgencita, en la zona de chacras de Trelew. La prueba tuvo múltiples categorías en ambas ramas y distintas distancias.",
-    "En Libres masculino, el podio fue para Leonardo Chiaccio, Thiago Coraza y Manuel Escanes. En Master B ganó Leonardo Bandiera, seguido de Eduardo Contreras y Diego Cortez; en Master C, Horacio Garitano fue primero, con Alfredo Martínez y Alejandro Suárez detrás; y en Master D se impuso Horacio Balbuena, escoltado por Roberto Bertón y Eduardo Cerviño.",
-    "En Promocionales +40 ganó Daniel Baigorria, con Fabio Llancafil y Darío Montiel; en Promocionales -40, Hernán Castañeda, Joaquín Irazoque y Valentino Lloyd. En damas, Angelina Contreras, Silvina Maidana y Luciana Urra Iparraguirre fueron las primeras en -40, y Viviana Montiel y Estefanía Maidana, en +40."
-   ],
-   "arte": "ruta",
-   "tema": "Ciclismo"
-  },
-  {
-   "id": "tania-gallardo-deportista-anio-el-maiten",
-   "fecha": "2026-12-20T20:06:48-03:00",
-   "sec": "deportes",
-   "ciudad": "El Maitén",
-   "titulo": "Tania Aymin Gallardo fue elegida Deportista del Año en El Maitén",
-   "bajada": "La joven atleta de pruebas combinadas fue distinguida en la sexta Fiesta del Deporte de la localidad, que reunió a unos 300 deportistas.",
-   "cuerpo": [
-    "La localidad de El Maitén celebró la sexta edición de su Fiesta del Deporte, una velada que convocó a unos 300 atletas de distintas disciplinas y en la que Tania Aymin Gallardo fue coronada como Deportista del Año. El evento, organizado por el municipio, contó con un fuerte acompañamiento de Chubut Deportes.",
-    "Gallardo cierra un 2026 sobresaliente en las pruebas combinadas de atletismo: en mayo ganó la medalla de oro en hexatlón en los Juegos EPADE de Neuquén y en noviembre volvió a destacarse a nivel nacional en Mar del Plata.",
-    "La noche del lunes 14 de diciembre hubo además premios por ternas, menciones especiales y el galardón a la Revelación 2026. La fiesta fue el cierre del trabajo anual de la Dirección de Deportes local, a cargo de Maximiliano Manosalva, y la encabezó junto al intendente Oscar Currilén."
-   ],
-   "arte": "cancha",
-   "tema": "Fiesta del Deporte"
-  },
-  {
-   "id": "libro-bilingue-bosque-petrificado-arce",
-   "fecha": "2026-12-20T20:06:47-03:00",
-   "sec": "turismo",
-   "ciudad": "Sarmiento",
-   "titulo": "Editan un libro bilingüe sobre la flora del Bosque Petrificado de Sarmiento",
-   "bajada": "La doctora en Ciencias Biológicas María Elena Arce volcó décadas de investigación sobre el área protegida en una publicación que describe unas 60 especies vegetales.",
-   "cuerpo": [
-    "La doctora en Ciencias Biológicas María Elena Arce, nacida y criada en Comodoro Rivadavia, plasmó en un libro bilingüe sus años de estudio sobre el Bosque Petrificado de Sarmiento. La obra, editada en 2025, une ciencia, divulgación y conservación, y describe unas 60 especies vegetales.",
-    "Arce contó que el tema comenzó como su tesis de maestría en España, cuando la Provincia proyectaba crear el área protegida y necesitaba información sobre la flora del lugar. Con el tiempo profundizó el estudio de especies endémicas, en particular aquellas de distribución geográfica restringida, como el Senecio coluapiensis.",
-    "\"Sabiendo que existen especies muy frágiles, si la persona que visita el lugar las reconoce, las va a cuidar y va a tratar de ir siempre por el sendero\", explicó la autora, que sostiene que conocer el valor de la vegetación es una herramienta de conservación.",
-    "Según planteó, el bosque es \"como un libro abierto\": donde hoy hay una estepa árida existieron bosques húmedos y subtropicales, y la erosión dejó al descubierto testimonios de millones de años."
-   ],
-   "arte": "meseta",
-   "tema": "Bosque Petrificado"
-  },
-  {
-   "id": "sastre-ascenso-madryn-felices",
-   "fecha": "2026-12-20T20:06:46-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Sastre, tras el ascenso de Madryn: \"No tomamos dimensión de lo que esto significa, pero estamos felices\"",
-   "bajada": "El intendente y expresidente del club aurinegro habló de la emoción que vivió tras el triunfo ante Colón que le dio a Deportivo Madryn el pase a la Liga Profesional.",
-   "cuerpo": [
-    "Gustavo Sastre, intendente de Puerto Madryn y expresidente de Deportivo Madryn, vivió con mucha emoción la consagración del equipo frente a Colón y, al terminar el partido, contó lo que sentía por un logro histórico para el club y para toda la ciudad. \"No tomamos dimensión de lo que esto significa, pero estamos felices\", dijo.",
-    "Sastre destacó el camino recorrido por la institución y las dificultades que tuvo que atravesar en los últimos años. \"Por ahí nadie sabe, parece que es fácil, el trabajo que lleva atrás la institución y mucho más para llegar a Primera\", señaló. También valoró el respaldo de la gente: \"Hoy se le ganó a un gran rival con el respaldo de toda la gente de Madryn, de la provincia y de la Patagonia\".",
-    "El intendente contó además que los festejos estuvieron atravesados por los recuerdos familiares: una bandera colgada con la cara de su padre lo hizo pensar especialmente en él durante la celebración."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
