@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "anses-trabajadores-reclamo-salarial-bajas",
+   "fecha": "2026-12-21T22:07:20-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Trabajadores de ANSES denuncian un atraso salarial del 45% y más de 3.400 bajas",
+   "bajada": "Advierten que la reducción de personal afecta la atención en las delegaciones de todo el país, incluidas Trelew y Puerto Madryn.",
+   "cuerpo": [
+    "Alejandro Carusso, referente de los trabajadores de ANSES, detalló los reclamos del sector: un atraso salarial del 45% y 18 meses sin paritarias. \"Por más que digan que no hay inflación, sabemos todos que las cosas aumentan todos los días\", afirmó.",
+    "Los empleados también denuncian una fuerte reducción de las plantas de personal desde el inicio de la actual gestión nacional, con más de 3.400 bajas, que impacta en la atención en las delegaciones del país, entre ellas las de Trelew y Puerto Madryn.",
+    "Carusso mencionó la caída del turismo en Madryn como consecuencia de la pérdida de poder adquisitivo: \"La gente básicamente no tiene plata para viajar\". Además del reclamo salarial, los trabajadores piden incorporar un gabinete psicológico en la Comisión de Medio Ambiente de Trabajo del convenio colectivo, por la preocupación por la salud mental de los empleados."
+   ],
+   "arte": "banco",
+   "tema": "ANSES",
+   "lugar": "lado"
+  },
+  {
+   "id": "clausura-pesquera-rawson-sin-habilitacion",
+   "fecha": "2026-12-21T22:07:19-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Clausuraron una pesquera del puerto de Rawson sin habilitación y con mercadería sin procedencia",
+   "bajada": "Tras un allanamiento, secuestraron unos tres kilos de producto y constataron equipos de frío en funcionamiento.",
+   "cuerpo": [
+    "Una pesquera del puerto de Rawson fue clausurada durante un operativo de la Municipalidad, la Policía y la Secretaría de Pesca. La coordinadora de Abasto y Bromatología, Johana Araujo, explicó que el procedimiento comenzó el viernes, cuando la Policía detectó actividad en el lugar y pidió la presencia de inspectores.",
+    "Los responsables dijeron contar con habilitación, pero los papeles exhibidos tenían varios años y no estaban vigentes. Según Araujo, el responsable cerró el acceso con un candado e impidió el ingreso, por lo que se hizo la denuncia y esa noche se realizó un allanamiento.",
+    "Dentro encontraron mercadería procesada cuya procedencia no pudo acreditarse y se incautaron unos tres kilos, que quedaron a cargo de la Secretaría de Pesca. También había tres túneles de frío en funcionamiento y una cámara con productos envasados. Se labró el acta de infracción y se dispuso la clausura.",
+    "Araujo indicó que el establecimiento está en el sector céntrico del puerto, donde funciona la mayoría de las plantas pesqueras, y que los controles buscan verificar habilitaciones y condiciones para manipular alimentos."
+   ],
+   "arte": "mar",
+   "tema": "Pesca"
+  },
+  {
+   "id": "astillero-patagonia-naval-comodoro-inauguracion",
+   "fecha": "2026-12-21T22:07:18-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Torres inauguró el Astillero Patagonia Naval en Comodoro, que proyecta más de 300 puestos de trabajo",
+   "bajada": "El astillero volvió a funcionar tras más de dos décadas de inactividad, con una inversión superior a los 15 millones de dólares.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres encabezó el domingo, junto al intendente Othar Macharashvili, la inauguración del Astillero Patagonia Naval en el puerto de Comodoro Rivadavia. La obra proyecta generar más de 300 puestos de trabajo directos e indirectos y busca diversificar la matriz productiva de la ciudad y de la cuenca del Golfo San Jorge.",
+    "Durante el acto se elevó el buque pesquero Marcala I con el sistema Syncrolift, una plataforma que puede operar con embarcaciones de hasta 2.000 toneladas y 78 metros de eslora y que volvía a funcionar después de más de 20 años. Estuvieron presentes los intendentes de Rada Tilly, Mariel Peralta, y de Sarmiento, Sebastián Balochi, entre otras autoridades, diputados provinciales, concejales y trabajadores.",
+    "Torres repasó las medidas que hicieron posible la recuperación: el dragado del puerto, concretado en 2024 tras tres décadas sin obras de esa magnitud, la Ley de Promoción de la Industria Naval, la concesión del astillero por 20 años otorgada en 2025 y su incorporación al régimen de Zona Franca. \"Ese dragado fue condición necesaria para poder hoy estar celebrando este día\", sostuvo."
+   ],
+   "arte": "mar",
+   "tema": "Industria naval",
+   "lugar": "lead"
+  },
+  {
    "id": "uthgra-madryn-cajas-navidenas",
    "fecha": "2026-12-21T21:06:43-03:00",
    "sec": "ultimas",
@@ -212,8 +260,7 @@
     "El intendente pidió extremar los cuidados y remediar correctamente el sitio del accidente, que sigue clausurado. También se reiteró el pedido de trasladar la actividad fuera del ejido urbano, algo que alcanzará a las futuras plantas de depósito de químicos."
    ],
    "arte": "petroleo",
-   "tema": "PECOM",
-   "lugar": "lead"
+   "tema": "PECOM"
   },
   {
    "id": "othar-recorrio-base-transporte-urbano",
@@ -277,8 +324,7 @@
     "Durante el fin de semana, Hualpa y Juan Escobar, secretario general de Unidad Socialista de Chubut, participaron del festival Reimaginar Comodoro, en el Parque de la Ciudad, donde se debatió el futuro de la región ante la retirada de YPF."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "uthgra-madryn-primera-turismo-empleo",
@@ -1320,52 +1366,6 @@
    ],
    "arte": "escenario",
    "tema": "Fiestas"
-  },
-  {
-   "id": "despiste-rotonda-huracan-trelew",
-   "fecha": "2026-12-20T22:07:27-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Un auto despistó en la rotonda del acceso sur de Trelew y su conductor salió ileso",
-   "bajada": "El hecho ocurrió el sábado cerca del complejo deportivo del Club Huracán. El joven de 20 años dio negativo en el test de alcoholemia.",
-   "cuerpo": [
-    "Un Volkswagen Vento despistó el sábado al ingresar a la rotonda cercana al complejo deportivo del Club Huracán, en el acceso sur de Trelew, donde confluyen la ruta 7 y la nacional 25, que conduce a Rawson. El auto quedó en un desnivel y costó sacarlo.",
-    "Su único ocupante, un estudiante de 20 años, salió ileso y rechazó asistencia médica. Los daños del vehículo fueron parciales y no graves, según evaluaron las autoridades.",
-    "El conductor atribuyó la pérdida de control al pavimento húmedo por la lluvia caída minutos antes. La prueba de alcoholemia dio negativo."
-   ],
-   "arte": "ruta",
-   "tema": "Accidentes"
-  },
-  {
-   "id": "madryn-corte-agua-zona-3-lunes-21",
-   "fecha": "2026-12-20T22:07:26-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: este lunes el corte de agua de 24 horas llega a la zona 3",
-   "bajada": "El Plan Verano continúa su cronograma: el servicio se interrumpirá de 00:00 a 24:00 en los sectores A3, B3 y C3 y barrios aledaños.",
-   "cuerpo": [
-    "Por los altos niveles de consumo y la turbiedad del río Chubut, que exige más tiempo para potabilizar, continúa el cronograma de cortes: este lunes 21 de diciembre le toca a la zona 3. El abastecimiento estará interrumpido de 00:00 a 24:00.",
-    "La zona 3 abarca los sectores A3, B3 y C3, además de las Quintas del Mirador, Solanas de la Patagonia, ProCreAr, Pioneros del Sur, loteos aledaños y la etapa 3 de El Doradillo. El sector C3 incluye el barrio San Miguel, el Presidente Perón y el área que circunda la ciudad.",
-    "A medianoche se abrirán las válvulas para abastecer a la zona 2. Se pidió a la comunidad un uso extremadamente responsable del agua para acelerar la recuperación de los niveles de reserva."
-   ],
-   "arte": "mar",
-   "tema": "Agua Madryn"
-  },
-  {
-   "id": "trevelin-elecciones-21-marzo-2027",
-   "fecha": "2026-12-20T22:07:25-03:00",
-   "sec": "politica",
-   "ciudad": "Trevelin",
-   "titulo": "Trevelin también votará el 21 de marzo de 2027, junto con la elección provincial",
-   "bajada": "El intendente Héctor Ingram promulgó la ordenanza que adhiere el municipio al decreto provincial que fijó la fecha de los comicios.",
-   "cuerpo": [
-    "Trevelin confirmó que sus elecciones municipales se realizarán el domingo 21 de marzo de 2027, en coincidencia con la convocatoria provincial. La decisión quedó oficializada mediante una ordenanza promulgada por el intendente Héctor Ingram.",
-    "La norma establece la adhesión del municipio al decreto provincial que fijó la fecha de los comicios en todo el territorio chubutense.",
-    "Los vecinos elegirán al próximo intendente y renovarán las diez bancas titulares del Concejo Deliberante, además de sus suplentes.",
-    "La normativa indica que el Tribunal Electoral Provincial tendrá a su cargo la conducción del proceso, con participación del Tribunal Electoral Municipal."
-   ],
-   "arte": "cordillera",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
