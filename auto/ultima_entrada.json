@@ -1,114 +1,80 @@
 {
  "notas": [
   {
-   "id": "comodoro-no-adhiere-elecciones-21-marzo",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Elecciones 2027",
-   "lugar": "lead",
-   "titulo": "Comodoro y Dolavon no adhirieron al adelantamiento de las elecciones del 21 de marzo",
-   "bajada": "El secretario electoral permanente, Alejandro Tullio, confirmó que ambas localidades votarán en otra fecha, mientras que la mayoría de los municipios acompañará la convocatoria provincial.",
-   "cuerpo": [
-    "Comodoro Rivadavia finalmente no se sumó al adelantamiento de las elecciones convocadas para el 21 de marzo. Lo confirmó Alejandro Tullio, secretario electoral permanente de Chubut, quien había explicado que hasta el domingo la ciudad no había comunicado formalmente su adhesión y que todavía podía hacerlo. En la misma situación está Dolavon, que ya había informado que no adheriría.",
-    "Tullio indicó además que no recibió comunicaciones de Epuyén, Gualjaina y Puerto Pirámides, y que el resto de los municipios y comunas acompañarán la fecha provincial. Aclaró que los municipios con tribunal electoral propio pueden organizar sus comicios cuando lo decidan, aunque advirtió que eso implicará un costo adicional, ya que la Provincia se hará cargo de los gastos de la jornada del 21 de marzo.",
-    "El funcionario recordó que el plazo para presentar reclamos por errores u omisiones en los padrones provisorios y para pedir el reconocimiento de alianzas electorales vencía anoche. El padrón ya fue cerrado y se trabaja en la versión definitiva. Despierta Chubut ya había presentado su solicitud de reconocimiento, y el 15 de enero vence el plazo para presentar las listas de candidatos.",
-    "Por último, Tullio señaló que se necesitan 3.000 voluntarios para cubrir las autoridades de mesa y explicó cómo funcionará la boleta única."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-48-0-comodoro-no-adhirio-al-adelantamiento-de-las-elecciones-provinciales-del-21-de-marzo"
-  },
-  {
-   "id": "concejo-trelew-ultima-sesion-2026",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Concejo de Trelew",
-   "lugar": "lado",
-   "titulo": "El Concejo de Trelew cierra el año con alivio fiscal para comercios y un régimen de promoción industrial",
-   "bajada": "La última sesión ordinaria de 2026, desde las 11, también trata la cesión de un terreno para un CAPS en Planta de Gas y una actualización de la tarifa de taxis.",
-   "cuerpo": [
-    "El Concejo Deliberante de Trelew realizará hoy, desde las 11, su última sesión ordinaria de 2026. La agenda incluye tres proyectos del Ejecutivo municipal: un Régimen de Promoción Industrial y Logística, un régimen de alivio fiscal exclusivo para el sector comercial y la adhesión a la ley provincial que prorroga la emergencia económico-financiera y administrativa.",
-    "El alivio fiscal busca establecer un esquema de beneficios tributarios para los comerciantes de la ciudad. Tanto este proyecto como el de promoción industrial y logística están previstos para su tratamiento sobre tablas.",
-    "Los concejales también considerarán la cesión de un inmueble en el barrio Planta de Gas, donde se construirá un Centro de Atención Primaria de la Salud (CAPS), y una modificación de los valores de la tarifa de taxis, que cuenta con despacho de la Comisión de Hacienda."
-   ],
-   "foto": "gobierno",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-47-0-concejo-trata-hoy-alivio-fiscal-para-comercios-y-la-cesion-de-inmueble-para-un-caps-en-planta-de-gas"
-  },
-  {
-   "id": "rawson-corte-luz-martes-22-ruta-a26",
+   "id": "madryn-asueto-24-y-31-diciembre",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Servicio eléctrico",
-   "titulo": "Rawson: corte de energía este martes de 8 a 11 por obras en la Ruta A26",
-   "bajada": "Afectará las Áreas 12 y 13 y el barrio Luis Vernet. La ruta también estará cortada durante una hora.",
+   "ciudad": "Puerto Madryn",
+   "tema": "Fiestas de fin de año",
+   "titulo": "Madryn dio asueto administrativo el 24 y el 31 de diciembre",
+   "bajada": "El intendente Gustavo Sastre resolvió que los empleados municipales no trabajen en las dos jornadas completas de Nochebuena y Fin de Año.",
    "cuerpo": [
-    "El Servicio Eléctrico de Rawson informó que este martes 22 de diciembre habrá un corte de energía de 8 a 11 que afectará las Áreas 12 y 13 y el barrio Luis Vernet. La interrupción es necesaria para energizar la obra Entre Puentes de la Ruta A26.",
-    "Además, en algún momento durante el corte la Ruta A26 estará interrumpida por el lapso de una hora, para realizar tareas que requieren el uso de la calzada."
+    "La Municipalidad de Puerto Madryn informó que el intendente Gustavo Sastre declaró asueto administrativo para los jueves 24 y 31 de diciembre, mediante la Resolución N.º 2308/26, firmada el 16 de diciembre.",
+    "La medida busca que los agentes municipales puedan viajar y compartir las fiestas con su familia. Las secretarías del Ejecutivo deberán organizar guardias para asegurar los servicios básicos indispensables.",
+    "En Puerto Pirámides, el asueto administrativo rige el 23 y el 30 de diciembre a partir de las 12, y todo el día el 24 y el 31, según un decreto provincial y una resolución municipal."
+   ],
+   "foto": "edificio",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429204/magazine/el_municipio_de_madryn_dio_asueto_para_el_24_y_31"
+  },
+  {
+   "id": "quini-6-comodoro-agencia-6045-premio",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Quini 6",
+   "titulo": "Una agencia de Comodoro vendió un premio de $107 millones del Quini 6",
+   "bajada": "La titular de la Agencia 6045 contó que el ganador es un apostador habitual que juega online siempre con los mismos números.",
+   "cuerpo": [
+    "La Agencia 6045 de Comodoro Rivadavia vendió la boleta ganadora de $107 millones en el Quini 6. Su titular, Eva Raquel Hernández, dijo que la noticia la tomó por sorpresa y la calificó como \"un regalo de Papá Noel\".",
+    "Con 21 años al frente del comercio, explicó que ya habían entregado premios importantes de Telebingo, pero es la primera vez que venden una suma tan alta en Quini 6 o Loto. Aclaró que fue la única boleta premiada en la agencia y que, por el monto, podría tratarse de un premio compartido con ganadores de otros lugares del país.",
+    "Según contó, el ganador es un cliente frecuente que juega en forma virtual y \"siempre jugaba los mismos números\". La agenciera esperaba la notificación oficial de Lotería con el detalle del premio."
+   ],
+   "foto": "comercio",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429202/magazine/una_agencia_de_comodoro_vendio_un_premio_de__107_millones"
+  },
+  {
+   "id": "turbiedad-rio-chubut-gaiman-dolavon-madryn",
+   "sec": "ultimas",
+   "ciudad": "Gaiman",
+   "tema": "Turbiedad río Chubut",
+   "titulo": "Turbiedad del río Chubut: Gaiman, Dolavon y Madryn también sufren restricciones de agua",
+   "bajada": "Con picos de 2.800 UNT en Dolavon, la cisterna de Gaiman quedó en niveles mínimos y Servicoop programó nuevos cortes en Puerto Madryn.",
+   "cuerpo": [
+    "La alta turbiedad del río Chubut, que llegó a 2.800 UNT en la zona de Dolavon frente a unos 80 habituales, complica la potabilización en el Valle Inferior y en Puerto Madryn. Municipios y cooperativas piden priorizar los usos esenciales.",
+    "Gaiman informó que las reservas de su cisterna están en niveles mínimos y pidió no regar ni lavar vehículos o veredas. En Dolavon, el tratamiento del agua se interrumpe desde las 21, con previsión de retomarlo cerca de las 12 del día siguiente, según cómo evolucione el río; ya se había frenado desde la noche del sábado 19.",
+    "En Trelew, la Planta N.º 2 sigue suspendida de manera preventiva y la N.º 1 opera al 70% de su capacidad. En Puerto Madryn, Servicoop programó un nuevo corte para los sectores A3, B3 y C3 y distintos loteos, ya que el alto consumo y la turbiedad alargan los tiempos del proceso."
+   ],
+   "foto": "agua",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
+   "arte": "valle",
+   "origen": "https://cholilaonline.ar/2026/12/turbiedad-en-el-rio-chubut.html"
+  },
+  {
+   "id": "trelew-corte-energia-distribuidor-2-martes",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Servicio eléctrico",
+   "titulo": "Trelew: corte de energía este martes de 14 a 17 en chacras del Distribuidor N.º 2",
+   "bajada": "La interrupción fue pedida por un usuario para realizar tareas de poda cerca de la línea eléctrica.",
+   "cuerpo": [
+    "La Cooperativa Eléctrica de Trelew informó que hoy, de 14 a 17, se interrumpirá el suministro en un tramo del Distribuidor N.º 2, dependiente de la Subestación Transformadora N.º 1.",
+    "El corte afectará a las chacras 72, 77, 78, 79, 84, 96, 97, 100, 101 y 102, además de los usuarios de Radio LU20, Fuhrmann y la Planta de Hormigón Sudelco.",
+    "La interrupción fue solicitada por un usuario de una de las chacras para podar árboles cerca de la línea. Los trabajos quedan sujetos a las condiciones climáticas y a posibles razones de fuerza mayor."
    ],
    "foto": "electricidad",
    "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.diariojornada.com.ar/429221/magazine/habra_interrupcion_en_el_servicio_electrico_en_rawson"
-  },
-  {
-   "id": "cab-madryn-prefederal-basquet-sanz",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Básquet Madryn",
-   "titulo": "Sanz, entrenador de la CAB: \"Para el club es muy seductor tener una plaza en el Federal\"",
-   "bajada": "El técnico celebró el título del Clausura de la ABECH y la clasificación al Prefederal, y pidió trabajar con equipos locales para armar una zona en el torneo nacional.",
-   "cuerpo": [
-    "Sanz, entrenador de la CAB de Puerto Madryn, analizó la final del Clausura de la ABECH ante Guillermo Brown, que se definió en cinco partidos y se resolvió a favor del Aurinegro en el quinto, de visitante. \"Nos costó muchísimo\", dijo, y explicó que las bajas de jugadores mayores obligaron a activar a un juvenil U17 y a dosificar el cansancio del plantel.",
-    "El técnico, que no salía campeón desde 2015, asumió por completo en la tercera fecha del Clausura en reemplazo de Cirilo García. Valoró el trabajo de jugadores, cuerpo técnico y dirigentes y dijo que, tras clasificar al Prefederal ganándole a Federación, \"la llama está prendida\".",
-    "Recordó que Náutico Rada Tilly fue el club chubutense que no pudo armar una zona en el Prefederal por la negativa de clubes de Río Negro y Neuquén. Sanz se mostró confiable de que Madryn no tendrá ese problema: \"Creo que si jugamos el Federal hasta de Salta van a venir\".",
-    "Aunque el foco del club está puesto en el fútbol, que hará historia en la Liga Profesional, el básquet también tiene ambiciones propias: ya busca jugadores y arma el proyecto para volver al Federal."
-   ],
-   "foto": "basquet",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429248/deportes/para_la_cab_es_muy_seductor_que_madryn_tenga_una_plaza_en_el_federal"
-  },
-  {
-   "id": "massoni-vida-trelew-elecciones-marzo",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Elecciones 2027",
-   "titulo": "El Partido Municipal VIDA ratificó a Massoni como referente y acompañará la fórmula Luque-Bowen",
-   "bajada": "El espacio de Trelew avanza hacia las elecciones de marzo y presentó un documento con su diagnóstico de la ciudad.",
-   "cuerpo": [
-    "El Partido Municipal VIDA, de Trelew, avanza en la construcción de un espacio político con proyección hacia las elecciones de marzo y ratificó a Federico Massoni como su principal referente de cara al proceso electoral.",
-    "A través de un documento, el partido presentó este acercamiento como un paso en su construcción política e institucional y expuso su diagnóstico sobre la situación de Trelew. VIDA expresó además que acompañará la fórmula Luque-Bowen para la gobernación."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-49-0-massoni-sera-candidato-del-partido-municipal-vida"
-  },
-  {
-   "id": "emae-octubre-2026-caida-1-8",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "tema": "Economía nacional",
-   "titulo": "La actividad económica cayó 1,8% interanual en octubre y acumuló cuatro bajas seguidas",
-   "bajada": "Según el INDEC, once ramas cerraron en rojo, con Pesca a la cabeza. Minería y hoteles y restaurantes fueron los rubros que más aportaron.",
-   "cuerpo": [
-    "La actividad económica de Argentina retrocedió 1,8% interanual en octubre de 2026, según el EMAE que difundió el INDEC, y encadenó su cuarta caída consecutiva en esa comparación. En la medición desestacionalizada se mantuvo sin cambios frente a septiembre.",
-    "Once ramas cerraron en rojo, encabezadas por Pesca (-51,1%). El mayor lastre vino de Comercio (-5,6%) e Industria manufacturera (-2,6%), que juntos restaron 1,2 puntos porcentuales. En el otro extremo, Explotación de minas y canteras (11,5%) y Hoteles y restaurantes (8,4%) sumaron 0,6 puntos.",
-    "El ministro de Economía, Luis Caputo, remarcó que el EMAE acumula una suba de 0,7% en los primeros diez meses del año frente a igual período de 2025 y que el nivel de octubre quedó 1,1% por encima del de julio."
-   ],
-   "foto": "trabajadores",
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/emae-octubre-actividad-cayo-1-8-interanual-cuarta-baja-seguida.html"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-44-0-corte-de-energia-en-trelew"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429249/deportes/leandro_paredes_se_adjudico_el_olimpia_de_oro",
-  "https://www.diariojornada.com.ar/429164/deportes/nazareno_solis_la_revancha_de_un_campeon_sentia_que_esta_vez_tenia_que_ser",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-22-0-45-0-mirtha-rozo-los-10-puntos-de-rating-en-su-despedida-pero-no-le-alcanzo-para-liderar",
-  "https://cholilaonline.ar/2026/12/pablo-eduardo-morales-jefe-region-v-gendarmeria-reemplazo-alvaro-luis-claro.html",
-  "https://cholilaonline.ar/2026/12/ruta-productiva-2027-el-bolson-23-establecimientos-jardin-acuatico-kementari.html",
-  "https://cholilaonline.ar/2026/12/fiesta-del-deporte-2026-el-bolson-emanuel-kovacs-150-atletas.html"
+  "https://www.diariojornada.com.ar/429213/magazine/playa_union_inauguro_la_temporada_estival_20262027",
+  "https://www.diariojornada.com.ar/429198/magazine/el_concejo_deliberante_encabezo_un_encuentro_por_la_pirotecnia_cero",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-20-44-0-pico-extraordinario-de-turbiedad-obligo-a-reducir-la-produccion-de-agua-potable-en-trelew-y-rawson",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-20-43-0-a-partir-del-1-de-enero-no-cobrara-el-estacionamiento-medido-en-trelew",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-20-40-0-farmacias-patagonicas-inauguro-su-nueva-sucursal-en-playa-union",
+  "https://cholilaonline.ar/2026/12/casacion-aparto-a-barroetavena-de-otra-causa-contra-la-afa-tras-denuncia.html",
+  "https://cholilaonline.ar/2026/12/identificaron-a-la-mujer-que-amenazo-a-jueces-por-cristina-kirchner.html",
+  "https://cholilaonline.ar/2026/12/fin-paro-cgt-cortes-tensos-vuelos-afectados-pais.html"
  ]
 }

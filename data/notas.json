@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "trelew-corte-energia-distribuidor-2-martes",
+   "fecha": "2026-12-22T02:06:49-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: corte de energía este martes de 14 a 17 en chacras del Distribuidor N.º 2",
+   "bajada": "La interrupción fue pedida por un usuario para realizar tareas de poda cerca de la línea eléctrica.",
+   "cuerpo": [
+    "La Cooperativa Eléctrica de Trelew informó que hoy, de 14 a 17, se interrumpirá el suministro en un tramo del Distribuidor N.º 2, dependiente de la Subestación Transformadora N.º 1.",
+    "El corte afectará a las chacras 72, 77, 78, 79, 84, 96, 97, 100, 101 y 102, además de los usuarios de Radio LU20, Fuhrmann y la Planta de Hormigón Sudelco.",
+    "La interrupción fue solicitada por un usuario de una de las chacras para podar árboles cerca de la línea. Los trabajos quedan sujetos a las condiciones climáticas y a posibles razones de fuerza mayor."
+   ],
+   "arte": "noche",
+   "tema": "Servicio eléctrico"
+  },
+  {
+   "id": "turbiedad-rio-chubut-gaiman-dolavon-madryn",
+   "fecha": "2026-12-22T02:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Gaiman",
+   "titulo": "Turbiedad del río Chubut: Gaiman, Dolavon y Madryn también sufren restricciones de agua",
+   "bajada": "Con picos de 2.800 UNT en Dolavon, la cisterna de Gaiman quedó en niveles mínimos y Servicoop programó nuevos cortes en Puerto Madryn.",
+   "cuerpo": [
+    "La alta turbiedad del río Chubut, que llegó a 2.800 UNT en la zona de Dolavon frente a unos 80 habituales, complica la potabilización en el Valle Inferior y en Puerto Madryn. Municipios y cooperativas piden priorizar los usos esenciales.",
+    "Gaiman informó que las reservas de su cisterna están en niveles mínimos y pidió no regar ni lavar vehículos o veredas. En Dolavon, el tratamiento del agua se interrumpe desde las 21, con previsión de retomarlo cerca de las 12 del día siguiente, según cómo evolucione el río; ya se había frenado desde la noche del sábado 19.",
+    "En Trelew, la Planta N.º 2 sigue suspendida de manera preventiva y la N.º 1 opera al 70% de su capacidad. En Puerto Madryn, Servicoop programó un nuevo corte para los sectores A3, B3 y C3 y distintos loteos, ya que el alto consumo y la turbiedad alargan los tiempos del proceso."
+   ],
+   "arte": "valle",
+   "tema": "Turbiedad río Chubut"
+  },
+  {
+   "id": "quini-6-comodoro-agencia-6045-premio",
+   "fecha": "2026-12-22T02:06:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Una agencia de Comodoro vendió un premio de $107 millones del Quini 6",
+   "bajada": "La titular de la Agencia 6045 contó que el ganador es un apostador habitual que juega online siempre con los mismos números.",
+   "cuerpo": [
+    "La Agencia 6045 de Comodoro Rivadavia vendió la boleta ganadora de $107 millones en el Quini 6. Su titular, Eva Raquel Hernández, dijo que la noticia la tomó por sorpresa y la calificó como \"un regalo de Papá Noel\".",
+    "Con 21 años al frente del comercio, explicó que ya habían entregado premios importantes de Telebingo, pero es la primera vez que venden una suma tan alta en Quini 6 o Loto. Aclaró que fue la única boleta premiada en la agencia y que, por el monto, podría tratarse de un premio compartido con ganadores de otros lugares del país.",
+    "Según contó, el ganador es un cliente frecuente que juega en forma virtual y \"siempre jugaba los mismos números\". La agenciera esperaba la notificación oficial de Lotería con el detalle del premio."
+   ],
+   "arte": "ciudad",
+   "tema": "Quini 6"
+  },
+  {
+   "id": "madryn-asueto-24-y-31-diciembre",
+   "fecha": "2026-12-22T02:06:46-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn dio asueto administrativo el 24 y el 31 de diciembre",
+   "bajada": "El intendente Gustavo Sastre resolvió que los empleados municipales no trabajen en las dos jornadas completas de Nochebuena y Fin de Año.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn informó que el intendente Gustavo Sastre declaró asueto administrativo para los jueves 24 y 31 de diciembre, mediante la Resolución N.º 2308/26, firmada el 16 de diciembre.",
+    "La medida busca que los agentes municipales puedan viajar y compartir las fiestas con su familia. Las secretarías del Ejecutivo deberán organizar guardias para asegurar los servicios básicos indispensables.",
+    "En Puerto Pirámides, el asueto administrativo rige el 23 y el 30 de diciembre a partir de las 12, y todo el día el 24 y el 31, según un decreto provincial y una resolución municipal."
+   ],
+   "arte": "ciudad",
+   "tema": "Fiestas de fin de año"
+  },
+  {
    "id": "emae-octubre-2026-caida-1-8",
    "fecha": "2026-12-22T01:07:17-03:00",
    "sec": "nacionales",
@@ -1299,69 +1359,6 @@
    ],
    "arte": "cancha",
    "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "torres-adelanto-nombres-lista-diputados-despierta-chubut",
-   "fecha": "2026-12-21T08:06:42-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Torres adelantó nombres para la lista de diputados de Despierta Chubut y confirmó a Hollmann",
-   "bajada": "El gobernador mencionó a dirigentes que imagina en la futura lista legislativa, mientras este lunes vence el plazo para presentar alianzas electorales.",
-   "cuerpo": [
-    "Este lunes vence el plazo para presentar alianzas electorales en Chubut, el primer cierre formal de un calendario que tendrá su jornada central el 21 de marzo de 2027.",
-    "El gobernador Ignacio Torres mencionó a varios dirigentes que imagina integrando la lista de diputados provinciales de Despierta Chubut: Gustavo Sastre, Damián Biss, Alfredo Béliz y Sebastián Balochi. También confirmó a Daniel Hollmann, actual presidente del bloque oficialista: «Va a estar Hollmann».",
-    "Torres planteó una Legislatura con dirigentes de peso, que combine representación territorial, experiencia de gestión y capacidad de negociación. Quedó abierta la incógnita sobre quién será su compañero de fórmula.",
-    "Mientras tanto, con la fórmula provincial encaminada, el justicialismo discute los lugares de la lista legislativa. En Comodoro Rivadavia ya se lanzan candidatos, pero el intendente Othar Macharashvili mantiene distancia del calendario provincial."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "tetratlon-gaiman-furia-patagonica",
-   "fecha": "2026-12-21T07:06:04-03:00",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "titulo": "Furia Patagónica se quedó con el tetratlón disputado en Gaiman",
-   "bajada": "La competencia combinó natación, ciclismo, canotaje y pedestrismo, y fue organizada por entidades deportivas locales.",
-   "cuerpo": [
-    "Con una jornada ideal para el deporte al aire libre, Gaiman fue sede del tetratlón organizado por el Camwy Kayac, la Unión de Atletismo de Gaiman, la Agrupación Las Nutrias y la Unión de Ciclismo de Montaña de Gaiman.",
-    "La prueba se desarrolló en cuatro etapas consecutivas: natación, ciclismo, canotaje y, para cerrar, pedestrismo.",
-    "En la categoría élite masculina ganó el equipo Furia Patagónica, con un tiempo de 1h 03'45\". Detrás quedaron Los Flores (1h 07'14\") y Los Fugitivos (1h 07'50\"). Entre las damas élite se impuso «Las 4 Elementos», con 1h 15'40\".",
-    "En élite mixto, el primer puesto fue para Los Pro 2026 (1h 10'02\"), seguidos por Los Indecisos y Perfecto Desconocido."
-   ],
-   "arte": "valle",
-   "tema": "Deportes"
-  },
-  {
-   "id": "torres-hogar-dettori-festejo-navideno",
-   "fecha": "2026-12-21T05:06:14-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Torres y Papaiani compartieron el festejo navideño en el Hogar de Adultos Mayores Dettori",
-   "bajada": "El gobernador y la ministra de Desarrollo Humano participaron del cierre de año con residentes, familiares y personal de la institución trelewense.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres y la ministra de Desarrollo Humano, María Florencia Papaiani, participaron del festejo navideño y de cierre de año en el Hogar de Adultos Mayores Pedro Dettori, de Trelew. Compartieron la celebración con los residentes y el personal.",
-    "La actividad generó un espacio de encuentro en vísperas de las fiestas. También estuvieron el subsecretario de Desarrollo Humano, Cristian Aprosoff, y el director provincial de Políticas para Personas Mayores, Jorge Daniel Etchepareborda, además de personal del Banco del Chubut y de la Defensoría.",
-    "Se sumaron familiares de los adultos mayores y de los trabajadores, y durante la jornada se entregaron reconocimientos."
-   ],
-   "arte": "ciudad",
-   "tema": "Gobierno del Chubut"
-  },
-  {
-   "id": "mural-memoria-biblioteca-trevelin",
-   "fecha": "2026-12-21T05:06:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trevelin",
-   "titulo": "Trevelin: inauguraron un mural colectivo por la Memoria en la Biblioteca Popular",
-   "bajada": "La obra marcó el cierre de las actividades 2026 de la APDH de Esquel y Trevelin y de la Multisectorial por la Memoria, la Verdad y la Justicia.",
-   "cuerpo": [
-    "Se inauguró un nuevo mural en las instalaciones de la Biblioteca Popular de Trevelin, con la idea de mantener viva la Memoria y fomentar el encuentro comunitario. El diseño fue del artista local «Colo» Myers y la ejecución estuvo a cargo de un trabajo colectivo en el que participaron muchas personas.",
-    "Desde la organización destacaron que se trató de «muchas manos dando vida a una imagen que nos convoca cada vez más al encuentro».",
-    "En la inauguración, la Asamblea Permanente por los Derechos Humanos (APDH) hizo un balance del año: en 2026 se constituyó la Multisectorial por la Memoria, la Verdad y la Justicia, a 50 años del golpe, junto a otros organismos y asociaciones de Esquel y Trevelin, para impulsar acciones conjuntas en ambas ciudades.",
-    "Con esta intervención artística, las organizaciones cerraron una agenda cargada de actividades conmemorativas y de reflexión."
-   ],
-   "arte": "cordillera",
-   "tema": "Derechos Humanos"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
