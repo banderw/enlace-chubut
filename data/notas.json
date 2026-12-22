@@ -77,6 +77,69 @@
  ],
  "notas": [
   {
+   "id": "rawson-corte-transito-piedrabuena-alumbrado",
+   "fecha": "2026-12-22T08:06:56-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: corte de tránsito este martes en la avenida Piedrabuena por obras de alumbrado",
+   "bajada": "La interrupción será de 8 a 12.30, entre la rotonda de 25 de Mayo y el puente El Elsa.",
+   "cuerpo": [
+    "La Municipalidad de Rawson informó que este martes 22 de diciembre habrá un corte preventivo de tránsito en la avenida Luis Piedrabuena, por la instalación de alumbrado público en el corredor hacia Magagna. Se extenderá de 8 a 12.30.",
+    "El corte comprende el tramo entre la rotonda de Piedrabuena y 25 de Mayo, en diagonal al Club Defensores de la Ribera, hasta el puente El Elsa, e incluye el sector posterior en dirección a la rotonda del Elsa. Los trabajos están a cargo de la Cooperativa de Servicios Públicos de Rawson.",
+    "Se solicitó circular con precaución, respetar la señalización y las indicaciones del personal, y usar vías alternativas."
+   ],
+   "arte": "ruta",
+   "tema": "Servicios"
+  },
+  {
+   "id": "servicoop-renovacion-cloacal-madryn-centro",
+   "fecha": "2026-12-22T08:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Servicoop renueva un tramo cloacal en el centro de Madryn y hay tránsito cortado",
+   "bajada": "La obra vincula dos cámaras de inspección cerca de Roque Sáenz Peña y la avenida Roca.",
+   "cuerpo": [
+    "El equipo de Agua y Saneamiento de Servicoop comenzó una obra de renovación cloacal que comprende la vinculación entre dos cámaras de inspección, en inmediaciones de Roque Sáenz Peña y avenida Roca, en la zona céntrica de Puerto Madryn.",
+    "Para poder trabajar con maquinaria pesada se interrumpió el tránsito sobre Roque Sáenz Peña, entre 25 de Mayo y avenida Roca. Se pidió a peatones y conductores circular con precaución, respetar el vallado y seguir las indicaciones de los agentes de tránsito."
+   ],
+   "arte": "ciudad",
+   "tema": "Servicios"
+  },
+  {
+   "id": "seminario-salud-pediatrica-puerto-madryn",
+   "fecha": "2026-12-22T08:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn fue sede del primer Seminario Provincial de Salud Metabólica, Digestiva y Cardiovascular pediátrica",
+   "bajada": "La jornada se hizo en el Hospital Zonal y reunió a profesionales de distintas especialidades bajo el lema \"Desafíos actuales en la práctica pediátrica\".",
+   "cuerpo": [
+    "Con el acompañamiento del Gobierno del Chubut, a través de la Secretaría de Salud y del Plan Provincial de Primera Infancia Chubut Crece, se realizó en el Hospital Zonal \"Andrés Ísola\" de Puerto Madryn el I Seminario Provincial de Actualización en Salud Metabólica, Digestiva y Cardiovascular.",
+    "La iniciativa surgió del propio hospital y fue impulsada por Cristina Lorenzo, especialista en Gastroenterología, Hepatología y Nutrición Pediátrica, junto con la cardióloga infantil Laura Sacchetti. Participaron profesionales locales e invitados de reconocida trayectoria.",
+    "Se abordaron la hipertensión arterial, el riesgo cardiometabólico, los hábitos saludables, la práctica deportiva segura y los riesgos del consumo de suplementos nutricionales y de las dietas restrictivas en la infancia y la adolescencia.",
+    "La actividad tuvo el aval de la Sociedad Argentina de Pediatría y otorgó crédito académico. Desde la Secretaría de Salud se destacó la importancia de acompañar las propuestas que nacen de los equipos hospitalarios."
+   ],
+   "arte": "mar",
+   "tema": "Salud",
+   "lugar": "lado"
+  },
+  {
+   "id": "pescadores-madryn-rescatados-dique-ameghino",
+   "fecha": "2026-12-22T08:06:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Dique Florentino Ameghino",
+   "titulo": "Rescataron a dos pescadores de Puerto Madryn que habían quedado varados en el Dique Ameghino",
+   "bajada": "Un drone de Protección Ciudadana permitió ubicar a uno de ellos tras unas 14 horas de caminata; el otro fue hallado junto a la embarcación averiada.",
+   "cuerpo": [
+    "El operativo de búsqueda de dos pescadores oriundos de Puerto Madryn, que habían quedado varados en el embalse del Dique Florentino Ameghino, terminó con resultados positivos este lunes. La alerta se activó durante la madrugada.",
+    "El primero fue localizado alrededor de las 7:15 en una zona de campo, con un drone de la Subsecretaría de Protección Ciudadana y Gestión del Riesgo. Había comenzado a caminar el domingo a las 16 y siguió hasta las 6 de este lunes, unas 14 horas. Presentaba golpes en una pierna, insolación y deshidratación, y fue trasladado al hospital, donde quedó en observación.",
+    "El segundo ocupante de la embarcación también fue encontrado por los rescatistas. En principio estaba en buen estado de salud y se dirigía hacia la costa del lago, tras permanecer en uno de los márgenes junto a la embarcación averiada.",
+    "En el procedimiento participaron Bomberos Voluntarios, personal policial del Dique y agentes de Protección Ciudadana, que ingresaron por el embarcadero hasta el lugar donde estaba el hombre. Por las dificultades de comunicación dentro del lago, se esperaban más precisiones sobre el estado final del segundo pescador."
+   ],
+   "arte": "valle",
+   "tema": "Rescates",
+   "lugar": "lead"
+  },
+  {
    "id": "sastre-deportivo-madryn-historia",
    "fecha": "2026-12-22T07:06:13-03:00",
    "sec": "deportes",
@@ -152,8 +215,7 @@
     "Tomó estado parlamentario el proyecto para crear una Agencia de Deportes municipal, que según Monti dará a Rawson un salto de calidad en la materia. En la hora de preferencia, la concejal Karina Barneche logró la declaración de interés municipal y social de la segunda edición de \"La Noche de los Comercios\", impulsada por la Municipalidad."
    ],
    "arte": "ciudad",
-   "tema": "Concejo de Rawson",
-   "lugar": "lead"
+   "tema": "Concejo de Rawson"
   },
   {
    "id": "batalla-barber-fest-patagonia-expo-trelew",
@@ -485,8 +547,7 @@
     "Carusso mencionó la caída del turismo en Madryn como consecuencia de la pérdida de poder adquisitivo: \"La gente básicamente no tiene plata para viajar\". Además del reclamo salarial, los trabajadores piden incorporar un gabinete psicológico en la Comisión de Medio Ambiente de Trabajo del convenio colectivo, por la preocupación por la salud mental de los empleados."
    ],
    "arte": "banco",
-   "tema": "ANSES",
-   "lugar": "lado"
+   "tema": "ANSES"
   },
   {
    "id": "clausura-pesquera-rawson-sin-habilitacion",
@@ -1297,66 +1358,6 @@
    ],
    "arte": "ciudad",
    "tema": "Temporada de verano"
-  },
-  {
-   "id": "trelew-restriccion-agua-turbiedad-rio",
-   "fecha": "2026-12-21T11:07:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew restringe el agua potable por la alta turbiedad del río Chubut",
-   "bajada": "Desde el 20 de diciembre el río registra picos de hasta 2.800 UNT en Dolavon, y la Planta N° 2 dejó de producir de manera preventiva.",
-   "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew informó que la alta turbiedad del río Chubut afecta la producción de agua potable. Los valores habituales rondan las 80 UNT, pero el monitoreo en la zona de Dolavon marca picos de hasta 2.800 unidades, una situación que excede la capacidad normal de las instalaciones.",
-    "Por eso la Planta Potabilizadora N° 2 suspendió su producción de forma preventiva, mientras que la Planta N° 1 sigue funcionando al 70 % de su capacidad, ya que está diseñada para potabilizar con niveles de hasta 1.500 unidades.",
-    "La restricción, con posibles interrupciones puntuales, alcanza en principio a la zona de Chacras, el Parque Industrial y los barrios Progreso, Corradi, Inta, Menfa, Banderitas, Moreira, Costanera, Amaya y Los Pensamientos.",
-    "Se pidió a los vecinos un uso muy racional del agua y cuidar las reservas domiciliarias para sostener la red y abastecer a la mayor cantidad de sectores posible. Las novedades se irán informando durante el día según evolucione la turbiedad."
-   ],
-   "arte": "valle",
-   "tema": "Agua Trelew"
-  },
-  {
-   "id": "abril-respondio-a-menna",
-   "fecha": "2026-12-21T10:07:24-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Vanesa Abril le respondió a Menna tras los incidentes con Torres en Puerto Madryn",
-   "bajada": "La diputada cuestionó la gestión provincial luego de que el vicegobernador dijera que “ningún apriete ni patoteada” frenará el avance de la Provincia.",
-   "cuerpo": [
-    "Los incidentes del jueves en el comité radical de Puerto Madryn, donde trabajadores de Alpesca increparon al gobernador Ignacio Torres, generaron un nuevo cruce entre el oficialismo y la oposición. El vicegobernador Gustavo Menna aseguró que “ningún apriete ni patoteada va a impedir que la Provincia siga avanzando”.",
-    "La diputada provincial Vanesa Abril respondió en redes sociales: “¿De qué provincia está hablando? Chubut avanza en desocupación, pobreza, comercios y empresas que cierran sus puertas, en chubutenses endeudados, en inseguridad… ¿Que siga avanzando hacia dónde?”."
-   ],
-   "arte": "ciudad",
-   "tema": "Política provincial"
-  },
-  {
-   "id": "choque-incendio-kennedy-cerro-chenque",
-   "fecha": "2026-12-21T10:07:23-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: un auto se incendió tras un fuerte choque en Kennedy y Cerro Chenque",
-   "bajada": "Dos acompañantes resultaron lesionados en el rostro; la Policía secuestró ambos vehículos y busca registros de cámaras.",
-   "cuerpo": [
-    "Un violento choque se registró este domingo en la esquina de avenida Kennedy y Cerro Chenque, en Comodoro Rivadavia. Una Ford EcoSport y un Chevrolet Onix colisionaron y este último se incendió. Intervinieron la Comisaría Tercera, Bomberos y dos ambulancias.",
-    "Al llegar, la Policía encontró los vehículos sin sus conductores; solo estaban los acompañantes, con lesiones en el rostro, que fueron trasladados al hospital para una evaluación. Minutos después se presentó el conductor del Onix, quien dijo que circulaba por Kennedy y que ambos rodados iban a alta velocidad.",
-    "Los autos fueron secuestrados y se constató que hay cámaras de seguridad en la zona que podrían aportar registros para esclarecer cómo ocurrió el choque."
-   ],
-   "arte": "ciudad",
-   "tema": "Accidentes"
-  },
-  {
-   "id": "28-de-julio-32-lotes-con-servicios",
-   "fecha": "2026-12-21T10:07:22-03:00",
-   "sec": "ultimas",
-   "ciudad": "28 de Julio",
-   "titulo": "28 de Julio abrió las ofertas para la obra de 32 lotes con servicios",
-   "bajada": "La obra, con financiamiento asegurado a través del Plan Galina, empezaría en enero en una manzana de la zona sur del pueblo.",
-   "cuerpo": [
-    "La Municipalidad de 28 de Julio realizó la apertura de sobres para contratar la obra de infraestructura destinada a 32 lotes con servicios. El proyecto cuenta con todo el financiamiento asegurado a través del Plan Galina y se levantará sobre una manzana entera de la zona sur, terreno cedido por el propio Municipio.",
-    "Los trabajos contemplan el tendido de redes de gas y agua potable, la instalación de biodigestores y la construcción de cordones cuneta y badenes, para que las familias cuenten con la infraestructura básica.",
-    "En los próximos días se definirá la adjudicación a la empresa constructora y las tareas comenzarían en enero. Del acto participaron el intendente Luka Jones, la directora de Planeamiento y Desarrollo Sustentable, Meribel Castillo, y concejales."
-   ],
-   "arte": "valle",
-   "tema": "Obra pública"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
