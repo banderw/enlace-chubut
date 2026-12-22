@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "comodoro-punto-verde-integral-inauguracion",
+   "fecha": "2026-12-22T20:07:10-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro inauguró el primer Punto Verde Integral para residuos reciclables, voluminosos y de poda",
+   "bajada": "Es el primero de los cinco previstos en el nuevo contrato de higiene urbana. El intendente pidió a los vecinos usarlo y no dejar basura en veredas.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili inauguró este martes, junto a la secretaria de Servicios Públicos y Control de Concesiones, Cintia Juárez, el primer Punto Verde Integral de Comodoro Rivadavia. Es un espacio para que los vecinos dejen de forma ordenada y segura residuos reciclables, voluminosos, restos de poda, electrodomésticos, colchones y otros materiales que no deben ir a los contenedores domiciliarios.",
+    "Forma parte del nuevo contrato de concesión del servicio de higiene urbana y es el primero de cinco Puntos Verdes que se instalarán de manera progresiva en distintos sectores de las zonas sur y norte. El jefe comunal adelantó que proyectan sumar al menos uno en la zona norte en el corto plazo.",
+    "Macharashvili advirtió que el espacio por sí solo no alcanza: \"Si no trabajamos además en concientizar a los vecinos de que queremos tener barrios limpios no habrá resultados positivos\". Pidió cumplir las normas, sacar los residuos en tiempo y forma y no dejar bolsas, colchones ni escombros en veredas o iglúes.",
+    "Juárez reconoció que \"la ciudad no está como los comodorenses nos merecemos\" y sostuvo que el Municipio y la empresa deben prestar, controlar y mejorar el servicio, pero que también depende de lo que haga cada vecino con lo que descarta."
+   ],
+   "arte": "ciudad",
+   "tema": "Limpieza urbana"
+  },
+  {
+   "id": "rawson-biss-brindis-prensa-2026",
+   "fecha": "2026-12-22T20:07:09-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Biss compartió el brindis de fin de año con periodistas de Rawson y destacó la buena relación con la prensa",
+   "bajada": "El intendente agradeció el trabajo de los medios durante el año en un encuentro en el Centro Cultural José Hernández.",
+   "cuerpo": [
+    "El intendente de Rawson, Damián Biss, compartió este martes por la mañana el tradicional brindis de fin de año con trabajadores de prensa y medios de la ciudad, en el foyer del Centro Cultural José Hernández.",
+    "Biss agradeció la labor de los periodistas para reflejar la realidad e informar a diario a la comunidad, y valoró los vínculos construidos con funcionarios a lo largo de siete años de gestión.",
+    "\"Para nosotros sería difícil comunicar las acciones de gobierno y todo lo que hacemos por la ciudad sin el acompañamiento de los medios de comunicación\", dijo, y subrayó el respeto mutuo con los medios de Rawson y de localidades cercanas.",
+    "Al cierre, les deseó un buen comienzo de 2027 y un gran año para todos."
+   ],
+   "arte": "ciudad",
+   "tema": "Rawson"
+  },
+  {
+   "id": "karina-otero-vuelco-el-maiten",
+   "fecha": "2026-12-22T20:07:08-03:00",
+   "sec": "policiales",
+   "ciudad": "El Maitén",
+   "titulo": "Volcó el vehículo en el que viajaba la diputada Karina Otero al ingresar a El Maitén",
+   "bajada": "La legisladora de Despierta Chubut iba a acompañar la agenda del gobernador Torres. Según se informó, está fuera de peligro.",
+   "cuerpo": [
+    "El vehículo que trasladaba a la diputada provincial Karina Otero, de Despierta Chubut, protagonizó un vuelco cuando ingresaba a la localidad de El Maitén. La legisladora viajaba para acompañar las actividades del gobernador Ignacio Torres en la Comarca Andina.",
+    "De manera extraoficial se indicó que la diputada tiene dolores en el cuerpo pero está fuera de peligro. Hubo solo daños materiales en el rodado y no se registraron otras personas heridas. Un vecino de El Maitén lo resumió así: \"Fue un susto, nada más\"."
+   ],
+   "arte": "ruta",
+   "tema": "Vuelco"
+  },
+  {
+   "id": "comercio-comodoro-cierre-24-31-bono-navideno",
+   "fecha": "2026-12-22T20:07:07-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: los supermercados cerrarán a las 17 el 24 y a las 16 el 31, y negocian un bono navideño",
+   "bajada": "El Centro de Empleados de Comercio confirmó el cierre anticipado de las grandes cadenas y dijo que el bono rondará entre $360 mil y $450 mil.",
+   "cuerpo": [
+    "El Centro de Empleados de Comercio (CEC) de Comodoro Rivadavia confirmó que las grandes cadenas de supermercados mantendrán el esquema de cierre anticipado acordado hace más de diez años con la Cámara de Comercio: el jueves 24 de diciembre los locales cerrarán a las 17 y el jueves 31, a las 16.",
+    "El referente gremial Matías Silva pidió a la comunidad hacer las compras con anticipación y recordó que, después del cierre al público, el personal sigue en los locales con tareas de limpieza y orden durante una hora o una hora y media. Los comercios que decidan abrir el 25 deberán hacerlo con personal voluntario y pagar un adicional del 100%.",
+    "Silva también informó que el gremio avanzó con la mayoría de las grandes cadenas para garantizar un bono navideño de entre $360 mil y $450 mil, según cada empresa, mientras todavía restan definirse acuerdos con algunas distribuidoras mayoristas.",
+    "El dirigente se mostró preocupado por la pérdida de más de 2.500 puestos de trabajo en el rubro. Aunque reconoció que los despidos se frenaron, advirtió que no se generaron empleos nuevos ni hay una recuperación genuina de la actividad."
+   ],
+   "arte": "ciudad",
+   "tema": "Comercio"
+  },
+  {
    "id": "papa-noel-rawson-recorrido-balance",
    "fecha": "2026-12-22T19:07:30-03:00",
    "sec": "ultimas",
@@ -1299,66 +1361,6 @@
    ],
    "arte": "mar",
    "tema": "Pesca"
-  },
-  {
-   "id": "astillero-patagonia-naval-comodoro-inauguracion",
-   "fecha": "2026-12-21T22:07:18-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Torres inauguró el Astillero Patagonia Naval en Comodoro, que proyecta más de 300 puestos de trabajo",
-   "bajada": "El astillero volvió a funcionar tras más de dos décadas de inactividad, con una inversión superior a los 15 millones de dólares.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres encabezó el domingo, junto al intendente Othar Macharashvili, la inauguración del Astillero Patagonia Naval en el puerto de Comodoro Rivadavia. La obra proyecta generar más de 300 puestos de trabajo directos e indirectos y busca diversificar la matriz productiva de la ciudad y de la cuenca del Golfo San Jorge.",
-    "Durante el acto se elevó el buque pesquero Marcala I con el sistema Syncrolift, una plataforma que puede operar con embarcaciones de hasta 2.000 toneladas y 78 metros de eslora y que volvía a funcionar después de más de 20 años. Estuvieron presentes los intendentes de Rada Tilly, Mariel Peralta, y de Sarmiento, Sebastián Balochi, entre otras autoridades, diputados provinciales, concejales y trabajadores.",
-    "Torres repasó las medidas que hicieron posible la recuperación: el dragado del puerto, concretado en 2024 tras tres décadas sin obras de esa magnitud, la Ley de Promoción de la Industria Naval, la concesión del astillero por 20 años otorgada en 2025 y su incorporación al régimen de Zona Franca. \"Ese dragado fue condición necesaria para poder hoy estar celebrando este día\", sostuvo."
-   ],
-   "arte": "mar",
-   "tema": "Industria naval"
-  },
-  {
-   "id": "uthgra-madryn-cajas-navidenas",
-   "fecha": "2026-12-21T21:06:43-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "UTHGRA Puerto Madryn entregó cajas navideñas a sus afiliados",
-   "bajada": "El gremio hotelero y gastronómico sostiene el beneficio en un contexto económico complejo y ya prepara la entrega de útiles escolares para febrero.",
-   "cuerpo": [
-    "La seccional Puerto Madryn de UTHGRA realizó en su sede la tradicional entrega de cajas navideñas para sus afiliados. El secretario general, Patricio Rosales, valoró sostener este beneficio en un contexto en el que a los trabajadores les cuesta llegar a fin de mes.",
-    "Rosales adelantó que, concluido el reparto, el gremio trabaja en la entrega de útiles escolares prevista para febrero. También destacó la capacitación gratuita, con cursos de sommelier, mozos, camarera de piso, recepcionista, repostería y ayudante de cocina, además de la posibilidad de terminar el secundario, con apoyo del Municipio y de la Secretaría de Trabajo provincial.",
-    "El próximo mes volverán los talleres de \"cocineritos\" para hijos de afiliados."
-   ],
-   "arte": "ciudad",
-   "tema": "UTHGRA"
-  },
-  {
-   "id": "agustina-areta-equitacion-trelew",
-   "fecha": "2026-12-21T21:06:42-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Agustina Areta, amazona del Hípico La Piedra, sueña con el regreso de los concursos a Chubut",
-   "bajada": "La jinete trelewense compite gran parte del año en Buenos Aires y pidió que la disciplina se reactive en la provincia.",
-   "cuerpo": [
-    "Agustina Areta empezó a practicar equitación a los 9 años y hoy representa al Hípico La Piedra de Trelew. Visitó Chubut Deportes, donde la recibieron su presidente, Milton Reyes, la directora Alejandra Ibrahim y Agustín Landau, gerente de Relaciones Institucionales.",
-    "Su temporada empezó en febrero con la Copa de Verano en Puerto Madryn y siguió en Neuquén y Buenos Aires, donde se entrena en el Club Alemán de Equitación con el profesor Leandro Moschini. Fue tercera en el concurso internacional Sol de Mayo, campeona en el certamen aniversario del Club Hípico Argentino y tercera en la final del Nacional.",
-    "Areta contó que años atrás había concursos en Gaiman, Puerto Madryn y Trelew, y hoy ve la actividad \"muy parada\": \"Estaría buenísimo que se reactive acá en la zona porque era una plaza muy linda\". Dijo que volver a tener competencias permitiría que el público conozca a jinetes y clubes locales y que quienes empiezan tengan más oportunidades cerca de casa."
-   ],
-   "arte": "valle",
-   "tema": "Equitación"
-  },
-  {
-   "id": "marcelo-meli-ascenso-deportivo-madryn",
-   "fecha": "2026-12-21T21:06:41-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Marcelo Meli, sobre el ascenso de Madryn: \"Poder darle un título a este club\"",
-   "bajada": "El mediocampista llegó en febrero con la meta de subir a Primera y destacó el esfuerzo de un año largo y de la gente que lo esperaba hace tiempo.",
-   "cuerpo": [
-    "Marcelo Meli llegó a Deportivo Madryn en febrero como uno de los refuerzos de mayor trayectoria, con la meta de lograr el ascenso a Primera División. Con el objetivo cumplido y el Aurinegro en la Liga Profesional, el futbolista expresó su emoción: \"Yo vine en febrero con el sueño de poder ascender con este club. Fue un año muy largo, pero demostramos estar a la altura\".",
-    "El volante surgió en Colón y tuvo su etapa más destacada en Boca Juniors, donde formó parte del equipo campeón de Primera y de la Copa Argentina en 2015. También jugó en Racing, Sporting de Lisboa, Belgrano, Aldosivi y equipos de Uruguay, Ecuador y Colombia, y fue campeón con Liverpool de Uruguay en 2023.",
-    "En Madryn fue de menor a mayor: disputó 32 partidos, marcó dos goles y se afirmó en el mediocampo en el tramo final de la temporada, en el equipo de Luis García. Sobre la definición frente a Colón, dijo que fue un partido dificilísimo y que el equipo hizo un gran encuentro en Santa Fe. Además, valoró la alegría de los hinchas que venían peleando el ascenso hace varios años."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,88 +1,91 @@
 {
  "notas": [
   {
-   "id": "merino-trelew-nueva-transformacion",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Trelew",
-   "titulo": "Merino: Trelew atraviesa su tercera gran transformación con la Zona Franca y el polo logístico",
-   "bajada": "Durante el aniversario del Museo Pueblo de Luis, el intendente comparó el momento actual con la llegada del ferrocarril y el auge de la industria lanera.",
-   "cuerpo": [
-    "En el acto por los 42 años del Museo Regional Pueblo de Luis, en la histórica estación del Ferrocarril Central del Chubut, el intendente Gerardo Merino planteó que Trelew vive el tercer gran hito de su historia.",
-    "Según repasó, el primero fue la llegada del tren, que llevó la producción del Valle Inferior al mar y dio origen al crecimiento urbano. El segundo fue el desarrollo textil y lanero, sobre todo en los años 70. El tercero, dijo, es la transformación de la matriz productiva y logística, con la Zona Franca, el polo logístico y la reconversión del parque industrial.",
-    "«Hoy estamos en una época moderna haciendo lo mismo que quienes nos dejaron ese legado. Lo que antes se transportaba en un tren, hoy, por ejemplo, pescado que llega desde el Pacífico en camión y sale en avión hacia el mundo», expresó el jefe comunal.",
-    "Merino agregó que la logística y el turismo forman parte del perfil de ciudad que se busca desarrollar, con la cultura y el patrimonio como atractivos para visitantes."
-   ],
-   "foto": "museo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "tren",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-22-18-40-0-merino-trelew-mira-su-historia-y-avanza-a-una-nueva-gran-transformacion"
-  },
-  {
-   "id": "plan-galina-club-san-martin-el-hoyo",
-   "sec": "deportes",
-   "ciudad": "El Hoyo",
-   "tema": "Clubes",
-   "titulo": "Plan Galina: $240 millones para la cancha de césped sintético del Club San Martín de El Hoyo",
-   "bajada": "El gobernador Ignacio Torres confirmó una inversión provincial de $239.652.000 para que la institución tenga su cancha de fútbol 11.",
-   "gacetilla": true,
-   "foto_url": "https://noticias.chubut.gob.ar/uploads/17979755193691163f-7144-4a84-bd9d-387278773213.jpeg",
-   "cuerpo": [
-    "El gobernador Ignacio Torres confirmó, durante una visita a El Hoyo, una inversión de $239.652.000 para que el Club Social y Deportivo General San Martín tenga su propia cancha de fútbol 11 de césped sintético, dentro del Plan Galina de obra pública.",
-    "La obra se hará mediante un convenio entre Chubut Deportes y el club, por el cual la Provincia aportará fondos para cubrir parte de los costos de compra y colocación de la alfombra sintética. Torres recorrió las instalaciones junto a la comisión directiva, socios fundadores, profesores, jugadores y familias, y participaron el intendente César Salamín, el presidente de Chubut Deportes, Milton Reyes, y el presidente del club, Patricio Valenzuela.",
-    "El mandatario recordó que la cancha sintética había sido uno de los principales pedidos de los chicos del club y que, tras la iluminación del campo, ahora se avanza con el césped. «Hoy, a poco más de tres años, estamos llevando adelante más de 160 obras en clubes de toda la provincia, con canchas de césped sintético, luminarias y gimnasios», destacó."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-22-18-34-0-plan-galina-torres-confirmo-una-inversion-de-casi-240-millones-para-cumplir-el-sueno-de-los-chicos-del-club-san-martin-de-el-hoyo"
-  },
-  {
-   "id": "udc-ader-rawson-practicas-profesionales",
+   "id": "comercio-comodoro-cierre-24-31-bono-navideno",
    "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Comercio",
+   "titulo": "Comodoro: los supermercados cerrarán a las 17 el 24 y a las 16 el 31, y negocian un bono navideño",
+   "bajada": "El Centro de Empleados de Comercio confirmó el cierre anticipado de las grandes cadenas y dijo que el bono rondará entre $360 mil y $450 mil.",
+   "cuerpo": [
+    "El Centro de Empleados de Comercio (CEC) de Comodoro Rivadavia confirmó que las grandes cadenas de supermercados mantendrán el esquema de cierre anticipado acordado hace más de diez años con la Cámara de Comercio: el jueves 24 de diciembre los locales cerrarán a las 17 y el jueves 31, a las 16.",
+    "El referente gremial Matías Silva pidió a la comunidad hacer las compras con anticipación y recordó que, después del cierre al público, el personal sigue en los locales con tareas de limpieza y orden durante una hora o una hora y media. Los comercios que decidan abrir el 25 deberán hacerlo con personal voluntario y pagar un adicional del 100%.",
+    "Silva también informó que el gremio avanzó con la mayoría de las grandes cadenas para garantizar un bono navideño de entre $360 mil y $450 mil, según cada empresa, mientras todavía restan definirse acuerdos con algunas distribuidoras mayoristas.",
+    "El dirigente se mostró preocupado por la pérdida de más de 2.500 puestos de trabajo en el rubro. Aunque reconoció que los despidos se frenaron, advirtió que no se generaron empleos nuevos ni hay una recuperación genuina de la actividad."
+   ],
+   "foto": "comercio",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429321/economia/los_empleados_de_comercio_negocian_un_bono_de_hasta__450_mil_"
+  },
+  {
+   "id": "karina-otero-vuelco-el-maiten",
+   "sec": "policiales",
+   "ciudad": "El Maitén",
+   "tema": "Vuelco",
+   "titulo": "Volcó el vehículo en el que viajaba la diputada Karina Otero al ingresar a El Maitén",
+   "bajada": "La legisladora de Despierta Chubut iba a acompañar la agenda del gobernador Torres. Según se informó, está fuera de peligro.",
+   "cuerpo": [
+    "El vehículo que trasladaba a la diputada provincial Karina Otero, de Despierta Chubut, protagonizó un vuelco cuando ingresaba a la localidad de El Maitén. La legisladora viajaba para acompañar las actividades del gobernador Ignacio Torres en la Comarca Andina.",
+    "De manera extraoficial se indicó que la diputada tiene dolores en el cuerpo pero está fuera de peligro. Hubo solo daños materiales en el rodado y no se registraron otras personas heridas. Un vecino de El Maitén lo resumió así: \"Fue un susto, nada más\"."
+   ],
+   "foto": "camioneta",
+   "arte": "ruta",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-22-20-1-0-volco-el-vehiculo-que-trasladaba-a-la-diputada-karina-otero"
+  },
+  {
+   "id": "rawson-biss-brindis-prensa-2026",
+   "sec": "politica",
    "ciudad": "Rawson",
    "tema": "Rawson",
-   "titulo": "Rawson: la UDC y la ADER articulan prácticas profesionales y capacitaciones en tecnología",
-   "bajada": "El intendente Damián Biss se reunió con la rectora Marcela Freytes Frey para avanzar en una agenda conjunta hacia 2027.",
+   "titulo": "Biss compartió el brindis de fin de año con periodistas de Rawson y destacó la buena relación con la prensa",
+   "bajada": "El intendente agradeció el trabajo de los medios durante el año en un encuentro en el Centro Cultural José Hernández.",
    "cuerpo": [
-    "El intendente de Rawson, Damián Biss, se reunió con la rectora de la Universidad del Chubut (UDC), Marcela Freytes Frey, para avanzar en proyectos de formación práctica, desarrollo tecnológico y capacitación para la comunidad.",
-    "Analizaron los alcances del convenio firmado entre la UDC y la Agencia de Desarrollo Económico de Rawson (ADER), que permitirá realizar prácticas de las carreras de la Escuela de Producción en los espacios de trabajo de la Agencia. Entre las tecnicaturas mencionadas figuran producción agropecuaria, energía, impresión 3D y redes y telecomunicaciones.",
-    "Freytes Frey explicó que se trabaja en posibles soluciones tecnológicas útiles para el Municipio y que se definió una hoja de ruta para el próximo año. También señaló que las universidades provinciales quedaron fuera de fondos nacionales que antes recibían, por lo que el trabajo con los gobiernos municipales y el provincial resulta clave."
+    "El intendente de Rawson, Damián Biss, compartió este martes por la mañana el tradicional brindis de fin de año con trabajadores de prensa y medios de la ciudad, en el foyer del Centro Cultural José Hernández.",
+    "Biss agradeció la labor de los periodistas para reflejar la realidad e informar a diario a la comunidad, y valoró los vínculos construidos con funcionarios a lo largo de siete años de gestión.",
+    "\"Para nosotros sería difícil comunicar las acciones de gobierno y todo lo que hacemos por la ciudad sin el acompañamiento de los medios de comunicación\", dijo, y subrayó el respeto mutuo con los medios de Rawson y de localidades cercanas.",
+    "Al cierre, les deseó un buen comienzo de 2027 y un gran año para todos."
    ],
-   "foto": "universidad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.png",
-   "arte": "escuela",
-   "origen": "https://cholilaonline.ar/2026/12/practicas-profesionales-en-rawson-acuerdo-udc-ader-2027.html"
+   "foto": "reunion",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-22-18-30-0-biss-agradecio-a-periodistas-y-medios-de-comunicacion-en-el-tradicional-brindis-de-fin-de-ano"
   },
   {
-   "id": "papa-noel-rawson-recorrido-balance",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Navidad",
-   "titulo": "Papá Noel recorrió los barrios de Rawson, Playa Unión y Magagna durante tres horas",
-   "bajada": "La Municipalidad destacó la participación de los vecinos y ya prepara la llegada de los Reyes Magos.",
+   "id": "comodoro-punto-verde-integral-inauguracion",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Limpieza urbana",
+   "titulo": "Comodoro inauguró el primer Punto Verde Integral para residuos reciclables, voluminosos y de poda",
+   "bajada": "Es el primero de los cinco previstos en el nuevo contrato de higiene urbana. El intendente pidió a los vecinos usarlo y no dejar basura en veredas.",
    "cuerpo": [
-    "Papá Noel realizó su recorrido por los barrios de Rawson, Playa Unión y Magagna, y reunió a niños y familias en los puntos de encuentro establecidos en las cinco zonas del recorrido.",
-    "La coordinadora de Juventud, Florencia Di Napoli, contó que el paseo duró las tres horas anunciadas y que se organizó junto con las asociaciones vecinales y los centros comunitarios. Los Bomberos Voluntarios aportaron una camioneta, y el clima acompañó. Al terminar hubo un pequeño cierre en la plaza central Guillermo Rawson.",
-    "El equipo ya organiza la llegada de los Reyes Magos. La Municipalidad informará más adelante el lugar y el horario."
+    "El intendente Othar Macharashvili inauguró este martes, junto a la secretaria de Servicios Públicos y Control de Concesiones, Cintia Juárez, el primer Punto Verde Integral de Comodoro Rivadavia. Es un espacio para que los vecinos dejen de forma ordenada y segura residuos reciclables, voluminosos, restos de poda, electrodomésticos, colchones y otros materiales que no deben ir a los contenedores domiciliarios.",
+    "Forma parte del nuevo contrato de concesión del servicio de higiene urbana y es el primero de cinco Puntos Verdes que se instalarán de manera progresiva en distintos sectores de las zonas sur y norte. El jefe comunal adelantó que proyectan sumar al menos uno en la zona norte en el corto plazo.",
+    "Macharashvili advirtió que el espacio por sí solo no alcanza: \"Si no trabajamos además en concientizar a los vecinos de que queremos tener barrios limpios no habrá resultados positivos\". Pidió cumplir las normas, sacar los residuos en tiempo y forma y no dejar bolsas, colchones ni escombros en veredas o iglúes.",
+    "Juárez reconoció que \"la ciudad no está como los comodorenses nos merecemos\" y sostuvo que el Municipio y la empresa deben prestar, controlar y mejorar el servicio, pero que también depende de lo que haga cada vecino con lo que descarta."
    ],
-   "foto": "plaza",
+   "foto": "limpieza",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/papa-noel-en-rawson-recorrido-barrios-playa-union-magagna.html"
+   "origen": "https://cholilaonline.ar/2026/12/punto-verde-integral-comodoro-rivadavia-basura-horarios.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429320/policiales/caso_dylan_la_audiencia_preliminar_rumbo_al_jurado_sigue_en_febrero",
-  "https://www.diariojornada.com.ar/429292/magazine/habra_controles_masivos_para_combatir_la_venta_de_pirotecnia",
-  "https://www.diariojornada.com.ar/429311/policiales/pecom_la_intendente_de_rada_tilly_quiere_saber_como_marcha_la_causa",
-  "https://www.diariojornada.com.ar/429318/politica/torres_entrego_24_viviendas_en_el_maiten_e_inauguro_el_centro_de_monitoreo",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-17-18-0-en-el-84-aniversario-de-el-maiten-torres-entrego-24-viviendas-confirmo-la-construccion-de-otras-45-e-inauguro-el-centro-de-monitoreo",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-18-23-0-el-telebingo-navideno-supero-las-expectativas-y-quedan-los-ultimos-cartones",
-  "https://www.eldiarioweb.com/2026/12/diputados-convirtio-en-ley-el-presupuesto-2027/",
-  "https://canal12web.com/es-oficial-deportivo-madryn-debutara-en-primera-ante-independiente-el-24-de-enero/",
-  "https://canal12web.com/torres-anuncio-nuevas-obras-para-el-maiten-en-su-84-aniversario/",
-  "https://canal12web.com/navidad-y-ano-nuevo-en-comodoro-no-se-cobrara-el-estacionamiento-medido-durante-seis-dias/",
-  "https://canal12web.com/el-museo-pueblo-de-luis-cumplio-42-anos-un-viaje-a-los-origenes-de-trelew/",
-  "https://cholilaonline.ar/2026/12/telebingo-navideno-ultimos-cartones-rawson-premios.html",
-  "https://cholilaonline.ar/2026/12/prorrogaron-prision-preventiva-acusados-robo-triplemente-agravado-ruta-3.html"
+  "https://www.diariojornada.com.ar/429323/politica/luque_y_bowen_confirmaron_la_formula_con_un_video_en_redes",
+  "https://www.diariojornada.com.ar/429315/politica/aprobaron_el_alivio_fiscal_para_el_sector_comercial_e_industrial",
+  "https://www.diariojornada.com.ar/429312/deportes/ponzio_firmo_su_contrato_y_seguira_al_frente_de_river",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-19-1-0-luque-y-bowen-lanzaron-la-formula-de-unidos-por-chubut",
+  "https://www.elchubut.com.ar/nacionales/2026-12-22-19-56-0-javier-milei-se-encontro-con-martin-palermo-en-la-calle-y-lo-saludo-con-euforia",
+  "https://www.eldiarioweb.com/2026/12/luque-y-bowen-lanzaron-la-formula-de-unidos-por-chubut/",
+  "https://www.eldiarioweb.com/2026/12/investigan-consecuencias-ambientales-para-rada-tilly-tras-el-incendio-de-pecom/",
+  "https://www.eldiarioweb.com/2026/12/cinco-frentes-electorales-buscan-competir-el-21-de-marzo/",
+  "https://www.eldiarioweb.com/2026/12/deportivo-madryn-debutara-en-primera-ante-independiente-el-24-de-enero/",
+  "https://canal12web.com/elecciones-2027-luque-y-bowen-confirmaron-la-formula-de-unidos-por-chubut/",
+  "https://canal12web.com/fue-una-situacion-limite-el-recuerdo-de-un-excomisario-sobre-los-saqueos-de-diciembre-de-2001-en-trelew/",
+  "https://canal12web.com/el-juicio-por-la-muerte-de-maradona-llega-a-su-fin-este-martes/",
+  "https://canal12web.com/los-globos-de-oro-2027-ya-tienen-nominados-y-estas-son-las-peliculas-y-series-que-lideran-la-carrera/",
+  "https://cholilaonline.ar/2026/12/transformacion-de-trelew-zona-franca-museo-pueblo-de-luis.html",
+  "https://cholilaonline.ar/2026/12/brindis-de-fin-de-ano-en-rawson-biss-periodistas-2027.html",
+  "https://cholilaonline.ar/2026/12/rada-tilly-estudios-ambientales-incendio-pecom-restriccion-mar.html"
  ]
 }
