@@ -1,50 +1,49 @@
 {
  "notas": [
   {
-   "id": "seguridad-vial-controles-fin-de-semana-40-alcoholizados",
-   "sec": "policiales",
-   "ciudad": "Provincia",
-   "tema": "Seguridad vial",
-   "titulo": "Seguridad Vial controló 7.333 vehículos en el fin de semana y retiró a 40 conductores alcoholizados",
-   "bajada": "Los operativos en rutas y ciudades del Chubut incluyeron 4.236 test de alcoholemia y 174 infracciones.",
+   "id": "papa-noel-vecinal-arturo-illia-trelew",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Navidad",
+   "titulo": "Papá Noel visitará esta noche la Vecinal Arturo Illia de Trelew",
+   "bajada": "La actividad comenzará a las 20 e incluirá la entrega de caramelos para los más chicos del barrio.",
    "cuerpo": [
-    "La Subsecretaría de Seguridad Vial del Chubut, junto con la Policía y los organismos municipales de Tránsito, realizó controles durante el fin de semana en rutas, accesos y ciudades de la provincia. En total se verificaron 7.333 vehículos y se hicieron 4.236 test de alcoholemia, con 40 conductores retirados de la vía pública por manejar alcoholizados.",
-    "En Trelew se controlaron 1.264 vehículos y se hicieron 965 test, con 7 conductores en estado de ebriedad y 23 infracciones a la Ley Nacional de Tránsito. En Gaiman fueron 107 vehículos y 94 test, con un caso positivo.",
-    "En Comodoro Rivadavia, en el marco del trabajo del Comando Unificado de Seguridad, se controlaron 1.661 vehículos y se hicieron 858 test: 20 conductores alcoholizados, 58 infracciones y 3 vehículos retenidos. En total, los operativos dejaron 174 infracciones en la provincia."
+    "Papá Noel llegará esta noche a la Vecinal Arturo Illia, en Trelew, para compartir un momento de Navidad con los chicos del barrio. El encuentro empezará a las 20 horas e incluirá la entrega de caramelos.",
+    "Los niños que quieran sorprenderlo podrán llevarle un dibujito hecho especialmente para él.",
+    "La Comisión Vecinal invitó a las familias a participar de la propuesta y disfrutar de una jornada pensada para compartir el espíritu navideño."
    ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ruta",
-   "origen": "https://cholilaonline.ar/2026/12/controles-chubut-40-alcoholizados-7333-vehiculos-picos-comodoro.html"
+   "foto": "fiesta",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-35-0-papa-noel-visitara-vecinal-arturo-illia-para-compartir-la-navidad-con-los-chicos"
   },
   {
-   "id": "elecciones-2027-cinco-municipios-fecha-propia",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Cinco municipios del Chubut quedaron fuera de las elecciones del 21 de marzo",
-   "bajada": "Comodoro Rivadavia, Dolavon, Gualjaina, Epuyén y Puerto Pirámides no adhirieron al decreto del gobernador Torres y todavía definen su calendario.",
+   "id": "batalla-barber-fest-patagonia-expo-trelew",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Barber Fest",
+   "titulo": "Se realizó en Trelew la edición de fin de año de la Batalla Barber Fest Patagonia Expo",
+   "bajada": "El evento reunió a participantes del mundo barber y del look con competencias en tres categorías.",
    "cuerpo": [
-    "Cinco localidades quedaron fuera de la convocatoria provincial para unificar las elecciones municipales con las del 21 de marzo de 2027: Comodoro Rivadavia, Dolavon, Gualjaina, Epuyén y Puerto Pirámides. Trelew, Puerto Madryn, Rawson, Esquel y la mayoría de las comunas acompañarán la fecha provincial.",
-    "En Comodoro la no adhesión quedó firme al vencer el plazo sin que el Ejecutivo presentara la solicitud; octubre aparece como una alternativa aún sin confirmar. En Puerto Pirámides, el Concejo Deliberante rechazó por cinco votos contra dos el proyecto del intendente Jorge Perversi para unificar los comicios, luego de que dos concejalas dejaran el bloque oficialista.",
-    "En Dolavon, la decisión coincide con la licencia de Dante Bowen, que busca ser candidato a vicegobernador junto a Juan Pablo Luque. Quedó a cargo del Ejecutivo Leonardo Reuque, perfilado como postulante oficialista. La fecha en que renovarán autoridades sigue pendiente."
+    "Este domingo se llevó a cabo en el Salón San David la edición de fin de año de la «Batalla Barber Fest Patagonia Expo 2026», con competencias en las categorías Fade, Freestyle y Total Look.",
+    "La jornada tuvo música de Messi DJ y varios mini stands.",
+    "Los coordinadores principales, Lucas Escobar y Matías Vizcaino, destacaron el evento y agradecieron «a todos los que siempre acompañan en cada edición»."
    ],
    "foto": null,
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/mapa-electoral-chubut-cinco-comunas-21-de-marzo-fecha-propia.html"
+   "arte": "escenario",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-33-0-se-realizo-la-batalla-barber-fest-patagonia-expo-2026"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429245/internacional/sheinbaum_pide_que_no_haya_intervencion_militar_en_cuba",
-  "https://www.diariojornada.com.ar/429246/internacional/detuvieron_al_ex_primer_ministro_investigado_por_corrupcion",
-  "https://www.diariojornada.com.ar/429214/internacional/frustraron_en_francia_un_atentado_contra_el_partido_de_melenchon",
-  "https://www.diariojornada.com.ar/429183/internacional/cerraron_el_paso_clorindapuerto_falcon_por_la_crecida_del_pilcomayo",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-39-0-presentaron-la-comision-organizadora-de-la-fiesta-nacional-de-los-pescadores-del-sur",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-38-0-se-recibio-ana-paula",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-38-0-sol-es-odontologa",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-37-0-hoy-llega-la-noche-de-los-comercios-a-rawson-con-sorteos-y-shows",
-  "https://cholilaonline.ar/2026/12/motor-exportador-de-la-argentina.html",
-  "https://cholilaonline.ar/2026/12/mercados-de-carbono.html"
+  "https://www.diariojornada.com.ar/429197/economia/la_caf_aprueba_credito_por_us_250_millones_para_pagos_de_enero",
+  "https://www.diariojornada.com.ar/429176/economia/pese_a_la_baja_de_la_inflacion_mas_del_62_de_los_argentinos_no_llega_al_dia_20",
+  "https://www.diariojornada.com.ar/429203/economia/el_riesgo_pais_vuelve_a_caer_tras_el_anuncio_del_bcra",
+  "https://www.diariojornada.com.ar/429186/economia/presupuesto_el_pen_reasigno_mas_de_251500_millones_con_refuerzos_y_recortes",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-20-34-0-nerina-se-recibio-de-martillera-y-corredora-inmobiliaria-y-celebro-en-el-chubut",
+  "https://www.elchubut.com.ar/regionales/2026-12-21-20-33-0-mas-profesionales-para-la-ciudad",
+  "https://cholilaonline.ar/2026/12/nafta-super-dolares-59-3-brent-29-6-caen-ventas.html",
+  "https://cholilaonline.ar/2026/12/talleres-de-cordoba-vuelve-pavon-salida-de-felippe.html",
+  "https://cholilaonline.ar/2026/12/contar-los-titulos-en-argentina.html",
+  "https://cholilaonline.ar/2026/12/boca-podria-disputar-una-nueva-copa-internacional.html"
  ]
 }

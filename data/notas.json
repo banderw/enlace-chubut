@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "batalla-barber-fest-patagonia-expo-trelew",
+   "fecha": "2026-12-22T04:07:03-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Se realizó en Trelew la edición de fin de año de la Batalla Barber Fest Patagonia Expo",
+   "bajada": "El evento reunió a participantes del mundo barber y del look con competencias en tres categorías.",
+   "cuerpo": [
+    "Este domingo se llevó a cabo en el Salón San David la edición de fin de año de la «Batalla Barber Fest Patagonia Expo 2026», con competencias en las categorías Fade, Freestyle y Total Look.",
+    "La jornada tuvo música de Messi DJ y varios mini stands.",
+    "Los coordinadores principales, Lucas Escobar y Matías Vizcaino, destacaron el evento y agradecieron «a todos los que siempre acompañan en cada edición»."
+   ],
+   "arte": "escenario",
+   "tema": "Barber Fest"
+  },
+  {
+   "id": "papa-noel-vecinal-arturo-illia-trelew",
+   "fecha": "2026-12-22T04:07:02-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Papá Noel visitará esta noche la Vecinal Arturo Illia de Trelew",
+   "bajada": "La actividad comenzará a las 20 e incluirá la entrega de caramelos para los más chicos del barrio.",
+   "cuerpo": [
+    "Papá Noel llegará esta noche a la Vecinal Arturo Illia, en Trelew, para compartir un momento de Navidad con los chicos del barrio. El encuentro empezará a las 20 horas e incluirá la entrega de caramelos.",
+    "Los niños que quieran sorprenderlo podrán llevarle un dibujito hecho especialmente para él.",
+    "La Comisión Vecinal invitó a las familias a participar de la propuesta y disfrutar de una jornada pensada para compartir el espíritu navideño."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad"
+  },
+  {
    "id": "elecciones-2027-cinco-municipios-fecha-propia",
    "fecha": "2026-12-22T03:06:35-03:00",
    "sec": "politica",
@@ -1326,37 +1356,6 @@
    ],
    "arte": "ciudad",
    "tema": "Empleo"
-  },
-  {
-   "id": "comodoro-no-adhirio-elecciones-provinciales-marzo",
-   "fecha": "2026-12-21T09:06:43-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro Rivadavia no adhirió a las elecciones provinciales del 21 de marzo",
-   "bajada": "Venció el plazo para sumarse a los comicios provinciales y la ciudad no presentó su adhesión, según confirmó la Secretaría Electoral Permanente.",
-   "cuerpo": [
-    "Los plazos para adherir a las elecciones de Chubut del 21 de marzo de 2027 cerraron este domingo y Comodoro Rivadavia no se sumó. Lo confirmó el secretario Electoral Permanente, Alejandro Tullio: \"Se vencieron los plazos y Comodoro no se presentó\".",
-    "Tullio es el encargado provincial de organizar los comicios convocados por el gobernador Ignacio Torres para esa fecha.",
-    "Horas antes, durante la inauguración de un astillero, el intendente Othar Macharashvili había sido consultado sobre una eventual adhesión. Evitó dar precisiones y dijo que lo consultaría con sus asesores."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "vuelco-camioneta-ruta-3-rada-tilly-herradura",
-   "fecha": "2026-12-21T08:06:45-03:00",
-   "sec": "policiales",
-   "ciudad": "Rada Tilly",
-   "titulo": "Un hombre resultó herido al volcar su camioneta en la Ruta 3, cerca de Rada Tilly",
-   "bajada": "El accidente ocurrió el domingo por la tarde frente al barrio La Herradura. El conductor sufrió un traumatismo cervical.",
-   "cuerpo": [
-    "Un hombre resultó herido el domingo, alrededor de las 17, al volcar con su camioneta Chevrolet S10 en la Ruta Nacional 3, frente al barrio La Herradura, cerca de Rada Tilly. Sufrió un traumatismo cervical y fue trasladado al Hospital Regional de Comodoro Rivadavia.",
-    "Cuando llegó la Policía, el conductor estaba consciente junto al vehículo y era asistido por guardavidas y personal de seguridad del barrio. Una ambulancia de EMEC dispuso su traslado.",
-    "Según el personal de seguridad del barrio, la camioneta circulaba de norte a sur a alta velocidad y el conductor habría intentado sobrepasar a otro vehículo y perdió el control al retomar su carril. El informe policial indica que no hubo otros vehículos involucrados.",
-    "Los efectivos recorrieron la zona para identificar cámaras que pudieran haber registrado el hecho."
-   ],
-   "arte": "ruta",
-   "tema": "Ruta 3"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
