@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "elecciones-2027-cinco-municipios-fecha-propia",
+   "fecha": "2026-12-22T03:06:35-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Cinco municipios del Chubut quedaron fuera de las elecciones del 21 de marzo",
+   "bajada": "Comodoro Rivadavia, Dolavon, Gualjaina, Epuyén y Puerto Pirámides no adhirieron al decreto del gobernador Torres y todavía definen su calendario.",
+   "cuerpo": [
+    "Cinco localidades quedaron fuera de la convocatoria provincial para unificar las elecciones municipales con las del 21 de marzo de 2027: Comodoro Rivadavia, Dolavon, Gualjaina, Epuyén y Puerto Pirámides. Trelew, Puerto Madryn, Rawson, Esquel y la mayoría de las comunas acompañarán la fecha provincial.",
+    "En Comodoro la no adhesión quedó firme al vencer el plazo sin que el Ejecutivo presentara la solicitud; octubre aparece como una alternativa aún sin confirmar. En Puerto Pirámides, el Concejo Deliberante rechazó por cinco votos contra dos el proyecto del intendente Jorge Perversi para unificar los comicios, luego de que dos concejalas dejaran el bloque oficialista.",
+    "En Dolavon, la decisión coincide con la licencia de Dante Bowen, que busca ser candidato a vicegobernador junto a Juan Pablo Luque. Quedó a cargo del Ejecutivo Leonardo Reuque, perfilado como postulante oficialista. La fecha en que renovarán autoridades sigue pendiente."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "seguridad-vial-controles-fin-de-semana-40-alcoholizados",
+   "fecha": "2026-12-22T03:06:34-03:00",
+   "sec": "policiales",
+   "ciudad": "Provincia",
+   "titulo": "Seguridad Vial controló 7.333 vehículos en el fin de semana y retiró a 40 conductores alcoholizados",
+   "bajada": "Los operativos en rutas y ciudades del Chubut incluyeron 4.236 test de alcoholemia y 174 infracciones.",
+   "cuerpo": [
+    "La Subsecretaría de Seguridad Vial del Chubut, junto con la Policía y los organismos municipales de Tránsito, realizó controles durante el fin de semana en rutas, accesos y ciudades de la provincia. En total se verificaron 7.333 vehículos y se hicieron 4.236 test de alcoholemia, con 40 conductores retirados de la vía pública por manejar alcoholizados.",
+    "En Trelew se controlaron 1.264 vehículos y se hicieron 965 test, con 7 conductores en estado de ebriedad y 23 infracciones a la Ley Nacional de Tránsito. En Gaiman fueron 107 vehículos y 94 test, con un caso positivo.",
+    "En Comodoro Rivadavia, en el marco del trabajo del Comando Unificado de Seguridad, se controlaron 1.661 vehículos y se hicieron 858 test: 20 conductores alcoholizados, 58 infracciones y 3 vehículos retenidos. En total, los operativos dejaron 174 infracciones en la provincia."
+   ],
+   "arte": "ruta",
+   "tema": "Seguridad vial"
+  },
+  {
    "id": "trelew-corte-energia-distribuidor-2-martes",
    "fecha": "2026-12-22T02:06:49-03:00",
    "sec": "ultimas",
@@ -1327,38 +1357,6 @@
    ],
    "arte": "ruta",
    "tema": "Ruta 3"
-  },
-  {
-   "id": "camion-gas-chileno-banquina-ruta-40-rio-mayo",
-   "fecha": "2026-12-21T08:06:44-03:00",
-   "sec": "policiales",
-   "ciudad": "Río Mayo",
-   "titulo": "Un camión de gas con patente chilena estuvo a punto de volcar en la Ruta 40, cerca de Río Mayo",
-   "bajada": "La banquina cedió cuando el conductor intentó detenerse a descansar en el sector El Faquico. Maquinaria vial permitió recuperar la unidad.",
-   "cuerpo": [
-    "Cerca de las 22:50 del domingo, un camión de patente chilena destinado al transporte de gas propano quedó peligrosamente inclinado sobre la Ruta Nacional 40, a unos 15 kilómetros de Río Mayo, en el sector El Faquico. Regresaba de Chile sin carga.",
-    "Según las primeras informaciones, el conductor intentó orillar para descansar y la banquina, debilitada por las lluvias de los últimos días, cedió bajo el peso del vehículo.",
-    "Automovilistas dieron aviso y acudieron la Comisaría de Río Mayo, Bomberos Voluntarios y Gendarmería Nacional. Por el tamaño del camión y la inestabilidad del terreno intervino con maquinaria vial personal de una empresa local, que logró estabilizarlo y retirarlo, evitando el vuelco.",
-    "Las lluvias habrían reducido la firmeza de las banquinas en distintos tramos de la Ruta 40, por lo que se pide precaución a los conductores."
-   ],
-   "arte": "ruta",
-   "tema": "Ruta 40"
-  },
-  {
-   "id": "madryn-primera-division-festejos-torres-tapia",
-   "fecha": "2026-12-21T08:06:43-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Torres y Tapia saludaron a Deportivo Madryn por su histórico ascenso a Primera División",
-   "bajada": "El gobernador se sumó a los festejos en la cancha y el presidente de la AFA felicitó al club y a su presidente, Ricardo Sastre.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres estuvo en el partido que le dio a Deportivo Madryn el ascenso a Primera División y se sumó a los festejos en pleno campo de juego, con la camiseta aurinegra. Recorrió las instalaciones del club y se abrazó con Ricardo y Gustavo Sastre.",
-    "«Hoy es un día histórico para Madryn y todos los chubutenses. El primer equipo en llegar a Primera después de 40 años», dijo Torres, y felicitó a jugadores, dirigentes e hinchas.",
-    "El presidente de la AFA, Claudio Tapia, también saludó al club por el ascenso logrado ante Colón. En su cuenta de X envió un abrazo a Ricardo Sastre, a la comisión directiva, al cuerpo técnico, al plantel y a los hinchas, y destacó que el Aurinegro llegó por primera vez en su historia a la máxima categoría.",
-    "El histórico dirigente Alfredo Barragán afirmó que «es algo que lo esperamos mucho tiempo y por fin llegó», y sostuvo que el club seguirá trabajando: «tiempo al tiempo»."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
