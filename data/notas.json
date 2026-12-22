@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "rawson-concejo-prorroga-concesion-cooperativa",
+   "fecha": "2026-12-22T05:06:11-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "El Concejo de Rawson prorrogó la concesión de servicios de la Cooperativa y adhirió a la emergencia económica provincial",
+   "bajada": "En la penúltima sesión del período ordinario, los concejales aprobaron la prórroga de la concesión de energía, agua y cloacas y se adhirieron a la nueva emergencia económica de la Provincia.",
+   "cuerpo": [
+    "El Concejo Deliberante de Rawson realizó este lunes la penúltima sesión del período ordinario 2026. Entre los temas centrales se aprobó la prórroga de la concesión de los servicios públicos de energía eléctrica, agua potable y desagües cloacales a cargo de la Cooperativa de Servicios Públicos de la capital provincial.",
+    "El presidente del cuerpo, Dulio Monti, presentó además el proyecto de adhesión a la nueva emergencia económica provincial, de reciente sanción, que fue acompañado sobre tablas por todos los concejales. También informó que las sesiones ordinarias se prorrogaron hasta el 28 de diciembre, por lo que la semana próxima se hará la vigésima y última sesión del año.",
+    "Los ediles aprobaron la creación del programa Fábrica de Adoquines Municipal (FAMU) y del programa \"Rawson avanza en su Plan de Escrituración\", destinado a regularizar barrios de la ciudad. Además se armonizaron ordenanzas que formaban parte del código contravencional, convertido luego en código de convivencia.",
+    "Tomó estado parlamentario el proyecto para crear una Agencia de Deportes municipal, que según Monti dará a Rawson un salto de calidad en la materia. En la hora de preferencia, la concejal Karina Barneche logró la declaración de interés municipal y social de la segunda edición de \"La Noche de los Comercios\", impulsada por la Municipalidad."
+   ],
+   "arte": "ciudad",
+   "tema": "Concejo de Rawson",
+   "lugar": "lead"
+  },
+  {
    "id": "batalla-barber-fest-patagonia-expo-trelew",
    "fecha": "2026-12-22T04:07:03-03:00",
    "sec": "ultimas",
@@ -285,8 +302,7 @@
     "Por último, Tullio señaló que se necesitan 3.000 voluntarios para cubrir las autoridades de mesa y explicó cómo funcionará la boleta única."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lead"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "ley-27834-prohibicion-publicidad-apuestas",
@@ -1340,22 +1356,6 @@
    ],
    "arte": "ciudad",
    "tema": "Paro de ATE"
-  },
-  {
-   "id": "desempleo-comodoro-trelew-rawson-indec-tercer-trimestre",
-   "fecha": "2026-12-21T09:06:44-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Comodoro y Trelew-Rawson tuvieron desocupación por encima de la media patagónica",
-   "bajada": "El Indec informó que en el tercer trimestre de 2026 el desempleo fue de 8,9% en Comodoro-Rada Tilly y de 8,2% en Rawson-Trelew.",
-   "cuerpo": [
-    "Según la Encuesta Permanente de Hogares del Indec, los aglomerados Comodoro Rivadavia-Rada Tilly y Rawson-Trelew mostraron en el tercer trimestre de 2026 una menor inserción laboral que la Patagonia y que el total del país.",
-    "La tasa de actividad fue de 41% en Comodoro-Rada Tilly y de 44,5% en Rawson-Trelew, frente a 46,2% en la región y 48,6% a nivel nacional. La tasa de empleo llegó a 37,4% en Comodoro y a 40,8% en Rawson-Trelew, con 43% en la Patagonia y 44,6% en el país.",
-    "La desocupación abierta fue de 8,9% en Comodoro-Rada Tilly, por encima del promedio nacional (8,3%), y de 8,2% en Rawson-Trelew. La media patagónica fue de 7%.",
-    "En subocupación hubo diferencias marcadas: 5,9% en Comodoro-Rada Tilly y 14,6% en Rawson-Trelew, contra 7,8% en la región y 11,5% en el país."
-   ],
-   "arte": "ciudad",
-   "tema": "Empleo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
