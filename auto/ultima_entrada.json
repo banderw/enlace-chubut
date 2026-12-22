@@ -1,66 +1,52 @@
 {
  "notas": [
   {
-   "id": "astillero-patagonia-naval-comodoro-inauguracion",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Industria naval",
-   "lugar": "lead",
-   "titulo": "Torres inauguró el Astillero Patagonia Naval en Comodoro, que proyecta más de 300 puestos de trabajo",
-   "bajada": "El astillero volvió a funcionar tras más de dos décadas de inactividad, con una inversión superior a los 15 millones de dólares.",
+   "id": "madryn-bombo-6-copa-argentina",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Madryn en Primera",
+   "titulo": "Deportivo Madryn conocerá hoy su fixture en Primera y será parte del bombo 6 de la Copa Argentina",
+   "bajada": "El Aurinegro tendrá una jornada clave: desde las 11 el sorteo del calendario de la Liga Profesional y desde las 14 el de la Copa Argentina 2027.",
    "cuerpo": [
-    "El gobernador Ignacio Torres encabezó el domingo, junto al intendente Othar Macharashvili, la inauguración del Astillero Patagonia Naval en el puerto de Comodoro Rivadavia. La obra proyecta generar más de 300 puestos de trabajo directos e indirectos y busca diversificar la matriz productiva de la ciudad y de la cuenca del Golfo San Jorge.",
-    "Durante el acto se elevó el buque pesquero Marcala I con el sistema Syncrolift, una plataforma que puede operar con embarcaciones de hasta 2.000 toneladas y 78 metros de eslora y que volvía a funcionar después de más de 20 años. Estuvieron presentes los intendentes de Rada Tilly, Mariel Peralta, y de Sarmiento, Sebastián Balochi, entre otras autoridades, diputados provinciales, concejales y trabajadores.",
-    "Torres repasó las medidas que hicieron posible la recuperación: el dragado del puerto, concretado en 2024 tras tres décadas sin obras de esa magnitud, la Ley de Promoción de la Industria Naval, la concesión del astillero por 20 años otorgada en 2025 y su incorporación al régimen de Zona Franca. \"Ese dragado fue condición necesaria para poder hoy estar celebrando este día\", sostuvo."
+    "Deportivo Madryn vivirá este martes 22 de diciembre una jornada importante en el comienzo de su primera temporada en la máxima categoría. A las 11, en el predio de la AFA en Ezeiza, se sortea el calendario de la Liga Profesional y el club conocerá el orden de los partidos del Torneo Apertura, con sus primeros rivales y las fechas en que recibirá a los equipos de gran convocatoria en el estadio Abel Sastre.",
+    "Desde las 14 llegará el sorteo de la Copa Argentina 2027, que mantiene el formato de 64 equipos y comienza directamente en los 32avos de final, con eliminación directa. Los cruces se juegan en cancha neutral, con público de ambas instituciones, y si hay igualdad en los 90 minutos se define por penales.",
+    "Los participantes se distribuyen en seis bombos. Madryn integrará el bombo 6 y se enfrentará a un equipo del bombo 3."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.png",
+   "origen": "https://www.diariojornada.com.ar/429227/deportes/deportivo_madryn_estara_en_el_bombo_6_y_espera_rival"
+  },
+  {
+   "id": "denuncia-agresion-capitan-pesquero",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Pesca",
+   "titulo": "Denuncian una agresión a golpes contra el capitán de un buque pesquero",
+   "bajada": "El capitán sufrió fracturas y golpes y la denuncia se presentó ante la Prefectura el 20 de diciembre.",
+   "cuerpo": [
+    "Una denuncia por violencia a bordo de un buque pesquero generó preocupación en el ámbito marítimo. El capitán Walter René Martínez, que se desempeñaba en la embarcación Diego Fernando, de la firma Agropéz S.A. (Grupo Conarpesa), habría sido agredido físicamente hasta quedar inconsciente en la timonera, y debió ser trasladado a un centro de salud de mayor complejidad.",
+    "Según la presentación difundida por el Centro de Patrones y Oficiales Fluviales, de Pesca y de Cabotaje Marítimo, la agresión habría sido cometida por dos personas, que serían padre e hijo, y estaría vinculada con conflictos laborales previos. La denuncia se hizo ante la Prefectura Naval Argentina el 20 de diciembre.",
+    "El capitán habría sufrido fracturas en una costilla y en el maxilar superior, lesiones en la cabeza y múltiples golpes en el cuerpo."
    ],
    "foto": "puerto",
    "arte": "mar",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://canal12web.com/torres-inauguro-el-astillero-de-comodoro-que-proyecta-mas-de-300-nuevos-puestos-de-trabajo/"
-  },
-  {
-   "id": "clausura-pesquera-rawson-sin-habilitacion",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Pesca",
-   "titulo": "Clausuraron una pesquera del puerto de Rawson sin habilitación y con mercadería sin procedencia",
-   "bajada": "Tras un allanamiento, secuestraron unos tres kilos de producto y constataron equipos de frío en funcionamiento.",
-   "cuerpo": [
-    "Una pesquera del puerto de Rawson fue clausurada durante un operativo de la Municipalidad, la Policía y la Secretaría de Pesca. La coordinadora de Abasto y Bromatología, Johana Araujo, explicó que el procedimiento comenzó el viernes, cuando la Policía detectó actividad en el lugar y pidió la presencia de inspectores.",
-    "Los responsables dijeron contar con habilitación, pero los papeles exhibidos tenían varios años y no estaban vigentes. Según Araujo, el responsable cerró el acceso con un candado e impidió el ingreso, por lo que se hizo la denuncia y esa noche se realizó un allanamiento.",
-    "Dentro encontraron mercadería procesada cuya procedencia no pudo acreditarse y se incautaron unos tres kilos, que quedaron a cargo de la Secretaría de Pesca. También había tres túneles de frío en funcionamiento y una cámara con productos envasados. Se labró el acta de infracción y se dispuso la clausura.",
-    "Araujo indicó que el establecimiento está en el sector céntrico del puerto, donde funciona la mayoría de las plantas pesqueras, y que los controles buscan verificar habilitaciones y condiciones para manipular alimentos."
-   ],
-   "foto": "puerto",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://canal12web.com/clausuraron-una-pesquera-en-rawson-sin-habilitacion-y-con-mercaderia-sin-procedencia/"
-  },
-  {
-   "id": "anses-trabajadores-reclamo-salarial-bajas",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "tema": "ANSES",
-   "titulo": "Trabajadores de ANSES denuncian un atraso salarial del 45% y más de 3.400 bajas",
-   "bajada": "Advierten que la reducción de personal afecta la atención en las delegaciones de todo el país, incluidas Trelew y Puerto Madryn.",
-   "cuerpo": [
-    "Alejandro Carusso, referente de los trabajadores de ANSES, detalló los reclamos del sector: un atraso salarial del 45% y 18 meses sin paritarias. \"Por más que digan que no hay inflación, sabemos todos que las cosas aumentan todos los días\", afirmó.",
-    "Los empleados también denuncian una fuerte reducción de las plantas de personal desde el inicio de la actual gestión nacional, con más de 3.400 bajas, que impacta en la atención en las delegaciones del país, entre ellas las de Trelew y Puerto Madryn.",
-    "Carusso mencionó la caída del turismo en Madryn como consecuencia de la pérdida de poder adquisitivo: \"La gente básicamente no tiene plata para viajar\". Además del reclamo salarial, los trabajadores piden incorporar un gabinete psicológico en la Comisión de Medio Ambiente de Trabajo del convenio colectivo, por la preocupación por la salud mental de los empleados."
-   ],
-   "foto": "trabajadores",
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429244/politica/anses_trabajadores_denuncian_atraso_salarial_del_45_y_mas_de_3400_bajas"
+   "origen": "https://www.eldiarioweb.com/2026/12/investigan-agresion-al-capitan-de-un-pesquero/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429243/policiales/investigan_una_brutal_agresion_al_capitan_de_un_pesquero",
-  "https://www.diariojornada.com.ar/429217/deportes/omar_de_felippe_reclamo_tras_ser_despedido_por_talleres_el_club_estaba_prendido_fuego",
-  "https://www.diariojornada.com.ar/429240/deportes/manu_ginobili_al_salon_de_la_fama_de_fiba",
-  "https://cholilaonline.ar/2026/12/pichetto-cruzo-a-caputo-por-el-swap-con-china-y-hablo-de-trampa.html",
-  "https://cholilaonline.ar/2026/12/reina-maxima-pais-acompana-mama-fiestas-patagonia.html",
-  "https://cholilaonline.ar/2026/12/alerta-economica-la-actividad-clavo-0-en-octubre-y-cayo-18-anual.html",
-  "https://cholilaonline.ar/2026/12/yacobitti-exige-aprobar-el-financiamiento-universitario-en-diputados.html"
+  "https://www.diariojornada.com.ar/429226/deportes/newells_presento_a_berizzo_como_dt_tras_la_salida_de_kudelka",
+  "https://www.diariojornada.com.ar/429225/deportes/policia_ya_analiza_nuevos_protocolos_de_seguridad_de_cara_al_debut_de_madryn_en_primera",
+  "https://www.diariojornada.com.ar/429211/deportes/faped_cerro_el_anos_con_dos_jornadas_de_encuentro_reconocimientos_y_federalismo",
+  "https://www.eldiarioweb.com/2026/12/el-pj-y-aliados-presentaron-el-frente-unidos-por-chubut/",
+  "https://www.eldiarioweb.com/2026/12/biss-va-por-su-banca/",
+  "https://www.eldiarioweb.com/2026/12/rescataron-a-los-dos-pescadores-en-el-dique/",
+  "https://www.madrynahora.com/puerto-madryn/para-toda-la-vida-ricardo-sastre-cumplio-la-promesa-y-se-tatuo-a-deportivo-madryn-y-la-fecha-del-ascenso-a-primera/",
+  "https://www.madrynahora.com/chubut/ves-publicidad-de-apuestas-online-en-redes-desde-este-martes-22-esta-prohibida-por-ley-que-abarca-y-como-denunciar/",
+  "https://cholilaonline.ar/2026/12/colombia-suben-impuestos-de-la-espriella-recortar-estado.html",
+  "https://cholilaonline.ar/2026/12/eeuu-saldo-migratorio-negativo-483000-deportaciones-alerta-empleo.html",
+  "https://cholilaonline.ar/2026/12/informalidad-laboral-44-1-uba-70-jovenes-cuentapropistas.html",
+  "https://cholilaonline.ar/2026/12/presupuesto-2027-diputados-adelanta-sesion-y-suma-el-super-rigi.html"
  ]
 }

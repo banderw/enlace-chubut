@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "denuncia-agresion-capitan-pesquero",
+   "fecha": "2026-12-21T23:07:00-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Denuncian una agresión a golpes contra el capitán de un buque pesquero",
+   "bajada": "El capitán sufrió fracturas y golpes y la denuncia se presentó ante la Prefectura el 20 de diciembre.",
+   "cuerpo": [
+    "Una denuncia por violencia a bordo de un buque pesquero generó preocupación en el ámbito marítimo. El capitán Walter René Martínez, que se desempeñaba en la embarcación Diego Fernando, de la firma Agropéz S.A. (Grupo Conarpesa), habría sido agredido físicamente hasta quedar inconsciente en la timonera, y debió ser trasladado a un centro de salud de mayor complejidad.",
+    "Según la presentación difundida por el Centro de Patrones y Oficiales Fluviales, de Pesca y de Cabotaje Marítimo, la agresión habría sido cometida por dos personas, que serían padre e hijo, y estaría vinculada con conflictos laborales previos. La denuncia se hizo ante la Prefectura Naval Argentina el 20 de diciembre.",
+    "El capitán habría sufrido fracturas en una costilla y en el maxilar superior, lesiones en la cabeza y múltiples golpes en el cuerpo."
+   ],
+   "arte": "mar",
+   "tema": "Pesca"
+  },
+  {
+   "id": "madryn-bombo-6-copa-argentina",
+   "fecha": "2026-12-21T23:06:59-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn conocerá hoy su fixture en Primera y será parte del bombo 6 de la Copa Argentina",
+   "bajada": "El Aurinegro tendrá una jornada clave: desde las 11 el sorteo del calendario de la Liga Profesional y desde las 14 el de la Copa Argentina 2027.",
+   "cuerpo": [
+    "Deportivo Madryn vivirá este martes 22 de diciembre una jornada importante en el comienzo de su primera temporada en la máxima categoría. A las 11, en el predio de la AFA en Ezeiza, se sortea el calendario de la Liga Profesional y el club conocerá el orden de los partidos del Torneo Apertura, con sus primeros rivales y las fechas en que recibirá a los equipos de gran convocatoria en el estadio Abel Sastre.",
+    "Desde las 14 llegará el sorteo de la Copa Argentina 2027, que mantiene el formato de 64 equipos y comienza directamente en los 32avos de final, con eliminación directa. Los cruces se juegan en cancha neutral, con público de ambas instituciones, y si hay igualdad en los 90 minutos se define por penales.",
+    "Los participantes se distribuyen en seis bombos. Madryn integrará el bombo 6 y se enfrentará a un equipo del bombo 3."
+   ],
+   "arte": "cancha",
+   "tema": "Madryn en Primera"
+  },
+  {
    "id": "anses-trabajadores-reclamo-salarial-bajas",
    "fecha": "2026-12-21T22:07:20-03:00",
    "sec": "politica",
@@ -1336,36 +1366,6 @@
    ],
    "arte": "cancha",
    "tema": "Fútbol de Esquel"
-  },
-  {
-   "id": "solsticio-verano-2026-comodoro-luz",
-   "fecha": "2026-12-20T22:07:29-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comienza el verano: el solsticio será este lunes a las 17:50 y Comodoro tendrá casi 15 horas y 45 minutos de luz",
-   "bajada": "Es el día más largo del año. El SMN anticipa calor por encima de lo normal en el oeste y el sur de la Patagonia.",
-   "cuerpo": [
-    "El verano astronómico comienza este lunes 21 de diciembre a las 17:50, según el calendario del Servicio de Hidrografía Naval. Será el día más largo y la noche más corta del año.",
-    "En Comodoro Rivadavia el sol saldrá cerca de las 05:35 y se pondrá alrededor de las 21:20, con casi 15 horas y 45 minutos de luz: más que en Buenos Aires (14 h 28 min) y menos que en Ushuaia (17 h 20 min). Frente al solsticio de invierno, la diferencia supera las siete horas.",
-    "Con un episodio de El Niño de fuerte a muy fuerte en el Pacífico, el Servicio Meteorológico Nacional anticipa más lluvias en el centro y el norte del país y temperaturas por encima de lo normal en el oeste y el sur de la Patagonia."
-   ],
-   "arte": "playa",
-   "tema": "Clima"
-  },
-  {
-   "id": "comodoro-cierre-agenda-navidena-centro-cultural",
-   "fecha": "2026-12-20T22:07:28-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro cerró su agenda navideña en el Centro Cultural con el teatro y Papá Noel",
-   "bajada": "Familias de distintos barrios llenaron el espacio con música, danza y la obra «Una Navidad en apuros».",
-   "cuerpo": [
-    "Comodoro Rivadavia cerró su cronograma navideño en el Centro Cultural con una gran convocatoria. La propuesta reunió a familias de distintos barrios en una tarde de música, danza y teatro. El intendente Othar Macharashvili y la secretaria de Cultura, Liliana Peralta, compartieron el encuentro.",
-    "El eje fue «Una Navidad en apuros», producción llegada desde Buenos Aires. Antes de la función, los chicos entregaron sus cartitas a Papá Noel, escucharon villancicos de un dúo de piano y violín y del grupo Sembrando Tradiciones, y vieron la muestra de Alas Escuela de Danzas.",
-    "El cierre estuvo a cargo del Desfile Navideño Crisálida, de la Escuela de Modelos de Marina Teiguel. Peralta destacó el acompañamiento de las familias y la calidad artística: «Fue un cierre muy emotivo para los festejos de Navidad»."
-   ],
-   "arte": "escenario",
-   "tema": "Fiestas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
