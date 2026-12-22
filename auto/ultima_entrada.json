@@ -1,97 +1,114 @@
 {
  "notas": [
   {
-   "id": "operativo-berlin-75-procesados",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Operativo Berlín",
-   "titulo": "Operativo Berlín: la Justicia federal procesó a 75 personas por narcotráfico en Chubut",
-   "bajada": "El Juzgado Federal N.º 2 de Rawson dictó los procesamientos en la causa que derivó en 58 allanamientos simultáneos el 15 de agosto. Hay 25 prisiones preventivas y embargos por $3.800 millones.",
+   "id": "comodoro-no-adhiere-elecciones-21-marzo",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Elecciones 2027",
+   "lugar": "lead",
+   "titulo": "Comodoro y Dolavon no adhirieron al adelantamiento de las elecciones del 21 de marzo",
+   "bajada": "El secretario electoral permanente, Alejandro Tullio, confirmó que ambas localidades votarán en otra fecha, mientras que la mayoría de los municipios acompañará la convocatoria provincial.",
    "cuerpo": [
-    "El Juzgado Federal N.º 2 de Rawson procesó a 75 personas por delitos vinculados a la organización, el financiamiento, el tráfico y la comercialización de estupefacientes. El fallo consolida el megaoperativo del 15 de agosto, cuando se ejecutaron 58 allanamientos simultáneos en distintas provincias.",
-    "La investigación se extendió entre junio de 2025 y agosto de 2026 y comenzó con el secuestro de una encomienda con unos 11 kilos de marihuana. La División Drogas Peligrosas y Leyes Especiales de Trelew, junto al Departamento de Inteligencia Contra el Crimen Organizado de la Policía Federal, reconstruyó el circuito con tareas de campo, cruces de información e intervenciones telefónicas.",
-    "Según la resolución, el líder de la organización habría coordinado las maniobras mientras estaba detenido en la Unidad Penitenciaria Federal N.º 6 de Rawson. Tras un pedido del gobernador Ignacio Torres, fue trasladado a un sector de máxima seguridad del Complejo Penitenciario Federal I de Ezeiza. La venta en Chubut se concentraba sobre todo en Trelew, Rawson, Playa Unión y Puerto Madryn.",
-    "El expediente también señala un circuito de financiamiento con sociedades y comercios en el Chaco para mover y disimular ganancias, y alcanza a dos agentes del Servicio Penitenciario Federal acusados de facilitar el ingreso de droga. En total hay 25 prisiones preventivas y embargos por $3.800 millones."
+    "Comodoro Rivadavia finalmente no se sumó al adelantamiento de las elecciones convocadas para el 21 de marzo. Lo confirmó Alejandro Tullio, secretario electoral permanente de Chubut, quien había explicado que hasta el domingo la ciudad no había comunicado formalmente su adhesión y que todavía podía hacerlo. En la misma situación está Dolavon, que ya había informado que no adheriría.",
+    "Tullio indicó además que no recibió comunicaciones de Epuyén, Gualjaina y Puerto Pirámides, y que el resto de los municipios y comunas acompañarán la fecha provincial. Aclaró que los municipios con tribunal electoral propio pueden organizar sus comicios cuando lo decidan, aunque advirtió que eso implicará un costo adicional, ya que la Provincia se hará cargo de los gastos de la jornada del 21 de marzo.",
+    "El funcionario recordó que el plazo para presentar reclamos por errores u omisiones en los padrones provisorios y para pedir el reconocimiento de alianzas electorales vencía anoche. El padrón ya fue cerrado y se trabaja en la versión definitiva. Despierta Chubut ya había presentado su solicitud de reconocimiento, y el 15 de enero vence el plazo para presentar las listas de candidatos.",
+    "Por último, Tullio señaló que se necesitan 3.000 voluntarios para cubrir las autoridades de mesa y explicó cómo funcionará la boleta única."
    ],
-   "foto": "justicia",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/operativo-berlin-en-chubut-75-procesados-embargos.html"
-  },
-  {
-   "id": "vuelco-ruta-3-la-herradura",
-   "sec": "policiales",
-   "ciudad": "Rada Tilly",
-   "tema": "Seguridad vial",
-   "titulo": "Vuelco de una camioneta en la Ruta 3, frente a La Herradura: el conductor fue trasladado al hospital",
-   "bajada": "El hombre, de 40 años según los primeros datos, intentó sobrepasar a otro vehículo y perdió el control. Estaba consciente y sufrió un traumatismo cervical.",
-   "cuerpo": [
-    "Una camioneta Chevrolet S10 blanca volcó cerca de las 17 sobre la Ruta Nacional 3, frente al barrio La Herradura, en cercanías de Rada Tilly. El vehículo circulaba en sentido norte-sur y quedó completamente invertido a un costado de la calzada.",
-    "De acuerdo con la información policial, el conductor iba a velocidad elevada e intentó sobrepasar a otro vehículo; al querer volver a su carril perdió el dominio del rodado. Cuando llegó la Policía estaba consciente y ya era asistido por guardavidas y personal de seguridad privada del barrio.",
-    "Una ambulancia del servicio EMEC constató que tenía un traumatismo cervical y lo trasladó al Hospital Regional de Comodoro Rivadavia para realizar estudios. La Policía relevó cámaras de la zona, la División Criminalística hizo las pericias y la Comisaría Distrito Rada Tilly quedó a cargo del operativo."
-   ],
-   "foto": "accidente",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "ruta",
-   "origen": "https://cholilaonline.ar/2026/12/vuelco-en-la-ruta-3-rada-tilly-la-herradura.html"
-  },
-  {
-   "id": "rada-tilly-papa-noel-recorrida",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "tema": "Navidad",
-   "titulo": "Papá Noel recorrerá Rada Tilly el 24 de diciembre con 14 paradas en plazas y barrios",
-   "bajada": "La Municipalidad invitó a las familias a esperarlo en la plaza más cercana. La recorrida arranca a las 15 en la Plaza San Martín.",
-   "cuerpo": [
-    "En vísperas de Nochebuena, la Municipalidad de Rada Tilly renovará la tradición de la llegada de Papá Noel, que recorrerá distintos barrios y plazas de la ciudad el jueves 24 de diciembre, saludando a los chicos y repartiendo caramelos.",
-    "El recorrido comenzará a las 15 en la Plaza San Martín y terminará a las 18 en la Plaza Roque González, con 14 paradas. Entre ellas figuran las plazas La Rada, del barrio El Mirador, del barrio Sargento Cabral, Francisco Peña, Juan D. Perón, Altos de la Villa y San Jorge.",
-    "Desde el Municipio invitaron a las familias a esperar la llegada de Papá Noel en la plaza más cercana a sus casas."
-   ],
-   "foto": "fiesta",
+   "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429233/magazine/papa_noel_llega_con_la_magia_de_la_navidad_y__recorrera_la_ciudad"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-48-0-comodoro-no-adhirio-al-adelantamiento-de-las-elecciones-provinciales-del-21-de-marzo"
   },
   {
-   "id": "rawson-honor-merito-estudiantil",
+   "id": "concejo-trelew-ultima-sesion-2026",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "tema": "Concejo de Trelew",
+   "lugar": "lado",
+   "titulo": "El Concejo de Trelew cierra el año con alivio fiscal para comercios y un régimen de promoción industrial",
+   "bajada": "La última sesión ordinaria de 2026, desde las 11, también trata la cesión de un terreno para un CAPS en Planta de Gas y una actualización de la tarifa de taxis.",
+   "cuerpo": [
+    "El Concejo Deliberante de Trelew realizará hoy, desde las 11, su última sesión ordinaria de 2026. La agenda incluye tres proyectos del Ejecutivo municipal: un Régimen de Promoción Industrial y Logística, un régimen de alivio fiscal exclusivo para el sector comercial y la adhesión a la ley provincial que prorroga la emergencia económico-financiera y administrativa.",
+    "El alivio fiscal busca establecer un esquema de beneficios tributarios para los comerciantes de la ciudad. Tanto este proyecto como el de promoción industrial y logística están previstos para su tratamiento sobre tablas.",
+    "Los concejales también considerarán la cesión de un inmueble en el barrio Planta de Gas, donde se construirá un Centro de Atención Primaria de la Salud (CAPS), y una modificación de los valores de la tarifa de taxis, que cuenta con despacho de la Comisión de Hacienda."
+   ],
+   "foto": "gobierno",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-47-0-concejo-trata-hoy-alivio-fiscal-para-comercios-y-la-cesion-de-inmueble-para-un-caps-en-planta-de-gas"
+  },
+  {
+   "id": "rawson-corte-luz-martes-22-ruta-a26",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Educación",
-   "titulo": "El Concejo Deliberante de Rawson distinguió a los mejores promedios de las escuelas secundarias",
-   "bajada": "La sesión especial \"Honor al Mérito Estudiantil\" reconoció a alumnos del ciclo lectivo 2026 de distintos establecimientos de la ciudad.",
+   "tema": "Servicio eléctrico",
+   "titulo": "Rawson: corte de energía este martes de 8 a 11 por obras en la Ruta A26",
+   "bajada": "Afectará las Áreas 12 y 13 y el barrio Luis Vernet. La ruta también estará cortada durante una hora.",
    "cuerpo": [
-    "El Concejo Deliberante de Rawson realizó la sesión especial \"Honor al Mérito Estudiantil\", que se hace todos los años para reconocer a los alumnos con los mejores promedios del nivel secundario. La encabezó el concejal Dulio Monti y participó el intendente Damián Biss.",
-    "Asistieron directivos de las escuelas 702, 795, 752, 776 y 7705, del Instituto María Auxiliadora y de otros establecimientos. Los promedios distinguidos fueron desde 10 hasta 8,75."
+    "El Servicio Eléctrico de Rawson informó que este martes 22 de diciembre habrá un corte de energía de 8 a 11 que afectará las Áreas 12 y 13 y el barrio Luis Vernet. La interrupción es necesaria para energizar la obra Entre Puentes de la Ruta A26.",
+    "Además, en algún momento durante el corte la Ruta A26 estará interrumpida por el lapso de una hora, para realizar tareas que requieren el uso de la calzada."
    ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.diariojornada.com.ar/429224/magazine/el_concejo_deliberante_de_rawson_reconocio_a_los_mejores_promedios"
+   "foto": "electricidad",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.diariojornada.com.ar/429221/magazine/habra_interrupcion_en_el_servicio_electrico_en_rawson"
   },
   {
-   "id": "ley-27834-prohibicion-publicidad-apuestas",
-   "sec": "nacionales",
-   "ciudad": "Provincia",
-   "tema": "Apuestas online",
-   "titulo": "Rige la prohibición de publicidad de apuestas online y de los bonos en todo el país",
-   "bajada": "La Ley 27.834, publicada en el Boletín Oficial, alcanza a redes sociales, influencers, medios, vía pública y camisetas deportivas.",
+   "id": "cab-madryn-prefederal-basquet-sanz",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Básquet Madryn",
+   "titulo": "Sanz, entrenador de la CAB: \"Para el club es muy seductor tener una plaza en el Federal\"",
+   "bajada": "El técnico celebró el título del Clausura de la ABECH y la clasificación al Prefederal, y pidió trabajar con equipos locales para armar una zona en el torneo nacional.",
    "cuerpo": [
-    "Desde este martes 22 de diciembre entró en vigencia en toda la Argentina la prohibición de difundir, promocionar o patrocinar juegos y apuestas en línea, tras la publicación de la Ley 27.834 en el Boletín Oficial. La norma fue promulgada de hecho el 18 y oficializada el lunes 21.",
-    "La restricción alcanza a redes sociales, influencers, medios digitales, radio, televisión, vía pública, eventos y camisetas deportivas, y elimina los bonos de bienvenida. Aunque el Poder Ejecutivo tiene 120 días para reglamentarla, anunciantes, medios y creadores quedan sujetos a la prohibición de inmediato.",
-    "La ley también prohíbe apostar con tarjetas de crédito o desde cuentas vinculadas a prestaciones sociales de ANSES, exige verificación biométrica cruzada con el RENAPER para frenar el ingreso de menores y prevé multas de hasta un millón de unidades.",
-    "Para denunciar publicidad, Defensa del Consumidor habilita un formulario en Argentina.gob.ar; para el juego ilegal funciona la línea gratuita y anónima 134."
+    "Sanz, entrenador de la CAB de Puerto Madryn, analizó la final del Clausura de la ABECH ante Guillermo Brown, que se definió en cinco partidos y se resolvió a favor del Aurinegro en el quinto, de visitante. \"Nos costó muchísimo\", dijo, y explicó que las bajas de jugadores mayores obligaron a activar a un juvenil U17 y a dosificar el cansancio del plantel.",
+    "El técnico, que no salía campeón desde 2015, asumió por completo en la tercera fecha del Clausura en reemplazo de Cirilo García. Valoró el trabajo de jugadores, cuerpo técnico y dirigentes y dijo que, tras clasificar al Prefederal ganándole a Federación, \"la llama está prendida\".",
+    "Recordó que Náutico Rada Tilly fue el club chubutense que no pudo armar una zona en el Prefederal por la negativa de clubes de Río Negro y Neuquén. Sanz se mostró confiable de que Madryn no tendrá ese problema: \"Creo que si jugamos el Federal hasta de Salta van a venir\".",
+    "Aunque el foco del club está puesto en el fútbol, que hará historia en la Liga Profesional, el básquet también tiene ambiciones propias: ya busca jugadores y arma el proyecto para volver al Federal."
    ],
-   "foto": "celular",
+   "foto": "basquet",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429248/deportes/para_la_cab_es_muy_seductor_que_madryn_tenga_una_plaza_en_el_federal"
+  },
+  {
+   "id": "massoni-vida-trelew-elecciones-marzo",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "tema": "Elecciones 2027",
+   "titulo": "El Partido Municipal VIDA ratificó a Massoni como referente y acompañará la fórmula Luque-Bowen",
+   "bajada": "El espacio de Trelew avanza hacia las elecciones de marzo y presentó un documento con su diagnóstico de la ciudad.",
+   "cuerpo": [
+    "El Partido Municipal VIDA, de Trelew, avanza en la construcción de un espacio político con proyección hacia las elecciones de marzo y ratificó a Federico Massoni como su principal referente de cara al proceso electoral.",
+    "A través de un documento, el partido presentó este acercamiento como un paso en su construcción política e institucional y expuso su diagnóstico sobre la situación de Trelew. VIDA expresó además que acompañará la fórmula Luque-Bowen para la gobernación."
+   ],
+   "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.madrynahora.com/chubut/adios-a-los-bonos-y-a-los-influencers-de-apuestas-rige-desde-hoy-la-prohibicion-en-todo-el-pais/"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-49-0-massoni-sera-candidato-del-partido-municipal-vida"
+  },
+  {
+   "id": "emae-octubre-2026-caida-1-8",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "Economía nacional",
+   "titulo": "La actividad económica cayó 1,8% interanual en octubre y acumuló cuatro bajas seguidas",
+   "bajada": "Según el INDEC, once ramas cerraron en rojo, con Pesca a la cabeza. Minería y hoteles y restaurantes fueron los rubros que más aportaron.",
+   "cuerpo": [
+    "La actividad económica de Argentina retrocedió 1,8% interanual en octubre de 2026, según el EMAE que difundió el INDEC, y encadenó su cuarta caída consecutiva en esa comparación. En la medición desestacionalizada se mantuvo sin cambios frente a septiembre.",
+    "Once ramas cerraron en rojo, encabezadas por Pesca (-51,1%). El mayor lastre vino de Comercio (-5,6%) e Industria manufacturera (-2,6%), que juntos restaron 1,2 puntos porcentuales. En el otro extremo, Explotación de minas y canteras (11,5%) y Hoteles y restaurantes (8,4%) sumaron 0,6 puntos.",
+    "El ministro de Economía, Luis Caputo, remarcó que el EMAE acumula una suba de 0,7% en los primeros diez meses del año frente a igual período de 2025 y que el nivel de octubre quedó 1,1% por encima del de julio."
+   ],
+   "foto": "trabajadores",
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/emae-octubre-actividad-cayo-1-8-interanual-cuarta-baja-seguida.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429222/magazine/la_turbiedad_del_rio_afectara_la_presion_de_agua_",
-  "https://www.diariojornada.com.ar/429241/magazine/noswar_la_ciudad_donde_todo_esta_al_reves",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-52-0-papaiani-y-merino-entregaron-nuevas-tarjetas-de-cuidado-integral-y-ya-reciben-el-beneficio-mas-de-150-jubilados",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-51-0-chubutenses-integraran-la-comision-de-honor-por-el-centenario-del-nacimiento-de-raul-alfonsin",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-el-pj-y-otras-fuerzas-politicas-conforman-el-frente-unidos-por-chubut",
-  "https://www.elchubut.com.ar/regionales/2026-12-21-20-50-0-macharashvili-exigio-a-pecom-que-traslade-su-actividad-fuera-del-ejido-urbano",
-  "https://cholilaonline.ar/2026/12/busqueda-de-un-pescador-en-el-dique-florentino-ameghino-rescate.html",
-  "https://cholilaonline.ar/2026/12/pagos-anses-martes-22-de-diciembre-dni-habilitados-plazos-12-de-enero.html"
+  "https://www.diariojornada.com.ar/429249/deportes/leandro_paredes_se_adjudico_el_olimpia_de_oro",
+  "https://www.diariojornada.com.ar/429164/deportes/nazareno_solis_la_revancha_de_un_campeon_sentia_que_esta_vez_tenia_que_ser",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-22-0-45-0-mirtha-rozo-los-10-puntos-de-rating-en-su-despedida-pero-no-le-alcanzo-para-liderar",
+  "https://cholilaonline.ar/2026/12/pablo-eduardo-morales-jefe-region-v-gendarmeria-reemplazo-alvaro-luis-claro.html",
+  "https://cholilaonline.ar/2026/12/ruta-productiva-2027-el-bolson-23-establecimientos-jardin-acuatico-kementari.html",
+  "https://cholilaonline.ar/2026/12/fiesta-del-deporte-2026-el-bolson-emanuel-kovacs-150-atletas.html"
  ]
 }
