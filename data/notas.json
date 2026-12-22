@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "madryn-simulacro-rescates-golfito",
+   "fecha": "2026-12-22T15:07:20-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn simuló dos rescates de alta complejidad en la costa antes del verano",
+   "bajada": "El ejercicio en la zona del Golfito reunió a guardavidas, bomberos, hospital, Policía y Prefectura para probar la coordinación.",
+   "cuerpo": [
+    "Dos rescates simultáneos fueron el eje del simulacro: una víctima con lesiones graves tras golpearse contra las rocas y un nadador que no podía volver a la costa por un calambre. Participaron guardavidas, bomberos, personal del hospital, Policía, Prefectura, Protección Civil y Tránsito.",
+    "David Peresenda, director del Cuerpo de Guardavidas, explicó que el primer caso era de código rojo, con golpes en la cabeza, posible neumotórax y fractura de fémur. Los guardavidas aplicaron maniobras de restricción del movimiento espinal para sacarla del agua hasta que llegó la ambulancia.",
+    "Por las rocas y los acantilados del sector, se convocó a Bomberos para la extracción con cuerdas y trabajo vertical: cuatro bomberos descendieron mientras otro grupo operaba desde arriba. Luego el paciente recibió atención médica y fue trasladado al hospital.",
+    "Entre ocho y diez guardavidas intervinieron y se reorganizaron los puestos de vigilancia entre Golfito y Kaiser para reforzar la respuesta."
+   ],
+   "arte": "playa",
+   "tema": "Rescates"
+  },
+  {
+   "id": "madryn-fixture-apertura-cierra-boca-recibe-river",
+   "fecha": "2026-12-22T15:07:19-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn cerrará el Apertura en La Bombonera y recibirá a River en el Clausura",
+   "bajada": "Tras el sorteo de la Liga Profesional, el Aurinegro conoció sus 15 partidos de la primera parte de la temporada 2027.",
+   "cuerpo": [
+    "Deportivo Madryn jugará por primera vez en sus 102 años en la máxima categoría. Debutará el domingo 24 de enero como local ante Independiente, aunque ese partido y el de Platense serán reprogramados porque el equipo tendrá 15 días más de preparación.",
+    "Después vendrá la presentación como local ante Vélez y dos compromisos seguidos de visitante frente a Independiente Rivadavia y Godoy Cruz. También enfrentará a Estudiantes de La Plata, Talleres, Huracán y Rosario Central. Jugará siete partidos de local y ocho de visitante.",
+    "La fase regular terminará el 9 de mayo con una visita a Boca Juniors, en La Bombonera. Los 16 mejores equipos pasarán a los playoffs. En el Clausura, River Plate visitará el estadio Abel Sastre en la fecha 15.",
+    "Los días y horarios definitivos serán fijados más adelante por la Liga Profesional."
+   ],
+   "arte": "cancha",
+   "tema": "Madryn en Primera"
+  },
+  {
+   "id": "convenio-secretaria-electoral-tribunal-rawson",
+   "fecha": "2026-12-22T15:07:18-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "La Secretaría Electoral y el Tribunal Electoral de Rawson firmaron un convenio de cara al 21 de marzo",
+   "bajada": "El acuerdo busca coordinar acciones conjuntas para las elecciones provinciales y municipales de 2027.",
+   "cuerpo": [
+    "El secretario electoral permanente, Alejandro Tullio, recibió en su despacho al presidente del Tribunal Electoral Municipal de Rawson, Bruno Arias, y ambos firmaron un convenio de colaboración recíproca.",
+    "El objetivo es optimizar recursos, compartir asistencia técnica y garantizar la transparencia y el normal desarrollo de las etapas del cronograma electoral en curso, de cara a los comicios previstos para el 21 de marzo de 2027."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "camuzzi-banco-chubut-creditos-gas-natural",
+   "fecha": "2026-12-22T15:07:17-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Créditos de hasta $5 millones para instalar gas natural en viviendas del Chubut",
+   "bajada": "Camuzzi y el Banco del Chubut lanzaron una línea de financiamiento para hogares que tienen red de gas frente a la casa pero todavía no están conectados.",
+   "cuerpo": [
+    "La línea está pensada para costear la instalación interna de gas natural en viviendas que cuentan con factibilidad técnica para conectarse a la red de distribución y que lo harían por primera vez.",
+    "Los préstamos son de hasta $5 millones, con una tasa del 26,5%, sistema de amortización francés y un plazo de hasta 60 meses. Las cuotas se sumarán a la factura del servicio de gas.",
+    "Camuzzi actuará como agente de percepción y participará en la validación técnica de las obras y en las certificaciones necesarias para liberar los desembolsos. El otorgamiento final del crédito queda sujeto a la evaluación del Banco del Chubut.",
+    "Quienes estén interesados pueden consultar la factibilidad técnica y los requisitos en la página camuzzigas.com/conectate-al-gas-bco-del-chubut. La iniciativa busca facilitar, cuando corresponda, el reemplazo de garrafas, leña o combustibles líquidos."
+   ],
+   "arte": "ciudad",
+   "tema": "Servicios"
+  },
+  {
    "id": "camara-comercio-comodoro-togel-comision-ampliada",
    "fecha": "2026-12-22T14:07:15-03:00",
    "sec": "cuenca",
@@ -1299,67 +1361,6 @@
    ],
    "arte": "noche",
    "tema": "Justicia"
-  },
-  {
-   "id": "comodoro-reclamo-pirotecnia-cero",
-   "fecha": "2026-12-21T17:07:43-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Vecinos reclamaron en el Concejo de Comodoro el regreso de la ordenanza de pirotecnia cero",
-   "bajada": "Familias TEA, profesionales de la salud y protectores de animales pidieron volver a la prohibición total.",
-   "cuerpo": [
-    "Un grupo de vecinos, profesionales de la salud, veteranos de Malvinas, organizaciones proteccionistas y familias de personas con trastorno del espectro autista se reunió en el Concejo Deliberante de Comodoro Rivadavia para exigir el retorno de la ordenanza de pirotecnia cero. La convocatoria fue del bloque Despierta Comodoro y la concejal Gimena Bórquez.",
-    "Los asistentes relataron cómo la pirotecnia sonora afecta su salud y su calidad de vida. Participaron el pediatra Luis Cisneros e integrantes del área de salud mental del Hospital Regional. También se advirtió sobre los problemas de fiscalización que genera una \"zona gris\" en la normativa vigente.",
-    "Varias vecinas criticaron la escasa presencia de concejales y anticiparon que sostendrán el reclamo. Bórquez dijo que seguirá llevando el tema a cada comisión y alertó que, con los fuertes vientos de la ciudad, un artificio puede convertirse rápido en un foco de incendio."
-   ],
-   "arte": "ciudad",
-   "tema": "Pirotecnia cero"
-  },
-  {
-   "id": "comodoro-nuevo-jefe-ix-brigada",
-   "fecha": "2026-12-21T17:07:42-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Cambio de mando en la IX Brigada Mecanizada de Comodoro: asumió Luis Alberto Espinosa",
-   "bajada": "El coronel mayor reemplaza a Pablo Giordano al frente de la unidad.",
-   "cuerpo": [
-    "Este lunes por la mañana se realizó el acto de cambio de autoridades de la IX Brigada Mecanizada del Ejército en Comodoro Rivadavia. Se leyó el mensaje militar que designó al coronel mayor Luis Alberto Espinosa como comandante y luego prestó juramento. Por el Municipio asistieron la secretaria de Gobierno, Jordana Mrla, y el secretario de Economía, Fernando Barría, además de autoridades judiciales y militares, veteranos de guerra y familiares.",
-    "Mrla destacó el trabajo conjunto con el Ejército, en especial durante emergencias. Espinosa contó que volvía a Chubut tras haber servido en Sarmiento entre 2002 y 2006 y dijo que el desafío es \"estrechar vínculos\" y poner la Brigada a disposición de las necesidades de la población.",
-    "El Municipio entregó presentes al nuevo comandante y al saliente, Pablo Giordano."
-   ],
-   "arte": "ciudad",
-   "tema": "IX Brigada"
-  },
-  {
-   "id": "comodoro-faem-1069-millones-2026",
-   "fecha": "2026-12-21T17:07:41-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro entregó fondos a 87 cooperadoras y el FAEM suma $1.069 millones en 2026",
-   "bajada": "El intendente Othar Macharashvili encabezó una nueva entrega del Fondo de Asistencia Educativa Municipal.",
-   "cuerpo": [
-    "El Municipio de Comodoro Rivadavia repartió $306.264.258 entre 87 cooperadoras escolares, correspondientes a los meses de mayo a agosto de 2026: $3.520.278 para cada institución. Además se desembolsaron $62.049.955 de la subcuenta Educación Pública, que alcanzó a 47 cooperadoras.",
-    "Con estos pagos, lo invertido por el FAEM en 2026 llegó a $1.069.479.857. El intendente Othar Macharashvili valoró el rol de directivos y cooperadoras y sostuvo que en los últimos tres años \"venimos navegando solos, sin aportes nacionales ni provinciales\".",
-    "La secretaria de Cultura, Liliana Peralta, dijo que la entrega responde a una decisión del intendente de sostener el trabajo conjunto con las instituciones educativas. El fondo se nutre de la recaudación mensual de los impuestos inmobiliario y automotor y también se destina a bibliotecas populares."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "peninsula-valdes-entradas-anticipadas",
-   "fecha": "2026-12-21T17:07:40-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Pirámides",
-   "titulo": "Península Valdés recomienda comprar las entradas por internet durante el verano",
-   "bajada": "La gerente del área protegida pidió anticipar la compra para evitar demoras en el puesto de control, sobre todo los fines de semana.",
-   "cuerpo": [
-    "Con el inicio de la temporada, la Administradora de Península Valdés pidió a los visitantes que adquieran sus entradas de forma anticipada en peninsulavaldes.org.ar. La gerente general, María Eugenia Vall, explicó que en verano llegan sobre todo visitantes de Chubut y de localidades cercanas, en especial los fines de semana.",
-    "Tras cargar los datos, la persona recibe un código QR o un número de compra que debe presentar en el puesto de control. La entrada tiene una validez de siete días, lo que permite cambiar de fecha si el clima no acompaña, y da derecho al doble día: volver a ingresar sin cargo dentro de ese plazo con el mismo ticket.",
-    "La preparación para la temporada incluyó coordinación con organismos del territorio en seguridad, emergencias y atención al visitante, con participación del cuerpo de guardafaunas y del Ministerio de Turismo y Áreas Protegidas. También se acondicionaron pasarelas, miradores y servicios.",
-    "Vall recomendó organizar los horarios para evitar las franjas de mayor concentración y pasar por el Centro de Visitantes para planificar los recorridos."
-   ],
-   "arte": "mar",
-   "tema": "Península Valdés"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
