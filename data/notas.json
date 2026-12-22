@@ -77,6 +77,40 @@
  ],
  "notas": [
   {
+   "id": "rawson-acuerdo-reparacion-un-millon-lesiones",
+   "fecha": "2026-12-22T12:07:20-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: pagará $1 millón en tres cuotas para evitar un juicio por lesiones",
+   "bajada": "La jueza Laura Martini homologó un acuerdo de reparación económica, con la conformidad de la persona damnificada.",
+   "cuerpo": [
+    "Una causa penal por lesiones ocurrida en Rawson se resolvió mediante un acuerdo de reparación de un millón de pesos, que el acusado deberá abonar en tres cuotas consecutivas. La jueza Laura Martini homologó la propuesta, con lo que el caso se cierra sin llegar al juicio oral.",
+    "El planteo lo hizo el defensor Pablo Sánchez al comenzar la audiencia preliminar en la Oficina Judicial de Rawson. Por la Fiscalía intervino la funcionaria Agostina Torne, que avanzó con la alternativa después de que la persona damnificada diera su aceptación.",
+    "Si completa los pagos, el acusado será sobreseído y quedará desvinculado de la causa. Si incumple, el expediente seguirá su trámite.",
+    "La salida está prevista en el Código Procesal Penal como Solución Alternativa de Conflictos: permite reparar el daño mediante un entendimiento entre las partes, con el aval de quien lo sufrió y control judicial."
+   ],
+   "arte": "ciudad",
+   "tema": "Justicia",
+   "lugar": "lado"
+  },
+  {
+   "id": "telebingo-navideno-rawson-feria-emprendedores",
+   "fecha": "2026-12-22T12:07:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Telebingo Navideño en Rawson: feria de emprendedores y casi $400 millones en premios",
+   "bajada": "El miércoles 23 de diciembre, la Peatonal de Rawson recibirá una feria con emprendedores de la provincia y el sorteo tradicional de Lotería del Chubut.",
+   "cuerpo": [
+    "El Programa Raíz Emprendedora, que depende de la Secretaría General del Gobierno del Chubut, participará de la feria que acompaña al Telebingo Navideño. Será el miércoles 23 de diciembre en la Peatonal de Rawson, en la zona del Centro Cultural, frente a la Legislatura.",
+    "Entre las 16:30 y las 21, las emprendedoras exhibirán y venderán sus producciones, en una propuesta pensada para elegir regalos originales y apoyar el trabajo local antes de Navidad.",
+    "La actividad es impulsada en forma conjunta por el Gobierno provincial, Lotería del Chubut y la Municipalidad de Rawson.",
+    "Uno de los momentos centrales será el sorteo del Telebingo Navideño, que pondrá en juego casi $400 millones en premios. El cierre musical estará a cargo de Candu Domínguez."
+   ],
+   "arte": "ciudad",
+   "tema": "Fiestas de fin de año",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-recoleccion-residuos-navidad",
    "fecha": "2026-12-22T11:07:15-03:00",
    "sec": "ultimas",
@@ -334,8 +368,7 @@
     "En el procedimiento participaron Bomberos Voluntarios, personal policial del Dique y agentes de Protección Ciudadana, que ingresaron por el embarcadero hasta el lugar donde estaba el hombre. Por las dificultades de comunicación dentro del lago, se esperaban más precisiones sobre el estado final del segundo pescador."
    ],
    "arte": "valle",
-   "tema": "Rescates",
-   "lugar": "lead"
+   "tema": "Rescates"
   },
   {
    "id": "sastre-deportivo-madryn-historia",
@@ -607,8 +640,7 @@
     "Los concejales también considerarán la cesión de un inmueble en el barrio Planta de Gas, donde se construirá un Centro de Atención Primaria de la Salud (CAPS), y una modificación de los valores de la tarifa de taxis, que cuenta con despacho de la Comisión de Hacienda."
    ],
    "arte": "ciudad",
-   "tema": "Concejo de Trelew",
-   "lugar": "lado"
+   "tema": "Concejo de Trelew"
   },
   {
    "id": "comodoro-no-adhiere-elecciones-21-marzo",
@@ -1328,38 +1360,6 @@
    ],
    "arte": "valle",
    "tema": "Turbiedad río Chubut"
-  },
-  {
-   "id": "tarjetas-cuidado-integral-trelew-83",
-   "fecha": "2026-12-21T14:06:59-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Entregaron 83 nuevas Tarjetas de Cuidado Integral a jubilados de Trelew",
-   "bajada": "El programa, impulsado por Provincia y el Municipio, ya supera los 150 beneficiarios y otorga $100.000 para comprar medicamentos.",
-   "cuerpo": [
-    "El Gobierno del Chubut, a través del Ministerio de Desarrollo Humano, entregó este lunes 83 nuevas Tarjetas de Cuidado Integral en Trelew. Con esta incorporación, ya son más de 150 las personas mayores que reciben el beneficio en la ciudad.",
-    "La tarjeta brinda una asistencia de $100.000 para comprar medicamentos y está dirigida a personas mayores con dificultades socioeconómicas. La ministra Florencia Papaiani explicó que puede usarse en Farmacias Patagónicas, Farmacias Sociales y Farmacias Sader, que los nuevos titulares pueden utilizarla de inmediato y que hay cupo para sumar más destinatarios.",
-    "Del acto participaron el vicegobernador Gustavo Menna, el intendente Gerardo Merino y representantes de centros de jubilados y de día. Menna sostuvo: \"Todos sabemos el costo que tienen los medicamentos, lo que han aumentado y la insuficiencia de las jubilaciones\", y dijo esperar que la iniciativa se replique en otras localidades.",
-    "Merino valoró el trabajo conjunto con la Provincia y aseguró que las políticas para este sector continuarán durante 2027."
-   ],
-   "arte": "ciudad",
-   "tema": "Jubilados"
-  },
-  {
-   "id": "pescadores-dique-ameghino-rescatados",
-   "fecha": "2026-12-21T14:06:58-03:00",
-   "sec": "policiales",
-   "ciudad": "Dique Ameghino",
-   "titulo": "Rescataron a los dos pescadores que estaban varados en el Dique Florentino Ameghino",
-   "bajada": "Los dos hombres, oriundos de Puerto Madryn, fueron encontrados este lunes. Uno de ellos fue trasladado al hospital con insolación y deshidratación.",
-   "cuerpo": [
-    "La búsqueda de los dos pescadores que quedaron varados en el Dique Florentino Ameghino terminó este lunes 21 de diciembre con resultado positivo. La alerta se había activado durante la madrugada y ambos hombres son de Puerto Madryn.",
-    "El primero fue localizado alrededor de las 7:15 en una zona de campo, con la ayuda de un drone de la Subsecretaría de Protección Ciudadana y Gestión del Riesgo. Según se informó, caminó unas 14 horas, desde las 16 del domingo hasta las 6 de este lunes. Tenía golpes en una pierna, insolación y deshidratación, y quedó internado en observación en el hospital.",
-    "El segundo ocupante de la embarcación también fue hallado, en principio en buen estado de salud, y se dirigía hacia la costa del lago. Había permanecido en una de las márgenes junto a la lancha averiada.",
-    "En el operativo participaron Bomberos Voluntarios, personal policial del Dique y agentes de Protección Ciudadana, que ingresaron por el embarcadero hasta el lugar donde estaba el segundo hombre."
-   ],
-   "arte": "valle",
-   "tema": "Dique Ameghino"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

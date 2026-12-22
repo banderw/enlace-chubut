@@ -1,99 +1,59 @@
 {
  "notas": [
   {
-   "id": "papa-noel-plaza-independencia-trelew",
+   "id": "telebingo-navideno-rawson-feria-emprendedores",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Navidad",
-   "titulo": "Papá Noel llega esta noche a la Plaza Independencia de Trelew con shows y sorteos",
-   "bajada": "La Municipalidad invita a las familias desde las 20 a una celebración navideña con espectáculos en vivo y sorteos de bicicletas, parlantes y juguetes.",
+   "ciudad": "Rawson",
+   "tema": "Fiestas de fin de año",
+   "lugar": "lead",
+   "titulo": "Telebingo Navideño en Rawson: feria de emprendedores y casi $400 millones en premios",
+   "bajada": "El miércoles 23 de diciembre, la Peatonal de Rawson recibirá una feria con emprendedores de la provincia y el sorteo tradicional de Lotería del Chubut.",
    "cuerpo": [
-    "La Municipalidad de Trelew convoca a toda la comunidad a una noche en familia, en vísperas de la Navidad, en la Plaza Independencia. La cita es este martes 22 de diciembre, desde las 20.",
-    "La propuesta incluye espectáculos artísticos en vivo y sorteos de bicicletas, parlantes y numerosos juguetes.",
-    "El momento más esperado será la llegada de Papá Noel, que compartirá con los más chicos y sus familias la ilusión de estas fiestas. Desde el Municipio buscan generar un espacio de encuentro y recreación en el corazón de la ciudad."
+    "El Programa Raíz Emprendedora, que depende de la Secretaría General del Gobierno del Chubut, participará de la feria que acompaña al Telebingo Navideño. Será el miércoles 23 de diciembre en la Peatonal de Rawson, en la zona del Centro Cultural, frente a la Legislatura.",
+    "Entre las 16:30 y las 21, las emprendedoras exhibirán y venderán sus producciones, en una propuesta pensada para elegir regalos originales y apoyar el trabajo local antes de Navidad.",
+    "La actividad es impulsada en forma conjunta por el Gobierno provincial, Lotería del Chubut y la Municipalidad de Rawson.",
+    "Uno de los momentos centrales será el sorteo del Telebingo Navideño, que pondrá en juego casi $400 millones en premios. El cierre musical estará a cargo de Candu Domínguez."
    ],
-   "foto": "plaza",
-   "foto_archivo": "auto/fotos_candidatas/cand-9.jpg",
+   "foto": "feria",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-22-10-27-0-papa-noel-llega-hoy-a-la-plaza-independencia"
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/telebingo-navideno-rawson-feria-raiz-emprendedora-400-millones.html"
   },
   {
-   "id": "corte-agua-zona-1-madryn-22-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Agua",
-   "titulo": "Plan Verano: este martes hay corte de agua en la Zona 1 de Puerto Madryn",
-   "bajada": "Por la alta turbiedad del río Chubut, el servicio se interrumpirá desde las 00 hasta las 24 horas en los sectores A1, B1 y C1 y en varios parques.",
+   "id": "rawson-acuerdo-reparacion-un-millon-lesiones",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Justicia",
+   "lugar": "lado",
+   "titulo": "Rawson: pagará $1 millón en tres cuotas para evitar un juicio por lesiones",
+   "bajada": "La jueza Laura Martini homologó un acuerdo de reparación económica, con la conformidad de la persona damnificada.",
    "cuerpo": [
-    "Servicoop informó que, debido a los elevados niveles de turbiedad del río Chubut, se activó el cronograma de cortes del Plan Verano. Este martes 22 de diciembre le toca a la Zona 1 de Puerto Madryn.",
-    "El abastecimiento estará interrumpido desde las 00 hasta las 24 horas. La zona comprende los sectores A1, B1 y C1, además de los parques Industrial, Pesquero y Conexo y la etapa 1 de El Doradillo.",
-    "Desde la cooperativa pidieron a los usuarios un uso extremadamente responsable del agua, para acelerar la recuperación de los niveles de reserva."
+    "Una causa penal por lesiones ocurrida en Rawson se resolvió mediante un acuerdo de reparación de un millón de pesos, que el acusado deberá abonar en tres cuotas consecutivas. La jueza Laura Martini homologó la propuesta, con lo que el caso se cierra sin llegar al juicio oral.",
+    "El planteo lo hizo el defensor Pablo Sánchez al comenzar la audiencia preliminar en la Oficina Judicial de Rawson. Por la Fiscalía intervino la funcionaria Agostina Torne, que avanzó con la alternativa después de que la persona damnificada diera su aceptación.",
+    "Si completa los pagos, el acusado será sobreseído y quedará desvinculado de la causa. Si incumple, el expediente seguirá su trámite.",
+    "La salida está prevista en el Código Procesal Penal como Solución Alternativa de Conflictos: permite reparar el daño mediante un entendimiento entre las partes, con el aval de quien lo sufrió y control judicial."
    ],
-   "foto": "agua",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-22-10-21-0-plan-verano-corte-de-agua-para-la-zona-1"
-  },
-  {
-   "id": "merino-club-independiente-trelew",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Clubes",
-   "titulo": "Merino recorrió el Club Independiente y ratificó el apoyo municipal a los clubes de Trelew",
-   "bajada": "El intendente dialogó con la comisión directiva sobre la situación económica de la institución y proyectos de mejoras edilicias por etapas.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, junto a la secretaria de Bienestar Integral, Mariana Medina, recorrió las instalaciones del Club Atlético Independiente, donde lo recibió su presidente, Gustavo Andrés \"Turu\" Flores, junto a integrantes de la comisión directiva.",
-    "Se interiorizó sobre el funcionamiento del club, su situación económica, las actividades deportivas que ofrece y sus necesidades de infraestructura, con la idea de evaluar alternativas de colaboración y proyectar mejoras a largo plazo, que puedan concretarse por etapas.",
-    "Desde la gestión municipal remarcaron que la decisión política es seguir fortaleciendo a los clubes de la ciudad, por su rol deportivo y social."
-   ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-22-10-18-0-merino-recorrio-el-club-independiente-y-reafirmo-el-compromiso-de-fortalecer-los-clubes-deportivos-y-sociales-de-trelew"
-  },
-  {
-   "id": "madryn-verano-recitales-muelle",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Verano 2027",
-   "titulo": "Puerto Madryn tendrá un verano con recitales y festivales frente al mar",
-   "bajada": "Axel, Ulises Bueno y DesaKTa2 se destacan en una agenda gratuita en el Playón Recreativo del Muelle Luis Piedra Buena.",
-   "cuerpo": [
-    "Puerto Madryn se prepara para una temporada de verano con una importante agenda musical que combinará artistas nacionales, bandas locales y distintos géneros. Entre las presentaciones destacadas están las de Axel, Ulises Bueno y el grupo de cuarteto DesaKTa2.",
-    "El escenario principal será el Playón Recreativo del Muelle Luis Piedra Buena, con espectáculos al aire libre y entrada libre y gratuita para residentes y turistas.",
-    "La programación empezará el viernes 8 de enero con una noche de música disco a cargo de DJ Pich e invitados, que coincidirá con una nueva edición de Madryn Comestible."
-   ],
-   "foto": "costa",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "escenario",
-   "origen": "https://www.madrynahora.com/puerto-madryn/puerto-madryn-tendra-un-verano-con-grandes-recitales-y-festivales-frente-al-mar/"
-  },
-  {
-   "id": "trelew-recoleccion-residuos-navidad",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Navidad",
-   "titulo": "Navidad en Trelew: así funcionará la recolección de residuos el 24 y el 25",
-   "bajada": "El 24 el turno noche empezará a las 12 y el 25 no habrá servicio; el sábado 26 se normaliza.",
-   "cuerpo": [
-    "La Municipalidad de Trelew, a través del Organismo Municipal Regulador de Servicios Públicos (OMRESP), informó el cronograma de recolección para las fiestas. Todos los recorridos de residuos húmedos y secos estarán cubiertos con un esquema especial.",
-    "El jueves 24 de diciembre el turno mañana será normal y el turno noche comenzará a las 12 y seguirá hasta terminar el recorrido. El viernes 25 no habrá recolección. El sábado 26 el servicio volverá a funcionar con normalidad.",
-    "Se pidió a los vecinos sacar los residuos en los horarios establecidos."
-   ],
-   "foto": "limpieza",
+   "foto": "tribunales",
    "arte": "ciudad",
-   "origen": "https://canal12web.com/navidad-como-funcionara-la-recoleccion-de-residuos-el-24-y-25-en-trelew/"
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://canal12web.com/pagara-1-millon-para-evitar-un-juicio-por-lesiones-en-rawson-la-victima-acepto-el-acuerdo/"
   }
  ],
  "descartadas": [
-  "https://www.adnsur.com.ar/sociedad/un-trineo-con-luces-led-sobrevolo-santa-fe-y-sorprendio-a-miles-de-chicos_a6b2a7635dc25d2030e92c16a",
-  "https://www.adnsur.com.ar/policiales---judiciales/el-verdadero-grinch--roban-hasta-los-adornos-navidenos-de-los-comercios-de-comodoro_a6b2a782edc25d2030e931f62",
-  "https://www.opisantacruz.com.ar/2026/12/22/un-joven-murio-tras-despistar-en-la-ruta-40-en-lago-puelo/",
-  "https://www.opisantacruz.com.ar/2026/12/22/tierra-del-fuego-pagara-el-aguinaldo-con-un-tope-de-2-millones/",
-  "https://www.opisantacruz.com.ar/2026/12/22/trump-invito-a-milei-a-otra-cena-en-mar-a-lago-el-29-de-diciembre/",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-10-52-0-emiten-una-alerta-amarilla-por-lluvias-en-la-cordillera-de-chubut",
-  "https://canal12web.com/liga-profesional-deportivo-madryn-conoce-su-primer-rival/",
-  "https://canal12web.com/milei-grabara-una-cadena-nacional-para-hacer-un-balance-de-gestion-de-2026/",
-  "https://cholilaonline.ar/2026/12/agua-trelew-volvio-suministro-sector-iv.html"
+  "https://www.diariojornada.com.ar/429256/politica/habra_cinco_frentes_y_cinco_municipios_no_adhirieron_a_las_elecciones_de_marzo",
+  "https://www.diariojornada.com.ar/429264/magazine/papa_noel_llega_este_miercoles_al_aero_club_de_trelew",
+  "https://www.diariojornada.com.ar/429266/policiales/pagara__1_millon_para_ser_sobreseido_en_un_juicio",
+  "https://www.diariojornada.com.ar/429162/deportes/sorteo_del_fixture_madryn_empieza_a_conocer_su_camino_en_la_liga_profesional",
+  "https://www.adnsur.com.ar/sociedad/papa-noel-dejo-un-mensaje-navideno-para-las-familias-y-los-chicos-de-comodoro_a6b2a8187dc25d2030e94ac37",
+  "https://www.elchubut.com.ar/trelew/2026-12-22-11-5-0-sesiona-el-concejo-deliberante-de-trelew",
+  "https://www.elchubut.com.ar/trelew/2026-12-22-11-32-0-como-sera-la-recoleccion-de-residuos-en-trelew-durante-navidad",
+  "https://www.elchubut.com.ar/rawson/2026-12-22-11-51-0-debera-pagar-1-millon-para-evitar-un-juicio-por-lesiones",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-11-22-0-raiz-emprendedora-presente-en-el-telebingo-navideno-de-rawson",
+  "https://canal12web.com/golpearon-brutalmente-al-capitan-de-un-pesquero-en-puerto-rawson-sufrio-fracturas-y-quedo-inconsciente/",
+  "https://canal12web.com/papa-noel-llega-a-la-plaza-independencia-de-trelew-con-espectaculos-y-sorteos-navidenos/",
+  "https://canal12web.com/navidad-y-ano-nuevo-los-deseos-de-los-vecinos-de-trelew-para-este-2027/",
+  "https://cholilaonline.ar/2026/12/trelew-horario-de-recoleccion-de-residuos-durante-la-navidad.html",
+  "https://cholilaonline.ar/2026/12/trelew-merino-recorrio-el-club-independiente-y-reafirmo-el-compromiso-de-fortalecer-los-clubes-deportivos-y-sociales.html",
+  "https://cholilaonline.ar/2026/12/papa-noel-plaza-independencia-trelew-shows-sorteos.html"
  ]
 }
