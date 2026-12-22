@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "fita-formula-luque-bowen-camioneros",
+   "fecha": "2026-12-22T10:07:18-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Fita confirmó la fórmula Luque-Bowen y la incorporación de Camioneros a Unidos por Chubut",
+   "bajada": "El presidente del PJ provincial dijo que el frente reunió a casi todos los partidos del armado anterior y que ahora se definirán las candidaturas municipales.",
+   "cuerpo": [
+    "El presidente del Partido Justicialista del Chubut y diputado, Gustavo Fita, confirmó que ya está conformada la fórmula de Juan Pablo Luque y Dante Bowen para la Gobernación en las elecciones del 21 de marzo de 2027. También anunció que Camioneros se suma al frente Unidos por Chubut.",
+    "La alianza está integrada por Chubut Somos Todos, el Partido de la Cultura, Educación y Trabajo, el Partido Justicialista, el Partido Renovador, el Partido de la Victoria y el Partido del Trabajo y del Pueblo.",
+    "El próximo paso será ordenar las candidaturas en las distintas localidades. Fita explicó que funcionará una mesa de acción política ampliada, con las autoridades del PJ y los representantes de los partidos del frente, y que en algunos lugares hay dos o tres precandidatos con los que se buscan coincidencias. «Tiene que ver con un proyecto colectivo», sostuvo."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "beliz-brindis-gremios-madryn-sastre",
+   "fecha": "2026-12-22T10:07:17-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Béliz y Sastre brindaron con 15 organizaciones sindicales en Puerto Madryn y hablaron de un frente amplio",
+   "bajada": "El encuentro de fin de año se hizo en el camping del Sindicato de Empleados de Comercio y reunió a dirigentes gremiales del movimiento obrero.",
+   "cuerpo": [
+    "Alfredo Béliz encabezó este lunes un brindis de fin de año en el Camping del Sindicato de Empleados de Comercio de Puerto Madryn, con la presencia del intendente Gustavo Sastre y representantes de 15 organizaciones sindicales.",
+    "Béliz destacó la importancia de sostener la unidad sindical para defender los derechos conquistados y las fuentes de trabajo. «Los trabajadores necesitan respuestas concretas, empleo, mejores salarios y oportunidades», dijo, y planteó la construcción de un frente amplio donde el movimiento sindical tenga protagonismo.",
+    "Sastre, por su parte, afirmó que son «parte de un gran frente electoral que contará con nombres de varios partidos» y que, como justicialistas, son una parte importante de ese espacio."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-46-0-trelew-vivio-un-fin-de-semana-de-actividad-comercial-espectaculos-y-premios-con-la-noche-de-los-comercios"
+  },
+  {
+   "id": "noche-comercios-trelew-vidrieras-inspiran",
+   "fecha": "2026-12-22T10:07:16-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew cerró La Noche de los Comercios con más de 90 vidrieras y premios por $2 millones",
+   "bajada": "La iniciativa de la Municipalidad y la Cicech se desarrolló el sábado y el domingo con música, artistas callejeros, descuentos y el concurso «Vidrieras que Inspiran».",
+   "cuerpo": [
+    "Trelew vivió durante el fin de semana una nueva edición de La Noche de los Comercios, organizada por la Municipalidad junto con la Cicech. La apertura fue el sábado a las 17:30, con el intendente Gerardo Merino y la Banda de Música de la Policía del Chubut en el Museo Pueblo de Luis.",
+    "Distintos puntos del centro tuvieron presentaciones musicales e intervenciones artísticas, con la participación de Falsa Cubana, Sofía Muñoz, Las Leivas, Cellos del Virch, el coro Surazul y Juanjo del Prado, entre otros. También hubo artistas callejeros y Papá Noel, y los comercios atendieron hasta las 23 con descuentos y promociones; los locales gastronómicos adheridos ofrecieron un 15% de beneficio.",
+    "El domingo, en el kiosco de la Plaza Independencia, se entregaron los premios del concurso «Vidrieras que Inspiran», en el que participaron más de 90 comercios. El primer puesto fue para Francesca, con dos millones de pesos; el segundo para Veterinaria Canto, con un millón, y el tercero para Toscana, con 750.000 pesos.",
+    "En el cierre también se hicieron los sorteos entre quienes se inscribieron gratis mediante códigos QR, sin obligación de compra: la moto 0 km fue para José Luis Suárez."
+   ],
+   "arte": "ciudad",
+   "tema": "Noche de los Comercios",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-22-9-45-0-beliz-encabezo-el-brindis-de-fin-de-ano-junto-a-sastre-y-representantes-de-15-organizaciones-sindicales-en-puerto-madryn"
+  },
+  {
    "id": "trelew-papa-noel-aeroclub-23-diciembre",
    "fecha": "2026-12-22T09:07:20-03:00",
    "sec": "ultimas",
@@ -1314,51 +1362,6 @@
    ],
    "arte": "playa",
    "tema": "PECOM"
-  },
-  {
-   "id": "fuga-amoniaco-planta-pesquera-rawson",
-   "fecha": "2026-12-21T13:07:33-03:00",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "titulo": "Fuga de amoníaco en una planta pesquera: evacuaron el edificio y tres trabajadores fueron asistidos",
-   "bajada": "Bomberos Voluntarios de Rawson controlaron el escape de gas registrado el sábado por la noche en una planta pesquera sobre la margen sur del río Chubut.",
-   "cuerpo": [
-    "Tres dotaciones del Cuartel de Bomberos Voluntarios de Rawson intervinieron durante la noche del sábado por una fuga de amoníaco en una planta pesquera de la empresa Conarpesa, ubicada sobre la margen sur del río Chubut, en la zona del Puerto.",
-    "Los bomberos, coordinados por el subcomandante Mariano Izquierdo y con la Brigada de Materiales Peligrosos a cargo del suboficial mayor Daniel Taborda, evacuaron de manera preventiva todo el edificio y controlaron la emergencia.",
-    "Tres trabajadores que inhalaron el gas fueron trasladados en ambulancia para ser evaluados y atendidos. El Cuartel agradeció la colaboración de Prefectura Naval Argentina, la Comisaría de Playa Unión, el personal de Salud y los responsables de la planta, que activaron de inmediato el protocolo de evacuación."
-   ],
-   "arte": "humo",
-   "tema": "Emergencias"
-  },
-  {
-   "id": "voces-orilleras-canto-colectivo-rawson",
-   "fecha": "2026-12-21T12:06:37-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Voces Orilleras: convocan en Rawson a mujeres para formar un grupo de canto colectivo",
-   "bajada": "La propuesta de la música Marcela Malén está abierta a mayores de 18 años, sin límite de edad ni experiencia previa.",
-   "cuerpo": [
-    "La música Marcela Malén lanzó en Rawson Voces Orilleras, un espacio de canto colectivo femenino con convocatoria abierta a mujeres mayores de 18 años, sin necesidad de tener experiencia. Contó que la idea la tenía desde hacía muchos años y que finalmente decidió concretarla.",
-    "Explicó que muchas mujeres le dicen que quieren cantar pero les da vergüenza, y que la propuesta busca ofrecerles un entorno de acompañamiento y confianza. Los encuentros incluirán ejercicios de respiración, relajación y movimiento, además de herramientas que ella fue sumando en coros, talleres y seminarios.",
-    "Más de 20 mujeres ya se anotaron, entre ellas algunas con experiencia en dirección coral, y la invitación sigue abierta. El repertorio será principalmente folklórico, con canciones de autoras y compositoras como Violeta Parra, Eladia Blázquez y Teresa Parodi, y temas del repertorio de Mercedes Sosa."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura chubutense"
-  },
-  {
-   "id": "paro-cgt-comodoro-uocra-camioneros-rotonda",
-   "fecha": "2026-12-21T12:06:36-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Paro de la CGT: Camioneros y UOCRA se concentraron en la rotonda de las rutas 3 y 26 en Comodoro",
-   "bajada": "Los trabajadores pararon cuatro horas, sin cortar el tránsito, en adhesión a la medida de fuerza nacional de la CGT.",
-   "cuerpo": [
-    "Trabajadores de Camioneros y de la UOCRA se concentraron este lunes 21 de diciembre en la rotonda que une las rutas nacionales 3 y 26, en Comodoro Rivadavia, como parte del paro nacional convocado por la CGT. La protesta se realizó sin interrumpir el tránsito, con un cese de actividades de cuatro horas desde las 9 y hasta cerca de las 14.",
-    "El secretario general de la UOCRA Comodoro, Raúl \"Conejo\" Silva, explicó que al terminar el reclamo los trabajadores de yacimiento volverían a sus puestos, mientras que el personal de ciudad completaría la jornada. Dijo que la adhesión responde al rechazo al rumbo económico del Gobierno nacional y a sus efectos sobre el empleo y los ingresos.",
-    "Silva sostuvo que la construcción es uno de los sectores más golpeados: \"Apenas arrancó este gobierno paró la obra pública: a nivel nacional perdimos más de 240 mil puestos laborales\". En el plano local, vinculó la crisis con la retracción petrolera y señaló que el gremio tiene más de 1.800 desocupados, una situación que, según afirmó, nunca había vivido desde que está al frente."
-   ],
-   "arte": "ruta",
-   "tema": "Paro nacional"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
