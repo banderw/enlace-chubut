@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "trelew-botellazo-subcomisaria-inta",
+   "fecha": "2026-12-22T06:06:27-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un joven fue herido con una botella cuando buscaba refugio en la Subcomisaría del barrio Inta",
+   "bajada": "Dos jóvenes huían de un grupo que los perseguía y fueron atacados en la puerta de la dependencia. La víctima estaría fuera de peligro.",
+   "cuerpo": [
+    "Dos jóvenes intentaron refugiarse en la Subcomisaría del barrio Inta, en el extremo oeste de Trelew, de un grupo que los perseguía, y cuando estaban por ingresar uno de ellos recibió un botellazo en la cabeza. El hecho ocurrió después de la medianoche de este lunes.",
+    "Los agresores no pudieron ser detenidos. Según fuentes de la investigación, la víctima estaría bien: la herida sangró, pero no habría puesto en riesgo su vida.",
+    "Desde la dependencia debieron pedir apoyo de patrulleros y de personal de otras comisarías, porque en ese momento había solo dos efectivos de guardia y no contaban con móvil.",
+    "La subcomisaría ya había sido blanco de ataques en otras ocasiones, con cascotazos e incluso disparos contra sus instalaciones."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad Trelew"
+  },
+  {
+   "id": "ate-esquel-gonzalez-renuncia-jubilacion",
+   "fecha": "2026-12-22T06:06:26-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Félix González renunció como secretario general de ATE Esquel al jubilarse",
+   "bajada": "La seccional Esquel de ATE confirmó que el dirigente dejó el cargo porque se acogió al beneficio jubilatorio.",
+   "cuerpo": [
+    "La seccional Esquel de la Asociación Trabajadores del Estado (ATE) informó de manera oficial que Félix González presentó su renuncia como secretario general del gremio en la ciudad.",
+    "Según el comunicado difundido por la entidad, la decisión responde exclusivamente a que el dirigente se acogió al beneficio jubilatorio.",
+    "En el mismo texto, la conducción local valoró su trayectoria y el papel que cumplió al frente del sindicato. Destacaron que sus valores de unidad, organización y militancia son pilares para seguir defendiendo los derechos de los trabajadores y trabajadoras."
+   ],
+   "arte": "ciudad",
+   "tema": "ATE"
+  },
+  {
    "id": "rawson-concejo-prorroga-concesion-cooperativa",
    "fecha": "2026-12-22T05:06:11-03:00",
    "sec": "politica",
@@ -1326,36 +1357,6 @@
    ],
    "arte": "noche",
    "tema": "Narcotráfico"
-  },
-  {
-   "id": "comodoro-lluvia-rafagas-inicio-verano",
-   "fecha": "2026-12-21T09:06:46-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: lluvias y ráfagas de hasta 59 km/h en el inicio del verano",
-   "bajada": "El SMN prevé una tarde adversa este lunes, con probabilidad de lluvia de entre 70% y 100%, y un martes que irá mejorando.",
-   "cuerpo": [
-    "El verano comienza en Comodoro Rivadavia con nubosidad, lluvias y viento intenso. Este lunes habrá lluvias aisladas por la mañana, con unos 20 °C y ráfagas de 42 a 50 km/h.",
-    "En la segunda mitad del día la probabilidad de precipitación sube a entre 70% y 100%, con descenso a 17 °C y ráfagas de hasta 59 km/h. Por la noche seguirán las lluvias, con 16 °C.",
-    "El martes 22 arrancará con 13 °C y chances de lluvia en la madrugada, para pasar a chaparrones aislados y una máxima de 23 °C. El viento del oeste y noroeste tendrá ráfagas de 51 a 59 km/h por la tarde."
-   ],
-   "arte": "mar",
-   "tema": "Clima"
-  },
-  {
-   "id": "vuelos-trelew-normales-paro-ate",
-   "fecha": "2026-12-21T09:06:45-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Paro de ATE: los vuelos entre Aeroparque y Trelew salieron con normalidad",
-   "bajada": "Pese a los bloqueos en aeropuertos de otras ciudades, los servicios hacia Trelew operaron sin inconvenientes en las primeras horas del lunes.",
-   "cuerpo": [
-    "Los vuelos que unen Aeroparque con Trelew funcionaron con normalidad en las primeras horas de este lunes, durante el paro nacional de 24 horas de ATE. Un vuelo de Aerolíneas Argentinas despegó a las 4 y otro de JetSMART a las 6:30, ambos hacia Trelew y sin problemas.",
-    "El gremio informó que comenzaron los bloqueos en los accesos a los aeropuertos de Bariloche, El Calafate, Córdoba y Perico, en Jujuy, y anunció una movilización en Costa Salguero, en la Ciudad de Buenos Aires, desde las 11.",
-    "ATE reclama recomposición salarial y jubilatoria, el pase a planta permanente de trabajadores precarizados y el rechazo a las privatizaciones. Durante el paro, los hospitales atienden con guardias mínimas."
-   ],
-   "arte": "ciudad",
-   "tema": "Paro de ATE"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
