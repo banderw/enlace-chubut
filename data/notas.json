@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "sastre-deportivo-madryn-historia",
+   "fecha": "2026-12-22T07:06:13-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Los hermanos Sastre y el camino de Deportivo Madryn, de la cancha de tierra al ascenso",
+   "bajada": "Ricardo y Gustavo Sastre empezaron a dirigir el fútbol del club en 2002, cuando no tenía cancha propia ni estructura.",
+   "cuerpo": [
+    "La historia reciente de Deportivo Madryn tiene nombres propios: Ricardo y Gustavo Sastre, dos hermanos que crecieron en el club y cuyo padre, Abel, fue presidente en la década del 80. En esos años el fútbol se jugaba en una cancha de tierra, sin tribunas y con una infraestructura mínima, mientras el básquet vivía su época dorada en la Liga Nacional.",
+    "En 2002, con apenas 30 años, tomaron la subcomisión de fútbol. El club no tenía cancha propia ni recursos, pero sí ideas y entusiasmo. El primer gran paso fue un campeonato que el fútbol aurinegro esperaba desde hacía dos décadas: la final ante Guillermo Brown, jugada en una cancha alquilada de Rawson, le dio la clasificación al Torneo Argentino B.",
+    "El 8 de febrero de 2004 el club debutó en los torneos nacionales con una victoria ante Jorge Newbery de Comodoro Rivadavia, una fecha que quedó marcada en la memoria institucional."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "liberar-madryn-define-2027",
+   "fecha": "2026-12-22T07:06:12-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Partido Liberar de Madryn aún no define si va solo con Bottazzi en 2027",
+   "bajada": "La asamblea extraordinaria del domingo pasó a cuarto intermedio hasta el miércoles. La primera opción es competir con Carlos Bottazzi, pero hay diálogo con otras fuerzas.",
+   "cuerpo": [
+    "El Partido Liberar de Puerto Madryn realizó el domingo una asamblea extraordinaria para analizar su estrategia electoral de 2027 y no llegó a una conclusión definitiva. Los afiliados pasaron a cuarto intermedio y volverán a reunirse el miércoles.",
+    "Guillermo Espada, representante local del espacio, ex candidato a intendente y ex titular del IPV provincial durante la gestión de Ignacio Torres, contó que la primera alternativa es ir solos con Carlos Bottazzi, \"un candidato que ya está instalado\". Reconoció que no es un camino fácil: \"Pelear una intendencia solos no es fácil\", dijo, aunque aseguró que el espacio tiene un porcentaje que puede inclinar la balanza.",
+    "Entre los puntos que se discutieron estuvo la posibilidad de presentarse sin boleta propia de gobernador, ya que César Treffinger todavía no definió su futuro. Una eventual alianza, explicó Espada, depende de esa decisión. Sobre La Libertad Avanza, dijo que son \"primos hermanos\" y que no hay mayores diferencias, más allá de estilos.",
+    "El partido también conversa con otros espacios, entre ellos el oficialismo, aunque Espada admitió que están \"lejos ideológicamente\". Pidió que se respeten sus principios, como la libertad, la propiedad y la vida, y el impulso a actividades productivas como los data center y la minería."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "trelew-botellazo-subcomisaria-inta",
    "fecha": "2026-12-22T06:06:27-03:00",
    "sec": "policiales",
@@ -1326,37 +1357,6 @@
    ],
    "arte": "valle",
    "tema": "Obra pública"
-  },
-  {
-   "id": "noche-de-los-comercios-trelew-premios",
-   "fecha": "2026-12-21T10:07:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew cerró La Noche de los Comercios con más de $3.750.000 en premios",
-   "bajada": "La propuesta de la Municipalidad y la CICECh reunió descuentos, música y arte callejero durante el fin de semana, y el domingo se entregaron los premios del concurso de vidrieras.",
-   "cuerpo": [
-    "Trelew cerró este domingo una nueva edición de La Noche de los Comercios, organizada por la Municipalidad y la Cámara de Industria y Comercio del Este del Chubut (CICECh) para impulsar el consumo local en las fiestas de fin de año. Durante el sábado y el domingo hubo descuentos, propuestas gastronómicas con 15% de beneficio e intervenciones artísticas en el centro.",
-    "La apertura fue el sábado a las 17:30 en el Museo Pueblo de Luis, con el intendente Gerardo Merino y la Banda de Música de la Policía del Chubut. Hubo presentaciones de Falsa Cubana, Sofía Muñoz, Las Leivas, Cellos del VIRCH, la Orquesta del Ejército de Salvación, Diego Evans, José Ferrer, el coro Surazul y Juanjo del Prado, además de artistas callejeros y Papá Noel. Los comercios permanecieron abiertos hasta las 23.",
-    "El cierre fue en el kiosco de la Plaza Independencia, donde Merino y autoridades de la CICECh entregaron los premios del concurso “Vidrieras que Inspiran”, al que se sumaron más de 90 comercios. Se repartieron más de $3.750.000: el primer puesto, de $2.000.000, fue para Francesca, por una escenografía artesanal que recreó productos de panadería y pastelería en un ambiente navideño."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas"
-  },
-  {
-   "id": "operativo-berlin-75-procesados",
-   "fecha": "2026-12-21T10:07:20-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Operativo Berlín: procesaron a 75 personas y ordenaron embargos por $3.800 millones",
-   "bajada": "La Justicia Federal de Rawson resolvió la situación procesal de los integrantes de una organización de drogas que, según la causa, era dirigida desde el interior de cárceles.",
-   "cuerpo": [
-    "El Juzgado Federal N.º 2 de Rawson, a cargo del juez Gustavo Lleral, dictó el procesamiento de 75 personas por delitos vinculados con la organización, el financiamiento, el tráfico y la comercialización de estupefacientes. La causa se originó en una investigación de la Policía del Chubut y se ordenaron embargos por $3.800 millones.",
-    "Entre los procesados hay familiares del presunto líder, otros internos de establecimientos penitenciarios y dos agentes del Servicio Penitenciario Federal. Según la hipótesis judicial, la conducción operaba desde el interior de las cárceles; el señalado como principal responsable cumplía una condena en la Unidad Penitenciaria Federal N.º 6 de Rawson y, tras un pedido del gobernador Ignacio Torres, fue trasladado al Complejo Penitenciario Federal I de Ezeiza.",
-    "El procesamiento llegó después del megaoperativo del 15 de agosto, cuando la Policía del Chubut realizó 58 allanamientos simultáneos en distintas jurisdicciones del país. La investigación estuvo a cargo de la División Drogas Peligrosas y Leyes Especiales de Trelew, con la colaboración de la Policía Federal Argentina.",
-    "Las tareas se desarrollaron entre junio de 2025 y agosto de 2026 y comenzaron con el secuestro de una encomienda que contenía unos 11 kilos de marihuana. A partir de trabajo de campo, análisis de información e intervenciones telefónicas se reconstruyó la estructura de abastecimiento, distribución y financiamiento."
-   ],
-   "arte": "noche",
-   "tema": "Narcotráfico"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
