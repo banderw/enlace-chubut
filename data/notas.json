@@ -77,6 +77,56 @@
  ],
  "notas": [
   {
+   "id": "merino-club-huracan-proyectos",
+   "fecha": "2026-12-23T15:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: Merino se reunió con la comisión directiva del Club Huracán",
+   "bajada": "El intendente conoció los proyectos del club para mejorar su infraestructura, ampliar servicios y recibir delegaciones deportivas.",
+   "cuerpo": [
+    "El intendente de Trelew, Gerardo Merino, junto a la secretaria de Bienestar Integral, Mariana Medina, se reunió con integrantes de la comisión directiva del Club Huracán durante un almuerzo en la Confitería 1945.",
+    "Conversaron sobre el funcionamiento de la institución y sus proyectos. Entre ellos se destacó el espacio gastronómico, que permite a las familias quedarse en el club mientras chicos y adolescentes hacen actividades deportivas. El club proyecta sumar el servicio de delivery.",
+    "Otra iniciativa es la remodelación de dos antiguos vestuarios para convertirlos en dormitorios para delegaciones deportivas de otras localidades, de modo de ofrecer alojamiento, gastronomía y espacios de entrenamiento en el mismo lugar.",
+    "Desde el municipio indicaron que continuarán fortaleciendo el vínculo con los clubes de la ciudad."
+   ],
+   "arte": "cancha",
+   "tema": "Clubes de Trelew"
+  },
+  {
+   "id": "aguas-abiertas-playa-union-2027",
+   "fecha": "2026-12-23T15:06:59-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Presentaron el Campeonato de Aguas Abiertas y la 27ª Travesía Magagna-Playa Unión",
+   "bajada": "El campeonato tendrá tres fechas desde el 9 de enero y la travesía se correrá el 13 de febrero, en la temporada de verano 2027.",
+   "cuerpo": [
+    "Este miércoles 23 de diciembre, en el Auditorio de Chubut Deportes en Rawson, se presentó oficialmente el Campeonato de Aguas Abiertas de Playa Unión y la Travesía Magagna-Playa Unión, que integrarán el calendario deportivo del verano 2027.",
+    "Participaron el gerente general de Chubut Deportes, Mariano Ferro; el director de Deportes de Rawson, Andrés Maidana; los organizadores Gabriel Radziviliuk y Valentina Vitale, de Marea Aguas Abiertas Playa Unión, y referentes de la Asociación de Nadadores de Aguas Abiertas del Chubut.",
+    "El campeonato tendrá tres fechas puntuables: el sábado 9 de enero, con 1500 metros, el 23 de enero y el cierre el 20 de febrero. Habrá además una categoría infantil menor de 500 metros para que los chicos se animen a las aguas abiertas. La 27ª Travesía Magagna-Playa Unión se disputará el 13 de febrero.",
+    "Las inscripciones están habilitadas a través de la cuenta de Instagram Marea Aguas Abiertas. Ferro y Maidana destacaron el trabajo conjunto entre la provincia, el municipio y el cuerpo de guardavidas."
+   ],
+   "arte": "playa",
+   "tema": "Aguas abiertas",
+   "lugar": "lado"
+  },
+  {
+   "id": "esquel-mas-luces-menos-ruido-pirotecnia",
+   "fecha": "2026-12-23T15:06:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: el municipio y Autismo Esquel piden no usar pirotecnia en las fiestas",
+   "bajada": "La campaña “Más luces, menos ruido” busca generar conciencia sobre el impacto de los estruendos en personas con autismo y en los animales.",
+   "cuerpo": [
+    "De cara a Navidad y Año Nuevo, la Municipalidad de Esquel y la organización Autismo Esquel renovaron el pedido a la comunidad para evitar la pirotecnia y promover celebraciones más inclusivas.",
+    "Patricia Giacobone, responsable de Fauna Urbana, recordó que en la ciudad rige la Ordenanza 350/25, que prohíbe por completo el uso y la comercialización de pirotecnia. Más allá de los controles, remarcó la necesidad de generar empatía y compromiso social. Señaló que los animales sufren especialmente las detonaciones y que después del 24 y del 31 de diciembre suelen aparecer muchos perros perdidos, varios heridos y algunos muertos.",
+    "Desde Autismo Esquel explicaron que hace ocho años impulsan la campaña “Más luces, menos ruido”, centrada en la educación y la concientización. Indicaron que las personas con autismo pueden tener una sensibilidad sensorial muy intensa frente a los estruendos, lo que puede provocar dolor, crisis, autolesiones y, en algunos casos, atenciones hospitalarias.",
+    "También describieron lo que viven algunas familias en las fiestas: se refugian con sus hijos en los baños, usan protectores auditivos y ponen música para amortiguar el ruido hasta que terminan las detonaciones."
+   ],
+   "arte": "cordillera",
+   "tema": "Pirotecnia",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-comercios-navidad-ventas",
    "fecha": "2026-12-23T14:07:25-03:00",
    "sec": "ultimas",
@@ -414,8 +464,7 @@
     "Se pidió a los vecinos respetar los días y horarios de cada zona y no sacar los residuos cuando el servicio no esté operativo. La instalación de bateas comunitarias y la erradicación de microbasurales se harán con normalidad los jueves. Para consultas, el teléfono es 297 4473323."
    ],
    "arte": "ciudad",
-   "tema": "Navidad",
-   "lugar": "lado"
+   "tema": "Navidad"
   },
   {
    "id": "mercado-cultural-madryn-10-anos-feria-navidena",
@@ -446,8 +495,7 @@
     "La sentencia también dispuso la inscripción del condenado en los registros de ofensores sexuales y de ADN, medidas que se cumplirán cuando el fallo quede firme."
    ],
    "arte": "ciudad",
-   "tema": "Juicio por jurados",
-   "lugar": "lead"
+   "tema": "Juicio por jurados"
   },
   {
    "id": "comodoro-choque-camionetas-dorrego-urquiza",
@@ -1328,53 +1376,6 @@
    ],
    "arte": "ciudad",
    "tema": "Legislatura"
-  },
-  {
-   "id": "zafra-langostino-42900-toneladas",
-   "fecha": "2026-12-22T18:07:00-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "La zafra de langostino superó las 42.900 toneladas desembarcadas en Chubut",
-   "bajada": "El secretario de Pesca dijo que la temporada viene por encima de lo esperado y que aún le quedan enero, febrero y parte de marzo.",
-   "cuerpo": [
-    "La zafra de langostino en aguas jurisdiccionales de Chubut acumula 42.900 toneladas desembarcadas entre noviembre y diciembre. El secretario de Pesca, Sebastián Cejas, afirmó que \"venimos muy bien, superando las expectativas\", a pesar de los días en que el último temporal dejó a numerosos barcos sin operar.",
-    "Cejas se refirió además a las empresas clausuradas en las últimas semanas en Rawson. Explicó que la Provincia trabaja con la Policía y el municipio en un esquema de ordenamiento para controlar el cumplimiento de las obligaciones administrativas y comerciales: \"Estamos tratando de ordenar y ser justos con los que están en blanco y tienen todo en orden\".",
-    "El funcionario precisó que las inspecciones están a cargo de la Dirección de Control y Fiscalización de Pesca y que la habilitación de las plantas no corresponde a esa Secretaría sino al municipio y al Senasa."
-   ],
-   "arte": "mar",
-   "tema": "Pesca"
-  },
-  {
-   "id": "el-maiten-84-aniversario-viviendas-torres",
-   "fecha": "2026-12-22T18:06:59-03:00",
-   "sec": "politica",
-   "ciudad": "El Maitén",
-   "titulo": "En el aniversario de El Maitén, Torres entregó 24 viviendas y confirmó otras 45",
-   "bajada": "El gobernador también inauguró el Centro de Monitoreo, entregó 12 títulos de propiedad, una ambulancia y equipamiento para el hospital local.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres encabezó este martes el acto central por los 84 años de El Maitén. Allí entregó 24 viviendas y 12 títulos de propiedad, inauguró el nuevo Centro de Monitoreo y confirmó la construcción de otras 45 unidades habitacionales.",
-    "Las llaves y escrituras de sus primeras casas las recibieron 20 familias, mientras que otras cuatro accedieron a viviendas tuteladas. Además, el mandatario confirmó 30 viviendas para trabajadores esenciales y firmó, a través del IPVyDU, un acta compromiso para otras 15 casas, financiadas con fondos propios de la Provincia en el marco del Plan Galina.",
-    "En materia sanitaria, Torres entregó una ambulancia y un utilitario para el traslado de pacientes e insumos, además de instrumental para el quirófano del Hospital Subzonal \"Dr. Juan Carlos Espina\". Lo acompañaron el intendente Oscar Currilén, funcionarios provinciales y vecinos.",
-    "El gobernador sostuvo que \"el esfuerzo de los contribuyentes tiene que verse en las escuelas, en las calles y en las viviendas\" y destacó que las obras de ampliación del Gasoducto Cordillerano permitirán que más de 387 familias de la localidad accedan al gas natural."
-   ],
-   "arte": "cordillera",
-   "gacetilla": true,
-   "tema": "El Maitén"
-  },
-  {
-   "id": "mountain-bike-corcovado-ganadores",
-   "fecha": "2026-12-22T17:07:13-03:00",
-   "sec": "deportes",
-   "ciudad": "Corcovado",
-   "titulo": "Mountain bike en Corcovado: Mariezcurrena y Reyes Jones ganaron los 65 kilómetros",
-   "bajada": "La disciplina volvió al calendario de la localidad con una competencia que reunió a ciclistas de la región.",
-   "cuerpo": [
-    "Corcovado volvió a recibir el domingo una competencia de mountain bike, con ciclistas de distintas localidades. En los 65 kilómetros ganaron Matías Mariezcurrena, de El Bolsón, y Sheila Reyes Jones, de Trevelin. En los 36 kilómetros promocionales se impusieron Milton Lucero, de Corcovado, y Marcela Ulloga, de Esquel.",
-    "En la distancia de 65 km, Ignacio Freeman y Marcos Aga (ambos de Esquel) completaron el podio de caballeros, y María Fernanda Devetak y Celeste Torres (también de Esquel) el de damas. En los 36 km, Javier Almendra y Walter Mariñanco acompañaron a Lucero, y Zulma Jones y Valeria Salinas a Ulloga.",
-    "La prueba tuvo el auspicio del Gobierno del Chubut a través de Chubut Deportes y contó con el gerente regional de la Delegación Cordillerana, Lucas De Godos, junto al intendente Ariel Molina. El circuito recorrió senderos y caminos vecinales entre bosques cordilleranos, y se armó con el trabajo conjunto de las áreas de Turismo y Deportes del municipio."
-   ],
-   "arte": "cordillera",
-   "tema": "Mountain bike"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
