@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "jefaturas-policiales-esquel-trevelin-relevos",
+   "fecha": "2026-12-23T06:07:10-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Renuevan las jefaturas policiales en Esquel, Trevelin y la Unidad Regional",
+   "bajada": "La comisario mayor Carolina Pauli confirmó relevos ya formalizados y un operativo de traslados que se hará en los primeros días de enero.",
+   "cuerpo": [
+    "La Unidad Regional Esquel inició una reestructuración de sus mandos superiores y de dependencias clave de la circunscripción, según confirmó su titular, la comisario mayor Carolina Pauli. El esquema incluye relevos ya formalizados en Esquel y Trevelin, y traslados interurbanos que se ejecutarán en enero.",
+    "La Comisaría Segunda de Esquel quedó a cargo del comisario inspector Federico Damián Fedrizzi, que venía de la Comisaría de Trevelin. Su lugar lo ocupó el comisario José María Miñán, que dirigía la unidad de Seguridad Rural de Trevelin. El comisario inspector Fernando Alvarez, jefe saliente de la Segunda, pasó a conducir el área de Monitoreo. La Comisaría Primera no tiene cambios.",
+    "Además, la Comisaría de Lago Puelo quedará a cargo de quien encabezaba la División Drogas de Esquel, y el jefe saliente de esa división fue trasladado a Trelew. En la mayoría de las restantes dependencias de la comarca se ratificó a las autoridades actuales."
+   ],
+   "arte": "ciudad",
+   "tema": "Policía del Chubut"
+  },
+  {
+   "id": "telebingo-navideno-rawson-400-millones",
+   "fecha": "2026-12-23T06:07:09-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Telebingo navideño en Rawson: sortearán $400 millones en premios frente a la Legislatura",
+   "bajada": "Será este miércoles 23 de diciembre, de 16 a 1, con música en vivo, patios gastronómicos y el cierre de Candu Domínguez.",
+   "cuerpo": [
+    "Este miércoles 23 de diciembre, de 16 a 1, se realizará frente a la Legislatura Provincial el Telebingo Extraordinario Navideño, organizado por Lotería del Chubut con el acompañamiento de la Municipalidad de Rawson. Habrá cinco vehículos 0 kilómetro, viajes y un premio extraordinario de 100 millones de pesos.",
+    "Entre las 16 y las 20:45 habrá presentaciones musicales; a las 21 comenzará el sorteo, que se extenderá hasta las 22:30, y a las 23 cerrará la artista nacional Candu Domínguez. Sobre la diagonal Galina y la calle Mitre habrá patios gastronómicos y cerveceros, feriantes, artesanos, productores y emprendedores.",
+    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, invitó a los vecinos de Rawson y de toda la provincia a sumarse a la jornada. La Municipalidad desplegará un operativo con distintas áreas para el desarrollo del evento."
+   ],
+   "arte": "escenario",
+   "tema": "Navidad en Chubut",
+   "lugar": "lado"
+  },
+  {
+   "id": "axel-escenario-mayor-madryn-9-enero",
+   "fecha": "2026-12-23T06:07:08-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Axel abrirá el 9 de enero la grilla de artistas nacionales del verano en Puerto Madryn",
+   "bajada": "El intendente Gustavo Sastre confirmó que el cantante actuará en el Playón Recreativo, frente al mar, y adelantó otros shows de la temporada.",
+   "cuerpo": [
+    "El intendente Gustavo Sastre confirmó a través de las redes sociales que Axel se presentará el sábado 9 de enero en el escenario mayor de Puerto Madryn, en el Playón Recreativo. Será el comienzo de una agenda cultural, deportiva y artística que se extenderá hasta el final de la Fiesta Nacional del Cordero.",
+    "El artista llevará a la costa madrynense un show con sus temas tradicionales y propuestas nuevas. Un día antes, el viernes 8, habrá una noche de disco al aire libre con DJ Pich e invitados, en simultáneo con Madryn Comestible.",
+    "La grilla seguirá el domingo 17 con DesaKTa2, que ofrecerá la primera noche de cuarteto a orillas del Golfo Nuevo. El viernes 29 será el turno de Ulises Bueno, en una edición del Lote Fest, el formato que días atrás tuvo su experiencia en Trelew."
+   ],
+   "arte": "escenario",
+   "tema": "Verano Madryn",
+   "lugar": "lado"
+  },
+  {
    "id": "aonikenk-proteccion-testigos-esquel",
    "fecha": "2026-12-23T05:06:38-03:00",
    "sec": "policiales",
@@ -277,8 +324,7 @@
     "La sesión la encabezó la presidenta del cuerpo, Claudia Solís, quien continuará en el cargo durante 2027, con Daniel Asciutto como vicepresidente primero."
    ],
    "arte": "ciudad",
-   "tema": "Concejo de Trelew",
-   "lugar": "lado"
+   "tema": "Concejo de Trelew"
   },
   {
    "id": "pecom-boro-arsenico-stella-maris",
@@ -437,8 +483,7 @@
     "Esos papeles se contrastarán con el material secuestrado el sábado 5 de diciembre, con el objetivo de reconstruir qué sustancias había, dónde estaban y cómo se guardaban antes del siniestro. Los plazos para cumplir corren desde la notificación formal a la empresa."
    ],
    "arte": "humo",
-   "tema": "PECOM",
-   "lugar": "lado"
+   "tema": "PECOM"
   },
   {
    "id": "cerecera-zona-franca-trelew-inversion",
@@ -1330,51 +1375,6 @@
    ],
    "arte": "valle",
    "tema": "Turbiedad del río"
-  },
-  {
-   "id": "rawson-corte-transito-piedrabuena-alumbrado",
-   "fecha": "2026-12-22T08:06:56-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: corte de tránsito este martes en la avenida Piedrabuena por obras de alumbrado",
-   "bajada": "La interrupción será de 8 a 12.30, entre la rotonda de 25 de Mayo y el puente El Elsa.",
-   "cuerpo": [
-    "La Municipalidad de Rawson informó que este martes 22 de diciembre habrá un corte preventivo de tránsito en la avenida Luis Piedrabuena, por la instalación de alumbrado público en el corredor hacia Magagna. Se extenderá de 8 a 12.30.",
-    "El corte comprende el tramo entre la rotonda de Piedrabuena y 25 de Mayo, en diagonal al Club Defensores de la Ribera, hasta el puente El Elsa, e incluye el sector posterior en dirección a la rotonda del Elsa. Los trabajos están a cargo de la Cooperativa de Servicios Públicos de Rawson.",
-    "Se solicitó circular con precaución, respetar la señalización y las indicaciones del personal, y usar vías alternativas."
-   ],
-   "arte": "ruta",
-   "tema": "Servicios"
-  },
-  {
-   "id": "servicoop-renovacion-cloacal-madryn-centro",
-   "fecha": "2026-12-22T08:06:55-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Servicoop renueva un tramo cloacal en el centro de Madryn y hay tránsito cortado",
-   "bajada": "La obra vincula dos cámaras de inspección cerca de Roque Sáenz Peña y la avenida Roca.",
-   "cuerpo": [
-    "El equipo de Agua y Saneamiento de Servicoop comenzó una obra de renovación cloacal que comprende la vinculación entre dos cámaras de inspección, en inmediaciones de Roque Sáenz Peña y avenida Roca, en la zona céntrica de Puerto Madryn.",
-    "Para poder trabajar con maquinaria pesada se interrumpió el tránsito sobre Roque Sáenz Peña, entre 25 de Mayo y avenida Roca. Se pidió a peatones y conductores circular con precaución, respetar el vallado y seguir las indicaciones de los agentes de tránsito."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicios"
-  },
-  {
-   "id": "seminario-salud-pediatrica-puerto-madryn",
-   "fecha": "2026-12-22T08:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn fue sede del primer Seminario Provincial de Salud Metabólica, Digestiva y Cardiovascular pediátrica",
-   "bajada": "La jornada se hizo en el Hospital Zonal y reunió a profesionales de distintas especialidades bajo el lema \"Desafíos actuales en la práctica pediátrica\".",
-   "cuerpo": [
-    "Con el acompañamiento del Gobierno del Chubut, a través de la Secretaría de Salud y del Plan Provincial de Primera Infancia Chubut Crece, se realizó en el Hospital Zonal \"Andrés Ísola\" de Puerto Madryn el I Seminario Provincial de Actualización en Salud Metabólica, Digestiva y Cardiovascular.",
-    "La iniciativa surgió del propio hospital y fue impulsada por Cristina Lorenzo, especialista en Gastroenterología, Hepatología y Nutrición Pediátrica, junto con la cardióloga infantil Laura Sacchetti. Participaron profesionales locales e invitados de reconocida trayectoria.",
-    "Se abordaron la hipertensión arterial, el riesgo cardiometabólico, los hábitos saludables, la práctica deportiva segura y los riesgos del consumo de suplementos nutricionales y de las dietas restrictivas en la infancia y la adolescencia.",
-    "La actividad tuvo el aval de la Sociedad Argentina de Pediatría y otorgó crédito académico. Desde la Secretaría de Salud se destacó la importancia de acompañar las propuestas que nacen de los equipos hospitalarios."
-   ],
-   "arte": "mar",
-   "tema": "Salud"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

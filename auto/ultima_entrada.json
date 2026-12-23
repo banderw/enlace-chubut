@@ -1,52 +1,66 @@
 {
  "notas": [
   {
-   "id": "fita-unidos-por-chubut-camioneros-listas",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Fita: Camioneros se suma a Unidos por Chubut y el PJ define candidaturas municipales antes del 14 de enero",
-   "bajada": "El presidente del PJ chubutense confirmó la incorporación del gremio al frente y explicó que las listas locales se resolverán en una mesa de acción política ampliada.",
+   "id": "axel-escenario-mayor-madryn-9-enero",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Verano Madryn",
+   "lugar": "lado",
+   "titulo": "Axel abrirá el 9 de enero la grilla de artistas nacionales del verano en Puerto Madryn",
+   "bajada": "El intendente Gustavo Sastre confirmó que el cantante actuará en el Playón Recreativo, frente al mar, y adelantó otros shows de la temporada.",
    "cuerpo": [
-    "El presidente del Partido Justicialista de Chubut y diputado provincial, Gustavo Fita, confirmó que Camioneros se incorporó al frente Unidos por Chubut. La coalición reúne a casi todas las fuerzas del armado anterior: Chubut Somos Todos, el Partido de la Cultura, Educación y Trabajo, el PJ, el Partido Renovador, el Partido de la Victoria y el Partido del Trabajo y del Pueblo. \"Estamos contentos en principio de poder haberlo conformado\", expresó.",
-    "Superada la etapa de las alianzas, el foco está puesto en definir las candidaturas en cada localidad antes del 14 de enero. Según explicó Fita, las decisiones pasarán por una mesa de acción política ampliada, con autoridades partidarias y representantes de todos los espacios del frente, y con protagonismo de los referentes de cada territorio.",
-    "Donde conviven dos o tres precandidatos, la conducción apuesta al diálogo para priorizar los acuerdos por encima de las aspiraciones individuales. \"Tiene que ver con un proyecto colectivo\", sostuvo. Mencionó reuniones realizadas en Puerto Madryn con Juan Pablo Luque, Dante Bowen y dirigentes de la ciudad.",
-    "Sobre el calendario, indicó que Comodoro Rivadavia evalúa elegir autoridades locales en octubre, en coincidencia con la fecha nacional, mientras que Puerto Madryn, Trelew, Esquel y Rawson votarían el 21 de marzo, junto con la elección provincial."
+    "El intendente Gustavo Sastre confirmó a través de las redes sociales que Axel se presentará el sábado 9 de enero en el escenario mayor de Puerto Madryn, en el Playón Recreativo. Será el comienzo de una agenda cultural, deportiva y artística que se extenderá hasta el final de la Fiesta Nacional del Cordero.",
+    "El artista llevará a la costa madrynense un show con sus temas tradicionales y propuestas nuevas. Un día antes, el viernes 8, habrá una noche de disco al aire libre con DJ Pich e invitados, en simultáneo con Madryn Comestible.",
+    "La grilla seguirá el domingo 17 con DesaKTa2, que ofrecerá la primera noche de cuarteto a orillas del Golfo Nuevo. El viernes 29 será el turno de Ulises Bueno, en una edición del Lote Fest, el formato que días atrás tuvo su experiencia en Trelew."
    ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/unidos-por-chubut-define-listas-localidades.html"
+   "foto": "musica",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "escenario",
+   "origen": "https://www.diariojornada.com.ar/429287/espectaculos/el_9_de_enero_axel_se_presentara_en_el_escenario_mayor_de_madryn"
   },
   {
-   "id": "aonikenk-proteccion-testigos-esquel",
+   "id": "telebingo-navideno-rawson-400-millones",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Navidad en Chubut",
+   "lugar": "lado",
+   "titulo": "Telebingo navideño en Rawson: sortearán $400 millones en premios frente a la Legislatura",
+   "bajada": "Será este miércoles 23 de diciembre, de 16 a 1, con música en vivo, patios gastronómicos y el cierre de Candu Domínguez.",
+   "cuerpo": [
+    "Este miércoles 23 de diciembre, de 16 a 1, se realizará frente a la Legislatura Provincial el Telebingo Extraordinario Navideño, organizado por Lotería del Chubut con el acompañamiento de la Municipalidad de Rawson. Habrá cinco vehículos 0 kilómetro, viajes y un premio extraordinario de 100 millones de pesos.",
+    "Entre las 16 y las 20:45 habrá presentaciones musicales; a las 21 comenzará el sorteo, que se extenderá hasta las 22:30, y a las 23 cerrará la artista nacional Candu Domínguez. Sobre la diagonal Galina y la calle Mitre habrá patios gastronómicos y cerveceros, feriantes, artesanos, productores y emprendedores.",
+    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, invitó a los vecinos de Rawson y de toda la provincia a sumarse a la jornada. La Municipalidad desplegará un operativo con distintas áreas para el desarrollo del evento."
+   ],
+   "foto": "legislatura",
+   "arte": "escenario",
+   "origen": "https://www.diariojornada.com.ar/429261/espectaculos/el_telebingo_extraordinario_navideno_ofrecera__400_millones_en_premios"
+  },
+  {
+   "id": "jefaturas-policiales-esquel-trevelin-relevos",
    "sec": "policiales",
    "ciudad": "Esquel",
-   "tema": "Causa Aonikenk",
-   "titulo": "Causa Aonikenk: la Justicia de Esquel dispuso medidas para proteger a los testigos del juicio",
-   "bajada": "El juez ordenó al imputado no hablar con los testigos ni hostigar a empleados de la cooperativa que fueron ofrecidos para declarar. El juicio será entre el 26 y el 30 de abril.",
+   "tema": "Policía del Chubut",
+   "titulo": "Renuevan las jefaturas policiales en Esquel, Trevelin y la Unidad Regional",
+   "bajada": "La comisario mayor Carolina Pauli confirmó relevos ya formalizados y un operativo de traslados que se hará en los primeros días de enero.",
    "cuerpo": [
-    "La Justicia de Esquel dispuso medidas de protección para resguardar el testimonio de los testigos en la causa Aonikenk. La resolución se tomó en una audiencia realizada ayer por la mañana, a pedido de la querella particular y con el planteo fundado del Ministerio Público Fiscal, representado por la fiscal María Bottini y la procuradora Cecilia Bagnato.",
-    "El debate tuvo como único objetivo garantizar que quienes fueron ofrecidos como testigos puedan declarar libremente en el juicio oral, que quedó fijado entre el 26 y el 30 de abril. Desde la Fiscalía recordaron que los testimonios adquieren pleno valor probatorio cuando se producen durante el debate y frente al juez.",
-    "Una parte importante de los testigos son trabajadores de la Cooperativa 16 de Octubre, donde uno de los imputados ocupa un cargo jerárquico. Por eso, el juez Martín O'Connor le ordenó abstenerse de hablar con ese personal sobre los hechos investigados y le advirtió que no podrá hostigar, sancionar ni aplicar medidas administrativas a esos empleados para intimidarlos hasta el juicio. Para los testigos ajenos a la cooperativa se fijó la prohibición de contacto verbal.",
-    "Al fundamentar, O'Connor aclaró que la restricción no perjudica el proceso sino que beneficia a todas las partes, ya que busca que los testigos declaren sin presiones."
+    "La Unidad Regional Esquel inició una reestructuración de sus mandos superiores y de dependencias clave de la circunscripción, según confirmó su titular, la comisario mayor Carolina Pauli. El esquema incluye relevos ya formalizados en Esquel y Trevelin, y traslados interurbanos que se ejecutarán en enero.",
+    "La Comisaría Segunda de Esquel quedó a cargo del comisario inspector Federico Damián Fedrizzi, que venía de la Comisaría de Trevelin. Su lugar lo ocupó el comisario José María Miñán, que dirigía la unidad de Seguridad Rural de Trevelin. El comisario inspector Fernando Alvarez, jefe saliente de la Segunda, pasó a conducir el área de Monitoreo. La Comisaría Primera no tiene cambios.",
+    "Además, la Comisaría de Lago Puelo quedará a cargo de quien encabezaba la División Drogas de Esquel, y el jefe saliente de esa división fue trasladado a Trelew. En la mayoría de las restantes dependencias de la comarca se ratificó a las autoridades actuales."
    ],
-   "foto": "justicia",
+   "foto": "policia",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-22-20-46-0-disponen-medidas-de-proteccion-para-testigos-de-la-causa-aonikenk"
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-22-20-44-0-renuevan-las-jefaturas-policiales-en-esquel-trevelin-y-la-unidad-regional"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429268/internacional/brasil_impone_multas_millonarias_por_crimenes_ambientales_e_incendios",
-  "https://www.diariojornada.com.ar/429284/economia/que_es_el_arti_el_polemico_pacto_entre_la_argentina_y_eeuu",
-  "https://www.diariojornada.com.ar/429270/economia/la_actividad_economica_se_estanco_en_octubre_y_marco_0",
-  "https://www.diariojornada.com.ar/429293/economia/las_exportaciones_de_carne_cayeron_18_en_noviembre",
-  "https://www.elchubut.com.ar/rawson/2026-12-22-20-49-0-biss-encabezo-la-presentacion-del-balance-anual-de-la-agencia-de-desarrollo-economico-capitalina",
-  "https://www.elchubut.com.ar/rawson/2026-12-22-20-48-0-la-secretaria-electoral-permanente-y-el-tribunal-electoral-firmaron-un-convenio-de-colaboracion",
-  "https://www.elchubut.com.ar/esquel/2026-12-22-20-45-0-soeme-entrega-cajas-navidenas-a-sus-afiliados",
-  "https://cholilaonline.ar/2026/12/murio-clint-eastwood-96-anos-luto-hollywood.html",
-  "https://cholilaonline.ar/2026/12/la-deuda-externa-argentina.html",
-  "https://cholilaonline.ar/2026/12/energia-solar-en-corrientes-inauguran-nuevo-parque-fotovoltaico.html"
+  "https://www.diariojornada.com.ar/429283/economia/habra_bancos_en_las_fiestas_la_bancaria_pide_asueto_para_el_24_y_el_31",
+  "https://www.diariojornada.com.ar/429328/sapiens/satelites_revelan_duplicacion_de_co2_en_2026_por_el_nino",
+  "https://www.elchubut.com.ar/policiales/2026-12-22-20-44-0-choque-sin-lesionados-entre-un-auto-y-una-camioneta-utilitaria",
+  "https://www.elchubut.com.ar/policiales/2026-12-22-20-43-0-con-1-000-000-repararan-un-caso-por-lesiones-en-rawson",
+  "https://www.elchubut.com.ar/policiales/2026-12-22-20-43-0-balearon-a-un-joven-en-la-calle-y-la-policia-habla-de-ajuste-de-cuentas",
+  "https://cholilaonline.ar/2026/12/causa-afa-camara-federal-tasacion-quinta-astorga-marina-rojas.html",
+  "https://cholilaonline.ar/2026/12/lucas-licht-en-cipolletti-nuevo-dt-primera-nacional.html",
+  "https://cholilaonline.ar/2026/12/entradas-para-river-vs-inter-miami.html",
+  "https://cholilaonline.ar/2026/12/auto-de-franco-colapinto.html"
  ]
 }
