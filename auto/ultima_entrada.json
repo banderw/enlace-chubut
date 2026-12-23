@@ -1,83 +1,16 @@
-{
- "notas": [
-  {
-   "id": "pecom-boro-arsenico-stella-maris",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "PECOM",
-   "lugar": "lead",
-   "titulo": "Incendio en PECOM: detectaron boro y arsénico entre los químicos que llegaron al mar",
-   "bajada": "A 19 días del siniestro, todavía quedan restos de esos elementos en la playa del barrio Stella Maris, según las actuaciones judiciales.",
-   "cuerpo": [
-    "La presencia de boro y arsénico entre los productos químicos que llegaron al mar tras la explosión y el incendio en la planta de PECOM, en el Parque Industrial de Comodoro Rivadavia, es uno de los principales datos que surgen de las actuaciones impulsadas por la Fiscalía de Estado y la Secretaría de Ambiente del Chubut.",
-    "Pasaron 19 días del siniestro y aún se detectan restos de esas sustancias en la playa del barrio Stella Maris. La situación mantiene la preocupación de las autoridades y genera incertidumbre sobre las condiciones ambientales para habilitar la temporada de verano.",
-    "Según la presentación judicial, transcurrieron unas cinco horas entre que se supo que los líquidos habían llegado al arroyo La Mata y el inicio de las tareas de contención del derrame.",
-    "Las actuaciones también ponen en discusión lo que preveía el plan de contingencia de PECOM para evitar que los productos industriales, mezclados con el agua usada por los bomberos, salieran del predio y llegaran a la costa."
-   ],
-   "foto": "petroleo",
-   "arte": "humo",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-22-21-6-0-detectaron-boro-y-arsenico-entre-los-productos-que-llegaron-al-mar-tras-el-incendio-en-pecom"
-  },
-  {
-   "id": "trelew-concejo-alivio-fiscal-comercio-industria",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Concejo de Trelew",
-   "lugar": "lado",
-   "titulo": "El Concejo de Trelew aprobó el alivio fiscal para comercios y un régimen de promoción industrial",
-   "bajada": "En la misma sesión se aprobó la actualización de la tarifa de taxis, un nuevo juez de Paz y un terreno para un centro de salud en Planta de Gas.",
-   "cuerpo": [
-    "El Concejo Deliberante de Trelew aprobó dos proyectos para aliviar la carga fiscal y promover la actividad económica: el Régimen de Promoción Industrial y Logística, impulsado por la Coordinación de Rentas municipal, y el Régimen de Alivio Fiscal para el sector comercial, presentado por el intendente Gerardo Merino. Ambos tuvieron el acompañamiento de todos los bloques.",
-    "Los ediles también aprobaron la adhesión municipal a la Ley Provincial VII N.º 105, que prorroga la emergencia económica, financiera y administrativa en la provincia, y dieron curso a la actualización de la tarifa del servicio de taxis.",
-    "En materia judicial se aprobó la designación de Gonzalo Saucedo como juez de Paz titular del Juzgado N.º 1 de la ciudad. Además se autorizó el comodato de un inmueble municipal en Juana Azurduy de Padilla 415 a la Secretaría de Salud de la provincia, para construir un Centro de Atención Primaria de la Salud en el barrio Planta de Gas.",
-    "La sesión la encabezó la presidenta del cuerpo, Claudia Solís, quien continuará en el cargo durante 2027, con Daniel Asciutto como vicepresidente primero."
-   ],
-   "foto": "edificio",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-22-21-4-0-el-concejo-aprobo-el-proyecto-de-alivio-fiscal-para-el-sector-comercial-e-industrial"
-  },
-  {
-   "id": "punto-limpio-movil-cronograma-navidad",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Punto Limpio",
-   "titulo": "El Punto Limpio Móvil tendrá un cronograma especial por Navidad en Gaiman, Playa Unión y Trelew",
-   "bajada": "Recibirá residuos reciclables, electrónicos y pilas; el 25 de diciembre no habrá actividad.",
-   "cuerpo": [
-    "El Punto Limpio Móvil del Consorcio GIRSU VIRCh-Valdés recibirá residuos sólidos, residuos de aparatos eléctricos y electrónicos (RAEE) y pilas en Gaiman, Playa Unión y Trelew durante las semanas festivas.",
-    "El miércoles 23 de diciembre estará en la Plaza Roca de Gaiman, en la avenida Eugenio Tello, de 16 a 20. El jueves 24 atenderá de 9 a 13 en la avenida Juan Manuel de Rosas al 200, frente a la estación de Fotobiología, en Playa Unión. El viernes 25 no tendrá actividad.",
-    "El sábado 26 retomará su funcionamiento habitual en 9 de Julio casi Ramón y Cajal, en Trelew, de 9 a 13. Los vecinos pueden acercar plásticos, metales, vidrios, papel, cartón, RAEE y pilas, y reciben a cambio compost elaborado en las plantas de separación, para parques y jardines."
-   ],
-   "foto": "limpieza",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429282/magazine/el_punto_limpio_movil__tendra_un_cronograma_especial_por_navidad"
-  },
-  {
-   "id": "capitan-pesquero-diego-fernando-agresion",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Pesca",
-   "titulo": "Denuncian una agresión al capitán del pesquero Diego Fernando: sufrió fracturas",
-   "bajada": "El Centro de Patrones repudió el hecho y pidió garantías de seguridad para las tripulaciones.",
-   "cuerpo": [
-    "El capitán del buque pesquero Diego Fernando, de la empresa Agropéz S.A. (Grupo Conarpesa), denunció haber sido golpeado dentro de la timonera en el marco de un conflicto laboral. Sufrió fracturas en el maxilar y en una costilla, además de lesiones en la cabeza, y perdió el conocimiento.",
-    "La presentación se hizo ante la Prefectura Naval Argentina el domingo 20 de diciembre. Según la denuncia, los agresores serían dos personas, señaladas como padre e hijo, con diferencias previas con la víctima. El capitán debió ser trasladado a un centro de salud de mayor complejidad.",
-    "El Centro de Patrones y Oficiales Fluviales, de Pesca y de Cabotaje Marítimo expresó su repudio, reclamó una investigación a fondo y exigió garantías concretas de seguridad para las tripulaciones. Las actuaciones continúan para reconstruir lo ocurrido y establecer la participación de los denunciados."
-   ],
-   "foto": "pesca",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/chubut-capitan-pesquero-diego-fernando-fracturas.html"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429331/espectaculos/murio_clint_eastwood_leyenda_del_cine_de_hollywood",
-  "https://www.diariojornada.com.ar/429289/magazine/el_sector_hotelero_aguarda_al_visitante_de_ultimo_momento",
-  "https://www.diariojornada.com.ar/429271/magazine/un_poderoso_tornado_azoto_entre_rios",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-22-23-44-0-florencia-de-la-v-termino-el-secundario-a-sus-51-anos",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-21-2-0-taccetta-encabezo-licitacion-para-obra-de-cordon-cuneta-en-esquel",
-  "https://cholilaonline.ar/2026/12/guerra-por-el-oro-venezolano-demanda-trump-irh-gold-reserve.html",
-  "https://cholilaonline.ar/2026/12/el-hoyo-secuestran-13-corderos-orejanos-camion-ruta-40.html",
-  "https://cholilaonline.ar/2026/12/juan-carlos-de-pablo-milei.html"
- ]
-}
+{"notas":[
+{"id":"ate-trelew-sorteo-corderos-sin-cajas","sec":"ultimas","ciudad":"Trelew","tema":"ATE Trelew","titulo":"ATE Trelew no entregará cajas navideñas y sorteará 35 corderos entre sus afiliados","bajada":"El gremio explicó que los costos actuales impiden comprar canastas para todos los afiliados, por lo que este martes a las 20 hará un sorteo en vivo.","cuerpo":["La seccional Trelew de la Asociación de Trabajadores del Estado informó a través de sus redes sociales que este año no habrá entrega de la tradicional canasta navideña. Según indicó, los elevados costos actuales dificultan la adquisición para la totalidad de los afiliados.","\"Lamentablemente no podremos realizar la entrega de la tradicional canasta navideña\", señalaron desde el gremio.","Como alternativa, se sortearán 35 corderos. Podrán participar los afiliados y afiliadas que cotizan en la seccional con alta hasta el 31 de octubre. El sorteo se transmitirá en vivo por las redes del gremio este martes desde las 20."],"foto":"trabajadores","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"ciudad","origen":"https://www.diariojornada.com.ar/429269/magazine/ate_trelew_no_entregara_cajas_navidenas_por_sus_elevados_costos"},
+{"id":"nicanor-rodriguez-se-aleja-de-bowen-trelew","sec":"politica","ciudad":"Trelew","tema":"Elecciones Trelew","titulo":"Nicanor Rodríguez se alejó del espacio de Bowen y negocia con otro frente para competir por la Intendencia de Trelew","bajada":"El precandidato justicialista rechazó una eventual candidatura extrapartidaria de Federico Massoni y adelantó que en las próximas horas daría a conocer su nuevo armado.","cuerpo":["El precandidato a intendente de Trelew por el Partido Justicialista, Nicanor Rodríguez, confirmó que dejó el espacio de Dante Bowen, con el que trabajaba hacía más de ocho meses. Dijo que la posibilidad de que Federico Massoni sea candidato extrapartidario del peronismo generó diferencias que terminaron en su salida.","\"Algunos coinciden, otros no. Yo soy de los que no coinciden, no me parece correcto\", sostuvo. Cuestionó además que la conducción partidaria nunca descartara esa opción y planteó que los representantes deben surgir del acuerdo entre compañeros y no de mediciones o decisiones de la dirigencia.","Rodríguez contó que recibió el ofrecimiento de ocupar una banca en el Concejo Deliberante, pero no lo aceptó porque no comparte la modalidad de elección de candidatos.","Por último, aseguró que mantiene conversaciones con otro frente electoral para competir por la Intendencia en las elecciones del 21 de marzo, una definición que, según dijo, está prácticamente cerrada y que anunciaría en las próximas horas."],"foto":"elecciones","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-22-21-1-0-nicanor-rodriguez-se-alejo-del-sector-de-bowen-y-busca-otro-frente-para-competir-por-la-intendencia-de-trelew"},
+{"id":"adorni-imputado-evasion-us523-mil","sec":"nacionales","ciudad":"Buenos Aires","tema":"Causa Adorni","titulo":"Imputan a Manuel Adorni y a su esposa por una presunta evasión tributaria de más de US$523.000","bajada":"La fiscal federal Gabriela Ruiz Morales formalizó la imputación y la causa quedó radicada en el fuero Penal Económico.","cuerpo":["La fiscal federal Gabriela Ruiz Morales imputó al funcionario Manuel Adorni y a su esposa, Bettina Angeletti, en una investigación por presunta evasión tributaria vinculada a más de 523.000 dólares. El requerimiento fue elevado al juez Javier López Biscayart, del fuero Penal Económico.","El expediente se tramitaba inicialmente en Comodoro Py por un posible enriquecimiento ilícito, pero cambió de jurisdicción tras un planteo del fiscal Gerardo Pollicita.","Según la hipótesis de la fiscalía, ese dinero habría estado fuera del sistema tributario formal y se habría usado para financiar gastos de alto valor, entre ellos la compra de propiedades, refacciones en una vivienda del barrio privado Indio Cua y viajes.","Con la imputación formalizada, el juez deberá avanzar con las medidas de prueba para determinar si hubo una maniobra de evasión y cómo se originó y movilizó el dinero."],"foto":"justicia","arte":"ciudad","origen":"https://cholilaonline.ar/2026/12/sacudon-judicial-imputan-a-manuel-adorni-por-mas-de-us523-000.html"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/429262/magazine/ocho_provincias_argentinas_con_alertas_por_tormentas",
+"https://www.diariojornada.com.ar/429263/genero/identificaron_a_la_joven_hallada_en_un_basural",
+"https://www.diariojornada.com.ar/429291/genero/tenia_pedido_de_captura_por_abuso_y_fue_detenido_en_el_subte",
+"https://www.elchubut.com.ar/regionales/2026-12-22-21-1-0-ruben-pajaro-segura-en-el-peronismo-de-trelew-el-unico-candidato-creible-soy-yo",
+"https://www.elchubut.com.ar/regionales/2026-12-22-21-0-0-torres-inauguro-ampliacion-del-hospital-de-lago-puelo",
+"https://www.elchubut.com.ar/regionales/2026-12-22-20-59-0-torres-confirmo-inversion-para-construir-una-cancha-sintetica-de-futbol-11-al-club-san-martin-de-el-hoyo",
+"https://cholilaonline.ar/2026/12/argentina-registro-ventas-agroindustriales.html",
+"https://cholilaonline.ar/2026/12/escandalo-en-brasil-allanan-oficina-vinculada-a-flavio-bolsonaro.html",
+"https://cholilaonline.ar/2026/12/motosierra-ministerio-de-economia-recorte-127-cargos.html"
+]}
