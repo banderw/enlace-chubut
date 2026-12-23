@@ -1,85 +1,36 @@
 {
  "notas": [
   {
-   "id": "gimnasia-comodoro-quimsa-81-72",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Básquet LNB",
-   "titulo": "Gimnasia de Comodoro venció a Quimsa en Santiago y cerró 2026 con dos triunfos al hilo",
-   "bajada": "El Verde se impuso 81-72 en el Estadio Ciudad y escala posiciones en la fase regular de la Liga Nacional de Básquetbol.",
-   "cuerpo": [
-    "Gimnasia y Esgrima de Comodoro Rivadavia superó por 81-72 a Quimsa, como visitante, en su último partido del año por la LNB. Había ganado el sábado a Olímpico por 94-73, de modo que se volvió de Santiago del Estero con los dos triunfos.",
-    "La clave estuvo en el tercer cuarto, que el Verde ganó 34-14 y le permitió dar vuelta el partido: al descanso largo perdía 38-30 y entró al último período arriba por 64-52. Anyelo Cisneros y Emiliano Toretta fueron los máximos anotadores del equipo, con 19 puntos cada uno.",
-    "El conjunto comodorense había arrancado mejor, con un 9-4 inicial y un doble de Balbo para cerrar el primer parcial 16-14. Luego Quimsa creció desde el perímetro con Copello y Johnson, pero el Verde reaccionó con los triples de Toretta y el aporte de Carrasco.",
-    "Gimnasia fue campeón a mediados de 2026 y vuelve a pelear arriba en la temporada actual."
-   ],
-   "foto": "basquet",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/429304/deportes/gimnasia_se_trajo_los_dos_triunfos_de_santiago_y_escala_en_la_tabla"
-  },
-  {
-   "id": "luis-garcia-madryn-historia",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Luis García, tras el ascenso de Madryn: “Quedaremos en la historia para siempre”",
-   "bajada": "El entrenador del Aurinegro repasó su llegada al club y adelantó que el equipo debutará en Primera el 24 de enero ante Independiente.",
-   "cuerpo": [
-    "El técnico de Deportivo Madryn, Luis García, habló del histórico ascenso a la Liga Profesional: “Es único, quedará en la historia por siempre. Formar parte de esta historia tan linda...”, dijo. Contó que el año pasado se había quedado con “la espina” de no haber llegado al club y que, cuando lo llamaron de nuevo, no lo dudó, “sin importar lo económico”.",
-    "García, de 38 años, asumió el 9 de junio, después de la salida de Cristian Díaz. Antes había dirigido a Nueva Chicago, Colegiales, Deportivo Maipú y Atlanta, y había pasado por Royal Pari de Bolivia y Deportivo Cuenca de Ecuador. También fue asistente de César Farías en la selección boliviana. En 2023 había perdido la final del Reducido con Maipú ante Riestra.",
-    "Sobre la final frente a Colón, reconoció que no esperaba ese desarrollo: “El gol tempranero abre una llave completamente impensada”. Destacó además el papel del plantel: “El grupo ha sido todo. Lo merecen ellos”.",
-    "Madryn comenzará la pretemporada el 4 de enero y debutará en Primera el 24 de enero frente a Independiente."
-   ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/429325/deportes/luis_garcia_quedaremos_en_la_historia_para_siempre"
-  },
-  {
-   "id": "28-de-julio-cerezas-puente-colgante",
-   "sec": "turismo",
-   "ciudad": "28 de Julio",
-   "tema": "Fin de año",
-   "titulo": "28 de Julio despide el año con feria y cerezas en el predio Puente Colgante",
-   "bajada": "La propuesta será el sábado 26 y el domingo 27 de diciembre, al aire libre, con productores, artesanos y gastronomía local.",
-   "cuerpo": [
-    "La Municipalidad de 28 de Julio invita a vecinos y visitantes a una propuesta para despedir el año en el predio de Cerezas Puente Colgante. Las actividades serán el sábado 26, de 15 a 20 horas, y el domingo 27, de 13 a 19.",
-    "Habrá feria de productores y artesanos, gastronomía local y un puesto de venta de cerezas de producción propia. También funcionará un stand institucional donde se podrán conocer emprendimientos y propuestas turísticas de la localidad.",
-    "Se recomienda llevar mate y reposera, y asistir con repelente y gorra. La invitación está abierta a toda la comunidad."
-   ],
-   "foto": "chacra",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-22-17-47-0-28-de-julio-invita-a-disfrutar-del-fin-de-semana-en-cerezas-puente-colgante"
-  },
-  {
-   "id": "milei-cadena-nacional-balance-2026",
+   "id": "diputados-presupuesto-2027-super-rigi-cabotaje",
    "sec": "nacionales",
    "ciudad": "Buenos Aires",
-   "tema": "Cadena nacional",
-   "titulo": "Milei hizo un balance del año en cadena nacional y habló de “18 meses difíciles”",
-   "bajada": "El Presidente, acompañado por su Gabinete, apuntó al Congreso y explicó los dos shocks que, según dijo, frenaron la economía.",
+   "tema": "Congreso",
+   "titulo": "Diputados cerró el año con el Presupuesto 2027, el Súper RIGI y el régimen de cabotaje",
+   "bajada": "La Cámara baja ratificó los cambios del Senado al Presupuesto con 144 votos y aprobó dos leyes clave para las inversiones y el transporte marítimo.",
    "cuerpo": [
-    "Javier Milei habló en cadena nacional, junto a la plana mayor del Ejecutivo, a pocos días de Navidad. Dijo que el país atravesó “un diciembre tranquilo y en paz” y agradeció a la ciudadanía “por soportar 18 meses difíciles”. Admitió que el proceso exigió sacrificios: “salir de Egipto nunca fue fácil”.",
-    "Recordó que en el primer semestre de 2025 la economía crecía por encima del 6% anual, la inflación de mayo corría al 1,5% y la pobreza rondaba el 30%. Luego, afirmó, hubo dos shocks consecutivos: uno “provocado por la política puertas adentro” y otro llegado del exterior.",
-    "Responsabilizó a la oposición legislativa de intentar desestabilizar el programa económico y mencionó “cuarenta leyes para romper el equilibrio fiscal y siete intentos de juicio político”, que calificó como intentos de golpe de Estado.",
-    "Según su explicación, la tensión política llevó a los inversores a desprenderse de bonos por temor al regreso del kirchnerismo, lo que presionó sobre el riesgo país, aceleró la inflación y encareció el crédito, frenando la actividad."
+    "La Cámara de Diputados cerró su actividad del año con una larga sesión en la que el oficialismo, sin mayoría propia, logró mayorías variables con el PRO, la UCR, el MID y legisladores cercanos a distintos gobernadores. El presidente de la Cámara, Martín Menem, reunió los 129 diputados necesarios para abrir el debate, mientras el peronismo se retiró del recinto en señal de protesta.",
+    "Con 144 votos a favor, seis en contra y 85 abstenciones, se ratificaron los cambios que introdujo el Senado al Presupuesto 2027. Las partidas para las universidades nacionales quedaron en $9,3 billones, cerca de un 26% más que el cálculo inicial, y el 90% de los fondos adicionales se destinará a recomponer salarios desde enero.",
+    "El Súper RIGI, pensado para inversiones superiores a los US$1.000 millones, obtuvo 134 votos afirmativos, 96 negativos y cinco abstenciones. Incorpora el criterio de considerar nacionales los bienes que no superen en más de un 15% una oferta extranjera comparable, además de controles de importaciones y sanciones más duras por incumplir el compre nacional.",
+    "Por 137 votos contra 102 y dos abstenciones se sancionó además el nuevo Régimen de Cabotaje, Marina Mercante y Admisión Temporaria, que habilita a buques de bandera extranjera a operar entre puertos argentinos. El oficialismo consiguió también media sanción para el proyecto contra el juego ilegal, que vuelve al Senado, y avanzó con convenios bilaterales entre Argentina y Estados Unidos."
    ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "foto": "legislatura",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/salir-egipto-nunca-facil-milei-18-meses-dificiles-oposicion.html"
+   "origen": "https://cholilaonline.ar/2026/12/cierre-legislativo-la-libertad-avanza-paquete-leyes-gobernadores.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429290/deportes/independiente_vuelve_despues_de_mas_de_medio_siglo_a_chubut",
-  "https://www.diariojornada.com.ar/429329/deportes/dolor_en_el_futbol_argentino_fallecio_alberto_poletti_leyenda_de_estudiantes",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-22-22-50-0-hollywood-esta-de-luto-murio-clint-eastwood-a-los-96-anos",
-  "https://www.elchubut.com.ar/nota/2026-12-22-17-44-0-gimnasia-de-comodoro-supero-a-quimsa-y-cerro-un-ano-inolvidable",
-  "https://www.elchubut.com.ar/nota/2026-12-22-17-15-0-deportivo-madryn-se-cruzara-con-gimnasia-y-tiro-en-la-copa-argentina",
-  "https://cholilaonline.ar/2026/12/unidos-por-chubut-juan-pablo-luque-dante-bowen-gobernacion-marzo-2027.html",
-  "https://cholilaonline.ar/2026/12/river-cuerpo-tecnico-leonardo-ponzio-ariel-rojas-paulo-ferrari-marcelo-cardey.html",
-  "https://cholilaonline.ar/2026/12/salida-del-titular-de-la-dgi.html"
+  "https://www.diariojornada.com.ar/429330/deportes/comienza_la_era_barros_schelotto_en_racing",
+  "https://www.diariojornada.com.ar/429295/magazine/chubut_avanza_en_planes_de_cuidado_de_bosques_y_prevencion_de_incendios_forestales",
+  "https://www.diariojornada.com.ar/429324/magazine/oporto_diez_arquitectos_innovacion_y_creatividad_en_puerto_madryn",
+  "https://www.diariojornada.com.ar/429314/magazine/evaluaron_operativo_de_emergencia_en_la_costa_de_madryn",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-21-9-0-torres-entrego-24-viviendas-en-el-maiten-confirmo-la-construccion-de-otras-45-e-inauguro-el-centro-de-monitoreo",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-21-8-0-luque-y-bowen-lanzaron-la-formula-de-unidos-por-chubut",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-21-7-0-chubut-avanza-junto-a-las-naciones-unidas-en-planes-de-cuidado-de-bosques-y-prevencion-de-incendios-forestales",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-21-7-0-quedaron-conformados-cinco-frentes-y-el-15-de-enero-se-definiran-las-candidaturas",
+  "https://cholilaonline.ar/2026/12/caso-dylan-en-trelew-goni-barria-seguira-preso-juicio.html",
+  "https://cholilaonline.ar/2026/12/deportivo-madryn-en-primera-fixture-independiente-boca.html",
+  "https://cholilaonline.ar/2026/12/fenomeno-de-el-nino-pico-maximo-alerta-omm-2027.html",
+  "https://noticias.chubut.gob.ar/gacetilla/6067",
+  "https://noticias.chubut.gob.ar/gacetilla/6065"
  ]
 }

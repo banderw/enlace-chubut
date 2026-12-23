@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "diputados-presupuesto-2027-super-rigi-cabotaje",
+   "fecha": "2026-12-23T00:06:52-03:00",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "titulo": "Diputados cerró el año con el Presupuesto 2027, el Súper RIGI y el régimen de cabotaje",
+   "bajada": "La Cámara baja ratificó los cambios del Senado al Presupuesto con 144 votos y aprobó dos leyes clave para las inversiones y el transporte marítimo.",
+   "cuerpo": [
+    "La Cámara de Diputados cerró su actividad del año con una larga sesión en la que el oficialismo, sin mayoría propia, logró mayorías variables con el PRO, la UCR, el MID y legisladores cercanos a distintos gobernadores. El presidente de la Cámara, Martín Menem, reunió los 129 diputados necesarios para abrir el debate, mientras el peronismo se retiró del recinto en señal de protesta.",
+    "Con 144 votos a favor, seis en contra y 85 abstenciones, se ratificaron los cambios que introdujo el Senado al Presupuesto 2027. Las partidas para las universidades nacionales quedaron en $9,3 billones, cerca de un 26% más que el cálculo inicial, y el 90% de los fondos adicionales se destinará a recomponer salarios desde enero.",
+    "El Súper RIGI, pensado para inversiones superiores a los US$1.000 millones, obtuvo 134 votos afirmativos, 96 negativos y cinco abstenciones. Incorpora el criterio de considerar nacionales los bienes que no superen en más de un 15% una oferta extranjera comparable, además de controles de importaciones y sanciones más duras por incumplir el compre nacional.",
+    "Por 137 votos contra 102 y dos abstenciones se sancionó además el nuevo Régimen de Cabotaje, Marina Mercante y Admisión Temporaria, que habilita a buques de bandera extranjera a operar entre puertos argentinos. El oficialismo consiguió también media sanción para el proyecto contra el juego ilegal, que vuelve al Senado, y avanzó con convenios bilaterales entre Argentina y Estados Unidos."
+   ],
+   "arte": "ciudad",
+   "tema": "Congreso"
+  },
+  {
    "id": "milei-cadena-nacional-balance-2026",
    "fecha": "2026-12-22T23:06:54-03:00",
    "sec": "nacionales",
@@ -1355,21 +1371,6 @@
    ],
    "arte": "ciudad",
    "tema": "Fiestas de fin de año"
-  },
-  {
-   "id": "emae-octubre-2026-caida-1-8",
-   "fecha": "2026-12-22T01:07:17-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "La actividad económica cayó 1,8% interanual en octubre y acumuló cuatro bajas seguidas",
-   "bajada": "Según el INDEC, once ramas cerraron en rojo, con Pesca a la cabeza. Minería y hoteles y restaurantes fueron los rubros que más aportaron.",
-   "cuerpo": [
-    "La actividad económica de Argentina retrocedió 1,8% interanual en octubre de 2026, según el EMAE que difundió el INDEC, y encadenó su cuarta caída consecutiva en esa comparación. En la medición desestacionalizada se mantuvo sin cambios frente a septiembre.",
-    "Once ramas cerraron en rojo, encabezadas por Pesca (-51,1%). El mayor lastre vino de Comercio (-5,6%) e Industria manufacturera (-2,6%), que juntos restaron 1,2 puntos porcentuales. En el otro extremo, Explotación de minas y canteras (11,5%) y Hoteles y restaurantes (8,4%) sumaron 0,6 puntos.",
-    "El ministro de Economía, Luis Caputo, remarcó que el EMAE acumula una suba de 0,7% en los primeros diez meses del año frente a igual período de 2025 y que el nivel de octubre quedó 1,1% por encima del de julio."
-   ],
-   "arte": "banco",
-   "tema": "Economía nacional"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
