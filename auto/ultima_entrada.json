@@ -1,75 +1,116 @@
 {
  "notas": [
   {
-   "id": "esquel-mas-luces-menos-ruido-pirotecnia",
+   "id": "torres-frente-despierta-chubut-union",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "lugar": "lado",
+   "titulo": "Torres: el frente provincial debe \"discutir Chubut y defender lo nuestro\" sin importar quién gobierne la Nación",
+   "bajada": "Tras el cierre de alianzas, el gobernador habló de la construcción de un frente que reúna a peronistas, radicales, independientes y libertarios.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres se refirió al cierre de alianzas y a la construcción de un frente provincial \"que discuta Chubut y defienda lo nuestro esté quién esté a nivel nacional\". Sobre la incorporación de distintos partidos a Despierta Chubut, dijo que \"este será el primer desafío del frente\" y que \"pasará Nacho Torres, van a venir otros y seguirá estando\".",
+    "Para el mandatario, el mejor legado que puede dejar un dirigente es un ámbito de contención que una a los chubutenses, \"donde hay peronistas, donde hay radicales, donde hay independientes, donde hay libertarios\", y cuyo punto en común sea no volver al pasado, a los sueldos escalonados ni a que \"te roben una ruta cinco veces\".",
+    "Sobre la sumatoria de los hermanos Ricardo y Gustavo Sastre, de César Gustavo Mac Karthy y de Alfredo Beliz, Torres la calificó de \"fundamental\", porque se trata de \"gente de acá que quiere que nuestro pueblo esté mejor sin color partidario\". Y sostuvo: \"Tenemos que fanatizarnos menos y ser más pragmáticos. Si no, tenemos que refundar una provincia cada cuatro años\".",
+    "La unión está integrada por Primero Chubut, la Unión Cívica Radical, el PRO, el Partido Independiente del Chubut, Primero Sarmiento, Crecer, Lago Puelo, Despertar Rawson y Propuesta Rawson."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429360/politica/torres_la_union_es_fundamental_si_no_hay_que_refundar_la_provincia_cada_cuatro_anos"
+  },
+  {
+   "id": "capacitacion-discapacidad-choferes-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Discapacidad",
+   "titulo": "Choferes del transporte urbano de Madryn harán una capacitación obligatoria sobre discapacidad",
+   "bajada": "La Municipalidad firmó el convenio para adherir a la iniciativa provincial, que se cursará online entre el 2 y el 31 de enero de 2027.",
+   "cuerpo": [
+    "Puerto Madryn adhirió a la capacitación obligatoria en discapacidad para choferes del transporte público, una iniciativa de la Provincia que apunta al respeto de los derechos de las personas con discapacidad y a incorporar buenas prácticas de atención. En la ciudad, más de 1.500 personas con discapacidad usan el servicio de colectivos.",
+    "La formación, llamada \"Perspectiva en discapacidad en el transporte\", se desarrollará entre el 2 y el 31 de enero de 2027 a través de la plataforma que el Ministerio de Gobierno pone a disposición junto con el Centro de Estudios Políticos y Sociales (CEPS). Quienes aprueben la evaluación recibirán una certificación individual.",
+    "La propuesta se enmarca en el Plan Integral de Movilidad Inclusiva de la Subsecretaría de Autotransporte Terrestre, vigente desde 2024. Busca eliminar barreras actitudinales y prevenir situaciones de discriminación, ya que la accesibilidad no depende solo de las unidades —en 2025 el servicio urbano incorporó 10 con rampa— sino también del conocimiento y el trato de quienes prestan el servicio."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "foto": "colectivo",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-23-15-34-0-provincia-amplia-la-capacitacion-en-discapacidad-para-choferes-del-transporte-publico-con-la-adhesion-de-puerto-madryn"
+  },
+  {
+   "id": "santiago-menna-beca-furp-usa",
+   "sec": "ultimas",
+   "ciudad": "Rada Tilly",
+   "tema": "Educación",
+   "titulo": "Un abogado de Rada Tilly quedó primero en el orden de mérito nacional de la Beca FURP a Estados Unidos",
+   "bajada": "Santiago Tomás Menna, de 30 años, viajará durante un mes a Texas y Washington D.C. con el Programa Junior USA 2027.",
+   "cuerpo": [
+    "El abogado radatilense Santiago Tomás Menna, de 30 años y con una Maestría en la Universidad de Oxford, alcanzó el primer lugar en el orden de mérito nacional del Programa Junior USA 2027, impulsado por la Fundación Universitaria del Río de la Plata (FURP).",
+    "Se destacó entre 85 becarios de todo el país durante la 40° edición del Seminario País Federal 2026, realizado en octubre en Buenos Aires, y fue seleccionado para integrar la comitiva de 15 becarios titulares que representarán a la Argentina en Estados Unidos.",
+    "\"Es un orgullo enorme haber sido seleccionado\", dijo Menna, quien adelantó que se viene \"un mes muy intenso\" en el que buscará \"llevar la voz de Chubut a lo más alto\". El año próximo cumplirá una agenda académica e institucional en Texas y Washington D.C., en un programa que la FURP desarrolla junto con la Universidad de Texas, el Departamento de Estado de los Estados Unidos y la Embajada estadounidense en Buenos Aires."
+   ],
+   "foto": "universidad",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-23-15-44-0-un-joven-chubutense-fue-primero-en-el-orden-de-merito-a-nivel-nacional-y-viajara-con-la-beca-furp-a-ee-uu"
+  },
+  {
+   "id": "esquel-asueto-24-31-diciembre",
    "sec": "ultimas",
    "ciudad": "Esquel",
-   "tema": "Pirotecnia",
-   "lugar": "lead",
-   "titulo": "Esquel: el municipio y Autismo Esquel piden no usar pirotecnia en las fiestas",
-   "bajada": "La campaña “Más luces, menos ruido” busca generar conciencia sobre el impacto de los estruendos en personas con autismo y en los animales.",
+   "tema": "Fiestas",
+   "titulo": "Esquel: asueto administrativo municipal el 24 y el 31 de diciembre",
+   "bajada": "La recolección de residuos funcionará de manera reducida esos días y los servicios se normalizan el lunes 28 de diciembre y el 4 de enero.",
    "cuerpo": [
-    "De cara a Navidad y Año Nuevo, la Municipalidad de Esquel y la organización Autismo Esquel renovaron el pedido a la comunidad para evitar la pirotecnia y promover celebraciones más inclusivas.",
-    "Patricia Giacobone, responsable de Fauna Urbana, recordó que en la ciudad rige la Ordenanza 350/25, que prohíbe por completo el uso y la comercialización de pirotecnia. Más allá de los controles, remarcó la necesidad de generar empatía y compromiso social. Señaló que los animales sufren especialmente las detonaciones y que después del 24 y del 31 de diciembre suelen aparecer muchos perros perdidos, varios heridos y algunos muertos.",
-    "Desde Autismo Esquel explicaron que hace ocho años impulsan la campaña “Más luces, menos ruido”, centrada en la educación y la concientización. Indicaron que las personas con autismo pueden tener una sensibilidad sensorial muy intensa frente a los estruendos, lo que puede provocar dolor, crisis, autolesiones y, en algunos casos, atenciones hospitalarias.",
-    "También describieron lo que viven algunas familias en las fiestas: se refugian con sus hijos en los baños, usan protectores auditivos y ponen música para amortiguar el ruido hasta que terminan las detonaciones."
+    "La Municipalidad de Esquel dispuso, mediante resolución, asueto administrativo para todo el personal municipal los jueves 24 y 31 de diciembre, por la celebración de Navidad y Año Nuevo.",
+    "El Ejecutivo aclaró que en ambas fechas el servicio de recolección de residuos funcionará de forma reducida. Los servicios municipales retomarán con normalidad el lunes 28 de diciembre y el lunes 4 de enero."
    ],
-   "foto": "fuegos",
+   "foto": "esquel",
    "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-23-13-2-0-el-municipio-y-autismo-esquel-piden-evitar-la-pirotecnia-durante-las-fiestas"
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-23-15-38-0-la-municipalidad-de-esquel-declaro-asueto-administrativo-los-dias-24-y-31-de-diciembre"
   },
   {
-   "id": "aguas-abiertas-playa-union-2027",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Aguas abiertas",
-   "lugar": "lado",
-   "titulo": "Presentaron el Campeonato de Aguas Abiertas y la 27ª Travesía Magagna-Playa Unión",
-   "bajada": "El campeonato tendrá tres fechas desde el 9 de enero y la travesía se correrá el 13 de febrero, en la temporada de verano 2027.",
-   "cuerpo": [
-    "Este miércoles 23 de diciembre, en el Auditorio de Chubut Deportes en Rawson, se presentó oficialmente el Campeonato de Aguas Abiertas de Playa Unión y la Travesía Magagna-Playa Unión, que integrarán el calendario deportivo del verano 2027.",
-    "Participaron el gerente general de Chubut Deportes, Mariano Ferro; el director de Deportes de Rawson, Andrés Maidana; los organizadores Gabriel Radziviliuk y Valentina Vitale, de Marea Aguas Abiertas Playa Unión, y referentes de la Asociación de Nadadores de Aguas Abiertas del Chubut.",
-    "El campeonato tendrá tres fechas puntuables: el sábado 9 de enero, con 1500 metros, el 23 de enero y el cierre el 20 de febrero. Habrá además una categoría infantil menor de 500 metros para que los chicos se animen a las aguas abiertas. La 27ª Travesía Magagna-Playa Unión se disputará el 13 de febrero.",
-    "Las inscripciones están habilitadas a través de la cuenta de Instagram Marea Aguas Abiertas. Ferro y Maidana destacaron el trabajo conjunto entre la provincia, el municipio y el cuerpo de guardavidas."
-   ],
-   "foto": "natacion",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429358/deportes/se_presento_el_campeonato_de_aguas_abiertas_y_la_travesia_magagnaplaya_union"
-  },
-  {
-   "id": "merino-club-huracan-proyectos",
+   "id": "rutas-chubut-estado-antes-navidad",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Clubes de Trelew",
-   "titulo": "Trelew: Merino se reunió con la comisión directiva del Club Huracán",
-   "bajada": "El intendente conoció los proyectos del club para mejorar su infraestructura, ampliar servicios y recibir delegaciones deportivas.",
+   "ciudad": "Provincia",
+   "tema": "Rutas",
+   "titulo": "Viajes de Navidad: cómo están las rutas de Chubut según el último parte de Vialidad Nacional",
+   "bajada": "Los principales corredores están transitables, pero hay obras, deformaciones en la calzada, animales sueltos y sectores húmedos que piden reducir la velocidad.",
    "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, junto a la secretaria de Bienestar Integral, Mariana Medina, se reunió con integrantes de la comisión directiva del Club Huracán durante un almuerzo en la Confitería 1945.",
-    "Conversaron sobre el funcionamiento de la institución y sus proyectos. Entre ellos se destacó el espacio gastronómico, que permite a las familias quedarse en el club mientras chicos y adolescentes hacen actividades deportivas. El club proyecta sumar el servicio de delivery.",
-    "Otra iniciativa es la remodelación de dos antiguos vestuarios para convertirlos en dormitorios para delegaciones deportivas de otras localidades, de modo de ofrecer alojamiento, gastronomía y espacios de entrenamiento en el mismo lugar.",
-    "Desde el municipio indicaron que continuarán fortaleciendo el vínculo con los clubes de la ciudad."
+    "Según el parte de Vialidad Nacional de este miércoles 23 de diciembre, los principales corredores de la provincia permanecen transitables, aunque con precaución. En la Ruta 3, entre Puerto Madryn y Trelew, hay trabajos en los accesos y deformaciones en el pavimento, además de un desvío de unos tres kilómetros en el acceso sur a Madryn. Entre Trelew y Garayalde hay banquinas inestables, animales sueltos y equipos viales; entre Garayalde y Comodoro, calzada húmeda y tareas de mantenimiento.",
+    "En la Ruta 25 hay deformaciones entre Gaiman y Dolavon y baches entre Las Plumas y Los Altares, con trabajos y desvíos entre los kilómetros 207 y 222, donde se pide circular a baja velocidad. Entre Los Altares, Paso de Indios y Tecka también se recomienda precaución por baches, banquinas inestables y animales.",
+    "Para quienes viajan a Esquel y Trevelin, la Ruta 40 presenta humedad, barro en banquinas, lluvias y neblina, y en la Ruta 259 hay agua sobre la calzada, baches y deformaciones. Se aconseja respetar la señalización y la cartelería, y reducir la velocidad."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-23-12-10-0-merino-se-reunio-con-la-comision-directiva-del-club-huracan-para-conocer-sus-proyectos-de-desarrollo"
+   "foto": "ruta",
+   "arte": "ruta",
+   "origen": "https://canal12web.com/viajar-antes-de-navidad-como-estan-las-rutas-de-chubut-y-que-precauciones-hay-que-tomar-antes-de-salir/"
+  },
+  {
+   "id": "papa-noel-del-turismo-puerto-madryn",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Fiestas",
+   "titulo": "El Papá Noel del Turismo recorrerá los barrios de Puerto Madryn este 24 con regalos para los chicos",
+   "bajada": "La caravana saldrá a las 11 del playón del muelle y se extenderá por más de seis horas; se puede seguir en tiempo real por internet.",
+   "cuerpo": [
+    "El Papá Noel del Turismo saldrá este jueves 24 de diciembre a las 11 desde el playón del muelle de Puerto Madryn, con concentración desde las 10:50, para recorrer barrios con regalos para los más chicos. Frankie Fugulín contó que el operativo está coordinado con bomberos, personal urbano y agentes de tránsito. Es el tercer año consecutivo de la propuesta, impulsada por el pool de agencias de viaje que opera con cruceros.",
+    "La organización se sostuvo con donaciones y un sorteo solidario con 10 premios. Como no podrán ingresar casa por casa, se pidió a las familias acercar a los niños a los puntos del trayecto: Pujol 1 y 2, avenida del Trabajador, acceso sur, barrio Malvinas y los barrios San Miguel y Perón, con regreso por calle Moreno al muelle. La caravana durará más de seis horas, con cierre estimado entre las 16:30 y las 17.",
+    "El recorrido puede seguirse en papanoeldelturismo.com, que tiene un Santa Tracker en vivo. El pronóstico anuncia 22 grados y la caravana saldrá aunque llueva."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-4.webp",
+   "foto": "fiesta",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/papa-noel-del-turismo-en-puerto-madryn.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429352/politica/corcovado_ocho_anos_construyendo_patrimonio_y_sentido_de_pertenencia",
-  "https://www.diariojornada.com.ar/429350/politica/causa_aonikenk_por_defraudacion_las_penas_van_de_3_a_6_anos",
-  "https://www.diariojornada.com.ar/429357/deportes/olimpia_de_oro_faustino_oro_era_ganador_junto_a_paredes",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-21-3-0-municipio-hara-controles-estrictos-para-combatir-la-venta-de-pirotecnia",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-20-55-0-el-ministerio-de-desarrollo-humano-y-familia-entrego-cajas-navidenas-a-los-canillitas",
-  "https://canal12web.com/los-accidentes-oculares-durante-las-fiestas-se-pueden-evitar-las-claves-para-proteger-la-vision/",
-  "https://canal12web.com/controles-contra-la-pirotecnia-en-chubut-para-navidad-normativas-sanciones-y-canales-de-denuncia/",
-  "https://canal12web.com/la-justicia-extendio-la-prision-preventiva-del-acusado-por-el-homicidio-de-brian-silva/",
-  "https://canal12web.com/abrio-el-mercado-concentrador-de-madryn-mas-productores-venta-directa-y-expectativa-por-los-precios/",
-  "https://cholilaonline.ar/2026/12/rawson-servicio-de-recoleccion-en-las-fiestas.html",
-  "https://cholilaonline.ar/2026/12/pirotecnia-el-municipio-y-autismo-esquel-se-unen-para-fortalecer-la-de-concientizacion-y-disfrutar-unas-fiestas-sin-estruendos.html",
-  "https://cholilaonline.ar/2026/12/esquel-el-municipio-informo-el-esquema-de-recoleccion-de-residuos-durante-las-fiestas.html",
-  "https://cholilaonline.ar/2026/12/tension-en-balcarce-50-furia-contra-bullrich-por-el-senado-y-un-video.html"
+  "https://www.diariojornada.com.ar/429347/politica/torres_entrego_68_viviendas_y_anuncio_otras_160_",
+  "https://www.diariojornada.com.ar/429359/deportes/la_autocritica_de_milito_no_salio_nada_de_lo_que_pretendiamos_y_soy_el_maximo_responsable",
+  "https://www.diariojornada.com.ar/429356/deportes/racing_confirmo_a_guillermo_barros_schelotto_como_dt_por_dos_anos",
+  "https://www.adnsur.com.ar/sociedad/papa-noel-se-subio-al-colectivo-y-repartio-caramelos-por-distintos-puntos-de-comodoro_a6b2be0fb8c4c21c6b465fc08",
+  "https://www.elchubut.com.ar/nota/2026-12-23-15-51-0-se-lanzo-el-campeonato-de-aguas-abiertas-de-playa-union",
+  "https://canal12web.com/usaban-inteligencia-artificial-para-tomar-lineas-telefonicas-y-vaciar-cuentas-de-empresas/",
+  "https://canal12web.com/condenaron-a-cuatro-anos-de-prision-efectiva-por-un-juicio-abreviado-tras-episodios-violentos-en-corcovado/",
+  "https://canal12web.com/cronograma-completo-de-servicios-salud-y-comercios-en-chubut/",
+  "https://cholilaonline.ar/2026/12/puerto-madryn-capacitacion-obligatoria-discapacidad-choferes-transporte-urbano.html",
+  "https://cholilaonline.ar/2026/12/navidad-en-comodoro.html",
+  "https://cholilaonline.ar/2026/12/auditoria-metr-anthropic-controles-agentes-ia-internos.html"
  ]
 }
