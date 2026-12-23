@@ -1,97 +1,82 @@
 {
  "notas": [
   {
-   "id": "pecom-comodoro-exige-salir-ejido-urbano",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio en PECOM",
-   "lugar": "lead",
-   "titulo": "Comodoro ratificó a PECOM el pedido de mudarse fuera del ejido urbano",
-   "bajada": "El intendente Othar Macharashvili reiteró el reclamo a la empresa y anticipó que el mismo criterio se aplicará a futuros depósitos de químicos en la ciudad.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia volvió a pedirle formalmente a PECOM que traslade sus operaciones fuera del ejido urbano, tras el incendio y la contaminación del 2 de diciembre. El planteo se ratificó en una reunión encabezada por el intendente Othar Macharashvili, junto a la secretaria de Gobierno, Jordana Mrla, y el secretario General, Andrés Blanco. Por la compañía participó el gerente de Relaciones Institucionales, Federico Monarca.",
-    "El Ejecutivo local adelantó además que esa postura se extenderá a los proyectos de nuevas plantas de depósito de productos químicos en la ciudad. Los funcionarios repasaron los trabajos hechos desde el incidente, pidieron información actualizada sobre los controles en la costa y el cronograma de las próximas etapas de diagnóstico y remediación, y exigieron a la empresa extremar los cuidados en las tareas en marcha.",
-    "PECOM informó que ya cuenta con todos los resultados de las mediciones iniciadas tras el incidente y que los entregó a la Provincia. El relevamiento incluyó inspecciones submarinas con buzos, muestras en sectores de playa y en el arroyo La Mata, y recorridos aéreos con drones. Los muestreos periódicos continúan y el sector afectado permanece clausurado."
-   ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/23/comodoro-rivadavia-volvio-a-exigir-a-pecom-que-salga-del-ejido-urbano/"
-  },
-  {
-   "id": "atilio-viglione-futbol-5-fiesta-cordillera",
-   "sec": "deportes",
-   "ciudad": "Atilio Viglione",
-   "tema": "Fiesta de la Cordillera",
-   "titulo": "Atilio Viglione tendrá su torneo de fútbol 5 el 9 de enero, con más de $5 millones en premios",
-   "bajada": "La competencia se pasó al sábado y reunirá a más de 20 equipos de la comarca en el marco de la 28.ª Fiesta Provincial de la Cordillera.",
-   "cuerpo": [
-    "El torneo de fútbol 5 al aire libre de Atilio Viglione, paraje ubicado a 35 kilómetros de Río Pico y a 5 de la frontera con Chile, se jugará el sábado 9 de enero de 2027. Originalmente estaba previsto para el viernes 8, pero se postergó un día para que delegaciones y familias rurales puedan viajar sin compromisos laborales. La Fiesta Provincial de la Cordillera, en su 28.ª edición, se hará del 8 al 10 de enero.",
-    "Participarán más de 20 equipos de toda la comarca y la organización confirmó premios por categoría que suman más de cinco millones de pesos en efectivo, distinciones y corderos patagónicos.",
-    "Santiago Solís, que encabeza la organización, dijo que la idea es que sea \"un espacio para encontrarnos, compartir, pasar un buen rato y un buen momento entre todos\"."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-22-20-9-0-bigornia-vivio-su-cierre-de-ano-con-reconocimientos-a-los-mas-destacados"
-  },
-  {
-   "id": "master-ajpp-padel-comodoro-achetta-vivas-machado",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Pádel",
-   "titulo": "Achetta y Vivas Machado ganaron en Comodoro la Final del Master de la AJPP de pádel",
-   "bajada": "Los 16 mejores rankeados del país jugaron por primera vez en la Patagonia, en el predio NG Pádel del Km 17.",
-   "cuerpo": [
-    "Comodoro Rivadavia fue sede de la Final del Master de la Asociación de Jugadores Profesionales de Pádel (AJPP), con los 16 mejores del ranking argentino durante tres días. En la definición, Santiago Achetta y Gonzalo Vivas Machado vencieron a Santiago Frugoni y Matías Del Moral por 6-3 y 6-3.",
-    "En semifinales, Frugoni y Del Moral superaron a Joaquín Leite y Federico Galarza (6-3, 3-6 y 6-3), mientras que Achetta y Vivas Machado se impusieron a Fabricio Peirón y Santiago Rolla (4-6, 7-6 y 6-4).",
-    "José González, de NG Pádel, destacó que es la primera vez que un evento así se hace en la Patagonia y que hubo mucho público. Agradeció la colaboración del Hotel Deportivo, que prestó las tribunas, y de quienes ayudaron a la organización."
-   ],
-   "foto": "tenis",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-22-20-8-0-con-importantes-premios-se-jugara-en-atilio-viglione-un-torneo-de-futbol-5-al-aire-libre"
-  },
-  {
-   "id": "gaiman-reconocio-deportistas-becados-2026",
-   "sec": "deportes",
-   "ciudad": "Gaiman",
-   "tema": "Deporte local",
-   "titulo": "Gaiman reconoció a los cuatro deportistas que tuvieron beca municipal en 2026",
-   "bajada": "El intendente Raúl Ferrero los recibió y anticipó que en febrero se abrirá una nueva convocatoria al programa.",
-   "cuerpo": [
-    "El intendente de Gaiman, Raúl Ferrero, y la directora de Deportes y Recreación, Noelia Bragoli, recibieron a los deportistas que integraron este año el programa municipal de becas: Zoe Franco (tiro), Adriana Millaguala (atletismo), Jonathan Vidal (triatlón) y Benjamín Farías (ciclismo).",
-    "Durante el encuentro contaron sus experiencias, mostraron las medallas obtenidas y repasaron el año. Según se informó, superaron ampliamente los objetivos y la cantidad de competencias previstas en sus proyectos. Les entregaron un presente en reconocimiento.",
-    "En febrero de 2027 se abrirá una nueva convocatoria para acceder a las becas deportivas municipales."
-   ],
-   "foto": "corredores",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-22-20-11-0-gaiman-reconocio-a-los-deportistas-becados-durante-el-2026"
-  },
-  {
-   "id": "trelew-controles-venta-ilegal-pirotecnia",
+   "id": "tercer-p3-orion-base-zar-trelew",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Pirotecnia",
-   "titulo": "Trelew intensificará los controles contra la venta ilegal de pirotecnia",
-   "bajada": "Guardia Urbana e Inspección, junto con la Policía, recorrerán comercios y espacios públicos antes de las Fiestas.",
+   "tema": "Armada",
+   "titulo": "Llegó a la Base Zar de Trelew el tercer P-3 Orion de la Armada",
+   "bajada": "Es la tercera de las cuatro aeronaves incorporadas para reforzar la vigilancia de los espacios marítimos del país.",
    "cuerpo": [
-    "La Municipalidad de Trelew pondrá en marcha operativos para frenar la venta ilegal de pirotecnia. Estarán a cargo de Guardia Urbana y del área de Inspección, con participación de la Policía, e incluirán recorridas preventivas, inspecciones comerciales y tareas de concientización para vecinos y comerciantes.",
-    "La Ordenanza 12056/14 prohíbe en el ejido la tenencia, el acopio, la venta y el uso particular de pirotecnia. El Código de Convivencia de la provincia prevé multas de hasta 12 Unidades de Multa, hasta seis días de trabajo comunitario, arrestos de hasta tres días, decomiso y clausura de comercios por hasta 90 días.",
-    "El Municipio pidió a la comunidad denunciar posibles puntos de venta, ya sea en locales, domicilios o redes sociales, a través de los canales de atención disponibles las 24 horas."
+    "Este martes 22 de diciembre arribó a la Base Almirante Zar, en Trelew, la tercera de las cuatro aeronaves P-3 Orion que incorporó la Armada Argentina.",
+    "Los aviones fortalecen las capacidades de exploración de largo alcance, vigilancia y control de los espacios marítimos de interés nacional."
    ],
-   "foto": "policia",
+   "foto": "avion",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "mar",
+   "origen": "https://www.diariojornada.com.ar/429332/magazine/llego_el_tercer_p3_orion_para_la_base_zar"
+  },
+  {
+   "id": "clima-chubut-ventoso-tormentas-23-diciembre",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Clima",
+   "titulo": "Miércoles ventoso e inestable en Chubut, con tormentas aisladas por la tarde",
+   "bajada": "El Servicio Meteorológico Nacional anticipa ráfagas de hasta 69 km/h y máximas de entre 16 y 26 °C según la región.",
+   "cuerpo": [
+    "El pronóstico para este miércoles 23 de diciembre indica cielo mayormente nublado en la provincia, con probabilidad de lluvias y tormentas aisladas durante la tarde y vientos del oeste.",
+    "En Rawson, Trelew, Gaiman, Dolavon y Puerto Madryn se esperan mínimas de 16 °C y máximas de 26 °C, con ráfagas de hasta 59 km/h. En Comodoro Rivadavia y Rada Tilly las temperaturas oscilarán entre 15 y 24 °C.",
+    "Las temperaturas más bajas serán para Esquel y Trevelin, con entre 8 y 16 °C y ráfagas que podrían llegar a los 69 km/h."
+   ],
+   "foto": "lluvia",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-23-8-30-0-clima-en-chubut-pronostican-fuertes-rafagas-de-viento-y-posibles-tormentas-para-este-miercoles"
+  },
+  {
+   "id": "cortes-luz-comodoro-esquel-23-diciembre",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Cortes de luz",
+   "titulo": "Cortes de luz este miércoles en Comodoro Rivadavia y Esquel",
+   "bajada": "En Comodoro hay un corte programado y una falla imprevista sin hora de reposición; en Esquel habrá una interrupción por poda de 12 a 13:45.",
+   "cuerpo": [
+    "En Comodoro Rivadavia, la SCPL informó un corte programado por mantenimiento que alcanza a los sectores San Martín, Ceferino, José Fuchs, Newbery, 13 de Diciembre y 9 de Julio, con restitución prevista a las 11.",
+    "Además, una falla imprevista dejó sin energía a Los Bretes, Cerro Solo, Abel Amaya, 30 de Octubre, Extensión del 30 de Octubre, Las Américas, Cordón Forestal y sectores de Pueyrredón y Roca. La cooperativa aún no comunicó un horario estimado de normalización.",
+    "En Esquel, la Cooperativa 16 de Octubre realizará entre las 12 y las 13:45 tareas de poda preventiva sobre la línea troncal de media tensión. El corte abarca el área entre las avenidas Alvear y Ameghino, desde avenida Perón hasta la calle Brown.",
+    "Piden a los vecinos evitar estacionar y circular en la zona de trabajo, sobre avenida Perón entre Alvear y Rivadavia."
+   ],
+   "foto": "electricidad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-22-20-7-0-la-pareja-achetta-vivas-machado-gano-la-final-del-master-de-la-ajpp"
+   "origen": "https://cholilaonline.ar/2026/12/scpl-corte-programado-1100-falla-imprevista-comodoro.html"
+  },
+  {
+   "id": "jornada-terapias-integrativas-puerto-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Agenda",
+   "titulo": "Puerto Madryn: jornada de terapias integrativas el domingo 27 en el Teatro La Rosada",
+   "bajada": "Será de 17 a 22:30, con charlas, consultas individuales y actividades vivenciales; la entrada cuesta $10.000.",
+   "cuerpo": [
+    "El Teatro La Rosada (Paulina Escardó 187) será sede el domingo 27 de la Jornada de Terapias Integrativas, pensada como una “pausa activa” en medio del movimiento de fin de año. Sus organizadoras, Nora Fitzner y María del Rosario Ferreira, explicaron que habrá actividades interactivas con profesionales.",
+    "Además de charlas grupales, habrá buffet, patio, música y espacios de atención personalizada con consultas, masajes y prácticas como reflexología. Se sugiere llevar lápiz y papel para las actividades de astrología y tarot astrológico.",
+    "La entrada, de $10.000, incluye todas las charlas y experiencias grupales y se podrá comprar el mismo domingo en la boletería del teatro. Más datos, en las cuentas de Instagram de Teatro La Rosada y Amara Portal del Sol."
+   ],
+   "foto": "teatro",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/jornada-de-terapias-integrativas-en-puerto-madryn-para-cerrar-el-ano-con-una-pausa-consciente/"
   }
  ],
  "descartadas": [
-  "https://canal12web.com/trelew-intensificara-los-controles-para-evitar-la-venta-ilegal-de-pirotecnia/",
-  "https://canal12web.com/torres-entrego-24-viviendas-y-anuncio-la-construccion-de-otras-45-en-el-maiten/",
-  "https://canal12web.com/murio-clint-eastwood-a-los-96-anos-una-leyenda-de-hollywood-que-marco-la-historia-del-cine/",
-  "https://canal12web.com/cielo-nublado-y-posibles-tormentas-asi-estara-el-clima-este-miercoles-en-chubut/",
-  "https://cholilaonline.ar/2026/12/comodoro-miercoles-ventoso-24-grados-tormentas-aisladas-navidad.html",
-  "https://cholilaonline.ar/2026/12/anses-bono-70000-enero-minima-530738.html",
-  "https://cholilaonline.ar/2026/12/dolar-hoy-oficial-blue-mep-ccl-fmi-swap-china.html"
+  "https://www.diariojornada.com.ar/429334/economia/capitanes_pilotos_y_patrones_de_pesca_anunciaron_un_paro_para_los_primeros_dias_de_enero",
+  "https://www.diariojornada.com.ar/429333/espectaculos/murio_jorge_bocacci_el_historico_presentador_de_titanes_en_el_ring",
+  "https://www.elchubut.com.ar/nacionales/2026-12-23-8-57-0-milei-agradecio-a-los-argentinos-por-atravesar-18-meses-dificiles-y-prometio-crecimiento-para-2027-para-2027",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-23-8-28-0-ailen-peralta-y-leonel-riviere-fueron-los-ganadores-del-reality-es-mi-sueno",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-21-3-0-merino-recorrio-independiente-se-reunio-con-directivos-y-analizo-las-necesidades-del-club-y-propuestas-para-este-verano",
+  "https://canal12web.com/santa-cruz-exporto-minerales-por-usd-3-162-millones-entre-enero-y-noviembre-de-2026/",
+  "https://canal12web.com/lazio-derroto-al-inter-de-lautaro-martinez-y-se-quedo-con-la-supercopa-de-italia/",
+  "https://cholilaonline.ar/2026/12/pirotecnia-trelew-operativos-multas-clausuras-90-dias.html",
+  "https://cholilaonline.ar/2026/12/libertadores-sudamericana-2026-reparto-65-millones-futbol-argentino.html"
  ]
 }

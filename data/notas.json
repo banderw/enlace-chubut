@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "jornada-terapias-integrativas-puerto-madryn",
+   "fecha": "2026-12-23T09:06:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: jornada de terapias integrativas el domingo 27 en el Teatro La Rosada",
+   "bajada": "Será de 17 a 22:30, con charlas, consultas individuales y actividades vivenciales; la entrada cuesta $10.000.",
+   "cuerpo": [
+    "El Teatro La Rosada (Paulina Escardó 187) será sede el domingo 27 de la Jornada de Terapias Integrativas, pensada como una “pausa activa” en medio del movimiento de fin de año. Sus organizadoras, Nora Fitzner y María del Rosario Ferreira, explicaron que habrá actividades interactivas con profesionales.",
+    "Además de charlas grupales, habrá buffet, patio, música y espacios de atención personalizada con consultas, masajes y prácticas como reflexología. Se sugiere llevar lápiz y papel para las actividades de astrología y tarot astrológico.",
+    "La entrada, de $10.000, incluye todas las charlas y experiencias grupales y se podrá comprar el mismo domingo en la boletería del teatro. Más datos, en las cuentas de Instagram de Teatro La Rosada y Amara Portal del Sol."
+   ],
+   "arte": "escenario",
+   "tema": "Agenda"
+  },
+  {
+   "id": "cortes-luz-comodoro-esquel-23-diciembre",
+   "fecha": "2026-12-23T09:06:52-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Cortes de luz este miércoles en Comodoro Rivadavia y Esquel",
+   "bajada": "En Comodoro hay un corte programado y una falla imprevista sin hora de reposición; en Esquel habrá una interrupción por poda de 12 a 13:45.",
+   "cuerpo": [
+    "En Comodoro Rivadavia, la SCPL informó un corte programado por mantenimiento que alcanza a los sectores San Martín, Ceferino, José Fuchs, Newbery, 13 de Diciembre y 9 de Julio, con restitución prevista a las 11.",
+    "Además, una falla imprevista dejó sin energía a Los Bretes, Cerro Solo, Abel Amaya, 30 de Octubre, Extensión del 30 de Octubre, Las Américas, Cordón Forestal y sectores de Pueyrredón y Roca. La cooperativa aún no comunicó un horario estimado de normalización.",
+    "En Esquel, la Cooperativa 16 de Octubre realizará entre las 12 y las 13:45 tareas de poda preventiva sobre la línea troncal de media tensión. El corte abarca el área entre las avenidas Alvear y Ameghino, desde avenida Perón hasta la calle Brown.",
+    "Piden a los vecinos evitar estacionar y circular en la zona de trabajo, sobre avenida Perón entre Alvear y Rivadavia."
+   ],
+   "arte": "ciudad",
+   "tema": "Cortes de luz"
+  },
+  {
+   "id": "clima-chubut-ventoso-tormentas-23-diciembre",
+   "fecha": "2026-12-23T09:06:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Miércoles ventoso e inestable en Chubut, con tormentas aisladas por la tarde",
+   "bajada": "El Servicio Meteorológico Nacional anticipa ráfagas de hasta 69 km/h y máximas de entre 16 y 26 °C según la región.",
+   "cuerpo": [
+    "El pronóstico para este miércoles 23 de diciembre indica cielo mayormente nublado en la provincia, con probabilidad de lluvias y tormentas aisladas durante la tarde y vientos del oeste.",
+    "En Rawson, Trelew, Gaiman, Dolavon y Puerto Madryn se esperan mínimas de 16 °C y máximas de 26 °C, con ráfagas de hasta 59 km/h. En Comodoro Rivadavia y Rada Tilly las temperaturas oscilarán entre 15 y 24 °C.",
+    "Las temperaturas más bajas serán para Esquel y Trevelin, con entre 8 y 16 °C y ráfagas que podrían llegar a los 69 km/h."
+   ],
+   "arte": "noche",
+   "tema": "Clima"
+  },
+  {
+   "id": "tercer-p3-orion-base-zar-trelew",
+   "fecha": "2026-12-23T09:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Llegó a la Base Zar de Trelew el tercer P-3 Orion de la Armada",
+   "bajada": "Es la tercera de las cuatro aeronaves incorporadas para reforzar la vigilancia de los espacios marítimos del país.",
+   "cuerpo": [
+    "Este martes 22 de diciembre arribó a la Base Almirante Zar, en Trelew, la tercera de las cuatro aeronaves P-3 Orion que incorporó la Armada Argentina.",
+    "Los aviones fortalecen las capacidades de exploración de largo alcance, vigilancia y control de los espacios marítimos de interés nacional."
+   ],
+   "arte": "mar",
+   "tema": "Armada"
+  },
+  {
    "id": "trelew-controles-venta-ilegal-pirotecnia-2",
    "fecha": "2026-12-23T08:06:59-03:00",
    "sec": "ultimas",
@@ -1312,67 +1372,6 @@
    ],
    "arte": "cancha",
    "tema": "Clubes"
-  },
-  {
-   "id": "corte-agua-zona-1-madryn-22-diciembre",
-   "fecha": "2026-12-22T11:07:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Plan Verano: este martes hay corte de agua en la Zona 1 de Puerto Madryn",
-   "bajada": "Por la alta turbiedad del río Chubut, el servicio se interrumpirá desde las 00 hasta las 24 horas en los sectores A1, B1 y C1 y en varios parques.",
-   "cuerpo": [
-    "Servicoop informó que, debido a los elevados niveles de turbiedad del río Chubut, se activó el cronograma de cortes del Plan Verano. Este martes 22 de diciembre le toca a la Zona 1 de Puerto Madryn.",
-    "El abastecimiento estará interrumpido desde las 00 hasta las 24 horas. La zona comprende los sectores A1, B1 y C1, además de los parques Industrial, Pesquero y Conexo y la etapa 1 de El Doradillo.",
-    "Desde la cooperativa pidieron a los usuarios un uso extremadamente responsable del agua, para acelerar la recuperación de los niveles de reserva."
-   ],
-   "arte": "mar",
-   "tema": "Agua"
-  },
-  {
-   "id": "papa-noel-plaza-independencia-trelew",
-   "fecha": "2026-12-22T11:07:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Papá Noel llega esta noche a la Plaza Independencia de Trelew con shows y sorteos",
-   "bajada": "La Municipalidad invita a las familias desde las 20 a una celebración navideña con espectáculos en vivo y sorteos de bicicletas, parlantes y juguetes.",
-   "cuerpo": [
-    "La Municipalidad de Trelew convoca a toda la comunidad a una noche en familia, en vísperas de la Navidad, en la Plaza Independencia. La cita es este martes 22 de diciembre, desde las 20.",
-    "La propuesta incluye espectáculos artísticos en vivo y sorteos de bicicletas, parlantes y numerosos juguetes.",
-    "El momento más esperado será la llegada de Papá Noel, que compartirá con los más chicos y sus familias la ilusión de estas fiestas. Desde el Municipio buscan generar un espacio de encuentro y recreación en el corazón de la ciudad."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
-  },
-  {
-   "id": "fita-formula-luque-bowen-camioneros",
-   "fecha": "2026-12-22T10:07:18-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Fita confirmó la fórmula Luque-Bowen y la incorporación de Camioneros a Unidos por Chubut",
-   "bajada": "El presidente del PJ provincial dijo que el frente reunió a casi todos los partidos del armado anterior y que ahora se definirán las candidaturas municipales.",
-   "cuerpo": [
-    "El presidente del Partido Justicialista del Chubut y diputado, Gustavo Fita, confirmó que ya está conformada la fórmula de Juan Pablo Luque y Dante Bowen para la Gobernación en las elecciones del 21 de marzo de 2027. También anunció que Camioneros se suma al frente Unidos por Chubut.",
-    "La alianza está integrada por Chubut Somos Todos, el Partido de la Cultura, Educación y Trabajo, el Partido Justicialista, el Partido Renovador, el Partido de la Victoria y el Partido del Trabajo y del Pueblo.",
-    "El próximo paso será ordenar las candidaturas en las distintas localidades. Fita explicó que funcionará una mesa de acción política ampliada, con las autoridades del PJ y los representantes de los partidos del frente, y que en algunos lugares hay dos o tres precandidatos con los que se buscan coincidencias. «Tiene que ver con un proyecto colectivo», sostuvo."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "beliz-brindis-gremios-madryn-sastre",
-   "fecha": "2026-12-22T10:07:17-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Béliz y Sastre brindaron con 15 organizaciones sindicales en Puerto Madryn y hablaron de un frente amplio",
-   "bajada": "El encuentro de fin de año se hizo en el camping del Sindicato de Empleados de Comercio y reunió a dirigentes gremiales del movimiento obrero.",
-   "cuerpo": [
-    "Alfredo Béliz encabezó este lunes un brindis de fin de año en el Camping del Sindicato de Empleados de Comercio de Puerto Madryn, con la presencia del intendente Gustavo Sastre y representantes de 15 organizaciones sindicales.",
-    "Béliz destacó la importancia de sostener la unidad sindical para defender los derechos conquistados y las fuentes de trabajo. «Los trabajadores necesitan respuestas concretas, empleo, mejores salarios y oportunidades», dijo, y planteó la construcción de un frente amplio donde el movimiento sindical tenga protagonismo.",
-    "Sastre, por su parte, afirmó que son «parte de un gran frente electoral que contará con nombres de varios partidos» y que, como justicialistas, son una parte importante de ese espacio."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-21-20-46-0-trelew-vivio-un-fin-de-semana-de-actividad-comercial-espectaculos-y-premios-con-la-noche-de-los-comercios"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
