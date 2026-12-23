@@ -1,72 +1,20 @@
-{
- "notas": [
-  {
-   "id": "madryn-plan-turistico-10-anos",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Verano en Madryn",
-   "titulo": "Puerto Madryn diseña un plan turístico a 10 años para sostener la actividad todo el año",
-   "bajada": "La secretaria de Turismo, Cecilia Pavia, explicó que la estrategia busca reducir la dependencia de las temporadas tradicionales y diversificar la oferta.",
-   "cuerpo": [
-    "Puerto Madryn empezó a delinear una estrategia turística con horizonte a 10 años, con el objetivo de consolidar el movimiento durante todo el calendario y ampliar la propuesta para captar nuevos segmentos de visitantes.",
-    "La secretaria de Turismo, Cecilia Pavia, explicó que el plan se elaboró junto a distintos sectores de la comunidad: incluyó dos talleres presenciales y entrevistas a referentes locales, con participación del ámbito científico, educativo, comercial y productivo. Además de la visión a largo plazo, fija objetivos intermedios para los próximos cuatro o cinco años.",
-    "Según la funcionaria, la ciudad tiene una identidad turística consolidada en torno a la naturaleza y las playas, pero hace falta diversificar productos. El plan apunta a fortalecer el turismo deportivo, el de reuniones, las bodas y las propuestas para quienes viajan con mascotas, con foco en los períodos de menor actividad y sin descuidar la temporada de ballenas y el verano.",
-    "Pavia aclaró que, por ahora, el plan no establece una meta porcentual de ocupación hotelera."
-   ],
-   "foto": "mar",
-   "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "origen": "https://canal12web.com/puerto-madryn-presento-su-plan-turistico-a-10-anos-buscan-atraer-visitantes-durante-todo-el-ano/"
-  },
-  {
-   "id": "comodoro-motociclista-camion-ruta-3",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Comodoro",
-   "titulo": "Comodoro: un motociclista fue hospitalizado tras chocar contra un camión en la Ruta 3",
-   "bajada": "El siniestro ocurrió cerca del Predio Ferial; el hombre se quejaba de dolor en una pierna y fue trasladado al Hospital Regional.",
-   "cuerpo": [
-    "Un motociclista resultó herido este martes al impactar contra la parte trasera de un camión sobre la Ruta 3, en inmediaciones del Predio Ferial de Comodoro Rivadavia.",
-    "Según se informó, el conductor perdió el control de la moto y embistió al rodado de mayor porte. El hombre manifestó dolor en la pierna izquierda y recibió asistencia en el lugar.",
-    "Personal de emergencias lo trasladó al Hospital Regional para realizarle estudios. En paralelo, la Policía trabajó en la escena para establecer la mecánica y las causas del choque."
-   ],
-   "foto": "policia",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429339/policiales/un_motociclista_hospitalizado_tras_chocar_contra_un_camion"
-  },
-  {
-   "id": "comodoro-choque-camionetas-dorrego-urquiza",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Comodoro",
-   "titulo": "Comodoro: fuerte choque entre dos camionetas en pleno centro dejó una mujer con golpes",
-   "bajada": "El accidente ocurrió en Dorrego y Urquiza; según trascendió, no se habría respetado la prioridad de paso.",
-   "cuerpo": [
-    "Dos camionetas chocaron con fuerza durante la tarde de este martes en la esquina de Dorrego y Urquiza, en el centro de Comodoro Rivadavia. Intervinieron la Comisaría Primera, Tránsito Municipal y Defensa Civil.",
-    "Según trascendió, el choque se habría originado por no respetar la prioridad de paso. Tránsito comprobó que uno de los conductores tenía la licencia vencida y labró el acta correspondiente.",
-    "En la camioneta más dañada viajaba una mujer mayor que recibió golpes. Una ambulancia la asistió y, como estaba estable, no necesitó traslado. El vehículo perdió una cubierta trasera y quedó en el lugar a la espera de la grúa del seguro."
-   ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/429337/policiales/fuerte_choque_entre_dos_camionetas_dejo_una_mujer_herida"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429336/policiales/la_diputada_karina_otero_volco_cerca_de_el_maiten",
-  "https://www.diariojornada.com.ar/429335/internacional/supernino_tragico_al_menos_23_personas_muertas_tras_alud",
-  "https://www.adnsur.com.ar/nam/la-salsa-para-acompanar-carnes-que-lleva-tus-platos-a-otro-nivel_a6b12accefb2f2a8cca462612",
-  "https://www.elchubut.com.ar/trelew/2026-12-23-9-15-0-llego-a-trelew-el-tercer-avion-p-3-orion-que-incorporara-la-armada-argentina",
-  "https://www.elchubut.com.ar/historias/2026-12-23-9-43-0-una-luna-extraordinaria-sobre-la-patagonia",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-23-0-20-0-netflix-anuncia-como-perderlo-todo-la-serie-colombiana-sobre-una-vida-al-borde-del-derrumbe",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-20-56-0-sofia-ailen-rabey-haro-es-tecnica-bioquimica",
-  "https://canal12web.com/volco-la-diputada-provincial-karina-otero-cerca-de-el-maiten/",
-  "https://canal12web.com/caso-joanne-young-seis-hombres-condenados-por-los-abusos-sexuales-organizados-por-su-exmarido/",
-  "https://canal12web.com/hilli-episeyo-plataforma-para-seguir-el-viaje-a-rio-negro-el-buque-de-licuefaccion/",
-  "https://cholilaonline.ar/2026/12/corte-luz-esquel-hoy-1200-1345-media-tension.html",
-  "https://cholilaonline.ar/2026/12/paquete-explosivo-a-horacio-marin-un-detenido-y-allanamiento-clave.html",
-  "https://cholilaonline.ar/2026/12/combustibles-gobierno-freno-suba-impuestos-enero.html",
-  "https://cholilaonline.ar/2026/12/memoria-gestion-2026-legislatura-chubut-101-leyes-parque-solar.html"
- ]
-}
+{"notas":[
+{"id":"lago-puelo-condena-14-anos-violencia-genero","sec":"policiales","ciudad":"Lago Puelo","tema":"Juicio por jurados","lugar":"lead","titulo":"Lago Puelo: condenan a 14 años de prisión efectiva a un hombre por violencia de género y abuso sexual","bajada":"Un jurado popular lo había declarado culpable por unanimidad. El juez Carlos Richeri fijó la pena este miércoles y ordenó su inscripción en los registros de ofensores sexuales y de ADN.","cuerpo":["El juez penal Carlos Richeri leyó este miércoles la sentencia contra un hombre, culpable de ocho episodios ocurridos entre diciembre de 2023 y junio de 2025 contra su expareja, en el marco de una relación atravesada por la violencia de género. La pena es de 14 años de prisión de cumplimiento efectivo.","El jurado popular lo halló autor de abuso sexual con acceso carnal, abuso sexual simple, privación ilegal de la libertad agravada en dos oportunidades, lesiones leves doblemente agravadas por el vínculo y la violencia de género, violación de domicilio, desobediencia a órdenes judiciales de restricción y daño. En cambio, fue declarado no culpable de tres hechos de desobediencia.","Al fundamentar la pena, el magistrado consideró decisivo el contexto de violencia de género como agravante. Citó informes del Cuerpo Interdisciplinario Forense, que advirtieron mecanismos de coerción y una marcada asimetría de poder que le impedía a la víctima poner límites: “Los abusos y los encierros fueron, en ese marco, una manera de imponer su voluntad sobre las decisiones de ella, y eso los vuelve más graves”.","La sentencia también dispuso la inscripción del condenado en los registros de ofensores sexuales y de ADN, medidas que se cumplirán cuando el fallo quede firme."],"foto":"justicia","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-23-10-37-0-lago-puelo-condenan-a-14-anos-de-prision-a-un-hombre-por-abusar-y-privar-de-su-libertad-a-su-ex-pareja"},
+{"id":"mercado-cultural-madryn-10-anos-feria-navidena","sec":"ultimas","ciudad":"Puerto Madryn","tema":"Cultura Madryn","lugar":"lado","titulo":"El Mercado Cultural de Puerto Madryn cumplió 10 años y sigue con su feria navideña hasta el 24","bajada":"El proyecto nació en diciembre de 2016 y lo celebró con artistas locales junto al Monumento a los Pioneros de la Actividad Subacuática.","cuerpo":["El Mercado Cultural de Puerto Madryn festejó sus diez años con una jornada que reunió a artistas de distintas disciplinas. La propuesta, que impulsa la Municipalidad a través de la Subsecretaría de Cultura, busca acompañar a trabajadores de la cultura, artesanos, diseñadores y emprendedores creativos.","El proyecto se organiza en tres líneas: el Mercado de Oficios Culturales, donde circulan bienes de artes visuales, diseño, sector editorial y artesanías; la Usina de Ideas, para compartir experiencias de gestión cultural; y el Laboratorio Creativo, dedicado a la experimentación y las capacitaciones durante el año.","Como parte de los festejos, desde el sábado 19 funciona la Feria Navideña en el playón de Roque Sáenz Peña y avenida Roca. Estará abierta hasta el jueves 24 de diciembre y permite a vecinos y turistas conocer y comprar las creaciones de productores y artesanos locales."],"foto":"fiesta","arte":"escenario","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://canal12web.com/el-mercado-cultural-de-puerto-madryn-celebro-sus-10-anos-con-artistas-locales-y-una-feria-navidena/"},
+{"id":"comodoro-recoleccion-residuos-navidad-ano-nuevo","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Navidad","lugar":"lado","titulo":"Comodoro: cómo será la recolección de residuos el 24, 25 y 31 de diciembre y el 1 de enero","bajada":"El 25 de diciembre y el 1 de enero no habrá barrido ni recolección. Los días 24 y 31 los horarios se adelantan.","cuerpo":["La Municipalidad de Comodoro Rivadavia informó el cronograma de recolección de residuos domiciliarios y barrido para las fiestas. Los jueves 24 y 31 de diciembre habrá cambios de horario: por la mañana el servicio funcionará hasta las 12 en los barrios de las zonas sur, centro y norte.","Los turnos vespertino y nocturno se adelantan y trabajarán de 12 a 17 y de 17 a 21 horas, respectivamente. En cambio, el viernes 25 de diciembre y el viernes 1 de enero, por ser feriados, no habrá barrido ni recolección.","Se pidió a los vecinos respetar los días y horarios de cada zona y no sacar los residuos cuando el servicio no esté operativo. La instalación de bateas comunitarias y la erradicación de microbasurales se harán con normalidad los jueves. Para consultas, el teléfono es 297 4473323."],"foto":"limpieza","arte":"ciudad","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","origen":"https://www.diariojornada.com.ar/429338/magazine/urbana_comunica"},
+{"id":"biblioteca-agustin-alvarez-trelew-cierre-refacciones","sec":"ultimas","ciudad":"Trelew","tema":"Cultura Trelew","titulo":"La Biblioteca Agustín Álvarez de Trelew cerrará hasta febrero por refacciones","bajada":"Las obras incluyen una nueva sala de digitalización. La reapertura está prevista para el lunes 15 de febrero.","cuerpo":["La Biblioteca Agustín Álvarez de Trelew cerrará durante el receso de verano para hacer refacciones internas. Su administradora, Ángeles Terradillos, explicó que el último día de atención será este martes hasta las 18:30 y que reabrirá el lunes 15 de febrero. Habitualmente cierra en enero, pero este año la pausa se extiende por las obras.","El principal proyecto es una nueva sala de digitalización: hoy la biblioteca tiene un solo escáner en funcionamiento, lo que vuelve lento el proceso, y otro equipo guardado que no se usaba por falta de espacio.","La obra se financiará con fondos propios, reunidos en el remate de libros de agosto. “Fue con fondos propios que nos ayudó la gente y no con ningún subsidio”, destacó Terradillos, y agregó que 2026 fue un año de mucho movimiento, con jóvenes y chicos de vuelta en la sala."],"foto":"edificio","arte":"escuela","origen":"https://canal12web.com/la-biblioteca-agustin-alvarez-cerrara-hasta-febrero-por-refacciones-internas/"},
+{"id":"capip-balance-2026-pesca-dialogo-estiba","sec":"politica","ciudad":"Rawson","tema":"Pesca","titulo":"CAPIP hizo un balance de 2026 en la pesca y pidió seguir dialogando con la estiba","bajada":"Su titular consideró que fue un año dinámico, destacó la recuperación de la merluza y pidió optimismo ante el debate por la cuotificación.","cuerpo":["El titular de la CAPIP, De la Fuente, definió 2026 como “un año muy dinámico, con muchos desafíos y algunos logros” y valoró el movimiento sostenido en el puerto de Rawson y en las plantas procesadoras.","Sobre el conflicto paritario con el sindicato de la estiba, aclaró que la cámara no integra esa negociación, pero consideró que “algunos incrementos que están reclamando hoy no son viables” y que “todos tendrán que poner un poco”. Pidió preservar la paz social tras las Fiestas.","En lo comercial, destacó la recuperación de la merluza y señaló que las irregularidades en la captura de calamar gigante en el Pacífico abren una ventana para el calamar argentino en Asia. Sobre la cuotificación de la merluza común, que el Consejo Federal Pesquero retomará a fines de enero, dijo que “el caladero está sano y hay que optimizarlo con sustentabilidad” y que hay que mirarlo con optimismo."],"foto":"pesca","arte":"mar","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","origen":"https://cholilaonline.ar/2026/12/pesca-en-chubut-balance-2026-de-capip-y-pedido-de-dialogo-en-rawson.html"},
+{"id":"madryn-monopatin-atropellada-centro","sec":"policiales","ciudad":"Puerto Madryn","tema":"Tránsito Madryn","titulo":"Puerto Madryn: una joven en monopatín fue atropellada por un auto en el centro","bajada":"El choque ocurrió minutos antes de las 10, en San Martín e Yrigoyen. Fue trasladada al Hospital Ísola con golpes.","cuerpo":["Una joven que circulaba en monopatín fue atropellada por un Fiat Uno este miércoles, poco antes de las 10, en la intersección de San Martín e Yrigoyen, en pleno centro de Puerto Madryn.","Personal de Tránsito municipal la asistió hasta que llegó una ambulancia. La joven estaba consciente y tenía algunos golpes, aunque en una primera evaluación su estado no era grave. Fue llevada al Hospital Andrés Ísola para evaluar sus lesiones."],"foto":"transito","arte":"ciudad","origen":"https://canal12web.com/una-joven-que-iba-en-monopatin-fue-atropellada-por-un-auto-en-pleno-de-centro-de-madryn/"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/429341/policiales/robaron_un_utilitario_cargado_de_mercaderia_frente_a_una_distribuidora",
+"https://www.diariojornada.com.ar/429342/policiales/sofocaron_un_incendio_de_pastizales_frente_al_hospital_regional",
+"https://www.diariojornada.com.ar/429340/policiales/se_incendio_una_vivienda_en_el_barrio_malvinas",
+"https://www.elchubut.com.ar/policiales/2026-12-23-10-8-0-robo-una-puerta-de-un-taller-en-comodoro-y-lo-detuvieron-cuando-intentaba-escapar",
+"https://www.elchubut.com.ar/policiales/2026-12-23-10-17-0-encontraron-a-una-persona-fallecida-en-una-vivienda-de-trelew-llevaba-varios-dias-sin-vida",
+"https://www.elchubut.com.ar/rawson/2026-12-22-20-48-0-la-municipalidad-y-la-udc-proyectan-practicas-y-capacitaciones",
+"https://canal12web.com/chubut-robo-la-puerta-de-un-taller-y-termino-detenido/",
+"https://cholilaonline.ar/2026/12/armada-argentina-tercer-p3-orion-trelew-control-maritimo.html",
+"https://cholilaonline.ar/2026/12/mercado-cultural-de-puerto-madryn-10-anos-y-feria-hasta-el-24.html",
+"https://cholilaonline.ar/2026/12/terapias-integrativas-en-puerto-madryn-yoga-sonido-y-bienestar-este-domingo.html"
+]}
