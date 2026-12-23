@@ -1,118 +1,21 @@
-{
- "notas": [
-  {
-   "id": "trelew-68-viviendas-educacion",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Viviendas",
-   "titulo": "Torres entregó 68 viviendas a trabajadores de la Educación en Trelew",
-   "bajada": "El gobernador encabezó el acto en el barrio ex Pro.Cre.Ar. junto al ministro José Luis Punta y el intendente Gerardo Merino.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres entregó este miércoles por la mañana 68 viviendas destinadas a trabajadores de la Educación, en el barrio ex Pro.Cre.Ar. de Trelew. Participaron el ministro de Educación, José Luis Punta, y el intendente Gerardo Merino.",
-    "Del acto también tomaron parte funcionarios provinciales y municipales, concejales y representantes sindicales, que acompañaron la adjudicación de las unidades al personal del sistema educativo.",
-    "Se trata de una obra de origen nacional que fue terminada por el Gobierno del Chubut, en un trabajo conjunto con la Municipalidad de Trelew. Con la entrega, 68 familias pasarán las Fiestas en su casa propia."
-   ],
-   "foto": "barrio",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "lugar": "lado",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-23-12-19-0-el-gobernador-ignacio-torres-entrego-68-viviendas-a-trabajadores-de-la-educacion-de-trelew"
-  },
-  {
-   "id": "hospital-regional-comodoro-ascensor",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Salud",
-   "titulo": "El Hospital Regional de Comodoro volvió a tener un ascensor tras más de 16 años",
-   "bajada": "La obra demandó una inversión de 250 millones de pesos y la hizo una empresa chubutense.",
-   "cuerpo": [
-    "El Hospital Regional de Comodoro Rivadavia puso nuevamente en funcionamiento uno de sus ascensores principales, que llevaba más de 16 años fuera de servicio a raíz de un accidente. El ministro de Salud, Sergio Wisky, destacó el valor simbólico y práctico de la obra, ejecutada junto al área de Recursos Físicos de la provincia, con una inversión de 250 millones de pesos.",
-    "Wisky recordó que durante años trabajadores, pacientes, familiares e integrantes de las Damas de Rosa debieron subir y bajar escaleras todos los días. \"Cada paso que uno da de más en el trabajo es un minuto que uno pierde para seguir trabajando en cosas de alto impacto\", señaló.",
-    "El ministro indicó que la obra la hizo una empresa de Chubut, que también será contratada para intervenir ascensores en Esquel, y adelantó que ya se trabaja en sumar un segundo equipo, de mayor capacidad: será para 2.000 kilos y se detendrá si la carga supera los 1.000 kilos.",
-    "En su balance de fin de año, Wisky afirmó que Chubut quedó segunda a nivel nacional en la baja de la mortalidad infantil, detrás de Tierra del Fuego y por encima de la Ciudad de Buenos Aires."
-   ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429345/magazine/inauguraron_un_ascensor_que_llevaba_mas_de_16_anos_fuera_de_servicio"
-  },
-  {
-   "id": "deportivo-madryn-reformas-abel-sastre",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn analiza reformas en el Abel Sastre antes de su debut en Primera",
-   "bajada": "La primera obra en carpeta es la ampliación de los vestuarios, que la dirigencia quiere empezar en los próximos días.",
-   "cuerpo": [
-    "La dirigencia de Deportivo Madryn analiza una serie de reformas en el estadio Abel Sastre para adecuarlo a las exigencias de la Primera División. La primera obra en carpeta es la ampliación de los vestuarios, que se pretende comenzar en los próximos días.",
-    "El debut está marcado para el 24 de enero, cuando Independiente de Avellaneda visite Puerto Madryn, por lo que el margen para trabajar es corto y la idea es avanzar lo máximo posible antes del inicio del campeonato.",
-    "También se evalúan cambios en los accesos y nuevos espacios para la prensa, ya que llegarán numerosos medios de distintos puntos del país. A más largo plazo, el club tiene en el horizonte una futura ampliación del estadio."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-23-12-34-0-habra-reformas-en-el-abel-sastre"
-  },
-  {
-   "id": "esquel-residuos-fiestas",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Fiestas",
-   "titulo": "Esquel: cómo será la recolección de residuos en Navidad y Año Nuevo",
-   "bajada": "El 24 y el 26 se priorizará el centro y el jueves 25 no habrá recolección; la planta recibirá residuos el 25 y el 1 de enero.",
-   "cuerpo": [
-    "La gerente de GIRSU de la Municipalidad de Esquel, Mariana López Rey, explicó que el servicio funcionará con un esquema reducido durante las fiestas. El 24 y el 26 de diciembre se priorizará la zona céntrica, de mayor actividad comercial y gastronómica, y el jueves 25 no habrá recolección de ningún tipo.",
-    "Para Año Nuevo se prevé un esquema similar, con prioridad para el centro y los puntos limpios. La cobertura dependerá de cuántos trabajadores puedan presentarse. Advirtieron que después de los feriados el servicio podría demorar entre tres y cinco días en normalizarse.",
-    "Pidieron mantener la separación domiciliaria, guardar en casa los materiales inorgánicos limpios hasta que corresponda su recolección y evitar sacar residuos voluminosos o hacer limpiezas generales de patios.",
-    "La planta de residuos recibirá materiales el 25 de diciembre y el 1 de enero. Durante el verano funciona los sábados y domingos de 9 a 20, con ingreso por el sector de serenos."
-   ],
-   "foto": "limpieza",
-   "arte": "cordillera",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-23-12-58-0-como-funcionara-la-recoleccion-de-residuos-en-esquel-durante-las-fiestas"
-  },
-  {
-   "id": "alerta-viento-nochebuena-chubut",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Clima",
-   "titulo": "Alerta amarilla por viento en Chubut para la tarde de Nochebuena",
-   "bajada": "El SMN anticipó ráfagas que podrían superar los 90 km/h; además hay alerta por lluvias en la cordillera.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional emitió una alerta amarilla por vientos para amplias zonas de Chubut durante la tarde del jueves 24 de diciembre. Soplarán del oeste, con velocidades sostenidas de entre 40 y 60 km/h y ráfagas que podrían superar los 90 km/h. Recomendó extremar precauciones en actividades al aire libre y al circular por rutas.",
-    "Hay una segunda advertencia amarilla, por lluvias, para sectores de la cordillera: Cushamen, Languiñeo, Futaleufú y Tehuelches. Se esperan acumulados de entre 15 y 40 milímetros, con valores mayores en forma puntual, desde la tarde del jueves hasta la noche.",
-    "Luego de ese día el viento continuaría, pero sin alerta vigente por ese fenómeno."
-   ],
-   "foto": "lluvia",
-   "arte": "meseta",
-   "origen": "https://canal12web.com/parte-de-chubut-tendra-una-nochebuena-con-fuertes-vientos-las-rafagas-podrian-superar-los-90-km-h/"
-  },
-  {
-   "id": "colectivos-madryn-trelew-fiestas",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Fiestas",
-   "titulo": "Colectivos entre Madryn y Trelew: frecuencias reducidas el 24 y el 31 de diciembre",
-   "bajada": "Los feriados del 25 de diciembre y el 1 de enero tendrán un esquema especial, todavía a confirmar.",
-   "cuerpo": [
-    "Los servicios interurbanos entre Puerto Madryn y Trelew tendrán cambios en Navidad y Año Nuevo. Alejandro Mercado, empleado de las boleterías de 28 de Julio y Mar y Valle en la Terminal de Puerto Madryn, explicó que el 24 y el 31 de diciembre los colectivos circularán con normalidad por la mañana, cada 45 minutos.",
-    "Por la tarde las salidas serán cada una hora y luego volverán a la frecuencia de 45 minutos hasta el último servicio, a las 21.",
-    "Para el 25 de diciembre y el 1 de enero el esquema definitivo aún no estaba confirmado, pero según lo hecho en años anteriores los primeros servicios saldrían alrededor de las 7, con frecuencia de 45 minutos. Los servicios a Puerto Pirámides no tendrán cambios; los regresos son a las 13 de lunes a viernes y a las 17 todos los días.",
-    "Mercado contó que por ahora viajan unos 10 pasajeros por servicio hacia Pirámides, menos de lo esperado, y confió en que la demanda suba la semana próxima."
-   ],
-   "foto": "colectivo",
-   "arte": "ruta",
-   "origen": "https://canal12web.com/como-funcionaran-los-colectivos-entre-madryn-y-trelew-durante-navidad-y-ano-nuevo/"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429346/magazine/la_cooperativa_no_atendera_al_publico_el_24_ni_el_25",
-  "https://www.diariojornada.com.ar/429348/policiales/salio_en_defensa_de_una_perra_que_era_golpeada_y_lo_golpean_con_un_arma",
-  "https://www.opisantacruz.com.ar/2026/12/23/un-alud-de-lodo-dejo-al-menos-23-muertos-en-el-sur-de-peru/",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-23-12-19-0-hbo-max-lanzo-el-trailer-de-la-tercera-temporada-de-la-serie-dramatica-the-pitt",
-  "https://canal12web.com/brutal-ataque-en-madryn-gatillo-dos-veces-contra-un-hombre-y-no-salieron-los-disparos/",
-  "https://cholilaonline.ar/2026/12/gerardo-merino-club-huracan-trelew-proyectos-infraestructura.html",
-  "https://cholilaonline.ar/2026/12/horario-del-puesto-de-control-y-abasto-de-trelew-durante-las-fiestas.html",
-  "https://cholilaonline.ar/2026/12/accidente-en-puerto-madryn-un-auto-atropello-a-una-joven-en-monopatin.html",
-  "https://cholilaonline.ar/2026/12/estafas-virtuales-chubut-medidas-bcra-bancos-billeteras.html"
- ]
-}
+{"notas":[
+{"id":"madryn-operativo-navidad-alcoholemia","sec":"policiales","ciudad":"Puerto Madryn","tema":"Navidad","titulo":"Puerto Madryn: operativo de controles y alcoholemia por Navidad y el fin de semana largo","bajada":"El Municipio, la Policía y la Agencia Nacional de Seguridad Vial desplegarán personal desde la madrugada del 25 de diciembre.","cuerpo":["El Municipio de Puerto Madryn, la Policía y la Agencia Nacional de Seguridad Vial armaron un cronograma de trabajo para las fiestas. El despliegue comenzará en las primeras horas del 25 de diciembre y se extenderá durante el fin de semana largo, con foco en los controles de alcoholemia.","Luis Báez, subsecretario de Prevención y Protección Ciudadana, explicó que después de la medianoche habrá personal policial y municipal sobre el Boulevard Brown, y que con el correr de las horas se irán sumando agentes y zonas de control, no solo en el centro.","El operativo seguirá durante la mañana y la tarde del 25, por la afluencia de gente hacia Playa Paraná y El Doradillo. Habrá coordinación entre la Agencia Provincial de Seguridad Vial, la Nacional y Tránsito municipal para ordenar el flujo vehicular.","Báez remarcó que se pondrá énfasis en la ruta 42, camino a El Doradillo, donde se espera mayor circulación, con \"presencia efectiva\" para controlar los excesos de velocidad."],"foto":"transito","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"noche","origen":"https://www.diariojornada.com.ar/429355/policiales/fuerte_operativo_para_navidad_alcoholemias_y_controles_en_rutas"},
+{"id":"madryn-mercado-concentrador-inauguracion","sec":"ultimas","ciudad":"Puerto Madryn","tema":"Mercado Concentrador","titulo":"Puerto Madryn: abrió el Mercado Concentrador, con más de 130 puestos de frutas y verduras","bajada":"Funciona sobre la Ruta Nacional 1, en la zona norte, con venta mayorista de lunes a sábados.","cuerpo":["Quedó inaugurado en Puerto Madryn el Mercado Concentrador, ubicado en la zona norte de la ciudad sobre la Ruta Nacional 1. El predio cuenta con dos galpones y capacidad para más de 130 puestos de frutas y verduras.","Adolfo Correa, propietario del espacio, explicó que atenderá de 4 de la mañana a 12 del mediodía, de lunes a sábado, con venta por bulto. Los sábados, de 10 a 14, abrirá también para que la comunidad compre por kilo. Cada operador fijará sus propios precios.","Correa destacó que la apertura se logró en apenas 20 días gracias a la disposición de las autoridades y de las partes involucradas. A futuro, adelantó, la idea es sumar otro galpón para vender carne, pollo y lácteos, de modo que no se mezclen productos incompatibles."],"foto":"comercio","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","arte":"ciudad","origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-23-14-0-0-el-mercado-concentrador-abrio-finalmente-sus-puertas"},
+{"id":"esquel-caf-cierre-ano-techo-tejo","sec":"ultimas","ciudad":"Esquel","tema":"Adultos mayores","titulo":"Esquel: Taccetta anunció el techo de la cancha de tejo del CAF en el cierre de año de adultos mayores","bajada":"El intendente participó de la cena de fin de año en el Gimnasio Municipal y confirmó la obra para las instalaciones del Centro de Atención Familiar.","cuerpo":["El intendente de Esquel, Matías Taccetta, participó del encuentro de cierre de año de los adultos mayores que asisten al Centro de Atención Familiar (CAF). La jornada incluyó actividades recreativas y una cena de celebración en el Gimnasio Municipal.","Taccetta compartió la velada con los asistentes, felicitó a los participantes por su compromiso y destacó el trabajo que realizan durante el año. Lo acompañaron la secretaria de Desarrollo Humano, Salud y Hábitat, Fabiana Vázquez, y la coordinadora de Tercera Edad, Asucena Sambueza.","En ese marco, anunció que próximamente comenzará la construcción del techo para la cancha de tejo del CAF, una obra que permitirá usar las instalaciones durante todo el año en mejores condiciones."],"foto":"mayores","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"ciudad","origen":"https://www.elchubut.com.ar/esquel/2026-12-23-14-0-0-taccetta-acompano-el-cierre-de-ano-de-los-adultos-mayores-del-caf"},
+{"id":"deportivo-madryn-bajas-plantel-2027","sec":"deportes","ciudad":"Puerto Madryn","tema":"Deportivo Madryn","titulo":"Deportivo Madryn: diez futbolistas no continuarían en el plantel que irá a Primera","bajada":"El club define bajas y refuerzos para su estreno en la Liga Profesional; la pretemporada arranca el 4 de enero.","cuerpo":["Deportivo Madryn empezó a armar el plantel para su primera temporada en la Liga Profesional tras el histórico ascenso. La dirigencia busca mantener una buena base del equipo y, a la vez, definir bajas y posibles refuerzos.","Aunque no hay comunicación oficial del club, en principio no continuarían diez jugadores: Matías Montero, Lucas Toffoletti, Nicolás Ortiz, Thiago Yossen, Franco Godoy Milessi, Álvaro Dionisio, Yamil García, Estanislao Jara, Ezequiel Montagna y Nicolás Servetto. La lista podría cambiar en las próximas semanas.","El plantel volverá a entrenarse el 4 de enero, con el inicio de la pretemporada. El primer compromiso oficial en Primera será el 24 de enero, en el estadio Abel Sastre, frente a Independiente de Avellaneda."],"foto":"futbol","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","arte":"cancha","origen":"https://www.diariojornada.com.ar/429349/deportes/los_diez_futbolistas_que_no_continuarian_en_madryn"},
+{"id":"chubut-bcra-medidas-antifraude","sec":"ultimas","ciudad":"Provincia","tema":"Estafas virtuales","titulo":"Chubut informa las nuevas medidas del Banco Central para prevenir estafas virtuales","bajada":"La Comunicación A 8471 obliga a bancos y billeteras virtuales a tener programas antifraude.","cuerpo":["El Gobierno del Chubut, a través de la Secretaría de Trabajo y Defensa del Consumidor, informó las nuevas disposiciones del Banco Central para reforzar la prevención de fraudes en operaciones bancarias y digitales, enmarcadas en la Comunicación A 8471.","Desde el 1 de diciembre de 2026 los bancos deben contar con un programa antifraude formal, con monitoreo tecnológico de operaciones, canales de denuncia, protocolos ante incidentes y mecanismos para atender reclamos. También deberán capacitar a sus equipos e informar a los clientes sobre situaciones de riesgo.","Para las billeteras virtuales con cuentas de pago la implementación es gradual: comenzó en septiembre de 2026 y será plena el 1 de septiembre de 2027.","Defensa del Consumidor recordó que ningún banco ni organismo oficial pide claves o códigos de seguridad, y que ante una operación desconocida o datos comprometidos hay que actuar rápido."],"foto":"celular","arte":"banco","origen":"https://www.elchubut.com.ar/regionales/2026-12-23-13-29-0-chubut-informa-sobre-las-nuevas-medidas-del-banco-central-para-prevenir-estafas-virtuales"},
+{"id":"trelew-comercios-navidad-ventas","sec":"ultimas","ciudad":"Trelew","tema":"Navidad","titulo":"Trelew: los comercios llegan a Navidad con repunte de ventas y promociones en cuotas","bajada":"Comerciantes del centro contaron que el movimiento mejoró en los últimos días, con el aguinaldo como impulso.","cuerpo":["A pocas horas de Navidad, los comercios de Trelew coinciden en que las ventas repuntaron en los últimos días tras un período de menor movimiento. Calzado, regalos y electrodomésticos están entre los rubros más buscados.","José Luis Espalina, dueño de una zapatería de la calle 25 de Mayo, dijo que el aguinaldo ayudó a reactivar el consumo. Ofrecen tres y seis cuotas sin interés y 2x1 en productos seleccionados; el calzado parte de $59.000 y las botas de temporada van de $119.000 a $210.000.","Stella Maris Saladino, propietaria de otro local, también habló de mayor circulación de clientes y buenas expectativas para las fiestas."],"foto":"comercio","arte":"ciudad","origen":"https://canal12web.com/como-se-preparan-los-comercios-de-trelew-para-navidad-descuentos-ofertas-y-que-es-lo-que-mas-se-vende/"}
+],"descartadas":[
+"https://www.diariojornada.com.ar/429347/politica/torres_entrego_68_viviendas_y_anuncio_otras_160",
+"https://www.diariojornada.com.ar/429353/politica/el_tribunal_electoral_provincial_analizo_la_presentacion_de_alianzas",
+"https://www.adnsur.com.ar/sociedad/milei-se-cruzo-con-martin-palermo-y-lo-sorprendio-cantando-una-cancion-de-boca_a6b2bf2c88c4c21c6b46867bc",
+"https://www.elchubut.com.ar/rawson/2026-12-23-13-42-0-la-ucr-de-rawson-realizo-su-brindis-de-fin-de-ano-y-comenzo-a-proyectar-los-objetivos-para-2027",
+"https://canal12web.com/torres-entrego-68-viviendas-a-trabajadores-de-la-educacion-en-trelew/",
+"https://canal12web.com/milei-agradecio-a-los-argentinos-por-soportar-18-meses-dificiles-y-anticipo-que-2027-sera-un-ano-de-crecimiento/",
+"https://canal12web.com/segun-la-universidad-torcuato-di-tella-la-pobreza-llego-al-362-en-argentina-y-afecto-a-10-millones-de-personas/",
+"https://cholilaonline.ar/2026/12/torres-entrego-68-viviendas-en-trelew-plan-galina-navidad.html",
+"https://cholilaonline.ar/2026/12/taccetta-anuncio-techo-cancha-tejo-adultos-mayores-del-caf.html",
+"https://cholilaonline.ar/2026/12/ramiro-marra-buscara-presidir-la-bolsa-de-comercio-de-buenos-aires.html",
+"https://cholilaonline.ar/2026/12/tribunal-electoral-chubut-dictamenes-cinco-alianzas-unidos-por-chubut.html",
+"https://noticias.chubut.gob.ar/gacetilla/6070"
+]}
