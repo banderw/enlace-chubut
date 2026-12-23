@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "comodoro-choque-camionetas-dorrego-urquiza",
+   "fecha": "2026-12-23T10:07:23-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: fuerte choque entre dos camionetas en pleno centro dejó una mujer con golpes",
+   "bajada": "El accidente ocurrió en Dorrego y Urquiza; según trascendió, no se habría respetado la prioridad de paso.",
+   "cuerpo": [
+    "Dos camionetas chocaron con fuerza durante la tarde de este martes en la esquina de Dorrego y Urquiza, en el centro de Comodoro Rivadavia. Intervinieron la Comisaría Primera, Tránsito Municipal y Defensa Civil.",
+    "Según trascendió, el choque se habría originado por no respetar la prioridad de paso. Tránsito comprobó que uno de los conductores tenía la licencia vencida y labró el acta correspondiente.",
+    "En la camioneta más dañada viajaba una mujer mayor que recibió golpes. Una ambulancia la asistió y, como estaba estable, no necesitó traslado. El vehículo perdió una cubierta trasera y quedó en el lugar a la espera de la grúa del seguro."
+   ],
+   "arte": "ciudad",
+   "tema": "Comodoro"
+  },
+  {
+   "id": "comodoro-motociclista-camion-ruta-3",
+   "fecha": "2026-12-23T10:07:22-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: un motociclista fue hospitalizado tras chocar contra un camión en la Ruta 3",
+   "bajada": "El siniestro ocurrió cerca del Predio Ferial; el hombre se quejaba de dolor en una pierna y fue trasladado al Hospital Regional.",
+   "cuerpo": [
+    "Un motociclista resultó herido este martes al impactar contra la parte trasera de un camión sobre la Ruta 3, en inmediaciones del Predio Ferial de Comodoro Rivadavia.",
+    "Según se informó, el conductor perdió el control de la moto y embistió al rodado de mayor porte. El hombre manifestó dolor en la pierna izquierda y recibió asistencia en el lugar.",
+    "Personal de emergencias lo trasladó al Hospital Regional para realizarle estudios. En paralelo, la Policía trabajó en la escena para establecer la mecánica y las causas del choque."
+   ],
+   "arte": "ruta",
+   "tema": "Comodoro"
+  },
+  {
+   "id": "madryn-plan-turistico-10-anos",
+   "fecha": "2026-12-23T10:07:21-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn diseña un plan turístico a 10 años para sostener la actividad todo el año",
+   "bajada": "La secretaria de Turismo, Cecilia Pavia, explicó que la estrategia busca reducir la dependencia de las temporadas tradicionales y diversificar la oferta.",
+   "cuerpo": [
+    "Puerto Madryn empezó a delinear una estrategia turística con horizonte a 10 años, con el objetivo de consolidar el movimiento durante todo el calendario y ampliar la propuesta para captar nuevos segmentos de visitantes.",
+    "La secretaria de Turismo, Cecilia Pavia, explicó que el plan se elaboró junto a distintos sectores de la comunidad: incluyó dos talleres presenciales y entrevistas a referentes locales, con participación del ámbito científico, educativo, comercial y productivo. Además de la visión a largo plazo, fija objetivos intermedios para los próximos cuatro o cinco años.",
+    "Según la funcionaria, la ciudad tiene una identidad turística consolidada en torno a la naturaleza y las playas, pero hace falta diversificar productos. El plan apunta a fortalecer el turismo deportivo, el de reuniones, las bodas y las propuestas para quienes viajan con mascotas, con foco en los períodos de menor actividad y sin descuidar la temporada de ballenas y el verano.",
+    "Pavia aclaró que, por ahora, el plan no establece una meta porcentual de ocupación hotelera."
+   ],
+   "arte": "playa",
+   "tema": "Verano en Madryn"
+  },
+  {
    "id": "jornada-terapias-integrativas-puerto-madryn",
    "fecha": "2026-12-23T09:06:53-03:00",
    "sec": "ultimas",
@@ -1327,51 +1373,6 @@
    ],
    "arte": "ciudad",
    "tema": "Fiestas de fin de año"
-  },
-  {
-   "id": "trelew-recoleccion-residuos-navidad",
-   "fecha": "2026-12-22T11:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Navidad en Trelew: así funcionará la recolección de residuos el 24 y el 25",
-   "bajada": "El 24 el turno noche empezará a las 12 y el 25 no habrá servicio; el sábado 26 se normaliza.",
-   "cuerpo": [
-    "La Municipalidad de Trelew, a través del Organismo Municipal Regulador de Servicios Públicos (OMRESP), informó el cronograma de recolección para las fiestas. Todos los recorridos de residuos húmedos y secos estarán cubiertos con un esquema especial.",
-    "El jueves 24 de diciembre el turno mañana será normal y el turno noche comenzará a las 12 y seguirá hasta terminar el recorrido. El viernes 25 no habrá recolección. El sábado 26 el servicio volverá a funcionar con normalidad.",
-    "Se pidió a los vecinos sacar los residuos en los horarios establecidos."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
-  },
-  {
-   "id": "madryn-verano-recitales-muelle",
-   "fecha": "2026-12-22T11:07:14-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn tendrá un verano con recitales y festivales frente al mar",
-   "bajada": "Axel, Ulises Bueno y DesaKTa2 se destacan en una agenda gratuita en el Playón Recreativo del Muelle Luis Piedra Buena.",
-   "cuerpo": [
-    "Puerto Madryn se prepara para una temporada de verano con una importante agenda musical que combinará artistas nacionales, bandas locales y distintos géneros. Entre las presentaciones destacadas están las de Axel, Ulises Bueno y el grupo de cuarteto DesaKTa2.",
-    "El escenario principal será el Playón Recreativo del Muelle Luis Piedra Buena, con espectáculos al aire libre y entrada libre y gratuita para residentes y turistas.",
-    "La programación empezará el viernes 8 de enero con una noche de música disco a cargo de DJ Pich e invitados, que coincidirá con una nueva edición de Madryn Comestible."
-   ],
-   "arte": "escenario",
-   "tema": "Verano 2027"
-  },
-  {
-   "id": "merino-club-independiente-trelew",
-   "fecha": "2026-12-22T11:07:13-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Merino recorrió el Club Independiente y ratificó el apoyo municipal a los clubes de Trelew",
-   "bajada": "El intendente dialogó con la comisión directiva sobre la situación económica de la institución y proyectos de mejoras edilicias por etapas.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, junto a la secretaria de Bienestar Integral, Mariana Medina, recorrió las instalaciones del Club Atlético Independiente, donde lo recibió su presidente, Gustavo Andrés \"Turu\" Flores, junto a integrantes de la comisión directiva.",
-    "Se interiorizó sobre el funcionamiento del club, su situación económica, las actividades deportivas que ofrece y sus necesidades de infraestructura, con la idea de evaluar alternativas de colaboración y proyectar mejoras a largo plazo, que puedan concretarse por etapas.",
-    "Desde la gestión municipal remarcaron que la decisión política es seguir fortaleciendo a los clubes de la ciudad, por su rol deportivo y social."
-   ],
-   "arte": "cancha",
-   "tema": "Clubes"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

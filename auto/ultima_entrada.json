@@ -1,82 +1,72 @@
 {
  "notas": [
   {
-   "id": "tercer-p3-orion-base-zar-trelew",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Armada",
-   "titulo": "Llegó a la Base Zar de Trelew el tercer P-3 Orion de la Armada",
-   "bajada": "Es la tercera de las cuatro aeronaves incorporadas para reforzar la vigilancia de los espacios marítimos del país.",
-   "cuerpo": [
-    "Este martes 22 de diciembre arribó a la Base Almirante Zar, en Trelew, la tercera de las cuatro aeronaves P-3 Orion que incorporó la Armada Argentina.",
-    "Los aviones fortalecen las capacidades de exploración de largo alcance, vigilancia y control de los espacios marítimos de interés nacional."
-   ],
-   "foto": "avion",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "mar",
-   "origen": "https://www.diariojornada.com.ar/429332/magazine/llego_el_tercer_p3_orion_para_la_base_zar"
-  },
-  {
-   "id": "clima-chubut-ventoso-tormentas-23-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Clima",
-   "titulo": "Miércoles ventoso e inestable en Chubut, con tormentas aisladas por la tarde",
-   "bajada": "El Servicio Meteorológico Nacional anticipa ráfagas de hasta 69 km/h y máximas de entre 16 y 26 °C según la región.",
-   "cuerpo": [
-    "El pronóstico para este miércoles 23 de diciembre indica cielo mayormente nublado en la provincia, con probabilidad de lluvias y tormentas aisladas durante la tarde y vientos del oeste.",
-    "En Rawson, Trelew, Gaiman, Dolavon y Puerto Madryn se esperan mínimas de 16 °C y máximas de 26 °C, con ráfagas de hasta 59 km/h. En Comodoro Rivadavia y Rada Tilly las temperaturas oscilarán entre 15 y 24 °C.",
-    "Las temperaturas más bajas serán para Esquel y Trevelin, con entre 8 y 16 °C y ráfagas que podrían llegar a los 69 km/h."
-   ],
-   "foto": "lluvia",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-23-8-30-0-clima-en-chubut-pronostican-fuertes-rafagas-de-viento-y-posibles-tormentas-para-este-miercoles"
-  },
-  {
-   "id": "cortes-luz-comodoro-esquel-23-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Cortes de luz",
-   "titulo": "Cortes de luz este miércoles en Comodoro Rivadavia y Esquel",
-   "bajada": "En Comodoro hay un corte programado y una falla imprevista sin hora de reposición; en Esquel habrá una interrupción por poda de 12 a 13:45.",
-   "cuerpo": [
-    "En Comodoro Rivadavia, la SCPL informó un corte programado por mantenimiento que alcanza a los sectores San Martín, Ceferino, José Fuchs, Newbery, 13 de Diciembre y 9 de Julio, con restitución prevista a las 11.",
-    "Además, una falla imprevista dejó sin energía a Los Bretes, Cerro Solo, Abel Amaya, 30 de Octubre, Extensión del 30 de Octubre, Las Américas, Cordón Forestal y sectores de Pueyrredón y Roca. La cooperativa aún no comunicó un horario estimado de normalización.",
-    "En Esquel, la Cooperativa 16 de Octubre realizará entre las 12 y las 13:45 tareas de poda preventiva sobre la línea troncal de media tensión. El corte abarca el área entre las avenidas Alvear y Ameghino, desde avenida Perón hasta la calle Brown.",
-    "Piden a los vecinos evitar estacionar y circular en la zona de trabajo, sobre avenida Perón entre Alvear y Rivadavia."
-   ],
-   "foto": "electricidad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/scpl-corte-programado-1100-falla-imprevista-comodoro.html"
-  },
-  {
-   "id": "jornada-terapias-integrativas-puerto-madryn",
-   "sec": "ultimas",
+   "id": "madryn-plan-turistico-10-anos",
+   "sec": "turismo",
    "ciudad": "Puerto Madryn",
-   "tema": "Agenda",
-   "titulo": "Puerto Madryn: jornada de terapias integrativas el domingo 27 en el Teatro La Rosada",
-   "bajada": "Será de 17 a 22:30, con charlas, consultas individuales y actividades vivenciales; la entrada cuesta $10.000.",
+   "tema": "Verano en Madryn",
+   "titulo": "Puerto Madryn diseña un plan turístico a 10 años para sostener la actividad todo el año",
+   "bajada": "La secretaria de Turismo, Cecilia Pavia, explicó que la estrategia busca reducir la dependencia de las temporadas tradicionales y diversificar la oferta.",
    "cuerpo": [
-    "El Teatro La Rosada (Paulina Escardó 187) será sede el domingo 27 de la Jornada de Terapias Integrativas, pensada como una “pausa activa” en medio del movimiento de fin de año. Sus organizadoras, Nora Fitzner y María del Rosario Ferreira, explicaron que habrá actividades interactivas con profesionales.",
-    "Además de charlas grupales, habrá buffet, patio, música y espacios de atención personalizada con consultas, masajes y prácticas como reflexología. Se sugiere llevar lápiz y papel para las actividades de astrología y tarot astrológico.",
-    "La entrada, de $10.000, incluye todas las charlas y experiencias grupales y se podrá comprar el mismo domingo en la boletería del teatro. Más datos, en las cuentas de Instagram de Teatro La Rosada y Amara Portal del Sol."
+    "Puerto Madryn empezó a delinear una estrategia turística con horizonte a 10 años, con el objetivo de consolidar el movimiento durante todo el calendario y ampliar la propuesta para captar nuevos segmentos de visitantes.",
+    "La secretaria de Turismo, Cecilia Pavia, explicó que el plan se elaboró junto a distintos sectores de la comunidad: incluyó dos talleres presenciales y entrevistas a referentes locales, con participación del ámbito científico, educativo, comercial y productivo. Además de la visión a largo plazo, fija objetivos intermedios para los próximos cuatro o cinco años.",
+    "Según la funcionaria, la ciudad tiene una identidad turística consolidada en torno a la naturaleza y las playas, pero hace falta diversificar productos. El plan apunta a fortalecer el turismo deportivo, el de reuniones, las bodas y las propuestas para quienes viajan con mascotas, con foco en los períodos de menor actividad y sin descuidar la temporada de ballenas y el verano.",
+    "Pavia aclaró que, por ahora, el plan no establece una meta porcentual de ocupación hotelera."
    ],
-   "foto": "teatro",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/jornada-de-terapias-integrativas-en-puerto-madryn-para-cerrar-el-ano-con-una-pausa-consciente/"
+   "foto": "mar",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://canal12web.com/puerto-madryn-presento-su-plan-turistico-a-10-anos-buscan-atraer-visitantes-durante-todo-el-ano/"
+  },
+  {
+   "id": "comodoro-motociclista-camion-ruta-3",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Comodoro",
+   "titulo": "Comodoro: un motociclista fue hospitalizado tras chocar contra un camión en la Ruta 3",
+   "bajada": "El siniestro ocurrió cerca del Predio Ferial; el hombre se quejaba de dolor en una pierna y fue trasladado al Hospital Regional.",
+   "cuerpo": [
+    "Un motociclista resultó herido este martes al impactar contra la parte trasera de un camión sobre la Ruta 3, en inmediaciones del Predio Ferial de Comodoro Rivadavia.",
+    "Según se informó, el conductor perdió el control de la moto y embistió al rodado de mayor porte. El hombre manifestó dolor en la pierna izquierda y recibió asistencia en el lugar.",
+    "Personal de emergencias lo trasladó al Hospital Regional para realizarle estudios. En paralelo, la Policía trabajó en la escena para establecer la mecánica y las causas del choque."
+   ],
+   "foto": "policia",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429339/policiales/un_motociclista_hospitalizado_tras_chocar_contra_un_camion"
+  },
+  {
+   "id": "comodoro-choque-camionetas-dorrego-urquiza",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Comodoro",
+   "titulo": "Comodoro: fuerte choque entre dos camionetas en pleno centro dejó una mujer con golpes",
+   "bajada": "El accidente ocurrió en Dorrego y Urquiza; según trascendió, no se habría respetado la prioridad de paso.",
+   "cuerpo": [
+    "Dos camionetas chocaron con fuerza durante la tarde de este martes en la esquina de Dorrego y Urquiza, en el centro de Comodoro Rivadavia. Intervinieron la Comisaría Primera, Tránsito Municipal y Defensa Civil.",
+    "Según trascendió, el choque se habría originado por no respetar la prioridad de paso. Tránsito comprobó que uno de los conductores tenía la licencia vencida y labró el acta correspondiente.",
+    "En la camioneta más dañada viajaba una mujer mayor que recibió golpes. Una ambulancia la asistió y, como estaba estable, no necesitó traslado. El vehículo perdió una cubierta trasera y quedó en el lugar a la espera de la grúa del seguro."
+   ],
+   "foto": "policia",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.diariojornada.com.ar/429337/policiales/fuerte_choque_entre_dos_camionetas_dejo_una_mujer_herida"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429334/economia/capitanes_pilotos_y_patrones_de_pesca_anunciaron_un_paro_para_los_primeros_dias_de_enero",
-  "https://www.diariojornada.com.ar/429333/espectaculos/murio_jorge_bocacci_el_historico_presentador_de_titanes_en_el_ring",
-  "https://www.elchubut.com.ar/nacionales/2026-12-23-8-57-0-milei-agradecio-a-los-argentinos-por-atravesar-18-meses-dificiles-y-prometio-crecimiento-para-2027-para-2027",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-23-8-28-0-ailen-peralta-y-leonel-riviere-fueron-los-ganadores-del-reality-es-mi-sueno",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-21-3-0-merino-recorrio-independiente-se-reunio-con-directivos-y-analizo-las-necesidades-del-club-y-propuestas-para-este-verano",
-  "https://canal12web.com/santa-cruz-exporto-minerales-por-usd-3-162-millones-entre-enero-y-noviembre-de-2026/",
-  "https://canal12web.com/lazio-derroto-al-inter-de-lautaro-martinez-y-se-quedo-con-la-supercopa-de-italia/",
-  "https://cholilaonline.ar/2026/12/pirotecnia-trelew-operativos-multas-clausuras-90-dias.html",
-  "https://cholilaonline.ar/2026/12/libertadores-sudamericana-2026-reparto-65-millones-futbol-argentino.html"
+  "https://www.diariojornada.com.ar/429336/policiales/la_diputada_karina_otero_volco_cerca_de_el_maiten",
+  "https://www.diariojornada.com.ar/429335/internacional/supernino_tragico_al_menos_23_personas_muertas_tras_alud",
+  "https://www.adnsur.com.ar/nam/la-salsa-para-acompanar-carnes-que-lleva-tus-platos-a-otro-nivel_a6b12accefb2f2a8cca462612",
+  "https://www.elchubut.com.ar/trelew/2026-12-23-9-15-0-llego-a-trelew-el-tercer-avion-p-3-orion-que-incorporara-la-armada-argentina",
+  "https://www.elchubut.com.ar/historias/2026-12-23-9-43-0-una-luna-extraordinaria-sobre-la-patagonia",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-23-0-20-0-netflix-anuncia-como-perderlo-todo-la-serie-colombiana-sobre-una-vida-al-borde-del-derrumbe",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-20-56-0-sofia-ailen-rabey-haro-es-tecnica-bioquimica",
+  "https://canal12web.com/volco-la-diputada-provincial-karina-otero-cerca-de-el-maiten/",
+  "https://canal12web.com/caso-joanne-young-seis-hombres-condenados-por-los-abusos-sexuales-organizados-por-su-exmarido/",
+  "https://canal12web.com/hilli-episeyo-plataforma-para-seguir-el-viaje-a-rio-negro-el-buque-de-licuefaccion/",
+  "https://cholilaonline.ar/2026/12/corte-luz-esquel-hoy-1200-1345-media-tension.html",
+  "https://cholilaonline.ar/2026/12/paquete-explosivo-a-horacio-marin-un-detenido-y-allanamiento-clave.html",
+  "https://cholilaonline.ar/2026/12/combustibles-gobierno-freno-suba-impuestos-enero.html",
+  "https://cholilaonline.ar/2026/12/memoria-gestion-2026-legislatura-chubut-101-leyes-parque-solar.html"
  ]
 }
