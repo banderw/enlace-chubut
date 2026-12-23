@@ -1,66 +1,30 @@
 {
  "notas": [
   {
-   "id": "axel-escenario-mayor-madryn-9-enero",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Verano Madryn",
-   "lugar": "lado",
-   "titulo": "Axel abrirá el 9 de enero la grilla de artistas nacionales del verano en Puerto Madryn",
-   "bajada": "El intendente Gustavo Sastre confirmó que el cantante actuará en el Playón Recreativo, frente al mar, y adelantó otros shows de la temporada.",
-   "cuerpo": [
-    "El intendente Gustavo Sastre confirmó a través de las redes sociales que Axel se presentará el sábado 9 de enero en el escenario mayor de Puerto Madryn, en el Playón Recreativo. Será el comienzo de una agenda cultural, deportiva y artística que se extenderá hasta el final de la Fiesta Nacional del Cordero.",
-    "El artista llevará a la costa madrynense un show con sus temas tradicionales y propuestas nuevas. Un día antes, el viernes 8, habrá una noche de disco al aire libre con DJ Pich e invitados, en simultáneo con Madryn Comestible.",
-    "La grilla seguirá el domingo 17 con DesaKTa2, que ofrecerá la primera noche de cuarteto a orillas del Golfo Nuevo. El viernes 29 será el turno de Ulises Bueno, en una edición del Lote Fest, el formato que días atrás tuvo su experiencia en Trelew."
-   ],
-   "foto": "musica",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "escenario",
-   "origen": "https://www.diariojornada.com.ar/429287/espectaculos/el_9_de_enero_axel_se_presentara_en_el_escenario_mayor_de_madryn"
-  },
-  {
-   "id": "telebingo-navideno-rawson-400-millones",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Navidad en Chubut",
-   "lugar": "lado",
-   "titulo": "Telebingo navideño en Rawson: sortearán $400 millones en premios frente a la Legislatura",
-   "bajada": "Será este miércoles 23 de diciembre, de 16 a 1, con música en vivo, patios gastronómicos y el cierre de Candu Domínguez.",
-   "cuerpo": [
-    "Este miércoles 23 de diciembre, de 16 a 1, se realizará frente a la Legislatura Provincial el Telebingo Extraordinario Navideño, organizado por Lotería del Chubut con el acompañamiento de la Municipalidad de Rawson. Habrá cinco vehículos 0 kilómetro, viajes y un premio extraordinario de 100 millones de pesos.",
-    "Entre las 16 y las 20:45 habrá presentaciones musicales; a las 21 comenzará el sorteo, que se extenderá hasta las 22:30, y a las 23 cerrará la artista nacional Candu Domínguez. Sobre la diagonal Galina y la calle Mitre habrá patios gastronómicos y cerveceros, feriantes, artesanos, productores y emprendedores.",
-    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, invitó a los vecinos de Rawson y de toda la provincia a sumarse a la jornada. La Municipalidad desplegará un operativo con distintas áreas para el desarrollo del evento."
-   ],
-   "foto": "legislatura",
-   "arte": "escenario",
-   "origen": "https://www.diariojornada.com.ar/429261/espectaculos/el_telebingo_extraordinario_navideno_ofrecera__400_millones_en_premios"
-  },
-  {
-   "id": "jefaturas-policiales-esquel-trevelin-relevos",
+   "id": "moto-robada-centro-trelew",
    "sec": "policiales",
-   "ciudad": "Esquel",
-   "tema": "Policía del Chubut",
-   "titulo": "Renuevan las jefaturas policiales en Esquel, Trevelin y la Unidad Regional",
-   "bajada": "La comisario mayor Carolina Pauli confirmó relevos ya formalizados y un operativo de traslados que se hará en los primeros días de enero.",
+   "ciudad": "Trelew",
+   "tema": "Seguridad Trelew",
+   "titulo": "Trelew: interceptaron a un motociclista de 27 años que circulaba con una moto robada en el centro",
+   "bajada": "La Policía secuestró una Motomel CX 150 que había sido sustraída en abril. El joven seguirá en libertad, pero será imputado como encubridor.",
    "cuerpo": [
-    "La Unidad Regional Esquel inició una reestructuración de sus mandos superiores y de dependencias clave de la circunscripción, según confirmó su titular, la comisario mayor Carolina Pauli. El esquema incluye relevos ya formalizados en Esquel y Trevelin, y traslados interurbanos que se ejecutarán en enero.",
-    "La Comisaría Segunda de Esquel quedó a cargo del comisario inspector Federico Damián Fedrizzi, que venía de la Comisaría de Trevelin. Su lugar lo ocupó el comisario José María Miñán, que dirigía la unidad de Seguridad Rural de Trevelin. El comisario inspector Fernando Alvarez, jefe saliente de la Segunda, pasó a conducir el área de Monitoreo. La Comisaría Primera no tiene cambios.",
-    "Además, la Comisaría de Lago Puelo quedará a cargo de quien encabezaba la División Drogas de Esquel, y el jefe saliente de esa división fue trasladado a Trelew. En la mayoría de las restantes dependencias de la comarca se ratificó a las autoridades actuales."
+    "La Policía interceptó a un motociclista en el radio céntrico de Trelew y, al verificar el vehículo, constató que tenía pedido de secuestro por robo. El procedimiento se realizó este martes después del mediodía, en la intersección de Ramón y Cajal y la avenida 9 de Julio.",
+    "El joven, de 27 años, quedó demorado en el lugar hasta que la fiscalía dispuso que continuara en libertad, aunque fue notificado de que será imputado como encubridor de la sustracción.",
+    "La moto incautada es una Motomel CX 150 que había sido robada el 29 de abril de un domicilio de la jurisdicción de la comisaría Segunda, la seccional a la que más motos le sustrajeron en lo que va del año."
    ],
    "foto": "policia",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-22-20-44-0-renuevan-las-jefaturas-policiales-en-esquel-trevelin-y-la-unidad-regional"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-22-20-42-0-lo-interceptaron-con-una-moto-robada-en-pleno-centro-de-trelew"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429283/economia/habra_bancos_en_las_fiestas_la_bancaria_pide_asueto_para_el_24_y_el_31",
-  "https://www.diariojornada.com.ar/429328/sapiens/satelites_revelan_duplicacion_de_co2_en_2026_por_el_nino",
-  "https://www.elchubut.com.ar/policiales/2026-12-22-20-44-0-choque-sin-lesionados-entre-un-auto-y-una-camioneta-utilitaria",
-  "https://www.elchubut.com.ar/policiales/2026-12-22-20-43-0-con-1-000-000-repararan-un-caso-por-lesiones-en-rawson",
-  "https://www.elchubut.com.ar/policiales/2026-12-22-20-43-0-balearon-a-un-joven-en-la-calle-y-la-policia-habla-de-ajuste-de-cuentas",
-  "https://cholilaonline.ar/2026/12/causa-afa-camara-federal-tasacion-quinta-astorga-marina-rojas.html",
-  "https://cholilaonline.ar/2026/12/lucas-licht-en-cipolletti-nuevo-dt-primera-nacional.html",
-  "https://cholilaonline.ar/2026/12/entradas-para-river-vs-inter-miami.html",
-  "https://cholilaonline.ar/2026/12/auto-de-franco-colapinto.html"
+  "https://www.diariojornada.com.ar/429272/sapiens/alerta_por_un_nuevo_covid_en_camellos_con_alta_letalidad",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-22-10-41-0-masterchef-celebrity-fue-lo-mas-visto-de-la-television-con-un-homenaje-a-xuxa",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-22-10-2-0-denisse-gonzalez-hablo-sobre-como-sigue-su-tratamiento-por-la-baja-de-plaquetas",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-16-41-0-se-presento-en-chubut-una-investigacion-que-aporta-informacion-clave-para-la-gestion-integral-del-fuego",
+  "https://canal12web.com/guillermo-barros-schelotto-inicia-su-ciclo-en-racing-dejo-velez-y-sera-presentado-este-miercoles/",
+  "https://cholilaonline.ar/2026/12/ia-con-hologramas.html",
+  "https://cholilaonline.ar/2026/12/mirtha-legrand-se-despidio-de-la-tv-les-he-dado-mi-vida.html"
  ]
 }

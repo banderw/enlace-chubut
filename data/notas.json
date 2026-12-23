@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "moto-robada-centro-trelew",
+   "fecha": "2026-12-23T07:06:18-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: interceptaron a un motociclista de 27 años que circulaba con una moto robada en el centro",
+   "bajada": "La Policía secuestró una Motomel CX 150 que había sido sustraída en abril. El joven seguirá en libertad, pero será imputado como encubridor.",
+   "cuerpo": [
+    "La Policía interceptó a un motociclista en el radio céntrico de Trelew y, al verificar el vehículo, constató que tenía pedido de secuestro por robo. El procedimiento se realizó este martes después del mediodía, en la intersección de Ramón y Cajal y la avenida 9 de Julio.",
+    "El joven, de 27 años, quedó demorado en el lugar hasta que la fiscalía dispuso que continuara en libertad, aunque fue notificado de que será imputado como encubridor de la sustracción.",
+    "La moto incautada es una Motomel CX 150 que había sido robada el 29 de abril de un domicilio de la jurisdicción de la comisaría Segunda, la seccional a la que más motos le sustrajeron en lo que va del año."
+   ],
+   "arte": "ciudad",
+   "tema": "Seguridad Trelew"
+  },
+  {
    "id": "jefaturas-policiales-esquel-trevelin-relevos",
    "fecha": "2026-12-23T06:07:10-03:00",
    "sec": "policiales",
@@ -1360,21 +1375,6 @@
    ],
    "arte": "playa",
    "tema": "Pesca deportiva"
-  },
-  {
-   "id": "trelew-agua-distribucion-normal-turbiedad",
-   "fecha": "2026-12-22T09:07:16-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew retomó la distribución de agua, aunque la turbiedad del río sigue alta",
-   "bajada": "Las plantas potabilizadoras funcionan al 80 % y el servicio llegó a casi todos los barrios; solo el Sector IV quedó sin suministro.",
-   "cuerpo": [
-    "Superado el pico más alto de turbiedad en el río Chubut, el lunes por la tarde se retomó de manera gradual la potabilización en Trelew. Eso permitió recuperar las reservas y reiniciar la distribución en todos los barrios desde las 22, sin restricciones en gran parte de la ciudad.",
-    "La única interrupción se mantuvo en el Sector IV, que se abastece principalmente de la Planta N.º 2. Aunque los niveles de turbiedad del río siguen elevados, las plantas operan hoy al 80 % de su capacidad.",
-    "La Cooperativa destacó que el acompañamiento de los vecinos fue decisivo para sostener el sistema y pidió mantener un uso racional del agua y cuidar las reservas domiciliarias hasta que el fenómeno termine de ceder. Recordó además que sigue vigente la ordenanza de uso racional, que fija horarios de riego y prohíbe el derroche."
-   ],
-   "arte": "valle",
-   "tema": "Turbiedad del río"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
