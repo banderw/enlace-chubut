@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "aonikenk-proteccion-testigos-esquel",
+   "fecha": "2026-12-23T05:06:38-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Causa Aonikenk: la Justicia de Esquel dispuso medidas para proteger a los testigos del juicio",
+   "bajada": "El juez ordenó al imputado no hablar con los testigos ni hostigar a empleados de la cooperativa que fueron ofrecidos para declarar. El juicio será entre el 26 y el 30 de abril.",
+   "cuerpo": [
+    "La Justicia de Esquel dispuso medidas de protección para resguardar el testimonio de los testigos en la causa Aonikenk. La resolución se tomó en una audiencia realizada ayer por la mañana, a pedido de la querella particular y con el planteo fundado del Ministerio Público Fiscal, representado por la fiscal María Bottini y la procuradora Cecilia Bagnato.",
+    "El debate tuvo como único objetivo garantizar que quienes fueron ofrecidos como testigos puedan declarar libremente en el juicio oral, que quedó fijado entre el 26 y el 30 de abril. Desde la Fiscalía recordaron que los testimonios adquieren pleno valor probatorio cuando se producen durante el debate y frente al juez.",
+    "Una parte importante de los testigos son trabajadores de la Cooperativa 16 de Octubre, donde uno de los imputados ocupa un cargo jerárquico. Por eso, el juez Martín O'Connor le ordenó abstenerse de hablar con ese personal sobre los hechos investigados y le advirtió que no podrá hostigar, sancionar ni aplicar medidas administrativas a esos empleados para intimidarlos hasta el juicio. Para los testigos ajenos a la cooperativa se fijó la prohibición de contacto verbal.",
+    "Al fundamentar, O'Connor aclaró que la restricción no perjudica el proceso sino que beneficia a todas las partes, ya que busca que los testigos declaren sin presiones."
+   ],
+   "arte": "ciudad",
+   "tema": "Causa Aonikenk"
+  },
+  {
+   "id": "fita-unidos-por-chubut-camioneros-listas",
+   "fecha": "2026-12-23T05:06:37-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Fita: Camioneros se suma a Unidos por Chubut y el PJ define candidaturas municipales antes del 14 de enero",
+   "bajada": "El presidente del PJ chubutense confirmó la incorporación del gremio al frente y explicó que las listas locales se resolverán en una mesa de acción política ampliada.",
+   "cuerpo": [
+    "El presidente del Partido Justicialista de Chubut y diputado provincial, Gustavo Fita, confirmó que Camioneros se incorporó al frente Unidos por Chubut. La coalición reúne a casi todas las fuerzas del armado anterior: Chubut Somos Todos, el Partido de la Cultura, Educación y Trabajo, el PJ, el Partido Renovador, el Partido de la Victoria y el Partido del Trabajo y del Pueblo. \"Estamos contentos en principio de poder haberlo conformado\", expresó.",
+    "Superada la etapa de las alianzas, el foco está puesto en definir las candidaturas en cada localidad antes del 14 de enero. Según explicó Fita, las decisiones pasarán por una mesa de acción política ampliada, con autoridades partidarias y representantes de todos los espacios del frente, y con protagonismo de los referentes de cada territorio.",
+    "Donde conviven dos o tres precandidatos, la conducción apuesta al diálogo para priorizar los acuerdos por encima de las aspiraciones individuales. \"Tiene que ver con un proyecto colectivo\", sostuvo. Mencionó reuniones realizadas en Puerto Madryn con Juan Pablo Luque, Dante Bowen y dirigentes de la ciudad.",
+    "Sobre el calendario, indicó que Comodoro Rivadavia evalúa elegir autoridades locales en octubre, en coincidencia con la fecha nacional, mientras que Puerto Madryn, Trelew, Esquel y Rawson votarían el 21 de marzo, junto con la elección provincial."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "feria-solidaria-trelew-moises-damas-rosadas",
    "fecha": "2026-12-23T04:07:19-03:00",
    "sec": "ultimas",
@@ -1343,37 +1375,6 @@
    ],
    "arte": "mar",
    "tema": "Salud"
-  },
-  {
-   "id": "pescadores-madryn-rescatados-dique-ameghino",
-   "fecha": "2026-12-22T08:06:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dique Florentino Ameghino",
-   "titulo": "Rescataron a dos pescadores de Puerto Madryn que habían quedado varados en el Dique Ameghino",
-   "bajada": "Un drone de Protección Ciudadana permitió ubicar a uno de ellos tras unas 14 horas de caminata; el otro fue hallado junto a la embarcación averiada.",
-   "cuerpo": [
-    "El operativo de búsqueda de dos pescadores oriundos de Puerto Madryn, que habían quedado varados en el embalse del Dique Florentino Ameghino, terminó con resultados positivos este lunes. La alerta se activó durante la madrugada.",
-    "El primero fue localizado alrededor de las 7:15 en una zona de campo, con un drone de la Subsecretaría de Protección Ciudadana y Gestión del Riesgo. Había comenzado a caminar el domingo a las 16 y siguió hasta las 6 de este lunes, unas 14 horas. Presentaba golpes en una pierna, insolación y deshidratación, y fue trasladado al hospital, donde quedó en observación.",
-    "El segundo ocupante de la embarcación también fue encontrado por los rescatistas. En principio estaba en buen estado de salud y se dirigía hacia la costa del lago, tras permanecer en uno de los márgenes junto a la embarcación averiada.",
-    "En el procedimiento participaron Bomberos Voluntarios, personal policial del Dique y agentes de Protección Ciudadana, que ingresaron por el embarcadero hasta el lugar donde estaba el hombre. Por las dificultades de comunicación dentro del lago, se esperaban más precisiones sobre el estado final del segundo pescador."
-   ],
-   "arte": "valle",
-   "tema": "Rescates"
-  },
-  {
-   "id": "sastre-deportivo-madryn-historia",
-   "fecha": "2026-12-22T07:06:13-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Los hermanos Sastre y el camino de Deportivo Madryn, de la cancha de tierra al ascenso",
-   "bajada": "Ricardo y Gustavo Sastre empezaron a dirigir el fútbol del club en 2002, cuando no tenía cancha propia ni estructura.",
-   "cuerpo": [
-    "La historia reciente de Deportivo Madryn tiene nombres propios: Ricardo y Gustavo Sastre, dos hermanos que crecieron en el club y cuyo padre, Abel, fue presidente en la década del 80. En esos años el fútbol se jugaba en una cancha de tierra, sin tribunas y con una infraestructura mínima, mientras el básquet vivía su época dorada en la Liga Nacional.",
-    "En 2002, con apenas 30 años, tomaron la subcomisión de fútbol. El club no tenía cancha propia ni recursos, pero sí ideas y entusiasmo. El primer gran paso fue un campeonato que el fútbol aurinegro esperaba desde hacía dos décadas: la final ante Guillermo Brown, jugada en una cancha alquilada de Rawson, le dio la clasificación al Torneo Argentino B.",
-    "El 8 de febrero de 2004 el club debutó en los torneos nacionales con una victoria ante Jorge Newbery de Comodoro Rivadavia, una fecha que quedó marcada en la memoria institucional."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
