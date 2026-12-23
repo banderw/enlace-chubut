@@ -1,105 +1,85 @@
 {
  "notas": [
   {
-   "id": "cerecera-zona-franca-trelew-inversion",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Zona Franca",
-   "lugar": "lado",
-   "titulo": "Una cerecera familiar invertirá más de $1.600 millones en la Zona Franca de Trelew",
-   "bajada": "Frutos del Valle prevé instalar cuatro plantas, triplicar su capacidad y generar entre 150 y 200 puestos de trabajo.",
-   "cuerpo": [
-    "La empresa familiar productora y exportadora de cerezas Frutos del Valle proyecta una inversión superior a los 1.600 millones de pesos para radicarse en la Zona Franca de Trelew. El anuncio se dio durante una recorrida por las instalaciones encabezada por el gobernador Ignacio Torres y el intendente Gerardo Merino.",
-    "Con esa inversión, la firma prevé instalar cuatro nuevas plantas, incorporar maquinaria de última generación y triplicar su capacidad instalada. Se estima que se crearán entre 150 y 200 puestos de trabajo en la región, aunque no se informó el cronograma de obra ni el detalle de la inversión por rubro.",
-    "Torres destacó que \"con la radicación de esta empresa en la Zona Franca de Trelew son más de 150 nuevos puestos de trabajo los que se van a generar\". Aclaró que las empresas del predio accederán a exenciones en tasas municipales, Ingresos Brutos y aranceles de importación recién cuando esté operativa la balanza de la Aduana, y señaló la cercanía al aeropuerto como ventaja logística.",
-    "El ministro de Producción, Julio Kresteff, confirmó que el Estado acompañará la ampliación de la nave con financiamiento del Banco del Chubut, aunque no se difundieron montos, tasas ni plazos. Hoy la empresa produce entre 900 y 1.000 toneladas de cerezas por año y exporta hasta 900 toneladas a seis destinos."
-   ],
-   "foto": "puerto",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/22/una-cerecera-familiar-exportara-mas-desde-la-zona-franca-de-trelew/"
-  },
-  {
-   "id": "pecom-justicia-inventarios-quimicos",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "PECOM",
-   "lugar": "lado",
-   "titulo": "Incendio en PECOM: la Justicia exige inventarios físicos y un plan de remediación verificable",
-   "bajada": "El juez declaró admisible el amparo ambiental de la Provincia y ordenó cautelares; la Fiscalía allanó la planta para reconstruir qué químicos había.",
-   "cuerpo": [
-    "A raíz del incendio del 2 de diciembre en la planta de PECOM en Comodoro Rivadavia, el juez contencioso administrativo Iván Alexandre Visser declaró admisible el amparo ambiental impulsado por el Gobierno del Chubut y ordenó medidas cautelares. En el fallo del 16 de diciembre pidió a la empresa, entre otras cosas, presentar en 72 horas corridas un inventario previo y posterior al siniestro, con identificación química, fichas de seguridad, ubicación y cantidades.",
-    "Desde el entorno de la compañía sostuvieron que gran parte de los requerimientos ya se está cumpliendo o fue informada, y afirmaron que \"toda la información sobre el listado de químicos y el stock de productos disponible en la planta al momento del incendio fue entregado a las autoridades horas después del incidente\".",
-    "En paralelo, la Fiscalía realizó un allanamiento en la planta que comenzó el domingo y se extendió hasta la noche del martes. Busca secuestrar documentación técnica como la matriz de compatibilidad química, los remitos de ingreso y egreso de los últimos doce meses y el archivo de stock de productos de la planta.",
-    "Esos papeles se contrastarán con el material secuestrado el sábado 5 de diciembre, con el objetivo de reconstruir qué sustancias había, dónde estaban y cómo se guardaban antes del siniestro. Los plazos para cumplir corren desde la notificación formal a la empresa."
-   ],
-   "foto": "mar",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/quimicos-pecom-justicia-inventarios-fisicos-incendio-comodoro.html"
-  },
-  {
-   "id": "esquel-plataforma-digital-planos-permisos",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Esquel",
-   "titulo": "Esquel pondrá en marcha el 4 de enero una plataforma digital para planos y permisos de obra",
-   "bajada": "Los profesionales podrán presentar documentación, pagar derechos de edificación y tramitar certificados de forma online.",
-   "cuerpo": [
-    "La Municipalidad de Esquel presentó una plataforma digital para agilizar la presentación de planos y los permisos de construcción, que comenzará a funcionar el 4 de enero de 2027. El director de Obras Particulares, Ricardo Godoy, explicó que permitirá hacer online todo el proceso administrativo para iniciar una obra.",
-    "Los profesionales podrán presentar la documentación, gestionar la aprobación de los planos, solicitar el permiso de construcción y abonar los derechos de edificación desde el mismo sitio. También podrán tramitar certificados.",
-    "Según Godoy, la herramienta responde a un objetivo del intendente Matías Taccetta, que buscaba digitalizar los trámites: \"Desde un principio quería digitalizar todo. Se pudo lograr ahora cumplir con el objetivo\". Uno de los fines es reducir el uso de papel e incorporar firmas digitales.",
-    "El funcionario agregó que la digitalización simplificará las tareas administrativas y liberará tiempo para reforzar los controles en terreno: \"Vamos a poder estar más en la calle, controlando las obras\"."
-   ],
-   "foto": "oficina",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/esquel-permisos-construccion-4-enero-planos-online.html"
-  },
-  {
-   "id": "esquel-licitacion-18-cuadras-cordon-cuneta",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Obras Esquel",
-   "titulo": "Esquel: ofertas de $518 a $595 millones para 18 cuadras de cordón cuneta",
-   "bajada": "El municipio abrió los sobres de la licitación y prevé adjudicar en enero para empezar las obras a fines de ese mes.",
-   "cuerpo": [
-    "La Municipalidad de Esquel realizó la apertura de sobres de la licitación de 18 cuadras de cordón cuneta, unos 4.000 metros, con un presupuesto oficial de $530 millones. Las ofertas van desde los $518 millones hasta los $595 millones.",
-    "Las obras se harán en los barrios Malvinas Argentinas (seis cuadras), Jorge Newbery (ocho) y Belgrano (cuatro). El intendente Matías Taccetta explicó que son trabajos pedidos por los vecinos y que en varios sectores ya está proyectada una segunda etapa de adoquinado, a partir de los convenios con el Gobierno provincial.",
-    "La secretaria de Economía y Desarrollo Productivo, Florencia Garzonio, indicó que las propuestas pasarán por una evaluación técnica y administrativa con el Comité de Preadjudicaciones y luego por el Tribunal de Cuentas: \"supongo que para enero vamos a estar adjudicando\". Según César Navarro, de la Unidad Ejecutora de Proyectos Municipales, los proyectos ya están elaborados y el inicio previsto es hacia fines de enero.",
-    "Taccetta repasó que ya se superaron las 100 cuadras de cordón cuneta ejecutadas y que el objetivo de la gestión es completar la cobertura en toda la ciudad."
-   ],
-   "foto": "obra",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/la-municipalidad-de-esquel-realizo-la-apertura-de-sobres-de-la-licitacion-de-18-cuadras-de-cordon-cuneta.html"
-  },
-  {
-   "id": "bigornia-club-cierre-de-ano-2026",
+   "id": "gimnasia-comodoro-quimsa-81-72",
    "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Bigornia Club",
-   "titulo": "Bigornia Club cerró la temporada 2026 con una fiesta multidisciplinaria en Rawson",
-   "bajada": "Hubo reconocimientos a rugby, remo, canotaje, hockey y tenis, y un repaso de las obras de infraestructura del año.",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Básquet LNB",
+   "titulo": "Gimnasia de Comodoro venció a Quimsa en Santiago y cerró 2026 con dos triunfos al hilo",
+   "bajada": "El Verde se impuso 81-72 en el Estadio Ciudad y escala posiciones en la fase regular de la Liga Nacional de Básquetbol.",
    "cuerpo": [
-    "El domingo 20 de diciembre se realizó la fiesta de cierre de año del Bigornia Club de Rawson, que reunió a socios, familias y deportistas de las distintas ramas y marcó el final de la temporada 2026. Hubo una entrega de reconocimientos y un balance positivo en lo deportivo y en lo edilicio.",
-    "El presidente de Chubut Deportes, Milton Reyes, acompañó a las autoridades del club en la entrega de distinciones a referentes de disciplinas como rugby, remo, canotaje, hockey y tenis.",
-    "La conducción destacó el crecimiento de la infraestructura gracias al convenio con el Municipio de Rawson, firmado tras el 55.º aniversario del club, y al respaldo del Gobierno del Chubut a través del Plan Galina. Entre las mejoras se mencionaron el recambio total de la luminaria de la Cancha 1, que permite entrenar de noche y organizar eventos más grandes, y la ampliación de los \"dormis\".",
-    "La comisión directiva adelantó que ya trabaja en un nuevo proyecto institucional para seguir mejorando las instalaciones de cara a 2027."
+    "Gimnasia y Esgrima de Comodoro Rivadavia superó por 81-72 a Quimsa, como visitante, en su último partido del año por la LNB. Había ganado el sábado a Olímpico por 94-73, de modo que se volvió de Santiago del Estero con los dos triunfos.",
+    "La clave estuvo en el tercer cuarto, que el Verde ganó 34-14 y le permitió dar vuelta el partido: al descanso largo perdía 38-30 y entró al último período arriba por 64-52. Anyelo Cisneros y Emiliano Toretta fueron los máximos anotadores del equipo, con 19 puntos cada uno.",
+    "El conjunto comodorense había arrancado mejor, con un 9-4 inicial y un doble de Balbo para cerrar el primer parcial 16-14. Luego Quimsa creció desde el perímetro con Copello y Johnson, pero el Verde reaccionó con los triples de Toretta y el aporte de Carrasco.",
+    "Gimnasia fue campeón a mediados de 2026 y vuelve a pelear arriba en la temporada actual."
    ],
-   "foto": "rugby",
-   "arte": "rugby",
-   "origen": "https://www.diariojornada.com.ar/429306/deportes/bigornia_club_tuvo_una_gran_celebracion_de_fin_de_ano"
+   "foto": "basquet",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429304/deportes/gimnasia_se_trajo_los_dos_triunfos_de_santiago_y_escala_en_la_tabla"
+  },
+  {
+   "id": "luis-garcia-madryn-historia",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Luis García, tras el ascenso de Madryn: “Quedaremos en la historia para siempre”",
+   "bajada": "El entrenador del Aurinegro repasó su llegada al club y adelantó que el equipo debutará en Primera el 24 de enero ante Independiente.",
+   "cuerpo": [
+    "El técnico de Deportivo Madryn, Luis García, habló del histórico ascenso a la Liga Profesional: “Es único, quedará en la historia por siempre. Formar parte de esta historia tan linda...”, dijo. Contó que el año pasado se había quedado con “la espina” de no haber llegado al club y que, cuando lo llamaron de nuevo, no lo dudó, “sin importar lo económico”.",
+    "García, de 38 años, asumió el 9 de junio, después de la salida de Cristian Díaz. Antes había dirigido a Nueva Chicago, Colegiales, Deportivo Maipú y Atlanta, y había pasado por Royal Pari de Bolivia y Deportivo Cuenca de Ecuador. También fue asistente de César Farías en la selección boliviana. En 2023 había perdido la final del Reducido con Maipú ante Riestra.",
+    "Sobre la final frente a Colón, reconoció que no esperaba ese desarrollo: “El gol tempranero abre una llave completamente impensada”. Destacó además el papel del plantel: “El grupo ha sido todo. Lo merecen ellos”.",
+    "Madryn comenzará la pretemporada el 4 de enero y debutará en Primera el 24 de enero frente a Independiente."
+   ],
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429325/deportes/luis_garcia_quedaremos_en_la_historia_para_siempre"
+  },
+  {
+   "id": "28-de-julio-cerezas-puente-colgante",
+   "sec": "turismo",
+   "ciudad": "28 de Julio",
+   "tema": "Fin de año",
+   "titulo": "28 de Julio despide el año con feria y cerezas en el predio Puente Colgante",
+   "bajada": "La propuesta será el sábado 26 y el domingo 27 de diciembre, al aire libre, con productores, artesanos y gastronomía local.",
+   "cuerpo": [
+    "La Municipalidad de 28 de Julio invita a vecinos y visitantes a una propuesta para despedir el año en el predio de Cerezas Puente Colgante. Las actividades serán el sábado 26, de 15 a 20 horas, y el domingo 27, de 13 a 19.",
+    "Habrá feria de productores y artesanos, gastronomía local y un puesto de venta de cerezas de producción propia. También funcionará un stand institucional donde se podrán conocer emprendimientos y propuestas turísticas de la localidad.",
+    "Se recomienda llevar mate y reposera, y asistir con repelente y gorra. La invitación está abierta a toda la comunidad."
+   ],
+   "foto": "chacra",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-22-17-47-0-28-de-julio-invita-a-disfrutar-del-fin-de-semana-en-cerezas-puente-colgante"
+  },
+  {
+   "id": "milei-cadena-nacional-balance-2026",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "tema": "Cadena nacional",
+   "titulo": "Milei hizo un balance del año en cadena nacional y habló de “18 meses difíciles”",
+   "bajada": "El Presidente, acompañado por su Gabinete, apuntó al Congreso y explicó los dos shocks que, según dijo, frenaron la economía.",
+   "cuerpo": [
+    "Javier Milei habló en cadena nacional, junto a la plana mayor del Ejecutivo, a pocos días de Navidad. Dijo que el país atravesó “un diciembre tranquilo y en paz” y agradeció a la ciudadanía “por soportar 18 meses difíciles”. Admitió que el proceso exigió sacrificios: “salir de Egipto nunca fue fácil”.",
+    "Recordó que en el primer semestre de 2025 la economía crecía por encima del 6% anual, la inflación de mayo corría al 1,5% y la pobreza rondaba el 30%. Luego, afirmó, hubo dos shocks consecutivos: uno “provocado por la política puertas adentro” y otro llegado del exterior.",
+    "Responsabilizó a la oposición legislativa de intentar desestabilizar el programa económico y mencionó “cuarenta leyes para romper el equilibrio fiscal y siete intentos de juicio político”, que calificó como intentos de golpe de Estado.",
+    "Según su explicación, la tensión política llevó a los inversores a desprenderse de bonos por temor al regreso del kirchnerismo, lo que presionó sobre el riesgo país, aceleró la inflación y encareció el crédito, frenando la actividad."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/salir-egipto-nunca-facil-milei-18-meses-dificiles-oposicion.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429308/deportes/se_va_otro_jugador_libre_de_san_lorenzo",
-  "https://www.diariojornada.com.ar/429298/deportes/se_sorteo_la_temporada_2027_cuando_seran_los_superclasicos",
-  "https://www.diariojornada.com.ar/429301/deportes/ampliacion_del_monumental_el_gobierno_eximio_a_river_del_pago_de_tributos",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-18-29-0-rentas-municipales-de-gaiman-informa-los-horarios-de-atencion-para-el-23-y-24-de-diciembre",
-  "https://www.elchubut.com.ar/esquel/2026-12-22-18-26-0-el-municipio-implementara-una-plataforma-digital-para-presentar-planos-y-tramitar-permiso-de-construccion",
-  "https://www.elchubut.com.ar/rawson/2026-12-22-18-24-0-la-udc-y-ader-proyectan-practicas-profesionales-y-capacitaciones-para-2027",
-  "https://www.elchubut.com.ar/nota/2026-12-22-18-4-0-ponzio-sello-su-vinculo-con-river-hasta-diciembre-de-2028",
-  "https://cholilaonline.ar/2026/12/anses-quienes-cobran-miercoles-23-diciembre-2026-terminacion-dni.html"
+  "https://www.diariojornada.com.ar/429290/deportes/independiente_vuelve_despues_de_mas_de_medio_siglo_a_chubut",
+  "https://www.diariojornada.com.ar/429329/deportes/dolor_en_el_futbol_argentino_fallecio_alberto_poletti_leyenda_de_estudiantes",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-22-22-50-0-hollywood-esta-de-luto-murio-clint-eastwood-a-los-96-anos",
+  "https://www.elchubut.com.ar/nota/2026-12-22-17-44-0-gimnasia-de-comodoro-supero-a-quimsa-y-cerro-un-ano-inolvidable",
+  "https://www.elchubut.com.ar/nota/2026-12-22-17-15-0-deportivo-madryn-se-cruzara-con-gimnasia-y-tiro-en-la-copa-argentina",
+  "https://cholilaonline.ar/2026/12/unidos-por-chubut-juan-pablo-luque-dante-bowen-gobernacion-marzo-2027.html",
+  "https://cholilaonline.ar/2026/12/river-cuerpo-tecnico-leonardo-ponzio-ariel-rojas-paulo-ferrari-marcelo-cardey.html",
+  "https://cholilaonline.ar/2026/12/salida-del-titular-de-la-dgi.html"
  ]
 }
