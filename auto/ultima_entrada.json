@@ -1,107 +1,105 @@
 {
  "notas": [
   {
-   "id": "hospital-lago-puelo-ampliacion-inaugurada",
-   "sec": "ultimas",
-   "ciudad": "Lago Puelo",
-   "tema": "Salud pública",
-   "titulo": "Torres inauguró la ampliación del Hospital de Lago Puelo, que casi triplica la internación",
-   "bajada": "La obra demandó más de $1.270 millones e incorpora guardia de emergencias, espacios de diagnóstico y 11 especialidades por telemedicina para reducir las derivaciones a Esquel.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres inauguró este martes la ampliación y refacción del Hospital Rural de Lago Puelo, una obra que casi triplica su capacidad de internación y suma una nueva guardia de emergencias.",
-    "La intervención, financiada por la Provincia con más de $1.270 millones, incluyó 1.580 metros cuadrados nuevos y la refacción de otros 390 del edificio original, para un total de 1.970 metros cuadrados intervenidos, además de equipamiento médico nuevo.",
-    "Torres destacó la incorporación de profesionales —un traumatólogo, un cardiólogo y médicos generalistas— y de otras 11 especialidades por telemedicina, lo que permitirá \"bajar muchísimo la derivación a Esquel\". También anticipó que en las próximas semanas llegará un mamógrafo, cuya compra ya fue concretada.",
-    "El mandatario recordó que, para poder terminar la obra, la Provincia tuvo que hacer una fuerte inversión en infraestructura de gas en la zona sur, ya que antes el hospital no tenía factibilidad de ese servicio."
-   ],
-   "foto": "hospital",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cordillera",
-   "lugar": "lead",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-22-18-43-0-torres-inauguro-la-ampliacion-del-hospital-de-lago-puelo-que-triplica-su-capacidad-de-internacion-y-reducira-las-derivaciones-a-esquel"
-  },
-  {
-   "id": "transporte-interurbano-trelew-rawson-navidad",
-   "sec": "ultimas",
+   "id": "cerecera-zona-franca-trelew-inversion",
+   "sec": "politica",
    "ciudad": "Trelew",
-   "tema": "Navidad",
-   "titulo": "Cómo funcionará el transporte interurbano entre Trelew y Rawson en Nochebuena y Navidad",
-   "bajada": "El 24 las últimas salidas se adelantan a las 20 y el 25, feriado, el servicio tendrá frecuencia de domingo.",
+   "tema": "Zona Franca",
+   "lugar": "lado",
+   "titulo": "Una cerecera familiar invertirá más de $1.600 millones en la Zona Franca de Trelew",
+   "bajada": "Frutos del Valle prevé instalar cuatro plantas, triplicar su capacidad y generar entre 150 y 200 puestos de trabajo.",
    "cuerpo": [
-    "El servicio interurbano entre Trelew y Rawson tendrá horarios especiales durante el fin de semana largo. El miércoles 23 de diciembre, la salida destinada a empleados públicos será a las 12:15.",
-    "El jueves 24 las empresas adelantarán sus últimos recorridos para que los trabajadores lleguen a casa antes de Nochebuena. La empresa Rawson tendrá su último servicio desde Rawson hacia Trelew a las 20:00 y, en sentido contrario, el último colectivo saldrá de Trelew a las 20:10 por la Ruta 25. La empresa Bahía hará su último recorrido entre Trelew y Puerto Rawson a las 20:00, con el servicio corto.",
-    "Ese día habrá frecuencia normal, sin refuerzos para empleados públicos. El viernes 25, feriado de Navidad, el transporte funcionará con frecuencia de domingo. Se recomienda organizar los viajes con anticipación."
+    "La empresa familiar productora y exportadora de cerezas Frutos del Valle proyecta una inversión superior a los 1.600 millones de pesos para radicarse en la Zona Franca de Trelew. El anuncio se dio durante una recorrida por las instalaciones encabezada por el gobernador Ignacio Torres y el intendente Gerardo Merino.",
+    "Con esa inversión, la firma prevé instalar cuatro nuevas plantas, incorporar maquinaria de última generación y triplicar su capacidad instalada. Se estima que se crearán entre 150 y 200 puestos de trabajo en la región, aunque no se informó el cronograma de obra ni el detalle de la inversión por rubro.",
+    "Torres destacó que \"con la radicación de esta empresa en la Zona Franca de Trelew son más de 150 nuevos puestos de trabajo los que se van a generar\". Aclaró que las empresas del predio accederán a exenciones en tasas municipales, Ingresos Brutos y aranceles de importación recién cuando esté operativa la balanza de la Aduana, y señaló la cercanía al aeropuerto como ventaja logística.",
+    "El ministro de Producción, Julio Kresteff, confirmó que el Estado acompañará la ampliación de la nave con financiamiento del Banco del Chubut, aunque no se difundieron montos, tasas ni plazos. Hoy la empresa produce entre 900 y 1.000 toneladas de cerezas por año y exporta hasta 900 toneladas a seis destinos."
    ],
-   "foto": "colectivo",
-   "arte": "ruta",
-   "origen": "https://canal12web.com/como-funcionara-el-transporte-interurbano-en-trelew-y-rawson-durante-el-fin-de-semana-largo/"
+   "foto": "puerto",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/22/una-cerecera-familiar-exportara-mas-desde-la-zona-franca-de-trelew/"
   },
   {
-   "id": "ader-rawson-balance-anual-aula-3d",
+   "id": "pecom-justicia-inventarios-quimicos",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "PECOM",
+   "lugar": "lado",
+   "titulo": "Incendio en PECOM: la Justicia exige inventarios físicos y un plan de remediación verificable",
+   "bajada": "El juez declaró admisible el amparo ambiental de la Provincia y ordenó cautelares; la Fiscalía allanó la planta para reconstruir qué químicos había.",
+   "cuerpo": [
+    "A raíz del incendio del 2 de diciembre en la planta de PECOM en Comodoro Rivadavia, el juez contencioso administrativo Iván Alexandre Visser declaró admisible el amparo ambiental impulsado por el Gobierno del Chubut y ordenó medidas cautelares. En el fallo del 16 de diciembre pidió a la empresa, entre otras cosas, presentar en 72 horas corridas un inventario previo y posterior al siniestro, con identificación química, fichas de seguridad, ubicación y cantidades.",
+    "Desde el entorno de la compañía sostuvieron que gran parte de los requerimientos ya se está cumpliendo o fue informada, y afirmaron que \"toda la información sobre el listado de químicos y el stock de productos disponible en la planta al momento del incendio fue entregado a las autoridades horas después del incidente\".",
+    "En paralelo, la Fiscalía realizó un allanamiento en la planta que comenzó el domingo y se extendió hasta la noche del martes. Busca secuestrar documentación técnica como la matriz de compatibilidad química, los remitos de ingreso y egreso de los últimos doce meses y el archivo de stock de productos de la planta.",
+    "Esos papeles se contrastarán con el material secuestrado el sábado 5 de diciembre, con el objetivo de reconstruir qué sustancias había, dónde estaban y cómo se guardaban antes del siniestro. Los plazos para cumplir corren desde la notificación formal a la empresa."
+   ],
+   "foto": "mar",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/quimicos-pecom-justicia-inventarios-fisicos-incendio-comodoro.html"
+  },
+  {
+   "id": "esquel-plataforma-digital-planos-permisos",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Rawson",
-   "titulo": "La ADER de Rawson cerró el año con una muestra productiva y un aula de impresión 3D",
-   "bajada": "La Agencia de Desarrollo Económico presentó su balance junto al parque industrial y la fábrica de adoquines, y anticipó proyectos para 2027.",
+   "ciudad": "Esquel",
+   "tema": "Esquel",
+   "titulo": "Esquel pondrá en marcha el 4 de enero una plataforma digital para planos y permisos de obra",
+   "bajada": "Los profesionales podrán presentar documentación, pagar derechos de edificación y tramitar certificados de forma online.",
    "cuerpo": [
-    "La Agencia de Desarrollo Económico de Rawson (ADER) hizo este martes el cierre de año con una muestra de sus actividades productivas y la inauguración de un aula de impresión 3D. Participaron el Consorcio Parque Industrial Rawson (CoPIR) y la Fábrica Municipal de Adoquines, además del intendente Damián Biss y del gerente de la ADER, Fernando Vosecky.",
-    "La exhibición mostró la fabricación de adoquines tradicionales y ecológicos, hidroponía, tecnología, impresión 3D y energías renovables, y presentó el invernáculo-escuela donde se enseña a los vecinos a armar sus huertas.",
-    "Para 2027 se proyecta firmar convenios con la Universidad del Chubut para prácticas de estudiantes, acompañar a productores olivícolas, llevar agua a la chacra 57, donde se instalará la almazara, y sumar agua, energía y riego en la chacra 56. También se prevé una cocina comunitaria con habilitación bromatológica para emprendedores.",
-    "Biss repasó el crecimiento productivo de la ciudad y anunció avances en las gestiones con el Banco del Chubut para que el edificio de la Agencia pase a ser su sede principal."
+    "La Municipalidad de Esquel presentó una plataforma digital para agilizar la presentación de planos y los permisos de construcción, que comenzará a funcionar el 4 de enero de 2027. El director de Obras Particulares, Ricardo Godoy, explicó que permitirá hacer online todo el proceso administrativo para iniciar una obra.",
+    "Los profesionales podrán presentar la documentación, gestionar la aprobación de los planos, solicitar el permiso de construcción y abonar los derechos de edificación desde el mismo sitio. También podrán tramitar certificados.",
+    "Según Godoy, la herramienta responde a un objetivo del intendente Matías Taccetta, que buscaba digitalizar los trámites: \"Desde un principio quería digitalizar todo. Se pudo lograr ahora cumplir con el objetivo\". Uno de los fines es reducir el uso de papel e incorporar firmas digitales.",
+    "El funcionario agregó que la digitalización simplificará las tareas administrativas y liberará tiempo para reforzar los controles en terreno: \"Vamos a poder estar más en la calle, controlando las obras\"."
    ],
-   "foto": "chacra",
+   "foto": "oficina",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "valle",
-   "origen": "https://cholilaonline.ar/2026/12/rawson-la-ader-presento-su-balance-anual-con-nuevas-unidades-productivas-tecnologia-y-proyectos-para-2027.html"
+   "origen": "https://cholilaonline.ar/2026/12/esquel-permisos-construccion-4-enero-planos-online.html"
   },
   {
-   "id": "comodoro-viviendas-sociales-abasolo-quiroga",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Comodoro",
-   "titulo": "Comodoro entregó soluciones habitacionales a dos familias de los barrios Máximo Abásolo e Isidro Quiroga",
-   "bajada": "El intendente Othar Macharashvili destacó que las entregas se hicieron con recursos municipales y antes de Navidad.",
+   "id": "esquel-licitacion-18-cuadras-cordon-cuneta",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Obras Esquel",
+   "titulo": "Esquel: ofertas de $518 a $595 millones para 18 cuadras de cordón cuneta",
+   "bajada": "El municipio abrió los sobres de la licitación y prevé adjudicar en enero para empezar las obras a fines de ese mes.",
    "cuerpo": [
-    "El intendente Othar Macharashvili encabezó este martes, junto a la secretaria de Desarrollo Humano y Familia, Julieta Miranda, la entrega de dos soluciones habitacionales a familias de los barrios Máximo Abásolo e Isidro Quiroga.",
-    "El jefe comunal destacó que se trata de respuestas a familias con hijos con discapacidad y con problemas de empleo, y remarcó que se financiaron con recursos municipales. \"Que puedan pasar hoy la Navidad en su casa es muy importante\", dijo.",
-    "Miranda explicó que fueron dos entregas especialmente emotivas, de situaciones que la Secretaría acompañó durante años, atravesadas por problemas de salud y discapacidad, y que las intervenciones permitieron mejorar las condiciones habitacionales y brindar un acompañamiento integral."
+    "La Municipalidad de Esquel realizó la apertura de sobres de la licitación de 18 cuadras de cordón cuneta, unos 4.000 metros, con un presupuesto oficial de $530 millones. Las ofertas van desde los $518 millones hasta los $595 millones.",
+    "Las obras se harán en los barrios Malvinas Argentinas (seis cuadras), Jorge Newbery (ocho) y Belgrano (cuatro). El intendente Matías Taccetta explicó que son trabajos pedidos por los vecinos y que en varios sectores ya está proyectada una segunda etapa de adoquinado, a partir de los convenios con el Gobierno provincial.",
+    "La secretaria de Economía y Desarrollo Productivo, Florencia Garzonio, indicó que las propuestas pasarán por una evaluación técnica y administrativa con el Comité de Preadjudicaciones y luego por el Tribunal de Cuentas: \"supongo que para enero vamos a estar adjudicando\". Según César Navarro, de la Unidad Ejecutora de Proyectos Municipales, los proyectos ya están elaborados y el inicio previsto es hacia fines de enero.",
+    "Taccetta repasó que ya se superaron las 100 cuadras de cordón cuneta ejecutadas y que el objetivo de la gestión es completar la cobertura en toda la ciudad."
    ],
-   "foto": "barrio",
+   "foto": "obra",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-rivadavia-viviendas-sociales-maximo-abasolo-isidro-quiroga-navidad.html"
+   "origen": "https://cholilaonline.ar/2026/12/la-municipalidad-de-esquel-realizo-la-apertura-de-sobres-de-la-licitacion-de-18-cuadras-de-cordon-cuneta.html"
   },
   {
-   "id": "comodoro-sesion-extraordinaria-tributaria-2027",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Comodoro",
-   "titulo": "Comodoro: sesión extraordinaria para votar la Tributaria 2027, sin votos asegurados",
-   "bajada": "El Ejecutivo advierte que, sin el paquete impositivo, no podría activar el cobro anticipado de enero y peligrarían eventos y subsidios.",
+   "id": "bigornia-club-cierre-de-ano-2026",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Bigornia Club",
+   "titulo": "Bigornia Club cerró la temporada 2026 con una fiesta multidisciplinaria en Rawson",
+   "bajada": "Hubo reconocimientos a rugby, remo, canotaje, hockey y tenis, y un repaso de las obras de infraestructura del año.",
    "cuerpo": [
-    "El Concejo Deliberante de Comodoro realizará una sesión extraordinaria para tratar en segunda lectura el paquete impositivo 2027, que ya superó la primera lectura y la audiencia pública, igual que la Cuenta del Ejercicio 2025. No hay garantías de que el oficialismo consiga los votos necesarios.",
-    "Para el Ejecutivo, la prioridad es aprobar el esquema antes de que arranque el calendario fiscal: sin él no se puede activar el cobro anticipado de enero. Hay diferencias por la tasa de Abasto y la Tasa de Comercio e Industria; en el bloque del PJ dicen que las objeciones son técnicas. Cerca del intendente sostienen que \"la Tributaria se aprueba como está o no se aprueba\".",
-    "De no aprobarse, el municipio anticipa que no se pondrían en marcha las Colonias de Verano ni la Fiesta del Aniversario de Comodoro, y que los subsidios al transporte y la recolección de residuos, cerca del 25% del gasto, se pagarían \"hasta donde alcancen los fondos\". Fuentes municipales advierten además un impacto en la discusión salarial de marzo.",
-    "El presupuesto, en cambio, admite reconducción sobre el vigente con ajustes por inflación."
+    "El domingo 20 de diciembre se realizó la fiesta de cierre de año del Bigornia Club de Rawson, que reunió a socios, familias y deportistas de las distintas ramas y marcó el final de la temporada 2026. Hubo una entrega de reconocimientos y un balance positivo en lo deportivo y en lo edilicio.",
+    "El presidente de Chubut Deportes, Milton Reyes, acompañó a las autoridades del club en la entrega de distinciones a referentes de disciplinas como rugby, remo, canotaje, hockey y tenis.",
+    "La conducción destacó el crecimiento de la infraestructura gracias al convenio con el Municipio de Rawson, firmado tras el 55.º aniversario del club, y al respaldo del Gobierno del Chubut a través del Plan Galina. Entre las mejoras se mencionaron el recambio total de la luminaria de la Cancha 1, que permite entrenar de noche y organizar eventos más grandes, y la ampliación de los \"dormis\".",
+    "La comisión directiva adelantó que ya trabaja en un nuevo proyecto institucional para seguir mejorando las instalaciones de cara a 2027."
    ],
-   "foto": "legislatura",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/tributaria-2027-othar-subsidios-paritarias-sesion-extraordinaria.html"
+   "foto": "rugby",
+   "arte": "rugby",
+   "origen": "https://www.diariojornada.com.ar/429306/deportes/bigornia_club_tuvo_una_gran_celebracion_de_fin_de_ano"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429322/deportes/lucas_licht_dt_de_cipolletti",
-  "https://www.diariojornada.com.ar/429310/deportes/messi_vuelve_al_monumental_river_recibe_a_inter_miami",
-  "https://www.diariojornada.com.ar/429319/deportes/gran_inversion_para_cumplir_el_sueno_de_los_chicos_del_club_san_martin",
-  "https://www.diariojornada.com.ar/429316/deportes/boca_hizo_una_oferta_formal_por_un_atacante_de_estudiantes",
-  "https://www.elchubut.com.ar/regionales/2026-12-22-20-12-0-papa-noel-llega-al-aeroclub",
-  "https://www.elchubut.com.ar/nota/2026-12-22-20-52-0-lucas-licht-es-el-nuevo-dt-de-cipolletti-para-la-primera-nacional",
-  "https://www.elchubut.com.ar/nota/2026-12-22-19-2-0-alpine-confirmo-cuando-presentara-el-nuevo-auto-de-colapinto",
-  "https://www.eldiarioweb.com/2026/12/sturzenegger-anuncio-el-recorte-de-127-areas-del-ministerio-de-economia/",
-  "https://www.eldiarioweb.com/2026/12/chubut-recibira-financiamiento-por-us600-mil-para-prevencion-de-incendios-forestales/",
-  "https://canal12web.com/que-pasara-con-las-dos-viviendas-que-el-ipv-dio-de-baja-en-chubut-por-la-muerte-de-sus-titulares/",
-  "https://canal12web.com/clubes-de-barrio-el-gobierno-extendio-hasta-marzo-de-2027-el-plazo-para-mantener-los-subsidios-de-luz-y-gas/",
-  "https://canal12web.com/los-data-center-deberan-garantizar-su-propia-energia/",
-  "https://cholilaonline.ar/2026/12/biss-agradecio-a-periodistas-y-medios-de-comunicacion-en-el-tradicional-brindis-de-fin-de-ano.html"
+  "https://www.diariojornada.com.ar/429308/deportes/se_va_otro_jugador_libre_de_san_lorenzo",
+  "https://www.diariojornada.com.ar/429298/deportes/se_sorteo_la_temporada_2027_cuando_seran_los_superclasicos",
+  "https://www.diariojornada.com.ar/429301/deportes/ampliacion_del_monumental_el_gobierno_eximio_a_river_del_pago_de_tributos",
+  "https://www.elchubut.com.ar/regionales/2026-12-22-18-29-0-rentas-municipales-de-gaiman-informa-los-horarios-de-atencion-para-el-23-y-24-de-diciembre",
+  "https://www.elchubut.com.ar/esquel/2026-12-22-18-26-0-el-municipio-implementara-una-plataforma-digital-para-presentar-planos-y-tramitar-permiso-de-construccion",
+  "https://www.elchubut.com.ar/rawson/2026-12-22-18-24-0-la-udc-y-ader-proyectan-practicas-profesionales-y-capacitaciones-para-2027",
+  "https://www.elchubut.com.ar/nota/2026-12-22-18-4-0-ponzio-sello-su-vinculo-con-river-hasta-diciembre-de-2028",
+  "https://cholilaonline.ar/2026/12/anses-quienes-cobran-miercoles-23-diciembre-2026-terminacion-dni.html"
  ]
 }
