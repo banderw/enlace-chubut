@@ -1,86 +1,82 @@
 {
  "notas": [
   {
-   "id": "duran-robo-camion-ruta-3-preventiva",
-   "sec": "policiales",
-   "ciudad": "Garayalde",
-   "tema": "Robo en ruta 3",
-   "titulo": "Prorrogan la prisión preventiva de tres hermanos por el robo comando a un camión en la ruta 3",
-   "bajada": "El juez extendió seis meses la preventiva de los tres acusados por el asalto del 20 de junio, y la defensa propuso a la Fiscalía un juicio abreviado.",
+   "id": "farmacias-deuda-pami-desabastecimiento",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Deuda de PAMI",
+   "lugar": "lead",
+   "titulo": "Farmacias advierten que la deuda de PAMI amenaza el abastecimiento de medicamentos",
+   "bajada": "El presidente del Colegio de Farmacéuticos, Eduardo Molina, dijo que el sector atraviesa una situación financiera muy complicada por los atrasos en los pagos del organismo. Las farmacias siguen entregando medicación, pero algunas ya tienen el stock muy bajo.",
    "cuerpo": [
-    "Emir, Gustavo y Uriel Durán seguirán presos por el robo a un camión sobre la ruta 3, entre Pampa Salamanca y Garayalde. El juez Ariel Tedesco prorrogó la prisión preventiva por seis meses o hasta la audiencia preliminar, lo que ocurra primero.",
-    "La funcionaria de Fiscalía Leila Ritta sostuvo que persiste el riesgo de fuga por la gravedad del hecho, cometido con armas de fuego, y que existe peligro de que los imputados influyan sobre testigos. La Fiscalía presentará en breve la acusación por robo triplemente agravado: por las lesiones graves a una víctima, por el uso de arma de fuego y por haberse cometido en despoblado y en banda.",
-    "El defensor particular, Guillermo Iglesias, no se opuso a la continuidad de la preventiva y propuso avanzar hacia un juicio abreviado.",
-    "El ataque ocurrió el 20 de junio, a las 17.30, en el kilómetro 1.730. Los acusados habrían sobrepasado a un camión que viajaba de Comodoro Rivadavia a Trelew y disparado contra el parabrisas. Después hirieron a dos personas y se llevaron unos 60 millones de pesos y cheques de la caja fuerte. Gendarmería halló la camioneta abandonada y los tres fueron detenidos en un zanjón tras un operativo con canes y drones térmicos."
+    "Eduardo Molina, titular del Colegio de Farmacéuticos, describió un escenario cada vez más complejo por la deuda que mantiene el PAMI con las farmacias. \"Intentamos seguir entregando medicación porque sabemos que para las personas es algo urgente\", sostuvo.",
+    "Explicó que existe un acuerdo entre las farmacias de la provincia y del resto del país para sostener el servicio mientras reclaman que se regularicen los pagos. La decisión busca garantizar la continuidad de los tratamientos, sobre todo de afiliados con medicación crónica.",
+    "Según Molina, el atraso comprende cuatro quincenas, mientras que las droguerías fijan plazos de pago de entre 15 y 21 días para reponer mercadería. Algunas farmacias ya tienen dificultades para conseguir crédito, y los intereses agravan el problema: \"Es una bola de nieve\", describió. Afecta tanto a comercios chicos y medianos como a los más grandes.",
+    "El farmacéutico recordó una situación similar a mediados de los años 90, que derivó en el cierre de numerosas farmacias pequeñas, y advirtió que la desaparición de locales en barrios periféricos dificulta el acceso a los medicamentos. \"Esto no es una cuestión comercial, estamos hablando de una cuestión sanitaria\", enfatizó, y reclamó que el Estado regularice los pagos."
    ],
-   "foto": "policia",
+   "foto": "farmacia",
+   "arte": "banco",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ruta",
-   "origen": "https://www.diariojornada.com.ar/429408/policiales/rumbo_al_juicio_abreviado_por_un_multimillonario_golpe_comando_en_ruta_3"
+   "origen": "https://www.diariojornada.com.ar/429417/magazine/farmacias_alertan_por_la_deuda_de_pami_y_el_riesgo_de_desabastecimiento"
   },
   {
-   "id": "trelew-carniceria-clausurada-navidad",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Clausuras",
-   "titulo": "Trelew: clausuraron una carnicería en vísperas de Navidad y su dueño habla de pérdidas millonarias",
-   "bajada": "La medida se aplicó este jueves tras detectarse una bacteria en una muestra de laboratorio. Afecta a unas diez familias.",
-   "cuerpo": [
-    "Una carnicería de Trelew, ubicada en 25 de Mayo y Santa Fe, fue clausurada este jueves 24 de diciembre luego de que un análisis de laboratorio detectara una bacteria. Su propietario, Walter Cretón, aseguró que la clausura afecta a unas diez familias vinculadas al comercio y compromete pedidos, pagos a proveedores y sueldos.",
-    "Según explicó, la muestra se tomó el 19 de octubre y el resultado tardó cerca de un mes y medio. Defendió las condiciones de higiene del local, que cuenta con una sala de elaboración de chorizos, hamburguesas y milanesas, y recordó que ya habían sido clausurados en febrero por una muestra de pollo.",
-    "“Dejaron las cámaras llenas, no pudimos vender, no pudimos cumplir con los clientes. Es impotencia total”, dijo. La mercadería, entre carne, verduras y lácteos, se vencerá con los días y todavía no pudieron cuantificar la pérdida.",
-    "Esperan nuevos resultados de laboratorio y estiman que, por los plazos administrativos y las fiestas, recién podrían reabrir a comienzos de enero."
-   ],
-   "foto": "asado",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.png",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429406/magazine/perdida_millonaria_en_mercaderia_tras_clausura"
-  },
-  {
-   "id": "madryn-controles-alcoholemia-navidad",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Fiestas en Chubut",
-   "titulo": "Madryn: controles de alcoholemia en accesos y playas durante Navidad",
-   "bajada": "El operativo arrancará a las 2 de la madrugada del 25 con 40 agentes municipales, Policía y Seguridad Vial.",
-   "cuerpo": [
-    "Puerto Madryn tendrá controles de alcoholemia desde las 2 de la madrugada del viernes 25 de diciembre. El dispositivo contará con 40 agentes municipales, la Policía del Chubut y la Agencia Provincial de Seguridad Vial.",
-    "Habrá puestos en la zona costera, el centro, el acceso a Solana de la Patagonia y los ingresos norte y sur, además de controles sobre la ruta nacional 3 para quienes lleguen desde Trelew y el norte provincial.",
-    "Durante la mañana del 25 habrá especial presencia en las playas Paraná y Kaiser y en El Doradillo, donde se espera mucha concurrencia. Por la tarde se reforzarán los accesos de quienes regresen a otros puntos de la provincia. El esquema seguirá todo el fin de semana.",
-    "Además, el municipio reforzó la presencia de inspectores de Tránsito en el centro comercial para evitar la doble fila y el estacionamiento indebido por las compras navideñas."
-   ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-23-19-5-0-habra-controles-en-playas-y-accesos-durante-las-fiestas"
-  },
-  {
-   "id": "deportivo-madryn-sastre-pretemporada-visitantes",
+   "id": "deportivo-madryn-viaje-tucuman-distancia",
    "sec": "deportes",
    "ciudad": "Puerto Madryn",
    "tema": "Deportivo Madryn",
-   "titulo": "Sastre: Deportivo Madryn no sumará a Subiabre y prevé público visitante en el Abel Sastre",
-   "bajada": "El presidente aurinegro dijo que negoció hasta ayer por el delantero chubutense, que seguirá en Chile, y confirmó que la pretemporada empieza el 4 de enero.",
+   "lugar": "lado",
+   "titulo": "Tucumán-Deportivo Madryn, el partido con mayor distancia geográfica de Primera",
+   "bajada": "Casi 2.000 kilómetros separan a las dos ciudades que se medirán por la fecha 11 del Torneo Apertura en el estadio Monumental José Fierro.",
    "cuerpo": [
-    "Ricardo Sastre, presidente de Deportivo Madryn, contó que negoció hasta último momento la incorporación del futbolista chubutense Ian Subiabre, pero que el jugador continuará en el fútbol chileno y la posibilidad quedó descartada.",
-    "El plantel retomará los trabajos el 4 de enero a las 18 para preparar la primera temporada del club en la Liga Profesional. Sastre no descartó que en las próximas horas se conozcan novedades sobre algún refuerzo.",
-    "También aseguró que está “en un altísimo porcentaje confirmado” que los hinchas visitantes podrán viajar a Puerto Madryn. Según dijo, algunos presidentes de clubes ya le anticiparon que llegarán con muchos simpatizantes, algo que movería la hotelería, la gastronomía y el transporte de la ciudad."
+    "La llegada de Deportivo Madryn a la Liga Profesional suma una particularidad al calendario: el cruce con Atlético Tucumán será el de mayor distancia entre las ciudades de origen de los dos equipos en toda la Primera División. Casi 2.000 kilómetros separan a Puerto Madryn de San Miguel de Tucumán.",
+    "El Aurinegro visitará al Decano por la undécima jornada del Torneo Apertura, en el Monumental José Fierro, en uno de los traslados más largos de la temporada.",
+    "La presencia del club chubutense en la máxima categoría pone en primer plano una realidad histórica de los equipos patagónicos: las grandes distancias, los costos de traslado y la logística. Esas dificultades eran rutina en el ascenso; ahora Puerto Madryn recibirá a los principales equipos del fútbol argentino, pero también deberá afrontar viajes de gran extensión."
    ],
    "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
    "arte": "cancha",
-   "lugar": "lado",
-   "origen": "https://canal12web.com/sastre-confirmo-gestiones-por-ian-subiabre-hablo-del-mercado-de-pases-y-anticipo-visitantes-en-madryn/"
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "origen": "https://canal12web.com/atletico-tucuman-deportivo-madryn-el-partido-con-la-mayor-distancia-geografica-de-toda-la-primera-division/"
+  },
+  {
+   "id": "editor-braille-chubut-educacion-especial",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Educación inclusiva",
+   "titulo": "Chubut desarrolló un Editor Braille gratuito para escuelas de Educación Especial",
+   "bajada": "La herramienta fue creada por el Laboratorio de Tecnologías Inclusivas de la Secretaría de Ciencia y Tecnología y se presentó en un encuentro virtual con docentes y directivos.",
+   "cuerpo": [
+    "El Gobierno del Chubut presentó, a través de la Secretaría de Ciencia y Tecnología, una nueva herramienta desarrollada en la provincia: el Editor Braille. Se mostró en un encuentro virtual con docentes y directivos de escuelas de Educación Especial que cuentan con impresoras braille. El trabajo se hizo junto con la Mesa de Organismos Gubernamentales y el Ministerio de Educación.",
+    "Es un software gratuito, de código abierto y que no necesita conexión a internet. Permite adaptar materiales escolares en PDF, mapas y planos, e incorporar textos en braille, imágenes en relieve y gráficos táctiles sin perder la diagramación original.",
+    "Una de sus novedades es que permite superponer el braille sobre los textos impresos, de modo que estudiantes con discapacidad visual, docentes y compañeros trabajen sobre el mismo material. También busca simplificar la adaptación de contenidos y aprovechar las impresoras que ya tienen las escuelas, sin comprar licencias ni equipos nuevos.",
+    "El programa fue probado en impresoras Index Everest-D V3 y V4, tiene interfaz en español y puede usarse con el teclado."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.diariojornada.com.ar/429404/magazine/chubut_desarrollo_un_editor_braille_para_facilitar_la_educacion_inclusiva"
+  },
+  {
+   "id": "snorkeling-lobos-delfines-verano-madryn",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Verano en Madryn",
+   "titulo": "Verano en Puerto Madryn: snorkeling con lobos marinos, delfines y playas calmas",
+   "bajada": "Con aguas templadas y buena visibilidad, la ciudad ofrece propuestas náuticas y de naturaleza para la temporada de calor.",
+   "cuerpo": [
+    "Fuera de la temporada de la ballena franca, el verano convierte a Puerto Madryn en un escenario de aguas templadas y calmas. Sus más de cinco kilómetros de costa urbana tienen playas de pendiente suave, resguardadas del oleaje fuerte por la forma cerrada del golfo, con sectores tranquilos como Playa Paraná o Punta Cuevas.",
+    "Reconocida como Capital Nacional del Buceo, ofrece en verano buena visibilidad y temperatura. Entre las propuestas están los bautismos submarinos y el snorkeling con lobos marinos en la Reserva Natural Punta Loma, a 17 kilómetros del centro, además de kayak al amanecer, stand-up paddle, paseos en catamarán y avistaje de delfines oscuros y comunes en enero y febrero.",
+    "Desde Madryn también se puede armar un circuito por Chubut: Trelew, con el Museo Paleontológico Egidio Feruglio y la Laguna Cacique Chiquichano, Gaiman con su té galés, y Rawson con su puerto."
+   ],
+   "foto": "mar",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
+   "origen": "https://cholilaonline.ar/2026/12/snorkeling-con-lobos-y-delfines-el-plan-de-verano-en-puerto-madryn.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429403/politica/un_conocido_empresario_perdio_un_juicio_y_podrian_embargar_sus_bienes_y_sus_cuentas",
-  "https://www.diariojornada.com.ar/429405/policiales/sujeto_choco_contra_otro_vehiculo_y_no_tenia_licencia_ni_seguro",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-24-14-5-0-en-visperas-de-navidad-chubut-recibio-al-crucero-oosterdam-con-2-740-personas-a-bordo",
-  "https://canal12web.com/navidad-2026-como-seguir-el-recorrido-de-papa-noel-en-tiempo-real/",
-  "https://cholilaonline.ar/2026/12/aquavida-cumplio-21-anos-y-renovo-su-muestra-en-playa-union.html",
-  "https://cholilaonline.ar/2026/12/consejo-de-la-magistratura-porteno-hernan-najenson-es-el-nuevo-titular.html",
-  "https://cholilaonline.ar/2026/12/foto-del-ano-2026-unicef-retrato-roman-nino-ucraniano-36-cirugias.html",
-  "https://cholilaonline.ar/2026/12/corte-suprema-dejo-sin-efecto-fallo-stj-chubut-revisar-absolucion-abuso-sexual-playa-magagna.html"
+  "https://www.diariojornada.com.ar/429406/magazine/una_carniceria_perdio_millones_tras_una_clausura",
+  "https://www.diariojornada.com.ar/429419/politica/el_mensaje_de_villarruel_por_las_fiestas_futuro_incierto_para_2027",
+  "https://cholilaonline.ar/2026/12/navidad-y-ano-nuevo-en-el-rayentray-menu-de-gala-y-precios-en-madryn.html",
+  "https://cholilaonline.ar/2026/12/seguros-de-autos-alerta-por-los-cambios-en-la-destruccion-total.html",
+  "https://cholilaonline.ar/2026/12/fmi-en-navidad-el-gobierno-pago-us-332-millones-y-mira-al-2027.html"
  ]
 }
