@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "trelew-atropello-menor-av-trabajadores",
+   "fecha": "2026-12-24T06:07:13-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un niño de 11 años fue atropellado en la avenida De los Trabajadores y sufrió lesiones leves",
+   "bajada": "El hecho ocurrió cerca de las 18 del miércoles, en la zona norte de la ciudad. Fue atendido en el hospital público.",
+   "cuerpo": [
+    "Un niño de 11 años fue atropellado el miércoles por la tarde en la avenida De los Trabajadores, cerca de su cruce con la calle Cipolletti, en el sector norte de Trelew. Fue trasladado al hospital con traumatismos en distintas partes del cuerpo.",
+    "Según la información policial, lo embistió un Chevrolet Corsa conducido por su propietario, un hombre de 44 años. Una tía del chico llegó al lugar y lo acompañó en la ambulancia.",
+    "Desde el hospital informaron luego que las lesiones eran leves. No se dieron más precisiones sobre cómo ocurrió el accidente ni sobre las responsabilidades."
+   ],
+   "arte": "ruta",
+   "tema": "Accidentes"
+  },
+  {
+   "id": "esquel-residuos-fiestas-esquema",
+   "fecha": "2026-12-24T06:07:12-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: recolección reducida en las fiestas, solo en el centro el 24 y el 26 y sin servicio el 25",
+   "bajada": "La gerente de Girsu pidió colaboración a los vecinos ante un esquema de trabajo reducido. Tras los feriados, el servicio podría demorar entre tres y cinco días en normalizarse.",
+   "cuerpo": [
+    "La gerente de Girsu de la Municipalidad de Esquel, Mariana López Rey, explicó cómo funcionará la recolección durante las fiestas. El 24 y el 26 de diciembre se priorizará la zona céntrica, donde se concentra la mayor actividad comercial y gastronómica, y el jueves 25 no habrá recolección de ningún tipo. Para Año Nuevo se prevé un esquema similar.",
+    "La cobertura dependerá de cuántos trabajadores puedan presentarse y de si se pueden reforzar los recorridos. Desde el área advirtieron que recuperar los residuos acumulados durante los feriados es complejo y que el servicio podría tardar entre tres y cinco días en volver a la normalidad.",
+    "López Rey pidió «sostener la separación domiciliaria y evitar sacar a la vía pública todos los residuos juntos». Los materiales inorgánicos limpios, como plásticos y embalajes, pueden quedarse en los hogares hasta que corresponda su recolección. También recomendó evitar los residuos voluminosos y las limpiezas generales de patios, que sobrecargan un servicio con menos camiones.",
+    "La planta de residuos recibirá materiales el 25 de diciembre y el 1 de enero. En verano funciona los sábados y domingos de 9 a 20, con ingreso por el sector de serenos, que indican dónde dejar los residuos."
+   ],
+   "arte": "ciudad",
+   "tema": "Residuos fiestas"
+  },
+  {
    "id": "grupo-misionero-mama-margarita-gastre-donaciones",
    "fecha": "2026-12-24T05:06:53-03:00",
    "sec": "ultimas",
@@ -1344,36 +1375,6 @@
    ],
    "arte": "petroleo",
    "tema": "Incendio en PECOM"
-  },
-  {
-   "id": "moto-robada-centro-trelew",
-   "fecha": "2026-12-23T07:06:18-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: interceptaron a un motociclista de 27 años que circulaba con una moto robada en el centro",
-   "bajada": "La Policía secuestró una Motomel CX 150 que había sido sustraída en abril. El joven seguirá en libertad, pero será imputado como encubridor.",
-   "cuerpo": [
-    "La Policía interceptó a un motociclista en el radio céntrico de Trelew y, al verificar el vehículo, constató que tenía pedido de secuestro por robo. El procedimiento se realizó este martes después del mediodía, en la intersección de Ramón y Cajal y la avenida 9 de Julio.",
-    "El joven, de 27 años, quedó demorado en el lugar hasta que la fiscalía dispuso que continuara en libertad, aunque fue notificado de que será imputado como encubridor de la sustracción.",
-    "La moto incautada es una Motomel CX 150 que había sido robada el 29 de abril de un domicilio de la jurisdicción de la comisaría Segunda, la seccional a la que más motos le sustrajeron en lo que va del año."
-   ],
-   "arte": "ciudad",
-   "tema": "Seguridad Trelew"
-  },
-  {
-   "id": "jefaturas-policiales-esquel-trevelin-relevos",
-   "fecha": "2026-12-23T06:07:10-03:00",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "titulo": "Renuevan las jefaturas policiales en Esquel, Trevelin y la Unidad Regional",
-   "bajada": "La comisario mayor Carolina Pauli confirmó relevos ya formalizados y un operativo de traslados que se hará en los primeros días de enero.",
-   "cuerpo": [
-    "La Unidad Regional Esquel inició una reestructuración de sus mandos superiores y de dependencias clave de la circunscripción, según confirmó su titular, la comisario mayor Carolina Pauli. El esquema incluye relevos ya formalizados en Esquel y Trevelin, y traslados interurbanos que se ejecutarán en enero.",
-    "La Comisaría Segunda de Esquel quedó a cargo del comisario inspector Federico Damián Fedrizzi, que venía de la Comisaría de Trevelin. Su lugar lo ocupó el comisario José María Miñán, que dirigía la unidad de Seguridad Rural de Trevelin. El comisario inspector Fernando Alvarez, jefe saliente de la Segunda, pasó a conducir el área de Monitoreo. La Comisaría Primera no tiene cambios.",
-    "Además, la Comisaría de Lago Puelo quedará a cargo de quien encabezaba la División Drogas de Esquel, y el jefe saliente de esa división fue trasladado a Trelew. En la mayoría de las restantes dependencias de la comarca se ratificó a las autoridades actuales."
-   ],
-   "arte": "ciudad",
-   "tema": "Policía del Chubut"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
