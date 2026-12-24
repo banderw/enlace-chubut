@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "500-policias-operativos-navidad",
+   "fecha": "2026-12-24T02:06:48-03:00",
+   "sec": "policiales",
+   "ciudad": "Provincia",
+   "titulo": "Unos 500 policías participarán de los operativos de prevención de Navidad en Chubut",
+   "bajada": "Los controles comenzarán antes de la medianoche del 24 y seguirán durante todo el fin de semana largo, con más presencia en Trelew, Madryn, Esquel y Comodoro.",
+   "cuerpo": [
+    "Cerca de 500 efectivos de la Policía del Chubut estarán afectados a los operativos de prevención de Nochebuena y Navidad en toda la provincia, con mayor intensidad en Trelew, Puerto Madryn, Esquel y Comodoro Rivadavia.",
+    "Lo anticipó el comisario Omar Delgado, director de Seguridad, quien explicó que habrá controles en rutas y en puntos estratégicos de las ciudades, que arrancarán antes de la medianoche del 24 y se extenderán durante todo el fin de semana largo.",
+    "Participarán policías convencionales y personal de fuerzas especiales, motorizados, Canes, el Geop y las brigadas. Delgado evitó dar demasiados detalles del plan para no comprometer los resultados."
+   ],
+   "arte": "ciudad",
+   "tema": "Fiestas",
+   "lugar": "lado"
+  },
+  {
+   "id": "tercer-p3-orion-trelew-armada",
+   "fecha": "2026-12-24T02:06:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Llegó a Trelew el tercer avión P-3 Orion que incorporará la Armada",
+   "bajada": "La aeronave aterrizó en la Base Aeronaval Almirante Zar y es la tercera de las cuatro que sumará la fuerza.",
+   "cuerpo": [
+    "La Armada Argentina recibió este martes en la Base Aeronaval Almirante Zar, de Trelew, el tercero de los cuatro aviones P-3 Orion que incorporará para reforzar sus capacidades de exploración de largo alcance.",
+    "Las aeronaves servirán para la vigilancia y el control de los espacios marítimos de interés nacional, y permitirán potenciar las tareas de búsqueda y rescate y la protección de los recursos y los derechos de soberanía del país."
+   ],
+   "arte": "ciudad",
+   "tema": "Armada en Trelew",
+   "lugar": "lead"
+  },
+  {
    "id": "quirno-lapid-reclamo-malvinas",
    "fecha": "2026-12-24T00:07:04-03:00",
    "sec": "nacionales",
@@ -214,8 +245,7 @@
     "Durante la semana del 4 de enero, delegados de la Liga Profesional inspeccionarán el estadio Abel Sastre, que ya cuenta con avales de Conmebol. El club también planea obras en vestuarios y gimnasio de cara a la nueva categoría."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "pecom-analisis-agua-arroyo-la-mata",
@@ -230,8 +260,7 @@
     "El plan de vigilancia ambiental incluye la toma diaria de muestras de agua y suelo en distintos puntos de la franja costera y controles mar adentro. El lunes, PECOM se reunió con autoridades de la Secretaría de Medio Ambiente provincial y con la consultora Environmental Resources Management (ERM), donde presentó los ejes del plan de caracterización de ecosistemas dentro de la Hoja de Ruta para Diagnóstico Ambiental, ya incorporada a los expedientes en trámite."
    ],
    "arte": "petroleo",
-   "tema": "Incendio PECOM",
-   "lugar": "lead"
+   "tema": "Incendio PECOM"
   },
   {
    "id": "massoni-foto-luque-bowen-trelew",
@@ -1346,37 +1375,6 @@
    ],
    "arte": "humo",
    "tema": "Manejo del fuego"
-  },
-  {
-   "id": "soyeap-desafiliacion-fatep",
-   "fecha": "2026-12-23T04:07:17-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El Soyeap resolvió desafiliarse de la FATEP y denunció una intromisión en el gremio",
-   "bajada": "Su secretario general, Carlos Constante, convocó a una asamblea extraordinaria en enero y pidió el desbloqueo de las cuentas del sindicato.",
-   "cuerpo": [
-    "El Sindicato de Obreros y Empleados de la Administración Pública (Soyeap) del Chubut resolvió desafiliarse de la Federación Argentina de Trabajadores Estatales Provinciales (FATEP) por una supuesta «intromisión en asuntos internos». Según explicó su secretario general, Carlos Constante, el gremio es una entidad de primer grado y es el sindicato el que debe resolver sus problemas.",
-    "La Comisión Directiva convocó a una asamblea extraordinaria de afiliados para enero, donde se resolverá la cuestión de manera definitiva. Constante indicó además que presentaron una denuncia penal contra el dirigente de la FATEP José Mariani, a quien acusa de arrogarse el derecho de intervenir el sindicato y manejar sus fondos sin orden judicial.",
-    "El gremio también solicitó a las autoridades el desbloqueo de sus cuentas en el Banco del Chubut, que según Constante fueron bloqueadas de manera extraoficial. Pese a esto, dijo que en estos días entregaron más de 700 cajas navideñas a afiliados de toda la provincia y aseguró que «nuestro gremio está de pie»."
-   ],
-   "arte": "banco",
-   "tema": "Soyeap"
-  },
-  {
-   "id": "torres-reeleccion-despierta-chubut-sin-lla",
-   "fecha": "2026-12-23T04:07:16-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Torres va por la reelección con Despierta Chubut, sin los libertarios, y el PJ va unido con Luque",
-   "bajada": "La alianza oficialista quedó inscripta sin La Libertad Avanza; el peronismo presentará a Luque y Bowen bajo el frente Unidos por Chubut.",
-   "cuerpo": [
-    "La coalición oficialista Despierta Chubut quedó formalmente inscripta este lunes sin el sello libertario que conduce en la provincia el diputado nacional César Treffinger. El vencimiento del plazo para presentar alianzas cerró semanas de especulaciones sobre un acuerdo entre el gobernador Ignacio Torres y La Libertad Avanza, que no prosperó pese a los acercamientos con Karina Milei.",
-    "Torres consolidó su armado con el PRO, la UCR, el Partido Acción Chubutense y distintas agrupaciones vecinales. La Libertad Avanza conserva la opción de competir con candidatos propios: Treffinger firmó la convocatoria a internas para el 10 de enero y, según se indicó, resiste presiones de la Casa Rosada para bajar su candidatura. La definición se conocerá a más tardar el 15 de enero, cuando cierre el registro de listas.",
-    "En 2023, Torres ganó con 117.628 votos (35,77%), apenas 6.213 más que Juan Pablo Luque (111.415; 33,88%), mientras que Treffinger fue tercero con 43.096 (13,11%).",
-    "Del otro lado, el peronismo mantuvo la unidad y volverá a llevar a Luque como candidato a gobernador, acompañado por el intendente de Dolavon, Dante Bowen, en el frente Unidos por Chubut. Despierta Chubut también convocó a internas para el 10 de enero."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
