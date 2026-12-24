@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "torres-intendentes-comarca-andina-despierta-chubut",
+   "fecha": "2026-12-24T09:07:09-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Torres: todos los intendentes de la Comarca Andina jugarán dentro de Despierta Chubut",
+   "bajada": "El gobernador confirmó que la región tendrá un diputado entre los 16 integrantes de la Legislatura, aunque se reservó el nombre del candidato.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres aseguró que todos los intendentes de la Comarca Andina trabajarán electoralmente dentro del frente Despierta Chubut. «Todos los intendentes de la Comarca van a jugar bajo el paraguas de Despierta Chubut», afirmó, de cara a las elecciones del 21 de marzo.",
+    "Además confirmó que la región tendrá un diputado entre los 16 integrantes de la Legislatura, pero evitó anticipar quién será: «El nombre todavía me lo voy a reservar». Lo dijo durante una recorrida por el noroeste provincial, en la que visitó El Maitén, El Hoyo y Lago Puelo, con entrega de viviendas, anuncios de obras y la inauguración del nuevo hospital lagopuelense.",
+    "Torres destacó las inversiones deportivas y las 250 obras del Plan Galina, así como las más de 370 viviendas y los trabajos de infraestructura energética. También se refirió a la ampliación del acceso al gas natural: las obras de las plantas compresoras y el empalme del Gasoducto Cordillerano, financiadas junto a Río Negro y Neuquén, darán factibilidad de conexión a más de 12.500 familias de la región, más de 350 de ellas en El Maitén.",
+    "El mandatario remarcó que la meta es que las familias puedan conectarse antes del próximo invierno y dejar atrás los altos costos de calefacción: según dijo, el metro de leña está entre 50.000 y 70.000 pesos en los lugares más caros, y en una casa se pueden llegar a pagar entre 500.000 y 700.000 pesos por mes. Sostuvo que el acceso al gas es una cuestión de justicia social."
+   ],
+   "arte": "cordillera",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "lucas-valle-motorista-bmw-turismo-carretera",
+   "fecha": "2026-12-24T09:07:08-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Lucas Valle ya tiene motorista para el BMW con el que correrá en el Turismo Carretera",
+   "bajada": "El piloto de Rawson se suma al equipo Fispa Corse-Ambrogio Racing y contará con «Rody» Agut, el preparador del motor del campeón Julián Santero.",
+   "cuerpo": [
+    "El piloto de Rawson Lucas Valle tendrá motorista para su debut con el tercer BMW del equipo Fispa Corse-Ambrogio Racing en el Turismo Carretera: será «Rody» Agut, quien tendrá a cargo la planta impulsora de la flamante unidad.",
+    "Agut es el mismo preparador que atiende el motor del auto del campeón Julián Santero, con quien trabaja desde la novena fecha del campeonato 2026, disputada en Posadas. El título del mendocino fue el sexto para el histórico preparador de San Martín, que ya había sido campeón en 1993, 2013, 2020, 2021 y 2023 junto a distintos pilotos.",
+    "Al equipo también se suma Rodrigo Lugón, que continuará con las tareas de Daniel Berra, como hacía en el Ford Mustang que el piloto cordobés condujo durante el año.",
+    "La escudería, dirigida por Mauricio Tucci, todavía no confirmó si tendrá un cuarto piloto en TC o TC Pista, luego de la baja por razones presupuestarias de Lucas Bohdanowicz."
+   ],
+   "arte": "cancha",
+   "tema": "Turismo Carretera"
+  },
+  {
+   "id": "esquel-prision-efectiva-ataque-barrio-ceferino",
+   "fecha": "2026-12-24T09:07:07-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: tres hombres aceptaron tres años de prisión efectiva por un ataque a un joven en el barrio Ceferino",
+   "bajada": "Reconocieron su responsabilidad en un juicio abreviado por la agresión con golpes y armas blancas ocurrida el 24 de abril. La sentencia quedó firme.",
+   "cuerpo": [
+    "Tres hombres fueron condenados a tres años de prisión efectiva por el ataque a un joven ocurrido el 24 de abril, alrededor de las 5:40, en la intersección de Perito Moreno y pasaje Chubut, en el barrio Ceferino de Esquel. Reconocieron los hechos, aceptaron la pena mediante un acuerdo de juicio abreviado entre la Fiscalía y las defensas, y renunciaron a los plazos procesales.",
+    "Según la acusación que expusieron en la audiencia el fiscal Fidel González y el procurador de Fiscalía Carlos Cavallo, los tres persiguieron a la víctima a pie, la alcanzaron, la arrojaron al suelo y la golpearon con puños, patadas y armas blancas. El joven sufrió múltiples heridas cortantes y punzantes que pusieron en riesgo su vida, además de lesiones en los brazos y el rostro.",
+    "La víctima fue trasladada de urgencia al Hospital Zonal de Esquel, donde fue operada en dos oportunidades y estuvo cerca de diez días internada en terapia intensiva.",
+    "Durante la audiencia, el juez Jorge Criado preguntó a cada uno de los imputados si admitía su participación y si estaba de acuerdo con la pena. Los tres respondieron que sí. Al renunciar a los plazos, la sentencia quedó firme y los condenados comenzaron a cumplir la condena."
+   ],
+   "arte": "ciudad",
+   "tema": "Justicia Esquel"
+  },
+  {
    "id": "laesprella-remo-beach-sprint-seleccion",
    "fecha": "2026-12-24T08:07:30-03:00",
    "sec": "deportes",
@@ -1331,52 +1379,6 @@
    ],
    "arte": "playa",
    "tema": "Verano en Madryn"
-  },
-  {
-   "id": "jornada-terapias-integrativas-puerto-madryn",
-   "fecha": "2026-12-23T09:06:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: jornada de terapias integrativas el domingo 27 en el Teatro La Rosada",
-   "bajada": "Será de 17 a 22:30, con charlas, consultas individuales y actividades vivenciales; la entrada cuesta $10.000.",
-   "cuerpo": [
-    "El Teatro La Rosada (Paulina Escardó 187) será sede el domingo 27 de la Jornada de Terapias Integrativas, pensada como una “pausa activa” en medio del movimiento de fin de año. Sus organizadoras, Nora Fitzner y María del Rosario Ferreira, explicaron que habrá actividades interactivas con profesionales.",
-    "Además de charlas grupales, habrá buffet, patio, música y espacios de atención personalizada con consultas, masajes y prácticas como reflexología. Se sugiere llevar lápiz y papel para las actividades de astrología y tarot astrológico.",
-    "La entrada, de $10.000, incluye todas las charlas y experiencias grupales y se podrá comprar el mismo domingo en la boletería del teatro. Más datos, en las cuentas de Instagram de Teatro La Rosada y Amara Portal del Sol."
-   ],
-   "arte": "escenario",
-   "tema": "Agenda"
-  },
-  {
-   "id": "cortes-luz-comodoro-esquel-23-diciembre",
-   "fecha": "2026-12-23T09:06:52-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Cortes de luz este miércoles en Comodoro Rivadavia y Esquel",
-   "bajada": "En Comodoro hay un corte programado y una falla imprevista sin hora de reposición; en Esquel habrá una interrupción por poda de 12 a 13:45.",
-   "cuerpo": [
-    "En Comodoro Rivadavia, la SCPL informó un corte programado por mantenimiento que alcanza a los sectores San Martín, Ceferino, José Fuchs, Newbery, 13 de Diciembre y 9 de Julio, con restitución prevista a las 11.",
-    "Además, una falla imprevista dejó sin energía a Los Bretes, Cerro Solo, Abel Amaya, 30 de Octubre, Extensión del 30 de Octubre, Las Américas, Cordón Forestal y sectores de Pueyrredón y Roca. La cooperativa aún no comunicó un horario estimado de normalización.",
-    "En Esquel, la Cooperativa 16 de Octubre realizará entre las 12 y las 13:45 tareas de poda preventiva sobre la línea troncal de media tensión. El corte abarca el área entre las avenidas Alvear y Ameghino, desde avenida Perón hasta la calle Brown.",
-    "Piden a los vecinos evitar estacionar y circular en la zona de trabajo, sobre avenida Perón entre Alvear y Rivadavia."
-   ],
-   "arte": "ciudad",
-   "tema": "Cortes de luz"
-  },
-  {
-   "id": "clima-chubut-ventoso-tormentas-23-diciembre",
-   "fecha": "2026-12-23T09:06:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Miércoles ventoso e inestable en Chubut, con tormentas aisladas por la tarde",
-   "bajada": "El Servicio Meteorológico Nacional anticipa ráfagas de hasta 69 km/h y máximas de entre 16 y 26 °C según la región.",
-   "cuerpo": [
-    "El pronóstico para este miércoles 23 de diciembre indica cielo mayormente nublado en la provincia, con probabilidad de lluvias y tormentas aisladas durante la tarde y vientos del oeste.",
-    "En Rawson, Trelew, Gaiman, Dolavon y Puerto Madryn se esperan mínimas de 16 °C y máximas de 26 °C, con ráfagas de hasta 59 km/h. En Comodoro Rivadavia y Rada Tilly las temperaturas oscilarán entre 15 y 24 °C.",
-    "Las temperaturas más bajas serán para Esquel y Trevelin, con entre 8 y 16 °C y ráfagas que podrían llegar a los 69 km/h."
-   ],
-   "arte": "noche",
-   "tema": "Clima"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
