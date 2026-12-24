@@ -77,6 +77,69 @@
  ],
  "notas": [
   {
+   "id": "gastronomicos-trelew-balance-2026",
+   "fecha": "2026-12-23T22:06:57-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Gastronómicos y hoteleros de Trelew hicieron balance de 2026 y destacaron el impacto de los eventos en el centro",
+   "bajada": "La Asociación Empresaria Gastronómica y Hotelera de Trelew y el Valle apuesta a seguir posicionando a la ciudad como destino de eventos.",
+   "cuerpo": [
+    "Marcelo Díaz Keiran, secretario de la Asociación Empresaria Gastronómica y Hotelera de Trelew y el Valle de Chubut, hizo un balance del año: \"Cerramos un año de mucho trabajo en conjunto con los comercios, las instituciones y el municipio\".",
+    "Explicó que cuando el centro se llena de gente, la gastronomía es de los primeros sectores en notarlo, y adelantó que la entidad seguirá impulsando propuestas que fortalezcan al sector y posicionen a Trelew y al Valle como destino de eventos.",
+    "El empresario gastronómico Axel Seitz, propietario de Muud Café y del servicio de catering Gazpacho, valoró el movimiento en el centro comercial a partir de las acciones comerciales y los eventos a cielo abierto, que según dijo tienen un impacto directo en cafés, bares y restaurantes."
+   ],
+   "arte": "ciudad",
+   "tema": "Comercio"
+  },
+  {
+   "id": "cooperativa-rawson-camion-hidroelevador",
+   "fecha": "2026-12-23T22:06:56-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "La Cooperativa de Rawson incorporó un camión hidroelevador después de casi 15 años",
+   "bajada": "El equipo está destinado al área de Energía y apunta a mejorar el mantenimiento de la red eléctrica y reducir los tiempos de respuesta ante reclamos.",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos de Rawson volvió a sumar un camión hidroelevador, algo que no ocurría desde hacía casi 15 años. El vehículo quedará en el área de Energía y reforzará la capacidad operativa del servicio eléctrico de la ciudad.",
+    "Según la entidad, el nuevo equipamiento permitirá optimizar las tareas de mantenimiento, reparación y ampliación de la infraestructura eléctrica, mejorar la seguridad del personal y acortar los tiempos de respuesta ante reclamos y contingencias.",
+    "La compra se suma a un proceso de incorporación de equipamiento estratégico que incluye un camión desobstructor de cloacas, bombas cloacales y de agua, celdas eléctricas y transformadores."
+   ],
+   "arte": "ciudad",
+   "tema": "Cooperativa de Rawson",
+   "lugar": "lado"
+  },
+  {
+   "id": "deportivo-madryn-debut-primera-24-enero",
+   "fecha": "2026-12-23T22:06:55-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn debutará en Primera el 24 de enero ante Independiente y la pretemporada arranca el 4",
+   "bajada": "El presidente Ricardo Sastre confirmó las fechas, descartó cambios en el fixture y anticipó entre 8 y 10 salidas y una cifra similar de incorporaciones.",
+   "cuerpo": [
+    "Ricardo Sastre, presidente de Deportivo Madryn, confirmó que el debut en la Liga Profesional será el 24 de enero como local ante Independiente de Avellaneda. Descartó los rumores de una postergación o de un inicio directo frente a Vélez en la tercera fecha: \"las fechas son inamovibles\", sostuvo, y agregó que la pretemporada comienza el 4 de enero.",
+    "Sobre el plantel, el dirigente estimó entre 8 y 10 salidas y una cantidad parecida de refuerzos, con la idea de sumar \"10 guerreros\" que aporten intensidad y jerarquía, sin descartar oportunidades de mercado.",
+    "Durante la semana del 4 de enero, delegados de la Liga Profesional inspeccionarán el estadio Abel Sastre, que ya cuenta con avales de Conmebol. El club también planea obras en vestuarios y gimnasio de cara a la nueva categoría."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lado"
+  },
+  {
+   "id": "pecom-analisis-agua-arroyo-la-mata",
+   "fecha": "2026-12-23T22:06:54-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "PECOM presentó análisis de agua dentro de los valores guía y sigue la remediación en el arroyo La Mata",
+   "bajada": "La empresa informó a las autoridades los resultados de las muestras tomadas entre el 13 y el 16 de diciembre, después de las lluvias del día 12.",
+   "cuerpo": [
+    "PECOM comunicó este miércoles que entregó a los organismos competentes los resultados de las muestras de agua recolectadas los días 13, 14, 15 y 16 de diciembre. Según la compañía, los parámetros se ubican dentro de los valores guía que fija la normativa, lo que marca una tendencia favorable.",
+    "Mientras tanto, continúan la limpieza y la remediación en el arroyo La Mata, junto con la remoción de materiales que pudieran haber sido afectados por el derrame. La empresa aseguró que mantendrá un intercambio periódico de resultados con los organismos de control.",
+    "El plan de vigilancia ambiental incluye la toma diaria de muestras de agua y suelo en distintos puntos de la franja costera y controles mar adentro. El lunes, PECOM se reunió con autoridades de la Secretaría de Medio Ambiente provincial y con la consultora Environmental Resources Management (ERM), donde presentó los ejes del plan de caracterización de ecosistemas dentro de la Hoja de Ruta para Diagnóstico Ambiental, ya incorporada a los expedientes en trámite."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio PECOM",
+   "lugar": "lead"
+  },
+  {
    "id": "massoni-foto-luque-bowen-trelew",
    "fecha": "2026-12-23T21:06:51-03:00",
    "sec": "politica",
@@ -281,8 +344,7 @@
     "Desde Salud indicaron que el convenio se enmarca en la transformación del modelo de atención y gestión sanitaria, para mejorar la respuesta del sistema, la calidad de los cuidados y el uso de los recursos públicos."
    ],
    "arte": "ciudad",
-   "tema": "Salud Mental",
-   "lugar": "lado"
+   "tema": "Salud Mental"
   },
   {
    "id": "rawson-pirotecnia-prohibida-controles",
@@ -314,8 +376,7 @@
     "Para cerrar, el jefe comunal deseó que las familias de Rawson pasen unas lindas fiestas y que 2027 sea un gran año."
    ],
    "arte": "ciudad",
-   "tema": "Rawson",
-   "lugar": "lead"
+   "tema": "Rawson"
   },
   {
    "id": "rawson-noche-de-los-comercios-segunda-edicion",
@@ -331,8 +392,7 @@
     "El secretario de Educación, Cultura y Recreación, Daniel Tamame, dijo que esperan que la iniciativa se mantenga porque la respuesta de los vecinos es cada vez mejor. El director de Comercio, Alejo Williams, destacó que esta edición superó la convocatoria del año pasado y remarcó la importancia de sumar más locales."
    ],
    "arte": "ciudad",
-   "tema": "Comercio",
-   "lugar": "lado"
+   "tema": "Comercio"
   },
   {
    "id": "trelew-club-center-inauguracion",
@@ -1316,70 +1376,6 @@
    ],
    "arte": "ciudad",
    "tema": "Punto Limpio"
-  },
-  {
-   "id": "trelew-concejo-alivio-fiscal-comercio-industria",
-   "fecha": "2026-12-23T01:06:52-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "El Concejo de Trelew aprobó el alivio fiscal para comercios y un régimen de promoción industrial",
-   "bajada": "En la misma sesión se aprobó la actualización de la tarifa de taxis, un nuevo juez de Paz y un terreno para un centro de salud en Planta de Gas.",
-   "cuerpo": [
-    "El Concejo Deliberante de Trelew aprobó dos proyectos para aliviar la carga fiscal y promover la actividad económica: el Régimen de Promoción Industrial y Logística, impulsado por la Coordinación de Rentas municipal, y el Régimen de Alivio Fiscal para el sector comercial, presentado por el intendente Gerardo Merino. Ambos tuvieron el acompañamiento de todos los bloques.",
-    "Los ediles también aprobaron la adhesión municipal a la Ley Provincial VII N.º 105, que prorroga la emergencia económica, financiera y administrativa en la provincia, y dieron curso a la actualización de la tarifa del servicio de taxis.",
-    "En materia judicial se aprobó la designación de Gonzalo Saucedo como juez de Paz titular del Juzgado N.º 1 de la ciudad. Además se autorizó el comodato de un inmueble municipal en Juana Azurduy de Padilla 415 a la Secretaría de Salud de la provincia, para construir un Centro de Atención Primaria de la Salud en el barrio Planta de Gas.",
-    "La sesión la encabezó la presidenta del cuerpo, Claudia Solís, quien continuará en el cargo durante 2027, con Daniel Asciutto como vicepresidente primero."
-   ],
-   "arte": "ciudad",
-   "tema": "Concejo de Trelew"
-  },
-  {
-   "id": "pecom-boro-arsenico-stella-maris",
-   "fecha": "2026-12-23T01:06:51-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Incendio en PECOM: detectaron boro y arsénico entre los químicos que llegaron al mar",
-   "bajada": "A 19 días del siniestro, todavía quedan restos de esos elementos en la playa del barrio Stella Maris, según las actuaciones judiciales.",
-   "cuerpo": [
-    "La presencia de boro y arsénico entre los productos químicos que llegaron al mar tras la explosión y el incendio en la planta de PECOM, en el Parque Industrial de Comodoro Rivadavia, es uno de los principales datos que surgen de las actuaciones impulsadas por la Fiscalía de Estado y la Secretaría de Ambiente del Chubut.",
-    "Pasaron 19 días del siniestro y aún se detectan restos de esas sustancias en la playa del barrio Stella Maris. La situación mantiene la preocupación de las autoridades y genera incertidumbre sobre las condiciones ambientales para habilitar la temporada de verano.",
-    "Según la presentación judicial, transcurrieron unas cinco horas entre que se supo que los líquidos habían llegado al arroyo La Mata y el inicio de las tareas de contención del derrame.",
-    "Las actuaciones también ponen en discusión lo que preveía el plan de contingencia de PECOM para evitar que los productos industriales, mezclados con el agua usada por los bomberos, salieran del predio y llegaran a la costa."
-   ],
-   "arte": "humo",
-   "tema": "PECOM"
-  },
-  {
-   "id": "diputados-presupuesto-2027-super-rigi-cabotaje",
-   "fecha": "2026-12-23T00:06:52-03:00",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "titulo": "Diputados cerró el año con el Presupuesto 2027, el Súper RIGI y el régimen de cabotaje",
-   "bajada": "La Cámara baja ratificó los cambios del Senado al Presupuesto con 144 votos y aprobó dos leyes clave para las inversiones y el transporte marítimo.",
-   "cuerpo": [
-    "La Cámara de Diputados cerró su actividad del año con una larga sesión en la que el oficialismo, sin mayoría propia, logró mayorías variables con el PRO, la UCR, el MID y legisladores cercanos a distintos gobernadores. El presidente de la Cámara, Martín Menem, reunió los 129 diputados necesarios para abrir el debate, mientras el peronismo se retiró del recinto en señal de protesta.",
-    "Con 144 votos a favor, seis en contra y 85 abstenciones, se ratificaron los cambios que introdujo el Senado al Presupuesto 2027. Las partidas para las universidades nacionales quedaron en $9,3 billones, cerca de un 26% más que el cálculo inicial, y el 90% de los fondos adicionales se destinará a recomponer salarios desde enero.",
-    "El Súper RIGI, pensado para inversiones superiores a los US$1.000 millones, obtuvo 134 votos afirmativos, 96 negativos y cinco abstenciones. Incorpora el criterio de considerar nacionales los bienes que no superen en más de un 15% una oferta extranjera comparable, además de controles de importaciones y sanciones más duras por incumplir el compre nacional.",
-    "Por 137 votos contra 102 y dos abstenciones se sancionó además el nuevo Régimen de Cabotaje, Marina Mercante y Admisión Temporaria, que habilita a buques de bandera extranjera a operar entre puertos argentinos. El oficialismo consiguió también media sanción para el proyecto contra el juego ilegal, que vuelve al Senado, y avanzó con convenios bilaterales entre Argentina y Estados Unidos."
-   ],
-   "arte": "ciudad",
-   "tema": "Congreso"
-  },
-  {
-   "id": "milei-cadena-nacional-balance-2026",
-   "fecha": "2026-12-22T23:06:54-03:00",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "titulo": "Milei hizo un balance del año en cadena nacional y habló de “18 meses difíciles”",
-   "bajada": "El Presidente, acompañado por su Gabinete, apuntó al Congreso y explicó los dos shocks que, según dijo, frenaron la economía.",
-   "cuerpo": [
-    "Javier Milei habló en cadena nacional, junto a la plana mayor del Ejecutivo, a pocos días de Navidad. Dijo que el país atravesó “un diciembre tranquilo y en paz” y agradeció a la ciudadanía “por soportar 18 meses difíciles”. Admitió que el proceso exigió sacrificios: “salir de Egipto nunca fue fácil”.",
-    "Recordó que en el primer semestre de 2025 la economía crecía por encima del 6% anual, la inflación de mayo corría al 1,5% y la pobreza rondaba el 30%. Luego, afirmó, hubo dos shocks consecutivos: uno “provocado por la política puertas adentro” y otro llegado del exterior.",
-    "Responsabilizó a la oposición legislativa de intentar desestabilizar el programa económico y mencionó “cuarenta leyes para romper el equilibrio fiscal y siete intentos de juicio político”, que calificó como intentos de golpe de Estado.",
-    "Según su explicación, la tensión política llevó a los inversores a desprenderse de bonos por temor al regreso del kirchnerismo, lo que presionó sobre el riesgo país, aceleró la inflación y encareció el crédito, frenando la actividad."
-   ],
-   "arte": "ciudad",
-   "tema": "Cadena nacional"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
