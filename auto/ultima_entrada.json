@@ -1,66 +1,86 @@
 {
  "notas": [
   {
-   "id": "club-andino-esquel-plan-galina",
-   "sec": "deportes",
-   "ciudad": "Esquel",
-   "tema": "Plan Galina",
-   "titulo": "Chubut Deportes recorrió las obras del Club Andino de Esquel en La Hoya",
-   "bajada": "El presidente de Chubut Deportes, Milton Reyes, visitó el Centro de Actividades de Montaña La Hoya y conoció los trabajos hechos en el marco del Plan Galina.",
+   "id": "duran-robo-camion-ruta-3-preventiva",
+   "sec": "policiales",
+   "ciudad": "Garayalde",
+   "tema": "Robo en ruta 3",
+   "titulo": "Prorrogan la prisión preventiva de tres hermanos por el robo comando a un camión en la ruta 3",
+   "bajada": "El juez extendió seis meses la preventiva de los tres acusados por el asalto del 20 de junio, y la defensa propuso a la Fiscalía un juicio abreviado.",
    "cuerpo": [
-    "Milton Reyes, presidente de Chubut Deportes, visitó junto al gerente regional Lucas De Godos las instalaciones del Club Andino de Esquel en La Hoya, donde se reunió con el presidente de la institución, Ricardo Bestene.",
-    "Bestene detalló las tareas de reacondicionamiento y puesta en valor de los espacios del club, que incluyeron trabajos de albañilería, electricidad, pintura y zinguería, con el objetivo de mejorar las condiciones para las actividades deportivas y recreativas.",
-    "Durante el encuentro también hablaron sobre la actualidad del club y los proyectos previstos para seguir fortaleciendo su infraestructura. Desde el Gobierno provincial señalaron que Chubut Deportes continuará acercándose a las instituciones deportivas de cada localidad."
-   ],
-   "foto": "montana",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cordillera",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-23-19-7-0-entre-infraestructura-y-actividades-el-club-andino-de-esquel-se-pone-a-punto"
-  },
-  {
-   "id": "madryn-reunion-seguridad-quintas-miradores-robles",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Seguridad barrial",
-   "titulo": "Madryn: vecinos de Quintas, Miradores y Los Robles se reunieron con la Policía por seguridad",
-   "bajada": "Fue la primera reunión de seguridad de la nueva comisión vecinal, con autoridades policiales y residentes de los tres barrios.",
-   "cuerpo": [
-    "La comisión vecinal de los barrios Quintas, Miradores y Robles, encabezada por su presidente Fernando Romero y la vicepresidenta Sandra Cardoso, realizó su primera reunión de seguridad de la gestión con el objetivo de fortalecer el vínculo con los vecinos.",
-    "Se habló de operativos preventivos, patrullajes y del funcionamiento de un grupo de alerta temprana. Uno de los ejes fue escuchar las inquietudes y necesidades de los vecinos para buscar respuestas conjuntas.",
-    "Participaron los comisarios Marcos Saavedra y Natacha Blanco, además de Laura Puente y residentes de los barrios. Desde la comisión indicaron que buscarán sostener esta modalidad, con reuniones con áreas municipales e instituciones para abordar los problemas de cada sector."
+    "Emir, Gustavo y Uriel Durán seguirán presos por el robo a un camión sobre la ruta 3, entre Pampa Salamanca y Garayalde. El juez Ariel Tedesco prorrogó la prisión preventiva por seis meses o hasta la audiencia preliminar, lo que ocurra primero.",
+    "La funcionaria de Fiscalía Leila Ritta sostuvo que persiste el riesgo de fuga por la gravedad del hecho, cometido con armas de fuego, y que existe peligro de que los imputados influyan sobre testigos. La Fiscalía presentará en breve la acusación por robo triplemente agravado: por las lesiones graves a una víctima, por el uso de arma de fuego y por haberse cometido en despoblado y en banda.",
+    "El defensor particular, Guillermo Iglesias, no se opuso a la continuidad de la preventiva y propuso avanzar hacia un juicio abreviado.",
+    "El ataque ocurrió el 20 de junio, a las 17.30, en el kilómetro 1.730. Los acusados habrían sobrepasado a un camión que viajaba de Comodoro Rivadavia a Trelew y disparado contra el parabrisas. Después hirieron a dos personas y se llevaron unos 60 millones de pesos y cheques de la caja fuerte. Gendarmería halló la camioneta abandonada y los tres fueron detenidos en un zanjón tras un operativo con canes y drones térmicos."
    ],
    "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-23-19-6-0-vecinos-de-las-quintas-miradores-y-los-robles-se-reunieron-con-la-policia-para-reclamar-mas-prevencion-y-seguridad"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ruta",
+   "origen": "https://www.diariojornada.com.ar/429408/policiales/rumbo_al_juicio_abreviado_por_un_multimillonario_golpe_comando_en_ruta_3"
   },
   {
-   "id": "gaiman-fiesta-cereza-2027-concursos",
-   "sec": "turismo",
-   "ciudad": "Gaiman",
-   "tema": "Fiesta de la Cereza",
-   "titulo": "Gaiman abrió la convocatoria a los concursos de la Fiesta de la Cereza 2027",
-   "bajada": "La cuarta edición será el sábado 16 y domingo 17 de enero, con participación gratuita y premios de hasta $200.000.",
+   "id": "trelew-carniceria-clausurada-navidad",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Clausuras",
+   "titulo": "Trelew: clausuraron una carnicería en vísperas de Navidad y su dueño habla de pérdidas millonarias",
+   "bajada": "La medida se aplicó este jueves tras detectarse una bacteria en una muestra de laboratorio. Afecta a unas diez familias.",
    "cuerpo": [
-    "Gaiman se prepara para la cuarta Fiesta de la Cereza, que se hará el 16 y 17 de enero, y ya abrió la inscripción a una serie de concursos para vecinos, emprendedores, artistas y establecimientos gastronómicos.",
-    "Entre las categorías hay mermelada de cereza, aderezo de cereza y Cherry Pudding, además de diseño y estampa en textiles, impresión 3D, el Disfraz de la Cereza (para mayores de 4 años), el desafío «¿Cuántas cerezas hay en el frasco?» y Sabores con Cerezas, pensada para locales gastronómicos.",
-    "La participación es libre y gratuita, pero requiere inscripción previa. En cada categoría el primer puesto recibirá $200.000 y el segundo $100.000, con excepción del concurso del frasco."
+    "Una carnicería de Trelew, ubicada en 25 de Mayo y Santa Fe, fue clausurada este jueves 24 de diciembre luego de que un análisis de laboratorio detectara una bacteria. Su propietario, Walter Cretón, aseguró que la clausura afecta a unas diez familias vinculadas al comercio y compromete pedidos, pagos a proveedores y sueldos.",
+    "Según explicó, la muestra se tomó el 19 de octubre y el resultado tardó cerca de un mes y medio. Defendió las condiciones de higiene del local, que cuenta con una sala de elaboración de chorizos, hamburguesas y milanesas, y recordó que ya habían sido clausurados en febrero por una muestra de pollo.",
+    "“Dejaron las cámaras llenas, no pudimos vender, no pudimos cumplir con los clientes. Es impotencia total”, dijo. La mercadería, entre carne, verduras y lácteos, se vencerá con los días y todavía no pudieron cuantificar la pérdida.",
+    "Esperan nuevos resultados de laboratorio y estiman que, por los plazos administrativos y las fiestas, recién podrían reabrir a comienzos de enero."
    ],
-   "foto": null,
-   "arte": "valle",
-   "origen": "https://canal12web.com/fiesta-de-la-cereza-2027-en-gaiman-con-concursos-y-premios-de-hasta-200-000/"
+   "foto": "asado",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.png",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429406/magazine/perdida_millonaria_en_mercaderia_tras_clausura"
+  },
+  {
+   "id": "madryn-controles-alcoholemia-navidad",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Fiestas en Chubut",
+   "titulo": "Madryn: controles de alcoholemia en accesos y playas durante Navidad",
+   "bajada": "El operativo arrancará a las 2 de la madrugada del 25 con 40 agentes municipales, Policía y Seguridad Vial.",
+   "cuerpo": [
+    "Puerto Madryn tendrá controles de alcoholemia desde las 2 de la madrugada del viernes 25 de diciembre. El dispositivo contará con 40 agentes municipales, la Policía del Chubut y la Agencia Provincial de Seguridad Vial.",
+    "Habrá puestos en la zona costera, el centro, el acceso a Solana de la Patagonia y los ingresos norte y sur, además de controles sobre la ruta nacional 3 para quienes lleguen desde Trelew y el norte provincial.",
+    "Durante la mañana del 25 habrá especial presencia en las playas Paraná y Kaiser y en El Doradillo, donde se espera mucha concurrencia. Por la tarde se reforzarán los accesos de quienes regresen a otros puntos de la provincia. El esquema seguirá todo el fin de semana.",
+    "Además, el municipio reforzó la presencia de inspectores de Tránsito en el centro comercial para evitar la doble fila y el estacionamiento indebido por las compras navideñas."
+   ],
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-23-19-5-0-habra-controles-en-playas-y-accesos-durante-las-fiestas"
+  },
+  {
+   "id": "deportivo-madryn-sastre-pretemporada-visitantes",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Sastre: Deportivo Madryn no sumará a Subiabre y prevé público visitante en el Abel Sastre",
+   "bajada": "El presidente aurinegro dijo que negoció hasta ayer por el delantero chubutense, que seguirá en Chile, y confirmó que la pretemporada empieza el 4 de enero.",
+   "cuerpo": [
+    "Ricardo Sastre, presidente de Deportivo Madryn, contó que negoció hasta último momento la incorporación del futbolista chubutense Ian Subiabre, pero que el jugador continuará en el fútbol chileno y la posibilidad quedó descartada.",
+    "El plantel retomará los trabajos el 4 de enero a las 18 para preparar la primera temporada del club en la Liga Profesional. Sastre no descartó que en las próximas horas se conozcan novedades sobre algún refuerzo.",
+    "También aseguró que está “en un altísimo porcentaje confirmado” que los hinchas visitantes podrán viajar a Puerto Madryn. Según dijo, algunos presidentes de clubes ya le anticiparon que llegarán con muchos simpatizantes, algo que movería la hotelería, la gastronomía y el transporte de la ciudad."
+   ],
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "cancha",
+   "lugar": "lado",
+   "origen": "https://canal12web.com/sastre-confirmo-gestiones-por-ian-subiabre-hablo-del-mercado-de-pases-y-anticipo-visitantes-en-madryn/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429402/policiales/120_policias_en_nochebuena_con_retenes_fijos_y_moviles",
-  "https://www.adnsur.com.ar/sociedad/papa-noel-recorrio-el-centro-de-comodoro-junto-a-los-bomberos-y-repartio-golosinas-a-los-chicos_a6b2d43ff280f748726b9b320",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-24-13-43-0-un-joven-recibio-un-disparo-en-la-boca",
-  "https://www.elchubut.com.ar/regionales/2026-12-24-13-28-0-el-mensaje-de-navidad-del-obispo-roberto-alvarez-nadie-es-extrano-esta-noche",
-  "https://canal12web.com/seguros-de-autos-que-cambia-con-la-nueva-resolucion-sobre-destruccion-total-y-que-deben-saber-los-asegurados/",
-  "https://cholilaonline.ar/2026/12/comodoro-papa-noel-bomberos-zonas-silenciosas-navidad-inclusiva.html",
-  "https://cholilaonline.ar/2026/12/ano-electoral-2027-incognita-por-compras-de-dolares-del-central.html",
-  "https://cholilaonline.ar/2026/12/pogliano-balance-el-bolson-cloacas-viviendas-delegacion-mallin-ahogado.html",
-  "https://cholilaonline.ar/2026/12/repunte-del-covid-en-argentina-el-mas-detectado-en-internados.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6075"
+  "https://www.diariojornada.com.ar/429403/politica/un_conocido_empresario_perdio_un_juicio_y_podrian_embargar_sus_bienes_y_sus_cuentas",
+  "https://www.diariojornada.com.ar/429405/policiales/sujeto_choco_contra_otro_vehiculo_y_no_tenia_licencia_ni_seguro",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-24-14-5-0-en-visperas-de-navidad-chubut-recibio-al-crucero-oosterdam-con-2-740-personas-a-bordo",
+  "https://canal12web.com/navidad-2026-como-seguir-el-recorrido-de-papa-noel-en-tiempo-real/",
+  "https://cholilaonline.ar/2026/12/aquavida-cumplio-21-anos-y-renovo-su-muestra-en-playa-union.html",
+  "https://cholilaonline.ar/2026/12/consejo-de-la-magistratura-porteno-hernan-najenson-es-el-nuevo-titular.html",
+  "https://cholilaonline.ar/2026/12/foto-del-ano-2026-unicef-retrato-roman-nino-ucraniano-36-cirugias.html",
+  "https://cholilaonline.ar/2026/12/corte-suprema-dejo-sin-efecto-fallo-stj-chubut-revisar-absolucion-abuso-sexual-playa-magagna.html"
  ]
 }
