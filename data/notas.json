@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "torres-intendentes-prohibicion-pirotecnia",
+   "fecha": "2026-12-24T19:06:52-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Torres pidió a los intendentes reforzar el cumplimiento de la prohibición de la pirotecnia",
+   "bajada": "En vísperas de Navidad y Año Nuevo, el gobernador convocó a los municipios a intensificar los controles y la concientización sobre el uso de pirotecnia.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres pidió a los municipios de toda la provincia reforzar los controles sobre la venta y el uso de pirotecnia durante las celebraciones de Navidad y Año Nuevo, y llamó a la comunidad a festejar con responsabilidad y respeto por los demás.",
+    "La prohibición está contemplada en los artículos 164 y 165 del Código de Convivencia Ciudadana del Chubut, que establece sanciones por la tenencia, el almacenamiento, la comercialización y el uso particular de pirotecnia y cohetería en todo el territorio provincial, con las excepciones previstas por la ley.",
+    "“Todos tenemos derecho a disfrutar de las fiestas en paz. Lo que para algunos puede ser un festejo, para muchas familias representa un momento de enorme angustia”, sostuvo Torres. Remarcó el impacto de los estruendos en personas con hipersensibilidad sensorial, entre ellas muchas con trastorno del espectro autista, así como en niños pequeños y adultos mayores.",
+    "El mandatario convocó a intendentes y concejos deliberantes a adecuar las ordenanzas y fortalecer la prevención, la fiscalización y la concientización, y a coordinar operativos para impedir la venta ilegal. El Gobierno recordó además que la pirotecnia aumenta el riesgo de incendios en el verano, por las altas temperaturas, la vegetación seca y los fuertes vientos."
+   ],
+   "arte": "ciudad",
+   "tema": "Pirotecnia",
+   "lugar": "lead"
+  },
+  {
    "id": "madryn-pretemporada-mar-del-plata",
    "fecha": "2026-12-24T18:06:28-03:00",
    "sec": "deportes",
@@ -153,8 +170,7 @@
     "El farmacéutico recordó una situación similar a mediados de los años 90, que derivó en el cierre de numerosas farmacias pequeñas, y advirtió que la desaparición de locales en barrios periféricos dificulta el acceso a los medicamentos. \"Esto no es una cuestión comercial, estamos hablando de una cuestión sanitaria\", enfatizó, y reclamó que el Estado regularice los pagos."
    ],
    "arte": "banco",
-   "tema": "Deuda de PAMI",
-   "lugar": "lead"
+   "tema": "Deuda de PAMI"
   },
   {
    "id": "deportivo-madryn-sastre-pretemporada-visitantes",
@@ -1360,22 +1376,6 @@
    ],
    "arte": "ciudad",
    "tema": "Discapacidad"
-  },
-  {
-   "id": "torres-frente-despierta-chubut-union",
-   "fecha": "2026-12-23T16:07:26-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Torres: el frente provincial debe \"discutir Chubut y defender lo nuestro\" sin importar quién gobierne la Nación",
-   "bajada": "Tras el cierre de alianzas, el gobernador habló de la construcción de un frente que reúna a peronistas, radicales, independientes y libertarios.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres se refirió al cierre de alianzas y a la construcción de un frente provincial \"que discuta Chubut y defienda lo nuestro esté quién esté a nivel nacional\". Sobre la incorporación de distintos partidos a Despierta Chubut, dijo que \"este será el primer desafío del frente\" y que \"pasará Nacho Torres, van a venir otros y seguirá estando\".",
-    "Para el mandatario, el mejor legado que puede dejar un dirigente es un ámbito de contención que una a los chubutenses, \"donde hay peronistas, donde hay radicales, donde hay independientes, donde hay libertarios\", y cuyo punto en común sea no volver al pasado, a los sueldos escalonados ni a que \"te roben una ruta cinco veces\".",
-    "Sobre la sumatoria de los hermanos Ricardo y Gustavo Sastre, de César Gustavo Mac Karthy y de Alfredo Beliz, Torres la calificó de \"fundamental\", porque se trata de \"gente de acá que quiere que nuestro pueblo esté mejor sin color partidario\". Y sostuvo: \"Tenemos que fanatizarnos menos y ser más pragmáticos. Si no, tenemos que refundar una provincia cada cuatro años\".",
-    "La unión está integrada por Primero Chubut, la Unión Cívica Radical, el PRO, el Partido Independiente del Chubut, Primero Sarmiento, Crecer, Lago Puelo, Despertar Rawson y Propuesta Rawson."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

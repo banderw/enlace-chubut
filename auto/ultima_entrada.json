@@ -1,32 +1,31 @@
 {
  "notas": [
   {
-   "id": "madryn-pretemporada-mar-del-plata",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn hará la pretemporada en Mar del Plata entre el 8 y el 17 de enero",
-   "bajada": "El plantel de Luis García se reunirá el 4 de enero en Puerto Madryn y luego viajará a la ciudad balnearia para la etapa más exigente de su preparación para la Liga Profesional.",
+   "id": "torres-intendentes-prohibicion-pirotecnia",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Pirotecnia",
+   "titulo": "Torres pidió a los intendentes reforzar el cumplimiento de la prohibición de la pirotecnia",
+   "bajada": "En vísperas de Navidad y Año Nuevo, el gobernador convocó a los municipios a intensificar los controles y la concientización sobre el uso de pirotecnia.",
    "cuerpo": [
-    "Deportivo Madryn ya definió dónde se preparará para su primera temporada en la Liga Profesional. El plantel que conduce Luis García viajará a Mar del Plata entre el 8 y el 17 de enero para realizar trabajos físicos y tácticos, con la posibilidad de jugar amistosos ante equipos de Primera División.",
-    "El reencuentro del cuerpo técnico, el staff y los futbolistas será el 4 de enero en el predio Leopoldo Remussi, donde el Aurinegro trabajará durante cuatro jornadas antes de emprender el viaje.",
-    "En paralelo, la dirigencia y el cuerpo técnico avanzan en la conformación del plantel 2027. La intención es conservar la base del equipo que consiguió el ascenso y sumar entre 8 y 10 refuerzos para afrontar las exigencias de la máxima categoría.",
-    "El debut oficial será el 24 de enero, cuando Madryn reciba a Independiente de Avellaneda en el estadio Abel Sastre."
+    "El gobernador Ignacio Torres pidió a los municipios de toda la provincia reforzar los controles sobre la venta y el uso de pirotecnia durante las celebraciones de Navidad y Año Nuevo, y llamó a la comunidad a festejar con responsabilidad y respeto por los demás.",
+    "La prohibición está contemplada en los artículos 164 y 165 del Código de Convivencia Ciudadana del Chubut, que establece sanciones por la tenencia, el almacenamiento, la comercialización y el uso particular de pirotecnia y cohetería en todo el territorio provincial, con las excepciones previstas por la ley.",
+    "“Todos tenemos derecho a disfrutar de las fiestas en paz. Lo que para algunos puede ser un festejo, para muchas familias representa un momento de enorme angustia”, sostuvo Torres. Remarcó el impacto de los estruendos en personas con hipersensibilidad sensorial, entre ellas muchas con trastorno del espectro autista, así como en niños pequeños y adultos mayores.",
+    "El mandatario convocó a intendentes y concejos deliberantes a adecuar las ordenanzas y fortalecer la prevención, la fiscalización y la concientización, y a coordinar operativos para impedir la venta ilegal. El Gobierno recordó además que la pirotecnia aumenta el riesgo de incendios en el verano, por las altas temperaturas, la vegetación seca y los fuertes vientos."
    ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/429413/deportes/madryn_ya_tiene_destino_para_la_pretemporada_viajara_a_mar_del_plata_en_enero"
+   "foto": "gobierno",
+   "arte": "ciudad",
+   "lugar": "lead",
+   "origen": "https://www.diariojornada.com.ar/429430/politica/torres_pidio_a_los_intendentes_hacer_cumplir_la_prohibicion_de_la_pirotecnia"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429424/deportes/el_precio_de_la_entrada_para_ver_a_deportivo_madryn_en_primera",
-  "https://www.diariojornada.com.ar/429425/deportes/colapinto_probo_un_auto_de_turismo_carretera_en_san_nicolas",
-  "https://www.diariojornada.com.ar/429423/deportes/hay_historias_que_merecen_otro_capitulo_velez_anuncio_el_retorno_de_quinteros",
-  "https://www.opisantacruz.com.ar/2026/12/24/piden-hacer-publicos-los-monitoreos-ambientales-del-derrame-de-pecom/",
-  "https://cholilaonline.ar/2026/12/24-politicos-argentinos-con-superpoderes-asi-es-el-videojuego-viral.html",
-  "https://cholilaonline.ar/2026/12/mensaje-de-kicillof-por-navidad-renovemos-la-esperanza-por-el-futuro.html",
-  "https://cholilaonline.ar/2026/12/investigan-disparo-boca-barrio-630-viviendas-madryn-alta.html",
-  "https://cholilaonline.ar/2026/12/golpe-al-delito-extradicion-a-estados-unidos-por-fraude-y-lavado.html"
+  "https://www.diariojornada.com.ar/429428/deportes/madryn_sera_el_equipo_que_mas_kilometros_recorrera_en_la_liga_profesional_2027",
+  "https://www.diariojornada.com.ar/429410/deportes/gustavo_lvarez_nuevo_dt_de_independiente_voy_a_ofrecer_un_equipo_protagonista",
+  "https://www.diariojornada.com.ar/429409/deportes/talleres_presento_a_kudelka_como_su_nuevo_tecnico",
+  "https://cholilaonline.ar/2026/12/fada-acuso-premeditado-error-faustino-oro-olimpia-disculpas-cpd.html",
+  "https://cholilaonline.ar/2026/12/100-mejores-futbolistas-2026-the-guardian-harry-kane-lionel-messi-9.html",
+  "https://cholilaonline.ar/2026/12/prohibicion-de-la-pirotecnia-chubut-nacho-torres.html",
+  "https://cholilaonline.ar/2026/12/andy-burnham-control-britanico-malvinas-avance-petrolero-sea-lion.html"
  ]
 }
