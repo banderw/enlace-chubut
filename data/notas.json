@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "gaiman-fiesta-cereza-2027-concursos",
+   "fecha": "2026-12-24T14:07:04-03:00",
+   "sec": "turismo",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman abrió la convocatoria a los concursos de la Fiesta de la Cereza 2027",
+   "bajada": "La cuarta edición será el sábado 16 y domingo 17 de enero, con participación gratuita y premios de hasta $200.000.",
+   "cuerpo": [
+    "Gaiman se prepara para la cuarta Fiesta de la Cereza, que se hará el 16 y 17 de enero, y ya abrió la inscripción a una serie de concursos para vecinos, emprendedores, artistas y establecimientos gastronómicos.",
+    "Entre las categorías hay mermelada de cereza, aderezo de cereza y Cherry Pudding, además de diseño y estampa en textiles, impresión 3D, el Disfraz de la Cereza (para mayores de 4 años), el desafío «¿Cuántas cerezas hay en el frasco?» y Sabores con Cerezas, pensada para locales gastronómicos.",
+    "La participación es libre y gratuita, pero requiere inscripción previa. En cada categoría el primer puesto recibirá $200.000 y el segundo $100.000, con excepción del concurso del frasco."
+   ],
+   "arte": "valle",
+   "tema": "Fiesta de la Cereza",
+   "sinFoto": true
+  },
+  {
+   "id": "madryn-reunion-seguridad-quintas-miradores-robles",
+   "fecha": "2026-12-24T14:07:03-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Madryn: vecinos de Quintas, Miradores y Los Robles se reunieron con la Policía por seguridad",
+   "bajada": "Fue la primera reunión de seguridad de la nueva comisión vecinal, con autoridades policiales y residentes de los tres barrios.",
+   "cuerpo": [
+    "La comisión vecinal de los barrios Quintas, Miradores y Robles, encabezada por su presidente Fernando Romero y la vicepresidenta Sandra Cardoso, realizó su primera reunión de seguridad de la gestión con el objetivo de fortalecer el vínculo con los vecinos.",
+    "Se habló de operativos preventivos, patrullajes y del funcionamiento de un grupo de alerta temprana. Uno de los ejes fue escuchar las inquietudes y necesidades de los vecinos para buscar respuestas conjuntas.",
+    "Participaron los comisarios Marcos Saavedra y Natacha Blanco, además de Laura Puente y residentes de los barrios. Desde la comisión indicaron que buscarán sostener esta modalidad, con reuniones con áreas municipales e instituciones para abordar los problemas de cada sector."
+   ],
+   "arte": "ciudad",
+   "tema": "Seguridad barrial"
+  },
+  {
+   "id": "club-andino-esquel-plan-galina",
+   "fecha": "2026-12-24T14:07:02-03:00",
+   "sec": "deportes",
+   "ciudad": "Esquel",
+   "titulo": "Chubut Deportes recorrió las obras del Club Andino de Esquel en La Hoya",
+   "bajada": "El presidente de Chubut Deportes, Milton Reyes, visitó el Centro de Actividades de Montaña La Hoya y conoció los trabajos hechos en el marco del Plan Galina.",
+   "cuerpo": [
+    "Milton Reyes, presidente de Chubut Deportes, visitó junto al gerente regional Lucas De Godos las instalaciones del Club Andino de Esquel en La Hoya, donde se reunió con el presidente de la institución, Ricardo Bestene.",
+    "Bestene detalló las tareas de reacondicionamiento y puesta en valor de los espacios del club, que incluyeron trabajos de albañilería, electricidad, pintura y zinguería, con el objetivo de mejorar las condiciones para las actividades deportivas y recreativas.",
+    "Durante el encuentro también hablaron sobre la actualidad del club y los proyectos previstos para seguir fortaleciendo su infraestructura. Desde el Gobierno provincial señalaron que Chubut Deportes continuará acercándose a las instituciones deportivas de cada localidad."
+   ],
+   "arte": "cordillera",
+   "tema": "Plan Galina"
+  },
+  {
    "id": "transform-2027-convocatoria-biotecnologia",
    "fecha": "2026-12-24T13:07:13-03:00",
    "sec": "ultimas",
@@ -1329,53 +1375,6 @@
    ],
    "arte": "noche",
    "tema": "Navidad"
-  },
-  {
-   "id": "colectivos-madryn-trelew-fiestas",
-   "fecha": "2026-12-23T13:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Colectivos entre Madryn y Trelew: frecuencias reducidas el 24 y el 31 de diciembre",
-   "bajada": "Los feriados del 25 de diciembre y el 1 de enero tendrán un esquema especial, todavía a confirmar.",
-   "cuerpo": [
-    "Los servicios interurbanos entre Puerto Madryn y Trelew tendrán cambios en Navidad y Año Nuevo. Alejandro Mercado, empleado de las boleterías de 28 de Julio y Mar y Valle en la Terminal de Puerto Madryn, explicó que el 24 y el 31 de diciembre los colectivos circularán con normalidad por la mañana, cada 45 minutos.",
-    "Por la tarde las salidas serán cada una hora y luego volverán a la frecuencia de 45 minutos hasta el último servicio, a las 21.",
-    "Para el 25 de diciembre y el 1 de enero el esquema definitivo aún no estaba confirmado, pero según lo hecho en años anteriores los primeros servicios saldrían alrededor de las 7, con frecuencia de 45 minutos. Los servicios a Puerto Pirámides no tendrán cambios; los regresos son a las 13 de lunes a viernes y a las 17 todos los días.",
-    "Mercado contó que por ahora viajan unos 10 pasajeros por servicio hacia Pirámides, menos de lo esperado, y confió en que la demanda suba la semana próxima."
-   ],
-   "arte": "ruta",
-   "tema": "Fiestas"
-  },
-  {
-   "id": "alerta-viento-nochebuena-chubut",
-   "fecha": "2026-12-23T13:07:14-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Alerta amarilla por viento en Chubut para la tarde de Nochebuena",
-   "bajada": "El SMN anticipó ráfagas que podrían superar los 90 km/h; además hay alerta por lluvias en la cordillera.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional emitió una alerta amarilla por vientos para amplias zonas de Chubut durante la tarde del jueves 24 de diciembre. Soplarán del oeste, con velocidades sostenidas de entre 40 y 60 km/h y ráfagas que podrían superar los 90 km/h. Recomendó extremar precauciones en actividades al aire libre y al circular por rutas.",
-    "Hay una segunda advertencia amarilla, por lluvias, para sectores de la cordillera: Cushamen, Languiñeo, Futaleufú y Tehuelches. Se esperan acumulados de entre 15 y 40 milímetros, con valores mayores en forma puntual, desde la tarde del jueves hasta la noche.",
-    "Luego de ese día el viento continuaría, pero sin alerta vigente por ese fenómeno."
-   ],
-   "arte": "meseta",
-   "tema": "Clima"
-  },
-  {
-   "id": "esquel-residuos-fiestas",
-   "fecha": "2026-12-23T13:07:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: cómo será la recolección de residuos en Navidad y Año Nuevo",
-   "bajada": "El 24 y el 26 se priorizará el centro y el jueves 25 no habrá recolección; la planta recibirá residuos el 25 y el 1 de enero.",
-   "cuerpo": [
-    "La gerente de GIRSU de la Municipalidad de Esquel, Mariana López Rey, explicó que el servicio funcionará con un esquema reducido durante las fiestas. El 24 y el 26 de diciembre se priorizará la zona céntrica, de mayor actividad comercial y gastronómica, y el jueves 25 no habrá recolección de ningún tipo.",
-    "Para Año Nuevo se prevé un esquema similar, con prioridad para el centro y los puntos limpios. La cobertura dependerá de cuántos trabajadores puedan presentarse. Advirtieron que después de los feriados el servicio podría demorar entre tres y cinco días en normalizarse.",
-    "Pidieron mantener la separación domiciliaria, guardar en casa los materiales inorgánicos limpios hasta que corresponda su recolección y evitar sacar residuos voluminosos o hacer limpiezas generales de patios.",
-    "La planta de residuos recibirá materiales el 25 de diciembre y el 1 de enero. Durante el verano funciona los sábados y domingos de 9 a 20, con ingreso por el sector de serenos."
-   ],
-   "arte": "cordillera",
-   "tema": "Fiestas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
