@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "navidad-chubut-servicios-salud-bancos-comercios",
+   "fecha": "2026-12-24T03:06:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Navidad en Chubut: cómo funcionan guardias, transporte y dependencias municipales",
+   "bajada": "Hay cambios en servicios y horarios, pero los hospitales mantienen la atención de urgencias las 24 horas.",
+   "cuerpo": [
+    "Los hospitales zonales de Trelew, Rawson y Puerto Madryn garantizan la cobertura de urgencias las 24 horas durante los feriados y asuetos.",
+    "En Puerto Madryn, el jueves 24 la recolección diurna será normal y la nocturna se adelanta a las 13:00; el viernes 25 no habrá servicio y se retoma el sábado 26. El Centro de Informes de Turismo abrirá el jueves de 8:00 a 14:00 y el viernes de 17:00 a 21:00, y el Centro Modular tendrá atención reducida el 24 y cerrará el 25.",
+    "En Comodoro y Rada Tilly, Solbus finaliza sus recorridos el jueves 24 entre las 19:30 y las 20:00 y el viernes 25 circula con frecuencia de domingo desde las 7:40. El Expreso Rada Tilly funciona el 24 con esquema de sábado y frecuencia horaria desde las 14:10."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad"
+  },
+  {
+   "id": "colegio-abogados-trelew-brindis-fin-de-ano",
+   "fecha": "2026-12-24T03:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "El Colegio de Abogados de Trelew despidió el año con un brindis en su sede",
+   "bajada": "Cerca de 60 profesionales de la matrícula participaron del encuentro tradicional de fin de año.",
+   "cuerpo": [
+    "El Colegio Público de Abogados de Trelew realizó su tradicional brindis para despedir 2026 en su sede, con la presencia de unos 60 matriculados.",
+    "El presidente de la entidad, Agustín Baroni, junto a los integrantes de la Comisión Directiva, agradeció el acompañamiento de los asociados.",
+    "Baroni sostuvo que el año presentó desafíos para la abogacía provincial a raíz de algunas decisiones en debate, que permitieron demostrar la importancia de la participación y del trabajo conjunto."
+   ],
+   "arte": "ciudad",
+   "tema": "Colegio de Abogados"
+  },
+  {
    "id": "500-policias-operativos-navidad",
    "fecha": "2026-12-24T02:06:48-03:00",
    "sec": "policiales",
@@ -1345,36 +1375,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "feria-solidaria-trelew-moises-damas-rosadas",
-   "fecha": "2026-12-23T04:07:19-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "La Feria Solidaria de Trelew cerró el año donando un moisés a las Damas Rosadas",
-   "bajada": "Será para el primer bebé que nazca en la ciudad en 2027, como complemento del ajuar que se entrega cada año.",
-   "cuerpo": [
-    "La Feria Solidaria Trelew cerró sus actividades de 2026 con la donación de un moisés a las Damas Rosadas, que será destinado al primer bebé que nazca en la ciudad durante 2027. La iniciativa acompaña la tradicional entrega de un ajuar que realiza cada año el voluntariado.",
-    "Las Damas Rosadas desarrollan una tarea en el Hospital de Trelew, donde acompañan y asisten a pacientes internados que tienen a sus familiares lejos o necesitan algún tipo de ayuda.",
-    "La Feria Solidaria termina así un año de intensa actividad, con acciones de ayuda a personas, familias, escuelas e instituciones de Trelew y de distintos puntos de la provincia."
-   ],
-   "arte": "ciudad",
-   "tema": "Feria Solidaria"
-  },
-  {
-   "id": "libro-meteorologia-gestion-fuego-ciefap",
-   "fecha": "2026-12-23T04:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Presentaron en el Ciefap un libro sobre meteorología aplicada a la gestión del fuego",
-   "bajada": "«La Meteorología en la Gestión del Fuego» busca acercar el conocimiento técnico a quienes toman decisiones operativas.",
-   "cuerpo": [
-    "En el Parque Científico Tecnológico Agroforestal del Ciefap se presentó el libro «La Meteorología en la Gestión del Fuego. Una guía para tomar decisiones informadas», escrito por María del Carmen Dentoni y Marinés Campos. La obra reúne conocimientos y experiencias para facilitar el uso de información meteorológica en la gestión integral del fuego.",
-    "Participaron representantes de organismos del Gobierno del Chubut, entre ellos el secretario de Ciencia y Tecnología, Guillermo Defossé; la directora ejecutiva interina del Ciefap, Claudia Zapata; el secretario de Bosques, Abel Nievas, y el subsecretario de Protección Ciudadana, Eduardo «Lalo» Pérez, además del meteorólogo Ezequiel Marcuzzi.",
-    "Dentoni contó que el proyecto empezó a gestarse hace cuatro años y recupera el trabajo compartido con integrantes del servicio. La guía está dirigida a meteorólogos, personal de incendios, empresas forestales, organismos públicos y privados, protección civil, científicos, educadores y comunicadores."
-   ],
-   "arte": "humo",
-   "tema": "Manejo del fuego"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

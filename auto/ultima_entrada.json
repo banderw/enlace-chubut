@@ -1,1 +1,45 @@
-{"notas": [{"id": "tercer-p3-orion-trelew-armada", "sec": "ultimas", "ciudad": "Trelew", "tema": "Armada en Trelew", "titulo": "Llegó a Trelew el tercer avión P-3 Orion que incorporará la Armada", "bajada": "La aeronave aterrizó en la Base Aeronaval Almirante Zar y es la tercera de las cuatro que sumará la fuerza.", "cuerpo": ["La Armada Argentina recibió este martes en la Base Aeronaval Almirante Zar, de Trelew, el tercero de los cuatro aviones P-3 Orion que incorporará para reforzar sus capacidades de exploración de largo alcance.", "Las aeronaves servirán para la vigilancia y el control de los espacios marítimos de interés nacional, y permitirán potenciar las tareas de búsqueda y rescate y la protección de los recursos y los derechos de soberanía del país."], "foto_archivo": "auto/fotos_candidatas/cand-1.jpg", "foto": "aviacion", "arte": "ciudad", "lugar": "lead", "origen": "https://www.elchubut.com.ar/regionales/2026-12-23-20-51-0-la-ucr-de-rawson-realizo-su-brindis-de-navidad-con-dirigentes-y-militantes-en-el-comite-departamental"}, {"id": "500-policias-operativos-navidad", "sec": "policiales", "ciudad": "Provincia", "tema": "Fiestas", "titulo": "Unos 500 policías participarán de los operativos de prevención de Navidad en Chubut", "bajada": "Los controles comenzarán antes de la medianoche del 24 y seguirán durante todo el fin de semana largo, con más presencia en Trelew, Madryn, Esquel y Comodoro.", "cuerpo": ["Cerca de 500 efectivos de la Policía del Chubut estarán afectados a los operativos de prevención de Nochebuena y Navidad en toda la provincia, con mayor intensidad en Trelew, Puerto Madryn, Esquel y Comodoro Rivadavia.", "Lo anticipó el comisario Omar Delgado, director de Seguridad, quien explicó que habrá controles en rutas y en puntos estratégicos de las ciudades, que arrancarán antes de la medianoche del 24 y se extenderán durante todo el fin de semana largo.", "Participarán policías convencionales y personal de fuerzas especiales, motorizados, Canes, el Geop y las brigadas. Delgado evitó dar demasiados detalles del plan para no comprometer los resultados."], "foto": "policia", "arte": "ciudad", "lugar": "lado", "origen": "https://www.elchubut.com.ar/regionales/2026-12-23-20-52-0-cerca-de-500-policias-estaran-afectados-a-los-operativos-de-prevencion-de-navidad"}], "descartadas": ["https://www.elchubut.com.ar/regionales/2026-12-23-20-53-0-biss-brindo-con-los-municipales-y-anuncio-que-les-entregara-un-bono-entre-navidad-y-ano-nuevo", "https://www.elchubut.com.ar/regionales/2026-12-23-20-50-0-llego-a-trelew-el-tercer-avion-p-3-orion-que-incorporara-la-armada-argentina", "https://cholilaonline.ar/2026/12/deficit-turistico-en-argentina-salieron-1-164-200-en-noviembre.html", "https://cholilaonline.ar/2026/12/brecha-de-ingresos.html", "https://cholilaonline.ar/2026/12/desigualdad-en-argentina-los-ricos-ganan-15-veces-mas-que-los-pobres.html", "https://cholilaonline.ar/2026/12/aprueban-en-el-rigi-el-proyecto-petrolero-de-geopark-y-gyp-en-anelo-planta-de-20-000-barriles-y-ducto-de-25-km.html"]}
+{
+ "notas": [
+  {
+   "id": "colegio-abogados-trelew-brindis-fin-de-ano",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Colegio de Abogados",
+   "titulo": "El Colegio de Abogados de Trelew despidió el año con un brindis en su sede",
+   "bajada": "Cerca de 60 profesionales de la matrícula participaron del encuentro tradicional de fin de año.",
+   "cuerpo": [
+    "El Colegio Público de Abogados de Trelew realizó su tradicional brindis para despedir 2026 en su sede, con la presencia de unos 60 matriculados.",
+    "El presidente de la entidad, Agustín Baroni, junto a los integrantes de la Comisión Directiva, agradeció el acompañamiento de los asociados.",
+    "Baroni sostuvo que el año presentó desafíos para la abogacía provincial a raíz de algunas decisiones en debate, que permitieron demostrar la importancia de la participación y del trabajo conjunto."
+   ],
+   "foto": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-23-20-45-0-el-colegio-de-abogados-de-trelew-tuvo-su-brindis-de-fin-de-ano"
+  },
+  {
+   "id": "navidad-chubut-servicios-salud-bancos-comercios",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Navidad",
+   "titulo": "Navidad en Chubut: cómo funcionan guardias, transporte y dependencias municipales",
+   "bajada": "Hay cambios en servicios y horarios, pero los hospitales mantienen la atención de urgencias las 24 horas.",
+   "cuerpo": [
+    "Los hospitales zonales de Trelew, Rawson y Puerto Madryn garantizan la cobertura de urgencias las 24 horas durante los feriados y asuetos.",
+    "En Puerto Madryn, el jueves 24 la recolección diurna será normal y la nocturna se adelanta a las 13:00; el viernes 25 no habrá servicio y se retoma el sábado 26. El Centro de Informes de Turismo abrirá el jueves de 8:00 a 14:00 y el viernes de 17:00 a 21:00, y el Centro Modular tendrá atención reducida el 24 y cerrará el 25.",
+    "En Comodoro y Rada Tilly, Solbus finaliza sus recorridos el jueves 24 entre las 19:30 y las 20:00 y el viernes 25 circula con frecuencia de domingo desde las 7:40. El Expreso Rada Tilly funciona el 24 con esquema de sábado y frecuencia horaria desde las 14:10."
+   ],
+   "foto": "hospital",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/nochebuena-ventosa-en-chubut-alerta-por-rafagas-de-mas-de-90-km-h.html"
+  }
+ ],
+ "descartadas": [
+  "https://www.elchubut.com.ar/regionales/2026-12-23-20-49-0-nuevo-especialista-en-marketing",
+  "https://www.elchubut.com.ar/regionales/2026-12-23-20-48-0-elizabeth-trila-es-contadora-publica",
+  "https://www.elchubut.com.ar/regionales/2026-12-23-20-47-0-nuevo-tecnico-superior-en-logistica",
+  "https://cholilaonline.ar/2026/12/santa-cruz-claudio-vidal-veto-las-paso-y-cuestiono-al-kirchnerismo.html",
+  "https://cholilaonline.ar/2026/12/explosion-minera-en-santa-cruz-usd-3-162-millones-y-oro-al-limite.html",
+  "https://cholilaonline.ar/2026/12/navidad-en-chubut-como-funcionan-servicios-salud-bancos-y-comercios.html"
+ ]
+}
