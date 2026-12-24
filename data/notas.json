@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "agrelo-lrd-performance-tc-2027",
+   "fecha": "2026-12-24T07:06:22-03:00",
+   "sec": "deportes",
+   "ciudad": "Rada Tilly",
+   "titulo": "Marcelo Agrelo, de Rada Tilly, correrá el Turismo Carretera con LRD Performance",
+   "bajada": "El piloto chubutense se suma al equipo de Diego De Carlo y manejará uno de sus Chevrolet Camaro, tras su paso por Trotta Racing.",
+   "cuerpo": [
+    "El piloto de Rada Tilly Marcelo Agrelo tiene nuevo equipo en el Turismo Carretera: se suma a LRD Performance, la estructura de Diego De Carlo, y conducirá uno de sus Chevrolet Camaro. El equipo no tendrá en 2027 ni a su jefe ni a Juan José Ebarlin, que pasó al equipo de los Hermanos Álvarez.",
+    "Agrelo había comenzado 2026 en Trotta Racing con un Torino, pero tras una serie de malos resultados dejó de competir a falta de dos fechas del cierre del año. Después de negociar con varios equipos de la categoría, se decidió por la escuadra bonaerense.",
+    "El piloto, de 35 años, ganó la Etapa Regular en 2025 al volante de un Toyota Camry. En 2026 su mejor resultado fue un sexto puesto en el Desafío de las Estrellas, en Villicum, y además terminó octavo en San Luis."
+   ],
+   "arte": "cancha",
+   "tema": "Turismo Carretera"
+  },
+  {
+   "id": "incendio-chacra-dolavon-cable-electrico",
+   "fecha": "2026-12-24T07:06:21-03:00",
+   "sec": "policiales",
+   "ciudad": "Dolavon",
+   "titulo": "Un cable cortado provocó un incendio en una chacra entre Gaiman y Dolavon",
+   "bajada": "Dos dotaciones de Bomberos Voluntarios controlaron el fuego, que afectó pasto seco, árboles y arbustos, sin llegar a los campos vecinos.",
+   "cuerpo": [
+    "Un incendio se desató en los primeros minutos de la madrugada de este miércoles en la chacra 280, a pocos kilómetros al este de Dolavon, entre Gaiman y esa localidad. Según se informó, un cable del tendido eléctrico se cortó y cayó sobre el terreno, y las chispas habrían prendido el pasto seco.",
+    "Dos dotaciones de Bomberos Voluntarios trabajaron para frenar el avance de las llamas. La rápida intervención permitió contener el fuego e impedir que se extendiera a los establecimientos linderos, lo que podría haber causado daños mayores.",
+    "Los daños fueron parciales y alcanzaron sobre todo a vegetación seca, árboles y arbustos del predio."
+   ],
+   "arte": "humo",
+   "tema": "Incendios"
+  },
+  {
    "id": "trelew-atropello-menor-av-trabajadores",
    "fecha": "2026-12-24T06:07:13-03:00",
    "sec": "policiales",
@@ -1345,36 +1375,6 @@
    ],
    "arte": "cancha",
    "tema": "Pádel"
-  },
-  {
-   "id": "atilio-viglione-futbol-5-fiesta-cordillera",
-   "fecha": "2026-12-23T08:06:56-03:00",
-   "sec": "deportes",
-   "ciudad": "Atilio Viglione",
-   "titulo": "Atilio Viglione tendrá su torneo de fútbol 5 el 9 de enero, con más de $5 millones en premios",
-   "bajada": "La competencia se pasó al sábado y reunirá a más de 20 equipos de la comarca en el marco de la 28.ª Fiesta Provincial de la Cordillera.",
-   "cuerpo": [
-    "El torneo de fútbol 5 al aire libre de Atilio Viglione, paraje ubicado a 35 kilómetros de Río Pico y a 5 de la frontera con Chile, se jugará el sábado 9 de enero de 2027. Originalmente estaba previsto para el viernes 8, pero se postergó un día para que delegaciones y familias rurales puedan viajar sin compromisos laborales. La Fiesta Provincial de la Cordillera, en su 28.ª edición, se hará del 8 al 10 de enero.",
-    "Participarán más de 20 equipos de toda la comarca y la organización confirmó premios por categoría que suman más de cinco millones de pesos en efectivo, distinciones y corderos patagónicos.",
-    "Santiago Solís, que encabeza la organización, dijo que la idea es que sea \"un espacio para encontrarnos, compartir, pasar un buen rato y un buen momento entre todos\"."
-   ],
-   "arte": "cancha",
-   "tema": "Fiesta de la Cordillera"
-  },
-  {
-   "id": "pecom-comodoro-exige-salir-ejido-urbano",
-   "fecha": "2026-12-23T08:06:55-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro ratificó a PECOM el pedido de mudarse fuera del ejido urbano",
-   "bajada": "El intendente Othar Macharashvili reiteró el reclamo a la empresa y anticipó que el mismo criterio se aplicará a futuros depósitos de químicos en la ciudad.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia volvió a pedirle formalmente a PECOM que traslade sus operaciones fuera del ejido urbano, tras el incendio y la contaminación del 2 de diciembre. El planteo se ratificó en una reunión encabezada por el intendente Othar Macharashvili, junto a la secretaria de Gobierno, Jordana Mrla, y el secretario General, Andrés Blanco. Por la compañía participó el gerente de Relaciones Institucionales, Federico Monarca.",
-    "El Ejecutivo local adelantó además que esa postura se extenderá a los proyectos de nuevas plantas de depósito de productos químicos en la ciudad. Los funcionarios repasaron los trabajos hechos desde el incidente, pidieron información actualizada sobre los controles en la costa y el cronograma de las próximas etapas de diagnóstico y remediación, y exigieron a la empresa extremar los cuidados en las tareas en marcha.",
-    "PECOM informó que ya cuenta con todos los resultados de las mediciones iniciadas tras el incidente y que los entregó a la Provincia. El relevamiento incluyó inspecciones submarinas con buzos, muestras en sectores de playa y en el arroyo La Mata, y recorridos aéreos con drones. Los muestreos periódicos continúan y el sector afectado permanece clausurado."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio en PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
