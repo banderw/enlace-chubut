@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "gaiman-fc-cesped-sintetico-llego",
+   "fecha": "2026-12-25T18:06:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Gaiman FC recibió el césped sintético para su nueva cancha",
+   "bajada": "El aporte provincial había sido anunciado hace un año por el gobernador Ignacio Torres en la Villa Deportiva del club.",
+   "cuerpo": [
+    "Gaiman Fútbol Club recibió hace dos días el camión con los rollos de césped sintético para su nueva cancha, una obra esperada que ahora empieza a concretarse. Jugadores, dirigentes y simpatizantes se acercaron a descargarlos.",
+    "El gobernador Ignacio Torres había anunciado el aporte provincial el 20 de diciembre de 2025, durante una visita a la Villa Deportiva. El presidente de la institución es Guillermo Krebs.",
+    "El césped se colocará en breve. La cancha permitirá ampliar las actividades, mejorar el entrenamiento de las divisiones formativas y darle más descanso a la cancha de césped natural."
+   ],
+   "arte": "cancha",
+   "tema": "Gaiman FC"
+  },
+  {
+   "id": "rawson-liga-newcom-final-clausura",
+   "fecha": "2026-12-25T18:06:50-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: la Liga de Newcom cerró el Clausura con una final y un año de crecimiento",
+   "bajada": "Participó el intendente Damián Biss. La liga se formó a comienzos de 2026 para ordenar el avance de la disciplina.",
+   "cuerpo": [
+    "La final del Torneo Clausura de la Liga Newcom Rawson cerró el año de la disciplina en la capital. Estuvieron el intendente Damián Biss, el concejal Juan Flores Revillot, el secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, y el director general de Deportes, Andrés Maidana.",
+    "Desde Deportes destacaron el crecimiento de la liga, formada a comienzos de 2026 para organizar el desarrollo que venía mostrando el newcom en la ciudad.",
+    "Hoy participan equipos como Toninas, Rawson Cap, Unión Beach, Pioneros, Flota Amarilla, Sanra y Amor y Paz, además de invitados de Trelew.",
+    "Valoraron que la disciplina promueve la vida activa, la integración social y el bienestar de los vecinos."
+   ],
+   "arte": "cancha",
+   "tema": "Newcom"
+  },
+  {
+   "id": "comodoro-nino-lesion-ocular-pirotecnia",
+   "fecha": "2026-12-25T18:06:49-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: un niño sufrió una lesión ocular por pirotecnia y el Hospital Regional pidió evitarla",
+   "bajada": "Ocurrió la mañana de Navidad. El hospital pidió no usar artificios en las fiestas de Año Nuevo.",
+   "cuerpo": [
+    "El Hospital Regional de Comodoro Rivadavia atendió durante la mañana del 25 de diciembre a un niño con una lesión ocular provocada por pirotecnia. No se informó su edad, la gravedad del cuadro ni su evolución.",
+    "Según el parte del hospital, la Guardia de Adultos concentró consultas por dolores abdominales, crisis nerviosas y lesiones leves de distintas causas.",
+    "De cara a los festejos de fin de año, el centro asistencial reiteró el pedido de evitar la pirotecnia, en especial con niñas y niños presentes, y detalló pautas básicas ante un accidente."
+   ],
+   "arte": "ciudad",
+   "tema": "Pirotecnia"
+  },
+  {
+   "id": "rawson-perro-guio-rescate-doble-trocha",
+   "fecha": "2026-12-25T18:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: un perro guió a un vecino hasta otro animal atrapado en el agua y Bomberos lo rescataron",
+   "bajada": "El episodio ocurrió cerca de la Doble Trocha. El perro rescatado se habría escapado de su casa por la pirotecnia.",
+   "cuerpo": [
+    "Un vecino que caminaba por el carril ciclístico de la Doble Trocha, en Rawson, fue guiado por un perro hasta el lugar donde otro animal había quedado atrapado en el agua, en inmediaciones de Diógenes Green, detrás del playón.",
+    "Al ver la situación, el hombre, identificado como Fabio, avisó de inmediato a Bomberos Voluntarios de Rawson. El rescate estuvo a cargo del sargento Paulo Castillo y los bomberos Gabriel Pereyra, Jesús Julián y Dylan Antipan.",
+    "El perro estaba muy asustado y se presume que se escapó de su hogar por el uso de pirotecnia. Quedó al cuidado de Fabio, a quien los bomberos reconocieron por su solidaridad.",
+    "Desde el cuartel volvieron a pedir que se evite la pirotecnia, por las consecuencias que provoca en los animales."
+   ],
+   "arte": "ciudad",
+   "tema": "Pirotecnia"
+  },
+  {
    "id": "madryn-detenido-control-transito-moto",
    "fecha": "2026-12-25T17:06:52-03:00",
    "sec": "policiales",
@@ -1306,65 +1368,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "navidad-chubut-servicios-salud-bancos-comercios",
-   "fecha": "2026-12-24T03:06:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Navidad en Chubut: cómo funcionan guardias, transporte y dependencias municipales",
-   "bajada": "Hay cambios en servicios y horarios, pero los hospitales mantienen la atención de urgencias las 24 horas.",
-   "cuerpo": [
-    "Los hospitales zonales de Trelew, Rawson y Puerto Madryn garantizan la cobertura de urgencias las 24 horas durante los feriados y asuetos.",
-    "En Puerto Madryn, el jueves 24 la recolección diurna será normal y la nocturna se adelanta a las 13:00; el viernes 25 no habrá servicio y se retoma el sábado 26. El Centro de Informes de Turismo abrirá el jueves de 8:00 a 14:00 y el viernes de 17:00 a 21:00, y el Centro Modular tendrá atención reducida el 24 y cerrará el 25.",
-    "En Comodoro y Rada Tilly, Solbus finaliza sus recorridos el jueves 24 entre las 19:30 y las 20:00 y el viernes 25 circula con frecuencia de domingo desde las 7:40. El Expreso Rada Tilly funciona el 24 con esquema de sábado y frecuencia horaria desde las 14:10."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
-  },
-  {
-   "id": "colegio-abogados-trelew-brindis-fin-de-ano",
-   "fecha": "2026-12-24T03:06:50-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El Colegio de Abogados de Trelew despidió el año con un brindis en su sede",
-   "bajada": "Cerca de 60 profesionales de la matrícula participaron del encuentro tradicional de fin de año.",
-   "cuerpo": [
-    "El Colegio Público de Abogados de Trelew realizó su tradicional brindis para despedir 2026 en su sede, con la presencia de unos 60 matriculados.",
-    "El presidente de la entidad, Agustín Baroni, junto a los integrantes de la Comisión Directiva, agradeció el acompañamiento de los asociados.",
-    "Baroni sostuvo que el año presentó desafíos para la abogacía provincial a raíz de algunas decisiones en debate, que permitieron demostrar la importancia de la participación y del trabajo conjunto."
-   ],
-   "arte": "ciudad",
-   "tema": "Colegio de Abogados"
-  },
-  {
-   "id": "500-policias-operativos-navidad",
-   "fecha": "2026-12-24T02:06:48-03:00",
-   "sec": "policiales",
-   "ciudad": "Provincia",
-   "titulo": "Unos 500 policías participarán de los operativos de prevención de Navidad en Chubut",
-   "bajada": "Los controles comenzarán antes de la medianoche del 24 y seguirán durante todo el fin de semana largo, con más presencia en Trelew, Madryn, Esquel y Comodoro.",
-   "cuerpo": [
-    "Cerca de 500 efectivos de la Policía del Chubut estarán afectados a los operativos de prevención de Nochebuena y Navidad en toda la provincia, con mayor intensidad en Trelew, Puerto Madryn, Esquel y Comodoro Rivadavia.",
-    "Lo anticipó el comisario Omar Delgado, director de Seguridad, quien explicó que habrá controles en rutas y en puntos estratégicos de las ciudades, que arrancarán antes de la medianoche del 24 y se extenderán durante todo el fin de semana largo.",
-    "Participarán policías convencionales y personal de fuerzas especiales, motorizados, Canes, el Geop y las brigadas. Delgado evitó dar demasiados detalles del plan para no comprometer los resultados."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas"
-  },
-  {
-   "id": "tercer-p3-orion-trelew-armada",
-   "fecha": "2026-12-24T02:06:47-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Llegó a Trelew el tercer avión P-3 Orion que incorporará la Armada",
-   "bajada": "La aeronave aterrizó en la Base Aeronaval Almirante Zar y es la tercera de las cuatro que sumará la fuerza.",
-   "cuerpo": [
-    "La Armada Argentina recibió este martes en la Base Aeronaval Almirante Zar, de Trelew, el tercero de los cuatro aviones P-3 Orion que incorporará para reforzar sus capacidades de exploración de largo alcance.",
-    "Las aeronaves servirán para la vigilancia y el control de los espacios marítimos de interés nacional, y permitirán potenciar las tareas de búsqueda y rescate y la protección de los recursos y los derechos de soberanía del país."
-   ],
-   "arte": "ciudad",
-   "tema": "Armada en Trelew"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
