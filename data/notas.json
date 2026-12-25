@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "trelew-choque-moto-mitre-rawson",
+   "fecha": "2026-12-25T12:06:38-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un acompañante de moto se fracturó la muñeca en un choque en Mitre y Rawson",
+   "bajada": "El accidente ocurrió pasada la 1:30 de la madrugada de Navidad. Los dos conductores dieron negativo en alcoholemia.",
+   "cuerpo": [
+    "Un hombre de 34 años sufrió una fractura en la muñeca izquierda en un choque ocurrido en la madrugada de este viernes en la esquina de avenida Rawson y Mitre, en Trelew. Iba de acompañante en una moto Mondial 110cc que circulaba por Mitre.",
+    "La moto chocó con un Chevrolet Corsa que avanzaba por avenida Rawson, conducido por un joven de 21 años. Ambos conductores dieron negativo en el test de alcoholemia, pero por la gravedad de las lesiones los dos vehículos quedaron secuestrados.",
+    "El lesionado fue trasladado al Hospital María Humphreys para recibir atención."
+   ],
+   "arte": "noche",
+   "tema": "Accidentes"
+  },
+  {
+   "id": "ser-y-sentir-chubutense-ganadores",
+   "fecha": "2026-12-25T12:06:37-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Dos escuelas de Madryn y Comodoro ganaron la convocatoria \"Ser y Sentir Chubutense\"",
+   "bajada": "La votación abierta a la comunidad reunió 9.085 votos y eligió una producción de nivel primario y otra de secundario.",
+   "cuerpo": [
+    "La convocatoria \"Ser y Sentir Chubutense: Construyendo identidad desde Artes Visuales\", impulsada por el Ministerio de Educación del Chubut, ya tiene sus proyectos ganadores. Invitó a las instituciones de toda la provincia a crear producciones artísticas sobre la identidad, la historia y la diversidad cultural chubutense, para armar un repositorio de uso pedagógico.",
+    "En el nivel primario ganó \"Mar de huellas\", un mural-tapiz colectivo de una ballena realizado por estudiantes de la Escuela de Educación Especial Nº 526 \"Madre Teresa de Calcuta\", de Puerto Madryn, con 760 votos.",
+    "En el nivel secundario se impuso \"Lipang piren pïu chumpelt\" (Alas al corazón de Chubut), de la Escuela Provincial Nº 745 \"José Fuchs\", de Comodoro Rivadavia, con 928 votos."
+   ],
+   "arte": "escuela",
+   "tema": "Educación",
+   "lugar": "lado"
+  },
+  {
    "id": "depositos-dolares-maximo-desde-2001",
    "fecha": "2026-12-25T11:06:38-03:00",
    "sec": "nacionales",
@@ -371,8 +402,7 @@
     "La presencia del club chubutense en la máxima categoría pone en primer plano una realidad histórica de los equipos patagónicos: las grandes distancias, los costos de traslado y la logística. Esas dificultades eran rutina en el ascenso; ahora Puerto Madryn recibirá a los principales equipos del fútbol argentino, pero también deberá afrontar viajes de gran extensión."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "farmacias-deuda-pami-desabastecimiento",
@@ -1343,39 +1373,6 @@
    ],
    "arte": "playa",
    "tema": "Ambiente"
-  },
-  {
-   "id": "banco-del-chubut-horario-24-diciembre",
-   "fecha": "2026-12-23T19:09:40-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "El Banco del Chubut atenderá hasta las 12 el jueves 24 de diciembre",
-   "bajada": "La entidad recomienda tener en cuenta el cambio de horario y recuerda las opciones para operar de forma digital.",
-   "cuerpo": [
-    "Por la Nochebuena, las sucursales del Banco del Chubut atenderán al público hasta las 12 del jueves 24 de diciembre. El banco recomienda contemplar este cambio al planificar las operaciones.",
-    "Los clientes pueden hacer sus gestiones habituales desde AppBCH y Home Banking: transferencias, pago de servicios, consulta de movimientos y descarga de resúmenes. La App Patagonia 365 permite consultar saldos, bajar resúmenes, gestionar el PIN para créditos automáticos por cajeros y denunciar el extravío de tarjetas.",
-    "También están disponibles el Bot Patagonia 365, los pagos con Google Wallet y MODO, y las compras con tarjetas de débito y crédito Patagonia 365. Las extracciones de efectivo se podrán hacer en cajeros automáticos y comercios adheridos.",
-    "Distintos trámites, como solicitudes de tarjetas, pueden hacerse además en la sección de trámites online del sitio web oficial del banco."
-   ],
-   "arte": "banco",
-   "tema": "Fiestas"
-  },
-  {
-   "id": "hospital-lago-puelo-ampliacion-inauguracion",
-   "fecha": "2026-12-23T19:09:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Lago Puelo",
-   "titulo": "Torres inauguró la ampliación del Hospital de Lago Puelo, que casi triplica su capacidad de internación",
-   "bajada": "La obra demandó más de $1.270 millones e incorpora guardia de emergencias, nuevos espacios de diagnóstico y 11 especialidades por telemedicina. Se espera reducir las derivaciones a Esquel.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres inauguró las obras de ampliación y refacción del Hospital Rural de Lago Puelo, con una inversión provincial superior a los $1.270 millones en infraestructura y equipamiento. Se construyeron 1.580 metros cuadrados y se refaccionaron otros 390.",
-    "El establecimiento suma una nueva guardia de emergencias, espacios de diagnóstico y tratamiento, y casi triplica su capacidad de internación. También incorpora un traumatólogo, un cardiólogo, médicos generalistas y 11 especialidades a través de telemedicina.",
-    "\"Vamos a bajar muchísimo la derivación a Esquel\", sostuvo Torres. Anticipó que en las próximas semanas llegará un mamógrafo, cuya compra ya fue concretada. Recordó además que la Provincia tuvo que hacer una fuerte inversión en infraestructura de gas en la zona sur para que la obra fuera factible.",
-    "El intendente de Lago Puelo, Iván Fernández, expresó su emoción por la concreción de la ampliación, que beneficiará a vecinos de la localidad y de los pueblos linderos de la Comarca Andina."
-   ],
-   "arte": "cordillera",
-   "gacetilla": true,
-   "tema": "Salud"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
