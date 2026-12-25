@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "alerta-amarilla-vientos-chubut-viernes",
+   "fecha": "2026-12-25T10:06:37-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Alerta amarilla por vientos en Chubut: ráfagas de hasta 90 km/h y más de 100 en zonas puntuales",
+   "bajada": "El viento del oeste soplará con más fuerza desde la tarde de este viernes y recién empezará a ceder el sábado.",
+   "cuerpo": [
+    "Gran parte de Chubut, incluida Comodoro Rivadavia, está bajo alerta amarilla por vientos fuertes este viernes 25 de diciembre. Soplará del sector oeste con velocidades de entre 40 y 60 km/h y ráfagas que pueden llegar a 90 km/h, con valores mayores de manera local en la Meseta o la Costa. La mayor actividad se espera a partir de las 15.",
+    "En Comodoro el pronóstico indica una máxima de 22 °C y ráfagas de hasta 100 km/h durante la tarde. Con la noche habrá un leve alivio, aunque se mantendrán ráfagas cercanas a 90 km/h.",
+    "El sábado el viento irá cediendo de forma gradual: por la mañana todavía habrá ráfagas de hasta 90 km/h, que bajarán a unos 70 km/h y luego a alrededor de 60 km/h por la tarde.",
+    "Entre las recomendaciones están evitar salir, asegurar o retirar macetas, sillas y toldos, no refugiarse bajo marquesinas, carteles, árboles o postes, y conducir con precaución en la ciudad y en las rutas."
+   ],
+   "arte": "ciudad",
+   "tema": "Alerta por viento"
+  },
+  {
+   "id": "comodoro-incendios-pirotecnia-navidad",
+   "fecha": "2026-12-25T10:06:36-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: la pirotecnia provocó incendios de pastizales en al menos ocho sectores durante la madrugada de Navidad",
+   "bajada": "Los Bomberos Voluntarios trabajaron en simultáneo en varios barrios y también en una vivienda incendiada en avenida Huergo y Urquiza.",
+   "cuerpo": [
+    "Durante la madrugada del viernes 25 de diciembre se registraron focos de incendio en pastizales de al menos ocho sectores de Comodoro Rivadavia, entre ellos las inmediaciones del Hospital Regional, la zona alta del barrio Pietrobelli, el Km 12 y los barrios San Martín, ARA San Juan y LU4.",
+    "El foco que más preocupó fue el de la calle Zabala, en el barrio Malvinas, donde el fuego avanzó rápidamente hacia el cerro en dirección a la zona de Fracciones. La simultaneidad de los avisos obligó a los distintos cuarteles a responder varios llamados a la vez.",
+    "Además se incendió una vivienda en la intersección de avenida Huergo y calle Urquiza. Por la magnitud de las llamas y el riesgo de propagación trabajaron dos autobombas y se pidió apoyo para enfriar y proteger las casas vecinas.",
+    "Vecinos de distintos barrios reportaron el uso de pirotecnia, y la sequía y los fuertes vientos agravaron el riesgo. El episodio reabrió el debate sobre la normativa local: desde 2024 se permiten artículos lumínicos de hasta 87 decibeles y se restringen los sonoros, mientras que un reclamo por volver a la \"Pirotecnia Cero\" reunió más de 1.500 firmas."
+   ],
+   "arte": "humo",
+   "tema": "Pirotecnia",
+   "lugar": "lead"
+  },
+  {
    "id": "deportivo-madryn-visitas-figuras-mundialistas-abel-sastre",
    "fecha": "2026-12-25T09:06:27-03:00",
    "sec": "deportes",
@@ -216,8 +249,7 @@
     "El mandatario convocó a intendentes y concejos deliberantes a adecuar las ordenanzas y fortalecer la prevención, la fiscalización y la concientización, y a coordinar operativos para impedir la venta ilegal. El Gobierno recordó además que la pirotecnia aumenta el riesgo de incendios en el verano, por las altas temperaturas, la vegetación seca y los fuertes vientos."
    ],
    "arte": "ciudad",
-   "tema": "Pirotecnia",
-   "lugar": "lead"
+   "tema": "Pirotecnia"
   },
   {
    "id": "madryn-pretemporada-mar-del-plata",
@@ -1347,38 +1379,6 @@
    ],
    "arte": "noche",
    "tema": "Pirotecnia"
-  },
-  {
-   "id": "rawson-biss-brindis-empleados-bono",
-   "fecha": "2026-12-23T18:07:10-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Biss brindó con los empleados municipales de Rawson y anticipó un bono para las fiestas",
-   "bajada": "El intendente agradeció el trabajo de los trabajadores en el brindis de fin de año frente al Palacio Municipal, aunque no precisó monto ni fecha de pago.",
-   "cuerpo": [
-    "El intendente de Rawson, Damián Biss, encabezó este miércoles el brindis de fin de año con empleados municipales en el exterior del Palacio Municipal. Agradeció \"el esfuerzo, compromiso y sacrificio de todos los días\" y les dijo que son quienes permanecen en la institución más allá de las gestiones y \"el motor del crecimiento, del desarrollo y del mantenimiento de la ciudad\".",
-    "Al hacer un balance, Biss señaló que se termina \"un año que fue muy difícil por el contexto económico\" y que demandó mucho esfuerzo, pero que se cierra \"de la mejor manera\".",
-    "Además, anunció que harán un esfuerzo para que haya un bono entre Navidad y Año Nuevo. No precisó el monto ni cuándo se pagaría.",
-    "Para cerrar, el jefe comunal deseó que las familias de Rawson pasen unas lindas fiestas y que 2027 sea un gran año."
-   ],
-   "arte": "ciudad",
-   "tema": "Rawson"
-  },
-  {
-   "id": "rawson-noche-de-los-comercios-segunda-edicion",
-   "fecha": "2026-12-23T18:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: la segunda Noche de los Comercios reunió a vecinos con sorteos y espectáculos",
-   "bajada": "La propuesta de la Cámara de Comercio, con acompañamiento del Municipio, se desarrolló entre las 18 y las 23 en la avenida Sarmiento y en Playa Unión.",
-   "cuerpo": [
-    "La segunda edición de la Noche de los Comercios se realizó ayer en Rawson y Playa Unión, con una amplia participación de vecinos. Hubo estaciones sobre la avenida Sarmiento y puntos fijos en Chacho Peñaloza y Murga y en el ingreso a Playa Unión, por la avenida Juan Manuel de Rosas.",
-    "Quienes compraron en los comercios adheridos recibieron números para participar de sorteos de vouchers con órdenes de compra: se sortearon más de 18, además de los premios que aportaron los propios comerciantes en cada estación. Al cierre, sobre la avenida Sarmiento, se hizo el sorteo final. Los ganadores podrán usar sus vouchers este miércoles 23.",
-    "En paralelo hubo shows y propuestas familiares organizadas por la Secretaría de Educación, Cultura y Recreación: cantantes solistas, ballet folclórico, Juan Amaya y otros artistas, además de minitramp, paseo de burbujas y un recorrido de Papá Noel con el Grinch y sus elfos.",
-    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, dijo que esperan que la iniciativa se mantenga porque la respuesta de los vecinos es cada vez mejor. El director de Comercio, Alejo Williams, destacó que esta edición superó la convocatoria del año pasado y remarcó la importancia de sumar más locales."
-   ],
-   "arte": "ciudad",
-   "tema": "Comercio"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
