@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "telefonos-emergencia-chubut-fiestas",
+   "fecha": "2026-12-24T23:06:33-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Fiestas: los teléfonos de emergencia que conviene tener agendados en Chubut",
+   "bajada": "Policía, Bomberos, ambulancias y Defensa Civil mantienen guardias activas las 24 horas, con líneas gratuitas en toda la provincia.",
+   "cuerpo": [
+    "Durante las celebraciones de fin de año, los organismos de seguridad, salud y protección ciudadana de Chubut tienen guardias activas. Los números 101 (Policía), 100 (Bomberos), 107 (emergencias médicas) y 103 (Defensa Civil) son gratuitos y funcionan las 24 horas.",
+    "Además, está la línea provincial de Defensa Civil 0800-666-2447, pensada para temporales, incendios y contingencias en rutas, y el 106 de Prefectura Naval para urgencias en el mar, ríos y lagos. Para situaciones de violencia de género se puede llamar al 144 (línea nacional) o al 137 (línea provincial).",
+    "Los especialistas recomiendan comunicarse directamente con el organismo que corresponda y dar datos claros sobre el lugar exacto del hecho y el tipo de asistencia que se necesita. Dejar los números agendados en el celular antes de los festejos permite ganar tiempo ante una urgencia."
+   ],
+   "arte": "ciudad",
+   "tema": "Emergencias"
+  },
+  {
    "id": "servicoop-conciencia-ciudadana-informacion",
    "fecha": "2026-12-24T22:06:36-03:00",
    "sec": "politica",
@@ -1365,21 +1380,6 @@
    ],
    "arte": "mar",
    "tema": "Fiestas"
-  },
-  {
-   "id": "rutas-chubut-estado-antes-navidad",
-   "fecha": "2026-12-23T16:07:30-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Viajes de Navidad: cómo están las rutas de Chubut según el último parte de Vialidad Nacional",
-   "bajada": "Los principales corredores están transitables, pero hay obras, deformaciones en la calzada, animales sueltos y sectores húmedos que piden reducir la velocidad.",
-   "cuerpo": [
-    "Según el parte de Vialidad Nacional de este miércoles 23 de diciembre, los principales corredores de la provincia permanecen transitables, aunque con precaución. En la Ruta 3, entre Puerto Madryn y Trelew, hay trabajos en los accesos y deformaciones en el pavimento, además de un desvío de unos tres kilómetros en el acceso sur a Madryn. Entre Trelew y Garayalde hay banquinas inestables, animales sueltos y equipos viales; entre Garayalde y Comodoro, calzada húmeda y tareas de mantenimiento.",
-    "En la Ruta 25 hay deformaciones entre Gaiman y Dolavon y baches entre Las Plumas y Los Altares, con trabajos y desvíos entre los kilómetros 207 y 222, donde se pide circular a baja velocidad. Entre Los Altares, Paso de Indios y Tecka también se recomienda precaución por baches, banquinas inestables y animales.",
-    "Para quienes viajan a Esquel y Trevelin, la Ruta 40 presenta humedad, barro en banquinas, lluvias y neblina, y en la Ruta 259 hay agua sobre la calzada, baches y deformaciones. Se aconseja respetar la señalización y la cartelería, y reducir la velocidad."
-   ],
-   "arte": "ruta",
-   "tema": "Rutas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
