@@ -77,6 +77,23 @@
  ],
  "notas": [
   {
+   "id": "servicoop-conciencia-ciudadana-informacion",
+   "fecha": "2026-12-24T22:06:36-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Servicoop se comprometió a entregar a Conciencia Ciudadana la información que pidió",
+   "bajada": "El presidente de la cooperativa, Jorge Ferrari, recibió a integrantes de la agrupación vecinal y garantizó una respuesta formal a su pedido.",
+   "cuerpo": [
+    "Jorge Ferrari, presidente de Servicoop, encabezó una reunión de trabajo con representantes de Conciencia Ciudadana, que habían pedido formalmente la audiencia. Allí asumió el compromiso de entregar la información solicitada y dejó «las puertas abiertas para futuros encuentros y acciones».",
+    "Por la agrupación participaron Donato Laurita, Gabriela Paolucci, Jorge Zavatti y María Teresa Taiariol. El encuentro se suma a la agenda de diálogo que el actual Consejo de Administración mantiene con distintas instituciones de la comunidad.",
+    "Ferrari sostuvo que la nueva gestión busca priorizar la cercanía con los usuarios y la transparencia, y planteó que en servicios esenciales hay que trabajar «de manera articulada y transversal». Reconoció que las redes sociales son un canal importante, pero señaló que hay situaciones que requieren el encuentro «cara a cara, en una mesa de gestión».",
+    "También valoró el trabajo del Cuerpo de Delegados, que releva inquietudes en distintas zonas de la ciudad y las lleva a reuniones periódicas. Según dijo, cada consulta o reclamo llegará al Consejo de Administración para su tratamiento."
+   ],
+   "arte": "ciudad",
+   "tema": "Servicoop",
+   "lugar": "lado"
+  },
+  {
    "id": "atech-pena-balance-primer-ano-paritaria",
    "fecha": "2026-12-24T21:06:31-03:00",
    "sec": "politica",
@@ -217,8 +234,7 @@
     "También aseguró que está “en un altísimo porcentaje confirmado” que los hinchas visitantes podrán viajar a Puerto Madryn. Según dijo, algunos presidentes de clubes ya le anticiparon que llegarán con muchos simpatizantes, algo que movería la hotelería, la gastronomía y el transporte de la ciudad."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "madryn-controles-alcoholemia-navidad",
@@ -1364,20 +1380,6 @@
    ],
    "arte": "ruta",
    "tema": "Rutas"
-  },
-  {
-   "id": "esquel-asueto-24-31-diciembre",
-   "fecha": "2026-12-23T16:07:29-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: asueto administrativo municipal el 24 y el 31 de diciembre",
-   "bajada": "La recolección de residuos funcionará de manera reducida esos días y los servicios se normalizan el lunes 28 de diciembre y el 4 de enero.",
-   "cuerpo": [
-    "La Municipalidad de Esquel dispuso, mediante resolución, asueto administrativo para todo el personal municipal los jueves 24 y 31 de diciembre, por la celebración de Navidad y Año Nuevo.",
-    "El Ejecutivo aclaró que en ambas fechas el servicio de recolección de residuos funcionará de forma reducida. Los servicios municipales retomarán con normalidad el lunes 28 de diciembre y el lunes 4 de enero."
-   ],
-   "arte": "cordillera",
-   "tema": "Fiestas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
