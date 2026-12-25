@@ -1,5 +1,68 @@
-{"notas":[
-{"id":"ser-y-sentir-chubutense-ganadores","sec":"ultimas","ciudad":"Provincia","tema":"Educación","titulo":"Dos escuelas de Madryn y Comodoro ganaron la convocatoria \"Ser y Sentir Chubutense\"","bajada":"La votación abierta a la comunidad reunió 9.085 votos y eligió una producción de nivel primario y otra de secundario.","cuerpo":["La convocatoria \"Ser y Sentir Chubutense: Construyendo identidad desde Artes Visuales\", impulsada por el Ministerio de Educación del Chubut, ya tiene sus proyectos ganadores. Invitó a las instituciones de toda la provincia a crear producciones artísticas sobre la identidad, la historia y la diversidad cultural chubutense, para armar un repositorio de uso pedagógico.","En el nivel primario ganó \"Mar de huellas\", un mural-tapiz colectivo de una ballena realizado por estudiantes de la Escuela de Educación Especial Nº 526 \"Madre Teresa de Calcuta\", de Puerto Madryn, con 760 votos.","En el nivel secundario se impuso \"Lipang piren pïu chumpelt\" (Alas al corazón de Chubut), de la Escuela Provincial Nº 745 \"José Fuchs\", de Comodoro Rivadavia, con 928 votos."],"foto":"escuela","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","arte":"escuela","lugar":"lado","origen":"https://canal12web.com/dos-escuelas-de-chubut-ganaron-la-convocatoria-provincial-ser-y-sentir-chubutense/"},
-{"id":"trelew-choque-moto-mitre-rawson","sec":"policiales","ciudad":"Trelew","tema":"Accidentes","titulo":"Trelew: un acompañante de moto se fracturó la muñeca en un choque en Mitre y Rawson","bajada":"El accidente ocurrió pasada la 1:30 de la madrugada de Navidad. Los dos conductores dieron negativo en alcoholemia.","cuerpo":["Un hombre de 34 años sufrió una fractura en la muñeca izquierda en un choque ocurrido en la madrugada de este viernes en la esquina de avenida Rawson y Mitre, en Trelew. Iba de acompañante en una moto Mondial 110cc que circulaba por Mitre.","La moto chocó con un Chevrolet Corsa que avanzaba por avenida Rawson, conducido por un joven de 21 años. Ambos conductores dieron negativo en el test de alcoholemia, pero por la gravedad de las lesiones los dos vehículos quedaron secuestrados.","El lesionado fue trasladado al Hospital María Humphreys para recibir atención."],"foto":"accidente","foto_archivo":"auto/fotos_candidatas/cand-1.png","arte":"noche","origen":"https://www.diariojornada.com.ar/429435/policiales/iba_de_acompanante_en_una_moto_chocaron_y_se_quebro_la_muneca"}
-],
-"descartadas":["https://www.diariojornada.com.ar/429437/magazine/dos_producciones_escolares_seleccionadas_en_la_convocatoria_ser_y_sentir_chubutense","https://cholilaonline.ar/2026/12/ser-y-sentir-chubutense-escuelas-puerto-madryn-comodoro-rivadavia-9085-votos.html","https://www.diariojornada.com.ar/429438/magazine/un_pueblo_de_la_patagonia_festejo_la_navidad_con_una_nevada","https://www.diariojornada.com.ar/429436/magazine/un_joven_esta_en_estado_critico_por_hantavirus","https://www.elchubut.com.ar/puerto-madryn/2026-12-24-12-24-0-comenzo-el-recorrido-del-papa-noel-del-turismo","https://www.eldiarioweb.com/2026/12/putin-afirmo-que-quiere-una-paz-eterna-en-ucrania/","https://www.eldiarioweb.com/2026/12/la-seleccion-argentina-jugaria-un-amistoso-contra-japon-en-marzo/","https://cholilaonline.ar/2026/12/trelew-navidad-uso-masivo-pirotecnia-prohibicion-controles-ano-nuevo.html","https://cholilaonline.ar/2026/12/esquel-murio-daniel-alberto-panes-disparo-pecho-pellegrini-almafuerte.html","https://cholilaonline.ar/2026/12/disparo-en-la-boca-puerto-madryn-barrio-630.html"]}
+{
+ "notas": [
+  {
+   "id": "esquel-papa-noel-paracaidas",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "tema": "Navidad",
+   "titulo": "Un Papá Noel en paracaídas sorprendió en los cielos de Esquel",
+   "bajada": "El piloto Nicolás Eyo compartió un video en el que se lo ve volar en parapente y saltar vestido de Papá Noel sobre el paisaje cordillerano.",
+   "cuerpo": [
+    "Un Papá Noel decidió cambiar el trineo por el parapente para llegar a Esquel. El piloto Nicolás Eyo difundió un video en el que se lo ve surcando el cielo cordillerano con el traje rojo.",
+    "En las imágenes, el personaje se suelta del parapente, cae en picada y, pasado un momento, abre su paracaídas sobre el paisaje de montaña, al ritmo de Jingle Bell Rock.",
+    "La maniobra, a cargo de un piloto experimentado, se volvió rápidamente viral en las redes sociales. Días atrás, otro Papá Noel había llegado en avioneta al Aeroclub de Trelew para visitar a los chicos."
+   ],
+   "foto": "fiesta",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cordillera",
+   "origen": "https://www.diariojornada.com.ar/429444/magazine/papa_noel_llego_a_esquel_pero_en_paracaidas"
+  },
+  {
+   "id": "tribunal-electoral-cuarto-intermedio-alianzas",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "El Tribunal Electoral pasó a cuarto intermedio por cinco días para definir las alianzas de 2027",
+   "bajada": "La pausa permitirá cumplir el plazo de publicación y esperar el dictamen técnico sobre cada frente. Dos partidos municipales se sumaron a Unidos por Chubut.",
+   "cuerpo": [
+    "El Tribunal Electoral de la Provincia resolvió pasar a un cuarto intermedio de cinco días tras analizar el reconocimiento y la constitución de las alianzas inscriptas para las elecciones de 2027. La definición formal sobre los frentes quedó en suspenso.",
+    "La pausa responde, por un lado, al plazo legal de publicación de las alianzas en el portal oficial, que habilita eventuales objeciones tras el cierre de inscripciones del 21 de diciembre. Por otro, da tiempo a que la Secretaría Electoral Permanente elabore un dictamen técnico sobre la situación jurídica de cada espacio y la adecuación de sus reglamentos internos.",
+    "La reunión fue encabezada por el presidente del organismo, Andrés Giacomone, con la presencia del procurador general Jorge Luis Miquelarena, la jueza Amorina Testino y la diputada Vanesa Abril; el diputado Luis Juncos participó de manera virtual.",
+    "Durante la sesión se informó que a la alianza Unidos por Chubut se sumaron dos partidos municipales: Unidos y Organizados, de Puerto Madryn, y Vida, de Trelew. La resolución definitiva sobre cada frente depende del fin del cuarto intermedio y del dictamen técnico."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/25/el-tribunal-electoral-de-chubut-paso-a-cuarto-intermedio-por-las-alianzas/"
+  },
+  {
+   "id": "issys-alfabetizacion-digital-balance-2026",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Seros",
+   "titulo": "ISSyS cerró 2026 con 123 talleres de alfabetización digital en 38 localidades",
+   "bajada": "Más de 1.600 afiliados, sobre todo jubilados y pensionados, aprendieron a usar el celular y la Credencial Digital SEROS.",
+   "cuerpo": [
+    "El programa de Alfabetización Digital del Instituto de Seguridad Social y Seguros (ISSyS) cerró 2026 con 123 talleres realizados desde su puesta en marcha en 2025. Llegó a 38 localidades de la provincia y capacitó de forma gratuita a más de 1.600 afiliados, principalmente jubilados y pensionados.",
+    "La iniciativa se desarrolló junto a más de 30 organizaciones, entre centros y asociaciones de adultos mayores, municipios, comunas rurales y gremios. En total se dictaron más de 120 horas de capacitación presencial, con acompañamiento personalizado.",
+    "Los talleres abordaron el manejo del celular, el uso de herramientas digitales cotidianas, la aplicación Afiliados ISSyS y la Credencial Digital SEROS, además de la autogestión de trámites de salud y prestaciones previsionales.",
+    "Los talleres continuarán el año próximo, seguirán siendo gratuitos y la agenda se podrá consultar en www.issys.gov.ar."
+   ],
+   "foto": "mayores",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "banco",
+   "origen": "https://cholilaonline.ar/2026/12/alfabetizacion-digital-issys-123-talleres-38-localidades-chubut-2027.html"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/429439/politica/londres_reivindico_la_autodeterminacion_de_los_habitantes_de_malvinas",
+  "https://www.diariojornada.com.ar/429434/policiales/un_hombre_murio_de_un_balazo_en_el_pecho",
+  "https://www.diariojornada.com.ar/429442/deportes/evra_le_pidio_a_riquelme_que_lo_lleve_seis_meses",
+  "https://www.opisantacruz.com.ar/2026/12/25/el-parque-nacional-los-glaciares-recordo-la-prohibicion-de-hacer-fuego/",
+  "https://www.opisantacruz.com.ar/2026/12/25/el-gobernador-de-chubut-reclamo-a-municipios-frenar-la-pirotecnia/",
+  "https://www.opisantacruz.com.ar/2026/12/25/milei-envio-atn-por-primera-vez-a-formosa-en-medio-del-temporal/",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-24-17-16-0-argentina-de-pelicula-presenta-ven-a-mi-casa-esta-navidad",
+  "https://cholilaonline.ar/2026/12/comodoro-rivadavia-pirotecnia-pasto-seco-20-salidas-bomberos-dos-casas.html",
+  "https://cholilaonline.ar/2026/12/mensaje-navideno-milei-inflacion-cerca-final-seguridad-2027.html",
+  "https://cholilaonline.ar/2026/12/jubilados-enero-2027-calendario-anses-aumento.html"
+ ]
+}
