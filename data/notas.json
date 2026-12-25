@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "depositos-dolares-maximo-desde-2001",
+   "fecha": "2026-12-25T11:06:38-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Los depósitos privados en dólares llegaron a US$ 45.175 millones, el nivel más alto desde 2001",
+   "bajada": "Solo en el último mes crecieron US$ 2.236 millones, según datos del Banco Central.",
+   "cuerpo": [
+    "Los depósitos privados en dólares alcanzaron los US$ 45.175 millones, su nivel más alto desde la salida de la convertibilidad. En el último mes aumentaron US$ 2.236 millones y en lo que va de 2026 suman US$ 8.189 millones más, un 22,1%. El récord histórico, de casi US$ 49.000 millones, se registró en 2001.",
+    "El salto coincidió con el cobro del aguinaldo y con la suba del dólar del 5% en noviembre. También influyen las vacaciones, ya que pagar con dólares propios en el exterior permite evitar el recargo del 30% del dólar turista, y que los depósitos están exentos de Bienes Personales.",
+    "Según el Indec, al cierre del tercer trimestre los argentinos tenían US$ 220.651 millones fuera del sistema financiero local, más de cinco veces los depósitos bancarios de ese momento."
+   ],
+   "arte": "banco",
+   "tema": "Dólares"
+  },
+  {
+   "id": "gobierno-pago-fmi-332-millones",
+   "fecha": "2026-12-25T11:06:37-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "El Gobierno pagó US$ 332 millones al FMI, el último vencimiento de deuda de 2026",
+   "bajada": "El desembolso se hizo tras la aprobación del Directorio del Fondo de un giro de US$ 900 millones por la tercera revisión del programa.",
+   "cuerpo": [
+    "El Gobierno nacional afrontó el jueves, en la víspera de Navidad, un pago de US$ 332 millones al Fondo Monetario Internacional. Era el último compromiso de deuda de la administración central para este año.",
+    "El pago llegó luego de que el Directorio del FMI aprobara un desembolso de US$ 900 millones para el país, en el marco de la tercera revisión del programa firmado en abril de 2025. El organismo sostuvo que el desempeño del programa \"ha sido sólido\", que se superaron los objetivos de reservas y que se mantuvo la disciplina fiscal y la desinflación.",
+    "El Fondo también remarcó la necesidad de sostener el superávit fiscal, acelerar la acumulación de reservas y recuperar el acceso a los mercados internacionales de deuda. Su titular, Kristalina Georgieva, señaló que es fundamental seguir priorizando la consolidación de estos logros."
+   ],
+   "arte": "banco",
+   "tema": "FMI"
+  },
+  {
+   "id": "papa-noel-barrio-corradi-trelew",
+   "fecha": "2026-12-25T11:06:36-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Papá Noel llegó al barrio Corradi de Trelew en el marco del concurso \"Un rincón para recibir a Papá Noel\"",
+   "bajada": "La visita se hizo con la Junta Vecinal y el grupo de Expresiones Culturales, que compartió una tarde de baile y caramelos con los chicos.",
+   "cuerpo": [
+    "Papá Noel continúa su recorrido por los barrios de Trelew y esta vez llegó al barrio Corradi, donde lo recibieron con entusiasmo los vecinos y, sobre todo, los más chicos.",
+    "La visita se realizó dentro del concurso \"Un rincón para recibir a Papá Noel\", en el que participó la Junta Vecinal de Corradi. Estuvo presente el grupo de Expresiones Culturales, que acompañó con baile, fotografías, caramelos y mucha diversión.",
+    "Desde el grupo destacaron el cariño con que fueron recibidos y agradecieron a los vecinos, a la comisión vecinal y especialmente a Mirta, Analía Almendra y Camila Sepúlveda por organizar el encuentro y mantener vivo el espíritu navideño en el barrio."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad en Trelew"
+  },
+  {
+   "id": "trelew-pirotecnia-navidad-pese-prohibicion",
+   "fecha": "2026-12-25T11:06:35-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: pese a la prohibición, hubo fuegos artificiales en distintos barrios en la medianoche de Navidad",
+   "bajada": "Vecinos de varios barrios registraron el cielo iluminado a las 00 del 25 de diciembre, aunque el uso de pirotecnia está prohibido en la ciudad.",
+   "cuerpo": [
+    "En la medianoche de Navidad, en distintos barrios de Trelew se usaron fuegos artificiales, a pesar de que días atrás se habían anunciado controles. Vecinos hicieron llegar videos donde se ve el cielo iluminado.",
+    "La Ordenanza Municipal 12056/14 prohíbe en la ciudad la tenencia, el acopio, la venta y el uso particular de pirotecnia y cohetería, y su incumplimiento puede derivar en multas y clausuras comerciales. A eso se suma el artículo 164 de la Ley provincial XV Nº 27, que sanciona a quienes tengan, transporten, comercialicen o utilicen estos elementos en espacios públicos o privados.",
+    "Entre las penas previstas figuran multas de hasta 12 unidades, seis días de trabajo comunitario y arresto de hasta tres días. Resta ver si antes de Año Nuevo se concretan los controles de Guardia Urbana, Inspecciones y Policía que fueron anunciados."
+   ],
+   "arte": "noche",
+   "tema": "Pirotecnia"
+  },
+  {
    "id": "alerta-amarilla-vientos-chubut-viernes",
    "fecha": "2026-12-25T10:06:37-03:00",
    "sec": "ultimas",
@@ -1316,69 +1376,6 @@
    "arte": "cordillera",
    "gacetilla": true,
    "tema": "Salud"
-  },
-  {
-   "id": "puerto-madryn-detenido-tentativa-homicidio-revolver",
-   "fecha": "2026-12-23T18:07:14-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: detuvieron a un hombre de 35 años acusado de gatillar dos veces contra un vecino",
-   "bajada": "El arma no se disparó. El hecho ocurrió el lunes por la noche en calle Paraguay y la causa quedó encuadrada como tentativa de homicidio.",
-   "cuerpo": [
-    "Un hombre de 35 años quedó detenido en Puerto Madryn acusado de tentativa de homicidio. Según la denuncia, el lunes alrededor de las 22 sacó un revólver, apuntó a un vecino y gatilló dos veces, sin que saliera ningún disparo. El episodio ocurrió en una vivienda de calle Paraguay.",
-    "De acuerdo con lo informado por el jefe de la Unidad Regional, comisario mayor Diego Williams, todo empezó cuando una persona mayor advirtió que el sujeto golpeaba con un palo a una perra atada y se acercó a reclamarle. El agresor lo amenazó con el arma y luego, tras retirarse un momento, volvió y lo golpeó con el revólver. La víctima sufrió lesiones que no revistieron gravedad.",
-    "La causa se había caratulado como amenazas con arma de fuego y lesiones, pero cambió a tentativa de homicidio tras las pericias. Williams explicó que aún no se pudo establecer si hubo una falla del arma o de la munición, porque el revólver todavía no fue secuestrado.",
-    "El martes por la tarde hubo un allanamiento en su casa, sin resultados. Al enterarse de que lo buscaban, el hombre se presentó por sus propios medios en la madrugada siguiente en la Comisaría Segunda, donde quedó detenido."
-   ],
-   "arte": "noche",
-   "tema": "Policiales Madryn"
-  },
-  {
-   "id": "rawson-recoleccion-residuos-fiestas",
-   "fecha": "2026-12-23T18:07:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: cómo funcionará la recolección de residuos en Navidad y Año Nuevo",
-   "bajada": "El servicio será normal el 24 y el 31 de diciembre y reducido el 25 de diciembre y el 1 de enero.",
-   "cuerpo": [
-    "La Municipalidad de Rawson informó el esquema de recolección de residuos para las fiestas. El 24 y el 31 de diciembre el servicio funcionará con normalidad y se mantendrán los recorridos habituales.",
-    "El 25 de diciembre y el 1 de enero, por los feriados, el servicio será reducido.",
-    "Desde el área municipal pidieron a los vecinos sacar la basura solo en los días y horarios que corresponden a cada sector, para evitar que se acumulen residuos en la vía pública durante las jornadas festivas."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas"
-  },
-  {
-   "id": "trelew-convenio-salud-mental-namuncura",
-   "fecha": "2026-12-23T18:07:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Salud firmó un convenio para poner en marcha el dispositivo de salud mental Namuncurá, en Trelew",
-   "bajada": "El acuerdo apunta a fortalecer el Dispositivo Residencial de Alto Apoyo, ex Corradi, que depende del Hospital Zonal Margara.",
-   "cuerpo": [
-    "El Gobierno del Chubut, a través de la Secretaría de Salud, firmó un convenio para el desarrollo y la puesta en funcionamiento del Dispositivo Residencial de Alto Apoyo Namuncurá (ex Corradi), en Trelew. Forma parte del programa de Viviendas Asistidas del Departamento de Salud Mental y Adicciones del Hospital Zonal Adolfo Margara.",
-    "El acuerdo fue firmado en Rawson por el secretario de Salud, Sergio Wisky, y el apoderado de ARPE Salud, Andrés Boris Artiles, junto al referente de la Unidad Provincial de Alto Costo y Tratamientos Complejos, Sergio Jaime.",
-    "Su objetivo es articular el trabajo de asistencia y acompañamiento a personas con problemas de salud mental. Para el año próximo se acordó consolidar una agenda conjunta basada en un modelo de gestión mixta de servicios sanitarios y dispositivos de cuidado, con mecanismos de monitoreo, evaluación y auditoría que permitan medir su desempeño y su impacto social y sanitario.",
-    "Desde Salud indicaron que el convenio se enmarca en la transformación del modelo de atención y gestión sanitaria, para mejorar la respuesta del sistema, la calidad de los cuidados y el uso de los recursos públicos."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud Mental"
-  },
-  {
-   "id": "rawson-pirotecnia-prohibida-controles",
-   "fecha": "2026-12-23T18:07:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson recuerda que la venta de pirotecnia está prohibida y refuerza los controles",
-   "bajada": "La Ordenanza 7662/16 prevé multas, decomisos y sanciones para los comercios que la vendan.",
-   "cuerpo": [
-    "La Municipalidad de Rawson recordó que está prohibida la comercialización de pirotecnia en todo el ejido, en el marco de la Ordenanza Municipal 7662/16, que establece multas, decomisos y sanciones para quienes la incumplan. Las denuncias pueden hacerse en el área de Comercio o en las comisarías.",
-    "El director de Comercio, Alejo Williams, advirtió que los locales que vendan estos productos se exponen a multas, además del decomiso y la destrucción de la mercadería. Como antecedente, recordó que el año pasado dos comercios fueron infraccionados.",
-    "Si se detecta pirotecnia en domicilios particulares, indicó, hay que ir directamente a la comisaría más cercana a radicar la denuncia, porque en ese caso ya se trata de un proceso delictivo.",
-    "El Municipio invitó a celebrar de manera responsable, evitando la pirotecnia y cuidando a los niños, las personas mayores y las mascotas."
-   ],
-   "arte": "noche",
-   "tema": "Pirotecnia"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
