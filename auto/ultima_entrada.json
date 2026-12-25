@@ -1,68 +1,47 @@
 {
  "notas": [
   {
-   "id": "chubut-tercer-salario-promedio-pais",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Salarios",
-   "titulo": "Chubut, entre las provincias con los salarios privados más altos del país",
-   "bajada": "Un informe sobre datos del OEDE ubica a la provincia tercera en salario bruto promedio, aunque con una caída real interanual superior al 3%.",
+   "id": "rawson-incendio-quincho-covira",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Incendios",
+   "titulo": "Rawson: Bomberos evitaron que un incendio en un quincho llegara a la vivienda",
+   "bajada": "El fuego se originó en la parte trasera de una casa del barrio COVIRA, pasado el mediodía de Navidad. No hubo heridos.",
    "cuerpo": [
-    "De acuerdo con un informe de la consultora Politikon Chaco, basado en datos del Observatorio de Empleo y Dinámica Empresarial de la Secretaría de Trabajo de la Nación, el salario bruto promedio del sector privado registrado fue de $2.368.158 en septiembre. Solo seis jurisdicciones superan ese valor, entre ellas varias patagónicas, y Chubut ocupa el tercer lugar.",
-    "Los sueldos más altos se concentran en minería y petróleo, electricidad, gas y agua, e intermediación financiera. Esos sectores pesan poco en el empleo total, salvo en Chubut (10,6%), Neuquén (16%) y Santa Cruz (20,3%), lo que explica en parte el promedio elevado de esas provincias.",
-    "El estudio aclara que un salario más alto no equivale necesariamente a mayor poder adquisitivo, ya que el costo de vida en la Patagonia es superior.",
-    "Al comparar enero a septiembre con el mismo período del año anterior, en términos reales, el país tuvo una caída del 1,4%. Chubut figura entre las seis provincias con bajas superiores al 3%, junto con La Rioja, Corrientes, Chaco, Tucumán y Tierra del Fuego."
+    "Pasado el mediodía de este viernes 25 de diciembre, los Bomberos Voluntarios de Rawson fueron convocados de urgencia por un incendio en una vivienda del barrio COVIRA. El fuego se había iniciado en un quincho ubicado en el fondo de la propiedad.",
+    "Acudieron dos dotaciones, a cargo del Oficial Ayudante Gustavo Muñoz, que desplegaron un operativo para controlar las llamas e impedir que avanzaran hacia el resto de la casa.",
+    "Con la rápida reacción inicial de los propietarios y el trabajo de los bomberos, el incendio fue sofocado en pocos minutos. Solo hubo daños materiales menores y no se registraron personas heridas."
    ],
-   "foto": "trabajadores",
+   "foto": "bomberos",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "banco",
-   "origen": "https://www.diariojornada.com.ar/429447/economia/chubut_tercera_provincia_con_los_mejores_salarios_del_pais"
+   "arte": "humo",
+   "origen": "https://www.diariojornada.com.ar/429450/policiales/se_les_incendio_el_quincho_y_los_bomberos_impidieron_que_se_propague"
   },
   {
-   "id": "merendero-22-de-agosto-viandas-navidenas",
+   "id": "trelew-catedral-misa-navidad",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Navidad solidaria",
-   "titulo": "Un merendero de Trelew entregó más de 100 viandas navideñas en barrio Moreira",
-   "bajada": "La Biblioteca y Merendero \"22 de Agosto\" repartió pollo con ensaladas, chorizos y gaseosas gracias a la red solidaria del barrio.",
+   "tema": "Navidad",
+   "titulo": "Trelew: la Catedral María Auxiliadora celebra una misa de Navidad a las 19:30",
+   "bajada": "La invitación está abierta a toda la comunidad, frente a la Plaza Independencia.",
    "cuerpo": [
-    "La Biblioteca y Merendero \"22 de Agosto\", del barrio Moreira de Trelew, preparó más de 100 viandas para Nochebuena. Las familias de la zona recibieron pollo con ensalada para compartir en casa.",
-    "A diferencia del menú de olla que se elabora durante el resto del año, esta vez la propuesta fue especial e incluyó también chorizos y gaseosas. Desde la organización explicaron que fue posible gracias a vecinos, voluntarios y donaciones.",
-    "\"A pesar de que fue un año muy difícil, nunca nos dejaron solos y nos acompañaron de diferentes maneras para seguir llevando adelante este trabajo tan grande y esencial en el barrio\", señalaron. El espacio se sostiene con alimentos, ropa, medicamentos y aportes económicos, e incluso con el pago de servicios básicos.",
-    "El equipo también agradeció a quienes sostienen la tarea cotidiana \"desde el amor\" y a Nora, quien hace años presta su casa y su tiempo para que el merendero funcione."
+    "Con motivo del nacimiento de Jesús, que los creyentes celebran este 25 de diciembre, la Catedral de Trelew realizará una misa por Navidad este viernes desde las 19:30.",
+    "La Catedral está en la calle San Martín, entre Belgrano y Mitre, frente a la Plaza Independencia, y la invitación está abierta a toda la comunidad.",
+    "Tras la reciente visita del papa León a la Argentina, los católicos siguen conmovidos por la unión y el respeto que generó su llegada, y se congregan cada vez más en las misas para reafirmar su fe."
    ],
-   "foto": "barrio",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429443/magazine/la_biblioteca_y_merendero_22_de_agosto_entrego_100_viandas_navidenas"
-  },
-  {
-   "id": "regla-30-30-30-riesgo-incendios-chubut",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Incendios forestales",
-   "titulo": "Regla 30-30-30: cómo reconocer el riesgo extremo de incendios en Chubut",
-   "bajada": "El Servicio Provincial de Manejo del Fuego usa este criterio para detectar cuándo el fuego puede volverse explosivo en el verano.",
-   "cuerpo": [
-    "Con el verano, la zona cordillerana, la Comarca Andina y la estepa de Chubut entran en su etapa de mayor vulnerabilidad frente a incendios forestales y de pastizales. Aunque la mayoría de los focos tiene origen humano, el clima y el estado de la vegetación definen la velocidad de propagación.",
-    "Cuatro factores se combinan para generar peligro extremo: temperaturas elevadas, baja humedad, viento y vegetación seca. El Servicio Provincial de Manejo del Fuego (SPMF) aplica la \"Regla del 30-30-30\" para detectar el umbral crítico.",
-    "Cuando las tardes se acercan o superan esos valores, el combate aéreo y terrestre queda muy limitado y se prioriza la seguridad de brigadistas y viviendas en la interfaz urbano-forestal.",
-    "Entre las recomendaciones: no hacer fuego en lugares no habilitados, no arrojar colillas ni fósforos, evitar quemar basura o restos de poda en jornadas secas y ventosas, y llevarse los residuos. Ante cualquier columna de humo, hay que llamar al 100 (Bomberos) o al 101 (Policía)."
-   ],
-   "foto": "incendioforestal",
+   "foto": "iglesia",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "humo",
-   "origen": "https://cholilaonline.ar/2026/12/rregla-30-30-30-chubut-semaforo-incendios-forestales-riesgo-extremo.html"
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429446/magazine/la_catedral_realizara_una_misa_este_viernes"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429440/deportes/quizas_algun_dia_pueda_escuchar_el_aplauso",
-  "https://www.diariojornada.com.ar/429445/deportes/el_emotivo_gesto_de_river_con_un_grupo_de_hinchas",
-  "https://www.opisantacruz.com.ar/2026/12/25/leon-xiv-pidio-defender-la-dignidad-humana-en-la-misa-de-navidad/",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-25-13-20-0-pity-alvarez-se-descompenso-y-fue-internado-en-terapia-intensiva",
-  "https://canal12web.com/alerta-por-fuertes-vientos-en-trelew-y-el-valle-las-rafagas-podrian-alcanzar-los-90-km-h/",
-  "https://canal12web.com/patagonia-murio-un-adolescente-de-17-anos-tras-un-accidente-con-pirotecnia-durante-navidad/",
-  "https://cholilaonline.ar/2026/12/gobierno-baja-riesgo-pais-expectativas-ano-electoral.html",
-  "https://cholilaonline.ar/2026/12/pity-alvarez-terapia-intensiva-descompenso-castelar-hospital-tornu.html",
-  "https://cholilaonline.ar/2026/12/armado-lla-2027-recorridas-verano-ministros-campana-neuquen-chubut.html"
+  "https://www.diariojornada.com.ar/429441/deportes/boca_saludo_a_sus_hinchas_por_navidad",
+  "https://www.diariojornada.com.ar/429449/internacional/a_trump_le_gustaria_invadir_cuba_pero_no_tiene_petroleo",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-25-14-21-0-asi-mostraron-sus-festejos-de-navidad-wanda-nara-y-la-china-suarez",
+  "https://cholilaonline.ar/2026/12/arca-intercambio-automatico-datos-2027-billeteras-virtuales-extranjeras-activos-digitales.html",
+  "https://cholilaonline.ar/2026/12/leandro-paredes-top-100-mejores-futbolistas-the-guardian-sudamerica.html",
+  "https://cholilaonline.ar/2026/12/balance-milei-tres-anos-gestion-proyeccion-2027-inflacion-seguridad.html",
+  "https://cholilaonline.ar/2026/12/salarios-provincia-neuquen-santa-cruz-chubut-ranking-promedio-real-1-4.html"
  ]
 }
