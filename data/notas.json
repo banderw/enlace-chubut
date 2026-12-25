@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "camarones-bono-fin-de-ano-municipales",
+   "fecha": "2026-12-25T16:07:00-03:00",
+   "sec": "politica",
+   "ciudad": "Camarones",
+   "titulo": "Camarones pagó un bono especial de fin de año a trabajadores municipales",
+   "bajada": "El beneficio alcanza al personal contratado y a quienes integran planes jornales.",
+   "cuerpo": [
+    "La Municipalidad de Camarones informó que el jueves 24 de diciembre se hizo efectivo el pago del bono especial de fin de año anunciado por la intendenta Claudia Loyola, destinado a los trabajadores municipales contratados y de planes jornales.",
+    "Desde el municipio señalaron que la medida representa un reconocimiento al esfuerzo y el compromiso de cada trabajador con el funcionamiento del municipio y el servicio a la comunidad, y que busca acompañar a las familias para que puedan celebrar las fiestas con un apoyo adicional."
+   ],
+   "arte": "mar",
+   "tema": "Estatales"
+  },
+  {
+   "id": "cross-ano-nuevo-dolavon",
+   "fecha": "2026-12-25T16:06:59-03:00",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon cierra su calendario deportivo con el Cross de Año Nuevo este sábado",
+   "bajada": "La carrera tendrá distancias de 4 y 7 kilómetros y largará a las 20:00 desde el Paseo de Artesanos.",
+   "cuerpo": [
+    "La Municipalidad de Dolavon, a través del Área de Deportes, organizará este sábado el Cross de Año Nuevo, una propuesta de running que marcará el cierre del calendario deportivo municipal 2026. La localidad termina un año con gran cantidad y diversidad de eventos deportivos.",
+    "La competencia tendrá dos distancias, de 4 y 7 kilómetros, con un circuito que combinará lomas, bardas y tramos callejeros por distintos sectores del pueblo. La largada está prevista para las 20:00 desde el Paseo de Artesanos y la entrega de premios será a las 21:30.",
+    "Quienes participen recibirán medallas finisher, habrá medallones para las distintas categorías y sorteos entre los competidores."
+   ],
+   "arte": "cancha",
+   "tema": "Running",
+   "lugar": "lado"
+  },
+  {
+   "id": "tribunal-faltas-madryn-balance-2026",
+   "fecha": "2026-12-25T16:06:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: el Tribunal de Faltas dictó unas 5.300 sentencias en 2026, casi 80% por tránsito",
+   "bajada": "Su titular, Sergio Segovia, señaló que el estacionamiento indebido es la infracción más habitual y que bajaron las alcoholemias positivas.",
+   "cuerpo": [
+    "El Tribunal de Faltas de Puerto Madryn contabilizó alrededor de 5.300 sentencias durante 2026. Según el balance de su titular, Sergio Segovia, aproximadamente ocho de cada diez infracciones corresponden a faltas de tránsito, con predominio del estacionamiento indebido: obstruir garajes, estacionar sobre rampas de accesibilidad o frente a bancos.",
+    "Segovia recordó que quienes no estén de acuerdo con una multa pueden presentar su descargo, mientras que quienes opten por el pago voluntario acceden a una reducción del 50% y a la posibilidad de abonar en cuotas.",
+    "Otro punto del balance es la caída de las alcoholemias positivas: rondan los 20 casos por fin de semana, frente a los 25 o 30 de antes, con jornadas recientes por debajo de diez. \"Podemos decir que es un logro\", afirmó el titular del Tribunal, que vinculó la tendencia a multas más severas y a una mayor conciencia vial."
+   ],
+   "arte": "ciudad",
+   "tema": "Tránsito",
+   "lugar": "lado"
+  },
+  {
+   "id": "perros-perdidos-pirotecnia-trelew-navidad",
+   "fecha": "2026-12-25T16:06:57-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: la pirotecnia de Navidad dejó numerosos perros perdidos",
+   "bajada": "Pese a la ordenanza Pirotecnia Cero, el Refugio Los Callejeros recibió muchos avisos de animales extraviados y pidió extremar los cuidados antes de Año Nuevo.",
+   "cuerpo": [
+    "La Navidad dejó preocupación en muchas familias de Trelew: numerosos perros se escaparon de sus casas por el ruido de la pirotecnia. A pesar de la ordenanza que la prohíbe, en distintos barrios se escucharon detonaciones y las redes se llenaron de publicaciones de vecinos que buscan a sus mascotas o que encontraron animales desorientados en la calle.",
+    "Este viernes el Refugio Los Callejeros compartió en Facebook varios avisos enviados por vecinos: algunos de perros extraviados y otros de animales que aparecieron en casas ajenas buscando refugio. Sandra Jaques, referente de la organización, dijo que fue uno de los años con más uso de pirotecnia y planteó que \"faltaron controles y, sobre todo, responsabilidad de la gente\".",
+    "Según explicó, muchos perros quedaron solos en patios y, desesperados por el ruido, saltaron paredones y rejas. Hasta el momento no tenían noticias de animales atropellados o lastimados. Jaques advirtió que el shock por las explosiones puede llevarlos a alejarse mucho y hasta a no reconocer las voces de sus familias, y pidió extremar los cuidados de cara a Año Nuevo."
+   ],
+   "arte": "ciudad",
+   "tema": "Pirotecnia",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-catedral-misa-navidad",
    "fecha": "2026-12-25T15:06:49-03:00",
    "sec": "ultimas",
@@ -229,8 +291,7 @@
     "En el nivel secundario se impuso \"Lipang piren pïu chumpelt\" (Alas al corazón de Chubut), de la Escuela Provincial Nº 745 \"José Fuchs\", de Comodoro Rivadavia, con 928 votos."
    ],
    "arte": "escuela",
-   "tema": "Educación",
-   "lugar": "lado"
+   "tema": "Educación"
   },
   {
    "id": "depositos-dolares-maximo-desde-2001",
@@ -322,8 +383,7 @@
     "Vecinos de distintos barrios reportaron el uso de pirotecnia, y la sequía y los fuertes vientos agravaron el riesgo. El episodio reabrió el debate sobre la normativa local: desde 2024 se permiten artículos lumínicos de hasta 87 decibeles y se restringen los sonoros, mientras que un reclamo por volver a la \"Pirotecnia Cero\" reunió más de 1.500 firmas."
    ],
    "arte": "humo",
-   "tema": "Pirotecnia",
-   "lugar": "lead"
+   "tema": "Pirotecnia"
   },
   {
    "id": "deportivo-madryn-visitas-figuras-mundialistas-abel-sastre",
@@ -416,8 +476,7 @@
     "También valoró el trabajo del Cuerpo de Delegados, que releva inquietudes en distintas zonas de la ciudad y las lleva a reuniones periódicas. Según dijo, cada consulta o reclamo llegará al Consejo de Administración para su tratamiento."
    ],
    "arte": "ciudad",
-   "tema": "Servicoop",
-   "lugar": "lado"
+   "tema": "Servicoop"
   },
   {
    "id": "atech-pena-balance-primer-ano-paritaria",
@@ -1308,66 +1367,6 @@
     "La institución anunció que impulsará un relevamiento para medir los perjuicios en los rubros gastronómico, hotelero, turístico, pesquero y de servicios náuticos, además de los comercios que dependen del movimiento de vecinos y visitantes. Advirtió que las limitaciones para el uso recreativo del mar podrían reducir la concurrencia a las playas y, con ella, el consumo. La idea es “documentar los perjuicios para evaluar medidas de acompañamiento y los mecanismos de reparación o compensación que correspondan”.",
     "Respecto de la empresa, la Cámara pidió que se cumplan las medidas cautelares ordenadas por la Justicia, que continúen las tareas de contención y mitigación, que se presente un plan de remediación y que se financie una pericia ambiental independiente.",
     "También reclamó que los organismos competentes garanticen un acceso “público, permanente y actualizado” a los informes ambientales, y convocó a conformar una mesa de trabajo interinstitucional. “La comunidad necesita saber qué se midió, qué falta conocer, cómo avanza la remediación y qué recomendaciones rigen en cada sector de la costa”, enfatizó."
-   ],
-   "arte": "petroleo",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "gastronomicos-trelew-balance-2026",
-   "fecha": "2026-12-23T22:06:57-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Gastronómicos y hoteleros de Trelew hicieron balance de 2026 y destacaron el impacto de los eventos en el centro",
-   "bajada": "La Asociación Empresaria Gastronómica y Hotelera de Trelew y el Valle apuesta a seguir posicionando a la ciudad como destino de eventos.",
-   "cuerpo": [
-    "Marcelo Díaz Keiran, secretario de la Asociación Empresaria Gastronómica y Hotelera de Trelew y el Valle de Chubut, hizo un balance del año: \"Cerramos un año de mucho trabajo en conjunto con los comercios, las instituciones y el municipio\".",
-    "Explicó que cuando el centro se llena de gente, la gastronomía es de los primeros sectores en notarlo, y adelantó que la entidad seguirá impulsando propuestas que fortalezcan al sector y posicionen a Trelew y al Valle como destino de eventos.",
-    "El empresario gastronómico Axel Seitz, propietario de Muud Café y del servicio de catering Gazpacho, valoró el movimiento en el centro comercial a partir de las acciones comerciales y los eventos a cielo abierto, que según dijo tienen un impacto directo en cafés, bares y restaurantes."
-   ],
-   "arte": "ciudad",
-   "tema": "Comercio"
-  },
-  {
-   "id": "cooperativa-rawson-camion-hidroelevador",
-   "fecha": "2026-12-23T22:06:56-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "La Cooperativa de Rawson incorporó un camión hidroelevador después de casi 15 años",
-   "bajada": "El equipo está destinado al área de Energía y apunta a mejorar el mantenimiento de la red eléctrica y reducir los tiempos de respuesta ante reclamos.",
-   "cuerpo": [
-    "La Cooperativa de Servicios Públicos de Rawson volvió a sumar un camión hidroelevador, algo que no ocurría desde hacía casi 15 años. El vehículo quedará en el área de Energía y reforzará la capacidad operativa del servicio eléctrico de la ciudad.",
-    "Según la entidad, el nuevo equipamiento permitirá optimizar las tareas de mantenimiento, reparación y ampliación de la infraestructura eléctrica, mejorar la seguridad del personal y acortar los tiempos de respuesta ante reclamos y contingencias.",
-    "La compra se suma a un proceso de incorporación de equipamiento estratégico que incluye un camión desobstructor de cloacas, bombas cloacales y de agua, celdas eléctricas y transformadores."
-   ],
-   "arte": "ciudad",
-   "tema": "Cooperativa de Rawson"
-  },
-  {
-   "id": "deportivo-madryn-debut-primera-24-enero",
-   "fecha": "2026-12-23T22:06:55-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Deportivo Madryn debutará en Primera el 24 de enero ante Independiente y la pretemporada arranca el 4",
-   "bajada": "El presidente Ricardo Sastre confirmó las fechas, descartó cambios en el fixture y anticipó entre 8 y 10 salidas y una cifra similar de incorporaciones.",
-   "cuerpo": [
-    "Ricardo Sastre, presidente de Deportivo Madryn, confirmó que el debut en la Liga Profesional será el 24 de enero como local ante Independiente de Avellaneda. Descartó los rumores de una postergación o de un inicio directo frente a Vélez en la tercera fecha: \"las fechas son inamovibles\", sostuvo, y agregó que la pretemporada comienza el 4 de enero.",
-    "Sobre el plantel, el dirigente estimó entre 8 y 10 salidas y una cantidad parecida de refuerzos, con la idea de sumar \"10 guerreros\" que aporten intensidad y jerarquía, sin descartar oportunidades de mercado.",
-    "Durante la semana del 4 de enero, delegados de la Liga Profesional inspeccionarán el estadio Abel Sastre, que ya cuenta con avales de Conmebol. El club también planea obras en vestuarios y gimnasio de cara a la nueva categoría."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "pecom-analisis-agua-arroyo-la-mata",
-   "fecha": "2026-12-23T22:06:54-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "PECOM presentó análisis de agua dentro de los valores guía y sigue la remediación en el arroyo La Mata",
-   "bajada": "La empresa informó a las autoridades los resultados de las muestras tomadas entre el 13 y el 16 de diciembre, después de las lluvias del día 12.",
-   "cuerpo": [
-    "PECOM comunicó este miércoles que entregó a los organismos competentes los resultados de las muestras de agua recolectadas los días 13, 14, 15 y 16 de diciembre. Según la compañía, los parámetros se ubican dentro de los valores guía que fija la normativa, lo que marca una tendencia favorable.",
-    "Mientras tanto, continúan la limpieza y la remediación en el arroyo La Mata, junto con la remoción de materiales que pudieran haber sido afectados por el derrame. La empresa aseguró que mantendrá un intercambio periódico de resultados con los organismos de control.",
-    "El plan de vigilancia ambiental incluye la toma diaria de muestras de agua y suelo en distintos puntos de la franja costera y controles mar adentro. El lunes, PECOM se reunió con autoridades de la Secretaría de Medio Ambiente provincial y con la consultora Environmental Resources Management (ERM), donde presentó los ejes del plan de caracterización de ecosistemas dentro de la Hoja de Ruta para Diagnóstico Ambiental, ya incorporada a los expedientes en trámite."
    ],
    "arte": "petroleo",
    "tema": "Incendio PECOM"

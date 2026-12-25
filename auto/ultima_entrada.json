@@ -1,47 +1,82 @@
 {
  "notas": [
   {
-   "id": "rawson-incendio-quincho-covira",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Incendios",
-   "titulo": "Rawson: Bomberos evitaron que un incendio en un quincho llegara a la vivienda",
-   "bajada": "El fuego se originó en la parte trasera de una casa del barrio COVIRA, pasado el mediodía de Navidad. No hubo heridos.",
-   "cuerpo": [
-    "Pasado el mediodía de este viernes 25 de diciembre, los Bomberos Voluntarios de Rawson fueron convocados de urgencia por un incendio en una vivienda del barrio COVIRA. El fuego se había iniciado en un quincho ubicado en el fondo de la propiedad.",
-    "Acudieron dos dotaciones, a cargo del Oficial Ayudante Gustavo Muñoz, que desplegaron un operativo para controlar las llamas e impedir que avanzaran hacia el resto de la casa.",
-    "Con la rápida reacción inicial de los propietarios y el trabajo de los bomberos, el incendio fue sofocado en pocos minutos. Solo hubo daños materiales menores y no se registraron personas heridas."
-   ],
-   "foto": "bomberos",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "humo",
-   "origen": "https://www.diariojornada.com.ar/429450/policiales/se_les_incendio_el_quincho_y_los_bomberos_impidieron_que_se_propague"
-  },
-  {
-   "id": "trelew-catedral-misa-navidad",
+   "id": "perros-perdidos-pirotecnia-trelew-navidad",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Navidad",
-   "titulo": "Trelew: la Catedral María Auxiliadora celebra una misa de Navidad a las 19:30",
-   "bajada": "La invitación está abierta a toda la comunidad, frente a la Plaza Independencia.",
+   "tema": "Pirotecnia",
+   "titulo": "Trelew: la pirotecnia de Navidad dejó numerosos perros perdidos",
+   "bajada": "Pese a la ordenanza Pirotecnia Cero, el Refugio Los Callejeros recibió muchos avisos de animales extraviados y pidió extremar los cuidados antes de Año Nuevo.",
    "cuerpo": [
-    "Con motivo del nacimiento de Jesús, que los creyentes celebran este 25 de diciembre, la Catedral de Trelew realizará una misa por Navidad este viernes desde las 19:30.",
-    "La Catedral está en la calle San Martín, entre Belgrano y Mitre, frente a la Plaza Independencia, y la invitación está abierta a toda la comunidad.",
-    "Tras la reciente visita del papa León a la Argentina, los católicos siguen conmovidos por la unión y el respeto que generó su llegada, y se congregan cada vez más en las misas para reafirmar su fe."
+    "La Navidad dejó preocupación en muchas familias de Trelew: numerosos perros se escaparon de sus casas por el ruido de la pirotecnia. A pesar de la ordenanza que la prohíbe, en distintos barrios se escucharon detonaciones y las redes se llenaron de publicaciones de vecinos que buscan a sus mascotas o que encontraron animales desorientados en la calle.",
+    "Este viernes el Refugio Los Callejeros compartió en Facebook varios avisos enviados por vecinos: algunos de perros extraviados y otros de animales que aparecieron en casas ajenas buscando refugio. Sandra Jaques, referente de la organización, dijo que fue uno de los años con más uso de pirotecnia y planteó que \"faltaron controles y, sobre todo, responsabilidad de la gente\".",
+    "Según explicó, muchos perros quedaron solos en patios y, desesperados por el ruido, saltaron paredones y rejas. Hasta el momento no tenían noticias de animales atropellados o lastimados. Jaques advirtió que el shock por las explosiones puede llevarlos a alejarse mucho y hasta a no reconocer las voces de sus familias, y pidió extremar los cuidados de cara a Año Nuevo."
    ],
-   "foto": "iglesia",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "foto": "perro",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429446/magazine/la_catedral_realizara_una_misa_este_viernes"
+   "lugar": "lead",
+   "origen": "https://www.diariojornada.com.ar/429451/magazine/se_reportaron_muchos_perros_perdidos_por_la_pirotecnia"
+  },
+  {
+   "id": "tribunal-faltas-madryn-balance-2026",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Tránsito",
+   "titulo": "Puerto Madryn: el Tribunal de Faltas dictó unas 5.300 sentencias en 2026, casi 80% por tránsito",
+   "bajada": "Su titular, Sergio Segovia, señaló que el estacionamiento indebido es la infracción más habitual y que bajaron las alcoholemias positivas.",
+   "cuerpo": [
+    "El Tribunal de Faltas de Puerto Madryn contabilizó alrededor de 5.300 sentencias durante 2026. Según el balance de su titular, Sergio Segovia, aproximadamente ocho de cada diez infracciones corresponden a faltas de tránsito, con predominio del estacionamiento indebido: obstruir garajes, estacionar sobre rampas de accesibilidad o frente a bancos.",
+    "Segovia recordó que quienes no estén de acuerdo con una multa pueden presentar su descargo, mientras que quienes opten por el pago voluntario acceden a una reducción del 50% y a la posibilidad de abonar en cuotas.",
+    "Otro punto del balance es la caída de las alcoholemias positivas: rondan los 20 casos por fin de semana, frente a los 25 o 30 de antes, con jornadas recientes por debajo de diez. \"Podemos decir que es un logro\", afirmó el titular del Tribunal, que vinculó la tendencia a multas más severas y a una mayor conciencia vial."
+   ],
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "lugar": "lado",
+   "origen": "https://cholilaonline.ar/2026/12/balance-2026-puerto-madryn-sentencias-transito-alcoholemias.html"
+  },
+  {
+   "id": "cross-ano-nuevo-dolavon",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "tema": "Running",
+   "titulo": "Dolavon cierra su calendario deportivo con el Cross de Año Nuevo este sábado",
+   "bajada": "La carrera tendrá distancias de 4 y 7 kilómetros y largará a las 20:00 desde el Paseo de Artesanos.",
+   "cuerpo": [
+    "La Municipalidad de Dolavon, a través del Área de Deportes, organizará este sábado el Cross de Año Nuevo, una propuesta de running que marcará el cierre del calendario deportivo municipal 2026. La localidad termina un año con gran cantidad y diversidad de eventos deportivos.",
+    "La competencia tendrá dos distancias, de 4 y 7 kilómetros, con un circuito que combinará lomas, bardas y tramos callejeros por distintos sectores del pueblo. La largada está prevista para las 20:00 desde el Paseo de Artesanos y la entrega de premios será a las 21:30.",
+    "Quienes participen recibirán medallas finisher, habrá medallones para las distintas categorías y sorteos entre los competidores."
+   ],
+   "foto": "running",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "cancha",
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/nota/2026-12-25-15-45-0-llego-la-hora-del-cross-de-ano-nuevo-en-dolavon"
+  },
+  {
+   "id": "camarones-bono-fin-de-ano-municipales",
+   "sec": "politica",
+   "ciudad": "Camarones",
+   "tema": "Estatales",
+   "titulo": "Camarones pagó un bono especial de fin de año a trabajadores municipales",
+   "bajada": "El beneficio alcanza al personal contratado y a quienes integran planes jornales.",
+   "cuerpo": [
+    "La Municipalidad de Camarones informó que el jueves 24 de diciembre se hizo efectivo el pago del bono especial de fin de año anunciado por la intendenta Claudia Loyola, destinado a los trabajadores municipales contratados y de planes jornales.",
+    "Desde el municipio señalaron que la medida representa un reconocimiento al esfuerzo y el compromiso de cada trabajador con el funcionamiento del municipio y el servicio a la comunidad, y que busca acompañar a las familias para que puedan celebrar las fiestas con un apoyo adicional."
+   ],
+   "foto": "banco",
+   "arte": "mar",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-25-15-37-0-camarones-pago-un-bono-especial-de-fin-de-ano-para-trabajadores-municipales"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429441/deportes/boca_saludo_a_sus_hinchas_por_navidad",
-  "https://www.diariojornada.com.ar/429449/internacional/a_trump_le_gustaria_invadir_cuba_pero_no_tiene_petroleo",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-25-14-21-0-asi-mostraron-sus-festejos-de-navidad-wanda-nara-y-la-china-suarez",
-  "https://cholilaonline.ar/2026/12/arca-intercambio-automatico-datos-2027-billeteras-virtuales-extranjeras-activos-digitales.html",
-  "https://cholilaonline.ar/2026/12/leandro-paredes-top-100-mejores-futbolistas-the-guardian-sudamerica.html",
-  "https://cholilaonline.ar/2026/12/balance-milei-tres-anos-gestion-proyeccion-2027-inflacion-seguridad.html",
-  "https://cholilaonline.ar/2026/12/salarios-provincia-neuquen-santa-cruz-chubut-ranking-promedio-real-1-4.html"
+  "https://www.diariojornada.com.ar/429452/policiales/iba_sin_casco_intento_impedir_el_secuestro_y_termino_detenido",
+  "https://www.diariojornada.com.ar/429448/sapiens/incautan_una_cabeza_de_pazuzu_el_demonio_que_inspiro_a_el_exorcista",
+  "https://www.elchubut.com.ar/nota/2026-12-25-15-31-0-independiente-presento-a-gustavo-alvarez-como-nuevo-dt",
+  "https://www.elchubut.com.ar/regionales/2026-12-25-15-36-0-el-issys-capacito-a-mas-de-1-600-afiliados-a-traves-de-sus-talleres-de-alfabetizacion-digital",
+  "https://cholilaonline.ar/2026/12/pirotecnia-trelew-perros-perdidos-los-callejeros-ano-nuevo.html",
+  "https://cholilaonline.ar/2026/12/avioneta-trelew-salto-cordillera-papa-noel-esquel-video-viral.html",
+  "https://cholilaonline.ar/2026/12/incendio-rawson-bomberos-controlaron-fuego-quincho-barrio-covira.html"
  ]
 }
