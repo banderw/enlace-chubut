@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "esquel-bomberos-papa-noel-barrios",
+   "fecha": "2026-12-26T07:06:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: Bomberos recorrieron los barrios con Papá Noel y repartieron caramelos a los chicos",
+   "bajada": "Las autobombas decoradas visitaron distintos sectores de la ciudad en vísperas de Navidad.",
+   "cuerpo": [
+    "En vísperas de Navidad, los Bomberos Voluntarios de Esquel recorrieron los barrios de la ciudad con las autobombas decoradas y llevaron a Papá Noel para repartir caramelos. Muchos chicos salieron a la calle con sus familias a recibirlos.",
+    "Las golosinas se reunieron en actividades solidarias de los últimos meses, entre ellas charlas abiertas sobre reanimación cardiopulmonar (RCP) y uso del desfibrilador externo automático (DEA), cuyos participantes hicieron donaciones. La comisión directiva y los integrantes del cuartel aportaron el resto.",
+    "La propuesta buscó devolver parte del acompañamiento que la comunidad le brinda a la institución durante todo el año. Entre los personajes de la recorrida también estuvo el Grinch, con quien grandes y chicos se sacaron fotos."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad"
+  },
+  {
+   "id": "esquel-condena-juicio-abreviado-barrio-ceferino",
+   "fecha": "2026-12-26T07:06:42-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: tres hombres fueron condenados a tres años de prisión efectiva por una agresión en el barrio Ceferino",
+   "bajada": "El acuerdo de juicio abreviado quedó firme y los acusados ya comenzaron a cumplir la pena.",
+   "cuerpo": [
+    "El Ministerio Público Fiscal de Esquel informó que tres hombres recibieron una condena de tres años de prisión efectiva, tras un juicio abreviado acordado con la defensa por un violento episodio ocurrido en la vía pública del barrio Ceferino. Al renunciar a los plazos procesales, el fallo quedó firme.",
+    "Según la acusación presentada por el fiscal Fidel González y el procurador Carlos Cavallo, el hecho ocurrió el 24 de abril, cerca de las 5.40: los imputados persiguieron a pie a un joven hasta alcanzarlo, lo tiraron al suelo y lo golpearon con puños y patadas. También usaron armas blancas y le causaron múltiples lesiones cortantes y punzantes en el rostro y en ambos brazos, con riesgo para su vida.",
+    "En la audiencia, el juez Jorge Criado consultó a los acusados si reconocían el hecho y los términos del acuerdo. Los tres lo admitieron y aceptaron la pena."
+   ],
+   "arte": "ciudad",
+   "tema": "Justicia",
+   "sinFoto": true
+  },
+  {
+   "id": "trevelin-allanamiento-pirotecnia",
+   "fecha": "2026-12-26T07:06:41-03:00",
+   "sec": "policiales",
+   "ciudad": "Trevelin",
+   "titulo": "Trevelin: secuestraron doce cajas de pirotecnia en un allanamiento del barrio Malvinas",
+   "bajada": "La Policía y personal de Bromatología municipal incautaron bombas de estruendo y cohetes prohibidos por la ordenanza local.",
+   "cuerpo": [
+    "Efectivos de la Policía del Chubut y personal de Bromatología municipal allanaron el jueves 24 de diciembre una vivienda de la calle Thomas Davies, en el barrio Malvinas de Trevelin, donde se almacenaba pirotecnia. La ordenanza local prohíbe su venta, transporte, almacenamiento y uso dentro del ejido.",
+    "El operativo surgió de una investigación de la Comisaría de Trevelin, que reunió los elementos para pedir la intervención judicial. La medida fue autorizada por el juez Jorge Alberto Criado y estuvo a cargo del comisario José María Miñán, con la participación de la División Explosivos de Esquel y de Criminalística.",
+    "Se secuestraron doce cajas de cohetes y petardos conocidos como terremoto y volcán, además de bombas de estruendo. Todo el material quedó bajo resguardo de la División Explosivos."
+   ],
+   "arte": "noche",
+   "tema": "Pirotecnia"
+  },
+  {
    "id": "natatorio-2-esquel-febrero-recubrimiento",
    "fecha": "2026-12-26T06:06:51-03:00",
    "sec": "ultimas",
@@ -1319,54 +1365,6 @@
    "arte": "ciudad",
    "tema": "Navidad",
    "sinFoto": true
-  },
-  {
-   "id": "arzobispo-alvarez-mensaje-navidad",
-   "fecha": "2026-12-24T11:07:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "El arzobispo Álvarez pidió una Navidad de ternura y de puertas abiertas a quienes están solos",
-   "bajada": "En la previa de Nochebuena, convocó a recuperar los gestos de acercamiento y a dar el primer paso frente a las distancias familiares.",
-   "cuerpo": [
-    "El arzobispo Roberto \"Chobi\" Álvarez definió la Navidad como \"un día de mucha ternura\" y convocó a que no sea \"un día más\", sino una oportunidad para tener gestos y palabras de acercamiento con los cercanos.",
-    "Habló de las distancias y los rencores que suelen hacerse más presentes en las fiestas y propuso recuperar el diálogo y animarse a dar el primer paso. También sostuvo que el poder de transformar una sociedad no pasa necesariamente por lo violento ni por obligar a los demás.",
-    "\"Ese niño envuelto en pañales trae tras sí la revolución del amor. Debe ser la revolución más exitosa de la historia\", afirmó.",
-    "Uno de los puntos centrales de su mensaje fue abrir las puertas de los hogares a las personas que están solas en Nochebuena y Navidad: consideró que la solidaridad no debe limitarse a entregar alimentos, sino que también se expresa en la integración y el acompañamiento."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
-  },
-  {
-   "id": "fundacion-si-navidad-solidaria-comodoro",
-   "fecha": "2026-12-24T11:07:52-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Navidad Solidaria: Fundación Sí entregó 240 cajas navideñas a familias de Comodoro",
-   "bajada": "Cada caja fue armada por un donante que conocía la composición de la familia que la iba a recibir.",
-   "cuerpo": [
-    "Fundación Sí concretó el domingo 20 de diciembre la entrega de 240 cajas navideñas a familias en situación de vulnerabilidad de Comodoro Rivadavia, acompañadas durante todo el año a través de distintos merenderos de la ciudad. Cada caja incluía alimentos, un regalo elegido para un niño y una carta.",
-    "La campaña se desarrolló durante diciembre y tiene una particularidad: cada donante sabe cuántos integrantes tiene la familia a la que ayudará y las edades de los chicos, para preparar una caja pensada especialmente para ella.",
-    "Primero, los voluntarios trabajan con los referentes de los ocho merenderos con los que se vinculan, que identifican a las familias de mayor vulnerabilidad. Luego, los vecinos se inscriben y eligen, según sus posibilidades, apadrinar una familia pequeña, mediana o numerosa.",
-    "\"Este proyecto de Navidad Solidaria es muy gratificante y es el más convocante del año\", explicó Marisa, una de las referentes de la fundación en Comodoro."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad solidaria"
-  },
-  {
-   "id": "moreno-perez-campeon-torre-blanca",
-   "fecha": "2026-12-24T11:07:51-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El madrynense Sebastián Moreno Pérez es campeón absoluto del Círculo de Ajedrez Torre Blanca",
-   "bajada": "El Maestro FIDE derrotó por 2,5 a 0,5 al MI Ariel Tokman en el match decisivo y cerró un 2026 extraordinario.",
-   "cuerpo": [
-    "El ajedrecista de Puerto Madryn Sebastián Moreno Pérez conquistó el título absoluto del Círculo de Ajedrez Torre Blanca, una de las instituciones más prestigiosas del país. El Maestro FIDE, que ya suma dos Normas de Maestro Internacional, se integró al club porteño el 2 de enero de 2020.",
-    "Entre el 3 y el 14 de diciembre participó de la Candidatura al Campeonato 2026, un torneo de eliminación directa con un Gran Maestro, dos Maestros Internacionales y jugadores de Primera Categoría. Comenzó en cuartos de final y avanzó invicto en cada instancia hasta ganarse el derecho de enfrentar al campeón vigente.",
-    "La definición se jugó los días 17 y 21 de diciembre, en un match previsto a cuatro partidas ante el MI Ariel Tokman. Moreno Pérez ganó por 2,5 a 0,5. Por Torre Blanca pasaron también figuras como Faustino Oro y Alan Pichot.",
-    "En 2026 consiguió además su segunda Norma de Maestro Internacional al ganar el ITT Gráfica Yael y se quedó con el Abierto Internacional PRO AM, uno de los certámenes más importantes del calendario."
-   ],
-   "arte": "escuela",
-   "tema": "Ajedrez"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

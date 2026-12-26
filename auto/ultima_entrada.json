@@ -1,45 +1,57 @@
 {
  "notas": [
   {
-   "id": "casa-vasca-rawson-sede-playa-union-biss",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Casa Vasca Rawson",
-   "titulo": "La Casa Vasca de Rawson avanza con su futura sede en Playa Unión y suma el apoyo del municipio",
-   "bajada": "El intendente Damián Biss recibió al presidente de la institución, Salvador Bonachea, quien repasó las etapas de la obra y los proyectos para continuarla.",
+   "id": "trevelin-allanamiento-pirotecnia",
+   "sec": "policiales",
+   "ciudad": "Trevelin",
+   "tema": "Pirotecnia",
+   "titulo": "Trevelin: secuestraron doce cajas de pirotecnia en un allanamiento del barrio Malvinas",
+   "bajada": "La Policía y personal de Bromatología municipal incautaron bombas de estruendo y cohetes prohibidos por la ordenanza local.",
    "cuerpo": [
-    "La construcción de la futura sede de la Casa Vasca Rawsense continúa en Playa Unión. El intendente de Rawson, Damián Biss, recibió en su despacho a Salvador Bonachea, presidente de la Casa Vasca y del Tiro Federal Argentino «General Conrado Villegas», con quien repasó lo hecho durante el año y los pasos que vienen.",
-    "El edificio tendrá un salón principal con capacidad estimada para 80 personas, una cocina con fogones y tres baños, uno de ellos adaptado para personas con movilidad reducida.",
-    "Bonachea agradeció la colaboración municipal: «Desde la Municipalidad, a través de sus áreas y secretarías, nos ayudan al crecimiento de nuestra futura sede con los materiales y áridos necesarios», expresó. Adelantó además que próximamente harán una recorrida con el intendente por el terreno para ver los avances.",
-    "En la reunión también se hizo un balance del Tiro Federal, con foco en el desarrollo deportivo de los jóvenes que compiten a nivel federal, la realización de torneos y la incorporación de nuevos colaboradores."
+    "Efectivos de la Policía del Chubut y personal de Bromatología municipal allanaron el jueves 24 de diciembre una vivienda de la calle Thomas Davies, en el barrio Malvinas de Trevelin, donde se almacenaba pirotecnia. La ordenanza local prohíbe su venta, transporte, almacenamiento y uso dentro del ejido.",
+    "El operativo surgió de una investigación de la Comisaría de Trevelin, que reunió los elementos para pedir la intervención judicial. La medida fue autorizada por el juez Jorge Alberto Criado y estuvo a cargo del comisario José María Miñán, con la participación de la División Explosivos de Esquel y de Criminalística.",
+    "Se secuestraron doce cajas de cohetes y petardos conocidos como terremoto y volcán, además de bombas de estruendo. Todo el material quedó bajo resguardo de la División Explosivos."
    ],
-   "foto": "ayuntamiento",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "ciudad",
-   "lugar": "lead",
-   "origen": "https://www.elchubut.com.ar/rawson/2026-12-25-20-11-0-la-casa-vasca-rawsense-avanza-con-el-intendente-biss-en-la-construccion-de-su-sede-en-playa-union"
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-25-20-9-0-allanaron-una-vivienda-en-trevelin-y-secuestran-gran-cantidad-de-pirotecnia",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg"
   },
   {
-   "id": "natatorio-2-esquel-febrero-recubrimiento",
+   "id": "esquel-condena-juicio-abreviado-barrio-ceferino",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "tema": "Justicia",
+   "titulo": "Esquel: tres hombres fueron condenados a tres años de prisión efectiva por una agresión en el barrio Ceferino",
+   "bajada": "El acuerdo de juicio abreviado quedó firme y los acusados ya comenzaron a cumplir la pena.",
+   "cuerpo": [
+    "El Ministerio Público Fiscal de Esquel informó que tres hombres recibieron una condena de tres años de prisión efectiva, tras un juicio abreviado acordado con la defensa por un violento episodio ocurrido en la vía pública del barrio Ceferino. Al renunciar a los plazos procesales, el fallo quedó firme.",
+    "Según la acusación presentada por el fiscal Fidel González y el procurador Carlos Cavallo, el hecho ocurrió el 24 de abril, cerca de las 5.40: los imputados persiguieron a pie a un joven hasta alcanzarlo, lo tiraron al suelo y lo golpearon con puños y patadas. También usaron armas blancas y le causaron múltiples lesiones cortantes y punzantes en el rostro y en ambos brazos, con riesgo para su vida.",
+    "En la audiencia, el juez Jorge Criado consultó a los acusados si reconocían el hecho y los términos del acuerdo. Los tres lo admitieron y aceptaron la pena."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-25-20-8-0-condenaron-a-tres-anos-de-prision-a-autores-de-agresion-en-el-barrio-ceferino"
+  },
+  {
+   "id": "esquel-bomberos-papa-noel-barrios",
    "sec": "ultimas",
    "ciudad": "Esquel",
-   "tema": "Natatorio de Esquel",
-   "titulo": "Esquel: el Natatorio Municipal Nº 2 podría funcionar a fines de febrero",
-   "bajada": "El municipio compró un nuevo recubrimiento para reemplazar la pintura deteriorada de la pileta y espera que la obra quede lista en pocos días.",
+   "tema": "Navidad",
+   "titulo": "Esquel: Bomberos recorrieron los barrios con Papá Noel y repartieron caramelos a los chicos",
+   "bajada": "Las autobombas decoradas visitaron distintos sectores de la ciudad en vísperas de Navidad.",
    "cuerpo": [
-    "La puesta a punto del Natatorio Municipal Nº 2 de Esquel avanza con la compra de un producto para reemplazar la pintura deteriorada, según confirmó el gerente de la Unidad Ejecutora de Proyectos Municipales (UEPROMU), César Navarro.",
-    "«Estamos en marcha con un nuevo producto que se compró, que es para reemplazar el tema de la pintura (...) va rápido en realidad, eso calculamos que va a estar terminado en pocos días», explicó. La obra depende ahora de la llegada del material y de la empresa especializada que lo aplicará, una tarea que Navarro definió como ágil.",
-    "El funcionario estimó que el natatorio estará en funcionamiento hacia «fin de febrero». Sobre el resto de las instalaciones, aseguró que el equipamiento técnico «fue puesto a prueba durante casi dos meses y eso está perfecto»."
+    "En vísperas de Navidad, los Bomberos Voluntarios de Esquel recorrieron los barrios de la ciudad con las autobombas decoradas y llevaron a Papá Noel para repartir caramelos. Muchos chicos salieron a la calle con sus familias a recibirlos.",
+    "Las golosinas se reunieron en actividades solidarias de los últimos meses, entre ellas charlas abiertas sobre reanimación cardiopulmonar (RCP) y uso del desfibrilador externo automático (DEA), cuyos participantes hicieron donaciones. La comisión directiva y los integrantes del cuartel aportaron el resto.",
+    "La propuesta buscó devolver parte del acompañamiento que la comunidad le brinda a la institución durante todo el año. Entre los personajes de la recorrida también estuvo el Grinch, con quien grandes y chicos se sacaron fotos."
    ],
-   "foto": "pileta",
-   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
-   "arte": "escuela",
-   "lugar": "lado",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-25-20-9-0-para-febrero-podria-funcionar-el-natatorio-municipal-n-2"
+   "foto": "bomberos",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-25-20-7-0-bomberos-hicieron-posible-llegada-de-papa-noel-a-barrios-de-la-ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/rawson/2026-12-25-20-10-0-playa-union-mantiene-un-sector-habilitado-para-circular-con-perros",
-  "https://www.elchubut.com.ar/rawson/2026-12-25-20-10-0-este-fin-de-semana-el-anfiteatro-ofrece-variedad-de-espectaculos"
+  "https://www.elchubut.com.ar/deportes/2026-12-25-20-3-0-carlos-gazzera-fue-electo-como-nuevo-presidente-del-club-de-pesca-de-rawson"
  ]
 }
