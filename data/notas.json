@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "trelew-lanzamiento-colonias-verano-28-diciembre",
+   "fecha": "2026-12-26T03:06:05-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew lanzará oficialmente el lunes 28 las colonias de vacaciones y otras propuestas de verano",
+   "bajada": "Las actividades para chicos de 6 a 12 años se harán del 11 de enero al 5 de febrero en 15 sedes, con cupos limitados e inscripción online.",
+   "cuerpo": [
+    "La Municipalidad de Trelew hará este lunes 28 el lanzamiento oficial de las colonias de vacaciones y de otras propuestas recreativas para el verano. La secretaria de Políticas para el Bienestar Integral, Mariana Medina, explicó que será un anuncio que no se limita a las colonias.",
+    "Las actividades para niños de 6 a 12 años se desarrollarán desde el 11 de enero hasta el 5 de febrero, durante cuatro semanas, de 9 a 12 horas, en 15 sedes entre escuelas y gimnasios municipales. Los cupos son limitados, con un máximo aproximado de 40 participantes por sede.",
+    "Las inscripciones ya están habilitadas de forma online en la página web del municipio. La confirmación será presencial en cada sede, posiblemente los días 7 y 8 de enero, y los tutores deberán presentar la documentación necesaria para tramitar el seguro.",
+    "Medina destacó que las colonias incluyen propuestas deportivas, artísticas, recreativas y de formación, con actividades de concientización vial y contenidos de salud sobre cuidados bucales y nutrición. Entre las más esperadas está la visita al natatorio municipal, que volverá a estar disponible tras los trabajos de refacción y limpieza."
+   ],
+   "arte": "escuela",
+   "tema": "Colonias de vacaciones"
+  },
+  {
    "id": "fiesta-nacional-bagual-jose-de-san-martin-2026",
    "fecha": "2026-12-26T02:06:27-03:00",
    "sec": "turismo",
@@ -1352,22 +1368,6 @@
    ],
    "arte": "cancha",
    "tema": "Turismo Carretera"
-  },
-  {
-   "id": "esquel-prision-efectiva-ataque-barrio-ceferino",
-   "fecha": "2026-12-24T09:07:07-03:00",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: tres hombres aceptaron tres años de prisión efectiva por un ataque a un joven en el barrio Ceferino",
-   "bajada": "Reconocieron su responsabilidad en un juicio abreviado por la agresión con golpes y armas blancas ocurrida el 24 de abril. La sentencia quedó firme.",
-   "cuerpo": [
-    "Tres hombres fueron condenados a tres años de prisión efectiva por el ataque a un joven ocurrido el 24 de abril, alrededor de las 5:40, en la intersección de Perito Moreno y pasaje Chubut, en el barrio Ceferino de Esquel. Reconocieron los hechos, aceptaron la pena mediante un acuerdo de juicio abreviado entre la Fiscalía y las defensas, y renunciaron a los plazos procesales.",
-    "Según la acusación que expusieron en la audiencia el fiscal Fidel González y el procurador de Fiscalía Carlos Cavallo, los tres persiguieron a la víctima a pie, la alcanzaron, la arrojaron al suelo y la golpearon con puños, patadas y armas blancas. El joven sufrió múltiples heridas cortantes y punzantes que pusieron en riesgo su vida, además de lesiones en los brazos y el rostro.",
-    "La víctima fue trasladada de urgencia al Hospital Zonal de Esquel, donde fue operada en dos oportunidades y estuvo cerca de diez días internada en terapia intensiva.",
-    "Durante la audiencia, el juez Jorge Criado preguntó a cada uno de los imputados si admitía su participación y si estaba de acuerdo con la pena. Los tres respondieron que sí. Al renunciar a los plazos, la sentencia quedó firme y los condenados comenzaron a cumplir la condena."
-   ],
-   "arte": "ciudad",
-   "tema": "Justicia Esquel"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
