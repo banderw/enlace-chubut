@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "lago-puelo-ramas-sauce-tendido-electrico",
+   "fecha": "2026-12-26T08:06:24-03:00",
+   "sec": "policiales",
+   "ciudad": "Lago Puelo",
+   "titulo": "Lago Puelo: ramas de sauce tocaban una línea de media tensión y activaron un operativo",
+   "bajada": "El episodio ocurrió el viernes en el paraje Entre Ríos. Bomberos y otros organismos resolvieron el problema sin que hubiera un incendio.",
+   "cuerpo": [
+    "Un incidente eléctrico en la calle Alejandro Díaz, del paraje Entre Ríos de Lago Puelo, movilizó a distintos organismos de emergencia. Ramas de sauce estaban en contacto con una línea de media tensión, una situación de riesgo que no pasó a mayores.",
+    "Según explicó el jefe de Protección Civil local, participaron del operativo los Bomberos Voluntarios, efectivos policiales, personal de Protección Civil y trabajadores de la Dirección de Servicios Públicos, que solucionaron el inconveniente.",
+    "El hecho volvió a mostrar la importancia del mantenimiento preventivo de la vegetación cercana al tendido eléctrico, sobre todo en verano, cuando aumenta el riesgo de incendios forestales y de interfase."
+   ],
+   "arte": "humo",
+   "tema": "Incendios forestales"
+  },
+  {
    "id": "esquel-bomberos-papa-noel-barrios",
    "fecha": "2026-12-26T07:06:43-03:00",
    "sec": "ultimas",
@@ -1349,22 +1364,6 @@
    ],
    "arte": "ciudad",
    "tema": "Navidad"
-  },
-  {
-   "id": "papa-noel-aeroclub-trelew",
-   "fecha": "2026-12-24T12:07:13-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Papá Noel llegó en avioneta al Aeroclub de Trelew y repartió golosinas a los chicos",
-   "bajada": "La tradicional visita se hizo el miércoles a la tarde, con cielo amenazante pero con muchos niños y familias presentes.",
-   "cuerpo": [
-    "El Aeroclub de Trelew recibió el miércoles a la tarde la tradicional visita de Papá Noel, como anticipo de la Navidad. Pese al cielo cubierto y la amenaza de lluvia, concurrieron grandes y chicos.",
-    "Con su traje rojo y su bolsa de regalos, Papá Noel bajó de una avioneta y se acercó a los niños que lo esperaban para saludarlo y sacarse fotos.",
-    "Durante el encuentro repartió golosinas y recibió cartitas con pedidos de regalos, y les recordó a los más chicos que se porten bien."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad",
-   "sinFoto": true
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
