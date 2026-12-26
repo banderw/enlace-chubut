@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "hospital-isola-navidad-sin-urgencias",
+   "fecha": "2026-12-25T21:06:31-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: la Guardia del Hospital Ísola no tuvo urgencias en Nochebuena y Navidad",
+   "bajada": "Desde la Dirección del hospital informaron que los festejos transcurrieron con total normalidad y sin cuadros que requirieran emergencias.",
+   "cuerpo": [
+    "La Guardia y Emergencias del hospital público Andrés Ísola, de Puerto Madryn, no recibió pacientes con cuadros de urgencia durante Nochebuena y Navidad, según informó la Dirección del establecimiento.",
+    "Durante el período festivo solo se registraron consultas habituales de baja complejidad, por lo que el servicio de Guardia funcionó sin mayores inconvenientes.",
+    "De esta manera, la Navidad transcurrió sin episodios de gravedad en el principal hospital público de la ciudad."
+   ],
+   "arte": "ciudad",
+   "tema": "Hospital Ísola",
+   "lugar": "lead"
+  },
+  {
    "id": "tiago-pena-selknam-super-rugby",
    "fecha": "2026-12-25T20:07:07-03:00",
    "sec": "deportes",
@@ -180,8 +196,7 @@
     "La emergencia sigue en desarrollo y se esperan nuevas actualizaciones sobre la evolución del operativo."
    ],
    "arte": "humo",
-   "tema": "Incendios",
-   "lugar": "lead"
+   "tema": "Incendios"
   },
   {
    "id": "gaiman-fc-cesped-sintetico-llego",
@@ -1351,21 +1366,6 @@
    ],
    "arte": "mar",
    "tema": "Alerta por viento"
-  },
-  {
-   "id": "agrelo-lrd-performance-tc-2027",
-   "fecha": "2026-12-24T07:06:22-03:00",
-   "sec": "deportes",
-   "ciudad": "Rada Tilly",
-   "titulo": "Marcelo Agrelo, de Rada Tilly, correrá el Turismo Carretera con LRD Performance",
-   "bajada": "El piloto chubutense se suma al equipo de Diego De Carlo y manejará uno de sus Chevrolet Camaro, tras su paso por Trotta Racing.",
-   "cuerpo": [
-    "El piloto de Rada Tilly Marcelo Agrelo tiene nuevo equipo en el Turismo Carretera: se suma a LRD Performance, la estructura de Diego De Carlo, y conducirá uno de sus Chevrolet Camaro. El equipo no tendrá en 2027 ni a su jefe ni a Juan José Ebarlin, que pasó al equipo de los Hermanos Álvarez.",
-    "Agrelo había comenzado 2026 en Trotta Racing con un Torino, pero tras una serie de malos resultados dejó de competir a falta de dos fechas del cierre del año. Después de negociar con varios equipos de la categoría, se decidió por la escuadra bonaerense.",
-    "El piloto, de 35 años, ganó la Etapa Regular en 2025 al volante de un Toyota Camry. En 2026 su mejor resultado fue un sexto puesto en el Desafío de las Estrellas, en Villicum, y además terminó octavo en San Luis."
-   ],
-   "arte": "cancha",
-   "tema": "Turismo Carretera"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
