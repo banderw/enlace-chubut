@@ -1,27 +1,42 @@
 {
  "notas": [
   {
-   "id": "trelew-lanzamiento-colonias-verano-28-diciembre",
+   "id": "para-renacer-tonada-carel-inchausti",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Cultura",
+   "titulo": "«Para Renacer Tonada»: la cantora patagónica Gabriela Carel estrena canción el 1º de enero",
+   "bajada": "La letra es de Carel y la música del compositor Eugenio Inchausti. Estará en plataformas digitales desde la medianoche del 1º de enero y el videoclip saldrá esa noche.",
+   "cuerpo": [
+    "La cantora patagónica Gabriela Carel lanzará el 1º de enero «Para Renacer Tonada», una canción de raíz folklórica con música de Eugenio Inchausti, integrante fundador de «Los Arroyeños» y autor de «Que se vengan los chicos».",
+    "El tema estará disponible en plataformas digitales desde las 00:00 y el videoclip se estrenará a las 20:00 en el canal de YouTube «Gabriela Carel Música». Fue filmado en una casa de campo, con Justo Epulef en guitarra, Santiago Goodman en piano y Axel Sánchez en batería.",
+    "La canción habla de las transformaciones de la vida, las huellas de los caminos recorridos y la posibilidad de volver a empezar. Para Carel, el lanzamiento marca además su regreso a la actividad artística tras meses detenida por un accidente automovilístico que sufrió junto a su familia."
+   ],
+   "foto": null,
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-25-20-19-0-eugenio-inchausti-y-gabriela-carel-lanzan-el-1-de-enero-la-cancion-para-renacer-tonada"
+  },
+  {
+   "id": "bomberos-trelew-nuevo-utv-4x4",
    "sec": "ultimas",
    "ciudad": "Trelew",
-   "tema": "Colonias de vacaciones",
-   "titulo": "Trelew lanzará oficialmente el lunes 28 las colonias de vacaciones y otras propuestas de verano",
-   "bajada": "Las actividades para chicos de 6 a 12 años se harán del 11 de enero al 5 de febrero en 15 sedes, con cupos limitados e inscripción online.",
+   "tema": "Bomberos",
+   "titulo": "Bomberos Voluntarios de Trelew compraron un vehículo todoterreno UTV 4x4",
+   "bajada": "La unidad fue adquirida en el exterior y todavía no llegó al país. Tiene malacate e iluminación para intervenciones en terrenos de difícil acceso.",
    "cuerpo": [
-    "La Municipalidad de Trelew hará este lunes 28 el lanzamiento oficial de las colonias de vacaciones y de otras propuestas recreativas para el verano. La secretaria de Políticas para el Bienestar Integral, Mariana Medina, explicó que será un anuncio que no se limita a las colonias.",
-    "Las actividades para niños de 6 a 12 años se desarrollarán desde el 11 de enero hasta el 5 de febrero, durante cuatro semanas, de 9 a 12 horas, en 15 sedes entre escuelas y gimnasios municipales. Los cupos son limitados, con un máximo aproximado de 40 participantes por sede.",
-    "Las inscripciones ya están habilitadas de forma online en la página web del municipio. La confirmación será presencial en cada sede, posiblemente los días 7 y 8 de enero, y los tutores deberán presentar la documentación necesaria para tramitar el seguro.",
-    "Medina destacó que las colonias incluyen propuestas deportivas, artísticas, recreativas y de formación, con actividades de concientización vial y contenidos de salud sobre cuidados bucales y nutrición. Entre las más esperadas está la visita al natatorio municipal, que volverá a estar disponible tras los trabajos de refacción y limpieza."
+    "Los Bomberos Voluntarios de Trelew anunciaron la compra de un vehículo UTV 4x4, adquirido en el exterior y que aún no llegó al país. Es una unidad utilitaria todoterreno, pensada para circular por terrenos difíciles o sectores a los que los vehículos convencionales no pueden acceder.",
+    "Cuenta con malacate e iluminación, lo que amplía sus usos en búsqueda y rescate, asistencia en zonas de difícil acceso, incendios forestales y traslado de herramientas y personal en áreas rurales.",
+    "Desde la institución explicaron que la incorporación es fruto del aporte de los vecinos y de una administración responsable, junto al trabajo de la Comisión Directiva y la Jefatura del Cuerpo Activo. «Cada aporte cuenta, cada colaboración suma y cada logro es de todos», expresaron."
    ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-25-20-26-0-el-lunes-lanzan-las-colonias-de-vacaciones-municipales-para-ninos-y-adultos-mayores"
+   "foto": "bomberos",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-25-20-17-0-bomberos-de-trelew-adquirieron-un-nuevo-vehiculo-todoterreno-para-reforzar-equipamiento-operativo"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-25-20-24-0-provincia-desarrollo-juegos-accesibles-para-promover-la-inclusion-de-ninos-y-adolescentes-con-discapacidad",
-  "https://www.elchubut.com.ar/regionales/2026-12-25-20-23-0-la-ultima-superluna-llena-de-2026-convoco-a-vecinos-en-playa-union",
-  "https://www.elchubut.com.ar/regionales/2026-12-25-20-22-0-agostina-elgorriaga-se-graduo-de-instrumentadora-quirurgica"
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-18-0-camila-godoy-se-recibio-de-arquitecta",
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-16-0-asociacion-de-montanistas-renovo-autoridades"
  ]
 }
