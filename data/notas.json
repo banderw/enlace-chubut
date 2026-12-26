@@ -77,6 +77,35 @@
  ],
  "notas": [
   {
+   "id": "papa-noel-120-lotes-trevelin",
+   "fecha": "2026-12-26T20:06:40-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trevelin",
+   "titulo": "Papá Noel y Bomberos Voluntarios llevaron regalos a los chicos de Los 120 Lotes de Trevelin",
+   "bajada": "Papá Noel recorrió el sector acompañado por integrantes de Bomberos Voluntarios para compartir un momento con los más pequeños.",
+   "cuerpo": [
+    "En el marco de las celebraciones navideñas, Papá Noel recorrió el sector de Los 120 Lotes, en Trevelin, junto a integrantes del cuerpo de Bomberos Voluntarios.",
+    "La visita dejó momentos de felicidad entre los chicos y reafirmó el valor de compartir y mantener viva la ilusión navideña."
+   ],
+   "arte": "cordillera",
+   "tema": "Navidad"
+  },
+  {
+   "id": "madryn-liga-profesional-visitas-abel-sastre",
+   "fecha": "2026-12-26T20:06:39-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn en la Liga Profesional: Di María y los campeones de River podrían pisar el Abel Sastre",
+   "bajada": "Con el fixture confirmado, el Aurinegro podría recibir en Puerto Madryn a figuras del seleccionado campeón del mundo en 2022 y subcampeón en 2026.",
+   "cuerpo": [
+    "El ascenso de Deportivo Madryn a la Liga Profesional abre una posibilidad inédita: compartir calendario con los principales equipos del fútbol argentino y recibir en el estadio Abel Sastre a protagonistas de las últimas conquistas de la Selección. Su presencia dependerá de que sigan en sus clubes, de los entrenadores y de su disponibilidad.",
+    "Una de las visitas más esperadas es la de Rosario Central, con Ángel Di María, campeón del mundo en Qatar 2022. El partido está previsto para el 18 de abril de 2027, por la fecha 12 del Torneo Apertura.",
+    "Otro compromiso marcado es el de River Plate, el 7 de noviembre de 2027, por la última fecha del Clausura. El Millonario cuenta con cinco campeones de Qatar 2022: Otamendi, Acuña, Montiel, Almada y Correa. Tres de ellos (Otamendi, Montiel y Almada) también integraron el plantel que jugó la final del Mundial 2026 ante España."
+   ],
+   "arte": "cancha",
+   "tema": "Club Madryn"
+  },
+  {
    "id": "yo-puedo-rawson-balance-2027",
    "fecha": "2026-12-26T19:06:47-03:00",
    "sec": "ultimas",
@@ -1331,37 +1360,6 @@
    ],
    "arte": "banco",
    "tema": "Seros"
-  },
-  {
-   "id": "tribunal-electoral-cuarto-intermedio-alianzas",
-   "fecha": "2026-12-25T13:06:49-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "El Tribunal Electoral pasó a cuarto intermedio por cinco días para definir las alianzas de 2027",
-   "bajada": "La pausa permitirá cumplir el plazo de publicación y esperar el dictamen técnico sobre cada frente. Dos partidos municipales se sumaron a Unidos por Chubut.",
-   "cuerpo": [
-    "El Tribunal Electoral de la Provincia resolvió pasar a un cuarto intermedio de cinco días tras analizar el reconocimiento y la constitución de las alianzas inscriptas para las elecciones de 2027. La definición formal sobre los frentes quedó en suspenso.",
-    "La pausa responde, por un lado, al plazo legal de publicación de las alianzas en el portal oficial, que habilita eventuales objeciones tras el cierre de inscripciones del 21 de diciembre. Por otro, da tiempo a que la Secretaría Electoral Permanente elabore un dictamen técnico sobre la situación jurídica de cada espacio y la adecuación de sus reglamentos internos.",
-    "La reunión fue encabezada por el presidente del organismo, Andrés Giacomone, con la presencia del procurador general Jorge Luis Miquelarena, la jueza Amorina Testino y la diputada Vanesa Abril; el diputado Luis Juncos participó de manera virtual.",
-    "Durante la sesión se informó que a la alianza Unidos por Chubut se sumaron dos partidos municipales: Unidos y Organizados, de Puerto Madryn, y Vida, de Trelew. La resolución definitiva sobre cada frente depende del fin del cuarto intermedio y del dictamen técnico."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "esquel-papa-noel-paracaidas",
-   "fecha": "2026-12-25T13:06:48-03:00",
-   "sec": "turismo",
-   "ciudad": "Esquel",
-   "titulo": "Un Papá Noel en paracaídas sorprendió en los cielos de Esquel",
-   "bajada": "El piloto Nicolás Eyo compartió un video en el que se lo ve volar en parapente y saltar vestido de Papá Noel sobre el paisaje cordillerano.",
-   "cuerpo": [
-    "Un Papá Noel decidió cambiar el trineo por el parapente para llegar a Esquel. El piloto Nicolás Eyo difundió un video en el que se lo ve surcando el cielo cordillerano con el traje rojo.",
-    "En las imágenes, el personaje se suelta del parapente, cae en picada y, pasado un momento, abre su paracaídas sobre el paisaje de montaña, al ritmo de Jingle Bell Rock.",
-    "La maniobra, a cargo de un piloto experimentado, se volvió rápidamente viral en las redes sociales. Días atrás, otro Papá Noel había llegado en avioneta al Aeroclub de Trelew para visitar a los chicos."
-   ],
-   "arte": "cordillera",
-   "tema": "Navidad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
