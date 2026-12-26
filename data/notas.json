@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "juegos-accesibles-huellas-del-chubut-apresto",
+   "fecha": "2026-12-25T23:06:53-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Chubut desarrolló juegos gratuitos y accesibles para niños y adolescentes con discapacidad",
+   "bajada": "El Laboratorio de Tecnologías Inclusivas creó \"Huellas del Chubut\" y \"Apresto\", dos propuestas educativas que se adaptan a distintas formas de acceso a la computadora.",
+   "cuerpo": [
+    "La Secretaría de Ciencia y Tecnología del Chubut, a través del Laboratorio de Tecnologías Inclusivas (LTI), desarrolló dos herramientas gratuitas para favorecer la participación, la autonomía y el aprendizaje de niños y adolescentes con discapacidad. Parten de la idea de que las barreras están en el entorno y en el diseño de los juegos, no en las personas.",
+    "\"Apresto\" reúne 16 juegos pensados como espacio de entrenamiento en el uso de productos de apoyo que facilitan el acceso a la computadora. Los estudiantes pueden familiarizarse con esas herramientas y ganar autonomía en el manejo de dispositivos digitales, respetando sus tiempos.",
+    "\"Huellas del Chubut\" suma 13 juegos con narración por voz y contenidos sobre la fauna y los paisajes de la provincia, para poner en práctica esas habilidades y acercar a las infancias al patrimonio natural chubutense.",
+    "Los desarrollos admiten control por mirada, pulsadores, mouse y pantalla táctil, con opciones de configuración según las necesidades de cada estudiante. Están disponibles para docentes y terapeutas como recursos gratuitos para actividades educativas y recreativas."
+   ],
+   "arte": "escuela",
+   "tema": "Inclusión"
+  },
+  {
    "id": "hospital-isola-navidad-sin-urgencias",
    "fecha": "2026-12-25T21:06:31-03:00",
    "sec": "ultimas",
@@ -1350,22 +1366,6 @@
    ],
    "arte": "noche",
    "tema": "Pirotecnia"
-  },
-  {
-   "id": "alerta-viento-nochebuena-navidad-chubut",
-   "fecha": "2026-12-24T08:07:27-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Alerta amarilla por viento en Nochebuena y Navidad en gran parte de Chubut",
-   "bajada": "El pronóstico anticipa vientos del oeste de 40 a 60 km/h con ráfagas que podrían superar los 90 km/h. Después de Navidad llegaría el calor.",
-   "cuerpo": [
-    "Un pronosticador vinculado al Servicio Meteorológico Nacional, Aldo Sánchez, adelantó que el viento será el gran protagonista de Nochebuena y Navidad en Comodoro Rivadavia y gran parte de la provincia, que está bajo alerta amarilla.",
-    "Para el 24 y el 25 se esperan vientos del sector oeste de entre 40 y 60 km/h, con ráfagas intensas. «Lo que tenemos para los días 24 y 25 es que lo predominante va a ser el viento», explicó Sánchez. En la franja cordillerana y el noroeste provincial, incluida la Comarca Andina y El Maitén, rige además una advertencia por precipitaciones.",
-    "Las temperaturas en Comodoro serán agradables, de entre 24°C y 26°C el jueves y el viernes, aunque el viento condicionará las reuniones y actividades al aire libre.",
-    "Pasada la Navidad llegaría el calor: el domingo 27 podría ser la jornada más calurosa, con máximas de entre 30°C y 32°C. Por ahora no hay alertas para el sábado y el domingo, pero no se descarta una nueva advertencia por viento para el cierre del fin de semana."
-   ],
-   "arte": "mar",
-   "tema": "Alerta por viento"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
