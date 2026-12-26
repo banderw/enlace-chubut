@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "exportaciones-eeuu-supera-a-china-2026",
+   "fecha": "2026-12-26T15:06:52-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Estados Unidos desplazó a China como principal destino de las exportaciones argentinas en 2026",
+   "bajada": "Un estudio de la Universidad Austral y el CARI atribuye el cambio a una expansión de cantidades y capacidad instalada, y no a un repunte pasajero de precios.",
+   "cuerpo": [
+    "Según el informe del Centro de Estrategias Internacionales de Gobiernos y Organizaciones de la Universidad Austral, elaborado junto con el Consejo Argentino para las Relaciones Internacionales, en los primeros diez meses del año las exportaciones alcanzaron USD 87.328 millones (+22,1% interanual) y las importaciones sumaron USD 62.760 millones (-2,9%). El superávit comercial fue de USD 24.567 millones, el mayor para ese período en la historia reciente.",
+    "El avance hacia el mercado estadounidense estuvo impulsado por mayores envíos de petróleo crudo y carne vacuna, sin depender del acuerdo comercial con Estados Unidos, que sigue pendiente de aprobación parlamentaria. Las ventas de carne a ese país crecieron 160%, de USD 292 millones en 2025 a USD 758 millones en 2026, con la ampliación del cupo libre de arancel a 100.000 toneladas.",
+    "El petróleo crudo desplazó por primera vez a la harina y los pellets de soja como principal rubro individual de exportación. El informe también destaca una diversificación hacia el sudeste asiático, con alzas en Tailandia, Indonesia, Malasia y Vietnam."
+   ],
+   "arte": "banco",
+   "tema": "Comercio exterior"
+  },
+  {
+   "id": "seven-patagonia-2027-rada-tilly",
+   "fecha": "2026-12-26T15:06:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Rada Tilly",
+   "titulo": "El Seven de la Patagonia 2027 se jugará el 9 y 10 de enero en Rada Tilly",
+   "bajada": "La XXVII edición tendrá ramas masculina, femenina, juvenil, infantil y veteranos, con sede en la Bajada N.º 12.",
+   "cuerpo": [
+    "La XXVII edición del Seven de la Patagonia se disputará el 9 y 10 de enero de 2027 en Rada Tilly, con sede en la Bajada N.º 12.",
+    "El certamen reunirá propuestas de rugby seven en ramas masculina, femenina, juvenil, infantil y veteranos. La programación abarcará divisiones formativas, competitivas y recreativas para sostener el perfil familiar y deportivo del torneo.",
+    "La actividad se concentrará en un punto habitual del calendario veraniego en el sur de Chubut, que combina convocatoria regional, turismo y competencia sobre la costa."
+   ],
+   "arte": "rugby",
+   "tema": "Rugby"
+  },
+  {
+   "id": "dolavon-cross-ano-nuevo-2026",
+   "fecha": "2026-12-26T15:06:50-03:00",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon cierra el año deportivo con el Cross de Año Nuevo, con largada a las 20",
+   "bajada": "La competencia tendrá dos distancias, de 4 y 7 kilómetros, y partirá desde el Paseo de Artesanos.",
+   "cuerpo": [
+    "La Municipalidad de Dolavon, a través del Área de Deportes, organiza el Cross de Año Nuevo, una propuesta de running que marca el cierre del calendario deportivo municipal 2026. La competencia se corre hoy, con largada a las 20 desde el Paseo de Artesanos.",
+    "Habrá dos distancias, de 4 y 7 kilómetros, y el circuito recorrerá distintos sectores de la localidad combinando lomas, bardas y tramos callejeros. La entrega de premios está prevista para las 21:30.",
+    "Quienes participen recibirán medallas finisher, habrá medallones para las distintas categorías y sorteos entre los corredores. Para más información se puede llamar al Área de Deportes (2804 530 786); las inscripciones se hacen mediante un formulario en línea que facilitó la organización."
+   ],
+   "arte": "cancha",
+   "tema": "Running",
+   "lugar": "lado"
+  },
+  {
+   "id": "incubar-futuro-ii-premios-2-millones",
+   "fecha": "2026-12-26T15:06:49-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Incubar Futuro II: el Gobierno y la Fundación Banco del Chubut darán cuatro premios de $2 millones a emprendimientos jóvenes",
+   "bajada": "La convocatoria para jóvenes y jóvenes adultos de toda la provincia estará abierta hasta el 28 de febrero de 2027.",
+   "cuerpo": [
+    "La Secretaría General de Gobierno del Chubut y la Fundación Banco del Chubut presentaron Incubar Futuro II, un programa para impulsar emprendimientos productivos liderados por jóvenes y jóvenes adultos de toda la provincia, en articulación con los contenidos del Festival Alta Data.",
+    "Las iniciativas ganadoras recibirán cuatro premios de $2.000.000 cada uno. Además del aporte económico, el programa incluye mentoreo técnico especializado y un evento de pitch ante un jurado interdisciplinario.",
+    "Los proyectos pueden presentarse de manera individual o grupal, ya sea en etapa de idea con prototipo o como emprendimiento en marcha, dentro de cuatro categorías: Ambiental, Sociocomunitaria, Creativa o Digital."
+   ],
+   "arte": "ciudad",
+   "tema": "Emprendedores",
+   "lugar": "lead"
+  },
+  {
    "id": "merendero-el-meson-viandas-navidad",
    "fecha": "2026-12-26T14:06:36-03:00",
    "sec": "ultimas",
@@ -198,8 +260,7 @@
     "Sobre las tarifas, reconoció que el aumento de precios \"nunca llega a alcanzar a la inflación\" y que muchos alojamientos trabajan con valores prácticamente iguales a los del año pasado. Destacó además el esfuerzo conjunto del sector privado y del Estado para seguir posicionando a la ciudad, y la propuesta que combina playa, fauna y una escapada hasta el valle."
    ],
    "arte": "playa",
-   "tema": "Verano en Madryn",
-   "lugar": "lado"
+   "tema": "Verano en Madryn"
   },
   {
    "id": "ruta-3-comodoro-corte-total-12-enero",
@@ -216,8 +277,7 @@
     "Se pide a vecinos y conductores circular con precaución, respetar la señalización, salir con tiempo y usar vías alternativas. Cualquier cambio en los cortes se avisará con anticipación."
    ],
    "arte": "ruta",
-   "tema": "Plan Galina",
-   "lugar": "lead"
+   "tema": "Plan Galina"
   },
   {
    "id": "madryn-incendio-medanos-sara-beach",
@@ -1299,70 +1359,6 @@
    ],
    "arte": "ciudad",
    "tema": "Emergencias"
-  },
-  {
-   "id": "servicoop-conciencia-ciudadana-informacion",
-   "fecha": "2026-12-24T22:06:36-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Servicoop se comprometió a entregar a Conciencia Ciudadana la información que pidió",
-   "bajada": "El presidente de la cooperativa, Jorge Ferrari, recibió a integrantes de la agrupación vecinal y garantizó una respuesta formal a su pedido.",
-   "cuerpo": [
-    "Jorge Ferrari, presidente de Servicoop, encabezó una reunión de trabajo con representantes de Conciencia Ciudadana, que habían pedido formalmente la audiencia. Allí asumió el compromiso de entregar la información solicitada y dejó «las puertas abiertas para futuros encuentros y acciones».",
-    "Por la agrupación participaron Donato Laurita, Gabriela Paolucci, Jorge Zavatti y María Teresa Taiariol. El encuentro se suma a la agenda de diálogo que el actual Consejo de Administración mantiene con distintas instituciones de la comunidad.",
-    "Ferrari sostuvo que la nueva gestión busca priorizar la cercanía con los usuarios y la transparencia, y planteó que en servicios esenciales hay que trabajar «de manera articulada y transversal». Reconoció que las redes sociales son un canal importante, pero señaló que hay situaciones que requieren el encuentro «cara a cara, en una mesa de gestión».",
-    "También valoró el trabajo del Cuerpo de Delegados, que releva inquietudes en distintas zonas de la ciudad y las lleva a reuniones periódicas. Según dijo, cada consulta o reclamo llegará al Consejo de Administración para su tratamiento."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicoop"
-  },
-  {
-   "id": "atech-pena-balance-primer-ano-paritaria",
-   "fecha": "2026-12-24T21:06:31-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Martín Pena defendió la paritaria de Atech y destacó una suba salarial superior al 80%",
-   "bajada": "El titular del gremio docente hizo un balance de su primer año de gestión y sostuvo que priorizar la negociación permitió mantener las clases durante todo el ciclo lectivo.",
-   "cuerpo": [
-    "Pena explicó que la conducción de Atech eligió sentarse a la mesa paritaria antes que recurrir a medidas de fuerza. Recordó que en 2018 y 2019, con el diálogo cerrado, el sindicato sostuvo 120 días de paro, acampes y ocupaciones pacíficas, y contrastó ese escenario con el actual.",
-    "Según el dirigente, junto al ministro de Educación, José Luis Punta, y la funcionaria Adriana Di Sarli se logró una recuperación salarial gradual de más del 80%. Detalló que un docente recién iniciado cobraba $654.000 de bolsillo en diciembre de 2025 y hoy supera los $1.200.000.",
-    "También destacó el acuerdo sobre el nomenclador y la pirámide salarial para jerarquizar los cargos directivos, un reclamo que el sector arrastraba desde hacía más de 20 años.",
-    "Pena mencionó además la entrega de 68 viviendas a familias de docentes y auxiliares de la educación, realizada el miércoles en Trelew, y dijo que quiere mantener el diálogo abierto incluso después de las elecciones de 2027."
-   ],
-   "arte": "escuela",
-   "tema": "Atech"
-  },
-  {
-   "id": "pesebre-viviente-planta-de-gas-trelew",
-   "fecha": "2026-12-24T20:06:28-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Pesebre viviente en el barrio Planta de Gas de Trelew reunió a tres comunidades cristianas",
-   "bajada": "La Cuasi Parroquia Jesús Buen Pastor realizó el miércoles 23 su tradicional representación en el playón del barrio, con chicos como protagonistas.",
-   "cuerpo": [
-    "La Cuasi Parroquia Jesús Buen Pastor realizó el miércoles 23 su tradicional pesebre viviente en el playón del barrio Planta de Gas, en Trelew. La jornada convocó a vecinos y familias, y tuvo como protagonistas a niños del sector.",
-    "La actividad fue fruto del trabajo conjunto de las tres comunidades que integran la Cuasi Parroquia: Inmaculada Concepción (barrio Norte), Nuestra Señora de Luján (Planta de Gas) y Santa Catalina de Siena (barrio Santa Catalina). La capilla de Luján estuvo a cargo de la representación, Santa Catalina se ocupó de la ornamentación junto a los Boy Scouts y su coordinadora, y Inmaculada Concepción organizó la merienda.",
-    "Solange Enrique dirigió al grupo de niños y adultos, con la supervisión del padre Indalecio González. Un breve temporal de viento y lluvia obligó a esperar un rato, pero la representación pudo realizarse. Los organizadores agradecieron la presencia de la Guardia Urbana y la colaboración de los vecinos.",
-    "En vísperas de Nochebuena, la comunidad envió además un saludo a las familias: «Que el nacimiento del Niño Jesús renueve nuestros corazones, llene nuestros hogares de amor, paz y esperanza»."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
-  },
-  {
-   "id": "torres-intendentes-prohibicion-pirotecnia",
-   "fecha": "2026-12-24T19:06:52-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Torres pidió a los intendentes reforzar el cumplimiento de la prohibición de la pirotecnia",
-   "bajada": "En vísperas de Navidad y Año Nuevo, el gobernador convocó a los municipios a intensificar los controles y la concientización sobre el uso de pirotecnia.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres pidió a los municipios de toda la provincia reforzar los controles sobre la venta y el uso de pirotecnia durante las celebraciones de Navidad y Año Nuevo, y llamó a la comunidad a festejar con responsabilidad y respeto por los demás.",
-    "La prohibición está contemplada en los artículos 164 y 165 del Código de Convivencia Ciudadana del Chubut, que establece sanciones por la tenencia, el almacenamiento, la comercialización y el uso particular de pirotecnia y cohetería en todo el territorio provincial, con las excepciones previstas por la ley.",
-    "“Todos tenemos derecho a disfrutar de las fiestas en paz. Lo que para algunos puede ser un festejo, para muchas familias representa un momento de enorme angustia”, sostuvo Torres. Remarcó el impacto de los estruendos en personas con hipersensibilidad sensorial, entre ellas muchas con trastorno del espectro autista, así como en niños pequeños y adultos mayores.",
-    "El mandatario convocó a intendentes y concejos deliberantes a adecuar las ordenanzas y fortalecer la prevención, la fiscalización y la concientización, y a coordinar operativos para impedir la venta ilegal. El Gobierno recordó además que la pirotecnia aumenta el riesgo de incendios en el verano, por las altas temperaturas, la vegetación seca y los fuertes vientos."
-   ],
-   "arte": "ciudad",
-   "tema": "Pirotecnia"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
