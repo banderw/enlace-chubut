@@ -1,43 +1,27 @@
 {
  "notas": [
   {
-   "id": "trelew-navidad-hechos-violentos-heridos",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Navidad",
-   "titulo": "Trelew: una madrugada de Navidad con heridos, peleas y denuncias por disparos",
-   "bajada": "Entre Nochebuena y la mañana de Navidad hubo varios hechos violentos en distintos barrios, con consumo de alcohol y mucha pirotecnia de fondo.",
-   "cuerpo": [
-    "Entre la Nochebuena y la llegada de la Navidad se sucedieron en Trelew varios episodios violentos, en un contexto de mucho consumo de alcohol y de uso de pirotecnia sonora, pese a la prohibición vigente.",
-    "En el barrio INTA, en el extremo oeste de la ciudad, alrededor de las 6.30, un hombre de 55 años resultó herido en la cabeza con una botella durante una discusión con su pareja, de 47. Fue trasladado en ambulancia al hospital y estaría fuera de peligro.",
-    "Casi al final de la madrugada, personal médico asistió cerca de la escuela de Los Aromos a una mujer muy lastimada y muy alcoholizada, que habría sido golpeada. La policía dijo no tener registro del caso ni denuncias.",
-    "En la zona noreste, entre los barrios Planta de Gas y UOCRA, varios vecinos llamaron al 101 por lo que describieron como detonaciones de armas de fuego y no de cohetes. La policía estuvo en el lugar, aunque desconoció que se tratara de una balacera."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-25-20-35-0-navidad-violenta-en-trelew-con-al-menos-tres-heridos-peleas-y-una-confusa-balacera"
-  },
-  {
-   "id": "muzio-licenciada-turismo-astroturismo-madryn",
+   "id": "fiesta-nacional-bagual-jose-de-san-martin-2026",
    "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Astroturismo",
-   "titulo": "Una tesis sobre astroturismo en Puerto Madryn recibió la máxima calificación",
-   "bajada": "Micaela Muzio se recibió de Licenciada en Turismo en la Universidad Nacional del Sur con una investigación sobre el potencial del cielo madrynense.",
+   "ciudad": "José de San Martín",
+   "tema": "Fiesta del Bagual",
+   "titulo": "José de San Martín despide el año con la cuarta Fiesta Nacional del Bagual",
+   "bajada": "Será del miércoles 30 de diciembre al viernes 1 de enero de 2027, con destrezas criollas, folclore y bailes populares.",
    "cuerpo": [
-    "Micaela Yanina Muzio se recibió de Licenciada en Turismo en la Universidad Nacional del Sur, de Bahía Blanca, tras defender su tesis «El astroturismo en Puerto Madryn como producto turístico». La exposición fue virtual, el miércoles 23, bajo la dirección de la licenciada Sabrina Caramelli, y el tribunal le otorgó la máxima calificación.",
-    "El trabajo analiza el potencial del astroturismo y sus perspectivas de desarrollo como alternativa para diversificar la oferta turística de Puerto Madryn y de la región, con nuevas propuestas y experiencias para los visitantes.",
-    "La flamante licenciada celebró el título junto a su familia y sus seres queridos."
+    "La localidad de José de San Martín, a casi 490 kilómetros de Trelew, vivirá la cuarta edición de la Fiesta Nacional del Bagual, la última del año. Habrá tres jornadas de actividades tradicionalistas, destrezas criollas, música folclórica y espectáculos populares.",
+    "El miércoles 30 comenzará con desfile criollo, acto protocolar, asado popular, tirada de riendas, pialada, carrera del potro crudo y montas en categoría crinas. Por la noche actuarán Jairo y Changada, de Salta; Dúo 440, de El Maitén; Cachito González, de Santa Fe; y Fran y Octavio, además de ballets invitados.",
+    "El jueves 31 habrá rueda en categoría gurupa con 100 caballos y un baile popular con Va pa Arriba y Los Tropicales del Valle. El viernes 1 será el turno de la rueda en categoría bastos con encimera, también con 100 caballos, y una gran final con bingo de seis millones de pesos en premios y el cierre musical de Repatra y Contra Marca.",
+    "La entrada general cuesta 10.000 pesos por jornada, el acceso a la peña tiene el mismo valor y el baile, 15.000 pesos."
    ],
-   "foto": null,
-   "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-25-20-34-0-micaela-muzio-se-recibio-de-licenciada-en-turismo"
+   "foto": "folclore",
+   "arte": "valle",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-25-20-29-0-jose-de-san-martin-despide-el-2026-con-la-fiesta-nacional-del-bagual"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429463/deportes/polemica_tobias_ramirez_borro_una_historia_contra_boca_tras_viralizarse",
-  "https://www.elchubut.com.ar/regionales/2026-12-25-20-36-0-chubut-fortalecio-la-educacion-y-la-prevencion-vial-con-presencia-en-23-localidades-durante-2026",
-  "https://www.elchubut.com.ar/policiales/2026-12-25-20-35-0-mujer-golpeada-y-joven-fracturado-en-choques"
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-30-0-una-medica-en-la-familia-maria-julia-logro-su-sueno",
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-28-0-a-traves-de-un-programa-provincial-el-gobierno-del-chubut-impulsa-el-desarrollo-de-la-educacion-tecnico-profesional",
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-27-0-dos-producciones-escolares-fueron-seleccionadas-en-la-convocatoria-ser-y-sentir-chubutense"
  ]
 }
