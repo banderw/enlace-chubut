@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "bomberos-gaiman-bolsas-navidenas",
+   "fecha": "2026-12-26T05:06:23-03:00",
+   "sec": "ultimas",
+   "ciudad": "Gaiman",
+   "titulo": "Bomberos Voluntarios de Gaiman entregaron bolsas navideñas a sus integrantes",
+   "bajada": "El obsequio alcanzó a todo el Cuerpo Activo y a la Comisión Directiva como reconocimiento por su compromiso durante el año.",
+   "cuerpo": [
+    "Bomberos Voluntarios de Gaiman entregaron bolsas navideñas a todos los integrantes del Cuerpo Activo y de la Comisión Directiva, en el marco de las celebraciones de fin de año.",
+    "Desde la institución les desearon felices fiestas y agradecieron el compromiso, la dedicación y el esfuerzo que cada uno aporta durante todo el año al servicio de la comunidad.",
+    "Quienes recibieron el presente compartieron su alegría y agradecimiento, y destacaron el valor de sentirse acompañados y reconocidos dentro de una gran familia que trabaja unida, incluso más allá de las emergencias."
+   ],
+   "arte": "humo",
+   "tema": "Navidad solidaria"
+  },
+  {
+   "id": "navidad-nuestra-catedral-trelew",
+   "fecha": "2026-12-26T05:06:22-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "«Navidad Nuestra» sonó en la Catedral María Auxiliadora de Trelew",
+   "bajada": "Una orquesta infanto-juvenil y dos coros presentaron la obra de Ariel Ramírez y Félix Luna ante un numeroso público.",
+   "cuerpo": [
+    "La Catedral María Auxiliadora de Trelew fue escenario de la presentación de «Navidad Nuestra», la obra del maestro Ariel Ramírez y el historiador Félix Luna. La interpretaron en conjunto la Orquesta Infanto-Juvenil de Instrumentos Latinoamericanos Andrés Chazarreta, el Coro Municipal de Jóvenes y los Cantorcitos de El VIRCh.",
+    "El concierto se realizó el martes a las 21 y, a lo largo de sus seis movimientos, propuso una mirada musical y folclórica latinoamericana sobre el nacimiento de Jesús, con los ritmos y las tradiciones de Sudamérica.",
+    "El público acompañó con respeto y calidez cada interpretación. La presentación también puso en valor el trabajo educativo y cultural de las agrupaciones musicales de la ciudad, donde la formación de niños, adolescentes y jóvenes, tanto en la práctica instrumental como en la coral, funciona como herramienta de integración comunitaria."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
+   "id": "damas-rosadas-hospital-trelew-navidad",
+   "fecha": "2026-12-26T05:06:21-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Las Damas Rosadas visitaron a pacientes internados en el Hospital de Trelew en Nochebuena",
+   "bajada": "Las voluntarias recorrieron los pisos del Hospital María Humphreys con Mamá Noel y entregaron regalos a quienes pasaron la Navidad internados.",
+   "cuerpo": [
+    "Las Damas Rosadas de Trelew visitaron este 24 de diciembre los distintos pisos del Hospital María Humphreys, acompañadas por Mamá Noel, para entregar pequeños regalos a los pacientes que no pudieron pasar la Nochebuena en sus hogares.",
+    "Las voluntarias hicieron la recorrida junto a la coordinadora del voluntariado, Rosa Jaramillo, y compartieron un momento especial con las personas que atraviesan estas fechas lejos de sus seres queridos.",
+    "El voluntariado hospitalario acompaña a pacientes y colabora con quienes necesitan asistencia o no tienen familiares cerca desde hace cuatro décadas. Su compromiso se mantiene durante todo el año y también en las fiestas, cuando la compañía y la escucha son una forma de hacerles sentir que no están solos."
+   ],
+   "arte": "ciudad",
+   "tema": "Navidad solidaria"
+  },
+  {
    "id": "bomberos-trelew-nuevo-utv-4x4",
    "fecha": "2026-12-26T04:06:27-03:00",
    "sec": "ultimas",
@@ -1321,51 +1366,6 @@
    ],
    "arte": "playa",
    "tema": "Ferias"
-  },
-  {
-   "id": "trelew-concejo-uber-debate-2027",
-   "fecha": "2026-12-24T10:07:06-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: el Concejo debatirá en 2027 la llegada de plataformas como Uber",
-   "bajada": "La presidenta del cuerpo, Claudia Solís, confirmó que ya hay proyectos con estado parlamentario y que también escucharán a los taxistas.",
-   "cuerpo": [
-    "La posible llegada de plataformas digitales de transporte de pasajeros, como Uber, será uno de los temas que analizará el Concejo Deliberante de Trelew durante 2027. Lo confirmó la presidenta del cuerpo, Claudia Solís, quien indicó que ya hay proyectos presentados y que algunos se discuten en comisiones.",
-    "Solís explicó que también existen planteos de las asociaciones de taxistas, por lo que consideró necesario escuchar a todos los sectores antes de definir una postura.",
-    "\"Hay algunos proyectos que están dentro del ámbito parlamentario y, a su vez, tenemos algunas inquietudes presentadas por los taxistas. Entonces, será una tarea de labor parlamentaria en el año 2027\", sostuvo."
-   ],
-   "arte": "ciudad",
-   "tema": "Plataformas de transporte"
-  },
-  {
-   "id": "crucero-oosterdam-puerto-madryn",
-   "fecha": "2026-12-24T10:07:05-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El crucero Oosterdam amarró en Puerto Madryn con unos 2.700 viajeros a bordo",
-   "bajada": "El buque, que llegó desde Punta del Este, seguirá viaje hacia las Islas Malvinas tras la escala en el muelle Piedra Buena.",
-   "cuerpo": [
-    "El crucero Oosterdam, de bandera holandesa, amarró este jueves alrededor de las 9 en el muelle Piedra Buena de Puerto Madryn, donde lo esperaba un amplio operativo para el traslado de los pasajeros. Venía de Punta del Este y continuará hacia las Islas Malvinas.",
-    "La nave mide cerca de 285 metros de eslora y lleva aproximadamente 1.900 pasajeros y 800 tripulantes. Los visitantes bajaron para realizar las excursiones programadas, entre las que predominan Punta Tombo y Península Valdés, además de recorridos por la ciudad.",
-    "Minutos después del amarre ya se notaba un movimiento importante en los alrededores del muelle de cruceros. El buque fue construido en 2003, pertenece a la compañía Holland America Line y tiene 982 camarotes y 11 cubiertas."
-   ],
-   "arte": "mar",
-   "tema": "Cruceros"
-  },
-  {
-   "id": "telebingo-navidad-rawson-multitud",
-   "fecha": "2026-12-24T10:07:04-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Multitudinario Telebingo de Navidad en Rawson: cinco autos 0 km y cierre con Candu Domínguez",
-   "bajada": "Cientos de familias se reunieron en el playón del Centro Cultural de Rawson para el Telebingo Súper Extraordinario de Navidad de Lotería del Chubut.",
-   "cuerpo": [
-    "El miércoles 23 de diciembre, el Instituto de Asistencia Social (IAS) – Lotería del Chubut realizó el Telebingo Súper Extraordinario de Navidad en Rawson, junto con la Municipalidad. La jornada combinó música, gastronomía, emprendimientos locales y grandes premios, y reunió a vecinos y visitantes de distintos puntos de la provincia.",
-    "Se sortearon cinco autos 0 km en cinco rondas. El Súper Bingo, en la bolilla 39, tuvo un premio extraordinario de 100 millones de pesos en efectivo y un viaje a Brasil para dos personas. El sorteo central se hizo a las 21.",
-    "La programación artística incluyó una amplia grilla de artistas y ballets, y el cierre estuvo a cargo de Candu Domínguez, que hizo bailar al público con su cumbia. También hubo food trucks y la carpa de Raíz Emprendedora, con productores de distintas localidades de la provincia."
-   ],
-   "arte": "escenario",
-   "tema": "Telebingo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
