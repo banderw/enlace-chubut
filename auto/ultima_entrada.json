@@ -1,59 +1,100 @@
 {
  "notas": [
   {
-   "id": "ruta-3-comodoro-corte-total-12-enero",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Plan Galina",
-   "lugar": "lead",
-   "titulo": "Ruta 3 en Comodoro: habrá corte total del tránsito desde el 12 de enero por obras del Plan Galina",
-   "bajada": "El corte abarcará el tramo entre la calle Antártida Argentina y el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán. Los camiones deberán usar la Ruta Provincial 37.",
+   "id": "alerta-amarilla-viento-chubut-sabado",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Viento",
+   "titulo": "Alerta amarilla por vientos en la meseta y la cordillera de Chubut: ráfagas de hasta 90 km/h",
+   "bajada": "El Servicio Meteorológico Nacional emitió un aviso que rige desde el mediodía de este sábado 26 de diciembre en varios departamentos de la provincia.",
    "cuerpo": [
-    "El Gobierno del Chubut informó que desde el martes 12 de enero de 2027 se cortará por completo la circulación en un tramo de la Ruta Nacional 3 en Comodoro Rivadavia, entre la calle Antártida Argentina y el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán. El corte forma parte de las obras del Sistema Modular, que la Provincia ejecuta en el marco del Plan Galina junto con Vialidad Provincial.",
-    "Mientras dure la interrupción, los camiones pesados que circulen en sentido norte y sur tendrán que desviarse por la Ruta Provincial 37.",
-    "Los trabajos incluyen reparación de losas y baches, fresado y repavimentación de distintos tramos, eliminación preventiva del ahuellamiento, cambio de barandas de seguridad, limpieza de alcantarillas y tareas de hormigonado. Según las autoridades, buscan mejorar la circulación y la seguridad vial en uno de los principales corredores de la Patagonia.",
-    "Además del corte total habrá cortes parciales y temporales: desde Fray Luis Beltrán hasta el kilómetro 4 se fresará y colocará una nueva carpeta asfáltica; en el intercambiador del kilómetro 4 se reparará una alcantarilla; y desde Antártida Argentina hasta la estación de servicio Eureka se hará fresado y asfalto en caliente.",
-    "Se pide a vecinos y conductores circular con precaución, respetar la señalización, salir con tiempo y usar vías alternativas. Cualquier cambio en los cortes se avisará con anticipación."
+    "La Subsecretaría de Protección Ciudadana informó que rige una alerta amarilla por fuertes vientos desde el mediodía de este sábado. Según el aviso del Servicio Meteorológico Nacional, soplará viento del oeste con velocidades sostenidas de entre 40 y 60 kilómetros por hora.",
+    "Además, se esperan ráfagas que podrían llegar a los 90 km/h e incluso superar ese valor de manera localizada.",
+    "El aviso alcanza a la meseta de Cushamen, Futaleufú, Languiñeo, Tehuelches, Río Senguer, Gastre, Paso de Indios, el oeste de Telsen y el oeste de Mártires.",
+    "Ante cualquier situación que requiera asistencia, Protección Ciudadana recordó que está disponible la línea telefónica 0800-666-2447."
    ],
-   "foto": "ruta",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-26-10-58-0-plan-galina-avanza-la-obra-del-sistema-modular-sobre-la-ruta-3-de-comodoro"
+   "foto": "campo",
+   "arte": "meseta",
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-26-12-12-0-viento-en-chubut-rige-una-alerta-amarilla-y-las-rafagas-podrian-superar-los-90-km-h"
   },
   {
-   "id": "madryn-hoteleros-reservas-goteo-enero",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Verano en Madryn",
-   "lugar": "lado",
-   "titulo": "Hoteleros de Puerto Madryn: las reservas para enero llegan \"en goteo\" y esperan una temporada similar a la anterior",
-   "bajada": "El representante de la Asociación de Hoteles de Turismo dijo que hay interés en el destino, pero que la venta no cambia mucho de un día para otro.",
+   "id": "capacitacion-laboral-2026-casi-2000-personas",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Empleo",
+   "titulo": "Chubut impulsó más de 100 capacitaciones laborales en 2026 y alcanzó a 1.952 personas",
+   "bajada": "La Secretaría de Trabajo llevó propuestas de formación a distintas localidades, junto a municipios, cooperativas, fundaciones y cámaras empresarias.",
    "cuerpo": [
-    "Con la temporada de verano en marcha y enero como el mes de mayor expectativa, el sector hotelero de Puerto Madryn sigue de cerca el comportamiento de los visitantes. Leandro Bruzzo, de la Asociación de Hoteles de Turismo, explicó que las consultas y reservas para la primera quincena de enero llegan \"como un goteo\": \"van llegando todos los días reservas. No es una venta que cambie mucho en poco tiempo, pero siguen llegando\".",
-    "Bruzzo consideró que \"mínimamente repetiremos una temporada similar a la anterior, que no ha sido mala, pero tampoco ha sido muy buena\". Mencionó que Brasil sigue siendo un competidor fuerte y que algunos destinos del país traccionan un poco más que Madryn en verano.",
-    "Sobre las tarifas, reconoció que el aumento de precios \"nunca llega a alcanzar a la inflación\" y que muchos alojamientos trabajan con valores prácticamente iguales a los del año pasado. Destacó además el esfuerzo conjunto del sector privado y del Estado para seguir posicionando a la ciudad, y la propuesta que combina playa, fauna y una escapada hasta el valle."
+    "Durante 2026, el Gobierno del Chubut, a través de la Secretaría de Trabajo, desarrolló más de 100 propuestas de formación y capacitación laboral en distintas localidades de la provincia, con un total de 1.952 personas beneficiarias.",
+    "La oferta incluyó construcción, albañilería, electricidad, carpintería, herrería, soldadura, gastronomía, producción textil, jardinería, producción agropecuaria, administración, nuevas tecnologías, inteligencia artificial y economía circular, entre otros rubros.",
+    "En articulación con el programa provincial Chubut Emprende, hubo además espacios para acompañar con financiamiento a emprendedores en la gestión y el crecimiento de sus proyectos. Las capacitaciones también incorporaron contenidos de higiene y seguridad en el trabajo.",
+    "Con estas acciones, la Secretaría busca ampliar la empleabilidad, promover la inclusión sociolaboral y acompañar el desarrollo de las economías locales."
    ],
-   "foto": "playa",
+   "foto": "trabajadores",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-26-12-58-0-chubut-impulso-mas-de-100-propuestas-de-capacitacion-laboral-durante-2026-y-alcanzo-a-casi-2-000-personas"
+  },
+  {
+   "id": "servicoop-reunion-conciencia-ciudadana",
+   "sec": "cuenca",
+   "ciudad": "Puerto Madryn",
+   "tema": "Servicoop",
+   "titulo": "El presidente de Servicoop se reunió con vecinos autoconvocados de Conciencia Ciudadana",
+   "bajada": "Jorge Ferrari dijo que la nueva gestión prioriza la cercanía con el usuario y que se entregará a la brevedad la información que pidieron los vecinos.",
+   "cuerpo": [
+    "El presidente de la Cooperativa, Jorge Ferrari, mantuvo un encuentro con integrantes de la agrupación de vecinos Conciencia Ciudadana, a pedido de la propia organización. Participaron Donato Laurita, Gabriela Paolucci, Jorge Zavatti y María Teresa Taiariol.",
+    "Ferrari señaló que la nueva conducción tiene como prioridad la cercanía con el usuario y que los vecinos solicitaron información que \"será entregada a la brevedad\". Dejó además las puertas abiertas para futuros encuentros.",
+    "El dirigente destacó el rol del Cuerpo de Delegados, que mantiene contacto directo con los usuarios de cada zona de la ciudad, y sostuvo que las redes sociales son un canal importante, pero que en ciertos casos hace falta reunirse \"cara a cara, en una mesa de gestión\". Invitó a quien tenga dudas, inquietudes o reclamos a pedir una reunión."
+   ],
+   "foto": "reunion",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429474/magazine/el_presidente_de_servicoop_se_reunio_con_integrantes_de_conciencia_ciudadana"
+  },
+  {
+   "id": "madryn-basura-playas-navidad",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Puerto Madryn",
+   "titulo": "Puerto Madryn: cuadrillas municipales retiraron gran cantidad de basura de las playas tras Nochebuena",
+   "bajada": "La mañana de Navidad dejó botellas, envases y otros residuos sobre la arena de las playas céntricas, y fue necesario un operativo de limpieza.",
+   "cuerpo": [
+    "La mañana de Navidad dejó en Puerto Madryn una postal que se repite cada año: gran cantidad de basura en las playas céntricas después de los festejos de Nochebuena. Botellas, envases y otros residuos quedaron sobre la arena.",
+    "La Municipalidad desplegó dos cuadrillas. Una hizo una primera recolección con camión volcador y la otra colaboró con una camioneta para repasar distintos sectores y completar la limpieza.",
+    "La cantidad de residuos obligó a realizar varias pasadas para dejar las playas en condiciones. Desde el municipio recordaron que la recolección posterior demanda personal, vehículos y recursos que podrían ahorrarse si cada persona se lleva su propia basura."
+   ],
+   "foto": "limpieza",
    "arte": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.diariojornada.com.ar/429480/magazine/el_sector_hotelero_habla_de_reservas_en_goteo"
+   "origen": "https://canal12web.com/no-aprenden-mas-retiraron-gran-cantidad-de-basura-de-las-playas-de-madryn-tras-navidad/"
+  },
+  {
+   "id": "rawson-parque-recreativo-navidad",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Rawson",
+   "titulo": "Rawson: familias eligieron el Parque Recreativo Municipal para pasar la Navidad",
+   "bajada": "Vecinos aprovecharon el feriado para almorzar al aire libre en el predio, con fogones, parrillas y espacios verdes.",
+   "cuerpo": [
+    "El Parque Recreativo Municipal de Rawson volvió a ser uno de los puntos de encuentro elegidos por los vecinos durante la Navidad. A lo largo del viernes 25 de diciembre, familias y grupos de amigos se acercaron para compartir el almuerzo y disfrutar de una jornada al aire libre.",
+    "Los fogones y las parrillas fueron de los sectores más utilizados, mientras que los espacios verdes y recreativos fueron aprovechados por grandes y chicos. El predio cuenta con fogones, juegos infantiles, canchas y áreas de descanso, y su arboleda ofrece sombra.",
+    "En los últimos años, el Municipio realizó trabajos de recuperación y acondicionamiento de las instalaciones para ampliar las posibilidades de uso del predio."
+   ],
+   "foto": "asado",
+   "arte": "valle",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-25-20-20-0-familias-eligieron-el-parque-recreativo-para-compartir-la-navidad"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429479/deportes/un_futbolista_con_pasado_en_seleccion_argentina_es_el_primer_refuerzo_de_madryn_",
-  "https://www.diariojornada.com.ar/429478/economia/ya_esta_en_camino_el_barco_que_procesara_el_gas_de_vaca_muerta",
-  "https://www.diariojornada.com.ar/429476/politica/jorge_sola_la_cgt_debe_resetear",
-  "https://www.elchubut.com.ar/rawson/2026-12-26-11-35-0-escapo-asustado-por-la-pirotecnia-quedo-atrapado-en-el-agua-y-otro-perro-ayudo-a-salvarlo",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-25-19-53-0-el-papa-noel-del-turismo-recorrio-las-calles-de-la-ciudad",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-25-19-52-0-los-chicos-del-barrio-peron-tuvieron-la-visita-de-papa-noel",
-  "https://www.eldiarioweb.com/2026/12/altas-temperaturas-y-cuidados-en-los-extremos-de-la-vida/",
-  "https://canal12web.com/deportivo-madryn-confirmo-a-su-primer-refuerzo-carlos-fernando-valenzuela-llega-desde-mexico/",
-  "https://canal12web.com/chubut-tiene-el-tercer-salario-privado-mas-alto-del-pais-pero-perdio-un-46-de-poder-adquisitivo/",
-  "https://canal12web.com/preocupacion-por-la-salud-de-pity-alvarez-lo-trasladaron-a-otra-clinica-y-continua-internado/",
-  "https://canal12web.com/cortaran-totalmente-un-tramo-de-la-ruta-3-en-comodoro-desde-cuando-y-cuales-seran-los-desvios/",
-  "https://cholilaonline.ar/2026/12/rescate-perro-rawson-pirotecnia-bomberos-ayuda.html",
-  "https://cholilaonline.ar/2026/12/la-liga-de-newcom-de-rawson-cerro-el-torneo-clausura-con-una-final-y-un-ano-de-crecimiento.html",
-  "https://cholilaonline.ar/2026/12/viento-puerto-madryn-y-el-valle-rafagas-sabado.html",
-  "https://cholilaonline.ar/2026/12/tension-en-puerto-madryn-detenido-por-aferrarse-a-su-moto-en-control.html"
+  "https://www.diariojornada.com.ar/429481/magazine/el_mar_avanzo_a_pocos_metros_de_la_rambla_en_puerto_madryn",
+  "https://www.diariojornada.com.ar/429482/policiales/la_familia_cretton_pide_seguir_investigando_a_fondo_",
+  "https://www.opisantacruz.com.ar/2026/12/26/uocra-culpo-al-gobierno-nacional-por-el-parate-en-tierra-del-fuego/",
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-31-0-multitudinaria-fiesta-de-navidad-en-el-mar-y-valle-con-un-imponente-show-de-fuegos-artificiales",
+  "https://canal12web.com/chubut-capacito-a-casi-2-000-personas-durante-2026-con-mas-de-100-propuestas-laborales/",
+  "https://cholilaonline.ar/2026/12/pirotecnia-en-trelew-controles-navidad-municipio.html",
+  "https://cholilaonline.ar/2026/12/hoteleria-puerto-madryn-reservas-goteo-enero-brasil-destinos.html",
+  "https://cholilaonline.ar/2026/12/incendio-punto-limpio-puerto-madryn-focos-bajo-tierra.html",
+  "https://cholilaonline.ar/2026/12/plan-galina-avanza-la-obra-del-sistema-modular-sobre-la-ruta-3-de-comodoro.html"
  ]
 }
