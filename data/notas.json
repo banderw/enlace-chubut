@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "muzio-licenciada-turismo-astroturismo-madryn",
+   "fecha": "2026-12-26T01:06:49-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Una tesis sobre astroturismo en Puerto Madryn recibió la máxima calificación",
+   "bajada": "Micaela Muzio se recibió de Licenciada en Turismo en la Universidad Nacional del Sur con una investigación sobre el potencial del cielo madrynense.",
+   "cuerpo": [
+    "Micaela Yanina Muzio se recibió de Licenciada en Turismo en la Universidad Nacional del Sur, de Bahía Blanca, tras defender su tesis «El astroturismo en Puerto Madryn como producto turístico». La exposición fue virtual, el miércoles 23, bajo la dirección de la licenciada Sabrina Caramelli, y el tribunal le otorgó la máxima calificación.",
+    "El trabajo analiza el potencial del astroturismo y sus perspectivas de desarrollo como alternativa para diversificar la oferta turística de Puerto Madryn y de la región, con nuevas propuestas y experiencias para los visitantes.",
+    "La flamante licenciada celebró el título junto a su familia y sus seres queridos."
+   ],
+   "arte": "noche",
+   "tema": "Astroturismo"
+  },
+  {
+   "id": "trelew-navidad-hechos-violentos-heridos",
+   "fecha": "2026-12-26T01:06:48-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: una madrugada de Navidad con heridos, peleas y denuncias por disparos",
+   "bajada": "Entre Nochebuena y la mañana de Navidad hubo varios hechos violentos en distintos barrios, con consumo de alcohol y mucha pirotecnia de fondo.",
+   "cuerpo": [
+    "Entre la Nochebuena y la llegada de la Navidad se sucedieron en Trelew varios episodios violentos, en un contexto de mucho consumo de alcohol y de uso de pirotecnia sonora, pese a la prohibición vigente.",
+    "En el barrio INTA, en el extremo oeste de la ciudad, alrededor de las 6.30, un hombre de 55 años resultó herido en la cabeza con una botella durante una discusión con su pareja, de 47. Fue trasladado en ambulancia al hospital y estaría fuera de peligro.",
+    "Casi al final de la madrugada, personal médico asistió cerca de la escuela de Los Aromos a una mujer muy lastimada y muy alcoholizada, que habría sido golpeada. La policía dijo no tener registro del caso ni denuncias.",
+    "En la zona noreste, entre los barrios Planta de Gas y UOCRA, varios vecinos llamaron al 101 por lo que describieron como detonaciones de armas de fuego y no de cohetes. La policía estuvo en el lugar, aunque desconoció que se tratara de una balacera."
+   ],
+   "arte": "noche",
+   "tema": "Navidad"
+  },
+  {
    "id": "juegos-accesibles-huellas-del-chubut-apresto",
    "fecha": "2026-12-25T23:06:53-03:00",
    "sec": "ultimas",
@@ -1336,36 +1367,6 @@
    ],
    "arte": "mar",
    "tema": "Remo"
-  },
-  {
-   "id": "casa-toschke-5000-cruceristas",
-   "fecha": "2026-12-24T08:07:29-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Más de 5.000 cruceristas conocieron la cultura galesa en Casa Toschke",
-   "bajada": "La Asociación Cultural Galesa de Puerto Madryn recibirá el 31 de diciembre al último grupo de pasajeros de cruceros de 2026.",
-   "cuerpo": [
-    "Más de 5.000 pasajeros de cruceros conocieron la historia y la cultura galesa a través de las visitas a la histórica Casa Toschke, en Puerto Madryn. La Asociación Cultural Galesa recibirá el miércoles 31 de diciembre al último contingente de 2026, y la propuesta continuará en 2027.",
-    "El vínculo con el turismo de cruceros comenzó en la temporada 2018/19, junto con el Ente Mixto de Turismo. Después de la pandemia la actividad se retomó con circuitos organizados y, desde 2025, se suma una modalidad en bus que tiene como destino final la casa.",
-    "La visita incluye un recorrido por los espacios del edificio, presentaciones de danzas tradicionales del grupo Her Siriol y una degustación de té con torta negra galesa. Además, hay un trabajo conjunto con la UNPSJB, con prácticas rentadas para estudiantes de Turismo que actúan como anfitriones."
-   ],
-   "arte": "ciudad",
-   "tema": "Cruceros"
-  },
-  {
-   "id": "pirotecnia-playa-union-136-artefactos",
-   "fecha": "2026-12-24T08:07:28-03:00",
-   "sec": "policiales",
-   "ciudad": "Playa Unión",
-   "titulo": "Secuestraron 136 artefactos de pirotecnia en un allanamiento en Playa Unión",
-   "bajada": "El procedimiento se realizó en una vivienda del Barrio 3 de Abril, por tenencia y venta de pirotecnia.",
-   "cuerpo": [
-    "La División Policial de Investigaciones de Rawson allanó este miércoles una vivienda del Barrio 3 de Abril, en Playa Unión, tras tareas de investigación por tenencia y venta de pirotecnia.",
-    "Los efectivos secuestraron 14 tortas, 3 paquetes de petardos, 25 foguetes, un mortero, 7 cañas bomba, 37 baterías de estruendo y unos 49 artículos de efectos luminosos y sonoros, en total 136 artefactos que estaban en paquetes, cajas y bolsas plásticas.",
-    "Se identificó a los propietarios de la casa y se los notificó de la infracción contravencional. En el procedimiento colaboraron personal de la División Explosivos de Trelew y de Policía Científica."
-   ],
-   "arte": "noche",
-   "tema": "Pirotecnia"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
