@@ -1,28 +1,13 @@
-{
- "notas": [
-  {
-   "id": "lago-puelo-ramas-sauce-tendido-electrico",
-   "sec": "policiales",
-   "ciudad": "Lago Puelo",
-   "tema": "Incendios forestales",
-   "titulo": "Lago Puelo: ramas de sauce tocaban una línea de media tensión y activaron un operativo",
-   "bajada": "El episodio ocurrió el viernes en el paraje Entre Ríos. Bomberos y otros organismos resolvieron el problema sin que hubiera un incendio.",
-   "cuerpo": [
-    "Un incidente eléctrico en la calle Alejandro Díaz, del paraje Entre Ríos de Lago Puelo, movilizó a distintos organismos de emergencia. Ramas de sauce estaban en contacto con una línea de media tensión, una situación de riesgo que no pasó a mayores.",
-    "Según explicó el jefe de Protección Civil local, participaron del operativo los Bomberos Voluntarios, efectivos policiales, personal de Protección Civil y trabajadores de la Dirección de Servicios Públicos, que solucionaron el inconveniente.",
-    "El hecho volvió a mostrar la importancia del mantenimiento preventivo de la vegetación cercana al tendido eléctrico, sobre todo en verano, cuando aumenta el riesgo de incendios forestales y de interfase."
-   ],
-   "foto": "bomberos",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "humo",
-   "origen": "https://www.diariojornada.com.ar/429464/policiales/asi_nace_un_incendio_forestal_detectan_ramas_electrificadas"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/espectaculos/2026-12-25-18-5-0-a-sus-52-anos-hilary-swank-fue-madre-de-su-tercer-hijo",
-  "https://www.elchubut.com.ar/deportes/2026-12-25-20-2-0-el-newcom-capitalino-cerro-un-ano-de-crecimiento",
-  "https://www.elchubut.com.ar/deportes/2026-12-25-20-1-0-sportivo-trelew-cerro-el-2026-con-un-gran-encuentro-en-el-sec",
-  "https://www.elchubut.com.ar/deportes/2026-12-25-20-0-0-comienza-la-cuenta-regresiva-de-la-16-edicion-de-la-ruta-de-los-valles",
-  "https://canal12web.com/la-premier-league-vuelve-a-tener-accion-en-boxing-day-siete-partidos-este-sabado/"
- ]
-}
+{"notas":[
+{"id":"comodoro-viento-lunes-rafagas-100-kmh","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Viento","lugar":"lead",
+"titulo":"Comodoro espera ráfagas de más de 100 km/h desde el mediodía del lunes",
+"bajada":"Una masa de aire del oeste ingresará con fuerza y dejará una jornada muy ventosa en todo Chubut, con foco en la ciudad petrolera y sus alrededores.",
+"cuerpo":["Para el lunes se espera una máxima de 26º en Comodoro Rivadavia, con vientos del oeste de 45 a 65 km/h y ráfagas que superarán los 100 km/h. Por la noche, la temperatura bajará a 11º, con vientos del oeste-sudoeste de 40 a 55 km/h.","El viento continuará el martes en esa región, aunque con menor intensidad. Por la cercanía del Fin de Año, se recomienda extremar las precauciones con la pirotecnia y las quemas de pastizales, para evitar incendios avivados por las ráfagas.","En el Valle, el sábado seguirá con mucho viento del sur, una máxima de 24º y una mínima de 16º, con la intensidad bajando hacia el atardecer. El domingo habrá una tregua, con 32º y viento del oeste a 15 km/h. El lunes la máxima sería de 33º, pero con vientos fuertes que seguirán el martes, cuando la temperatura bajará."],
+"foto":"costa","arte":"ciudad","origen":"https://www.diariojornada.com.ar/429465/magazine/comodoro_espera_rafagas_de_mas_de_100_kmh"},
+{"id":"madryn-gp-inversiones-cierre-saneamiento","sec":"ultimas","ciudad":"Puerto Madryn","tema":"GP Inversiones","lugar":"lado",
+"titulo":"Puerto Madryn: la planta de GP Inversiones está en la etapa final de su cierre y se sanea el predio",
+"bajada":"El Municipio informó que el cierre definitivo será a fin de mes y que las últimas tareas pueden generar olores esporádicos, según el viento.",
+"cuerpo":["La Municipalidad de Puerto Madryn, a través de la Secretaría de Ecología y Protección Ambiental, informó que la planta de disposición de residuos industriales pesqueros de GP Inversiones S.R.L. transita la etapa final de su cierre, que se concretará a fin de diciembre. La planta ya no recibe residuos: los que antes llegaban allí se disponen en un predio habilitado sobre la Ruta Provincial Nº 4, km 13,5.","Las tareas actuales son solo de saneamiento y remediación: remoción, tapado, compactación y nivelación del terreno, cierre de lagunas de evaporación y cuencos, y retiro de las últimas estructuras. Al mover ese material pueden liberarse olores que, explicaron desde el Municipio, son «esporádicos, acotados y controlados», y que se perciban o no depende del viento.","El Municipio aseguró que no permitirá que la empresa se retire sin dejar el predio completamente saneado, para no dejar un pasivo ambiental permanente. El área de Control Ambiental hace un seguimiento con inspecciones: en la constatación del 30 de noviembre se verificó un avance cercano al 85% de los trabajos."],
+"foto":"limpieza","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"mar","origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-25-19-55-0-gp-inversiones-entra-en-la-recta-final-de-su-cierre-la-municipalidad-exige-el-saneamiento-total-del-predio"}
+],
+"descartadas":["https://www.diariojornada.com.ar/429466/policiales/pirotecnia_cero_secuestran_dos_poderosos_petardos","https://www.elchubut.com.ar/deportes/2026-12-25-19-59-0-las-cuatro-franquicias-argentinas-confirmaron-sus-planteles-para-el-2027","https://www.elchubut.com.ar/deportes/2026-12-25-19-59-0-independiente-presento-a-gustavo-alvarez-como-nuevo-dt","https://www.elchubut.com.ar/puerto-madryn/2026-12-25-19-55-0-a-pesar-de-la-prohibicion-la-pirotecnia-se-hizo-sentir-con-fuerza-en-navidad","https://www.eldiarioweb.com/2026/12/puerto-madryn-5-162-autos-usados-cambiaron-de-dueno-en-un-ano/","https://www.eldiarioweb.com/2026/12/si-eeuu-interviene-cuba-sera-libre/"]}

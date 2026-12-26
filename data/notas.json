@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "madryn-gp-inversiones-cierre-saneamiento",
+   "fecha": "2026-12-26T09:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: la planta de GP Inversiones está en la etapa final de su cierre y se sanea el predio",
+   "bajada": "El Municipio informó que el cierre definitivo será a fin de mes y que las últimas tareas pueden generar olores esporádicos, según el viento.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn, a través de la Secretaría de Ecología y Protección Ambiental, informó que la planta de disposición de residuos industriales pesqueros de GP Inversiones S.R.L. transita la etapa final de su cierre, que se concretará a fin de diciembre. La planta ya no recibe residuos: los que antes llegaban allí se disponen en un predio habilitado sobre la Ruta Provincial Nº 4, km 13,5.",
+    "Las tareas actuales son solo de saneamiento y remediación: remoción, tapado, compactación y nivelación del terreno, cierre de lagunas de evaporación y cuencos, y retiro de las últimas estructuras. Al mover ese material pueden liberarse olores que, explicaron desde el Municipio, son «esporádicos, acotados y controlados», y que se perciban o no depende del viento.",
+    "El Municipio aseguró que no permitirá que la empresa se retire sin dejar el predio completamente saneado, para no dejar un pasivo ambiental permanente. El área de Control Ambiental hace un seguimiento con inspecciones: en la constatación del 30 de noviembre se verificó un avance cercano al 85% de los trabajos."
+   ],
+   "arte": "mar",
+   "tema": "GP Inversiones",
+   "lugar": "lado"
+  },
+  {
+   "id": "comodoro-viento-lunes-rafagas-100-kmh",
+   "fecha": "2026-12-26T09:06:53-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro espera ráfagas de más de 100 km/h desde el mediodía del lunes",
+   "bajada": "Una masa de aire del oeste ingresará con fuerza y dejará una jornada muy ventosa en todo Chubut, con foco en la ciudad petrolera y sus alrededores.",
+   "cuerpo": [
+    "Para el lunes se espera una máxima de 26º en Comodoro Rivadavia, con vientos del oeste de 45 a 65 km/h y ráfagas que superarán los 100 km/h. Por la noche, la temperatura bajará a 11º, con vientos del oeste-sudoeste de 40 a 55 km/h.",
+    "El viento continuará el martes en esa región, aunque con menor intensidad. Por la cercanía del Fin de Año, se recomienda extremar las precauciones con la pirotecnia y las quemas de pastizales, para evitar incendios avivados por las ráfagas.",
+    "En el Valle, el sábado seguirá con mucho viento del sur, una máxima de 24º y una mínima de 16º, con la intensidad bajando hacia el atardecer. El domingo habrá una tregua, con 32º y viento del oeste a 15 km/h. El lunes la máxima sería de 33º, pero con vientos fuertes que seguirán el martes, cuando la temperatura bajará."
+   ],
+   "arte": "ciudad",
+   "tema": "Viento",
+   "lugar": "lead"
+  },
+  {
    "id": "lago-puelo-ramas-sauce-tendido-electrico",
    "fecha": "2026-12-26T08:06:24-03:00",
    "sec": "policiales",
@@ -167,8 +199,7 @@
     "En la reunión también se hizo un balance del Tiro Federal, con foco en el desarrollo deportivo de los jóvenes que compiten a nivel federal, la realización de torneos y la incorporación de nuevos colaboradores."
    ],
    "arte": "ciudad",
-   "tema": "Casa Vasca Rawson",
-   "lugar": "lead"
+   "tema": "Casa Vasca Rawson"
   },
   {
    "id": "bomberos-gaiman-bolsas-navidenas",
@@ -411,8 +442,7 @@
     "Para consultas se puede llamar al 280 508-9775."
    ],
    "arte": "playa",
-   "tema": "Temporada de verano",
-   "lugar": "lado"
+   "tema": "Temporada de verano"
   },
   {
    "id": "rawson-club-pesca-nueva-comision",
@@ -1334,36 +1364,6 @@
    ],
    "arte": "humo",
    "tema": "Incendios"
-  },
-  {
-   "id": "colectivos-trelew-nochebuena-navidad",
-   "fecha": "2026-12-24T12:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: cómo funcionarán los colectivos en Nochebuena y Navidad",
-   "bajada": "El servicio terminará a las 20 el 24 y el 25 circulará con frecuencia de domingo desde las 9.",
-   "cuerpo": [
-    "La empresa Transporte El 22 informó el cronograma de los colectivos de Trelew para el jueves 24 y el viernes 25 de diciembre, con cambios en horarios y frecuencias.",
-    "En Nochebuena, los servicios tendrán frecuencia normal pero finalizarán a las 20. Por eso se recomienda planificar los viajes con anticipación.",
-    "El viernes 25, feriado de Navidad, los colectivos funcionarán con frecuencia de domingo y comenzarán a circular a las 9. El sábado 26 el servicio volverá a su frecuencia habitual."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas en Trelew"
-  },
-  {
-   "id": "bomberos-papa-noel-comodoro-5500-bolsitas",
-   "fecha": "2026-12-24T12:07:14-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Los Bomberos recorrieron los barrios de Comodoro con Papá Noel y más de 5.500 bolsitas",
-   "bajada": "El recorrido se hizo la mañana del 24 de diciembre con integrantes del Destacamento 1 y de otros cuarteles.",
-   "cuerpo": [
-    "Los Bomberos Voluntarios del Destacamento 1 de Comodoro Rivadavia concretaron este jueves una nueva edición de su tradicional recorrido navideño junto a Papá Noel.",
-    "La iniciativa demandó varios días de organización. Con colectas y la colaboración de la comunidad, lograron reunir más de 5.500 bolsitas con golosinas para repartir en la previa de Nochebuena.",
-    "Las autobombas partieron a las 10 desde Kennedy y Rivadavia, con la participación de entre 20 y 25 bomberos de distintos cuarteles y familiares que se sumaron a la entrega."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
