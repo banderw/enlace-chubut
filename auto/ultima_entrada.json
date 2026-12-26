@@ -1,69 +1,15 @@
-{
- "notas": [
-  {
-   "id": "valle-chico-esquel-reunion-taccetta",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Valle Chico",
-   "titulo": "Esquel: convocan a propietarios de terrenos de Valle Chico a una reunión informativa con el intendente",
-   "bajada": "El encuentro será el miércoles 30 de diciembre a las 16 en el Centro Cultural Esquel Melipal y está dirigido a empleados de Seguridad, Salud y Educación.",
-   "cuerpo": [
-    "La Municipalidad de Esquel convocó a los vecinos que trabajan en Seguridad, Salud y Educación y son propietarios de terrenos en Valle Chico a participar de una reunión informativa con el intendente Matías Taccetta. Será el miércoles 30 de diciembre, a las 16, en el Centro Cultural Esquel Melipal.",
-    "Durante el encuentro se brindará información sobre los servicios y las obras previstas para Valle Chico, además del plan de viviendas. También habrá un espacio de diálogo para que los propietarios planteen sus inquietudes y conozcan los avances y proyectos.",
-    "Desde el Municipio explicaron que la convocatoria busca fortalecer el contacto directo con los propietarios y compartir información sobre el desarrollo y el crecimiento de la zona."
-   ],
-   "foto": "edificio",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-26-16-53-0-valle-chico-convocan-a-propietarios-de-terrenos-de-seguridad-salud-y-educacion-a-una-reunion-con-taccetta"
-  },
-  {
-   "id": "madryn-herido-arma-blanca-mujer-demorada",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Policiales",
-   "titulo": "Puerto Madryn: un hombre resultó herido con armas blancas y una mujer fue demorada",
-   "bajada": "El hecho ocurrió en la noche del viernes en una vivienda de la calle Soldado Desconocido al 600. La víctima fue atendida en el Hospital y no corre riesgo de vida.",
-   "cuerpo": [
-    "La Policía fue alertada por el Centro de Monitoreo sobre una persona lesionada con un arma blanca en una vivienda de la calle Soldado Desconocido al 600. Vecinos indicaron que en uno de los domicilios había habido una pelea. El hombre, de 39 años, había sido trasladado al Hospital en un vehículo particular.",
-    "Dentro de la casa, los uniformados encontraron a una mujer en la cocina con un cuchillo. Tras dialogar con ella, entregó el elemento y fue demorada.",
-    "Policía Científica constató daños en la puerta de ingreso y presuntas manchas de sangre en el piso. Además, secuestró un cuchillo tipo carnicero de 32 centímetros y otro marca Tramontina de 27 centímetros.",
-    "El hombre fue atendido en el Hospital Ísola por una herida en el lado izquierdo del pecho y un corte en el hombro, que no ponen en riesgo su vida, y quedó en observación. Informó que no desea instar acción penal, por lo que la mujer recuperó la libertad."
-   ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/429486/policiales/demoran_a_una_mujer_por_un_ataque_con_cuchillos"
-  },
-  {
-   "id": "carregal-hockey-balance-2026",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "tema": "Hockey",
-   "titulo": "El chubutense Agustín Carregal hizo balance de su año en el hockey metropolitano",
-   "bajada": "Jugador de San Martín y entrenador de Mariano Moreno, volvió a las canchas tras una lesión y llevó al equipo femenino a los playoffs por el ascenso.",
-   "cuerpo": [
-    "Agustín Carregal cerró una temporada 2026 con balance positivo. Tras una lesión que arrastraba del año anterior, se reincorporó a San Martín a mitad de año y fue ganando minutos hasta recuperar continuidad. El equipo terminó undécimo en la Primera A masculina del Metropolitano, con 24 puntos en 26 partidos.",
-    "Como entrenador de Mariano Moreno, el balance fue más alentador: el equipo femenino terminó segundo en la fase regular de la Primera C1, con 49 puntos en 26 presentaciones, y accedió a los playoffs y al repechaje por el ascenso a Primera B.",
-    "Moreno no logró el salto de categoría después de igualar con Hacoaj. Carregal destacó que el objetivo del año se cumplió y valoró la evolución en el juego del equipo."
-   ],
-   "foto": null,
-   "arte": "cancha",
-   "origen": "https://canal12web.com/carregal-cerro-un-ano-de-crecimiento-en-el-hockey-metropolitano-playoffs-con-moreno-recuperacion-en-san-martin-y-una-experiencia-junto-a-las-leonas/"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429490/deportes/river_es_el_equipo_mas_convocante_del_mundo_por_cuarto_ano_consecutivo",
-  "https://www.diariojornada.com.ar/429488/deportes/brighton_sensacion_goleo_y_quedo_segundo",
-  "https://www.diariojornada.com.ar/429489/deportes/la_liga_de_newcom_cerro_el_clausura_con_la_final",
-  "https://www.elchubut.com.ar/internacionales/2026-12-26-16-42-0-el-nino-paraguay-ordeno-evacuar-una-ciudad-fronteriza-con-formosa-por-riesgo-de-inundaciones",
-  "https://www.elchubut.com.ar/regionales/2026-12-26-15-16-0-lanzan-una-nueva-convocatoria-con-2-millones-en-premios-para-jovenes-emprendedores-del-chubut",
-  "https://www.elchubut.com.ar/deportes/2026-12-25-19-58-0-el-ex-bigorniano-tiago-pena-al-selknam-chileno",
-  "https://www.eldiarioweb.com/2026/12/santa-cruz-exporto-usd-3-162-millones-en-mineria-y-crecio-el-503-en-2026/",
-  "https://canal12web.com/goleador-y-entrenador-de-las-inferiores-de-gaiman-expectante-por-las-obras-en-el-club/",
-  "https://cholilaonline.ar/2026/12/capacitaciones-trelew-1900-vecinos-formados-doble-cursos-2027.html",
-  "https://cholilaonline.ar/2026/12/sueldos-al-limite-el-salario-pretendido-cayo-frente-a-la-inflacion.html",
-  "https://cholilaonline.ar/2026/12/debate-entre-laje-y-feudale-respaldo-de-milei-en-x.html",
-  "https://cholilaonline.ar/2026/12/lebron-james-bronny-historia-nba-sixers-lakers.html"
- ]
-}
+{"notas":[
+{"id":"24-horas-pesca-francisco-perez-playa-union","sec":"deportes","ciudad":"Rawson","tema":"Pesca deportiva","titulo":"Las 24 Horas de Pesca «Francisco Pérez» tendrán su 62ª edición el 16 y 17 de enero en Playa Unión","bajada":"La competencia, organizada por el Club de Pesca Náutica y Caza Submarina de Trelew, repartirá premios de hasta 4 millones de pesos.","cuerpo":["El Club de Pesca Náutica y Caza Submarina de Trelew confirmó que la 62ª edición de las 24 Horas de Pesca «Francisco Pérez» se hará el sábado 16 y el domingo 17 de enero de 2027, en el sector de los palos de Playa Unión. La largada será a las 16 del sábado y el cierre, a las 16 del domingo, sin interrupciones.","La pesca será por parejas, con turnos: solo un integrante por vez podrá tener la caña activa. El sorteo de estacas será libre, con categorías mezcladas, y para puntuar cada pieza deberá superar los 3,5 kilos.","El primer puesto cobrará 4 millones de pesos, el segundo 2 millones y el tercero 1 millón, además de premios del primero al tercer lugar por categoría. La inscripción anticipada cuesta 70.000 pesos por pareja para socios y 80.000 para no socios. Los interesados pueden consultar al 280 154341778."],"foto":"pesca","arte":"playa","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","origen":"https://www.elchubut.com.ar/nota/2026-12-26-17-41-0-se-vienen-las-24-horas-de-pesca-francisco-perez"},
+{"id":"ferro-camps-basquet-madryn-enero","sec":"deportes","ciudad":"Puerto Madryn","tema":"Básquet","titulo":"Ferro abre las inscripciones para su campus de básquet de verano en Puerto Madryn","bajada":"El Ferro Camps se hará del 4 al 29 de enero y está dirigido a chicos y chicas de 11 a 18 años.","cuerpo":["Ferrocarril Patagónico de Puerto Madryn anunció la apertura de inscripciones para una nueva edición del Ferro Camps, su campus de básquet de verano. Durará cuatro semanas, del 4 al 29 de enero de 2027.","La propuesta está dirigida a jóvenes de 11 a 18 años, de la rama masculina y la femenina, con instancias de formación según la edad. El eje estará puesto en mejorar las habilidades individuales y compartir experiencias con otros jugadores y jugadoras.","Según informó el club, el programa combina aprendizaje, diversión y convivencia, con actividades dentro y fuera de la cancha, como alternativa para el receso escolar de enero."],"foto":"basquet","arte":"cancha","origen":"https://cholilaonline.ar/2026/12/llega-el-verano-a-puro-basquet-ferro-abre-su-campus-en-madryn.html"},
+{"id":"papa-noel-rio-pico-ninos","sec":"ultimas","ciudad":"Río Pico","tema":"Navidad","titulo":"Papá Noel visitó Río Pico y compartió una jornada con los chicos de la localidad","bajada":"La Municipalidad organizó la actividad en el marco de las fiestas navideñas.","cuerpo":["Río Pico vivió una jornada especial con la visita de Papá Noel, que fue recibido con entusiasmo por los más chicos de la localidad. La actividad fue un momento de encuentro y celebración en el marco de las fiestas.","Desde la Municipalidad, el intendente Diego Pérez y su equipo agradecieron a las familias que acompañaron la propuesta. La iniciativa dejó un mensaje de unión y alegría en la comunidad."],"foto":"plaza","arte":"cordillera","origen":"https://www.elchubut.com.ar/regionales/2026-12-26-17-53-0-papa-noel-visito-rio-pico-y-compartio-una-jornada-llena-de-alegria-con-los-ninos"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/429491/deportes/maradona_aparece_en_la_serie_de_harry_potter",
+"https://www.diariojornada.com.ar/429487/magazine/la_municipalidad_de_trelew_capacito_a_mas_de_1900_personas",
+"https://www.elchubut.com.ar/nota/2026-12-26-17-49-0-se-espera-una-gran-cantidad-de-ciclistas-argentinos-en-la-ruta-de-los-valles",
+"https://www.elchubut.com.ar/deportes/2026-12-25-20-4-0-gaiman-futbol-club-ya-tiene-el-cesped-sintetico",
+"https://www.eldiarioweb.com/2026/12/argentina-ingresa-al-top-20-mundial-de-petroleo-con-un-millon-diario/",
+"https://cholilaonline.ar/2026/12/terrenos-en-valle-chico-reunion-esquel-obras-servicios.html",
+"https://cholilaonline.ar/2026/12/valle-chico-reunion-propietarios-matias-taccetta-esquel.html",
+"https://cholilaonline.ar/2026/12/ruta-de-los-valles-2027-futaleufu-ciclismo-argentino.html"
+]}

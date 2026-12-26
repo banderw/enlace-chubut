@@ -77,6 +77,50 @@
  ],
  "notas": [
   {
+   "id": "papa-noel-rio-pico-ninos",
+   "fecha": "2026-12-26T18:06:37-03:00",
+   "sec": "ultimas",
+   "ciudad": "Río Pico",
+   "titulo": "Papá Noel visitó Río Pico y compartió una jornada con los chicos de la localidad",
+   "bajada": "La Municipalidad organizó la actividad en el marco de las fiestas navideñas.",
+   "cuerpo": [
+    "Río Pico vivió una jornada especial con la visita de Papá Noel, que fue recibido con entusiasmo por los más chicos de la localidad. La actividad fue un momento de encuentro y celebración en el marco de las fiestas.",
+    "Desde la Municipalidad, el intendente Diego Pérez y su equipo agradecieron a las familias que acompañaron la propuesta. La iniciativa dejó un mensaje de unión y alegría en la comunidad."
+   ],
+   "arte": "cordillera",
+   "tema": "Navidad"
+  },
+  {
+   "id": "ferro-camps-basquet-madryn-enero",
+   "fecha": "2026-12-26T18:06:36-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Ferro abre las inscripciones para su campus de básquet de verano en Puerto Madryn",
+   "bajada": "El Ferro Camps se hará del 4 al 29 de enero y está dirigido a chicos y chicas de 11 a 18 años.",
+   "cuerpo": [
+    "Ferrocarril Patagónico de Puerto Madryn anunció la apertura de inscripciones para una nueva edición del Ferro Camps, su campus de básquet de verano. Durará cuatro semanas, del 4 al 29 de enero de 2027.",
+    "La propuesta está dirigida a jóvenes de 11 a 18 años, de la rama masculina y la femenina, con instancias de formación según la edad. El eje estará puesto en mejorar las habilidades individuales y compartir experiencias con otros jugadores y jugadoras.",
+    "Según informó el club, el programa combina aprendizaje, diversión y convivencia, con actividades dentro y fuera de la cancha, como alternativa para el receso escolar de enero."
+   ],
+   "arte": "cancha",
+   "tema": "Básquet"
+  },
+  {
+   "id": "24-horas-pesca-francisco-perez-playa-union",
+   "fecha": "2026-12-26T18:06:35-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Las 24 Horas de Pesca «Francisco Pérez» tendrán su 62ª edición el 16 y 17 de enero en Playa Unión",
+   "bajada": "La competencia, organizada por el Club de Pesca Náutica y Caza Submarina de Trelew, repartirá premios de hasta 4 millones de pesos.",
+   "cuerpo": [
+    "El Club de Pesca Náutica y Caza Submarina de Trelew confirmó que la 62ª edición de las 24 Horas de Pesca «Francisco Pérez» se hará el sábado 16 y el domingo 17 de enero de 2027, en el sector de los palos de Playa Unión. La largada será a las 16 del sábado y el cierre, a las 16 del domingo, sin interrupciones.",
+    "La pesca será por parejas, con turnos: solo un integrante por vez podrá tener la caña activa. El sorteo de estacas será libre, con categorías mezcladas, y para puntuar cada pieza deberá superar los 3,5 kilos.",
+    "El primer puesto cobrará 4 millones de pesos, el segundo 2 millones y el tercero 1 millón, además de premios del primero al tercer lugar por categoría. La inscripción anticipada cuesta 70.000 pesos por pareja para socios y 80.000 para no socios. Los interesados pueden consultar al 280 154341778."
+   ],
+   "arte": "playa",
+   "tema": "Pesca deportiva"
+  },
+  {
    "id": "carregal-hockey-balance-2026",
    "fecha": "2026-12-26T17:06:48-03:00",
    "sec": "deportes",
@@ -1315,52 +1359,6 @@
    ],
    "arte": "banco",
    "tema": "FMI"
-  },
-  {
-   "id": "papa-noel-barrio-corradi-trelew",
-   "fecha": "2026-12-25T11:06:36-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Papá Noel llegó al barrio Corradi de Trelew en el marco del concurso \"Un rincón para recibir a Papá Noel\"",
-   "bajada": "La visita se hizo con la Junta Vecinal y el grupo de Expresiones Culturales, que compartió una tarde de baile y caramelos con los chicos.",
-   "cuerpo": [
-    "Papá Noel continúa su recorrido por los barrios de Trelew y esta vez llegó al barrio Corradi, donde lo recibieron con entusiasmo los vecinos y, sobre todo, los más chicos.",
-    "La visita se realizó dentro del concurso \"Un rincón para recibir a Papá Noel\", en el que participó la Junta Vecinal de Corradi. Estuvo presente el grupo de Expresiones Culturales, que acompañó con baile, fotografías, caramelos y mucha diversión.",
-    "Desde el grupo destacaron el cariño con que fueron recibidos y agradecieron a los vecinos, a la comisión vecinal y especialmente a Mirta, Analía Almendra y Camila Sepúlveda por organizar el encuentro y mantener vivo el espíritu navideño en el barrio."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad en Trelew"
-  },
-  {
-   "id": "trelew-pirotecnia-navidad-pese-prohibicion",
-   "fecha": "2026-12-25T11:06:35-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: pese a la prohibición, hubo fuegos artificiales en distintos barrios en la medianoche de Navidad",
-   "bajada": "Vecinos de varios barrios registraron el cielo iluminado a las 00 del 25 de diciembre, aunque el uso de pirotecnia está prohibido en la ciudad.",
-   "cuerpo": [
-    "En la medianoche de Navidad, en distintos barrios de Trelew se usaron fuegos artificiales, a pesar de que días atrás se habían anunciado controles. Vecinos hicieron llegar videos donde se ve el cielo iluminado.",
-    "La Ordenanza Municipal 12056/14 prohíbe en la ciudad la tenencia, el acopio, la venta y el uso particular de pirotecnia y cohetería, y su incumplimiento puede derivar en multas y clausuras comerciales. A eso se suma el artículo 164 de la Ley provincial XV Nº 27, que sanciona a quienes tengan, transporten, comercialicen o utilicen estos elementos en espacios públicos o privados.",
-    "Entre las penas previstas figuran multas de hasta 12 unidades, seis días de trabajo comunitario y arresto de hasta tres días. Resta ver si antes de Año Nuevo se concretan los controles de Guardia Urbana, Inspecciones y Policía que fueron anunciados."
-   ],
-   "arte": "noche",
-   "tema": "Pirotecnia"
-  },
-  {
-   "id": "alerta-amarilla-vientos-chubut-viernes",
-   "fecha": "2026-12-25T10:06:37-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Alerta amarilla por vientos en Chubut: ráfagas de hasta 90 km/h y más de 100 en zonas puntuales",
-   "bajada": "El viento del oeste soplará con más fuerza desde la tarde de este viernes y recién empezará a ceder el sábado.",
-   "cuerpo": [
-    "Gran parte de Chubut, incluida Comodoro Rivadavia, está bajo alerta amarilla por vientos fuertes este viernes 25 de diciembre. Soplará del sector oeste con velocidades de entre 40 y 60 km/h y ráfagas que pueden llegar a 90 km/h, con valores mayores de manera local en la Meseta o la Costa. La mayor actividad se espera a partir de las 15.",
-    "En Comodoro el pronóstico indica una máxima de 22 °C y ráfagas de hasta 100 km/h durante la tarde. Con la noche habrá un leve alivio, aunque se mantendrán ráfagas cercanas a 90 km/h.",
-    "El sábado el viento irá cediendo de forma gradual: por la mañana todavía habrá ráfagas de hasta 90 km/h, que bajarán a unos 70 km/h y luego a alrededor de 60 km/h por la tarde.",
-    "Entre las recomendaciones están evitar salir, asegurar o retirar macetas, sillas y toldos, no refugiarse bajo marquesinas, carteles, árboles o postes, y conducir con precaución en la ciudad y en las rutas."
-   ],
-   "arte": "ciudad",
-   "tema": "Alerta por viento"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
