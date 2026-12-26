@@ -1,13 +1,102 @@
-{"notas":[
-{"id":"comodoro-viento-lunes-rafagas-100-kmh","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Viento","lugar":"lead",
-"titulo":"Comodoro espera ráfagas de más de 100 km/h desde el mediodía del lunes",
-"bajada":"Una masa de aire del oeste ingresará con fuerza y dejará una jornada muy ventosa en todo Chubut, con foco en la ciudad petrolera y sus alrededores.",
-"cuerpo":["Para el lunes se espera una máxima de 26º en Comodoro Rivadavia, con vientos del oeste de 45 a 65 km/h y ráfagas que superarán los 100 km/h. Por la noche, la temperatura bajará a 11º, con vientos del oeste-sudoeste de 40 a 55 km/h.","El viento continuará el martes en esa región, aunque con menor intensidad. Por la cercanía del Fin de Año, se recomienda extremar las precauciones con la pirotecnia y las quemas de pastizales, para evitar incendios avivados por las ráfagas.","En el Valle, el sábado seguirá con mucho viento del sur, una máxima de 24º y una mínima de 16º, con la intensidad bajando hacia el atardecer. El domingo habrá una tregua, con 32º y viento del oeste a 15 km/h. El lunes la máxima sería de 33º, pero con vientos fuertes que seguirán el martes, cuando la temperatura bajará."],
-"foto":"costa","arte":"ciudad","origen":"https://www.diariojornada.com.ar/429465/magazine/comodoro_espera_rafagas_de_mas_de_100_kmh"},
-{"id":"madryn-gp-inversiones-cierre-saneamiento","sec":"ultimas","ciudad":"Puerto Madryn","tema":"GP Inversiones","lugar":"lado",
-"titulo":"Puerto Madryn: la planta de GP Inversiones está en la etapa final de su cierre y se sanea el predio",
-"bajada":"El Municipio informó que el cierre definitivo será a fin de mes y que las últimas tareas pueden generar olores esporádicos, según el viento.",
-"cuerpo":["La Municipalidad de Puerto Madryn, a través de la Secretaría de Ecología y Protección Ambiental, informó que la planta de disposición de residuos industriales pesqueros de GP Inversiones S.R.L. transita la etapa final de su cierre, que se concretará a fin de diciembre. La planta ya no recibe residuos: los que antes llegaban allí se disponen en un predio habilitado sobre la Ruta Provincial Nº 4, km 13,5.","Las tareas actuales son solo de saneamiento y remediación: remoción, tapado, compactación y nivelación del terreno, cierre de lagunas de evaporación y cuencos, y retiro de las últimas estructuras. Al mover ese material pueden liberarse olores que, explicaron desde el Municipio, son «esporádicos, acotados y controlados», y que se perciban o no depende del viento.","El Municipio aseguró que no permitirá que la empresa se retire sin dejar el predio completamente saneado, para no dejar un pasivo ambiental permanente. El área de Control Ambiental hace un seguimiento con inspecciones: en la constatación del 30 de noviembre se verificó un avance cercano al 85% de los trabajos."],
-"foto":"limpieza","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"mar","origen":"https://www.elchubut.com.ar/puerto-madryn/2026-12-25-19-55-0-gp-inversiones-entra-en-la-recta-final-de-su-cierre-la-municipalidad-exige-el-saneamiento-total-del-predio"}
-],
-"descartadas":["https://www.diariojornada.com.ar/429466/policiales/pirotecnia_cero_secuestran_dos_poderosos_petardos","https://www.elchubut.com.ar/deportes/2026-12-25-19-59-0-las-cuatro-franquicias-argentinas-confirmaron-sus-planteles-para-el-2027","https://www.elchubut.com.ar/deportes/2026-12-25-19-59-0-independiente-presento-a-gustavo-alvarez-como-nuevo-dt","https://www.elchubut.com.ar/puerto-madryn/2026-12-25-19-55-0-a-pesar-de-la-prohibicion-la-pirotecnia-se-hizo-sentir-con-fuerza-en-navidad","https://www.eldiarioweb.com/2026/12/puerto-madryn-5-162-autos-usados-cambiaron-de-dueno-en-un-ano/","https://www.eldiarioweb.com/2026/12/si-eeuu-interviene-cuba-sera-libre/"]}
+{
+ "notas": [
+  {
+   "id": "trelew-romeo-pirotecnia-controles-insuficientes",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Pirotecnia",
+   "titulo": "Trelew: el Municipio admitió que los controles contra la pirotecnia no alcanzaron en Nochebuena",
+   "bajada": "El secretario de Gobierno, Mario Romeo, reconoció que, pese al operativo previo, en la ciudad se escucharon muchas detonaciones.",
+   "cuerpo": [
+    "El secretario de Gobierno de Trelew, Mario Romeo, reconoció que los operativos para frenar el uso de pirotecnia durante la Nochebuena resultaron insuficientes: a pesar del despliegue previo, en la ciudad se escucharon numerosas detonaciones.",
+    "Romeo explicó que el Municipio trabajó junto al área de Explosivos de la Policía para detectar la venta ilegal en comercios y otros puntos de expendio. Aclaró, sin embargo, que actuar en domicilios particulares o en lugares que no funcionan como comercios es complejo, porque requiere procedimientos judiciales y órdenes de allanamiento.",
+    "El funcionario detalló además que Bomberos realizó cuatro intervenciones durante la noche, sin personas lesionadas. Subrayó que la prevención no depende solo de los controles, sino de la responsabilidad de quienes compran y usan estos productos, por los riesgos para la salud, para las personas con sensibilidad auditiva y para los animales."
+   ],
+   "foto": "policia",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-10.jpg",
+   "origen": "https://www.diariojornada.com.ar/429469/politica/el_municipio_admitio_que_los_controles_no_alcanzaron_en_navidad"
+  },
+  {
+   "id": "valenzuela-primer-refuerzo-madryn",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Club Madryn",
+   "titulo": "Fernando Valenzuela, delantero con pasado en Portugal y México, es el primer refuerzo de Madryn",
+   "bajada": "El santiagueño de 29 años, que llega desde Querétaro, fue confirmado para jugar en Primera.",
+   "cuerpo": [
+    "El delantero santiagueño Carlos Fernando Valenzuela, nacido el 22 de abril de 1997, fue confirmado como el primer refuerzo de Madryn para jugar en Primera. Llega desde Querétaro, de México, y tiene pasos por el fútbol argentino, Portugal y México.",
+    "Se formó en las inferiores de Racing Club, pero no llegó a debutar en el primer equipo. Su estreno profesional fue en 2016 en Nueva Chicago, en la Primera B Nacional, y luego se destacó en Barracas Central: en la temporada 2018/19 convirtió 20 goles en 37 partidos y fue parte del campeón de la Primera B. Más tarde integró el plantel del histórico ascenso a Primera División y se despidió con 29 goles en 107 presentaciones.",
+    "En 2020 pasó a préstamo al Famalicão de Portugal, donde marcó tres goles en 26 partidos, y en 2023 comenzó su etapa en México, en Tijuana. Con la Selección Argentina Sub 23 ganó la medalla de oro en los Juegos Panamericanos de Lima 2019, con cuatro goles, uno de ellos en la final ante Honduras, y también integró el plantel que jugó los Juegos Olímpicos de Tokio 2020."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-9-30-0-fernando-valenzuela-un-delantero-con-recorrido-internacional-primer-refuerzo-de-madryn"
+  },
+  {
+   "id": "rawson-incendio-quincho-covira-navidad",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Incendios",
+   "titulo": "Rawson: se incendió un quincho en el barrio Covira durante el mediodía de Navidad",
+   "bajada": "Dos dotaciones de Bomberos Voluntarios sofocaron el fuego y no hubo personas lesionadas.",
+   "cuerpo": [
+    "Un incendio se registró pasado el mediodía del viernes 25 de diciembre en una vivienda del barrio Covira de Rawson. El fuego se originó en un quincho ubicado en la parte posterior del inmueble y provocó daños materiales menores.",
+    "Intervinieron dos dotaciones de Bomberos Voluntarios de Rawson, a cargo del oficial ayudante Gustavo Muñoz. Desde el cuartel informaron que el foco pudo controlarse gracias a la rápida reacción inicial de los propietarios y al trabajo de los bomberos, que lograron extinguir las llamas.",
+    "Del operativo también participaron el jefe y el segundo jefe del Cuerpo Activo, quienes realizaron el relevamiento correspondiente. No se registraron personas heridas."
+   ],
+   "foto": "bomberos",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-26-9-36-0-se-incendio-una-vivienda-en-rawson-durante-la-navidad-intervinieron-dos-dotaciones-de-bomberos"
+  },
+  {
+   "id": "madryn-mar-llego-rambla-pleamar",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Clima y mareas",
+   "titulo": "Puerto Madryn: el mar llegó casi hasta el borde de la rambla en la mañana del sábado",
+   "bajada": "La pleamar elevada y los fuertes vientos de las últimas horas explicarían la postal en la costa céntrica.",
+   "cuerpo": [
+    "El mar llegó hasta el borde de la rambla céntrica de Puerto Madryn en la mañana de este sábado. El agua avanzó sobre la costa hasta quedar muy cerca del paseo y la imagen llamó la atención de quienes pasaron por el lugar.",
+    "Según las tablas de mareas, la pleamar estaba prevista para las 9.16, con una altura estimada de 5,41 metros. Es un registro elevado, aunque no alcanza por sí solo para hablar de una marea extraordinaria.",
+    "La situación se da además después de un viernes y un sábado con fuertes vientos en el extremo norte de Chubut, que pueden modificar el comportamiento del mar según su intensidad y dirección. La cercanía del agua podría responder entonces a la combinación de una pleamar alta y las condiciones meteorológicas."
+   ],
+   "foto": "mar",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-8.jpg",
+   "origen": "https://canal12web.com/el-mar-llego-casi-hasta-la-rambla-de-madryn-y-sorprendio-a-quienes-pasaban-por-la-costa/"
+  },
+  {
+   "id": "congreso-extraordinarias-febrero-acuerdo-eeuu-malvinas",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "tema": "Congreso",
+   "titulo": "El Congreso retomará en febrero con el acuerdo comercial con EE.UU. y la ley Malvinas en agenda",
+   "bajada": "El Gobierno impulsará una segunda convocatoria a sesiones extraordinarias para asegurar leyes consideradas estratégicas.",
+   "cuerpo": [
+    "El acuerdo comercial con Estados Unidos y la ley de Defensa de la Soberanía, conocida como ley Malvinas, concentrarán la agenda del Congreso en febrero, durante la segunda convocatoria a sesiones extraordinarias que impulsará el Gobierno nacional. El temario se completará con acuerdos de jueces y el proyecto de Inversiones Relevantes, del senador radical Eduardo Vischi.",
+    "El Parlamento vuelve tras el receso de enero, después de que el oficialismo sancionara buena parte del paquete inicial, entre ellas la reforma electoral y el Presupuesto 2027. Sufrió un traspié con el Acuerdo de Comercio e Inversión Recíprocos (ARTI), cuya sesión fue vaciada por los bloques dialoguistas.",
+    "La Casa Rosada priorizará ese acuerdo, que otorga a la Argentina el estatus de Nación Más Favorecida para 1.675 posiciones arancelarias y habilita la exportación de 100.000 toneladas de carne vacuna, cuyo esquema vigente vence el 31 de diciembre. A cambio, el país eliminará aranceles en 221 posiciones.",
+    "El otro eje será la ley Malvinas, que obtuvo media sanción en Diputados el 17 de diciembre por 138 votos contra 110 y aguarda su tratamiento en el Senado."
+   ],
+   "foto": null,
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/sesiones-extraordinarias-febrero-acuerdo-eeuu-ley-malvinas-congreso.html"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/429470/magazine/el_rio_paraguay_batio_un_record_en_932_metros_y_hay_10000_evacuados",
+  "https://www.diariojornada.com.ar/429467/economia/un_juez_rechazo_prohibir_tasas_municipales_en_la_boleta_de_luz",
+  "https://www.diariojornada.com.ar/429468/politica/el_66_de_los_argentinos_esta_insatisfecho_con_el_rumbo_del_pais",
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-33-0-torres-compartio-un-saludo-navideno-y-de-ano-nuevo-para-todos-los-chubutenses",
+  "https://www.elchubut.com.ar/regionales/2026-12-25-20-21-0-provincia-recuerda-convocatoria-abierta-para-convertir-proyectos-cientificos-en-biotecnologicos",
+  "https://www.eldiarioweb.com/2026/12/vacaciones-de-verano-2027-vuelos-baratos-y-pasajes-en-micro-lideran-las-busquedas-de-viajes-en-argentina/",
+  "https://www.eldiarioweb.com/2026/12/un-juez-federal-declaro-inconstitucional-la-resolucion-que-prohibe-incluir-tasas-municipales-en-las-facturas-de-servicios/",
+  "https://canal12web.com/hasta-cuando-seguira-el-viento-en-puerto-madryn-y-el-valle/",
+  "https://cholilaonline.ar/2026/12/comodoro-26-grados-sabado-domingo-lunes-rafagas-87-kmh.html",
+  "https://cholilaonline.ar/2026/12/fin-tregua-navidad-rusia-bombardear-kiev-muerto-13-heridos.html",
+  "https://cholilaonline.ar/2026/12/dolar-cotizacion-sabado-feriado-giro-fmi-swap-china.html"
+ ]
+}
