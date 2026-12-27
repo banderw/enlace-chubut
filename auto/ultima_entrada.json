@@ -1,46 +1,53 @@
 {
  "notas": [
   {
-   "id": "lucas-valle-tc-2027-fispa-corse",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Turismo Carretera",
-   "titulo": "TC: el rawsense Lucas Valle correrá en 2027 en el equipo del campeón Julián Santero",
-   "bajada": "El piloto de 34 años fue confirmado por el Fispa Corse Ambrogio Racing para manejar el tercer BMW del equipo en el Turismo Carretera.",
+   "id": "agrupacion-desocupados-pesca-chubut",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Empleo pesquero",
+   "titulo": "Trabajadores desocupados de la pesca formaron una agrupación en Puerto Madryn",
+   "bajada": "Con el lema «Trabajo, dignidad y futuro», la nueva organización pide que la falta de empleo en el sector pesquero sea un tema de agenda provincial.",
    "cuerpo": [
-    "Lucas Valle, oriundo de Rawson, se incorporará la próxima temporada al Fispa Corse Ambrogio Racing. Compartirá estructura con el flamante campeón Julián Santero y con Rodrigo Lugón.",
-    "Valle debutó este año en el TC con un Dodge atendido por su propia estructura, el RV Racing. Durante la temporada cambió de marca y pasó a un Chevrolet, con el que logró su mejor resultado: un cuarto puesto en el Desafío de las Estrellas, disputado en San Juan.",
-    "El estreno del nuevo proyecto será en la fecha inaugural del campeonato 2027, prevista para el 13 y 14 de febrero en el autódromo de Rosario."
+    "Se presentó en Puerto Madryn la Agrupación de Trabajadores Desocupados de la Pesca de Chubut, un espacio que busca representar a quienes hoy están sin empleo en la actividad, dar visibilidad a la situación de sus familias y lograr que los desocupados participen de las discusiones sobre el rumbo de la industria.",
+    "Sus integrantes son trabajadores que conocen las plantas por dentro y la exigencia que implica procesar productos del mar. Desde esa experiencia plantean la necesidad de contar con un ámbito propio para organizarse y canalizar las demandas de quienes quieren volver a trabajar en el sector.",
+    "La agrupación busca diálogo con las autoridades y con los distintos actores ligados a la pesca, además de darse a conocer ante la sociedad, los medios y las instituciones públicas.",
+    "«Consideramos fundamental que la problemática de los trabajadores desocupados forme parte de la agenda pública provincial», sostuvo la organización en un comunicado. Y agregó: «La pesca no es solamente una actividad económica: detrás de ella existen trabajadores, familias y comunidades que necesitan oportunidades»."
    ],
-   "foto": "automovilismo",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-26-22-5-0-tc-lucas-valle-correra-en-el-equipo-campeon-en-2027"
+   "foto": "puerto",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "arte": "mar",
+   "lugar": "lead",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-49-0-trabajadores-desocupados-de-la-pesca-de-chubut-formaron-su-propia-agrupacion"
   },
   {
-   "id": "deportivo-madryn-primer-refuerzo-valenzuela",
+   "id": "destino-madryn-10-anios-70k",
    "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Deportivo Madryn presentó a Carlos Valenzuela como su primer refuerzo para jugar en Primera",
-   "bajada": "El extremo de 29 años llega desde el Querétaro de México y es la primera incorporación del club aurinegro de cara a la próxima temporada.",
+   "tema": "Destino Madryn",
+   "titulo": "Destino Madryn celebra sus 10 años con una nueva distancia de 70 kilómetros",
+   "bajada": "La Carrera de Aventura se correrá el 5 de septiembre de 2027 y lanzó una promoción de 40% de descuento para los primeros 100 cupos.",
    "cuerpo": [
-    "Deportivo Madryn comenzó a armar su plantel y confirmó la llegada de Carlos Fernando Valenzuela, extremo de 29 años que viene del Querétaro de México.",
-    "Valenzuela se formó en las divisiones inferiores de Racing Club y debutó como profesional en Nueva Chicago en 2016, cuando fue cedido para jugar en la Primera B Nacional. En esa etapa disputó 13 partidos y marcó un gol.",
-    "Pasó además por distintos países y categorías del fútbol profesional."
+    "Destino Madryn lanzó la promoción para la edición especial por los 10 años de su Carrera de Aventura. La novedad es una nueva distancia de 70 kilómetros, la más larga de la carrera de trail más convocante de la Patagonia. Completan la grilla los recorridos de 50, 35, 25, 15 y 6 kilómetros.",
+    "La promoción de lanzamiento tiene un 40% de descuento en todas las distancias y estará vigente hasta alcanzar los 100 cupos. Según informaron, ya hay varias personas que confirmaron su participación.",
+    "La largada será el 5 de septiembre de 2027. Los 70 K saldrán a las 3.30 desde el centro de la ciudad hasta la Estancia San Guillermo, con un tiempo total estimado de 13 horas. Las demás distancias partirán desde la estancia: a las 5.30 los 50 K, a las 7.30 los 35 K, a las 8 los 25 K, a las 9.15 los 15 K y a las 9.45 los 6 K. Las categorías se dividen cada cinco años."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.eldiarioweb.com/2026/12/deportivo-madryn-confirma-su-primer-refuerzo-para-jugar-en-primera/"
+   "foto": "running",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.png",
+   "arte": "meseta",
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-46-0-destino-madryn-lanzo-promociones-para-su-10-edicion"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-3-0-comenzo-oficialmente-el-ciclo-de-gustavo-alvarez-en-independiente",
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-2-0-boca-rechazo-una-oferta-por-zalazar-y-lo-prestara-a-atletico-tucuman",
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-1-0-marchesin-jugara-en-estudiantes",
-  "https://www.eldiarioweb.com/2026/12/karina-milei-viaja-a-corrientes-por-las-inundaciones/",
-  "https://www.eldiarioweb.com/2026/12/del-barrio-inta-al-colon-un-sueno-cumplido-a-traves-de-la-musica/",
-  "https://cholilaonline.ar/2026/12/empleos-2027-ia-aplicada-contratacion.html"
+  "https://www.adnsur.com.ar/nam/salpicon-de-langostinos--la-receta-perfecta-para-compartir-en-las-fiestas_a6b2e31ed280f748726d41711",
+  "https://www.adnsur.com.ar/nam/-tu-sangria-sale-aguada--la-proporcion-justa-y-el-almibar-que-le-da-cuerpo_a6b2e31f8280f748726d417f6",
+  "https://www.adnsur.com.ar/nam/vasitos-de-tarta-de-la-abuela-para-el-postre-de-los-dias-de-calor_a6b2e31e8280f748726d416ae",
+  "https://www.adnsur.com.ar/nam/hambagu--la-hamburguesa-japonesa-que-se-come-sin-pan-y-bien-jugosa_a6b2e31d1280f748726d41248",
+  "https://www.elchubut.com.ar/deportes/2026-12-26-22-0-0-river-enfrentara-a-penarol-en-un-amistoso-de-pretemporada",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-47-0-marea-extraordinaria-el-agua-alcanzo-los-paradores",
+  "https://www.eldiarioweb.com/2026/12/aguinaldo-como-administrarlo-para-cerrar-el-ano-en-orden/",
+  "https://www.eldiarioweb.com/2026/12/comercio-exterior-estados-unidos-desplazo-a-china-como-principal-destino-de-las-exportaciones-argentinas-en-2026/",
+  "https://www.eldiarioweb.com/2026/12/arca-devuelve-una-cuota-a-monotributistas-en-2027-requisitos-y-como-cobrarla/",
+  "https://canal12web.com/gimnasia-de-comodoro-el-espejo-patagonico-de-un-ascenso-historico-a-conquistar-la-liga-nacional/"
  ]
 }

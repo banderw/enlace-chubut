@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "destino-madryn-10-anios-70k",
+   "fecha": "2026-12-27T09:06:52-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Destino Madryn celebra sus 10 años con una nueva distancia de 70 kilómetros",
+   "bajada": "La Carrera de Aventura se correrá el 5 de septiembre de 2027 y lanzó una promoción de 40% de descuento para los primeros 100 cupos.",
+   "cuerpo": [
+    "Destino Madryn lanzó la promoción para la edición especial por los 10 años de su Carrera de Aventura. La novedad es una nueva distancia de 70 kilómetros, la más larga de la carrera de trail más convocante de la Patagonia. Completan la grilla los recorridos de 50, 35, 25, 15 y 6 kilómetros.",
+    "La promoción de lanzamiento tiene un 40% de descuento en todas las distancias y estará vigente hasta alcanzar los 100 cupos. Según informaron, ya hay varias personas que confirmaron su participación.",
+    "La largada será el 5 de septiembre de 2027. Los 70 K saldrán a las 3.30 desde el centro de la ciudad hasta la Estancia San Guillermo, con un tiempo total estimado de 13 horas. Las demás distancias partirán desde la estancia: a las 5.30 los 50 K, a las 7.30 los 35 K, a las 8 los 25 K, a las 9.15 los 15 K y a las 9.45 los 6 K. Las categorías se dividen cada cinco años."
+   ],
+   "arte": "meseta",
+   "tema": "Destino Madryn",
+   "lugar": "lado"
+  },
+  {
+   "id": "agrupacion-desocupados-pesca-chubut",
+   "fecha": "2026-12-27T09:06:51-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Trabajadores desocupados de la pesca formaron una agrupación en Puerto Madryn",
+   "bajada": "Con el lema «Trabajo, dignidad y futuro», la nueva organización pide que la falta de empleo en el sector pesquero sea un tema de agenda provincial.",
+   "cuerpo": [
+    "Se presentó en Puerto Madryn la Agrupación de Trabajadores Desocupados de la Pesca de Chubut, un espacio que busca representar a quienes hoy están sin empleo en la actividad, dar visibilidad a la situación de sus familias y lograr que los desocupados participen de las discusiones sobre el rumbo de la industria.",
+    "Sus integrantes son trabajadores que conocen las plantas por dentro y la exigencia que implica procesar productos del mar. Desde esa experiencia plantean la necesidad de contar con un ámbito propio para organizarse y canalizar las demandas de quienes quieren volver a trabajar en el sector.",
+    "La agrupación busca diálogo con las autoridades y con los distintos actores ligados a la pesca, además de darse a conocer ante la sociedad, los medios y las instituciones públicas.",
+    "«Consideramos fundamental que la problemática de los trabajadores desocupados forme parte de la agenda pública provincial», sostuvo la organización en un comunicado. Y agregó: «La pesca no es solamente una actividad económica: detrás de ella existen trabajadores, familias y comunidades que necesitan oportunidades»."
+   ],
+   "arte": "mar",
+   "tema": "Empleo pesquero",
+   "lugar": "lead"
+  },
+  {
    "id": "deportivo-madryn-primer-refuerzo-valenzuela",
    "fecha": "2026-12-27T08:06:39-03:00",
    "sec": "deportes",
@@ -151,8 +184,7 @@
     "Las autoridades recordaron que las quemas a cielo abierto están prohibidas en las zonas urbanas y de interfase de Esquel por la Ordenanza Municipal 109/16, y que cualquier excepción debe pedirse por escrito a la Secretaría de Ambiente y contar con autorización previa."
    ],
    "arte": "humo",
-   "tema": "Incendios",
-   "lugar": "lado"
+   "tema": "Incendios"
   },
   {
    "id": "trelew-escuela-164-intento-robo",
@@ -167,8 +199,7 @@
     "El episodio genera preocupación porque el establecimiento había sufrido hace poco más de un mes un importante robo, en el que se llevaron principalmente alimentos destinados a los alumnos. Aquel hecho nunca fue esclarecido."
    ],
    "arte": "escuela",
-   "tema": "Robos en escuelas",
-   "lugar": "lead"
+   "tema": "Robos en escuelas"
   },
   {
    "id": "esquel-cooperadora-hospital-balance",
@@ -1332,37 +1363,6 @@
    ],
    "arte": "cancha",
    "tema": "Gaiman FC"
-  },
-  {
-   "id": "rawson-liga-newcom-final-clausura",
-   "fecha": "2026-12-25T18:06:50-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: la Liga de Newcom cerró el Clausura con una final y un año de crecimiento",
-   "bajada": "Participó el intendente Damián Biss. La liga se formó a comienzos de 2026 para ordenar el avance de la disciplina.",
-   "cuerpo": [
-    "La final del Torneo Clausura de la Liga Newcom Rawson cerró el año de la disciplina en la capital. Estuvieron el intendente Damián Biss, el concejal Juan Flores Revillot, el secretario de Ambiente y Desarrollo Sustentable, Miguel Larrauri, y el director general de Deportes, Andrés Maidana.",
-    "Desde Deportes destacaron el crecimiento de la liga, formada a comienzos de 2026 para organizar el desarrollo que venía mostrando el newcom en la ciudad.",
-    "Hoy participan equipos como Toninas, Rawson Cap, Unión Beach, Pioneros, Flota Amarilla, Sanra y Amor y Paz, además de invitados de Trelew.",
-    "Valoraron que la disciplina promueve la vida activa, la integración social y el bienestar de los vecinos."
-   ],
-   "arte": "cancha",
-   "tema": "Newcom"
-  },
-  {
-   "id": "comodoro-nino-lesion-ocular-pirotecnia",
-   "fecha": "2026-12-25T18:06:49-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: un niño sufrió una lesión ocular por pirotecnia y el Hospital Regional pidió evitarla",
-   "bajada": "Ocurrió la mañana de Navidad. El hospital pidió no usar artificios en las fiestas de Año Nuevo.",
-   "cuerpo": [
-    "El Hospital Regional de Comodoro Rivadavia atendió durante la mañana del 25 de diciembre a un niño con una lesión ocular provocada por pirotecnia. No se informó su edad, la gravedad del cuadro ni su evolución.",
-    "Según el parte del hospital, la Guardia de Adultos concentró consultas por dolores abdominales, crisis nerviosas y lesiones leves de distintas causas.",
-    "De cara a los festejos de fin de año, el centro asistencial reiteró el pedido de evitar la pirotecnia, en especial con niñas y niños presentes, y detalló pautas básicas ante un accidente."
-   ],
-   "arte": "ciudad",
-   "tema": "Pirotecnia"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
