@@ -1,53 +1,34 @@
 {
  "notas": [
   {
-   "id": "agrupacion-desocupados-pesca-chubut",
-   "sec": "politica",
+   "id": "muestra-galesa-zimmermann-esquel-2027",
+   "sec": "ultimas",
    "ciudad": "Puerto Madryn",
-   "tema": "Empleo pesquero",
-   "titulo": "Trabajadores desocupados de la pesca formaron una agrupación en Puerto Madryn",
-   "bajada": "Con el lema «Trabajo, dignidad y futuro», la nueva organización pide que la falta de empleo en el sector pesquero sea un tema de agenda provincial.",
+   "tema": "Cultura galesa",
+   "titulo": "La muestra «Aún estamos aquí» sobre los galeses de la Patagonia cerró su gira por nueve ciudades de Chubut",
+   "bajada": "La exposición fotográfica de la Asociación Cultural Galesa de Puerto Madryn terminó su recorrido de 2026 y en febrero llegará a Esquel.",
    "cuerpo": [
-    "Se presentó en Puerto Madryn la Agrupación de Trabajadores Desocupados de la Pesca de Chubut, un espacio que busca representar a quienes hoy están sin empleo en la actividad, dar visibilidad a la situación de sus familias y lograr que los desocupados participen de las discusiones sobre el rumbo de la industria.",
-    "Sus integrantes son trabajadores que conocen las plantas por dentro y la exigencia que implica procesar productos del mar. Desde esa experiencia plantean la necesidad de contar con un ámbito propio para organizarse y canalizar las demandas de quienes quieren volver a trabajar en el sector.",
-    "La agrupación busca diálogo con las autoridades y con los distintos actores ligados a la pesca, además de darse a conocer ante la sociedad, los medios y las instituciones públicas.",
-    "«Consideramos fundamental que la problemática de los trabajadores desocupados forme parte de la agenda pública provincial», sostuvo la organización en un comunicado. Y agregó: «La pesca no es solamente una actividad económica: detrás de ella existen trabajadores, familias y comunidades que necesitan oportunidades»."
+    "La muestra fotográfica «Aún estamos aquí. Galeses en la Patagonia Argentina. Un siglo y medio de historia», de la Asociación Cultural Galesa de Puerto Madryn, culminó su recorrido de 2026 tras pasar por nueve localidades chubutenses: Rawson, Trevelin, Comodoro Rivadavia, Sarmiento, Puerto Madryn, Gaiman, Trelew, Dolavon y 28 de Julio.",
+    "Las 29 fotografías en blanco y negro, del fotógrafo argentino Marcos Zimmermann, retratan la vida cotidiana actual de la colonia galesa y se organizan en series de paisajes, retratos, vida cotidiana y símbolos. Fueron tomadas en 2015 por encargo de la Embajada Argentina en el Reino Unido y se exhibieron en el Parlamento Británico, en Londres, y en el Senado Galés, en Cardiff, durante las celebraciones por los 150 años de la llegada de los colonos.",
+    "En 2027 la muestra se instalará en Esquel, en el Centro Cultural Melipal, entre el 5 y el 28 de febrero, en coincidencia con el aniversario de la ciudad. La Asociación también editó un libro trilingüe con las imágenes expuestas y otras 30 fotografías, presentado en octubre de 2025 en el Ecocentro Puerto Madryn con la presencia de Zimmermann."
    ],
-   "foto": "puerto",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "mar",
-   "lugar": "lead",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-49-0-trabajadores-desocupados-de-la-pesca-de-chubut-formaron-su-propia-agrupacion"
-  },
-  {
-   "id": "destino-madryn-10-anios-70k",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Destino Madryn",
-   "titulo": "Destino Madryn celebra sus 10 años con una nueva distancia de 70 kilómetros",
-   "bajada": "La Carrera de Aventura se correrá el 5 de septiembre de 2027 y lanzó una promoción de 40% de descuento para los primeros 100 cupos.",
-   "cuerpo": [
-    "Destino Madryn lanzó la promoción para la edición especial por los 10 años de su Carrera de Aventura. La novedad es una nueva distancia de 70 kilómetros, la más larga de la carrera de trail más convocante de la Patagonia. Completan la grilla los recorridos de 50, 35, 25, 15 y 6 kilómetros.",
-    "La promoción de lanzamiento tiene un 40% de descuento en todas las distancias y estará vigente hasta alcanzar los 100 cupos. Según informaron, ya hay varias personas que confirmaron su participación.",
-    "La largada será el 5 de septiembre de 2027. Los 70 K saldrán a las 3.30 desde el centro de la ciudad hasta la Estancia San Guillermo, con un tiempo total estimado de 13 horas. Las demás distancias partirán desde la estancia: a las 5.30 los 50 K, a las 7.30 los 35 K, a las 8 los 25 K, a las 9.15 los 15 K y a las 9.45 los 6 K. Las categorías se dividen cada cinco años."
-   ],
-   "foto": "running",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.png",
-   "arte": "meseta",
-   "lugar": "lado",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-46-0-destino-madryn-lanzo-promociones-para-su-10-edicion"
+   "foto": "escenario",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-44-0-muestra-fotografica-de-la-asociacion-galesa-recorrio-9-ciudades-de-chubut"
   }
  ],
  "descartadas": [
-  "https://www.adnsur.com.ar/nam/salpicon-de-langostinos--la-receta-perfecta-para-compartir-en-las-fiestas_a6b2e31ed280f748726d41711",
-  "https://www.adnsur.com.ar/nam/-tu-sangria-sale-aguada--la-proporcion-justa-y-el-almibar-que-le-da-cuerpo_a6b2e31f8280f748726d417f6",
-  "https://www.adnsur.com.ar/nam/vasitos-de-tarta-de-la-abuela-para-el-postre-de-los-dias-de-calor_a6b2e31e8280f748726d416ae",
-  "https://www.adnsur.com.ar/nam/hambagu--la-hamburguesa-japonesa-que-se-come-sin-pan-y-bien-jugosa_a6b2e31d1280f748726d41248",
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-0-0-river-enfrentara-a-penarol-en-un-amistoso-de-pretemporada",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-47-0-marea-extraordinaria-el-agua-alcanzo-los-paradores",
-  "https://www.eldiarioweb.com/2026/12/aguinaldo-como-administrarlo-para-cerrar-el-ano-en-orden/",
-  "https://www.eldiarioweb.com/2026/12/comercio-exterior-estados-unidos-desplazo-a-china-como-principal-destino-de-las-exportaciones-argentinas-en-2026/",
-  "https://www.eldiarioweb.com/2026/12/arca-devuelve-una-cuota-a-monotributistas-en-2027-requisitos-y-como-cobrarla/",
-  "https://canal12web.com/gimnasia-de-comodoro-el-espejo-patagonico-de-un-ascenso-historico-a-conquistar-la-liga-nacional/"
+  "https://www.diariojornada.com.ar/429501/policiales/lo_sorprendieron_dentro_de_un_local_robandose_7_calzoncillos",
+  "https://www.adnsur.com.ar/nam/cinco-tartaletas-con-tapas-de-empanada-para-el-picoteo-de-fin-de-ano_a6b2e3203280f748726d41b39",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-41-0-maximo-se-sumo-a-la-campana-de-recoleccion-de-tapitas",
+  "https://www.elchubut.com.ar/deportes/2026-12-26-20-58-0-fernando-valenzuela-un-delantero-con-recorrido-internacional-primer-refuerzo-de-madryn",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-20-57-0-rompen-un-vidrio-en-el-centro-tecnologico-pesquero-aunque-no-detectan-robo",
+  "https://www.eldiarioweb.com/2026/12/un-gato-andino-y-un-elefante-marino-dos-historias-que-marcaron-la-conservacion-en-2026/",
+  "https://www.eldiarioweb.com/2026/12/ee-uu-desvia-vuelos-hacia-miami-y-despliega-aviones-cisterna-cerca-de-cuba/",
+  "https://canal12web.com/inundaciones-en-corrientes-karina-milei-viaja-con-una-comitiva-nacional-mientras-hay-2-000-evacuados/",
+  "https://canal12web.com/el-indec-publica-los-datos-de-ventas-de-supermercados-mayoristas-y-shoppings/",
+  "https://cholilaonline.ar/2026/12/rawson-ninos-de-6-a-12-anos-pueden-inscribirse-a-la-colonia-municipal-de-verano-2027.html",
+  "https://cholilaonline.ar/2026/12/milei-encabeza-ascensos-clave-de-las-fuerzas-federales-en-rosada.html"
  ]
 }
