@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "lancha-transparente-puerto-piramides",
+   "fecha": "2026-12-27T13:07:10-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Pirámides",
+   "titulo": "Habilitaron una lancha transparente para avistajes en Puerto Pirámides",
+   "bajada": "La embarcación, de policarbonato y con capacidad para 12 pasajeros, ya fue aprobada para navegar y haría sus primeras salidas este verano.",
+   "cuerpo": [
+    "Una embarcación totalmente transparente, que permite mirar hacia el fondo y los costados, obtuvo la habilitación para navegar en Puerto Pirámides. Fabricada en China con policarbonato de alto impacto, lleva hasta 12 pasajeros y fue presentada por el capitán «Pinino» Orri.",
+    "Como sus materiales eran novedosos, debió pasar ensayos en laboratorios argentinos avalados para cumplir con la Prefectura Naval Argentina. «Por suerte dio todo como tenía que dar y hoy ya está habilitada para navegar», celebró Orri. Falta el visto bueno definitivo del Ministerio de Turismo y Áreas Protegidas de Chubut.",
+    "Antes de recibir turistas habrá un proceso de familiarización del personal. Las primeras pruebas serían este verano en salidas puntuales, como avistajes de delfines, y a mediano plazo se sumaría como servicio exclusivo en la próxima temporada de ballenas.",
+    "Orri pidió cuidar el policarbonato: evitar subir con arena en los pies, ropa con tachas o llaveros. Además, dijo que la última temporada tuvo menos visitantes, aunque se cerró «airosamente», y que las ballenas parecen llegar antes y quedarse más tiempo."
+   ],
+   "arte": "mar",
+   "tema": "Turismo Madryn"
+  },
+  {
+   "id": "pirotecnia-navidad-incendios-mascotas-perdidas",
+   "fecha": "2026-12-27T13:07:09-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "La pirotecnia de Navidad dejó incendios de pastizales y mascotas perdidas en Chubut",
+   "bajada": "Bomberos informaron más de diez focos casi simultáneos en Comodoro, cuatro intervenciones en Trelew y animales que escaparon por el ruido.",
+   "cuerpo": [
+    "El uso de pirotecnia en los festejos de Navidad tuvo consecuencias en varias localidades de Chubut: incendios de pastizales, trabajo extra para los bomberos y numerosas mascotas que se escaparon de sus casas asustadas por las detonaciones.",
+    "El presidente de la Federación Chubutense de Bomberos Voluntarios, Rubén Oliva, explicó que en Comodoro Rivadavia se registraron más de diez focos casi en simultáneo, sobre todo en pastizales, atribuibles a la pirotecnia. «Por los reportes que me pasaron de Comodoro, sí hubo bastante actividad», indicó, y consideró que la situación pudo ser mucho peor. Los bomberos trabajaron durante el 24 y el 25 de diciembre. También hubo actividad en Puerto Madryn y en algunos sectores de la cordillera, aunque bastante menor; en Trevelin la jornada fue «muchísimo más tranquila».",
+    "El jefe del cuartel de Trelew, Cristian Otero, señaló que en esa ciudad se usó mucha más pirotecnia que la Navidad anterior. El cuartel tuvo cuatro intervenciones por incendios en baldíos y terrenos descampados.",
+    "Ambos jefes reclamaron más conciencia sobre los riesgos de la pirotecnia y alertaron por el peligro de nuevos incendios y por los animales extraviados."
+   ],
+   "arte": "humo",
+   "tema": "Pirotecnia"
+  },
+  {
+   "id": "virginia-guevara-metropolitan-opera",
+   "fecha": "2026-12-27T13:07:08-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "La soprano comodorense Virginia Guevara competirá en las semifinales del Metropolitan Opera",
+   "bajada": "La artista ganó la instancia regional de Sudamérica y el 14 de marzo de 2027 cantará en Nueva York, en el certamen Laffont del Metropolitan Opera.",
+   "cuerpo": [
+    "Virginia Guevara, soprano lírica nacida en Comodoro Rivadavia, representará a Sudamérica en las semifinales del concurso Eric and Dominique Laffont, organizado por el Metropolitan Opera de Nueva York. Obtuvo el primer premio en la instancia regional disputada en Santiago de Chile, a la que había llegado tras clasificar en la etapa argentina.",
+    "La semifinal será el 14 de marzo de 2027 en Estados Unidos, ante referentes de la industria operística internacional, en una competencia pensada para descubrir nuevas voces. «Hoy represento a toda Sudamérica en la semifinal. Es un hito histórico porque es la primera vez que compito en una competencia de esta magnitud», explicó la artista.",
+    "Formada en el Teatro Colón, debutó allí en 2024 con el rol de Chiquita en «Aurora», de Héctor Panizza, y en 2026 integró Ópera Estudio del Colón tras obtener el segundo premio en el Concurso Internacional de Ópera Cangemi. En agosto protagonizó «Lucia di Lammermoor», de Donizetti, en el Teatro Avenida de Buenos Aires.",
+    "Antes del viaje a Nueva York, su plan incluye un perfeccionamiento en Uruguay, dentro de una iniciativa de becas vinculada con la Royal Opera House de Londres."
+   ],
+   "arte": "escenario",
+   "tema": "Ópera"
+  },
+  {
    "id": "comodoro-detenido-robo-ropa-alvear",
    "fecha": "2026-12-27T12:06:53-03:00",
    "sec": "policiales",
@@ -1317,53 +1365,6 @@
    ],
    "arte": "valle",
    "tema": "Fiesta del Bagual"
-  },
-  {
-   "id": "muzio-licenciada-turismo-astroturismo-madryn",
-   "fecha": "2026-12-26T01:06:49-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Una tesis sobre astroturismo en Puerto Madryn recibió la máxima calificación",
-   "bajada": "Micaela Muzio se recibió de Licenciada en Turismo en la Universidad Nacional del Sur con una investigación sobre el potencial del cielo madrynense.",
-   "cuerpo": [
-    "Micaela Yanina Muzio se recibió de Licenciada en Turismo en la Universidad Nacional del Sur, de Bahía Blanca, tras defender su tesis «El astroturismo en Puerto Madryn como producto turístico». La exposición fue virtual, el miércoles 23, bajo la dirección de la licenciada Sabrina Caramelli, y el tribunal le otorgó la máxima calificación.",
-    "El trabajo analiza el potencial del astroturismo y sus perspectivas de desarrollo como alternativa para diversificar la oferta turística de Puerto Madryn y de la región, con nuevas propuestas y experiencias para los visitantes.",
-    "La flamante licenciada celebró el título junto a su familia y sus seres queridos."
-   ],
-   "arte": "noche",
-   "tema": "Astroturismo"
-  },
-  {
-   "id": "trelew-navidad-hechos-violentos-heridos",
-   "fecha": "2026-12-26T01:06:48-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: una madrugada de Navidad con heridos, peleas y denuncias por disparos",
-   "bajada": "Entre Nochebuena y la mañana de Navidad hubo varios hechos violentos en distintos barrios, con consumo de alcohol y mucha pirotecnia de fondo.",
-   "cuerpo": [
-    "Entre la Nochebuena y la llegada de la Navidad se sucedieron en Trelew varios episodios violentos, en un contexto de mucho consumo de alcohol y de uso de pirotecnia sonora, pese a la prohibición vigente.",
-    "En el barrio INTA, en el extremo oeste de la ciudad, alrededor de las 6.30, un hombre de 55 años resultó herido en la cabeza con una botella durante una discusión con su pareja, de 47. Fue trasladado en ambulancia al hospital y estaría fuera de peligro.",
-    "Casi al final de la madrugada, personal médico asistió cerca de la escuela de Los Aromos a una mujer muy lastimada y muy alcoholizada, que habría sido golpeada. La policía dijo no tener registro del caso ni denuncias.",
-    "En la zona noreste, entre los barrios Planta de Gas y UOCRA, varios vecinos llamaron al 101 por lo que describieron como detonaciones de armas de fuego y no de cohetes. La policía estuvo en el lugar, aunque desconoció que se tratara de una balacera."
-   ],
-   "arte": "noche",
-   "tema": "Navidad"
-  },
-  {
-   "id": "juegos-accesibles-huellas-del-chubut-apresto",
-   "fecha": "2026-12-25T23:06:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut desarrolló juegos gratuitos y accesibles para niños y adolescentes con discapacidad",
-   "bajada": "El Laboratorio de Tecnologías Inclusivas creó \"Huellas del Chubut\" y \"Apresto\", dos propuestas educativas que se adaptan a distintas formas de acceso a la computadora.",
-   "cuerpo": [
-    "La Secretaría de Ciencia y Tecnología del Chubut, a través del Laboratorio de Tecnologías Inclusivas (LTI), desarrolló dos herramientas gratuitas para favorecer la participación, la autonomía y el aprendizaje de niños y adolescentes con discapacidad. Parten de la idea de que las barreras están en el entorno y en el diseño de los juegos, no en las personas.",
-    "\"Apresto\" reúne 16 juegos pensados como espacio de entrenamiento en el uso de productos de apoyo que facilitan el acceso a la computadora. Los estudiantes pueden familiarizarse con esas herramientas y ganar autonomía en el manejo de dispositivos digitales, respetando sus tiempos.",
-    "\"Huellas del Chubut\" suma 13 juegos con narración por voz y contenidos sobre la fauna y los paisajes de la provincia, para poner en práctica esas habilidades y acercar a las infancias al patrimonio natural chubutense.",
-    "Los desarrollos admiten control por mirada, pulsadores, mouse y pantalla táctil, con opciones de configuración según las necesidades de cada estudiante. Están disponibles para docentes y terapeutas como recursos gratuitos para actividades educativas y recreativas."
-   ],
-   "arte": "escuela",
-   "tema": "Inclusión"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
