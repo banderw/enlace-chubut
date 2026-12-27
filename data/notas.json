@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "rawson-turismo-reservas-enero",
+   "fecha": "2026-12-27T20:07:00-03:00",
+   "sec": "turismo",
+   "ciudad": "Playa Unión",
+   "titulo": "Playa Unión tiene complejos completos hasta la primera semana de enero",
+   "bajada": "El Ente Mixto Rawson Turístico informó que dos de los tres alojamientos relevados están llenos y que el tercero también tiene buen nivel de reservas.",
+   "cuerpo": [
+    "El gerente del Ente Mixto Rawson Turístico (EMRaTur), Federico Simboli, hizo un balance de fin de año y detalló la ocupación de los alojamientos que promociona el ente en Playa Unión. Dos de los tres complejos relevados están completos hasta la primera semana de enero y tienen reservas por confirmar para los días siguientes.",
+    "El tercer establecimiento también registra un importante nivel de reservas, con mayor presencia de empresas entre sus huéspedes. Los alojamientos mencionados son Premier Departamentos, Costa del Sol y Bahía Ballenas.",
+    "Simboli también se refirió al avistaje del delfín patagónico: durante las fiestas baja la demanda de excursiones respecto de principios de diciembre y de lo esperado para enero. «Es una merma de las fiestas, que la gente se queda en su lugar para pasar la fiesta y después arranca a viajar», explicó, y lo definió como un bache normal."
+   ],
+   "arte": "playa",
+   "tema": "Verano en Rawson"
+  },
+  {
+   "id": "perversi-concejo-piramides-elecciones",
+   "fecha": "2026-12-27T20:06:59-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Pirámides",
+   "titulo": "Perversi criticó al Concejo de Pirámides por rechazar la adhesión a las elecciones del 21 de marzo",
+   "bajada": "El intendente calificó la decisión de «bastante insólita» y dijo que busca dilatar el proceso electoral. La localidad iría a las urnas en octubre.",
+   "cuerpo": [
+    "El intendente de Puerto Pirámides, Jorge Perversi, cuestionó al Concejo Deliberante local, que rechazó adherir a las elecciones provinciales del 21 de marzo y postergó la decisión para octubre. «Es una decisión bastante insólita», dijo, y sostuvo que algunos concejales buscan «dilatar el proceso electoral» porque «no tienen cómo afrontar una elección».",
+    "El Ejecutivo había enviado un proyecto de ordenanza para sumarse a la convocatoria del gobernador Ignacio Torres. Perversi explicó que su gestión acompaña al Gobierno provincial y que le parecía lo más lógico adelantar la elección. Aun así, afirmó que la localidad irá a las urnas en octubre.",
+    "Sobre los pasos siguientes, el intendente no adelantó una definición: todavía no sabe si Pirámides votará junto con la elección nacional o si buscará una fecha propia. Sobre el Concejo, pidió que cumpla su función institucional y aseguró que el Ejecutivo seguirá trabajando por las necesidades de la comunidad."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "silba-tercer-maximo-goleador-futbol-argentino",
+   "fecha": "2026-12-27T20:06:58-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Luis Silba, de Deportivo Madryn, entre los tres máximos goleadores del fútbol argentino en 2026",
+   "bajada": "El delantero aurinegro marcó 19 goles en el año y solo lo superan Martín Pino, de Godoy Cruz, con 20, y Cristian Tarragona, con 19 también según el ranking.",
+   "cuerpo": [
+    "El ascenso de Deportivo Madryn a Primera División tuvo varios protagonistas y uno de los más destacados fue Luis Silba. El ranking que reúne a los goleadores de las distintas categorías del fútbol nacional lo ubicó entre los tres máximos artilleros del año, por encima de numerosos delanteros de equipos de Primera.",
+    "De sus 19 goles, 16 los hizo en la fase regular de la Primera Nacional y los otros tres en las instancias decisivas del Reducido. Ya había convertido en las finales de 2025 ante Gimnasia de Mendoza y Estudiantes de Río Cuarto, y este año volvió a marcar en el partido de vuelta de la serie final que selló el ascenso del equipo portuario.",
+    "Con 36 años y una larga trayectoria en el ascenso, Silba fue el máximo anotador del plantel y una de las grandes figuras de la temporada. Ahora tendrá la chance de jugar por primera vez en la máxima categoría del fútbol argentino."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn",
+   "lugar": "lado"
+  },
+  {
    "id": "playa-union-balance-guardavidas-fin-de-semana",
    "fecha": "2026-12-27T19:07:13-03:00",
    "sec": "ultimas",
@@ -321,8 +368,7 @@
     "Entre las próximas intervenciones figura la reparación integral del frente de amarre del sitio 1, por donde se descarga la alúmina para Aluar, con unos 220 metros a renovar, y la pavimentación de una plazoleta fiscal para contenedores y maquinaria pesada, que está cerca de adjudicarse."
    ],
    "arte": "mar",
-   "tema": "Puerto Madryn",
-   "lugar": "lado"
+   "tema": "Puerto Madryn"
   },
   {
    "id": "trelew-inmobiliario-productores-online",
@@ -337,8 +383,7 @@
     "Una vez presentada la documentación, las áreas municipales realizan los controles correspondientes y luego avisan al productor para que se acerque a firmar la declaración jurada y cerrar la gestión. Quienes necesiten asesoramiento presencial pueden acudir a Belgrano 483, de lunes a viernes, de 8 a 14 horas."
    ],
    "arte": "ciudad",
-   "tema": "Impuesto Inmobiliario",
-   "lugar": "lado"
+   "tema": "Impuesto Inmobiliario"
   },
   {
    "id": "becas-2027-fundacion-banco-chubut-distancia",
@@ -1325,53 +1370,6 @@
    ],
    "arte": "meseta",
    "tema": "Viento"
-  },
-  {
-   "id": "madryn-hoteleros-reservas-goteo-enero",
-   "fecha": "2026-12-26T12:07:06-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Hoteleros de Puerto Madryn: las reservas para enero llegan \"en goteo\" y esperan una temporada similar a la anterior",
-   "bajada": "El representante de la Asociación de Hoteles de Turismo dijo que hay interés en el destino, pero que la venta no cambia mucho de un día para otro.",
-   "cuerpo": [
-    "Con la temporada de verano en marcha y enero como el mes de mayor expectativa, el sector hotelero de Puerto Madryn sigue de cerca el comportamiento de los visitantes. Leandro Bruzzo, de la Asociación de Hoteles de Turismo, explicó que las consultas y reservas para la primera quincena de enero llegan \"como un goteo\": \"van llegando todos los días reservas. No es una venta que cambie mucho en poco tiempo, pero siguen llegando\".",
-    "Bruzzo consideró que \"mínimamente repetiremos una temporada similar a la anterior, que no ha sido mala, pero tampoco ha sido muy buena\". Mencionó que Brasil sigue siendo un competidor fuerte y que algunos destinos del país traccionan un poco más que Madryn en verano.",
-    "Sobre las tarifas, reconoció que el aumento de precios \"nunca llega a alcanzar a la inflación\" y que muchos alojamientos trabajan con valores prácticamente iguales a los del año pasado. Destacó además el esfuerzo conjunto del sector privado y del Estado para seguir posicionando a la ciudad, y la propuesta que combina playa, fauna y una escapada hasta el valle."
-   ],
-   "arte": "playa",
-   "tema": "Verano en Madryn"
-  },
-  {
-   "id": "ruta-3-comodoro-corte-total-12-enero",
-   "fecha": "2026-12-26T12:07:05-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Ruta 3 en Comodoro: habrá corte total del tránsito desde el 12 de enero por obras del Plan Galina",
-   "bajada": "El corte abarcará el tramo entre la calle Antártida Argentina y el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán. Los camiones deberán usar la Ruta Provincial 37.",
-   "cuerpo": [
-    "El Gobierno del Chubut informó que desde el martes 12 de enero de 2027 se cortará por completo la circulación en un tramo de la Ruta Nacional 3 en Comodoro Rivadavia, entre la calle Antártida Argentina y el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán. El corte forma parte de las obras del Sistema Modular, que la Provincia ejecuta en el marco del Plan Galina junto con Vialidad Provincial.",
-    "Mientras dure la interrupción, los camiones pesados que circulen en sentido norte y sur tendrán que desviarse por la Ruta Provincial 37.",
-    "Los trabajos incluyen reparación de losas y baches, fresado y repavimentación de distintos tramos, eliminación preventiva del ahuellamiento, cambio de barandas de seguridad, limpieza de alcantarillas y tareas de hormigonado. Según las autoridades, buscan mejorar la circulación y la seguridad vial en uno de los principales corredores de la Patagonia.",
-    "Además del corte total habrá cortes parciales y temporales: desde Fray Luis Beltrán hasta el kilómetro 4 se fresará y colocará una nueva carpeta asfáltica; en el intercambiador del kilómetro 4 se reparará una alcantarilla; y desde Antártida Argentina hasta la estación de servicio Eureka se hará fresado y asfalto en caliente.",
-    "Se pide a vecinos y conductores circular con precaución, respetar la señalización, salir con tiempo y usar vías alternativas. Cualquier cambio en los cortes se avisará con anticipación."
-   ],
-   "arte": "ruta",
-   "tema": "Plan Galina"
-  },
-  {
-   "id": "madryn-incendio-medanos-sara-beach",
-   "fecha": "2026-12-26T11:07:23-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: un incendio quemó vegetación de los médanos cerca de un parador",
-   "bajada": "Bomberos controló el fuego en la madrugada; vecinos apuntan a la pirotecnia, pero las causas no están determinadas.",
-   "cuerpo": [
-    "Un incendio afectó la vegetación autóctona de los médanos en la costa de Puerto Madryn, a la altura de la Bajada y cerca del Parador Sara Beach. Transeúntes que caminaban por la zona avisaron a Bomberos al ver cómo el fuego avanzaba sobre la vegetación seca.",
-    "Una dotación se desplazó al lugar y, tras varias tareas, logró controlar y sofocar las llamas por completo, evitando que alcanzaran las instalaciones del parador o se propagaran a otros sectores de la costa.",
-    "Las causas oficiales todavía no están determinadas. En redes sociales, muchos vecinos señalaron a la pirotecnia como posible origen."
-   ],
-   "arte": "humo",
-   "tema": "Incendios"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
