@@ -1,34 +1,84 @@
 {
  "notas": [
   {
-   "id": "muestra-galesa-zimmermann-esquel-2027",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura galesa",
-   "titulo": "La muestra «Aún estamos aquí» sobre los galeses de la Patagonia cerró su gira por nueve ciudades de Chubut",
-   "bajada": "La exposición fotográfica de la Asociación Cultural Galesa de Puerto Madryn terminó su recorrido de 2026 y en febrero llegará a Esquel.",
+   "id": "causa-escuelas-jueza-breckle-excusacion",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Justicia",
+   "lugar": "lado",
+   "titulo": "La jueza Breckle se apartó de la Causa Escuelas tras ser denunciada por el fiscal Rodríguez",
+   "bajada": "La Oficina Judicial de Rawson deberá designar a otro magistrado para conducir la audiencia preliminar, que quedó postergada sin fecha.",
    "cuerpo": [
-    "La muestra fotográfica «Aún estamos aquí. Galeses en la Patagonia Argentina. Un siglo y medio de historia», de la Asociación Cultural Galesa de Puerto Madryn, culminó su recorrido de 2026 tras pasar por nueve localidades chubutenses: Rawson, Trevelin, Comodoro Rivadavia, Sarmiento, Puerto Madryn, Gaiman, Trelew, Dolavon y 28 de Julio.",
-    "Las 29 fotografías en blanco y negro, del fotógrafo argentino Marcos Zimmermann, retratan la vida cotidiana actual de la colonia galesa y se organizan en series de paisajes, retratos, vida cotidiana y símbolos. Fueron tomadas en 2015 por encargo de la Embajada Argentina en el Reino Unido y se exhibieron en el Parlamento Británico, en Londres, y en el Senado Galés, en Cardiff, durante las celebraciones por los 150 años de la llegada de los colonos.",
-    "En 2027 la muestra se instalará en Esquel, en el Centro Cultural Melipal, entre el 5 y el 28 de febrero, en coincidencia con el aniversario de la ciudad. La Asociación también editó un libro trilingüe con las imágenes expuestas y otras 30 fotografías, presentado en octubre de 2025 en el Ecocentro Puerto Madryn con la presencia de Zimmermann."
+    "La jueza de Rawson Karina Breckle se excusó y dejó la Causa Escuelas luego de que el fiscal Omar Rodríguez la denunciara penalmente por prevaricato en otro trámite paralelo. Ahora la Oficina Judicial de la capital deberá elegir a otro juez para la audiencia preliminar.",
+    "La causa investiga a dos particulares y siete funcionarios y exfuncionarios de los ministerios de Educación e Infraestructura. Se les imputan contrataciones directas con expedientes falseados para direccionar obras en escuelas de la cordillera hacia contratistas seleccionados de antemano.",
+    "En septiembre, la jueza había declarado inadmisible la acusación del Ministerio Público Fiscal y le había pedido a Rodríguez corregir su imputación para poder avanzar hacia un juicio oral. Después llegó la Causa ATE, cuyo juicio también estuvo a cargo de Breckle: al absolver a Guillermo Quiroga, la magistrada cuestionó que la investigación original, impulsada por Rodríguez, hubiera sido objetiva.",
+    "El fiscal respondió con la denuncia por prevaricato y la jueza se apartó del expediente. La audiencia quedó sin fecha y resta saber quién tomará el caso."
    ],
-   "foto": "escenario",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-44-0-muestra-fotografica-de-la-asociacion-galesa-recorrio-9-ciudades-de-chubut"
+   "foto": "justicia",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429502/policiales/una_causa_por_corrupcion_se_quedo_sin_juez"
+  },
+  {
+   "id": "madryn-comestible-50-ediciones-convocatoria",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Verano en Madryn",
+   "titulo": "Madryn Comestible cumple 50 ediciones el 8 y 9 de enero y abrió la convocatoria a foodtrucks",
+   "bajada": "La feria gastronómica y cervecera se hará en el Playón Recreativo del Muelle Piedra Buena, con espectáculos en el Escenario Mayor.",
+   "cuerpo": [
+    "La Secretaría de Turismo de Puerto Madryn abrió la convocatoria pública para la 50ª edición de «Madryn Comestible, Un paseo de Sabores», que se realizará el sábado 8 y el domingo 9 de enero, de 18 a 1, en el Playón Recreativo del Muelle Piedra Buena.",
+    "Por la Resolución 2.307/2026 se buscan cubrir 14 espacios para vehículos gastronómicos, diez con venta de comida y cuatro de bebidas, además de cuatro lugares de carpas o gazebos para productos que no requieran manipulación ni cocción en el lugar.",
+    "La inscripción está abierta hasta el martes 29 de diciembre a las 12.30. Los interesados deben completar los formularios disponibles en madryn.gob.ar y presentarlos con la documentación requerida en la Mesa de Entradas municipal. Las propuestas serán evaluadas por la Comisión Organizadora."
+   ],
+   "foto": "fiesta",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "playa",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-20-27-0-se-viene-el-primer-madryn-comestible-del-ano-y-sigue-abierta-la-convocatoria-a-foodtrucks"
+  },
+  {
+   "id": "alerta-amarilla-viento-chubut-lunes-28",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Viento",
+   "titulo": "Alerta amarilla por vientos fuertes para toda la provincia este lunes",
+   "bajada": "Se esperan ráfagas de más de 80 km/h desde la tarde del 28 de diciembre; en Comodoro podrían llegar a 106 km/h.",
+   "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió una alerta amarilla por vientos para todo el territorio chubutense, que regirá durante la tarde y la noche del lunes 28 de diciembre. Lo difundió la Subsecretaría de Protección Ciudadana del Chubut.",
+    "Se prevén vientos del oeste de entre 40 y 60 km/h, con ráfagas que podrían superar los 80 km/h en la costa, el Valle, la meseta y el sur. En Comodoro Rivadavia el pico sería por la tarde, con ráfagas de hasta 106 km/h, y por la noche seguirían alrededor de los 100 km/h.",
+    "Se recomienda asegurar macetas, chapas y muebles de exterior, evitar refugiarse bajo árboles o carteles y circular con precaución por rutas expuestas.",
+    "Antes del temporal, este domingo será caluroso: Trelew llegaría a 33 grados, Rawson a 32, Puerto Madryn a 31 y Comodoro a 28, con ráfagas de entre 70 y 80 km/h en la ciudad petrolera."
+   ],
+   "foto": "costa",
+   "foto_archivo": "auto/fotos_candidatas/cand-9.jpg",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/pronosticaron-alerta-amarilla-por-fuertes-vientos-para-todo-chubut-este-lunes/"
+  },
+  {
+   "id": "juegos-comunales-2026-balance",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "tema": "Deportes",
+   "titulo": "Los Juegos Comunales cerraron 2026 con más de 5.000 chicos y casi 60 comunidades",
+   "bajada": "El programa de Chubut Deportes triplicó su convocatoria desde 2024 y las finales provinciales serán en febrero en Playa Unión.",
+   "cuerpo": [
+    "Los Juegos Comunales completaron su tercera edición con más de 5.000 niños y adolescentes, más de 400 jugadoras de futsal femenino y adultos mayores. En 2024, el primer año, habían participado unos 1.500 chicos.",
+    "El programa, organizado por Chubut Deportes, se distribuye en ocho zonas y llega a casi 60 comunidades, entre comunas rurales, aldeas, parajes y municipios. Hubo atletismo, atletismo para personas con discapacidad, tenis de mesa y futsal, y siguieron las competencias de newcom y boccia.",
+    "El 4 de junio la Legislatura aprobó por unanimidad la ley que crea el programa, impulsado por el gobernador Ignacio Torres, y fija a Chubut Deportes como autoridad de aplicación. La etapa zonal infantil terminó en diciembre en Gualjaina y las finales provinciales se jugarán en febrero de 2027 en Playa Unión."
+   ],
+   "foto": "chicos",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429504/magazine/los_juegos_comunales_cerraron_un_2026_de_crecimiento_e_integracion_territorial"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429501/policiales/lo_sorprendieron_dentro_de_un_local_robandose_7_calzoncillos",
-  "https://www.adnsur.com.ar/nam/cinco-tartaletas-con-tapas-de-empanada-para-el-picoteo-de-fin-de-ano_a6b2e3203280f748726d41b39",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-21-41-0-maximo-se-sumo-a-la-campana-de-recoleccion-de-tapitas",
-  "https://www.elchubut.com.ar/deportes/2026-12-26-20-58-0-fernando-valenzuela-un-delantero-con-recorrido-internacional-primer-refuerzo-de-madryn",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-26-20-57-0-rompen-un-vidrio-en-el-centro-tecnologico-pesquero-aunque-no-detectan-robo",
-  "https://www.eldiarioweb.com/2026/12/un-gato-andino-y-un-elefante-marino-dos-historias-que-marcaron-la-conservacion-en-2026/",
-  "https://www.eldiarioweb.com/2026/12/ee-uu-desvia-vuelos-hacia-miami-y-despliega-aviones-cisterna-cerca-de-cuba/",
-  "https://canal12web.com/inundaciones-en-corrientes-karina-milei-viaja-con-una-comitiva-nacional-mientras-hay-2-000-evacuados/",
-  "https://canal12web.com/el-indec-publica-los-datos-de-ventas-de-supermercados-mayoristas-y-shoppings/",
-  "https://cholilaonline.ar/2026/12/rawson-ninos-de-6-a-12-anos-pueden-inscribirse-a-la-colonia-municipal-de-verano-2027.html",
-  "https://cholilaonline.ar/2026/12/milei-encabeza-ascensos-clave-de-las-fuerzas-federales-en-rosada.html"
+  "https://www.diariojornada.com.ar/429503/policiales/asi_asesinaron_a_balazos_a_un_joven_de_21_anos",
+  "https://www.eldiarioweb.com/2026/12/fmi-alerto-por-informalidad-pese-al-record-petrolero-en-vaca-muerta/",
+  "https://canal12web.com/dos-adolescentes-quedaron-atrapados-en-un-auto-tras-chocar-contra-un-guardarrail-en-la-ruta-3/",
+  "https://canal12web.com/domingo-de-calor-en-chubut-el-valle-llegara-a-los-33-grados-y-comodoro-tendra-rafagas-de-hasta-78-km-h/",
+  "https://cholilaonline.ar/2026/12/domingo-28-grados-temporal-lunes-comodoro-rivadavia-rafagas-106-kmh.html",
+  "https://cholilaonline.ar/2026/12/deportivo-madryn-liga-profesional-di-maria-campeones-mundo-river-abel-sastre-2027.html",
+  "https://cholilaonline.ar/2026/12/boom-de-zapateros-y-costureras-en-2026-por-que-crecio-el-arreglo.html",
+  "https://cholilaonline.ar/2026/12/tension-estados-unidos-cuba-buque-guerra-12-kilometros-trump.html"
  ]
 }
