@@ -77,6 +77,40 @@
  ],
  "notas": [
   {
+   "id": "ramiro-vidal-trelew-reserva-independiente",
+   "fecha": "2026-12-27T01:06:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Ramiro Vidal, el trelewense formado en Huracán, cerró 2026 con la Reserva campeona anual de Independiente",
+   "bajada": "El delantero integró el plantel de la Reserva que ganó la tabla anual del Torneo Proyección y apunta a debutar en Primera en 2027.",
+   "cuerpo": [
+    "Independiente de Avellaneda se consagró campeón de la tabla anual del Torneo Proyección, la Reserva de AFA, y en su estructura formativa figura Ramiro Vidal, delantero de Trelew surgido en Huracán. Pese a las lesiones y a alternar con divisiones juveniles, cerró el año vinculado al plantel campeón.",
+    "La Reserva del Rojo terminó igualada en puntos y diferencia de gol con Vélez y se quedó con el título por mayor eficacia ofensiva: 75 goles a favor contra 62. Estuvo dirigida por Carlos Matheu y Eduardo Tuzzio.",
+    "Vidal había sido elegido en 2025 como mejor jugador de la pensión de Huracán. Comenzó 2026 con su primera convocatoria a la pretemporada de Reserva; en marzo jugó en la Sexta División ante Colón (0-0) y debió salir por una lesión de tobillo, y en la última fecha fue titular frente a Boca.",
+    "Para 2027 se propone dos metas: volver a la selección y debutar en Primera División."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol",
+   "lugar": "lado"
+  },
+  {
+   "id": "trelew-bala-perdida-auto-navidad",
+   "fecha": "2026-12-27T01:06:50-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un vecino denunció que una bala perdida impactó en su auto durante los festejos de Navidad",
+   "bajada": "Dany López contó en redes que el proyectil hizo un agujero en el vehículo y que solo hubo daños materiales. La Policía dijo no tener registro del episodio.",
+   "cuerpo": [
+    "Un vecino de Trelew, Dany López, relató en su cuenta de Facebook que el 25 de diciembre, después del brindis y en el momento en que en la ciudad se tiraba pirotecnia sonora no permitida, «una bala perdida» impactó en su auto y le hizo un agujero.",
+    "«Pudo haber caído sobre cualquiera de nosotros. Sobre un nene, un vecino... y hoy estaríamos contando otra historia», escribió. Aclaró que por suerte fue solo un susto y un daño material, pero que no deja de ser grave porque «una bala que cae del cielo no elige a quién le toca».",
+    "Si bien no precisó el lugar, trascendió que ocurrió en uno de los barrios de la zona norte. Consultada la Policía, respondió que no tenía registro del hecho y que no había recibido ninguna denuncia.",
+    "López sostuvo que compartió lo ocurrido no para buscar culpables, sino para que la comunidad tome conciencia de que festejar no puede poner en riesgo la vida de nadie."
+   ],
+   "arte": "noche",
+   "tema": "Pirotecnia",
+   "lugar": "lead"
+  },
+  {
    "id": "provech-asamblea-candidaturas-marzo",
    "fecha": "2026-12-27T00:06:25-03:00",
    "sec": "politica",
@@ -181,8 +215,7 @@
     "El director general de Deportes, Andrés Maidana, explicó que hay tres grupos con profesores de Educación Física y ayudantes, un equipo pensado para el cuidado y la contención de los chicos."
    ],
    "arte": "playa",
-   "tema": "Colonias de vacaciones",
-   "lugar": "lado"
+   "tema": "Colonias de vacaciones"
   },
   {
    "id": "documental-orquesta-barrio-inta-colon",
@@ -198,8 +231,7 @@
     "La orquesta cumple 25 años de trayectoria y, según se informó, en enero estará un paso más cerca de concretar otro de sus anhelos: contar con una sede propia."
    ],
    "arte": "escenario",
-   "tema": "Orquesta Barrio INTA",
-   "lugar": "lead"
+   "tema": "Orquesta Barrio INTA"
   },
   {
    "id": "papa-noel-rio-pico-ninos",
@@ -1326,38 +1358,6 @@
    ],
    "arte": "humo",
    "tema": "Incendios"
-  },
-  {
-   "id": "regla-30-30-30-riesgo-incendios-chubut",
-   "fecha": "2026-12-25T14:06:55-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Regla 30-30-30: cómo reconocer el riesgo extremo de incendios en Chubut",
-   "bajada": "El Servicio Provincial de Manejo del Fuego usa este criterio para detectar cuándo el fuego puede volverse explosivo en el verano.",
-   "cuerpo": [
-    "Con el verano, la zona cordillerana, la Comarca Andina y la estepa de Chubut entran en su etapa de mayor vulnerabilidad frente a incendios forestales y de pastizales. Aunque la mayoría de los focos tiene origen humano, el clima y el estado de la vegetación definen la velocidad de propagación.",
-    "Cuatro factores se combinan para generar peligro extremo: temperaturas elevadas, baja humedad, viento y vegetación seca. El Servicio Provincial de Manejo del Fuego (SPMF) aplica la \"Regla del 30-30-30\" para detectar el umbral crítico.",
-    "Cuando las tardes se acercan o superan esos valores, el combate aéreo y terrestre queda muy limitado y se prioriza la seguridad de brigadistas y viviendas en la interfaz urbano-forestal.",
-    "Entre las recomendaciones: no hacer fuego en lugares no habilitados, no arrojar colillas ni fósforos, evitar quemar basura o restos de poda en jornadas secas y ventosas, y llevarse los residuos. Ante cualquier columna de humo, hay que llamar al 100 (Bomberos) o al 101 (Policía)."
-   ],
-   "arte": "humo",
-   "tema": "Incendios forestales"
-  },
-  {
-   "id": "merendero-22-de-agosto-viandas-navidenas",
-   "fecha": "2026-12-25T14:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Un merendero de Trelew entregó más de 100 viandas navideñas en barrio Moreira",
-   "bajada": "La Biblioteca y Merendero \"22 de Agosto\" repartió pollo con ensaladas, chorizos y gaseosas gracias a la red solidaria del barrio.",
-   "cuerpo": [
-    "La Biblioteca y Merendero \"22 de Agosto\", del barrio Moreira de Trelew, preparó más de 100 viandas para Nochebuena. Las familias de la zona recibieron pollo con ensalada para compartir en casa.",
-    "A diferencia del menú de olla que se elabora durante el resto del año, esta vez la propuesta fue especial e incluyó también chorizos y gaseosas. Desde la organización explicaron que fue posible gracias a vecinos, voluntarios y donaciones.",
-    "\"A pesar de que fue un año muy difícil, nunca nos dejaron solos y nos acompañaron de diferentes maneras para seguir llevando adelante este trabajo tan grande y esencial en el barrio\", señalaron. El espacio se sostiene con alimentos, ropa, medicamentos y aportes económicos, e incluso con el pago de servicios básicos.",
-    "El equipo también agradeció a quienes sostienen la tarea cotidiana \"desde el amor\" y a Nora, quien hace años presta su casa y su tiempo para que el merendero funcione."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad solidaria"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
