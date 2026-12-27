@@ -1,48 +1,64 @@
 {
  "notas": [
   {
-   "id": "esquel-girsu-modulo-2-balance",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Residuos Esquel",
-   "titulo": "Esquel: el Girsu hizo balance del año y destacó el Módulo 2 de enterramiento sanitario",
-   "bajada": "La gerenta del área, Mariana López Rey, aseguró que en 2026 se cumplieron los objetivos y que ya se presentó ante la Justicia el informe que acredita que el nuevo módulo está operativo.",
+   "id": "trelew-escuela-164-intento-robo",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Robos en escuelas",
+   "lugar": "lead",
+   "titulo": "Trelew: intentaron robar otra vez en la Escuela 164, que había sido desvalijada hace poco más de un mes",
+   "bajada": "Los delincuentes forzaron puertas y dañaron una ventana en el barrio Abel Amaya, pero desistieron y se fueron sin llevarse nada.",
    "cuerpo": [
-    "La gerenta de Gestión Integral de Residuos Sólidos Urbanos (Girsu) de Esquel, Mariana López Rey, evaluó el trabajo del año y afirmó que se alcanzaron objetivos que mejoraron el tratamiento de los residuos en la ciudad.",
-    "Entre los logros, destacó la construcción del Módulo 2 de enterramiento sanitario en la Planta de Residuos, una obra con una inversión de 2 mil millones de pesos financiada con fondos propios del municipio y que hoy está en funcionamiento.",
-    "López Rey indicó que el municipio ya presentó ante la Justicia el último informe que acredita que el módulo está operativo, con el objetivo de avanzar y cerrar la causa judicial originada en un amparo ambiental de un vecino. También mencionó que se llegó a un acuerdo con Trevelin sobre el aporte de ese municipio para financiar la Planta.",
-    "Además, explicó que el área consiguió recursos externos mediante la presentación de proyectos, lo que permitió incorporar equipamiento para el Centro de Barrido y Recolección, y que se espera la llegada de una nueva máquina para el tratamiento de residuos."
+    "La Escuela 164, ubicada en la zona oeste de Trelew, volvió a ser blanco de delincuentes. El intento ocurrió antes de Navidad en el edificio de Pascual Daleoso y Senguer, en el barrio Abel Amaya.",
+    "Según se pudo conocer, los autores forzaron puertas y habrían dañado alguna ventana para entrar. Por motivos que no se esclarecieron, desistieron y se retiraron sin concretar el robo.",
+    "El episodio genera preocupación porque el establecimiento había sufrido hace poco más de un mes un importante robo, en el que se llevaron principalmente alimentos destinados a los alumnos. Aquel hecho nunca fue esclarecido."
    ],
-   "foto": "limpieza",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-26-22-39-0-lopez-rey-dijo-que-este-ano-se-alcanzaron-los-objetivos-propuestos-desde-el-girsu"
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-26-22-30-0-quisieron-robar-de-nuevo-en-una-escuela-en-la-que-hace-poco-tiempo-la-desvalijaron"
   },
   {
-   "id": "esquel-cooperadora-hospital-balance",
-   "sec": "ultimas",
+   "id": "esquel-quema-pastizales-bella-vista",
+   "sec": "policiales",
    "ciudad": "Esquel",
-   "tema": "Salud pública",
-   "titulo": "La Cooperadora del Hospital de Esquel cerró 2026 con nuevo equipamiento médico",
-   "bajada": "Incorporó un gastroendoscopio valuado en 60 millones de pesos y un histeroscopio para Ginecología, y seguirá pagando ambos equipos durante 2027.",
+   "tema": "Incendios",
+   "lugar": "lado",
+   "titulo": "Esquel: bomberos sofocaron un incendio de pastizales originado en una quema que se descontroló",
+   "bajada": "El fuego, en el barrio Bella Vista, amenazaba con extenderse a terrenos con viviendas; no hubo daños.",
    "cuerpo": [
-    "La Cooperadora del Hospital Zonal Esquel hizo un balance muy positivo de 2026: cumplió los objetivos planteados y respondió a la demanda de equipamiento surgida desde el hospital.",
-    "Entre las adquisiciones sobresalen un gastroendoscopio valuado en 60 millones de pesos y un histeroscopio para el Servicio de Ginecología. La entidad informó que en 2027 continuará afrontando los compromisos de pago asumidos por ambos equipos.",
-    "También destinó recursos a comprar equipamiento médico de menor valor, pero de mucha importancia para las prestaciones de los distintos servicios.",
-    "Desde la Cooperadora valoraron la solidaridad de los vecinos, cuyo aporte voluntario como socios hizo posibles las compras del año."
+    "En la tarde del viernes se registró un principio de incendio de pastizales en un predio sobre la avenida Presidente Perón, en el barrio Bella Vista de Esquel. Acudieron Bomberos Voluntarios y personal de la Comisaría 2da.",
+    "Aparentemente el fuego se inició de forma involuntaria, cuando un vecino hacía una quema que se salió de control por el viento. Él y otros vecinos intentaron apagarlo, pero ante su avance se convocó a los bomberos, que lo controlaron rápido. El fuego amenazaba con propagarse a terrenos lindantes con viviendas, aunque no hubo daños materiales.",
+    "Las autoridades recordaron que las quemas a cielo abierto están prohibidas en las zonas urbanas y de interfase de Esquel por la Ordenanza Municipal 109/16, y que cualquier excepción debe pedirse por escrito a la Secretaría de Ambiente y contar con autorización previa."
    ],
-   "foto": "hospital",
+   "foto": "bomberos",
+   "arte": "humo",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-26-22-37-0-cooperadora-del-hospital-trazo-balance-positivo-del-trabajo-realizado-en-el-ano"
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-26-22-28-0-bomberos-sofocan-quema-de-pastizales-en-esquel"
+  },
+  {
+   "id": "trelew-veteranos-clausura-campeones",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "tema": "Fútbol senior",
+   "lugar": "lado",
+   "titulo": "Fútbol senior de Trelew: la Liga de Veteranos entregó premios y cerró 2026 con siete campeones",
+   "bajada": "Se terminó el Clausura «Raúl Tito Schlishting» con una entrega de premios en las canchas de la liga.",
+   "cuerpo": [
+    "La Liga de Fútbol Veteranos de Trelew finalizó su torneo Clausura «Raúl “Tito” Schlishting» con una entrega de premios en sus canchas. La nueva comisión directiva cumplió así con su primer anuncio: premiar a los ganadores al terminar las competencias.",
+    "Los campeones fueron Deportivo San Carlos (Senior A), Nueva León Camarones (Senior B), San Ramón (Máster A y Leyendas), Ruka Wenui (Máster B), Rayo Valletano (Súper A) y Deportivo La Frater (Súper B).",
+    "Entre los goleadores se destacaron Héctor Sarmiento (San Ramón) con 17 goles en Leyendas, y Javier Solorza (U.T.A.) y Patricio Frintt (Auto Más), con 16 en Senior A y Máster B. Descendieron Barrio Sarmiento y Veteranos de Independiente (Senior A), Tiro Federal y Ferro Eclipse (Máster A), y Ferro Eclipse y Los Amigos (Súper A)."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429500/deportes/numeros_finales_del_torneo_clausura"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/esquel/2026-12-26-22-38-0-la-municipalidad-convoco-a-una-reunion-en-valle-chico-con-propietarios-de-terrenos-de-policia-salud-y-educacion",
-  "https://www.elchubut.com.ar/internacionales/2026-12-26-22-35-0-paraguay-recomendo-la-evacuacion-de-una-ciudad-fronteriza-con-la-argentina",
-  "https://cholilaonline.ar/2026/12/rebote-final-la-imagen-de-milei-subio-en-diciembre-pero-no-alcanzo.html",
-  "https://cholilaonline.ar/2026/12/chubut-impulso-mas-de-100-propuestas-de-capacitacion-laboral-durante-2026-y-alcanzo-a-casi-2-000-personas.html",
-  "https://cholilaonline.ar/2026/12/aumento-prepagas-enero-2027-subas-salud-publica.html",
-  "https://cholilaonline.ar/2026/12/crece-la-tension-por-cuba.html"
+  "https://www.elchubut.com.ar/regionales/2026-12-26-22-27-0-lanzan-una-nueva-convocatoria-con-2-millones-en-premios-para-jovenes-emprendedores-del-chubut",
+  "https://www.elchubut.com.ar/regionales/2026-12-26-22-24-0-celebraron-una-misa-en-la-ermita-ceferino-namuncura-de-trelew",
+  "https://cholilaonline.ar/2026/12/maxima-alerta-en-bagdad-despliegan-tropas-por-amenaza-a-ee-uu.html",
+  "https://cholilaonline.ar/2026/12/vaca-muerta-neuquen.html",
+  "https://cholilaonline.ar/2026/12/petroleo-argentino-sumo-cinco-mercados.html",
+  "https://cholilaonline.ar/2026/12/top-20-mundial-de-petroleo.html"
  ]
 }

@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "trelew-veteranos-clausura-campeones",
+   "fecha": "2026-12-27T06:06:28-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Fútbol senior de Trelew: la Liga de Veteranos entregó premios y cerró 2026 con siete campeones",
+   "bajada": "Se terminó el Clausura «Raúl Tito Schlishting» con una entrega de premios en las canchas de la liga.",
+   "cuerpo": [
+    "La Liga de Fútbol Veteranos de Trelew finalizó su torneo Clausura «Raúl “Tito” Schlishting» con una entrega de premios en sus canchas. La nueva comisión directiva cumplió así con su primer anuncio: premiar a los ganadores al terminar las competencias.",
+    "Los campeones fueron Deportivo San Carlos (Senior A), Nueva León Camarones (Senior B), San Ramón (Máster A y Leyendas), Ruka Wenui (Máster B), Rayo Valletano (Súper A) y Deportivo La Frater (Súper B).",
+    "Entre los goleadores se destacaron Héctor Sarmiento (San Ramón) con 17 goles en Leyendas, y Javier Solorza (U.T.A.) y Patricio Frintt (Auto Más), con 16 en Senior A y Máster B. Descendieron Barrio Sarmiento y Veteranos de Independiente (Senior A), Tiro Federal y Ferro Eclipse (Máster A), y Ferro Eclipse y Los Amigos (Súper A)."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol senior",
+   "lugar": "lado"
+  },
+  {
+   "id": "esquel-quema-pastizales-bella-vista",
+   "fecha": "2026-12-27T06:06:27-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: bomberos sofocaron un incendio de pastizales originado en una quema que se descontroló",
+   "bajada": "El fuego, en el barrio Bella Vista, amenazaba con extenderse a terrenos con viviendas; no hubo daños.",
+   "cuerpo": [
+    "En la tarde del viernes se registró un principio de incendio de pastizales en un predio sobre la avenida Presidente Perón, en el barrio Bella Vista de Esquel. Acudieron Bomberos Voluntarios y personal de la Comisaría 2da.",
+    "Aparentemente el fuego se inició de forma involuntaria, cuando un vecino hacía una quema que se salió de control por el viento. Él y otros vecinos intentaron apagarlo, pero ante su avance se convocó a los bomberos, que lo controlaron rápido. El fuego amenazaba con propagarse a terrenos lindantes con viviendas, aunque no hubo daños materiales.",
+    "Las autoridades recordaron que las quemas a cielo abierto están prohibidas en las zonas urbanas y de interfase de Esquel por la Ordenanza Municipal 109/16, y que cualquier excepción debe pedirse por escrito a la Secretaría de Ambiente y contar con autorización previa."
+   ],
+   "arte": "humo",
+   "tema": "Incendios",
+   "lugar": "lado"
+  },
+  {
+   "id": "trelew-escuela-164-intento-robo",
+   "fecha": "2026-12-27T06:06:26-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: intentaron robar otra vez en la Escuela 164, que había sido desvalijada hace poco más de un mes",
+   "bajada": "Los delincuentes forzaron puertas y dañaron una ventana en el barrio Abel Amaya, pero desistieron y se fueron sin llevarse nada.",
+   "cuerpo": [
+    "La Escuela 164, ubicada en la zona oeste de Trelew, volvió a ser blanco de delincuentes. El intento ocurrió antes de Navidad en el edificio de Pascual Daleoso y Senguer, en el barrio Abel Amaya.",
+    "Según se pudo conocer, los autores forzaron puertas y habrían dañado alguna ventana para entrar. Por motivos que no se esclarecieron, desistieron y se retiraron sin concretar el robo.",
+    "El episodio genera preocupación porque el establecimiento había sufrido hace poco más de un mes un importante robo, en el que se llevaron principalmente alimentos destinados a los alumnos. Aquel hecho nunca fue esclarecido."
+   ],
+   "arte": "escuela",
+   "tema": "Robos en escuelas",
+   "lugar": "lead"
+  },
+  {
    "id": "esquel-cooperadora-hospital-balance",
    "fecha": "2026-12-27T05:06:22-03:00",
    "sec": "ultimas",
@@ -198,8 +246,7 @@
     "Para 2027 se propone dos metas: volver a la selección y debutar en Primera División."
    ],
    "arte": "cancha",
-   "tema": "Fútbol",
-   "lugar": "lado"
+   "tema": "Fútbol"
   },
   {
    "id": "trelew-bala-perdida-auto-navidad",
@@ -215,8 +262,7 @@
     "López sostuvo que compartió lo ocurrido no para buscar culpables, sino para que la comunidad tome conciencia de que festejar no puede poner en riesgo la vida de nadie."
    ],
    "arte": "noche",
-   "tema": "Pirotecnia",
-   "lugar": "lead"
+   "tema": "Pirotecnia"
   },
   {
    "id": "provech-asamblea-candidaturas-marzo",
@@ -306,8 +352,7 @@
     "Según el reglamento, si en una semifinal gana el visitante, la final se juega en su cancha; si ganan los dos locales o los dos visitantes, la localía se define por sorteo de la Quiniela Nacional Matutina."
    ],
    "arte": "rugby",
-   "tema": "Rugby",
-   "lugar": "lado"
+   "tema": "Rugby"
   },
   {
    "id": "colonia-verano-playa-union-2027",
@@ -1318,50 +1363,6 @@
    ],
    "arte": "ciudad",
    "tema": "Agua en Comodoro"
-  },
-  {
-   "id": "seguridad-vial-23-localidades-2026",
-   "fecha": "2026-12-25T17:06:50-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Educación vial llegó a 23 localidades de Chubut durante 2026",
-   "bajada": "Más de 12.000 chicos y adolescentes participaron de propuestas de concientización en más de 70 escuelas.",
-   "cuerpo": [
-    "El Ministerio de Seguridad y Justicia, a través de la Subsecretaría de Seguridad Vial, desarrolló durante el año una agenda de trabajo para promover conductas responsables al volante y mayor conciencia sobre el respeto de las normas de tránsito.",
-    "Más de 12.000 niños y adolescentes participaron de actividades en más de 70 establecimientos educativos. Además, se capacitó a más de 2.500 agentes y referentes institucionales.",
-    "El Parque Temático Vial “Lorenzo Rossi” y las delegaciones de la Agencia Provincial de Seguridad Vial llevaron las propuestas a 23 localidades chubutenses, con foco en incorporar hábitos responsables desde las primeras edades."
-   ],
-   "arte": "ruta",
-   "tema": "Seguridad vial"
-  },
-  {
-   "id": "superluna-playa-union",
-   "fecha": "2026-12-25T17:06:49-03:00",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "titulo": "La última Luna llena del año convocó a vecinos y turistas en Playa Unión",
-   "bajada": "La actividad gratuita combinó observación astronómica guiada y música en vivo en el Parador Galash.",
-   "cuerpo": [
-    "Vecinos, turistas y visitantes participaron de una actividad gratuita para observar la última Luna llena del año desde la costa de Playa Unión. Se realizó en el Parador Galash, con el acompañamiento del Ente Mixto Rawson Turístico (EMRaTur).",
-    "La jornada combinó observación astronómica guiada por Acrux Astroturismo con música en vivo. El gerente general del EMRaTur, Federico Simboli, destacó la gran convocatoria y la posibilidad de ver la salida de la Luna.",
-    "La propuesta forma parte de las nuevas actividades turísticas que impulsa el ente junto al sector privado, para sumar experiencias ligadas a los atractivos naturales de Rawson y Playa Unión."
-   ],
-   "arte": "playa",
-   "tema": "Verano en Playa Unión"
-  },
-  {
-   "id": "anfiteatro-playa-union-fin-de-semana",
-   "fecha": "2026-12-25T17:06:48-03:00",
-   "sec": "turismo",
-   "ciudad": "Rawson",
-   "titulo": "El Anfiteatro de Playa Unión tendrá música en vivo este sábado y domingo",
-   "bajada": "Artistas locales y regionales se presentarán desde las 20 en la programación de verano de la Municipalidad de Rawson.",
-   "cuerpo": [
-    "La Municipalidad de Rawson continuará este fin de semana con el cronograma cultural y musical de verano en el Anfiteatro de Playa Unión. Los espectáculos comenzarán a las 20 y participarán Matías Guerrero, Moya y su conjunto, Aura Fénix, Eze Bellido y su banda y The Beatres.",
-    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, detalló la programación e invitó a las familias, los vecinos y los visitantes a participar. El sábado el escenario se abrirá a las 20 con Matías Guerrero, seguido por Moya y su conjunto a las 21:30, y cerrará Aura Fénix."
-   ],
-   "arte": "escenario",
-   "tema": "Verano en Playa Unión"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
