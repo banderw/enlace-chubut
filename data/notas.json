@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "deportivo-madryn-primer-refuerzo-valenzuela",
+   "fecha": "2026-12-27T08:06:39-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn presentó a Carlos Valenzuela como su primer refuerzo para jugar en Primera",
+   "bajada": "El extremo de 29 años llega desde el Querétaro de México y es la primera incorporación del club aurinegro de cara a la próxima temporada.",
+   "cuerpo": [
+    "Deportivo Madryn comenzó a armar su plantel y confirmó la llegada de Carlos Fernando Valenzuela, extremo de 29 años que viene del Querétaro de México.",
+    "Valenzuela se formó en las divisiones inferiores de Racing Club y debutó como profesional en Nueva Chicago en 2016, cuando fue cedido para jugar en la Primera B Nacional. En esa etapa disputó 13 partidos y marcó un gol.",
+    "Pasó además por distintos países y categorías del fútbol profesional."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "lucas-valle-tc-2027-fispa-corse",
+   "fecha": "2026-12-27T08:06:38-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "TC: el rawsense Lucas Valle correrá en 2027 en el equipo del campeón Julián Santero",
+   "bajada": "El piloto de 34 años fue confirmado por el Fispa Corse Ambrogio Racing para manejar el tercer BMW del equipo en el Turismo Carretera.",
+   "cuerpo": [
+    "Lucas Valle, oriundo de Rawson, se incorporará la próxima temporada al Fispa Corse Ambrogio Racing. Compartirá estructura con el flamante campeón Julián Santero y con Rodrigo Lugón.",
+    "Valle debutó este año en el TC con un Dodge atendido por su propia estructura, el RV Racing. Durante la temporada cambió de marca y pasó a un Chevrolet, con el que logró su mejor resultado: un cuarto puesto en el Desafío de las Estrellas, disputado en San Juan.",
+    "El estreno del nuevo proyecto será en la fecha inaugural del campeonato 2027, prevista para el 13 y 14 de febrero en el autódromo de Rosario."
+   ],
+   "arte": "ruta",
+   "tema": "Turismo Carretera"
+  },
+  {
    "id": "rawson-banda-narco-penal-75-procesados",
    "fecha": "2026-12-27T07:06:37-03:00",
    "sec": "policiales",
@@ -1333,37 +1363,6 @@
    ],
    "arte": "ciudad",
    "tema": "Pirotecnia"
-  },
-  {
-   "id": "rawson-perro-guio-rescate-doble-trocha",
-   "fecha": "2026-12-25T18:06:48-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: un perro guió a un vecino hasta otro animal atrapado en el agua y Bomberos lo rescataron",
-   "bajada": "El episodio ocurrió cerca de la Doble Trocha. El perro rescatado se habría escapado de su casa por la pirotecnia.",
-   "cuerpo": [
-    "Un vecino que caminaba por el carril ciclístico de la Doble Trocha, en Rawson, fue guiado por un perro hasta el lugar donde otro animal había quedado atrapado en el agua, en inmediaciones de Diógenes Green, detrás del playón.",
-    "Al ver la situación, el hombre, identificado como Fabio, avisó de inmediato a Bomberos Voluntarios de Rawson. El rescate estuvo a cargo del sargento Paulo Castillo y los bomberos Gabriel Pereyra, Jesús Julián y Dylan Antipan.",
-    "El perro estaba muy asustado y se presume que se escapó de su hogar por el uso de pirotecnia. Quedó al cuidado de Fabio, a quien los bomberos reconocieron por su solidaridad.",
-    "Desde el cuartel volvieron a pedir que se evite la pirotecnia, por las consecuencias que provoca en los animales."
-   ],
-   "arte": "ciudad",
-   "tema": "Pirotecnia"
-  },
-  {
-   "id": "madryn-detenido-control-transito-moto",
-   "fecha": "2026-12-25T17:06:52-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: un hombre fue aprehendido tras intentar impedir el secuestro de una moto",
-   "bajada": "Ocurrió durante un control de tránsito en Boulevard Brown, a la altura de la Bajada 3.",
-   "cuerpo": [
-    "Un hombre fue aprehendido este viernes al mediodía en Puerto Madryn luego de intentar impedir el secuestro de una motocicleta durante un operativo de control de tránsito. Pasó cerca de las 12:10 en Boulevard Brown, a la altura de la Bajada 3.",
-    "Personal de Tránsito Municipal pidió colaboración policial al detectar a dos hombres en una moto Gilera, uno de ellos como acompañante sin casco. Los inspectores hicieron señales sonoras, pero los ocupantes no se detuvieron, hicieron una maniobra peligrosa y estacionaron antes de retirarse hacia la zona de la Bajada 3.",
-    "Cuando se inició el procedimiento para secuestrar la moto, uno de los hombres se presentó y se abrazó al vehículo para evitarlo, por lo que terminó aprehendido."
-   ],
-   "arte": "ciudad",
-   "tema": "Seguridad Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

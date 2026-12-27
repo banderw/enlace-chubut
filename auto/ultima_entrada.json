@@ -1,32 +1,46 @@
 {
  "notas": [
   {
-   "id": "rawson-banda-narco-penal-75-procesados",
-   "sec": "policiales",
+   "id": "lucas-valle-tc-2027-fispa-corse",
+   "sec": "deportes",
    "ciudad": "Rawson",
-   "tema": "Narcotráfico",
-   "titulo": "Procesaron a 75 personas por una red de venta de cocaína dirigida desde el penal federal de Rawson",
-   "bajada": "La Justicia Federal de Rawson firmó un procesamiento colectivo de 577 páginas contra una organización que abastecía de droga a Trelew, Rawson, Puerto Madryn y al interior de la Unidad 6.",
+   "tema": "Turismo Carretera",
+   "titulo": "TC: el rawsense Lucas Valle correrá en 2027 en el equipo del campeón Julián Santero",
+   "bajada": "El piloto de 34 años fue confirmado por el Fispa Corse Ambrogio Racing para manejar el tercer BMW del equipo en el Turismo Carretera.",
    "cuerpo": [
-    "El juez federal de Rawson Gustavo Lleral procesó a 75 personas acusadas de traficar droga desde la Unidad 6. Según la resolución, la banda era conducida por un interno alojado en máxima seguridad, que decidía cuándo, cómo, cuánto y dónde se vendía.",
-    "La droga se compraba en el norte del país y se comercializaba en Trelew, Rawson y Puerto Madryn, y también dentro del penal, aprovechando las visitas. Una de las pruebas más fuertes son las escuchas telefónicas, en las que el líder daba indicaciones a su pareja, también procesada, que actuaba desde Corrientes como brazo ejecutor de las operaciones y del movimiento de dinero.",
-    "Los investigadores detectaron que la organización mantenía un canal directo en el centro de la Ciudad de Buenos Aires con un grupo proveedor de droga de alta pureza, a un costo muy inferior al precio de reventa en Chubut. Las ganancias se lavaban en la economía formal con una estricta contabilidad.",
-    "Para distribuir, la red usaba servicios de mensajería urbana en moto, lo que permitía fraccionar los envíos y evitar el traslado de grandes cantidades en vehículos propios. \"Este método les permitía fraccionar los envíos, evitar el transporte de grandes cantidades en vehículos propios y dificultar la interceptación en controles policiales de rutina\", explicó el juez en su decisión."
+    "Lucas Valle, oriundo de Rawson, se incorporará la próxima temporada al Fispa Corse Ambrogio Racing. Compartirá estructura con el flamante campeón Julián Santero y con Rodrigo Lugón.",
+    "Valle debutó este año en el TC con un Dodge atendido por su propia estructura, el RV Racing. Durante la temporada cambió de marca y pasó a un Chevrolet, con el que logró su mejor resultado: un cuarto puesto en el Desafío de las Estrellas, disputado en San Juan.",
+    "El estreno del nuevo proyecto será en la fecha inaugural del campeonato 2027, prevista para el 13 y 14 de febrero en el autódromo de Rosario."
    ],
-   "foto": "policia",
-   "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.diariojornada.com.ar/429499/policiales/la_trama_de_berlin_y_su_cocaina_de_la_bomba_atomica"
+   "foto": "automovilismo",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-26-22-5-0-tc-lucas-valle-correra-en-el-equipo-campeon-en-2027"
+  },
+  {
+   "id": "deportivo-madryn-primer-refuerzo-valenzuela",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Deportivo Madryn",
+   "titulo": "Deportivo Madryn presentó a Carlos Valenzuela como su primer refuerzo para jugar en Primera",
+   "bajada": "El extremo de 29 años llega desde el Querétaro de México y es la primera incorporación del club aurinegro de cara a la próxima temporada.",
+   "cuerpo": [
+    "Deportivo Madryn comenzó a armar su plantel y confirmó la llegada de Carlos Fernando Valenzuela, extremo de 29 años que viene del Querétaro de México.",
+    "Valenzuela se formó en las divisiones inferiores de Racing Club y debutó como profesional en Nueva Chicago en 2016, cuando fue cedido para jugar en la Primera B Nacional. En esa etapa disputó 13 partidos y marcó un gol.",
+    "Pasó además por distintos países y categorías del fútbol profesional."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.eldiarioweb.com/2026/12/deportivo-madryn-confirma-su-primer-refuerzo-para-jugar-en-primera/"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-19-0-ya-hay-fecha-para-el-torneo-regional-patagonico-de-clubes-2027",
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-18-0-el-trelewense-maximiliano-robledo-abre-el-ano-peleando-en-mexico",
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-16-0-cuenta-regresiva-para-las-24-horas-de-pesca",
-  "https://www.elchubut.com.ar/deportes/2026-12-26-22-6-0-agrelo-cambia-marca-y-equipo",
-  "https://cholilaonline.ar/2026/12/boxing-day-premier-league-gol-mac-allister-enzo-fernandez.html",
-  "https://cholilaonline.ar/2026/12/river-lidero-ranking-mundial-asistencia-cuarto-ano-seguido-monumental.html",
-  "https://cholilaonline.ar/2026/12/rey-de-america.html",
-  "https://cholilaonline.ar/2026/12/maradona-en-harry-potter.html"
+  "https://www.elchubut.com.ar/deportes/2026-12-26-22-3-0-comenzo-oficialmente-el-ciclo-de-gustavo-alvarez-en-independiente",
+  "https://www.elchubut.com.ar/deportes/2026-12-26-22-2-0-boca-rechazo-una-oferta-por-zalazar-y-lo-prestara-a-atletico-tucuman",
+  "https://www.elchubut.com.ar/deportes/2026-12-26-22-1-0-marchesin-jugara-en-estudiantes",
+  "https://www.eldiarioweb.com/2026/12/karina-milei-viaja-a-corrientes-por-las-inundaciones/",
+  "https://www.eldiarioweb.com/2026/12/del-barrio-inta-al-colon-un-sueno-cumplido-a-traves-de-la-musica/",
+  "https://cholilaonline.ar/2026/12/empleos-2027-ia-aplicada-contratacion.html"
  ]
 }
