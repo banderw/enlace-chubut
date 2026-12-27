@@ -77,6 +77,100 @@
  ],
  "notas": [
   {
+   "id": "astroturismo-estancia-san-guillermo-madryn",
+   "fecha": "2026-12-27T14:06:54-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Astroturismo en Puerto Madryn: una propuesta para recorrer el cielo nocturno con mirada tehuelche",
+   "bajada": "Nani Pegoraro la impulsa desde 2021 en la Estancia San Guillermo y funciona durante todo el año.",
+   "cuerpo": [
+    "A pocos kilómetros de Puerto Madryn, el astroturismo amplía la oferta turística de Chubut. Lo impulsa Nani Pegoraro, guía con casi treinta años de trayectoria y creadora de Patagonia Sky Astroturismo, un emprendimiento que nació en mayo de 2021.",
+    "Durante la pandemia, Pegoraro hizo cursos y talleres de astronomía y armó la propuesta. En octubre de 2021 la presentó ante el Ministerio de Turismo de Chubut, que la declaró de interés provincial, y al año siguiente obtuvo el reconocimiento municipal en Madryn.",
+    "La experiencia combina astronomía, naturaleza, mitología y la cosmovisión de los tehuelches. Se hace con telescopios, más de 16 binoculares, aplicaciones para el celular y un puntero láser para señalar los cuerpos celestes. «Usamos el cielo de pizarrón», describió.",
+    "Pegoraro también destacó la importancia de proteger el cielo nocturno como patrimonio natural, cultural y científico."
+   ],
+   "arte": "noche",
+   "tema": "Astroturismo"
+  },
+  {
+   "id": "comodoro-ruta-3-rescate-choque-cenotafio",
+   "fecha": "2026-12-27T14:06:53-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: dos jóvenes quedaron atrapados en su auto tras chocar contra el guardarraíl en la Ruta 3",
+   "bajada": "El choque fue el sábado a la noche cerca del Cenotafio. Bomberos y Defensa Civil los rescataron y fueron llevados al hospital.",
+   "cuerpo": [
+    "Dos jóvenes de 18 y 15 años quedaron atrapados en un Ford Ka tras chocar contra el guardarraíl de la Ruta Nacional 3, cerca del Cenotafio, en Comodoro Rivadavia. Fue el sábado alrededor de las 19:40.",
+    "Según se informó, el conductor perdió el control del auto, que quedó detenido sobre la calzada. La estructura del habitáculo impidió que pudieran salir por sus propios medios.",
+    "Bomberos y agentes de Defensa Civil aseguraron la zona y los extrajeron. Una ambulancia les dio las primeras atenciones y los trasladó al hospital local para una evaluación médica. Las causas del siniestro no fueron precisadas oficialmente."
+   ],
+   "arte": "ruta",
+   "tema": "Policiales Comodoro"
+  },
+  {
+   "id": "robledo-mexico-titulo-fecombox-amb",
+   "fecha": "2026-12-27T14:06:52-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "El trelewense Maximiliano Robledo peleará en México por el título Fecombox de la AMB",
+   "bajada": "Será el 5 de febrero en La Paz, Baja California Sur, ante el local Francisco García Guillén.",
+   "cuerpo": [
+    "El boxeador trelewense Maximiliano Robledo, de 28 años, subirá al ring el 5 de febrero de 2027 en La Paz, Baja California Sur, México, donde se disputará el título Fecombox de la Asociación Mundial de Boxeo en peso pluma.",
+    "Su rival será el mexicano Francisco García Guillén, profesional desde 2020, con 11 triunfos, 2 derrotas y 1 empate, que viene de caer por nocaut el 11 de julio.",
+    "Robledo tiene 14 victorias y una derrota, y ocupa el sexto lugar del ranking mundial de la AMB. El 15 de agosto venció en Buenos Aires al ghanés John Laryea en un combate eliminatorio. Será su segunda pelea en México, donde en 2022 noqueó en un asalto a Luis Rivera Vargas.",
+    "La pelea será la coestelar de una cartelera organizada por la promotora ProBox."
+   ],
+   "arte": "escenario",
+   "tema": "Boxeo"
+  },
+  {
+   "id": "dolavon-cross-fin-de-anio-2026",
+   "fecha": "2026-12-27T14:06:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon cerró el año deportivo con una carrera que reunió a más de 120 corredores",
+   "bajada": "Franco Giménez y Ofelia Cypuzak ganaron los 7K; Facundo Robledo y Ciria Berwyn se impusieron en los 4K.",
+   "cuerpo": [
+    "La última competencia del calendario deportivo municipal de Dolavon se corrió el sábado por la noche, con más de 120 inscriptos de distintas localidades de la provincia.",
+    "En los 7K ganó el local Franco Giménez, con 24 minutos y 40 segundos, seguido por Martín León (Paso de Indios) y Mauro Sánchez. En mujeres, la rawsense Ofelia Cypuzak fue la mejor, con 33:35, por delante de Chantal Bazán y Violeta Ranguileo.",
+    "En los 4K se impusieron Facundo Robledo y Ciria Berwyn, ambos de Las Plumas. El circuito combinó lomas, bardas y tramos callejeros.",
+    "Con esta prueba, Dolavon cerró un año de intensa actividad con competencias que convocaron a participantes de toda la provincia."
+   ],
+   "arte": "cancha",
+   "tema": "Running"
+  },
+  {
+   "id": "deportivo-madryn-primera-impacto-economico",
+   "fecha": "2026-12-27T14:06:50-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Sastre: el ascenso de Deportivo Madryn a Primera dará impulso a la economía y al turismo de la región",
+   "bajada": "El presidente del club anticipó obras en el estadio, un presupuesto que podría duplicarse y el debut como local el 24 de enero.",
+   "cuerpo": [
+    "El presidente de Deportivo Madryn, Ricardo Sastre, dijo que el ascenso a la Liga Profesional abre un escenario económico y turístico para Puerto Madryn y la región. Entre los beneficiados mencionó a la hotelería, la gastronomía y el comercio, por la llegada de equipos e hinchas visitantes.",
+    "Estimó que cada partido podría traer entre 1.000 y 3.000 visitantes y contó que agencias de viajes y empresas de transporte ya le hicieron saber su interés. «Esto no solamente va a ser un torneo de fútbol», sostuvo.",
+    "Sobre lo deportivo, explicó que el club ya planifica 2027: la pretemporada comienza el 4 de enero y el debut como local será el 24 de enero ante Independiente. Descartó que alguna vez se haya evaluado postergar el estreno: «No existía esa posibilidad, en absoluto».",
+    "Anticipó además obras en el estadio Abel Sastre y un presupuesto que podría duplicarse. «Nos queremos quedar muchos años en Primera», afirmó."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "incendio-pastizales-el-elsa-playa-union",
+   "fecha": "2026-12-27T14:06:49-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Gran incendio de pastizales en la curva de El Elsa, en Playa Unión",
+   "bajada": "Bomberos Voluntarios de Rawson y la Policía trabajan en la zona, cerca del puerto, donde se ve una gran columna de humo.",
+   "cuerpo": [
+    "Un incendio de pastizales de gran magnitud se desató pasado el mediodía de este domingo en la curva de El Elsa, en Playa Unión. La columna de humo se veía desde distintos puntos, en cercanías del puerto.",
+    "Personal policial recorre el área para delimitarla, mientras que dotaciones de Bomberos Voluntarios de Rawson trabajan para sofocar las llamas.",
+    "Mientras dure el operativo, se pide evitar la circulación por la avenida Marcelino González. Todavía no se informaron las causas del fuego."
+   ],
+   "arte": "humo",
+   "tema": "Incendios"
+  },
+  {
    "id": "lancha-transparente-puerto-piramides",
    "fecha": "2026-12-27T13:07:10-03:00",
    "sec": "turismo",
@@ -1273,98 +1367,6 @@
    ],
    "arte": "humo",
    "tema": "Navidad solidaria"
-  },
-  {
-   "id": "navidad-nuestra-catedral-trelew",
-   "fecha": "2026-12-26T05:06:22-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "«Navidad Nuestra» sonó en la Catedral María Auxiliadora de Trelew",
-   "bajada": "Una orquesta infanto-juvenil y dos coros presentaron la obra de Ariel Ramírez y Félix Luna ante un numeroso público.",
-   "cuerpo": [
-    "La Catedral María Auxiliadora de Trelew fue escenario de la presentación de «Navidad Nuestra», la obra del maestro Ariel Ramírez y el historiador Félix Luna. La interpretaron en conjunto la Orquesta Infanto-Juvenil de Instrumentos Latinoamericanos Andrés Chazarreta, el Coro Municipal de Jóvenes y los Cantorcitos de El VIRCh.",
-    "El concierto se realizó el martes a las 21 y, a lo largo de sus seis movimientos, propuso una mirada musical y folclórica latinoamericana sobre el nacimiento de Jesús, con los ritmos y las tradiciones de Sudamérica.",
-    "El público acompañó con respeto y calidez cada interpretación. La presentación también puso en valor el trabajo educativo y cultural de las agrupaciones musicales de la ciudad, donde la formación de niños, adolescentes y jóvenes, tanto en la práctica instrumental como en la coral, funciona como herramienta de integración comunitaria."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "damas-rosadas-hospital-trelew-navidad",
-   "fecha": "2026-12-26T05:06:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Las Damas Rosadas visitaron a pacientes internados en el Hospital de Trelew en Nochebuena",
-   "bajada": "Las voluntarias recorrieron los pisos del Hospital María Humphreys con Mamá Noel y entregaron regalos a quienes pasaron la Navidad internados.",
-   "cuerpo": [
-    "Las Damas Rosadas de Trelew visitaron este 24 de diciembre los distintos pisos del Hospital María Humphreys, acompañadas por Mamá Noel, para entregar pequeños regalos a los pacientes que no pudieron pasar la Nochebuena en sus hogares.",
-    "Las voluntarias hicieron la recorrida junto a la coordinadora del voluntariado, Rosa Jaramillo, y compartieron un momento especial con las personas que atraviesan estas fechas lejos de sus seres queridos.",
-    "El voluntariado hospitalario acompaña a pacientes y colabora con quienes necesitan asistencia o no tienen familiares cerca desde hace cuatro décadas. Su compromiso se mantiene durante todo el año y también en las fiestas, cuando la compañía y la escucha son una forma de hacerles sentir que no están solos."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad solidaria"
-  },
-  {
-   "id": "bomberos-trelew-nuevo-utv-4x4",
-   "fecha": "2026-12-26T04:06:27-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Bomberos Voluntarios de Trelew compraron un vehículo todoterreno UTV 4x4",
-   "bajada": "La unidad fue adquirida en el exterior y todavía no llegó al país. Tiene malacate e iluminación para intervenciones en terrenos de difícil acceso.",
-   "cuerpo": [
-    "Los Bomberos Voluntarios de Trelew anunciaron la compra de un vehículo UTV 4x4, adquirido en el exterior y que aún no llegó al país. Es una unidad utilitaria todoterreno, pensada para circular por terrenos difíciles o sectores a los que los vehículos convencionales no pueden acceder.",
-    "Cuenta con malacate e iluminación, lo que amplía sus usos en búsqueda y rescate, asistencia en zonas de difícil acceso, incendios forestales y traslado de herramientas y personal en áreas rurales.",
-    "Desde la institución explicaron que la incorporación es fruto del aporte de los vecinos y de una administración responsable, junto al trabajo de la Comisión Directiva y la Jefatura del Cuerpo Activo. «Cada aporte cuenta, cada colaboración suma y cada logro es de todos», expresaron."
-   ],
-   "arte": "humo",
-   "tema": "Bomberos"
-  },
-  {
-   "id": "para-renacer-tonada-carel-inchausti",
-   "fecha": "2026-12-26T04:06:26-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "«Para Renacer Tonada»: la cantora patagónica Gabriela Carel estrena canción el 1º de enero",
-   "bajada": "La letra es de Carel y la música del compositor Eugenio Inchausti. Estará en plataformas digitales desde la medianoche del 1º de enero y el videoclip saldrá esa noche.",
-   "cuerpo": [
-    "La cantora patagónica Gabriela Carel lanzará el 1º de enero «Para Renacer Tonada», una canción de raíz folklórica con música de Eugenio Inchausti, integrante fundador de «Los Arroyeños» y autor de «Que se vengan los chicos».",
-    "El tema estará disponible en plataformas digitales desde las 00:00 y el videoclip se estrenará a las 20:00 en el canal de YouTube «Gabriela Carel Música». Fue filmado en una casa de campo, con Justo Epulef en guitarra, Santiago Goodman en piano y Axel Sánchez en batería.",
-    "La canción habla de las transformaciones de la vida, las huellas de los caminos recorridos y la posibilidad de volver a empezar. Para Carel, el lanzamiento marca además su regreso a la actividad artística tras meses detenida por un accidente automovilístico que sufrió junto a su familia."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
-  },
-  {
-   "id": "trelew-lanzamiento-colonias-verano-28-diciembre",
-   "fecha": "2026-12-26T03:06:05-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Trelew lanzará oficialmente el lunes 28 las colonias de vacaciones y otras propuestas de verano",
-   "bajada": "Las actividades para chicos de 6 a 12 años se harán del 11 de enero al 5 de febrero en 15 sedes, con cupos limitados e inscripción online.",
-   "cuerpo": [
-    "La Municipalidad de Trelew hará este lunes 28 el lanzamiento oficial de las colonias de vacaciones y de otras propuestas recreativas para el verano. La secretaria de Políticas para el Bienestar Integral, Mariana Medina, explicó que será un anuncio que no se limita a las colonias.",
-    "Las actividades para niños de 6 a 12 años se desarrollarán desde el 11 de enero hasta el 5 de febrero, durante cuatro semanas, de 9 a 12 horas, en 15 sedes entre escuelas y gimnasios municipales. Los cupos son limitados, con un máximo aproximado de 40 participantes por sede.",
-    "Las inscripciones ya están habilitadas de forma online en la página web del municipio. La confirmación será presencial en cada sede, posiblemente los días 7 y 8 de enero, y los tutores deberán presentar la documentación necesaria para tramitar el seguro.",
-    "Medina destacó que las colonias incluyen propuestas deportivas, artísticas, recreativas y de formación, con actividades de concientización vial y contenidos de salud sobre cuidados bucales y nutrición. Entre las más esperadas está la visita al natatorio municipal, que volverá a estar disponible tras los trabajos de refacción y limpieza."
-   ],
-   "arte": "escuela",
-   "tema": "Colonias de vacaciones"
-  },
-  {
-   "id": "fiesta-nacional-bagual-jose-de-san-martin-2026",
-   "fecha": "2026-12-26T02:06:27-03:00",
-   "sec": "turismo",
-   "ciudad": "José de San Martín",
-   "titulo": "José de San Martín despide el año con la cuarta Fiesta Nacional del Bagual",
-   "bajada": "Será del miércoles 30 de diciembre al viernes 1 de enero de 2027, con destrezas criollas, folclore y bailes populares.",
-   "cuerpo": [
-    "La localidad de José de San Martín, a casi 490 kilómetros de Trelew, vivirá la cuarta edición de la Fiesta Nacional del Bagual, la última del año. Habrá tres jornadas de actividades tradicionalistas, destrezas criollas, música folclórica y espectáculos populares.",
-    "El miércoles 30 comenzará con desfile criollo, acto protocolar, asado popular, tirada de riendas, pialada, carrera del potro crudo y montas en categoría crinas. Por la noche actuarán Jairo y Changada, de Salta; Dúo 440, de El Maitén; Cachito González, de Santa Fe; y Fran y Octavio, además de ballets invitados.",
-    "El jueves 31 habrá rueda en categoría gurupa con 100 caballos y un baile popular con Va pa Arriba y Los Tropicales del Valle. El viernes 1 será el turno de la rueda en categoría bastos con encimera, también con 100 caballos, y una gran final con bingo de seis millones de pesos en premios y el cierre musical de Repatra y Contra Marca.",
-    "La entrada general cuesta 10.000 pesos por jornada, el acceso a la peña tiene el mismo valor y el baile, 15.000 pesos."
-   ],
-   "arte": "valle",
-   "tema": "Fiesta del Bagual"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
