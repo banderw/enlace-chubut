@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "rawson-banda-narco-penal-75-procesados",
+   "fecha": "2026-12-27T07:06:37-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Procesaron a 75 personas por una red de venta de cocaína dirigida desde el penal federal de Rawson",
+   "bajada": "La Justicia Federal de Rawson firmó un procesamiento colectivo de 577 páginas contra una organización que abastecía de droga a Trelew, Rawson, Puerto Madryn y al interior de la Unidad 6.",
+   "cuerpo": [
+    "El juez federal de Rawson Gustavo Lleral procesó a 75 personas acusadas de traficar droga desde la Unidad 6. Según la resolución, la banda era conducida por un interno alojado en máxima seguridad, que decidía cuándo, cómo, cuánto y dónde se vendía.",
+    "La droga se compraba en el norte del país y se comercializaba en Trelew, Rawson y Puerto Madryn, y también dentro del penal, aprovechando las visitas. Una de las pruebas más fuertes son las escuchas telefónicas, en las que el líder daba indicaciones a su pareja, también procesada, que actuaba desde Corrientes como brazo ejecutor de las operaciones y del movimiento de dinero.",
+    "Los investigadores detectaron que la organización mantenía un canal directo en el centro de la Ciudad de Buenos Aires con un grupo proveedor de droga de alta pureza, a un costo muy inferior al precio de reventa en Chubut. Las ganancias se lavaban en la economía formal con una estricta contabilidad.",
+    "Para distribuir, la red usaba servicios de mensajería urbana en moto, lo que permitía fraccionar los envíos y evitar el traslado de grandes cantidades en vehículos propios. \"Este método les permitía fraccionar los envíos, evitar el transporte de grandes cantidades en vehículos propios y dificultar la interceptación en controles policiales de rutina\", explicó el juez en su decisión."
+   ],
+   "arte": "noche",
+   "tema": "Narcotráfico"
+  },
+  {
    "id": "trelew-veteranos-clausura-campeones",
    "fecha": "2026-12-27T06:06:28-03:00",
    "sec": "deportes",
@@ -1348,21 +1364,6 @@
    ],
    "arte": "ciudad",
    "tema": "Seguridad Madryn"
-  },
-  {
-   "id": "corte-agua-comodoro-scpl-25-26-diciembre",
-   "fecha": "2026-12-25T17:06:51-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: cortes de agua de 24 horas este viernes y sábado para recuperar reservas",
-   "bajada": "La SCPL programó interrupciones en Zona Norte y en Zona Sur y Central, desde las 18.",
-   "cuerpo": [
-    "La Sociedad Cooperativa Popular Limitada (SCPL) dispuso cortes programados de agua en Comodoro Rivadavia para recuperar las reservas de Puesto La Mata. Cada interrupción durará 24 horas y comenzará a las 18.",
-    "La Zona Norte quedará sin servicio desde este viernes 25 de diciembre, y la Zona Sur y Central desde el sábado 26.",
-    "Desde la cooperativa pidieron a los vecinos hacer un uso racional del agua durante ambas jornadas para acompañar la recomposición de los niveles."
-   ],
-   "arte": "ciudad",
-   "tema": "Agua en Comodoro"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
