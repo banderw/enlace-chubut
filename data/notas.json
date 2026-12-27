@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "comodoro-detenido-robo-ropa-alvear",
+   "fecha": "2026-12-27T12:06:53-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: detuvieron a un hombre de 33 años que intentaba robar ropa en un local céntrico",
+   "bajada": "La dueña del comercio alertó a un patrullero que pasaba por la calle Alvear y la Policía lo apresó dentro del local.",
+   "cuerpo": [
+    "El hecho ocurrió el sábado 26 de diciembre, alrededor de las 13.45, en un local de la calle Alvear, entre Sarmiento y San Martín. Efectivos de la Comisaría Seccional Segunda patrullaban la zona cuando la propietaria les hizo señas para que se acercaran.",
+    "Al ingresar, los policías encontraron a un hombre con siete prendas que pretendía llevarse, valuadas en 20.000 pesos. El sospechoso, de 33 años, quedó detenido y a disposición de la Justicia."
+   ],
+   "arte": "ciudad",
+   "tema": "Policiales Comodoro"
+  },
+  {
+   "id": "trochita-salidas-enero-2027",
+   "fecha": "2026-12-27T12:06:52-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "La Trochita confirmó unas 20 salidas para enero de 2027 desde Esquel y El Maitén",
+   "bajada": "El Viejo Expreso Patagónico tiene definido su calendario del primer mes del año en sus dos estaciones operativas.",
+   "cuerpo": [
+    "En el tramo Esquel–Nahuelpan habrá viajes los martes, jueves y sábados desde el martes 5 hasta el sábado 30 de enero. Desde El Maitén hacia Ingeniero Thomae, las salidas serán los miércoles y sábados, desde el miércoles 6 hasta el sábado 30.",
+    "El servicio, que depende del Ministerio de Producción del Chubut, prevé recibir a cientos de visitantes de la región, el país y el exterior. Desde la Gerencia indicaron que el interés por ambos recorridos viene en aumento en las últimas semanas.",
+    "Los pasajes se pueden comprar en la plataforma online www.latrochita.org.ar, en agencias de turismo o en la boletería presencial."
+   ],
+   "arte": "tren",
+   "tema": "La Trochita"
+  },
+  {
+   "id": "aeropuertos-trelew-madryn-noviembre",
+   "fecha": "2026-12-27T12:06:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew creció 21% en pasajeros aéreos en noviembre y Madryn cayó 31%",
+   "bajada": "Las dos terminales del noreste de Chubut tuvieron resultados opuestos frente al mismo mes de 2025.",
+   "cuerpo": [
+    "El aeropuerto de Trelew movió unos 42.000 pasajeros en noviembre, un 21% más que un año atrás, y quedó entre las terminales con mejor evolución interanual del país, según las estadísticas del Sistema Integrado de Aviación Civil.",
+    "En Puerto Madryn, el aeropuerto El Tehuelche registró alrededor de 12.000 pasajeros, un 31% menos, una de las mayores bajas del relevamiento nacional.",
+    "El dato de Trelew se destaca porque, en el mismo mes, el movimiento total de pasajeros en los aeropuertos argentinos se contrajo un 5%."
+   ],
+   "arte": "ciudad",
+   "tema": "Aeropuertos",
+   "lugar": "lado"
+  },
+  {
+   "id": "playas-madryn-podio-continental",
+   "fecha": "2026-12-27T12:06:50-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Las Canteras y El Doradillo, entre las mejores playas rurales de América",
+   "bajada": "Dos costas de Puerto Madryn quedaron en el podio de su categoría en un ranking científico que evaluó 137 playas de nueve países.",
+   "cuerpo": [
+    "El relevamiento anual, considerado el más importante del continente, califica cada playa con un puntaje de 0 a 1 con un mismo marco científico aplicado desde 2023 y validado por un consejo científico independiente.",
+    "En la categoría de playas rurales, que analizó 16 costas, ganó Tucuns, de Brasil, con 0,945. Detrás quedaron Las Canteras, con 0,917, y El Doradillo, con 0,914, que superaron a Los Ángeles, de Colombia, con 0,912.",
+    "La Argentina también tuvo presencia en otra categoría: Mar Chiquita se quedó con el segundo puesto entre las playas de poblado, con 0,905, detrás de una playa brasileña que lideró con 0,940. En total se evaluaron 24 playas argentinas."
+   ],
+   "arte": "playa",
+   "tema": "Turismo Madryn",
+   "lugar": "lead"
+  },
+  {
    "id": "juegos-comunales-2026-balance",
    "fecha": "2026-12-27T11:07:25-03:00",
    "sec": "deportes",
@@ -167,8 +228,7 @@
     "La largada será el 5 de septiembre de 2027. Los 70 K saldrán a las 3.30 desde el centro de la ciudad hasta la Estancia San Guillermo, con un tiempo total estimado de 13 horas. Las demás distancias partirán desde la estancia: a las 5.30 los 50 K, a las 7.30 los 35 K, a las 8 los 25 K, a las 9.15 los 15 K y a las 9.45 los 6 K. Las categorías se dividen cada cinco años."
    ],
    "arte": "meseta",
-   "tema": "Destino Madryn",
-   "lugar": "lado"
+   "tema": "Destino Madryn"
   },
   {
    "id": "agrupacion-desocupados-pesca-chubut",
@@ -184,8 +244,7 @@
     "«Consideramos fundamental que la problemática de los trabajadores desocupados forme parte de la agenda pública provincial», sostuvo la organización en un comunicado. Y agregó: «La pesca no es solamente una actividad económica: detrás de ella existen trabajadores, familias y comunidades que necesitan oportunidades»."
    ],
    "arte": "mar",
-   "tema": "Empleo pesquero",
-   "lugar": "lead"
+   "tema": "Empleo pesquero"
   },
   {
    "id": "deportivo-madryn-primer-refuerzo-valenzuela",
@@ -1305,64 +1364,6 @@
    ],
    "arte": "escuela",
    "tema": "Inclusión"
-  },
-  {
-   "id": "hospital-isola-navidad-sin-urgencias",
-   "fecha": "2026-12-25T21:06:31-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: la Guardia del Hospital Ísola no tuvo urgencias en Nochebuena y Navidad",
-   "bajada": "Desde la Dirección del hospital informaron que los festejos transcurrieron con total normalidad y sin cuadros que requirieran emergencias.",
-   "cuerpo": [
-    "La Guardia y Emergencias del hospital público Andrés Ísola, de Puerto Madryn, no recibió pacientes con cuadros de urgencia durante Nochebuena y Navidad, según informó la Dirección del establecimiento.",
-    "Durante el período festivo solo se registraron consultas habituales de baja complejidad, por lo que el servicio de Guardia funcionó sin mayores inconvenientes.",
-    "De esta manera, la Navidad transcurrió sin episodios de gravedad en el principal hospital público de la ciudad."
-   ],
-   "arte": "ciudad",
-   "tema": "Hospital Ísola"
-  },
-  {
-   "id": "tiago-pena-selknam-super-rugby",
-   "fecha": "2026-12-25T20:07:07-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "El pilar Tiago Peña, formado en Bigornia, se suma a Selknam de Chile",
-   "bajada": "El jugador de 22 años, nacido en Rawson, dejará el Jockey Club de Villa María para afrontar el Super Rugby Américas.",
-   "cuerpo": [
-    "Peña es pilar derecho, mide 1,80 metro y pesa 120 kilos. Se formó en Bigornia Club y en 2023 pasó al Jockey Club de Villa María, donde se desarrolló en el plantel superior. Será su primera experiencia en el rugby profesional sudamericano.",
-    "Selknam, dirigido por Jake Mangin, necesita recambio en la primera línea porque el inicio del torneo coincide con la gira europea de Los Cóndores en febrero de 2027. El equipo debutará el sábado 20 de febrero ante Tarucas, en Tucumán."
-   ],
-   "arte": "rugby",
-   "tema": "Rugby"
-  },
-  {
-   "id": "sportivo-trelew-cierre-2026",
-   "fecha": "2026-12-25T20:07:06-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Sportivo Trelew cerró 2026 con una jornada de juegos y reconocimientos",
-   "bajada": "El club que reúne básquet, vóley y handball celebró el final de temporada en el Polideportivo del Sindicato de Empleados de Comercio.",
-   "cuerpo": [
-    "La actividad empezó por la mañana y se extendió hasta la tarde, con juegos, propuestas recreativas y un almuerzo de camaradería. Los responsables del club y los profesores de básquet, vóley y handball entregaron reconocimientos a los participantes.",
-    "Las familias acompañaron a los deportistas durante todo el encuentro. El club, que cumplirá tres años de vida el 7 de febrero, se prepara para 2027 con objetivos deportivos, sociales y de infraestructura."
-   ],
-   "arte": "cancha",
-   "tema": "Clubes de Trelew"
-  },
-  {
-   "id": "profetp-41-escuelas-tecnicas",
-   "fecha": "2026-12-25T20:07:05-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Chubut creó un programa de financiamiento para 41 escuelas técnicas",
-   "bajada": "El PROFETP complementa los fondos nacionales y alcanza a todas las instituciones estatales de Educación Técnico Profesional de la provincia.",
-   "cuerpo": [
-    "El Ministerio de Educación del Chubut, a través de la Subsecretaría de Planeamiento y Políticas Educativas, puso en marcha el Programa Provincial de Financiamiento para la Educación Técnico Profesional (PROFETP), establecido por la Resolución ME Nº 519/26.",
-    "Los recursos podrán destinarse a equipamiento, herramientas e insumos, software especializado y conectividad, además de proyectos institucionales, prácticas profesionalizantes, iniciativas de innovación y actualización docente.",
-    "El programa comprende a las 41 instituciones estatales de la modalidad en toda la provincia y busca también fortalecer el vínculo de las escuelas con el sector socioproductivo."
-   ],
-   "arte": "escuela",
-   "tema": "Educación técnica"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
