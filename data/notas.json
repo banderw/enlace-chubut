@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "homenaje-miyazaki-trevelin-esquel",
+   "fecha": "2026-12-27T03:06:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "«Homenaje a Miyazaki» llegará en enero a Trevelin y Esquel con música en vivo y proyecciones",
+   "bajada": "El espectáculo recorrerá seis localidades de la región y tendrá dos funciones confirmadas en Chubut.",
+   "cuerpo": [
+    "La propuesta «Homenaje a Miyazaki» combina interpretaciones musicales en vivo con proyecciones audiovisuales inspiradas en el universo del cineasta japonés Hayao Miyazaki. Pasará por Trevelin y Esquel durante enero.",
+    "El espectáculo repasa temas como la naturaleza, la infancia, la amistad, la identidad y el vínculo de las personas con su entorno, en un formato pensado para público familiar y de distintas edades.",
+    "La gira completa abarca seis localidades de Chubut, Río Negro y Neuquén. Las entradas para Esquel, Trevelin y Villa La Angostura se consiguen por entrada web; para Epuyén, Bariloche y Rada Tilly, hay que consultar disponibilidad directamente en cada sala."
+   ],
+   "arte": "escenario",
+   "tema": "Espectáculos"
+  },
+  {
    "id": "karina-milei-corrientes-comite-emergencias",
    "fecha": "2026-12-27T02:06:43-03:00",
    "sec": "nacionales",
@@ -1343,21 +1358,6 @@
    ],
    "arte": "cancha",
    "tema": "Running"
-  },
-  {
-   "id": "tribunal-faltas-madryn-balance-2026",
-   "fecha": "2026-12-25T16:06:58-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: el Tribunal de Faltas dictó unas 5.300 sentencias en 2026, casi 80% por tránsito",
-   "bajada": "Su titular, Sergio Segovia, señaló que el estacionamiento indebido es la infracción más habitual y que bajaron las alcoholemias positivas.",
-   "cuerpo": [
-    "El Tribunal de Faltas de Puerto Madryn contabilizó alrededor de 5.300 sentencias durante 2026. Según el balance de su titular, Sergio Segovia, aproximadamente ocho de cada diez infracciones corresponden a faltas de tránsito, con predominio del estacionamiento indebido: obstruir garajes, estacionar sobre rampas de accesibilidad o frente a bancos.",
-    "Segovia recordó que quienes no estén de acuerdo con una multa pueden presentar su descargo, mientras que quienes opten por el pago voluntario acceden a una reducción del 50% y a la posibilidad de abonar en cuotas.",
-    "Otro punto del balance es la caída de las alcoholemias positivas: rondan los 20 casos por fin de semana, frente a los 25 o 30 de antes, con jornadas recientes por debajo de diez. \"Podemos decir que es un logro\", afirmó el titular del Tribunal, que vinculó la tendencia a multas más severas y a una mayor conciencia vial."
-   ],
-   "arte": "ciudad",
-   "tema": "Tránsito"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
