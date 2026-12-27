@@ -1,30 +1,48 @@
 {
  "notas": [
   {
-   "id": "el-nino-atn-reclamo-diputados-uxp",
-   "sec": "nacionales",
-   "ciudad": "Provincia",
-   "tema": "El Niño",
-   "titulo": "Diputados de Unión por la Patria piden repartir $1,2 billones en ATN por la crecida de los ríos",
-   "bajada": "La crecida por El Niño ya suma 18.141 afectados en seis provincias. El Gobierno nacional giró $19.500 millones a cinco distritos y no prevé ampliar la cifra en el corto plazo.",
+   "id": "esquel-girsu-modulo-2-balance",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Residuos Esquel",
+   "titulo": "Esquel: el Girsu hizo balance del año y destacó el Módulo 2 de enterramiento sanitario",
+   "bajada": "La gerenta del área, Mariana López Rey, aseguró que en 2026 se cumplieron los objetivos y que ya se presentó ante la Justicia el informe que acredita que el nuevo módulo está operativo.",
    "cuerpo": [
-    "Diputados nacionales de Unión por la Patria presentaron un proyecto de resolución para que el Gobierno nacional distribuya $1,2 billones en Aportes del Tesoro Nacional (ATN) entre las provincias afectadas por la crecida de los ríos. El texto lleva las firmas de Germán Martínez, Ariel Rauschenberger y María Graciela de la Rosa.",
-    "El monto equivale a la mitad del saldo acumulado y no repartido del fondo, que a fines de octubre era de $2,39 billones. La propuesta plantea que el 25% se divida en partes iguales entre las provincias y la Ciudad de Buenos Aires, y el 75% restante según los coeficientes de coparticipación.",
-    "Los legisladores señalaron además que hay pedidos por $202.000 millones de Buenos Aires, Corrientes, Entre Ríos, Misiones y Santa Fe por emergencias hídricas que figuran «sin curso».",
-    "Del lado oficial, la Casa Rosada transfirió $19.500 millones a cinco distritos: el último giro, del 22 de diciembre, asignó $5.000 millones a Córdoba, $4.000 millones a cada una de Formosa, Misiones y Chaco, y $2.500 millones a Corrientes. Según fuentes oficiales, no se prevé ampliar esa cifra en el cortísimo plazo."
+    "La gerenta de Gestión Integral de Residuos Sólidos Urbanos (Girsu) de Esquel, Mariana López Rey, evaluó el trabajo del año y afirmó que se alcanzaron objetivos que mejoraron el tratamiento de los residuos en la ciudad.",
+    "Entre los logros, destacó la construcción del Módulo 2 de enterramiento sanitario en la Planta de Residuos, una obra con una inversión de 2 mil millones de pesos financiada con fondos propios del municipio y que hoy está en funcionamiento.",
+    "López Rey indicó que el municipio ya presentó ante la Justicia el último informe que acredita que el módulo está operativo, con el objetivo de avanzar y cerrar la causa judicial originada en un amparo ambiental de un vecino. También mencionó que se llegó a un acuerdo con Trevelin sobre el aporte de ese municipio para financiar la Planta.",
+    "Además, explicó que el área consiguió recursos externos mediante la presentación de proyectos, lo que permitió incorporar equipamiento para el Centro de Barrido y Recolección, y que se espera la llegada de una nueva máquina para el tratamiento de residuos."
    ],
-   "foto": "agua",
-   "arte": "valle",
-   "origen": "https://cholilaonline.ar/2026/12/conflicto-politico-por-el-nino-argentina.html"
+   "foto": "limpieza",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-26-22-39-0-lopez-rey-dijo-que-este-ano-se-alcanzaron-los-objetivos-propuestos-desde-el-girsu"
+  },
+  {
+   "id": "esquel-cooperadora-hospital-balance",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Salud pública",
+   "titulo": "La Cooperadora del Hospital de Esquel cerró 2026 con nuevo equipamiento médico",
+   "bajada": "Incorporó un gastroendoscopio valuado en 60 millones de pesos y un histeroscopio para Ginecología, y seguirá pagando ambos equipos durante 2027.",
+   "cuerpo": [
+    "La Cooperadora del Hospital Zonal Esquel hizo un balance muy positivo de 2026: cumplió los objetivos planteados y respondió a la demanda de equipamiento surgida desde el hospital.",
+    "Entre las adquisiciones sobresalen un gastroendoscopio valuado en 60 millones de pesos y un histeroscopio para el Servicio de Ginecología. La entidad informó que en 2027 continuará afrontando los compromisos de pago asumidos por ambos equipos.",
+    "También destinó recursos a comprar equipamiento médico de menor valor, pero de mucha importancia para las prestaciones de los distintos servicios.",
+    "Desde la Cooperadora valoraron la solidaridad de los vecinos, cuyo aporte voluntario como socios hizo posibles las compras del año."
+   ],
+   "foto": "hospital",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/esquel/2026-12-26-22-37-0-cooperadora-del-hospital-trazo-balance-positivo-del-trabajo-realizado-en-el-ano"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-26-22-47-0-murio-julio-duplaa-a-los-89-anos-referente-del-tango",
-  "https://www.elchubut.com.ar/rawson/2026-12-26-22-45-0-programa-municipal-yo-puedo-cerro-el-ano-con-capacitaciones-en-electricidad-y-carpinteria",
-  "https://www.elchubut.com.ar/rawson/2026-12-26-22-44-0-continuan-las-inscripciones-para-la-colonia-de-verano",
-  "https://www.elchubut.com.ar/rawson/2026-12-26-22-42-0-bomberos-controlaron-un-incendio-en-un-quincho-de-una-vivienda-del-barrio-covira",
-  "https://cholilaonline.ar/2026/12/gnl-vaca-muerta-hilli-episeyo-recorrida-2027.html",
-  "https://cholilaonline.ar/2026/12/kicillof-y-maximo-kirchner-se-reunieron.html",
-  "https://cholilaonline.ar/2026/12/acuerdo-con-ee-uu-2.html"
+  "https://www.elchubut.com.ar/esquel/2026-12-26-22-38-0-la-municipalidad-convoco-a-una-reunion-en-valle-chico-con-propietarios-de-terrenos-de-policia-salud-y-educacion",
+  "https://www.elchubut.com.ar/internacionales/2026-12-26-22-35-0-paraguay-recomendo-la-evacuacion-de-una-ciudad-fronteriza-con-la-argentina",
+  "https://cholilaonline.ar/2026/12/rebote-final-la-imagen-de-milei-subio-en-diciembre-pero-no-alcanzo.html",
+  "https://cholilaonline.ar/2026/12/chubut-impulso-mas-de-100-propuestas-de-capacitacion-laboral-durante-2026-y-alcanzo-a-casi-2-000-personas.html",
+  "https://cholilaonline.ar/2026/12/aumento-prepagas-enero-2027-subas-salud-publica.html",
+  "https://cholilaonline.ar/2026/12/crece-la-tension-por-cuba.html"
  ]
 }

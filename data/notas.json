@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "esquel-cooperadora-hospital-balance",
+   "fecha": "2026-12-27T05:06:22-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "La Cooperadora del Hospital de Esquel cerró 2026 con nuevo equipamiento médico",
+   "bajada": "Incorporó un gastroendoscopio valuado en 60 millones de pesos y un histeroscopio para Ginecología, y seguirá pagando ambos equipos durante 2027.",
+   "cuerpo": [
+    "La Cooperadora del Hospital Zonal Esquel hizo un balance muy positivo de 2026: cumplió los objetivos planteados y respondió a la demanda de equipamiento surgida desde el hospital.",
+    "Entre las adquisiciones sobresalen un gastroendoscopio valuado en 60 millones de pesos y un histeroscopio para el Servicio de Ginecología. La entidad informó que en 2027 continuará afrontando los compromisos de pago asumidos por ambos equipos.",
+    "También destinó recursos a comprar equipamiento médico de menor valor, pero de mucha importancia para las prestaciones de los distintos servicios.",
+    "Desde la Cooperadora valoraron la solidaridad de los vecinos, cuyo aporte voluntario como socios hizo posibles las compras del año."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud pública"
+  },
+  {
+   "id": "esquel-girsu-modulo-2-balance",
+   "fecha": "2026-12-27T05:06:21-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: el Girsu hizo balance del año y destacó el Módulo 2 de enterramiento sanitario",
+   "bajada": "La gerenta del área, Mariana López Rey, aseguró que en 2026 se cumplieron los objetivos y que ya se presentó ante la Justicia el informe que acredita que el nuevo módulo está operativo.",
+   "cuerpo": [
+    "La gerenta de Gestión Integral de Residuos Sólidos Urbanos (Girsu) de Esquel, Mariana López Rey, evaluó el trabajo del año y afirmó que se alcanzaron objetivos que mejoraron el tratamiento de los residuos en la ciudad.",
+    "Entre los logros, destacó la construcción del Módulo 2 de enterramiento sanitario en la Planta de Residuos, una obra con una inversión de 2 mil millones de pesos financiada con fondos propios del municipio y que hoy está en funcionamiento.",
+    "López Rey indicó que el municipio ya presentó ante la Justicia el último informe que acredita que el módulo está operativo, con el objetivo de avanzar y cerrar la causa judicial originada en un amparo ambiental de un vecino. También mencionó que se llegó a un acuerdo con Trevelin sobre el aporte de ese municipio para financiar la Planta.",
+    "Además, explicó que el área consiguió recursos externos mediante la presentación de proyectos, lo que permitió incorporar equipamiento para el Centro de Barrido y Recolección, y que se espera la llegada de una nueva máquina para el tratamiento de residuos."
+   ],
+   "arte": "ciudad",
+   "tema": "Residuos Esquel"
+  },
+  {
    "id": "el-nino-atn-reclamo-diputados-uxp",
    "fecha": "2026-12-27T04:06:45-03:00",
    "sec": "nacionales",
@@ -1330,35 +1362,6 @@
    ],
    "arte": "escenario",
    "tema": "Verano en Playa Unión"
-  },
-  {
-   "id": "incendio-vegetacion-costanera-madryn",
-   "fecha": "2026-12-25T17:06:47-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Un incendio de vegetación sorprendió en la costanera de Puerto Madryn durante la noche de Navidad",
-   "bajada": "El fuego se desató sobre la playa, detrás del muro costero, y duró más de diez minutos. Se desconocen las causas.",
-   "cuerpo": [
-    "Un incendio de vegetación se registró durante la noche de Navidad en la costanera de Puerto Madryn, sobre la playa y detrás del muro costero. Las llamas se prolongaron por más de diez minutos en un sector donde había muchos vecinos y visitantes.",
-    "Personas que paseaban por la zona filmaron cómo el fuego crecía de a poco y se extendía sobre la vegetación. Las imágenes circularon en redes sociales.",
-    "Hasta el momento no se conocen las causas. En las redes hubo quienes plantearon que pudo ser por la pirotecnia y otros que sostuvieron que habría sido intencional, y se multiplicaron los cuestionamientos por lo ocurrido en un espacio público muy concurrido."
-   ],
-   "arte": "humo",
-   "tema": "Incendios"
-  },
-  {
-   "id": "camarones-bono-fin-de-ano-municipales",
-   "fecha": "2026-12-25T16:07:00-03:00",
-   "sec": "politica",
-   "ciudad": "Camarones",
-   "titulo": "Camarones pagó un bono especial de fin de año a trabajadores municipales",
-   "bajada": "El beneficio alcanza al personal contratado y a quienes integran planes jornales.",
-   "cuerpo": [
-    "La Municipalidad de Camarones informó que el jueves 24 de diciembre se hizo efectivo el pago del bono especial de fin de año anunciado por la intendenta Claudia Loyola, destinado a los trabajadores municipales contratados y de planes jornales.",
-    "Desde el municipio señalaron que la medida representa un reconocimiento al esfuerzo y el compromiso de cada trabajador con el funcionamiento del municipio y el servicio a la comunidad, y que busca acompañar a las familias para que puedan celebrar las fiestas con un apoyo adicional."
-   ],
-   "arte": "mar",
-   "tema": "Estatales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
