@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "barrio-limpio-comodoro-30-diciembre",
+   "fecha": "2026-12-27T17:06:36-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Barrio Limpio llega el miércoles 30 a Quirno Costa, San Martín y Próspero Palazzo",
+   "bajada": "El camión recorrerá cada barrio completo durante toda la jornada.",
+   "cuerpo": [
+    "El miércoles 30 de diciembre continuará en Comodoro Rivadavia el programa Barrio Limpio, con un operativo simultáneo en los barrios Quirno Costa, San Martín y Próspero Palazzo.",
+    "Los organizadores pidieron a los vecinos dejar los elementos a descartar sobre la vereda, ya que el camión recorrerá la totalidad de cada barrio a lo largo del día.",
+    "También recordaron la importancia de no depositar residuos en descampados ni terrenos baldíos, para evitar la formación de basurales a cielo abierto y cuidar la higiene de los espacios públicos."
+   ],
+   "arte": "ciudad",
+   "tema": "Barrio Limpio"
+  },
+  {
+   "id": "playa-union-ano-nuevo-drones",
+   "fecha": "2026-12-27T17:06:35-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Playa Unión recibirá el Año Nuevo con un show de drones y fuegos artificiales de bajo ruido",
+   "bajada": "El espectáculo será en la madrugada del 1° de enero; el verano sumará shows gratuitos en la Fiesta Nacional del Atlántico Sur, del Langostino y del Río.",
+   "cuerpo": [
+    "El balneario de Playa Unión despedirá 2026 con un espectáculo de drones que recreará más de 19 figuras en el cielo, junto con fuegos artificiales de bajo impacto sonoro. Lo confirmó el secretario de Educación, Cultura y Recreación de Rawson, Daniel Tamame.",
+    "Ese mismo día, el municipio prevé inaugurar un nuevo tramo de iluminación en el sector que une el puente nuevo del puerto con Playa Magagna.",
+    "Tamame ratificó además los shows de la agenda de verano, de entrada libre y gratuita: Ráfaga el 9 de enero, en el cierre de la Fiesta Nacional del Atlántico Sur; Turf y Falsa Cubana el 23 de enero, en la Fiesta del Langostino; y Emanero el 7 de febrero, en la Fiesta del Río. La gratuidad es posible, dijo, por el trabajo articulado entre el municipio, el Gobierno provincial y el sector privado."
+   ],
+   "arte": "playa",
+   "tema": "Verano en Rawson"
+  },
+  {
+   "id": "mtb-trevelin-ultima-del-ano",
+   "fecha": "2026-12-27T17:06:34-03:00",
+   "sec": "deportes",
+   "ciudad": "Trevelin",
+   "titulo": "Millapinda y Jones Reyes ganaron la última fecha del año de mountain bike en Trevelin",
+   "bajada": "La competencia fue organizada por Amigos del Ciclismo con el acompañamiento de la Secretaría de Deportes municipal.",
+   "cuerpo": [
+    "El ciclista chileno de Futaleufú Alex Millapinda y la trevelina Sheila Jones Reyes se quedaron con la última carrera de 2026 del mountain bike de Trevelin. En la general, Javier Muñoz fue segundo y David Bravo tercero; en damas completaron el podio Sole Jones y Carla Rocio Bassani.",
+    "En las categorías, Federico Jones ganó en Master A y Ariel Gajardo en Master A2. Javier Muñoz festejó en B1, Cali Cortes en B2, Teo Aravena en C1 y Andino Andy Barrientos en D1. En damas mayores de 40 se impuso Vanesa Fuentealba.",
+    "En promocionales adultos ganó Eduardo Brunt, y en damas promocionales, Jenii Miguens."
+   ],
+   "arte": "cordillera",
+   "tema": "Ciclismo"
+  },
+  {
+   "id": "vuelco-ruta-70-epuyen",
+   "fecha": "2026-12-27T17:06:33-03:00",
+   "sec": "policiales",
+   "ciudad": "Epuyén",
+   "titulo": "Vuelco de una camioneta en la Ruta 70, cerca de Epuyén: tres heridos",
+   "bajada": "Los ocupantes, vecinos de Neuquén, fueron trasladados al hospital local y una mujer fue derivada a Esquel.",
+   "cuerpo": [
+    "Cerca de las 12:56 de este domingo, una vecina alertó a los Bomberos por el vuelco de una camioneta Toyota Hilux sobre la Ruta 70, a la altura de Loma Guacha, antes del cruce viniendo desde Epuyén.",
+    "Una dotación de Bomberos Voluntarios de El Maitén llegó al lugar y encontró a una persona que había sido despedida del habitáculo. En la camioneta viajaban tres ocupantes, dos hombres y una mujer, oriundos de la ciudad de Neuquén, que fueron llevados al hospital local. La mujer, la más comprometida, fue derivada luego a Esquel.",
+    "En el operativo trabajaron también la Policía local, personal de Pericias y del hospital. Hacia las 15:45 la camioneta fue trasladada en grúa a la comisaría. Los bomberos asistieron además a un perro y un gato que viajaban en el vehículo, y que quedaron alojados en la comisaría."
+   ],
+   "arte": "ruta",
+   "tema": "Accidentes viales"
+  },
+  {
    "id": "goat-producciones-equipo-femenino-comodoro",
    "fecha": "2026-12-27T16:06:47-03:00",
    "sec": "deportes",
@@ -1309,66 +1369,6 @@
    ],
    "arte": "ciudad",
    "tema": "Pirotecnia"
-  },
-  {
-   "id": "madryn-gp-inversiones-cierre-saneamiento",
-   "fecha": "2026-12-26T09:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: la planta de GP Inversiones está en la etapa final de su cierre y se sanea el predio",
-   "bajada": "El Municipio informó que el cierre definitivo será a fin de mes y que las últimas tareas pueden generar olores esporádicos, según el viento.",
-   "cuerpo": [
-    "La Municipalidad de Puerto Madryn, a través de la Secretaría de Ecología y Protección Ambiental, informó que la planta de disposición de residuos industriales pesqueros de GP Inversiones S.R.L. transita la etapa final de su cierre, que se concretará a fin de diciembre. La planta ya no recibe residuos: los que antes llegaban allí se disponen en un predio habilitado sobre la Ruta Provincial Nº 4, km 13,5.",
-    "Las tareas actuales son solo de saneamiento y remediación: remoción, tapado, compactación y nivelación del terreno, cierre de lagunas de evaporación y cuencos, y retiro de las últimas estructuras. Al mover ese material pueden liberarse olores que, explicaron desde el Municipio, son «esporádicos, acotados y controlados», y que se perciban o no depende del viento.",
-    "El Municipio aseguró que no permitirá que la empresa se retire sin dejar el predio completamente saneado, para no dejar un pasivo ambiental permanente. El área de Control Ambiental hace un seguimiento con inspecciones: en la constatación del 30 de noviembre se verificó un avance cercano al 85% de los trabajos."
-   ],
-   "arte": "mar",
-   "tema": "GP Inversiones"
-  },
-  {
-   "id": "comodoro-viento-lunes-rafagas-100-kmh",
-   "fecha": "2026-12-26T09:06:53-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro espera ráfagas de más de 100 km/h desde el mediodía del lunes",
-   "bajada": "Una masa de aire del oeste ingresará con fuerza y dejará una jornada muy ventosa en todo Chubut, con foco en la ciudad petrolera y sus alrededores.",
-   "cuerpo": [
-    "Para el lunes se espera una máxima de 26º en Comodoro Rivadavia, con vientos del oeste de 45 a 65 km/h y ráfagas que superarán los 100 km/h. Por la noche, la temperatura bajará a 11º, con vientos del oeste-sudoeste de 40 a 55 km/h.",
-    "El viento continuará el martes en esa región, aunque con menor intensidad. Por la cercanía del Fin de Año, se recomienda extremar las precauciones con la pirotecnia y las quemas de pastizales, para evitar incendios avivados por las ráfagas.",
-    "En el Valle, el sábado seguirá con mucho viento del sur, una máxima de 24º y una mínima de 16º, con la intensidad bajando hacia el atardecer. El domingo habrá una tregua, con 32º y viento del oeste a 15 km/h. El lunes la máxima sería de 33º, pero con vientos fuertes que seguirán el martes, cuando la temperatura bajará."
-   ],
-   "arte": "ciudad",
-   "tema": "Viento"
-  },
-  {
-   "id": "lago-puelo-ramas-sauce-tendido-electrico",
-   "fecha": "2026-12-26T08:06:24-03:00",
-   "sec": "policiales",
-   "ciudad": "Lago Puelo",
-   "titulo": "Lago Puelo: ramas de sauce tocaban una línea de media tensión y activaron un operativo",
-   "bajada": "El episodio ocurrió el viernes en el paraje Entre Ríos. Bomberos y otros organismos resolvieron el problema sin que hubiera un incendio.",
-   "cuerpo": [
-    "Un incidente eléctrico en la calle Alejandro Díaz, del paraje Entre Ríos de Lago Puelo, movilizó a distintos organismos de emergencia. Ramas de sauce estaban en contacto con una línea de media tensión, una situación de riesgo que no pasó a mayores.",
-    "Según explicó el jefe de Protección Civil local, participaron del operativo los Bomberos Voluntarios, efectivos policiales, personal de Protección Civil y trabajadores de la Dirección de Servicios Públicos, que solucionaron el inconveniente.",
-    "El hecho volvió a mostrar la importancia del mantenimiento preventivo de la vegetación cercana al tendido eléctrico, sobre todo en verano, cuando aumenta el riesgo de incendios forestales y de interfase."
-   ],
-   "arte": "humo",
-   "tema": "Incendios forestales"
-  },
-  {
-   "id": "esquel-bomberos-papa-noel-barrios",
-   "fecha": "2026-12-26T07:06:43-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: Bomberos recorrieron los barrios con Papá Noel y repartieron caramelos a los chicos",
-   "bajada": "Las autobombas decoradas visitaron distintos sectores de la ciudad en vísperas de Navidad.",
-   "cuerpo": [
-    "En vísperas de Navidad, los Bomberos Voluntarios de Esquel recorrieron los barrios de la ciudad con las autobombas decoradas y llevaron a Papá Noel para repartir caramelos. Muchos chicos salieron a la calle con sus familias a recibirlos.",
-    "Las golosinas se reunieron en actividades solidarias de los últimos meses, entre ellas charlas abiertas sobre reanimación cardiopulmonar (RCP) y uso del desfibrilador externo automático (DEA), cuyos participantes hicieron donaciones. La comisión directiva y los integrantes del cuartel aportaron el resto.",
-    "La propuesta buscó devolver parte del acompañamiento que la comunidad le brinda a la institución durante todo el año. Entre los personajes de la recorrida también estuvo el Grinch, con quien grandes y chicos se sacaron fotos."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,86 +1,14 @@
-{
- "notas": [
-  {
-   "id": "trelew-inmobiliario-productores-online",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Impuesto Inmobiliario",
-   "lugar": "lado",
-   "titulo": "Trelew digitalizó el trámite para que productores accedan al 50% de descuento en el Inmobiliario",
-   "bajada": "La Municipalidad permite completar la declaración jurada, iniciar la solicitud y seguir el expediente de manera online.",
-   "cuerpo": [
-    "La Municipalidad de Trelew digitalizó el procedimiento para que los productores de la ciudad accedan a una reducción del 50% del Impuesto Inmobiliario en los predios donde desarrollan su actividad. El beneficio alcanza a productores agrícolas, ganaderos y a quienes realizan otras actividades productivas contempladas en la normativa vigente.",
-    "Para obtenerlo hay que estar al día con el impuesto, acreditar el desarrollo efectivo de la actividad y presentar una declaración jurada anual. Desde ahora, el trámite se hace desde la página web del municipio (trelew.gob.ar), donde se puede completar la declaración, iniciar la solicitud y consultar su estado sin ir a las oficinas.",
-    "Una vez presentada la documentación, las áreas municipales realizan los controles correspondientes y luego avisan al productor para que se acerque a firmar la declaración jurada y cerrar la gestión. Quienes necesiten asesoramiento presencial pueden acudir a Belgrano 483, de lunes a viernes, de 8 a 14 horas."
-   ],
-   "foto": "municipio",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429525/politica/el_municipio_digitaliza_el_tramite_para_que_productores_accedan_al_50_de_descuento_inmobiliario"
-  },
-  {
-   "id": "puerto-madryn-obras-muelle-storni-2026",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Puerto Madryn",
-   "lugar": "lado",
-   "titulo": "El puerto de Puerto Madryn cierra el año con obras en el muelle Storni y un nuevo sitio de atraque",
-   "bajada": "El presidente de la Administración Portuaria detalló que los primeros 80 metros del nuevo sitio estarán listos a principios de enero.",
-   "cuerpo": [
-    "La Administración Portuaria de Puerto Madryn cierra 2026 con un programa de inversiones en marcha, coordinado con el sector estatal y las empresas del puerto. Su presidente, Sergio Bustos, destacó el valor de contar con dos unidades diferenciadas: el muelle Comandante Luis Piedra Buena y el muelle Almirante Storni.",
-    "En el Storni se pusieron en marcha proyectos postergados durante años. Con la vista en el inicio de la temporada de calamar, previsto para los primeros días de enero, se trabaja para habilitar los primeros 80 metros de un nuevo sitio de atraque; los 100 metros restantes quedarían listos hacia fines de ese mes. También avanzan las tareas en el sitio 3 y el ensanchamiento de un tramo del viaducto, que permitirá trabajar en simultáneo en los sitios de cabecera.",
-    "“La carga y descarga de productos del puerto no se detienen, no se demoran, no se entorpecen”, afirmó Bustos. Explicó que las obras se financian con fondos propios del organismo y del Gobierno del Chubut.",
-    "Entre las próximas intervenciones figura la reparación integral del frente de amarre del sitio 1, por donde se descarga la alúmina para Aluar, con unos 220 metros a renovar, y la pavimentación de una plazoleta fiscal para contenedores y maquinaria pesada, que está cerca de adjudicarse."
-   ],
-   "foto": "puerto",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/obras-en-el-puerto-de-puerto-madryn-appm-2026.html"
-  },
-  {
-   "id": "fiesta-asado-cholila-como-llegar",
-   "sec": "turismo",
-   "ciudad": "Cholila",
-   "tema": "Fiesta del Asado",
-   "titulo": "Fiesta Nacional del Asado 2027: cómo llegar a Cholila desde Esquel, Trevelin y El Bolsón",
-   "bajada": "La celebración será el 5, 6 y 7 de febrero y hay combinaciones de transporte terrestre y aéreo para llegar a la localidad cordillerana.",
-   "cuerpo": [
-    "La Fiesta Nacional del Asado se realizará en Cholila los días 5, 6 y 7 de febrero de 2027, y ya se conocen las alternativas para llegar. Desde Esquel y Trevelin, Transporte Jacobsen cubre el recorrido Esquel–Trevelin–Parque Nacional Los Alerces–Cholila (consultas al 02945 454676 o 02945 15525512), y Transporte Mari-Sol ofrece conexiones entre Esquel y Cholila (02945 529168).",
-    "Quien llegue en avión puede hacerlo al aeropuerto Brigadier General Antonio Parodi de Esquel, que recibe vuelos desde Buenos Aires de Aerolíneas Argentinas. Desde allí hay rentadoras de autos en la terminal y servicios de ómnibus desde la terminal de Esquel. Desde El Bolsón, la empresa La Comarcal tiene un recorrido hasta Cholila.",
-    "Las autoridades y los prestadores recomiendan reconfirmar horarios y frecuencias para las fechas del festival y prever con anticipación el regreso, en especial para el domingo 7 de febrero."
-   ],
-   "foto": null,
-   "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.webp",
-   "origen": "https://cholilaonline.ar/2026/12/fiesta-nacional-del-asado-2027.html"
-  },
-  {
-   "id": "goat-producciones-equipo-femenino-comodoro",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Fútbol femenino",
-   "titulo": "Un equipo de mujeres transmite el fútbol femenino de Comodoro y sueña con cubrir el Mundial de Brasil",
-   "bajada": "Un proyecto de streaming local reunió por primera vez en 2026 a un equipo íntegramente femenino en relatos, comentarios, producción y cámaras.",
-   "cuerpo": [
-    "Lo que empezó como una iniciativa para darle más difusión al fútbol femenino de Comodoro Rivadavia se convirtió en una experiencia nueva dentro del periodismo deportivo local. GOAT Producciones, un emprendimiento de transmisiones deportivas por streaming, consolidó este año un equipo integrado solo por mujeres, que cubre relatos, comentarios, campo de juego, producción, operación técnica y cámaras.",
-    "La idea surgió de Coco Galván y Marina Yapura, responsables del proyecto, que querían transmitir los partidos femeninos de la ciudad, el torneo “Por Nosotras” y la campaña de Ferro en el Regional. “Hay muchos medios en Comodoro que transmiten fútbol, pero ninguno se centra particularmente en el femenino”, explicó una de las relatoras.",
-    "El grupo lo integran Josefina Prieto, Agostina De Roia y Brenda Rain en comentarios, Geraldine Martinez en campo de juego, Julieta Figueroa en operación, Agustina Navarro en cámaras y Marina Yapura en producción general. “Lo tomamos como una gran oportunidad de ocupar un lugar que antes parecía totalmente ajeno a nosotras”, sostuvo Prieto.",
-    "Con la experiencia ganada en las canchas comodorenses, el equipo se anima a un desafío mayor: cubrir el Mundial de Fútbol Femenino que se jugará en Brasil en 2027."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/429527/deportes/un_equipo_integramente_conformado_por_mujeres_transmite_un_mensaje_sin_barreras_queremos_ir_al_mundial_de_brasil"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429526/deportes/el_2026_cierra_con_un_futbol_argentino_cada_vez_mas_federalizado",
-  "https://www.diariojornada.com.ar/429524/magazine/nuevas_oportunidades_para_estudiar_una_carrera_a_distancia_en_chubut",
-  "https://www.elchubut.com.ar/trelew/2026-12-27-15-46-0-municipio-digitaliza-el-tramite-para-que-productores-de-trelew-accedan-al-50-de-descuento-inmobiliario",
-  "https://www.elchubut.com.ar/regionales/2026-12-27-15-42-0-los-juegos-comunales-cerraron-un-2026-de-crecimiento-e-integracion-territorial",
-  "https://www.elchubut.com.ar/regionales/2026-12-27-15-48-0-becas-2027-nuevas-oportunidades-para-estudiar-una-carrera-a-distancia-en-chubut",
-  "https://www.elchubut.com.ar/nota/2026-12-27-15-59-0-gran-actuacion-de-dibu-martinez-en-el-triunfo-de-chelsea",
-  "https://canal12web.com/protestas-convocadas-por-netanyahu-en-tel-aviv-terminaron-con-67-heridos-y-14-detenidos/",
-  "https://cholilaonline.ar/2026/12/causa-escuelas-sin-juez-rawson-karina-breckle-excuso-denuncia-prevaricato-omar-rodriguez.html",
-  "https://cholilaonline.ar/2026/12/becas-2027-chubut.html"
- ]
-}
+{"notas":[
+{"id":"vuelco-ruta-70-epuyen","sec":"policiales","ciudad":"Epuyén","tema":"Accidentes viales","titulo":"Vuelco de una camioneta en la Ruta 70, cerca de Epuyén: tres heridos","bajada":"Los ocupantes, vecinos de Neuquén, fueron trasladados al hospital local y una mujer fue derivada a Esquel.","cuerpo":["Cerca de las 12:56 de este domingo, una vecina alertó a los Bomberos por el vuelco de una camioneta Toyota Hilux sobre la Ruta 70, a la altura de Loma Guacha, antes del cruce viniendo desde Epuyén.","Una dotación de Bomberos Voluntarios de El Maitén llegó al lugar y encontró a una persona que había sido despedida del habitáculo. En la camioneta viajaban tres ocupantes, dos hombres y una mujer, oriundos de la ciudad de Neuquén, que fueron llevados al hospital local. La mujer, la más comprometida, fue derivada luego a Esquel.","En el operativo trabajaron también la Policía local, personal de Pericias y del hospital. Hacia las 15:45 la camioneta fue trasladada en grúa a la comisaría. Los bomberos asistieron además a un perro y un gato que viajaban en el vehículo, y que quedaron alojados en la comisaría."],"foto":"accidente","arte":"ruta","origen":"https://www.elchubut.com.ar/policiales/2026-12-27-15-55-0-vuelco-con-lesionados-en-la-ruta-n-70-cerca-de-epuyen"},
+{"id":"mtb-trevelin-ultima-del-ano","sec":"deportes","ciudad":"Trevelin","tema":"Ciclismo","titulo":"Millapinda y Jones Reyes ganaron la última fecha del año de mountain bike en Trevelin","bajada":"La competencia fue organizada por Amigos del Ciclismo con el acompañamiento de la Secretaría de Deportes municipal.","cuerpo":["El ciclista chileno de Futaleufú Alex Millapinda y la trevelina Sheila Jones Reyes se quedaron con la última carrera de 2026 del mountain bike de Trevelin. En la general, Javier Muñoz fue segundo y David Bravo tercero; en damas completaron el podio Sole Jones y Carla Rocio Bassani.","En las categorías, Federico Jones ganó en Master A y Ariel Gajardo en Master A2. Javier Muñoz festejó en B1, Cali Cortes en B2, Teo Aravena en C1 y Andino Andy Barrientos en D1. En damas mayores de 40 se impuso Vanesa Fuentealba.","En promocionales adultos ganó Eduardo Brunt, y en damas promocionales, Jenii Miguens."],"foto":"ciclismo","arte":"cordillera","origen":"https://www.elchubut.com.ar/nota/2026-12-27-16-16-0-millapinda-y-reyes-jones-se-quedaron-con-la-ultima-del-ano-en-trevelin"},
+{"id":"playa-union-ano-nuevo-drones","sec":"ultimas","ciudad":"Rawson","tema":"Verano en Rawson","titulo":"Playa Unión recibirá el Año Nuevo con un show de drones y fuegos artificiales de bajo ruido","bajada":"El espectáculo será en la madrugada del 1° de enero; el verano sumará shows gratuitos en la Fiesta Nacional del Atlántico Sur, del Langostino y del Río.","cuerpo":["El balneario de Playa Unión despedirá 2026 con un espectáculo de drones que recreará más de 19 figuras en el cielo, junto con fuegos artificiales de bajo impacto sonoro. Lo confirmó el secretario de Educación, Cultura y Recreación de Rawson, Daniel Tamame.","Ese mismo día, el municipio prevé inaugurar un nuevo tramo de iluminación en el sector que une el puente nuevo del puerto con Playa Magagna.","Tamame ratificó además los shows de la agenda de verano, de entrada libre y gratuita: Ráfaga el 9 de enero, en el cierre de la Fiesta Nacional del Atlántico Sur; Turf y Falsa Cubana el 23 de enero, en la Fiesta del Langostino; y Emanero el 7 de febrero, en la Fiesta del Río. La gratuidad es posible, dijo, por el trabajo articulado entre el municipio, el Gobierno provincial y el sector privado."],"foto":"playa","arte":"playa","origen":"https://cholilaonline.ar/2026/12/playa-union-recibe-el-ano-nuevo-con-drones.html"},
+{"id":"barrio-limpio-comodoro-30-diciembre","sec":"cuenca","ciudad":"Comodoro Rivadavia","tema":"Barrio Limpio","titulo":"Barrio Limpio llega el miércoles 30 a Quirno Costa, San Martín y Próspero Palazzo","bajada":"El camión recorrerá cada barrio completo durante toda la jornada.","cuerpo":["El miércoles 30 de diciembre continuará en Comodoro Rivadavia el programa Barrio Limpio, con un operativo simultáneo en los barrios Quirno Costa, San Martín y Próspero Palazzo.","Los organizadores pidieron a los vecinos dejar los elementos a descartar sobre la vereda, ya que el camión recorrerá la totalidad de cada barrio a lo largo del día.","También recordaron la importancia de no depositar residuos en descampados ni terrenos baldíos, para evitar la formación de basurales a cielo abierto y cuidar la higiene de los espacios públicos."],"foto":"limpieza","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"ciudad","origen":"https://cholilaonline.ar/2026/12/barrio-limpio-comodoro.html"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/429514/genero/mujeres_en_michoacan_recuperan_saberes_ancestrales_con_plantas_medicinales",
+"https://www.diariojornada.com.ar/429508/internacional/67_heridos_y_14_detenidos_en_protestas_agitadas_por_netanyahu",
+"https://www.elchubut.com.ar/regionales/2026-12-27-16-43-0-salud-como-prevenir-y-actuar-ante-picaduras-o-mordeduras-de-animales-ponzonosos",
+"https://www.elchubut.com.ar/regionales/2026-12-27-16-45-0-provincia-confirmo-la-construccion-del-sum-para-el-club-de-arqueria-carpo",
+"https://cholilaonline.ar/2026/12/hogares-argentinos-uso-ahorros-o-ventas-para-cubrir-gastos.html",
+"https://cholilaonline.ar/2026/12/lula-elogio-a-messi.html"
+]}
