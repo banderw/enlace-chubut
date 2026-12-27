@@ -1,116 +1,37 @@
 {
  "notas": [
   {
-   "id": "incendio-pastizales-el-elsa-playa-union",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Incendios",
-   "titulo": "Gran incendio de pastizales en la curva de El Elsa, en Playa Unión",
-   "bajada": "Bomberos Voluntarios de Rawson y la Policía trabajan en la zona, cerca del puerto, donde se ve una gran columna de humo.",
+   "id": "becas-2027-fundacion-banco-chubut-distancia",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Becas 2027",
+   "gacetilla": true,
+   "titulo": "Becas 2027: la Fundación Banco del Chubut abrió la convocatoria para estudiar 12 carreras a distancia",
+   "bajada": "Pueden postularse mayores de 18 años que vivan en la provincia y hayan terminado el secundario. Las carreras duran 36 meses y se cursan de forma virtual.",
    "cuerpo": [
-    "Un incendio de pastizales de gran magnitud se desató pasado el mediodía de este domingo en la curva de El Elsa, en Playa Unión. La columna de humo se veía desde distintos puntos, en cercanías del puerto.",
-    "Personal policial recorre el área para delimitarla, mientras que dotaciones de Bomberos Voluntarios de Rawson trabajan para sofocar las llamas.",
-    "Mientras dure el operativo, se pide evitar la circulación por la avenida Marcelino González. Todavía no se informaron las causas del fuego."
+    "La Fundación Banco del Chubut lanzó la convocatoria a las Becas 2027 para que jóvenes y adultos de toda la provincia estudien una carrera sin tener que mudarse. El programa lleva el lema «Estudiá donde vivís. Llegá donde soñás».",
+    "La oferta incluye 12 tecnicaturas a distancia de 36 meses, entre ellas Desarrollo de Software, Logística, Turismo, Redes y Telecomunicaciones, Energías Renovables, Gestión Ambiental, Marketing Digital y Gestión de la Salud. Se dictan junto al Ministerio de Educación, la Universidad del Chubut y la Universidad Siglo 21.",
+    "El gobernador Ignacio Torres sostuvo durante la presentación que «muchos jóvenes tenían que elegir entre estudiar lejos de su pueblo o quedarse y resignar oportunidades», y que hoy la tecnología permite achicar esa brecha. El programa se vincula con el avance de Conectar Futuro, que extendió el acceso a internet a hogares, parajes y localidades de la provincia.",
+    "La preinscripción es online en www.fundacionbch.org, donde figuran los requisitos y la documentación necesaria."
    ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429517/policiales/gran_incendio_de_pastizales_en_el_elsa"
-  },
-  {
-   "id": "deportivo-madryn-primera-impacto-economico",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Sastre: el ascenso de Deportivo Madryn a Primera dará impulso a la economía y al turismo de la región",
-   "bajada": "El presidente del club anticipó obras en el estadio, un presupuesto que podría duplicarse y el debut como local el 24 de enero.",
-   "cuerpo": [
-    "El presidente de Deportivo Madryn, Ricardo Sastre, dijo que el ascenso a la Liga Profesional abre un escenario económico y turístico para Puerto Madryn y la región. Entre los beneficiados mencionó a la hotelería, la gastronomía y el comercio, por la llegada de equipos e hinchas visitantes.",
-    "Estimó que cada partido podría traer entre 1.000 y 3.000 visitantes y contó que agencias de viajes y empresas de transporte ya le hicieron saber su interés. «Esto no solamente va a ser un torneo de fútbol», sostuvo.",
-    "Sobre lo deportivo, explicó que el club ya planifica 2027: la pretemporada comienza el 4 de enero y el debut como local será el 24 de enero ante Independiente. Descartó que alguna vez se haya evaluado postergar el estreno: «No existía esa posibilidad, en absoluto».",
-    "Anticipó además obras en el estadio Abel Sastre y un presupuesto que podría duplicarse. «Nos queremos quedar muchos años en Primera», afirmó."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-26-21-50-0-el-ascenso-a-primera-que-trasciende-lo-deportivo-y-abre-oportunidades-para-toda-la-region"
-  },
-  {
-   "id": "dolavon-cross-fin-de-anio-2026",
-   "sec": "deportes",
-   "ciudad": "Dolavon",
-   "tema": "Running",
-   "titulo": "Dolavon cerró el año deportivo con una carrera que reunió a más de 120 corredores",
-   "bajada": "Franco Giménez y Ofelia Cypuzak ganaron los 7K; Facundo Robledo y Ciria Berwyn se impusieron en los 4K.",
-   "cuerpo": [
-    "La última competencia del calendario deportivo municipal de Dolavon se corrió el sábado por la noche, con más de 120 inscriptos de distintas localidades de la provincia.",
-    "En los 7K ganó el local Franco Giménez, con 24 minutos y 40 segundos, seguido por Martín León (Paso de Indios) y Mauro Sánchez. En mujeres, la rawsense Ofelia Cypuzak fue la mejor, con 33:35, por delante de Chantal Bazán y Violeta Ranguileo.",
-    "En los 4K se impusieron Facundo Robledo y Ciria Berwyn, ambos de Las Plumas. El circuito combinó lomas, bardas y tramos callejeros.",
-    "Con esta prueba, Dolavon cerró un año de intensa actividad con competencias que convocaron a participantes de toda la provincia."
-   ],
-   "foto": "running",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.diariojornada.com.ar/429515/deportes/dolavon_despidio_el_2026_a_puro_running"
-  },
-  {
-   "id": "robledo-mexico-titulo-fecombox-amb",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Boxeo",
-   "titulo": "El trelewense Maximiliano Robledo peleará en México por el título Fecombox de la AMB",
-   "bajada": "Será el 5 de febrero en La Paz, Baja California Sur, ante el local Francisco García Guillén.",
-   "cuerpo": [
-    "El boxeador trelewense Maximiliano Robledo, de 28 años, subirá al ring el 5 de febrero de 2027 en La Paz, Baja California Sur, México, donde se disputará el título Fecombox de la Asociación Mundial de Boxeo en peso pluma.",
-    "Su rival será el mexicano Francisco García Guillén, profesional desde 2020, con 11 triunfos, 2 derrotas y 1 empate, que viene de caer por nocaut el 11 de julio.",
-    "Robledo tiene 14 victorias y una derrota, y ocupa el sexto lugar del ranking mundial de la AMB. El 15 de agosto venció en Buenos Aires al ghanés John Laryea en un combate eliminatorio. Será su segunda pelea en México, donde en 2022 noqueó en un asalto a Luis Rivera Vargas.",
-    "La pelea será la coestelar de una cartelera organizada por la promotora ProBox."
-   ],
-   "foto": "boxeo",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/maximiliano-robledo-en-mexico-titulo-fecombox-2027.html"
-  },
-  {
-   "id": "comodoro-ruta-3-rescate-choque-cenotafio",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales Comodoro",
-   "titulo": "Comodoro: dos jóvenes quedaron atrapados en su auto tras chocar contra el guardarraíl en la Ruta 3",
-   "bajada": "El choque fue el sábado a la noche cerca del Cenotafio. Bomberos y Defensa Civil los rescataron y fueron llevados al hospital.",
-   "cuerpo": [
-    "Dos jóvenes de 18 y 15 años quedaron atrapados en un Ford Ka tras chocar contra el guardarraíl de la Ruta Nacional 3, cerca del Cenotafio, en Comodoro Rivadavia. Fue el sábado alrededor de las 19:40.",
-    "Según se informó, el conductor perdió el control del auto, que quedó detenido sobre la calzada. La estructura del habitáculo impidió que pudieran salir por sus propios medios.",
-    "Bomberos y agentes de Defensa Civil aseguraron la zona y los extrajeron. Una ambulancia les dio las primeras atenciones y los trasladó al hospital local para una evaluación médica. Las causas del siniestro no fueron precisadas oficialmente."
-   ],
-   "foto": "policia",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/rescate-en-comodoro-ruta-3-jovenes-atrapados-cenotafio.html"
-  },
-  {
-   "id": "astroturismo-estancia-san-guillermo-madryn",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Astroturismo",
-   "titulo": "Astroturismo en Puerto Madryn: una propuesta para recorrer el cielo nocturno con mirada tehuelche",
-   "bajada": "Nani Pegoraro la impulsa desde 2021 en la Estancia San Guillermo y funciona durante todo el año.",
-   "cuerpo": [
-    "A pocos kilómetros de Puerto Madryn, el astroturismo amplía la oferta turística de Chubut. Lo impulsa Nani Pegoraro, guía con casi treinta años de trayectoria y creadora de Patagonia Sky Astroturismo, un emprendimiento que nació en mayo de 2021.",
-    "Durante la pandemia, Pegoraro hizo cursos y talleres de astronomía y armó la propuesta. En octubre de 2021 la presentó ante el Ministerio de Turismo de Chubut, que la declaró de interés provincial, y al año siguiente obtuvo el reconocimiento municipal en Madryn.",
-    "La experiencia combina astronomía, naturaleza, mitología y la cosmovisión de los tehuelches. Se hace con telescopios, más de 16 binoculares, aplicaciones para el celular y un puntero láser para señalar los cuerpos celestes. «Usamos el cielo de pizarrón», describió.",
-    "Pegoraro también destacó la importancia de proteger el cielo nocturno como patrimonio natural, cultural y científico."
-   ],
-   "foto": null,
-   "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.diariojornada.com.ar/429512/magazine/astroturismo_la_atraccion_de_un_viaje_a_las_estrellas_con_la_magia_de_descubrir_otro_cielo"
+   "foto": "escuela",
+   "foto_url": "https://noticias.chubut.gob.ar/uploads/1798394753IMG-20261227-WA0027(1).jpg",
+   "arte": "escuela",
+   "lugar": "lead",
+   "origen": "https://noticias.chubut.gob.ar/gacetilla/6089"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429518/policiales/la_presa_que_aparecio_muerta_en_el_ipp_se_habia_quitado_la_vida",
-  "https://cholilaonline.ar/2026/12/incendio-de-pastizales-en-playa-union-curva-el-elsa.html",
-  "https://cholilaonline.ar/2026/12/rey-de-america-2026-messi-paredes-flaco-lopez-gustavo-gomez-encuesta-el-pais.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6088"
+  "https://www.diariojornada.com.ar/429521/magazine/salio_en_bici_a_su_primera_emergencia_como_bombera",
+  "https://www.diariojornada.com.ar/429523/politica/inundaciones_denuncian_que_hay_15_obras_hidricas_paralizadas",
+  "https://www.diariojornada.com.ar/429522/politica/inundaciones_karina_milei_encabezo_una_reunion_de_emergencia_en_corrientes",
+  "https://www.diariojornada.com.ar/429509/magazine/emergencia_en_el_litoral_mas_de_10000_evacuados_y_pasos_cerrados",
+  "https://www.opisantacruz.com.ar/2026/12/27/el-soem-rio-turbio-confirmo-que-el-paro-sigue-vigente-tras-las-fiestas/",
+  "https://www.opisantacruz.com.ar/2026/12/27/hallaron-muerto-en-comodoro-rivadavia-a-un-hombre-con-un-extenso-prontuario-judicial/",
+  "https://canal12web.com/racing-campeon-2001-el-dia-que-la-academia-volvio-a-tocar-el-cielo-despues-de-35-anos/",
+  "https://cholilaonline.ar/2026/12/virginia-guevara-en-el-met-comodoro-nueva-york.html",
+  "https://cholilaonline.ar/2026/12/chelsea-3-1-dibu-martinez-octavo-premier-league-cuando-vuelve-a-jugar.html",
+  "https://cholilaonline.ar/2026/12/obras-hidricas-paralizadas-339993-millones-sin-ejecutar-crecida.html",
+  "https://cholilaonline.ar/2026/12/inundaciones-litoral-karina-milei-corrientes-chaco-valdes-zdero-2000-efectivos.html"
  ]
 }

@@ -77,6 +77,24 @@
  ],
  "notas": [
   {
+   "id": "becas-2027-fundacion-banco-chubut-distancia",
+   "fecha": "2026-12-27T15:06:19-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Becas 2027: la Fundación Banco del Chubut abrió la convocatoria para estudiar 12 carreras a distancia",
+   "bajada": "Pueden postularse mayores de 18 años que vivan en la provincia y hayan terminado el secundario. Las carreras duran 36 meses y se cursan de forma virtual.",
+   "cuerpo": [
+    "La Fundación Banco del Chubut lanzó la convocatoria a las Becas 2027 para que jóvenes y adultos de toda la provincia estudien una carrera sin tener que mudarse. El programa lleva el lema «Estudiá donde vivís. Llegá donde soñás».",
+    "La oferta incluye 12 tecnicaturas a distancia de 36 meses, entre ellas Desarrollo de Software, Logística, Turismo, Redes y Telecomunicaciones, Energías Renovables, Gestión Ambiental, Marketing Digital y Gestión de la Salud. Se dictan junto al Ministerio de Educación, la Universidad del Chubut y la Universidad Siglo 21.",
+    "El gobernador Ignacio Torres sostuvo durante la presentación que «muchos jóvenes tenían que elegir entre estudiar lejos de su pueblo o quedarse y resignar oportunidades», y que hoy la tecnología permite achicar esa brecha. El programa se vincula con el avance de Conectar Futuro, que extendió el acceso a internet a hogares, parajes y localidades de la provincia.",
+    "La preinscripción es online en www.fundacionbch.org, donde figuran los requisitos y la documentación necesaria."
+   ],
+   "arte": "escuela",
+   "gacetilla": true,
+   "tema": "Becas 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "astroturismo-estancia-san-guillermo-madryn",
    "fecha": "2026-12-27T14:06:54-03:00",
    "sec": "turismo",
@@ -276,8 +294,7 @@
     "La Argentina también tuvo presencia en otra categoría: Mar Chiquita se quedó con el segundo puesto entre las playas de poblado, con 0,905, detrás de una playa brasileña que lideró con 0,940. En total se evaluaron 24 playas argentinas."
    ],
    "arte": "playa",
-   "tema": "Turismo Madryn",
-   "lugar": "lead"
+   "tema": "Turismo Madryn"
   },
   {
    "id": "juegos-comunales-2026-balance",
@@ -1352,21 +1369,6 @@
    ],
    "arte": "ciudad",
    "tema": "Casa Vasca Rawson"
-  },
-  {
-   "id": "bomberos-gaiman-bolsas-navidenas",
-   "fecha": "2026-12-26T05:06:23-03:00",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "titulo": "Bomberos Voluntarios de Gaiman entregaron bolsas navideñas a sus integrantes",
-   "bajada": "El obsequio alcanzó a todo el Cuerpo Activo y a la Comisión Directiva como reconocimiento por su compromiso durante el año.",
-   "cuerpo": [
-    "Bomberos Voluntarios de Gaiman entregaron bolsas navideñas a todos los integrantes del Cuerpo Activo y de la Comisión Directiva, en el marco de las celebraciones de fin de año.",
-    "Desde la institución les desearon felices fiestas y agradecieron el compromiso, la dedicación y el esfuerzo que cada uno aporta durante todo el año al servicio de la comunidad.",
-    "Quienes recibieron el presente compartieron su alegría y agradecimiento, y destacaron el valor de sentirse acompañados y reconocidos dentro de una gran familia que trabaja unida, incluso más allá de las emergencias."
-   ],
-   "arte": "humo",
-   "tema": "Navidad solidaria"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
