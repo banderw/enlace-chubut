@@ -1,18 +1,31 @@
-{"notas": [
-{"id":"alerta-amarilla-vientos-chubut-esquel","sec":"ultimas","ciudad":"Esquel","tema":"Alerta por viento","lugar":"lead",
-"titulo":"Alerta amarilla por vientos en todo Chubut: en Esquel habrá ráfagas de hasta 106 km/h",
-"bajada":"El aviso rige para la tarde y la noche de este lunes 28 de diciembre. En Esquel no se esperan lluvias y la máxima llegará a 20 °C.",
-"cuerpo":["Rige una alerta amarilla por vientos para toda la provincia del Chubut, prevista para la tarde y la noche de este lunes. El aviso contempla vientos del oeste de 40 a 60 km/h, con ráfagas que pueden superar los 80 km/h en sectores puntuales.","En Esquel, la jornada comenzará con cielo parcialmente nublado y 12 °C, con viento del sudoeste de 23 a 31 km/h. Durante la mañana la temperatura subirá a 14 °C y el viento rotará al oeste, con ráfagas de entre 70 y 78 km/h.","El momento más crítico será por la tarde: la máxima prevista es de 20 °C, con viento del sudoeste de 51 a 59 km/h y ráfagas de entre 98 y 106 km/h. No se espera lluvia en todo el día.","Hacia la noche la temperatura bajará a 16 °C y el viento se mantendrá del oeste, de 42 a 50 km/h, con ráfagas de 79 a 87 km/h antes de ir aflojando."],
-"foto":"esquel","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"cordillera","origen":"https://cholilaonline.ar/2026/12/maxima-20-grados-rafagas-extremas-viento-esquel.html"},
-{"id":"milei-viaja-mar-a-lago-escudo-americas","sec":"nacionales","ciudad":"Nacional","tema":"Milei y Trump","lugar":"lado",
-"titulo":"Milei viajará a Estados Unidos para la cumbre del Escudo de las Américas con Trump",
-"bajada":"La reunión en Mar-a-Lago está fijada para el martes a las 20 de la Argentina. Será el segundo viaje del Presidente a ese país en quince días.",
-"cuerpo":["Se confirmó que el presidente Javier Milei viajará a Estados Unidos para participar de la cumbre del Escudo de las Américas con Donald Trump, en Mar-a-Lago, Florida. El encuentro será el martes a las 18 hora local (20 en la Argentina). Durante la semana había circulado la versión de que enviaría en su lugar al canciller Pablo Quirno.","Antes de partir, el Presidente encabezará este lunes en el Salón Blanco de la Casa Rosada la ceremonia de ascenso de los oficiales superiores de las Fuerzas Federales de Seguridad, junto a la ministra Alejandra Monteoliva y las máximas autoridades de las cinco fuerzas.","Será su viaje número 21 a Estados Unidos en poco más de tres años de gestión y el segundo en quince días: el 15 de diciembre había estado en la cumbre del G20.","El Escudo de las Américas es una coalición de 14 países de la región impulsada por Washington en marzo de 2026, que busca coordinar estrategias contra el narcoterrorismo, el crimen organizado transnacional y el avance económico y político de China en América Latina. La cumbre registra varias ausencias: no asistirán los presidentes de Ecuador, Perú, Colombia, Paraguay y Costa Rica, algunos de ellos por la emergencia climática provocada por El Niño."],
-"foto":null,"foto_archivo":"auto/fotos_candidatas/cand-2.jpg","arte":"ciudad","origen":"https://cholilaonline.ar/2026/12/cumbre-clave-en-mar-a-lago-milei-viaja-de-urgencia-a-ver-a-trump.html"},
-{"id":"indec-informes-consumo-octubre","sec":"nacionales","ciudad":"Nacional","tema":"Consumo","lugar":"lado",
-"titulo":"El Indec difunde hoy a las 16 las ventas de supermercados, mayoristas y shoppings de octubre",
-"bajada":"Los tres segmentos habían registrado bajas mensuales en septiembre; los datos permitirán ver si hubo recuperación.",
-"cuerpo":["El Indec difundirá este lunes, a las 16, los resultados de las ventas en supermercados, autoservicios mayoristas y centros de compras correspondientes a octubre de 2026. Los informes permitirán evaluar si hubo una recuperación luego de la caída mensual de septiembre.","En ese mes, las ventas reales de los supermercados descendieron 3% interanual y acumularon una baja de 2,9% en los primeros nueve meses del año; frente a agosto, la caída desestacionalizada fue de 0,9%.","Los autoservicios mayoristas tuvieron en septiembre un alza interanual de 1% a precios constantes, aunque retrocedieron 0,5% mensual. Los centros de compras mejoraron 0,3% interanual, pero cayeron 0,8% mensual y acumularon una baja de 1,1% en el año.","En septiembre, las tarjetas de crédito representaron el 40,7% del monto de ventas de los supermercados. Los relevamientos no abarcan todo el consumo de los hogares, sino solo los establecimientos incluidos en cada uno."],
-"foto":"comercio","arte":"banco","origen":"https://www.elchubut.com.ar/regionales/2026-12-27-20-26-0-el-indec-difundira-manana-tres-informes-clave-sobre-el-consumo"}
-],
-"descartadas":["https://www.opisantacruz.com.ar/2026/12/27/diaz-canel-advirtio-que-cuba-defendera-su-soberania-ante-estados-unidos/","https://www.elchubut.com.ar/espectaculos/2026-12-27-23-27-0-asi-estan-hoy-los-hijos-de-gwyneth-paltrow-y-chris-martin","https://www.elchubut.com.ar/regionales/2026-12-27-20-28-0-el-municipio-digitaliza-el-tramite-para-que-productores-de-trelew-accedan-al-50-de-descuento-inmobiliario","https://www.elchubut.com.ar/regionales/2026-12-27-20-28-0-tras-completar-las-obras-del-gasoducto-cordillerano-provincia-lanzo-linea-de-creditos-para-facilitar-conexion-de-familias-al-gas-natural","https://cholilaonline.ar/2026/12/el-nino-febrero-santilli-operativo-litoral-chaco-corrientes.html","https://cholilaonline.ar/2026/12/milei-sobre-cuba-el-socialismo-es-una-estupidez.html"]}
+{
+ "notas": [
+  {
+   "id": "frente-amplio-trelewense-cierre-anio-huracan",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "tema": "Elecciones 2027",
+   "titulo": "El Frente Amplio Trelewense cerró el año con un encuentro multitudinario en el Club Huracán",
+   "bajada": "Con bingo y actividades recreativas, el espacio multisectorial reunió a una multitud de vecinos y planteó que busca un acuerdo amplio con el peronismo local de cara a las elecciones.",
+   "cuerpo": [
+    "El Frente Amplio Trelewense despidió el año con una jornada en las instalaciones del Club Huracán de Trelew, que incluyó actividades recreativas y bingo, y que fue compartida por sus principales referentes: Jorge Lincheo, Lorena Elisaincin y Cristian Ayala.",
+    "Los dirigentes manifestaron la voluntad de participar en el próximo calendario electoral y subrayaron la importancia de sostener el diálogo con otros dirigentes y espacios del peronismo local, con el objetivo de alcanzar un acuerdo que integre a los distintos sectores de la comunidad.",
+    "«Los proyectos políticos no pueden pensarse desde lo individual. Tenemos que hacer todos el esfuerzo para alcanzar un gran acuerdo que nos permita construir una propuesta amplia, representativa y competitiva», señaló Ayala.",
+    "El frente, anunciado en octubre, reúne a integrantes del Frente Renovador, el Partido Justicialista y Chubut Somos Todos, además de independientes y jubilados. Según se indicó en su lanzamiento, no es un partido político ni una estructura orientada a sumar afiliaciones, sino un ámbito más amplio de participación."
+   ],
+   "foto": "trelew",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-27-20-26-0-el-frente-amplio-trelewense-cerro-el-ano-con-un-multitudinario-encuentro-en-el-club-huracan"
+  }
+ ],
+ "descartadas": [
+  "https://www.elchubut.com.ar/regionales/2026-12-27-20-29-0-de-puno-y-letra-todo-listo-para-largar-un-ano-electoral-a-toda-orquesta",
+  "https://www.elchubut.com.ar/regionales/2026-12-27-20-24-0-karina-milei-encabezo-una-reunion-de-emergencia-en-corrientes-y-sobrevolo-las-zonas-inundadas",
+  "https://www.elchubut.com.ar/regionales/2026-12-27-20-22-0-fundacion-banco-de-chubut-entregara-becas-a-jovenes-para-cursar-carreras-a-distancia",
+  "https://cholilaonline.ar/2026/12/javier-milei-el-pueblo-cubano-merece-vivir-en-libertad.html",
+  "https://cholilaonline.ar/2026/12/vuelco-en-la-ruta-70-cerca-de-epuyen-loma-guacha.html",
+  "https://cholilaonline.ar/2026/12/hito-historico-vaca-muerta-oil-sur-llega-al-90-y-ya-tiene-fecha.html",
+  "https://cholilaonline.ar/2026/12/cronograma-anses-28-diciembre-desempleo-plan-1-dni-4-5-enero.html"
+ ]
+}
