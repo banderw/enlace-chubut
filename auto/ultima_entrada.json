@@ -1,104 +1,119 @@
 {
  "notas": [
   {
-   "id": "rawson-sede-oficina-anticorrupcion-convenio",
+   "id": "treffinger-lla-interna-chubut",
    "sec": "politica",
-   "ciudad": "Rawson",
-   "tema": "Rawson",
-   "titulo": "Rawson y la Oficina Anticorrupción firmaron un convenio para construir la sede propia del organismo",
-   "bajada": "El intendente Damián Biss y el fiscal anticorrupción Diego Carmona acordaron colaborar en la primera etapa de la obra, que se hará en un terreno municipal.",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "Treffinger cargó contra la conducción nacional de LLA y dejó en suspenso su candidatura a gobernador",
+   "bajada": "El diputado nacional difundió un documento de cuatro páginas en el que denunció presiones para respaldar a Ignacio Torres y una oferta de candidatura al Senado a cambio de no competir en Chubut.",
    "cuerpo": [
-    "La Municipalidad de Rawson y la Oficina Anticorrupción de la Provincia firmaron este lunes un convenio marco para avanzar con la construcción de la sede propia del organismo en la capital provincial, que hoy no tiene edificio propio.",
-    "El Municipio ya había cedido el terreno este año mediante dos ordenanzas del Concejo Deliberante: una definió el macizo y la otra delimitó el lote. Ahora aportará su hormigonera y personal capacitado para la primera etapa, mientras que la Oficina Anticorrupción pondrá también fondos.",
-    "El fiscal Carmona explicó que, con el presupuesto acotado del organismo, la obra no sería posible sin el aporte municipal. En enero, mediante adendas, se fijarán el monto del aporte, cuánto hormigón se podrá comprar y qué capacidad técnica sumará el Municipio.",
-    "La primera parte de la obra comprende el cercado, la platea y el cerco perimetral."
+    "El diputado nacional César Treffinger difundió este lunes un extenso documento, titulado “Roma sí paga traidores”, en el que detalló sus diferencias con la conducción nacional de La Libertad Avanza y reconstruyó su recorrido político y los acuerdos que selló con Javier Milei.",
+    "Según planteó, desde la conducción nacional le pidieron acompañar la reelección del gobernador Ignacio Torres y no presentar una propuesta libertaria propia en las elecciones provinciales del 21 de marzo de 2027. “Para que acceda a una adhesión se me ofreció una candidatura a la banca de senador nacional y demás cargos nacionales”, afirmó. También cuestionó que se le pidiera respaldar a Torres, a quien definió como “el gobernador más temerario y golpista para con el gobierno nacional”.",
+    "Treffinger informó que las autoridades provinciales del partido realizaron una asamblea virtual y resolvieron por unanimidad no adherir al frente Despierta Chubut ni competir con el sello libertario en las elecciones de marzo. También dejaron sin efecto las internas previstas para el 10 de enero. Aclaró que todavía deben intervenir instancias partidarias superiores.",
+    "Además, denunció que desde Buenos Aires avanzan con la intervención del partido, una medida que consideró inadmisible y con la que, dijo, intentarían quitarle la conducción."
    ],
-   "foto": null,
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "foto": "politica",
    "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429600/politica/impulsan_la_sede_propia_de_la_oficina_anticorrupcion_en_rawson"
+   "foto_archivo": "auto/fotos_candidatas/cand-6.webp",
+   "origen": "https://canal12web.com/treffinger-cargo-contra-la-conduccion-nacional-de-lla-y-dejo-en-suspenso-una-candidatura-a-gobernador/"
   },
   {
-   "id": "esquel-cierre-ano-juntas-vecinales-2027",
+   "id": "exfuncionario-chivos-suspension-juicio-rechazada",
+   "sec": "policiales",
+   "ciudad": "Dolavon",
+   "tema": "Justicia",
+   "titulo": "Rechazaron suspender el juicio a un exdirector provincial acusado de ofrecer un chivo a policías",
+   "bajada": "Un juez acogió la oposición de la Fiscalía y rechazó el pedido de la defensa de Ventura Martínez, imputado por cohecho activo tras una persecución en la Ruta 25.",
+   "cuerpo": [
+    "En una audiencia realizada este lunes, la Fiscalía se opuso al pedido de suspensión del juicio a prueba formulado por la defensa de Ventura Antonio Martínez, quien al momento de los hechos era director general de Asuntos Municipales de la Provincia. El Ministerio Público Fiscal estuvo representado por el fiscal general Mauro Sebastián Quinteros y la abogada Camila Nardelli.",
+    "Según la acusación, el 22 de diciembre de 2025 Martínez circulaba en una camioneta oficial por la Ruta Nacional 25, rumbo a Dolavon, y habría desobedecido la orden policial de detenerse. Se inició así una persecución de unos 19 kilómetros, con velocidades cercanas a los 150 km/h. Al detener el vehículo, los policías constataron que en la caja se transportaban 27 chivos faenados. Ya en la Comisaría de Dolavon, Martínez habría ofrecido a los efectivos quedarse con uno de los chivos a cambio de que lo dejaran irse.",
+    "La defensa cuestionó la calificación legal de cohecho activo y pidió la suspensión del juicio. La Fiscalía ratificó la calificación, destacó el interés público de esclarecer este tipo de hechos en un juicio oral y fundamentó su postura en los compromisos internacionales del Estado argentino contra la corrupción. El juez rechazó ambos planteos.",
+    "Como la defensa anunció que impugnará la resolución, la audiencia pasó a un cuarto intermedio y quedó pendiente el tratamiento de la acusación. Si la causa se eleva a juicio, será ante un tribunal escabinado, con tres jueces profesionales y dos ciudadanos."
+   ],
+   "foto": "policia",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.diariojornada.com.ar/429596/policiales/rechazan_un_pedido_de_suspension_de_juicio_a_exfuncionario_provincial"
+  },
+  {
+   "id": "reyes-magos-rawson-plaza-5-enero",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Reyes Magos",
+   "titulo": "Los Reyes Magos visitarán la Plaza Central de Rawson el 5 de enero con juegos para chicos",
+   "bajada": "La Municipalidad invita a las familias a entregar las cartas a Melchor, Gaspar y Baltasar desde las 20 horas, frente al Palacio Municipal.",
+   "cuerpo": [
+    "En la víspera del Día de Reyes, la Secretaría de Desarrollo Social, Familia y Salud de la Municipalidad de Rawson organiza una jornada especial el martes 5 de enero, desde las 20 horas, en la Plaza Central Guillermo Rawson, frente al Palacio Municipal.",
+    "Los chicos podrán entregar personalmente sus cartas a Melchor, Gaspar y Baltasar, y habrá juegos y propuestas recreativas para niños y niñas de 3 a 10 años.",
+    "“Con muchas expectativas, estamos preparando la llegada de los Reyes Magos a Rawson. Esta visita tendrá una duración aproximada de tres horas”, expresó la coordinadora de Juventud, Florencia Di Napoli. La Municipalidad invitó a las familias a acompañar a los más pequeños con sus cartas."
+   ],
+   "foto": "plaza",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-28-18-33-0-los-reyes-magos-llegaron-a-rawson-con-juegos-y-actividades-recreativas-en-la-plaza-central"
+  },
+  {
+   "id": "esquel-licencia-conducir-online",
    "sec": "ultimas",
    "ciudad": "Esquel",
-   "tema": "Esquel",
-   "titulo": "Esquel: el intendente cerró el año con las juntas vecinales y planificó la agenda 2027",
-   "bajada": "Matías Taccetta se reunió con los presidentes de las juntas para hacer un balance de 2026 y definir prioridades barriales.",
+   "tema": "Trámites",
+   "titulo": "Esquel digitalizó la licencia de conducir: trámite y turnos online y nuevo horario en la Terminal",
+   "bajada": "El portal licencias.esquel.ar permite cargar documentación, sacar turno y pagar sellados las 24 horas; la sede presencial atiende de 7 a 19.",
    "cuerpo": [
-    "El intendente de Esquel, Matías Taccetta, encabezó un encuentro de cierre de año con los presidentes de las juntas vecinales para evaluar el trabajo de 2026 y empezar a planificar el próximo año. Lo acompañaron el secretario general de Intendencia, Juan Ripa, y el director de Juntas Vecinales, Gastón Escobar.",
-    "Hablaron de las necesidades de cada barrio, los proyectos pendientes y las prioridades para 2027. Taccetta dijo que quieren que cada junta tenga una agenda de trabajo con el Municipio, con objetivos claros, y sostuvo que las obras y mejoras \"se construyen trabajando juntos\".",
-    "También se destacó la tarea de la Dirección de Juntas Vecinales en la regularización institucional de las sedes, que permite a más entidades ordenar su situación administrativa y normalizar sus comisiones directivas."
-   ],
-   "foto": "barrio",
-   "arte": "cordillera",
-   "origen": "https://www.elchubut.com.ar/esquel/2026-12-28-17-11-0-esquel-el-municipio-cerro-el-ano-junto-a-los-presidentes-de-las-juntas-vecinales-y-proyectaron-una-agenda-de-trabajo-para-2027"
-  },
-  {
-   "id": "rio-chubut-proyecto-agua-ciencia-territorio",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Río Chubut",
-   "titulo": "Un equipo científico de Chubut logró financiamiento internacional para planificar el uso del agua del río Chubut",
-   "bajada": "El proyecto \"Agua, ciencia y territorio\" cuenta con apoyo de The Nature Conservancy y se desarrollará hasta agosto de 2027.",
-   "cuerpo": [
-    "Un equipo interinstitucional de Chubut obtuvo financiamiento de la organización ambiental The Nature Conservancy para el proyecto \"Agua, ciencia y territorio: Planificación participativa del Río Chubut\", que busca fortalecer la seguridad hídrica de la cuenca combinando información científica y participación social.",
-    "El trabajo se extenderá entre septiembre de 2026 y agosto de 2027 y abarca las cuencas alta y media y el Valle Inferior del río. Lo impulsa el Grupo Técnico de la Cuenca, con investigadores del IPEEC-CONICET, el IPCSH-CONICET, el INTA, la UNPSJB, la Universidad del Chubut y la UTN Chubut.",
-    "Entre las acciones previstas figuran recopilar y validar datos hidrológicos y climáticos, mapear actores, hacer entrevistas y talleres participativos, aplicar un modelo hidrológico para analizar escenarios futuros y diseñar un programa de monitoreo del río y los canales de riego.",
-    "El proyecto también acompañará la consolidación institucional del Fondo de Agua de la Cuenca del Río Chubut, línea que dependerá del compromiso de los actores involucrados."
-   ],
-   "foto": "agua",
-   "arte": "valle",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "lugar": "lado",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-16-56-0-un-equipo-interinstitucional-de-chubut-obtuvo-financiamiento-internacional-para-fortalecer-la-seguridad-hidrica-del-rio"
-  },
-  {
-   "id": "rawson-estacion-cloacal-vucetich-canerias",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Obras",
-   "titulo": "Rawson: renuevan las cañerías de la estación cloacal Vucetich, por donde pasa el 80% de los efluentes",
-   "bajada": "La etapa de reemplazo de las cañerías de impulsión estaría terminada en la primera quincena de 2027.",
-   "cuerpo": [
-    "El Servicio Sanitario avanza con la renovación de la estación de bombeo Vucetich de Rawson, estratégica porque allí convergen el 80% de los efluentes cloacales de la ciudad.",
-    "La obra responde a un pedido pendiente desde 2021 y 2022, ya que las cañerías de impulsión de acero estaban muy deterioradas y no admitían reparación. Se reemplazan por completo y se suman nuevas válvulas de retención y otros componentes; las piezas debieron fabricarse especialmente y su montaje ya está en marcha.",
-    "Es una de las intervenciones prioritarias de 2026 y se estima que esta etapa quedaría concluida durante la primera quincena de 2027."
+    "La Municipalidad de Esquel puso en marcha la digitalización integral del trámite de emisión, renovación y ampliación de la licencia de conducir, a través del portal licencias.esquel.ar. El objetivo es eliminar el papel y recortar demoras que, al inicio de la gestión, oscilaban entre 7 y 10 días. El anuncio fue encabezado por el intendente Matías Taccetta.",
+    "El director de Modernización, Gustavo Tenutto, explicó que el sistema funciona los 365 días del año y admite cualquier medio de pago habilitado para los sellados. Quienes tramiten la licencia por primera vez solo deberán presentarse para rendir los exámenes teórico y práctico, que ahora están integrados al circuito digital. El Ejecutivo, además, obtiene métricas en tiempo real sobre expedientes, evaluaciones y cobros.",
+    "Ángela Venancio, responsable del Centro Emisor de Licencias de Conducir, detalló que la operatoria abarca obtención inicial, renovación y ampliación, en coordinación con la Agencia Nacional de Seguridad Vial. Además, la sede presencial de la Terminal de Ómnibus amplió su atención: ahora funciona de 7 a 19 horas."
    ],
    "foto": null,
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/rawson-el-servicio-sanitario-avanza-con-la-renovacion-de-la-estacion-cloacal-vucetich.html"
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/esquel-licencia-conducir-online-tramite-nuevo-horario.html"
   },
   {
-   "id": "comodoro-avistaje-ballenas-sei-febrero",
-   "sec": "turismo",
+   "id": "comodoro-40-incendios-navidad-pastizales",
+   "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Ballenas sei",
-   "titulo": "Comodoro suma avistaje oficial de ballenas sei: las excursiones saldrán de la costanera desde el 14 de febrero",
-   "bajada": "Los recorridos náuticos diarios se harán en temporada alta, de febrero a junio, y costarán entre $150.000 y $185.000 por persona.",
+   "tema": "Incendios",
+   "titulo": "Comodoro: más de 40 incendios desde Navidad y pedido a los vecinos de cortar los pastos secos",
+   "bajada": "El presidente de la Asociación de Bomberos, Felipe Di Marco, advirtió sobre el riesgo de la vegetación seca cerca de las viviendas.",
    "cuerpo": [
-    "Comodoro Rivadavia incorporará el avistaje oficial de ballenas sei, con excursiones náuticas diarias que partirán desde la costanera a partir del 14 de febrero. Estos cetáceos, de hasta 20 metros, llegan en la segunda mitad del verano para alimentarse de bogavante.",
-    "Su regreso tiene valor científico: investigadores del Centro Nacional Patagónico (CONICET) y de la UNPSJB los estudian desde hace dos años, tras casi un siglo sin registros en la costa chubutense. En la última temporada alta, entre abril y junio, se contaron cerca de 2.700 ejemplares.",
-    "Las excursiones rondan entre los $150.000 y los $185.000 por persona según la temporada. En el agua también pueden verse toninas overas, lobos marinos y aves como cormoranes y petreles.",
-    "Quienes prefieran mirar desde tierra firme pueden ir al Área Natural Protegida Punta Marqués, de acceso libre, donde se divisan ballenas sei hasta julio."
+    "Tras unas fiestas con más de 40 incendios en distintos barrios de Comodoro, los Bomberos Voluntarios pidieron la colaboración de la comunidad para reducir el riesgo que implica la vegetación seca y crecida. El reclamo fue encabezado por el presidente de la Asociación, Felipe Di Marco.",
+    "“Si tiene pastizales secos alrededor de su vivienda, que trate de cortarlos porque es muy peligroso. No sabemos en qué momento puede ocurrir un incendio al lado de la vivienda”, dijo. La racha comenzó la noche del 23 de diciembre y, entre el 24 y el domingo, sumó unas 40 intervenciones. Este lunes, las dotaciones seguían combatiendo un incendio de grandes proporciones en la salida de Km 8 hacia Caleta Córdova.",
+    "Di Marco contó que en algunas jurisdicciones hubo dos o tres incendios a la vez y debió venir personal de otros cuarteles. Sobre el origen, dijo que no puede afirmar si fueron intencionales o por pirotecnia, pero remarcó que la mayoría se registró después de las 12 de la noche."
    ],
-   "foto": "ballena",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-rivadavia-suma-avistaje-oficial-de-ballenas-sei-en-verano.html"
+   "foto": "bomberos",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/comodoro-mas-de-40-incendios-desde-navidad-y-alerta-por-pastos-secos.html"
+  },
+  {
+   "id": "comodoro-bandera-gris-guardavidas",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Temporada de verano",
+   "titulo": "Comodoro suma una bandera gris en las playas para advertir por viento fuerte",
+   "bajada": "El jefe de guardavidas, Flavio Benítez, informó que en lo que va de la temporada hubo 26 intervenciones y tres rescates.",
+   "cuerpo": [
+    "El servicio de guardavidas de Comodoro Rivadavia incorporó una bandera gris a la señalización de las playas, para advertir sobre jornadas con alertas meteorológicas o ráfagas intensas. Lo explicó su jefe, Flavio Benítez, quien describió el sistema como un semáforo ampliado: rojo, prohibido bañarse; amarillo, precaución por clima, marea o viento; y verde, apto sin restricciones.",
+    "En el balance de lo que va de la temporada, el operativo registró 26 intervenciones, en su mayoría primeros auxilios por cortaduras y bajas de presión, y tres rescates: dos en la Costanera y uno por un kayak dado vuelta entre Kilómetro 4 y Kilómetro 5.",
+    "Benítez indicó que el verano se mantiene calmo por la falta de calor sostenido, con un pico de concurrencia cuando el termómetro llegó a 28 grados. El servicio funciona todos los días del 1 de diciembre al 31 de marzo."
+   ],
+   "foto": "playa",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/bandera-gris-comodoro-rivadavia-alerta-viento-fuerte-26-asistencias-3-rescates.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429599/policiales/investigan_la_muerte_de_un_joven_en_una_comisaria_en_navidad",
-  "https://www.diariojornada.com.ar/429549/policiales/condenaron_a_la_toretto_a_10_anos_de_prision_por_atropellar_y_matar_a_walter_armand",
-  "https://www.diariojornada.com.ar/429558/politica/escandalo_libra_damnificados_recurren_a_la_corte_suprema",
-  "https://www.elchubut.com.ar/rawson/2026-12-28-17-31-0-la-comision-directiva-de-la-cooperativa-del-hospital-santa-teresita-presento-sus-proyectos-para-2027",
-  "https://www.eldiarioweb.com/2026/12/rechazan-pedido-de-suspension-del-juicio-a-prueba-a-exfuncionario-de-chubut/",
-  "https://canal12web.com/llega-el-plan-de-verano-de-salud-a-puerto-madryn-donde-funcionara-la-unidad-movil-y-que-servicios-ofrecera/",
-  "https://canal12web.com/independiente-primer-rival-de-madryn-nuevo-ciclo-cuatro-bajas-confirmadas-y-una-renovacion-del-plantel/",
-  "https://canal12web.com/musica-alta-que-multas-corresponden-como-denunciar-y-que-pruebas-sirven/",
-  "https://canal12web.com/un-incendio-de-pastizales-movilizo-a-multiples-dotaciones-de-bomberos-en-la-zona-portuaria-de-madryn/",
-  "https://cholilaonline.ar/2026/12/hospital-santa-teresita-cooperadora-biss-plan-2027-patio-salud-mental.html"
+  "https://www.diariojornada.com.ar/429607/politica/la_tierra_es_rica_los_pobres_somos_nosotros",
+  "https://www.diariojornada.com.ar/429557/politica/cfk_acuso_a_trump_de_poner_en_peligro_la_paz_en_latinoamerica",
+  "https://www.diariojornada.com.ar/429565/policiales/se_controlaron_mas_de_8_mil_vehiculos_y_se_retiro_a_48_conductores",
+  "https://www.elchubut.com.ar/rawson/2026-12-28-17-48-0-municipio-y-la-oficina-anticorrupcion-de-la-provincial-firmaron-convenio-para-sede-propia",
+  "https://www.elchubut.com.ar/rawson/2026-12-28-11-8-0-el-servicio-electrico-realiza-mejoras-en-la-iluminacion-de-el-elsa",
+  "https://www.elchubut.com.ar/regionales/2026-12-27-20-23-0-lo-de-alfredo-lanzo-su-23-edicion-y-abrio-la-preinscripcion-para-artistas",
+  "https://canal12web.com/cientificos-de-chubut-obtuvieron-financiamiento-internacional-para-fortalecer-la-seguridad-hidrica-del-rio/",
+  "https://canal12web.com/chubut-supero-las-11-000-personas-capacitadas-en-manipulacion-de-alimentos-durante-2026/",
+  "https://canal12web.com/arca-devolvera-una-cuota-del-monotributo-en-marzo-de-2027-quienes-pueden-cobrarla/",
+  "https://cholilaonline.ar/2026/12/convenio-de-colaboracion-impulsa-el-proyecto-de-sede-propia-de-la-oficina-anticorrupcion-en-rawson.html"
  ]
 }
