@@ -1,31 +1,49 @@
 {
  "notas": [
   {
-   "id": "cross-de-ano-nuevo-dolavon-gimenez-cypuzak",
-   "sec": "deportes",
-   "ciudad": "Dolavon",
-   "tema": "Atletismo",
-   "titulo": "Franco Giménez y Ofelia Cypuzak ganaron el Cross de Año Nuevo de Dolavon",
-   "bajada": "Unos 150 atletas corrieron el sábado la última prueba del año, organizada por la Municipalidad de Dolavon, en distancias de 4 y 7 kilómetros.",
+   "id": "editor-braille-escuelas-chubut",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Educación inclusiva",
+   "titulo": "Presentaron en Chubut un Editor Braille gratuito para adaptar materiales escolares",
+   "bajada": "El software de código abierto, desarrollado en la provincia, permite sumar escritura braille y gráficos táctiles a archivos PDF para estudiantes con discapacidad visual.",
    "cuerpo": [
-    "Franco Giménez, de Dolavon, se impuso en los 7 kilómetros con un tiempo de 24'40\"78. El segundo puesto fue para Martín León, de Esquel, y el tercero para Mauro Sánchez, también de Dolavon. En damas, la ganadora fue Ofelia Cypuzak, de Rawson, que marcó 33'35\"60; la secundaron Chantal Bazan, de Rawson, y Violeta Ranguileo, de Dolavon.",
-    "En los 4 kilómetros dominaron los atletas de Las Plumas: la juvenil Ciria Berwyn ganó en damas con 21'35\"05, por delante de Dania Molina y Sofía Ghigliotto, ambas de Dolavon. En caballeros ganó Facundo Robledo, con 17'18\"04, seguido por Fabricio Saavedra y Pedro Vázquez, de Dolavon.",
-    "A pesar de un par de subidas importantes, las carreras fueron muy rápidas por la corta distancia y por el fuerte ritmo que impusieron los propios corredores. Hubo buena cantidad de público en el circuito, pese a la época del año.",
-    "Al terminar las pruebas se entregaron los premios: una medalla gigante para los ganadores y otra por participar para cada atleta. La directora de Deportes de Dolavon, Ivana Linares, agradeció a los competidores, al público y a los colaboradores, y les deseó un próspero año nuevo."
+    "El Gobierno del Chubut presentó el Editor Braille, un programa gratuito y de código abierto pensado para adaptar materiales escolares destinados a estudiantes con discapacidad visual. Fue desarrollado por el Laboratorio de Tecnologías Inclusivas de la Secretaría de Ciencia y Tecnología, junto con la Mesa OG y el Ministerio de Educación.",
+    "La herramienta trabaja sobre documentos PDF ya existentes, sin necesidad de rehacerlos, y superpone la escritura braille al texto impreso. También permite adaptar mapas y planos con imágenes en relieve y gráficos táctiles, y funciona sin conexión a internet en los equipos que ya tienen las escuelas.",
+    "La iniciativa surgió de pedidos de docentes y comunidades de las escuelas de Educación Especial. El software ya superó pruebas técnicas en las impresoras Index Everest-D V3 y V4, y el instalador está disponible para descarga gratuita en el portal de la Secretaría de Ciencia y Tecnología."
    ],
-   "foto": "atletismo",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-27-20-2-0-triunfos-de-franco-gimenez-y-ofelia-cypuzak"
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/28/ciencia-y-educacion-presentaron-en-chubut-el-nuevo-editor-braille-oficial/"
+  },
+  {
+   "id": "danos-predio-pesquero-madryn",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "tema": "Puerto Madryn",
+   "titulo": "Constataron daños en la puerta de un predio pesquero inactivo de Puerto Madryn",
+   "bajada": "Una recorrida policial detectó roturas en el acceso del edificio de calle Juan Targareli al 969, sin faltantes en su interior.",
+   "cuerpo": [
+    "Durante una recorrida policial en el Centro Tecnológico Pesquero de Madryn se constataron daños en el acceso principal de un inmueble que lleva cerca de dos años sin funcionar. Tras la verificación, las autoridades levantaron la consigna dispuesta en el lugar.",
+    "El titular de la dependencia se comunicó con el secretario de Pesca de Rawson, Sebastián Cejas, para ponerlo al tanto y coordinar la revisión del establecimiento. Al lugar llegó el responsable de la instalación, quien explicó que la firma está desocupada por problemas con el suministro de gas y energía eléctrica, y que su última visita había sido a comienzos de noviembre.",
+    "En la inspección conjunta del interior y de las áreas de trabajo no se detectaron faltantes: el único perjuicio fue la puerta de ingreso, cuya reparación se comprometió a hacer el responsable."
+   ],
+   "foto": "policia",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-54-0-constataron-danos-en-un-predio-pesquero-inactivo"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/deportes/2026-12-27-20-3-0-moira-miranda-encara-el-2027-anhelando-la-clasificacion-a-otro-panamericano",
-  "https://www.elchubut.com.ar/deportes/2026-12-27-19-59-0-la-entrega-de-premios-cerro-la-fiesta-atletica",
-  "https://www.elchubut.com.ar/deportes/2026-12-27-19-58-0-messi-paredes-y-flaco-lopez-entre-los-mas-votados-para-el-premio-rey-de-america",
-  "https://cholilaonline.ar/2026/12/moira-miranda-juegos-panamericanos-lima-2027.html",
-  "https://cholilaonline.ar/2026/12/del-escandalo-a-la-gloria-o-el-olvido-que-fue-de-los-13-de-river.html",
-  "https://cholilaonline.ar/2026/12/bomba-en-nunez-giovanni-gonzalez-ya-piensa-en-volver-a-penarol.html",
-  "https://cholilaonline.ar/2026/12/orgullo-argentino-scaloni-y-arruabarrena-van-por-el-trono-de-america.html"
+  "https://www.diariojornada.com.ar/429540/internacional/eeuu_bombardeo_cuba",
+  "https://www.opisantacruz.com.ar/2026/12/28/consejo-agrario-zifio-cuvier-varado-punta-loyola/",
+  "https://www.opisantacruz.com.ar/2026/12/28/cgt-pettovello-dialogo-obras-sociales/",
+  "https://www.elchubut.com.ar/deportes/2026-12-27-19-58-0-boca-fijo-un-piso-de-ocho-millones-de-dolares-para-transferir-a-miguel-merentiel",
+  "https://www.elchubut.com.ar/deportes/2026-12-27-19-57-0-racing-va-por-alexis-cuello",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-53-0-pronosticaron-alerta-amarilla-por-fuertes-vientos-que-alcanza-a-la-ciudad",
+  "https://canal12web.com/gustavo-quinteros-inicio-su-segundo-ciclo-en-velez-y-revelo-cual-es-su-gran-objetivo/",
+  "https://cholilaonline.ar/2026/12/mountain-bike-en-trevelin-millapinda-jones-reyes.html",
+  "https://cholilaonline.ar/2026/12/un-arma-natural-contra-el-dengue-alumnos-portenos-crian-peces-clave.html",
+  "https://cholilaonline.ar/2026/12/que-pasa-tras-congelar-ovulos-y-embriones-el-secreto-en-los-tanques.html",
+  "https://cholilaonline.ar/2026/12/no-decidas-por-ellos-clave-de-salud-para-los-adultos-mayores-en-2027.html"
  ]
 }

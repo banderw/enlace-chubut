@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "danos-predio-pesquero-madryn",
+   "fecha": "2026-12-28T07:07:12-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Constataron daños en la puerta de un predio pesquero inactivo de Puerto Madryn",
+   "bajada": "Una recorrida policial detectó roturas en el acceso del edificio de calle Juan Targareli al 969, sin faltantes en su interior.",
+   "cuerpo": [
+    "Durante una recorrida policial en el Centro Tecnológico Pesquero de Madryn se constataron daños en el acceso principal de un inmueble que lleva cerca de dos años sin funcionar. Tras la verificación, las autoridades levantaron la consigna dispuesta en el lugar.",
+    "El titular de la dependencia se comunicó con el secretario de Pesca de Rawson, Sebastián Cejas, para ponerlo al tanto y coordinar la revisión del establecimiento. Al lugar llegó el responsable de la instalación, quien explicó que la firma está desocupada por problemas con el suministro de gas y energía eléctrica, y que su última visita había sido a comienzos de noviembre.",
+    "En la inspección conjunta del interior y de las áreas de trabajo no se detectaron faltantes: el único perjuicio fue la puerta de ingreso, cuya reparación se comprometió a hacer el responsable."
+   ],
+   "arte": "ciudad",
+   "tema": "Puerto Madryn"
+  },
+  {
+   "id": "editor-braille-escuelas-chubut",
+   "fecha": "2026-12-28T07:07:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Presentaron en Chubut un Editor Braille gratuito para adaptar materiales escolares",
+   "bajada": "El software de código abierto, desarrollado en la provincia, permite sumar escritura braille y gráficos táctiles a archivos PDF para estudiantes con discapacidad visual.",
+   "cuerpo": [
+    "El Gobierno del Chubut presentó el Editor Braille, un programa gratuito y de código abierto pensado para adaptar materiales escolares destinados a estudiantes con discapacidad visual. Fue desarrollado por el Laboratorio de Tecnologías Inclusivas de la Secretaría de Ciencia y Tecnología, junto con la Mesa OG y el Ministerio de Educación.",
+    "La herramienta trabaja sobre documentos PDF ya existentes, sin necesidad de rehacerlos, y superpone la escritura braille al texto impreso. También permite adaptar mapas y planos con imágenes en relieve y gráficos táctiles, y funciona sin conexión a internet en los equipos que ya tienen las escuelas.",
+    "La iniciativa surgió de pedidos de docentes y comunidades de las escuelas de Educación Especial. El software ya superó pruebas técnicas en las impresoras Index Everest-D V3 y V4, y el instalador está disponible para descarga gratuita en el portal de la Secretaría de Ciencia y Tecnología."
+   ],
+   "arte": "escuela",
+   "tema": "Educación inclusiva"
+  },
+  {
    "id": "cross-de-ano-nuevo-dolavon-gimenez-cypuzak",
    "fecha": "2026-12-28T06:06:28-03:00",
    "sec": "deportes",
@@ -1335,37 +1365,6 @@
    ],
    "arte": "cancha",
    "tema": "Club Madryn"
-  },
-  {
-   "id": "yo-puedo-rawson-balance-2027",
-   "fecha": "2026-12-26T19:06:47-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: el programa «Yo Puedo» cerró el año con entrega de herramientas y seguirá en 2027",
-   "bajada": "Los talleres de electricidad y carpintería para mujeres tendrán continuidad y sumarán nuevas temáticas.",
-   "cuerpo": [
-    "La Dirección General de Empleo de la Municipalidad de Rawson cerró la última edición del programa «Yo Puedo» con la entrega de herramientas a las asistentes. A lo largo del año se dictaron talleres prácticos de electricidad y carpintería para resolver problemas domésticos.",
-    "Las participantes recibieron un detector de corriente eléctrica para empezar su propia caja de herramientas. La directora general de Empleo, Vanina Castaño, dijo estar «muy satisfecha» por la continuidad del programa y la participación de muchas mujeres.",
-    "Empleados municipales dictan capacitaciones en plomería y construcción en seco. Para 2027 el programa continuará y ya se planifican nuevas temáticas de formación."
-   ],
-   "arte": "ciudad",
-   "tema": "Formación laboral"
-  },
-  {
-   "id": "regional-patagonico-clubes-patoruzu-madryn",
-   "fecha": "2026-12-26T19:06:46-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Regional Patagónico de Clubes: Patoruzú y Puerto Madryn ya conocen su fixture",
-   "bajada": "El torneo arrancará el fin de semana del 13 y 14 de marzo; ambos representantes del Valle del Chubut integran la Zona 2.",
-   "cuerpo": [
-    "El Torneo Regional Patagónico de Clubes 2027 tiene fecha de inicio y fixture. La Unión de Rugby Valle del Chubut estará representada por Patoruzú RC y Puerto Madryn RC, que comparten la Zona 2 con Comodoro RC y Neuquén RC.",
-    "Patoruzú debutará de local ante Comodoro RC en el Víctor «Tano» Brullo, mientras que Puerto Madryn recibirá a Neuquén RC en Los Fundadores de la Lobería, con un rival que ya le disputó una final de este certamen.",
-    "En la segunda fecha, Neuquén visitará a Patoruzú y Comodoro a Puerto Madryn; en la tercera, Puerto Madryn y Patoruzú se medirán entre sí. La Zona 1 la integran Marabunta, Chenque, Roca y Las Águilas.",
-    "Según el reglamento, si en una semifinal gana el visitante, la final se juega en su cancha; si ganan los dos locales o los dos visitantes, la localía se define por sorteo de la Quiniela Nacional Matutina."
-   ],
-   "arte": "rugby",
-   "tema": "Rugby"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
