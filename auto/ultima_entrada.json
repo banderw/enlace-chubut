@@ -1,49 +1,82 @@
 {
  "notas": [
   {
-   "id": "editor-braille-escuelas-chubut",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Educación inclusiva",
-   "titulo": "Presentaron en Chubut un Editor Braille gratuito para adaptar materiales escolares",
-   "bajada": "El software de código abierto, desarrollado en la provincia, permite sumar escritura braille y gráficos táctiles a archivos PDF para estudiantes con discapacidad visual.",
-   "cuerpo": [
-    "El Gobierno del Chubut presentó el Editor Braille, un programa gratuito y de código abierto pensado para adaptar materiales escolares destinados a estudiantes con discapacidad visual. Fue desarrollado por el Laboratorio de Tecnologías Inclusivas de la Secretaría de Ciencia y Tecnología, junto con la Mesa OG y el Ministerio de Educación.",
-    "La herramienta trabaja sobre documentos PDF ya existentes, sin necesidad de rehacerlos, y superpone la escritura braille al texto impreso. También permite adaptar mapas y planos con imágenes en relieve y gráficos táctiles, y funciona sin conexión a internet en los equipos que ya tienen las escuelas.",
-    "La iniciativa surgió de pedidos de docentes y comunidades de las escuelas de Educación Especial. El software ya superó pruebas técnicas en las impresoras Index Everest-D V3 y V4, y el instalador está disponible para descarga gratuita en el portal de la Secretaría de Ciencia y Tecnología."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/28/ciencia-y-educacion-presentaron-en-chubut-el-nuevo-editor-braille-oficial/"
-  },
-  {
-   "id": "danos-predio-pesquero-madryn",
+   "id": "sarmiento-detuvieron-conductor-hilux",
    "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Puerto Madryn",
-   "titulo": "Constataron daños en la puerta de un predio pesquero inactivo de Puerto Madryn",
-   "bajada": "Una recorrida policial detectó roturas en el acceso del edificio de calle Juan Targareli al 969, sin faltantes en su interior.",
+   "ciudad": "Sarmiento",
+   "tema": "Policiales Sarmiento",
+   "lugar": "lead",
+   "titulo": "Sarmiento: detuvieron a un hombre por el ataque con una camioneta Hilux y secuestraron los dos vehículos",
+   "bajada": "Tras más de diez horas de búsqueda, la Policía aprehendió pasadas las 22 del domingo a una de las personas implicadas y secuestró la camioneta.",
    "cuerpo": [
-    "Durante una recorrida policial en el Centro Tecnológico Pesquero de Madryn se constataron daños en el acceso principal de un inmueble que lleva cerca de dos años sin funcionar. Tras la verificación, las autoridades levantaron la consigna dispuesta en el lugar.",
-    "El titular de la dependencia se comunicó con el secretario de Pesca de Rawson, Sebastián Cejas, para ponerlo al tanto y coordinar la revisión del establecimiento. Al lugar llegó el responsable de la instalación, quien explicó que la firma está desocupada por problemas con el suministro de gas y energía eléctrica, y que su última visita había sido a comienzos de noviembre.",
-    "En la inspección conjunta del interior y de las áreas de trabajo no se detectaron faltantes: el único perjuicio fue la puerta de ingreso, cuya reparación se comprometió a hacer el responsable."
+    "La Policía del Chubut informó la detención de uno de los involucrados en el violento episodio del domingo en Sarmiento, ocurrido alrededor de las 11:15 en Sarmiento al 612, esquina Patagonia. Además del auto Chevrolet Corsa, que había quedado secuestrado en el lugar por disposición judicial, se incautó la camioneta Toyota Hilux gris.",
+    "Según la reconstrucción preliminar, tras una pelea entre cuatro hombres, la Hilux embistió por detrás al Corsa y lo empujó contra un poste de alumbrado, lo que dejó daños en una pared lindante y cortó la luz en el sector. Luego el conductor habría dado la vuelta a la manzana, subido a la vereda e intentado atropellar a dos personas: un joven sufrió una fractura de pierna y fue derivado al Hospital Regional, y una mujer resultó con una lesión en una pierna.",
+    "Con un alerta emitido hacia Rada Tilly para dar con la camioneta, el personal policial logró secuestrarla y aprehender a una de las personas implicadas pasadas las 22. Su identidad no fue precisada oficialmente: quedó alojada en sede policial a disposición de la Justicia, que continúa investigando para determinar las responsabilidades."
    ],
    "foto": "policia",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429541/policiales/detuvieron_al_supuesto_conductor_de_la_hilux"
+  },
+  {
+   "id": "enfermera-udc-cancer-se-recibio",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Educación",
+   "lugar": "lado",
+   "titulo": "Superó un cáncer gástrico durante la cursada y se recibió de enfermera en la Universidad del Chubut",
+   "bajada": "Ayelén Bustos terminó la Tecnicatura en Enfermería mientras atravesaba quimioterapias y una cirugía, y espera volver al hospital cuando concluya el tratamiento.",
+   "cuerpo": [
+    "Ayelén Bustos se anotó en la Tecnicatura en Enfermería de la Universidad del Chubut en 2018, fue dejando y retomando la carrera y, después de la pandemia, la retomó de forma definitiva. Este año consiguió recibirse.",
+    "El camino tuvo un obstáculo mayor: en febrero le diagnosticaron un cáncer gástrico, justo cuando hacía pasantías en Clínica Médica con una beca de la universidad en conjunto con el hospital. Debió interrumpirlas durante cinco meses para empezar el tratamiento en el Instituto Fleming, de Buenos Aires, donde recibió cuatro quimioterapias y se sometió a una cirugía de seis horas.",
+    "\"Lo bueno es que sacaron todo y ahora me quedan las últimas cuatro quimios\", contó. Debe viajar cada 14 días y rindió su última materia en parte de forma virtual, con el apoyo de la universidad, de su marido y de sus dos hijos. \"Traté de no enfocarme tanto en el problema, sino en lo bueno\", dijo.",
+    "Sus compañeros y su jefa de servicio en las pasantías le aseguran que la esperan. Bustos dijo que quiere volver y ejercer lo que estudió apenas termine el tratamiento."
+   ],
+   "foto": "universidad",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-51-0-recibio-un-diagnostico-de-cancer-pero-pese-a-las-adversidades-logro-recibirse-de-enfermera"
+  },
+  {
+   "id": "clima-lunes-28-diciembre-calor-viento",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Clima",
+   "lugar": "lado",
+   "titulo": "Lunes de calor y viento en Chubut: hasta 34 °C en el Valle y ráfagas de 78 km/h en Comodoro",
+   "bajada": "El Servicio Meteorológico Nacional anticipó una jornada con nubosidad variable y máximas que rondan los 34 °C en gran parte de la provincia.",
+   "cuerpo": [
+    "Para este lunes 28 de diciembre, el SMN prevé temperaturas máximas de unos 34 °C en el Valle inferior del río Chubut, con cielo soleado y viento del noreste de 32 a 41 km/h. En Rawson y Trelew las ráfagas llegarían a 50 y 59 km/h respectivamente, y en Gaiman y Dolavon la máxima también será de 34 °C.",
+    "En Puerto Madryn la temperatura oscilará entre 19 y 31 °C, con ráfagas de hasta 59 km/h. En Comodoro Rivadavia y Rada Tilly se esperan entre 17 y 25 °C, con cielo parcialmente nublado y los vientos más intensos: de 42 a 50 km/h, con ráfagas de hasta 78 km/h.",
+    "En la cordillera, Esquel y Trevelin tendrán entre 9 y 17 °C, con cielo parcialmente nublado y viento del este de 22 a 31 km/h."
+   ],
+   "foto": "costa",
+   "arte": "playa",
+   "origen": "https://canal12web.com/temperaturas-de-hasta-34-c-grados-y-viento-asi-estara-el-clima-en-chubut-este-lunes/"
+  },
+  {
+   "id": "junta-vecinal-nueva-chubut-enero",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Barrios",
+   "titulo": "La Junta Vecinal del barrio Nueva Chubut retoma la atención el martes 5 de enero",
+   "bajada": "La comisión continuará en enero con la recopilación de copias de DNI para el proyecto de gas, que se presentaría a principios de febrero.",
+   "cuerpo": [
+    "Integrantes de la Junta Vecinal del barrio Nueva Chubut, de Puerto Madryn, informaron que el martes pasado fue el último día de atención del año en el Centro Integral Municipal y que volverán a atender el martes 5 de enero.",
+    "Durante todo enero seguirán juntando fotocopias de DNI para el proyecto de gas, con el objetivo de presentar la documentación a principios de febrero. Además, a partir de enero se actualizarán los valores de las mensuras de parcelas y cambiará la modalidad de contratación; esas gestiones deberán hacerse directamente con la empresa Terrenum.",
+    "\"Agradecemos a los vecinos y referentes de manzana por el acompañamiento, el compromiso y el trabajo compartido durante el año\", señalaron desde la junta."
+   ],
+   "foto": "barrio",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-54-0-constataron-danos-en-un-predio-pesquero-inactivo"
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-52-0-la-junta-vecinal-del-barrio-nueva-chubut-retomara-sus-actividades-en-enero"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429540/internacional/eeuu_bombardeo_cuba",
-  "https://www.opisantacruz.com.ar/2026/12/28/consejo-agrario-zifio-cuvier-varado-punta-loyola/",
-  "https://www.opisantacruz.com.ar/2026/12/28/cgt-pettovello-dialogo-obras-sociales/",
-  "https://www.elchubut.com.ar/deportes/2026-12-27-19-58-0-boca-fijo-un-piso-de-ocho-millones-de-dolares-para-transferir-a-miguel-merentiel",
-  "https://www.elchubut.com.ar/deportes/2026-12-27-19-57-0-racing-va-por-alexis-cuello",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-53-0-pronosticaron-alerta-amarilla-por-fuertes-vientos-que-alcanza-a-la-ciudad",
-  "https://canal12web.com/gustavo-quinteros-inicio-su-segundo-ciclo-en-velez-y-revelo-cual-es-su-gran-objetivo/",
-  "https://cholilaonline.ar/2026/12/mountain-bike-en-trevelin-millapinda-jones-reyes.html",
-  "https://cholilaonline.ar/2026/12/un-arma-natural-contra-el-dengue-alumnos-portenos-crian-peces-clave.html",
-  "https://cholilaonline.ar/2026/12/que-pasa-tras-congelar-ovulos-y-embriones-el-secreto-en-los-tanques.html",
-  "https://cholilaonline.ar/2026/12/no-decidas-por-ellos-clave-de-salud-para-los-adultos-mayores-en-2027.html"
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-53-0-las-canteras-y-el-doradillo-ocupan-el-podio-continental-de-playas-rurales",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-52-0-el-hospital-zonal-informo-una-nueva-fecha-para-tramitar-el-certificado-unico-de-discapacidad",
+  "https://canal12web.com/entre-brindis-y-pan-dulce-se-siguen-revelando-candidatos-pero-persiste-la-incognita-libertaria/",
+  "https://canal12web.com/violenta-pelea-en-chubut-detuvieron-a-un-hombre-acusado-de-atropellar-a-dos-personas-con-una-camioneta/",
+  "https://cholilaonline.ar/2026/12/no-salgas-a-la-ruta-sin-esto-los-8-chequeos-clave-para-tu-auto.html",
+  "https://cholilaonline.ar/2026/12/limpieza-energetica-casa-31-diciembre-orden-rituales-202.html"
  ]
 }
