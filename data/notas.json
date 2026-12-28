@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "esquel-convocatoria-artistas-verano-2027",
+   "fecha": "2026-12-28T03:06:27-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "Esquel convoca a artistas de la comarca para la agenda cultural del verano 2027",
+   "bajada": "La inscripción está abierta hasta el 10 de enero y alcanza a artistas de Esquel, Trevelin y localidades vecinas.",
+   "cuerpo": [
+    "La Subsecretaría de Cultura de la Municipalidad de Esquel mantiene abierta hasta el 10 de enero de 2027 la convocatoria a artistas que quieran sumarse a los eventos culturales de la temporada de verano. La inscripción comenzó el 21 de diciembre.",
+    "Pueden postularse artistas de Esquel, Trevelin y localidades vecinas, con propuestas escénicas y artísticas que acompañen la agenda de espectáculos y encuentros previstos para la temporada.",
+    "Para anotarse hay que completar el Formulario de inscripción - Artistas verano 2027 o escanear el código QR de la cartelería oficial de la iniciativa."
+   ],
+   "arte": "cordillera",
+   "tema": "Verano 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "refugio-callejeros-sorteo-reyes",
+   "fecha": "2026-12-28T03:06:26-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "El refugio Los Callejeros de Trelew lanza un sorteo de Reyes para sostener el cuidado de más de 60 perros",
+   "bajada": "Con tres premios y números a 7.000 pesos, buscan reunir fondos para continuar con el rescate y la protección de animales.",
+   "cuerpo": [
+    "El Refugio Los Callejeros de Trelew lanzó un sorteo de Reyes para recaudar fondos y seguir sosteniendo el cuidado de los más de 60 perros rescatados que alberga. El espacio, fundado por Sandra Jaques y Marcelo Luzio, funciona en el barrio Los Teros, en la Chacra 86, sobre la calle Cacique Nahuelpán, junto a la Escuela Nº 3.",
+    "Los premios son una bicicleta Venzo, un conejo de peluche gigante y una torta Oreo. Cada número cuesta 7.000 pesos y se puede pedir por la página de Facebook del refugio o al 280-467-9993. También se pueden abonar por transferencia al alias sandra.jaques13.",
+    "El sorteo se hará cuando se vendan todos los números, a través de la Quiniela Nacional Nocturna de Lotería Nacional."
+   ],
+   "arte": "valle",
+   "tema": "Solidaridad",
+   "lugar": "lado"
+  },
+  {
+   "id": "bomberos-trelew-brindis-50-anios",
+   "fecha": "2026-12-28T03:06:25-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Bomberos Voluntarios de Trelew despidieron 2026 con un brindis y un balance histórico",
+   "bajada": "El cuartel destacó los 50 años de servicio, la renovación del parque automotor y la mayor capacitación del personal durante el año.",
+   "cuerpo": [
+    "El cuartel de Bomberos Voluntarios de Trelew realizó su tradicional brindis de fin de año, en el que repasó las actividades y los principales avances de 2026, un período que la institución calificó como histórico.",
+    "Entre los hitos del año, remarcaron la celebración de los 50 años de servicio, la consolidación de la renovación del parque automotor, la incorporación de equipamiento y el fortalecimiento de la capacitación del personal. También hicieron referencia a los desafíos operativos que enfrentaron y valoraron el profesionalismo y la vocación de servicio del cuerpo activo.",
+    "Desde el cuartel señalaron que los objetivos se lograron gracias al trabajo conjunto de la Comisión Directiva y la Jefatura del Cuerpo Activo, con el acompañamiento de la comunidad. El mensaje incluyó un reconocimiento especial a bomberos y bomberas, y a sus familias, a quienes definieron como un sostén fundamental de la tarea voluntaria."
+   ],
+   "arte": "humo",
+   "tema": "Bomberos",
+   "lugar": "lead"
+  },
+  {
    "id": "salud-prevencion-animales-ponzonosos",
    "fecha": "2026-12-28T02:06:37-03:00",
    "sec": "ultimas",
@@ -150,8 +198,7 @@
     "En septiembre, las tarjetas de crédito representaron el 40,7% del monto de ventas de los supermercados. Los relevamientos no abarcan todo el consumo de los hogares, sino solo los establecimientos incluidos en cada uno."
    ],
    "arte": "banco",
-   "tema": "Consumo",
-   "lugar": "lado"
+   "tema": "Consumo"
   },
   {
    "id": "milei-viaja-mar-a-lago-escudo-americas",
@@ -167,8 +214,7 @@
     "El Escudo de las Américas es una coalición de 14 países de la región impulsada por Washington en marzo de 2026, que busca coordinar estrategias contra el narcoterrorismo, el crimen organizado transnacional y el avance económico y político de China en América Latina. La cumbre registra varias ausencias: no asistirán los presidentes de Ecuador, Perú, Colombia, Paraguay y Costa Rica, algunos de ellos por la emergencia climática provocada por El Niño."
    ],
    "arte": "ciudad",
-   "tema": "Milei y Trump",
-   "lugar": "lado"
+   "tema": "Milei y Trump"
   },
   {
    "id": "alerta-amarilla-vientos-chubut-esquel",
@@ -184,8 +230,7 @@
     "Hacia la noche la temperatura bajará a 16 °C y el viento se mantendrá del oeste, de 42 a 50 km/h, con ráfagas de 79 a 87 km/h antes de ir aflojando."
    ],
    "arte": "cordillera",
-   "tema": "Alerta por viento",
-   "lugar": "lead"
+   "tema": "Alerta por viento"
   },
   {
    "id": "sueipa-pirotecnia-ilegal-controles-rutas",
@@ -1321,53 +1366,6 @@
    "arte": "cancha",
    "tema": "Hockey",
    "sinFoto": true
-  },
-  {
-   "id": "madryn-herido-arma-blanca-mujer-demorada",
-   "fecha": "2026-12-26T17:06:47-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: un hombre resultó herido con armas blancas y una mujer fue demorada",
-   "bajada": "El hecho ocurrió en la noche del viernes en una vivienda de la calle Soldado Desconocido al 600. La víctima fue atendida en el Hospital y no corre riesgo de vida.",
-   "cuerpo": [
-    "La Policía fue alertada por el Centro de Monitoreo sobre una persona lesionada con un arma blanca en una vivienda de la calle Soldado Desconocido al 600. Vecinos indicaron que en uno de los domicilios había habido una pelea. El hombre, de 39 años, había sido trasladado al Hospital en un vehículo particular.",
-    "Dentro de la casa, los uniformados encontraron a una mujer en la cocina con un cuchillo. Tras dialogar con ella, entregó el elemento y fue demorada.",
-    "Policía Científica constató daños en la puerta de ingreso y presuntas manchas de sangre en el piso. Además, secuestró un cuchillo tipo carnicero de 32 centímetros y otro marca Tramontina de 27 centímetros.",
-    "El hombre fue atendido en el Hospital Ísola por una herida en el lado izquierdo del pecho y un corte en el hombro, que no ponen en riesgo su vida, y quedó en observación. Informó que no desea instar acción penal, por lo que la mujer recuperó la libertad."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
-  },
-  {
-   "id": "valle-chico-esquel-reunion-taccetta",
-   "fecha": "2026-12-26T17:06:46-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: convocan a propietarios de terrenos de Valle Chico a una reunión informativa con el intendente",
-   "bajada": "El encuentro será el miércoles 30 de diciembre a las 16 en el Centro Cultural Esquel Melipal y está dirigido a empleados de Seguridad, Salud y Educación.",
-   "cuerpo": [
-    "La Municipalidad de Esquel convocó a los vecinos que trabajan en Seguridad, Salud y Educación y son propietarios de terrenos en Valle Chico a participar de una reunión informativa con el intendente Matías Taccetta. Será el miércoles 30 de diciembre, a las 16, en el Centro Cultural Esquel Melipal.",
-    "Durante el encuentro se brindará información sobre los servicios y las obras previstas para Valle Chico, además del plan de viviendas. También habrá un espacio de diálogo para que los propietarios planteen sus inquietudes y conozcan los avances y proyectos.",
-    "Desde el Municipio explicaron que la convocatoria busca fortalecer el contacto directo con los propietarios y compartir información sobre el desarrollo y el crecimiento de la zona."
-   ],
-   "arte": "ciudad",
-   "tema": "Valle Chico"
-  },
-  {
-   "id": "tasas-municipales-facturas-fallo-cordoba-esquel-trevelin",
-   "fecha": "2026-12-26T16:06:37-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "Un fallo de Córdoba declaró inválida la prohibición de cobrar tasas municipales en facturas de luz",
-   "bajada": "La decisión alcanza solo a una cooperativa cordobesa y no modifica lo resuelto por la Justicia Federal para Esquel y Trevelin.",
-   "cuerpo": [
-    "El juez federal Miguel Vaca Narvaja declaró inconstitucional la resolución 267/2024, que impide incluir tasas municipales en las facturas del servicio eléctrico. Lo hizo en una demanda de la Cooperativa de Servicios Públicos de Morteros contra el Estado Nacional.",
-    "El magistrado sostuvo que la distribución de energía depende de las provincias y que el Gobierno nacional no tiene facultades para impedir ese cobro. No evaluó si resulta conveniente o razonable incluir tasas en las boletas.",
-    "En Chubut, la Justicia Federal había rechazado en abril de 2025 los planteos de Esquel y Trevelin contra la medida, lo que obligó a cambiar un esquema de cobro que incluía aportes para los Bomberos Voluntarios.",
-    "El nuevo fallo se suma a otros de signo dispar en el país, pero su efecto se limita al expediente de Morteros: no deroga la norma ni revierte automáticamente lo dispuesto para la cordillera chubutense."
-   ],
-   "arte": "ciudad",
-   "tema": "Tasas en facturas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
