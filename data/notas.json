@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "madryn-bomberos-piden-evitar-pirotecnia",
+   "fecha": "2026-12-27T21:06:44-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Bomberos de Puerto Madryn piden no usar pirotecnia ante el alto riesgo de incendios",
+   "bajada": "El oficial principal Juan Domingo Rodríguez advirtió por las condiciones climáticas extremas de cara al brindis de Año Nuevo.",
+   "cuerpo": [
+    "Los Bomberos Voluntarios de Puerto Madryn advirtieron sobre el uso de pirotecnia antes de Año Nuevo, en un contexto de condiciones climáticas que elevan al máximo el riesgo de incendios forestales y de viviendas.",
+    "El oficial principal Juan Domingo Rodríguez recordó que la pirotecnia puede causar daños irreversibles y que en el cuartel ya atendieron a personas que perdieron miembros. \"Lo mejor es respetar a los terceros: para eso están las leyes y las normativas vigentes\", afirmó.",
+    "Explicó que trabajan todo el año con el municipio, la Justicia y la Policía, y que pueden aconsejar y hacer campañas de prevención, pero que \"está en la conciencia de las personas\". También repasó los incendios de pastizales de Navidad y pidió extremar los cuidados durante el verano."
+   ],
+   "arte": "humo",
+   "tema": "Pirotecnia",
+   "lugar": "lado"
+  },
+  {
+   "id": "casa-toschke-cruceristas-cultura-galesa",
+   "fecha": "2026-12-27T21:06:43-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "La Casa Toschke recibe a cruceristas y les muestra la historia y la cultura galesa",
+   "bajada": "Más de 5.000 pasajeros ya visitaron la histórica vivienda de Puerto Madryn. El 31 de diciembre llegará el último contingente de 2026.",
+   "cuerpo": [
+    "La Asociación Cultural Galesa de Puerto Madryn sostiene una propuesta que acerca a los turistas de cruceros al patrimonio de la colectividad. El 31 de diciembre, la Casa Toschke recibirá al último contingente del año, en una actividad que combina historia, música, danzas y gastronomía tradicional.",
+    "El vínculo con el turismo de cruceros comenzó en la temporada 2018/19, junto al Ente Mixto de Turismo, cuando integrantes de la Asociación recibían a los pasajeros en el puerto con trajes tradicionales y música. Tras la pandemia, la propuesta se retomó con circuitos organizados para visitantes de la compañía Viking y, desde 2025, se suma un recorrido en bus que termina en la Casa Toschke.",
+    "La iniciativa incluye recorridos por la vivienda histórica, danzas tradicionales, degustaciones y la participación de estudiantes de Turismo de la UNPSJB."
+   ],
+   "arte": "ciudad",
+   "tema": "Cultura galesa",
+   "lugar": "lado"
+  },
+  {
+   "id": "sarmiento-camioneta-embistio-pareja",
+   "fecha": "2026-12-27T21:06:42-03:00",
+   "sec": "policiales",
+   "ciudad": "Sarmiento",
+   "titulo": "Sarmiento: tras una pelea, un conductor embistió a varias personas con una camioneta y escapó",
+   "bajada": "Un joven militar sufrió una fractura en una pierna y una mujer resultó lesionada. La Policía busca al conductor de la Toyota Hilux.",
+   "cuerpo": [
+    "El episodio ocurrió este domingo alrededor de las 11:15 en calle Sarmiento al 612, en la intersección con Patagonia, después de que la Guardia Urbana pidiera la presencia policial. Los efectivos encontraron un Chevrolet Corsa chocado contra un poste de alumbrado y, a pocos metros, a dos heridos: un joven militar y una mujer.",
+    "Según los primeros testimonios, todo habría empezado con una pelea entre cuatro hombres, dos civiles y dos militares. Luego, uno de los involucrados habría usado una Toyota Hilux para embestir por detrás al Corsa y hacerlo impactar contra el poste.",
+    "De acuerdo con la reconstrucción policial, el conductor dio la vuelta a la manzana, subió con la camioneta a la vereda e intentó atropellar a quienes estaban en el lugar. El militar herido fue derivado al Hospital Regional de Comodoro Rivadavia. La Policía busca intensamente al conductor."
+   ],
+   "arte": "ciudad",
+   "tema": "Policiales Sarmiento",
+   "lugar": "lead"
+  },
+  {
    "id": "rawson-turismo-reservas-enero",
    "fecha": "2026-12-27T20:07:00-03:00",
    "sec": "turismo",
@@ -104,8 +152,7 @@
     "Sobre los pasos siguientes, el intendente no adelantó una definición: todavía no sabe si Pirámides votará junto con la elección nacional o si buscará una fecha propia. Sobre el Concejo, pidió que cumpla su función institucional y aseguró que el Ejecutivo seguirá trabajando por las necesidades de la comunidad."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "silba-tercer-maximo-goleador-futbol-argentino",
@@ -120,8 +167,7 @@
     "Con 36 años y una larga trayectoria en el ascenso, Silba fue el máximo anotador del plantel y una de las grandes figuras de la temporada. Ahora tendrá la chance de jugar por primera vez en la máxima categoría del fútbol argentino."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lado"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "playa-union-balance-guardavidas-fin-de-semana",
@@ -260,8 +306,7 @@
    ],
    "arte": "cordillera",
    "gacetilla": true,
-   "tema": "Gas natural",
-   "lugar": "lead"
+   "tema": "Gas natural"
   },
   {
    "id": "barrio-limpio-comodoro-30-diciembre",
@@ -1323,53 +1368,6 @@
    ],
    "arte": "playa",
    "tema": "Puerto Madryn"
-  },
-  {
-   "id": "servicoop-reunion-conciencia-ciudadana",
-   "fecha": "2026-12-26T13:06:56-03:00",
-   "sec": "cuenca",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El presidente de Servicoop se reunió con vecinos autoconvocados de Conciencia Ciudadana",
-   "bajada": "Jorge Ferrari dijo que la nueva gestión prioriza la cercanía con el usuario y que se entregará a la brevedad la información que pidieron los vecinos.",
-   "cuerpo": [
-    "El presidente de la Cooperativa, Jorge Ferrari, mantuvo un encuentro con integrantes de la agrupación de vecinos Conciencia Ciudadana, a pedido de la propia organización. Participaron Donato Laurita, Gabriela Paolucci, Jorge Zavatti y María Teresa Taiariol.",
-    "Ferrari señaló que la nueva conducción tiene como prioridad la cercanía con el usuario y que los vecinos solicitaron información que \"será entregada a la brevedad\". Dejó además las puertas abiertas para futuros encuentros.",
-    "El dirigente destacó el rol del Cuerpo de Delegados, que mantiene contacto directo con los usuarios de cada zona de la ciudad, y sostuvo que las redes sociales son un canal importante, pero que en ciertos casos hace falta reunirse \"cara a cara, en una mesa de gestión\". Invitó a quien tenga dudas, inquietudes o reclamos a pedir una reunión."
-   ],
-   "arte": "ciudad",
-   "tema": "Servicoop"
-  },
-  {
-   "id": "capacitacion-laboral-2026-casi-2000-personas",
-   "fecha": "2026-12-26T13:06:55-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Chubut impulsó más de 100 capacitaciones laborales en 2026 y alcanzó a 1.952 personas",
-   "bajada": "La Secretaría de Trabajo llevó propuestas de formación a distintas localidades, junto a municipios, cooperativas, fundaciones y cámaras empresarias.",
-   "cuerpo": [
-    "Durante 2026, el Gobierno del Chubut, a través de la Secretaría de Trabajo, desarrolló más de 100 propuestas de formación y capacitación laboral en distintas localidades de la provincia, con un total de 1.952 personas beneficiarias.",
-    "La oferta incluyó construcción, albañilería, electricidad, carpintería, herrería, soldadura, gastronomía, producción textil, jardinería, producción agropecuaria, administración, nuevas tecnologías, inteligencia artificial y economía circular, entre otros rubros.",
-    "En articulación con el programa provincial Chubut Emprende, hubo además espacios para acompañar con financiamiento a emprendedores en la gestión y el crecimiento de sus proyectos. Las capacitaciones también incorporaron contenidos de higiene y seguridad en el trabajo.",
-    "Con estas acciones, la Secretaría busca ampliar la empleabilidad, promover la inclusión sociolaboral y acompañar el desarrollo de las economías locales."
-   ],
-   "arte": "ciudad",
-   "tema": "Empleo"
-  },
-  {
-   "id": "alerta-amarilla-viento-chubut-sabado",
-   "fecha": "2026-12-26T13:06:54-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Alerta amarilla por vientos en la meseta y la cordillera de Chubut: ráfagas de hasta 90 km/h",
-   "bajada": "El Servicio Meteorológico Nacional emitió un aviso que rige desde el mediodía de este sábado 26 de diciembre en varios departamentos de la provincia.",
-   "cuerpo": [
-    "La Subsecretaría de Protección Ciudadana informó que rige una alerta amarilla por fuertes vientos desde el mediodía de este sábado. Según el aviso del Servicio Meteorológico Nacional, soplará viento del oeste con velocidades sostenidas de entre 40 y 60 kilómetros por hora.",
-    "Además, se esperan ráfagas que podrían llegar a los 90 km/h e incluso superar ese valor de manera localizada.",
-    "El aviso alcanza a la meseta de Cushamen, Futaleufú, Languiñeo, Tehuelches, Río Senguer, Gastre, Paso de Indios, el oeste de Telsen y el oeste de Mártires.",
-    "Ante cualquier situación que requiera asistencia, Protección Ciudadana recordó que está disponible la línea telefónica 0800-666-2447."
-   ],
-   "arte": "meseta",
-   "tema": "Viento"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
