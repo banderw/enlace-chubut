@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "horno-ortopedico-taller-gaiman",
+   "fecha": "2026-12-28T05:06:21-03:00",
+   "sec": "ultimas",
+   "ciudad": "Gaiman",
+   "titulo": "El taller ortopédico del Hospital Rural de Gaiman suma un horno para fabricar prótesis",
+   "bajada": "El equipo permite calentar placas de polietileno y polipropileno, un paso clave para elaborar ortesis y prótesis a medida.",
+   "cuerpo": [
+    "La Secretaría de Salud del Chubut incorporó un horno eléctrico de uso ortopédico al Taller Ortopédico Provincial, que funciona en el Hospital Rural de Gaiman. Sirve para calentar placas de polietileno o polipropileno, necesarias en la laminación de ortesis y prótesis.",
+    "El taller está a cargo del licenciado en Ortesis y Prótesis Branko Marinov Vlahovic y produce equipamiento a medida para pacientes de hospitales de toda la provincia. Se inauguró por un convenio entre la Secretaría de Salud y la Agencia Nacional de Discapacidad, y asiste a personas sin obra social.",
+    "Es el único del ámbito público chubutense que presta este servicio. Su equipo recorre Trelew, Rawson, Puerto Madryn, Comodoro Rivadavia, Esquel y Lago Puelo, entre otras localidades, y atiende a pacientes pediátricos y adultos con patologías sobre todo traumatológicas y neurológicas.",
+    "Para consultas o asesoramiento, el teléfono del taller es 2804033983, de lunes a viernes."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud pública"
+  },
+  {
+   "id": "incendio-pastizales-playa-union-bomberos",
+   "fecha": "2026-12-28T05:06:20-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Bomberos de Rawson controlaron un incendio de pastizales en Playa Unión",
+   "bajada": "El fuego se desató al mediodía del domingo entre la Curva de Elsa y la avenida Marcelino González y dejó una columna de humo visible desde varios puntos.",
+   "cuerpo": [
+    "Bomberos Voluntarios de Rawson trabajaron el domingo al mediodía en un incendio de pastizales en Playa Unión, en el sector comprendido entre la Curva de Elsa y la avenida Marcelino González.",
+    "El humo formó una gran columna que se vio desde distintos puntos de la capital provincial y de la costa, y llamó la atención de vecinos y automovilistas.",
+    "El operativo empezó a las 12:40 y terminó a las 14:50, con 12 bomberos y tres móviles (los números 14, 4 y 18), bajo el mando del oficial ayudante Gustavo Muñoz. Lograron contener y extinguir el fuego. Todavía no se conocen las causas."
+   ],
+   "arte": "humo",
+   "tema": "Incendios"
+  },
+  {
    "id": "chubut-consultas-hospitales-publicos-20-por-ciento",
    "fecha": "2026-12-28T04:06:27-03:00",
    "sec": "ultimas",
@@ -1335,36 +1366,6 @@
    ],
    "arte": "playa",
    "tema": "Colonias de vacaciones"
-  },
-  {
-   "id": "documental-orquesta-barrio-inta-colon",
-   "fecha": "2026-12-26T19:06:44-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Presentaron el documental «Del Barrio INTA al Colón» sobre la orquesta de Trelew",
-   "bajada": "La producción reconstruye el camino de más de 60 niños y jóvenes que llegaron a tocar en el Teatro Colón y ya puede verse en YouTube.",
-   "cuerpo": [
-    "El Gobierno del Chubut, junto a la Fundación Banco del Chubut y la Orquesta Infanto Juvenil del Barrio INTA de Trelew, presentó el documental «Del Barrio INTA al Colón», que retrata el recorrido de la agrupación hasta su presentación en el emblemático teatro porteño.",
-    "El estreno se hizo en la Peatonal Fontana de Rawson, en una función abierta a la comunidad que reunió a los jóvenes músicos, sus familias, docentes y vecinos. La película recupera las historias de los integrantes y el impacto de la formación musical en sus vidas.",
-    "El gobernador Ignacio Torres sostuvo que «Del INTA al Colón es mucho más que un concierto» y que cada integrante es «un ejemplo de superación». La propuesta de documentar la experiencia surgió de los propios músicos, con el acompañamiento de la Fundación Banco del Chubut.",
-    "La orquesta cumple 25 años de trayectoria y, según se informó, en enero estará un paso más cerca de concretar otro de sus anhelos: contar con una sede propia."
-   ],
-   "arte": "escenario",
-   "tema": "Orquesta Barrio INTA"
-  },
-  {
-   "id": "papa-noel-rio-pico-ninos",
-   "fecha": "2026-12-26T18:06:37-03:00",
-   "sec": "ultimas",
-   "ciudad": "Río Pico",
-   "titulo": "Papá Noel visitó Río Pico y compartió una jornada con los chicos de la localidad",
-   "bajada": "La Municipalidad organizó la actividad en el marco de las fiestas navideñas.",
-   "cuerpo": [
-    "Río Pico vivió una jornada especial con la visita de Papá Noel, que fue recibido con entusiasmo por los más chicos de la localidad. La actividad fue un momento de encuentro y celebración en el marco de las fiestas.",
-    "Desde la Municipalidad, el intendente Diego Pérez y su equipo agradecieron a las familias que acompañaron la propuesta. La iniciativa dejó un mensaje de unión y alegría en la comunidad."
-   ],
-   "arte": "cordillera",
-   "tema": "Navidad"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
