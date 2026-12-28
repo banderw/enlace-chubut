@@ -1,117 +1,103 @@
 {
  "notas": [
   {
-   "id": "viento-comodoro-danos-cortes-luz",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
+   "id": "alerta-naranja-viento-sudoeste-chubut",
+   "sec": "ultimas",
+   "ciudad": "Sarmiento",
    "tema": "Alerta por viento",
-   "titulo": "Viento en Comodoro: cayeron árboles, carteles y postes y hubo cortes de luz en varios barrios",
-   "bajada": "Las ráfagas, que superaron los 100 km/h desde la madrugada, obligaron a intervenir a Defensa Civil. Se espera que el viento continúe hasta la noche.",
+   "titulo": "Alerta naranja por viento en el sudoeste de Chubut: ráfagas de hasta 110 km/h",
+   "bajada": "El Servicio Meteorológico Nacional elevó el aviso para Río Senguer, Sarmiento, Escalante y el sudoeste de Florentino Ameghino. El resto de la provincia sigue en amarillo.",
    "cuerpo": [
-    "Las fuertes ráfagas que azotan Comodoro Rivadavia desde la madrugada de este lunes provocaron la caída de árboles, carteles y postes del tendido eléctrico y telefónico. Defensa Civil debió intervenir en distintos puntos de la ciudad, y en el barrio Cerro Solo se registró la voladura de un techo.",
-    "Además, varios barrios quedaron sin energía eléctrica desde las primeras horas de la mañana: San Cayetano, Abel Amaya, Máximo Abasolo, la extensión del Abasolo, Las Orquídeas y Cordón Forestal, junto con algunos sectores de Kilómetro 3. Hasta el momento no hubo información oficial sobre el origen de la falla ni sobre el horario estimado de reposición.",
-    "El fenómeno se da en el marco de la alerta amarilla por vientos que rige para gran parte de Chubut. Según el Servicio Meteorológico Nacional, las ráfagas podrían llegar a los 106 km/h con intensidad sostenida hasta la noche, por lo que persiste la preocupación por posibles nuevos inconvenientes."
+    "El Servicio Meteorológico Nacional actualizó el alerta por vientos fuertes para este lunes 28 de diciembre. Río Senguer, Sarmiento, Escalante y el sudoeste de Florentino Ameghino pasaron a nivel naranja, mientras que el resto de Chubut permanece en amarillo.",
+    "En las zonas con alerta naranja se esperan durante la tarde vientos del oeste de entre 60 y 80 km/h, con ráfagas que podrían llegar a 110 km/h e incluso superar ese valor de manera puntual. Más tarde, esas áreas seguirán bajo alerta amarilla hasta la noche.",
+    "En el resto de la provincia el viento del oeste soplará desde el mediodía y hasta la noche, con velocidades de entre 40 y 60 km/h y ráfagas que podrían pasar los 80 km/h.",
+    "La Subsecretaría de Protección Ciudadana pidió mantenerse informado sobre las actualizaciones del pronóstico y tomar precauciones. Ante cualquier emergencia está disponible la línea 0800-666-2447."
    ],
-   "foto": "electricidad",
-   "arte": "humo",
+   "foto": "bosque",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-9-38-0-vientos-de-mas-de-100-km-h-en-comodoro-hubo-cortes-de-luz-y-cayeron-arboles-carteles-y-postes"
+   "arte": "meseta",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-10-50-0-alerta-naranja-por-fuertes-vientos-en-chubut-anticipan-rafagas-de-hasta-110-km-h-para-este-lunes"
   },
   {
-   "id": "maderna-elecciones-trelew-21-marzo",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Elecciones 2027",
-   "titulo": "Maderna cuestionó a la gestión de Trelew y no descarta ser candidato el 21 de marzo",
-   "bajada": "El exintendente aseguró que mantiene reuniones con vecinos y sectores independientes de cara a las elecciones.",
-   "cuerpo": [
-    "Adrián Maderna, exintendente de Trelew, criticó con dureza a la actual gestión municipal: afirmó que \"hoy en Trelew se respira desánimo, desidia y falta de obras\". También cuestionó a quienes, según dijo, se desgastan peleándose por cargos políticos.",
-    "Maderna contó que mantiene reuniones con vecinos y sectores independientes pensando en el próximo turno electoral y no descartó presentarse en los comicios del 21 de marzo. \"Si me presento, es para ganar. Los que me conocen saben que nunca jugué a medias\", sostuvo.",
-    "El exjefe comunal también hizo un balance de su paso por el municipio: \"Sé que cometimos errores y que quedaron cosas por hacer. También sé lo que hicimos por Trelew\", afirmó."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.eldiarioweb.com/2026/12/maderna-tantea-el-terreno/"
-  },
-  {
-   "id": "punto-limpio-movil-ano-nuevo",
+   "id": "corte-luz-programado-playa-union-3-de-abril",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Reciclaje",
-   "titulo": "El Punto Limpio Móvil estará en Gaiman, Playa Unión y Trelew durante la semana de Año Nuevo",
-   "bajada": "Recibirá residuos reciclables, electrónicos y pilas en tres localidades del Valle y la costa.",
+   "ciudad": "Rawson",
+   "tema": "Servicios",
+   "titulo": "Corte de luz programado el martes en Playa Unión y el barrio 3 de Abril",
+   "bajada": "La Cooperativa de Servicios Públicos de Rawson hará tareas de mantenimiento entre las 8 y las 10 de la mañana.",
    "cuerpo": [
-    "El Punto Limpio Móvil del consorcio GIRSU VIRCh-Valdés recibirá residuos reciclables, residuos de aparatos eléctricos y electrónicos (RAEE) y pilas en Gaiman, Playa Unión y Trelew durante la semana de Año Nuevo.",
-    "El miércoles 30 de diciembre estará en la Plaza Roca de Gaiman, sobre la avenida Eugenio Tello, de 16 a 20 horas. El jueves 31 se ubicará en Playa Unión, en la avenida Juan Manuel de Rosas al 200 (frente a la estación de Fotobiología), de 9 a 13.",
-    "Después del feriado del viernes 1 de enero, el servicio retomará su actividad habitual el sábado 2, de 9 a 13 horas, en calle 9 de Julio casi Ramón y Cajal, en Trelew. Allí los vecinos podrán llevar plásticos, metales, vidrio, papel, cartón, RAEE y pilas, y recibirán a cambio compost elaborado en las plantas de separación, para parques y jardines."
-   ],
-   "foto": "limpieza",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-9-14-0-fin-de-ano-el-consorcio-girsu-virch-valdes-informa-el-cronograma-del-punto-limpio-movil"
-  },
-  {
-   "id": "lo-de-alfredo-edicion-23-convocatoria",
-   "sec": "ultimas",
-   "ciudad": "Playa Unión",
-   "tema": "Verano 2027",
-   "titulo": "Lo de Alfredo abre la convocatoria para su edición 23 en Playa Unión",
-   "bajada": "Los encuentros de música en vivo serán los sábados 17, 24 y 31 de enero y buscan bandas, dúos y solistas.",
-   "cuerpo": [
-    "La propuesta musical Lo de Alfredo prepara su edición número 23 en Playa Unión y abrió la convocatoria para bandas, dúos y solistas que quieran participar de sus encuentros del verano 2027. Las presentaciones están previstas para los sábados 17, 24 y 31 de enero, desde las 18, siempre que el clima lo permita.",
-    "Los interesados deben completar un formulario, elegir una de las tres fechas e indicar si se presentan como solistas, dúos o grupos. Cada propuesta podrá tocar un máximo de dos canciones y tendrá 10 minutos de escenario, incluidos el afinado y el armado de los equipos.",
-    "Desde la organización aclararon que el formulario es una preinscripción y no garantiza un lugar en la programación, ya que los cupos son limitados. Se busca dar espacio a la mayor cantidad posible de artistas y géneros, como el rock o el folklore, y los elegidos serán contactados directamente."
-   ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/lo-de-alfredo-prepara-su-edicion-23-en-playa-union-y-convoca-a-bandas-duos-y-solistas/"
-  },
-  {
-   "id": "comodoro-117-luminarias-led-cierre-2026",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Alumbrado público",
-   "titulo": "Comodoro cierra el año con 117 nuevas luminarias LED en distintos barrios",
-   "bajada": "El Municipio y la SCPL instalaron los artefactos de 180 watts en plazas, avenidas y calles durante la segunda quincena de diciembre.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, junto con la Cooperativa Popular (SCPL), cierra el año con un total de 117 nuevas luminarias LED de 180 watts, resultado de sumar 79 unidades colocadas antes y las últimas 38 previstas después del 20 de diciembre.",
-    "En esta última etapa se instalan 12 luminarias en la plaza Petroleros Privados del barrio Malvinas Argentinas y 26 sobre la calle Código 748, desde Padre Corti hasta la rotonda de Fracción 15. Antes se habían colocado 19 equipos en la avenida Chile, entre Tomás Pedraza y Constituyentes, y 22 en la avenida Ducós, entre Annie Grané y 9 de Julio.",
-    "La secretaria de Servicios Públicos, Cintia Juárez, afirmó que iluminar mejora las condiciones para circular y disfrutar de los espacios públicos, y adelantó que por instrucción del intendente Othar Macharashvili se dará continuidad a la planificación territorial el año próximo. \"Sabemos que todavía queda mucho por hacer\", dijo."
+    "La Cooperativa de Servicios Públicos de Rawson informó que este martes habrá un corte programado de energía que afectará a todo Playa Unión y al barrio 3 de Abril.",
+    "La interrupción del suministro está prevista entre las 8 y las 10 y alcanzará tanto a la zona norte como a la zona sur de Playa Unión.",
+    "Según explicó la Cooperativa, el corte se hará para realizar tareas de mantenimiento solicitadas por Servicios Públicos."
    ],
    "foto": "electricidad",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/mas-iluminacion-para-comodoro-el-municipio-cierra-el-ano-con-mas-luminarias-led-en-los-barrios.html"
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-28-10-59-0-anuncian-un-corte-de-luz-programado-que-afectara-a-playa-union-y-al-barrio-3-de-abril"
   },
   {
-   "id": "malvinas-argentinas-comodoro-relevamiento-obras",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Obras en barrios",
-   "titulo": "Relevamiento en Malvinas Argentinas: definen una agenda de gas, cloacas y calles",
-   "bajada": "El secretario de Infraestructura recorrió el barrio con un equipo técnico y se acordó una hoja de ruta con las vecinales.",
+   "id": "navidad-47-menos-alcoholemias-positivas",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Seguridad vial",
+   "titulo": "Chubut registró un 47% menos de alcoholemias positivas durante las fiestas de Navidad",
+   "bajada": "Seguridad Vial controló 8.681 vehículos y hizo 4.589 tests, con 48 resultados positivos. Los siniestros viales, en cambio, aumentaron cerca de un 40%.",
    "cuerpo": [
-    "El secretario de Infraestructura de Comodoro, Marcelo Solohaga, recorrió el barrio Malvinas Argentinas junto a un equipo técnico y se definió una hoja de ruta para atender demandas históricas y priorizar intervenciones a corto y mediano plazo. \"Por instrucciones del intendente Othar Macharashvili, buscamos ir a territorio para trabajar juntos con las vecinales y los vecinos\", explicó.",
-    "Entre los proyectos repasados figuran la obra de gas para el Macizo 85 y las redes cloacales en siete sectores del barrio, además de un plan de saneamiento del reservorio barrial y del lateral del edificio vecinal.",
-    "En materia vial se relevaron calles con problemas de transitabilidad para hacer tareas de enripiado y repaso. También se evaluaron obras de mantenimiento en el edificio vecinal y su acceso, donde hay escurrimiento de agua con turbiedad, y el reacondicionamiento del espacio público."
+    "Los controles realizados durante Nochebuena, Navidad y el fin de semana posterior dejaron un balance positivo para la Subsecretaría de Seguridad Vial: las alcoholemias positivas bajaron un 47% respecto del mismo período de 2025.",
+    "El subsecretario César Vargas explicó que se controlaron 8.681 vehículos y se hicieron 4.589 tests de alcoholemia, con 48 resultados positivos, una prevalencia del 1%. «Esta tarea de control y fiscalización ha sido positiva y se ha visto reflejada en los números», destacó.",
+    "Aun así, hubo registros muy elevados. En Nochebuena la cifra más alta fue de 2,36 g/l en Comodoro Rivadavia, y también hubo valores superiores a 2 en Epuyén y Esquel. En un operativo en Comodoro, en la madrugada del domingo, el resultado superó los 3 gramos que mide el alcoholímetro.",
+    "Vargas indicó que los siniestros viales aumentaron cerca de un 40% frente a 2025, sobre todo por colisiones simples, despistes y algunos vuelcos, sin víctimas fatales. Los operativos se repetirán en Año Nuevo, en coordinación con la Policía del Chubut."
    ],
-   "foto": "barrio",
+   "foto": "policia",
+   "arte": "ruta",
+   "origen": "https://canal12web.com/bajaron-las-alcoholemias-positivas-en-chubut-durante-los-controles-de-navidad/"
+  },
+  {
+   "id": "madryn-interes-saga-arquitectura-ludica",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Arquitectura",
+   "titulo": "Puerto Madryn declaró de interés la \"Saga de Arquitectura Lúdica\"",
+   "bajada": "El Concejo Deliberante reconoció los edificios inspirados en juegos de mesa, que suman un nuevo proyecto, Dominó, previsto para 2027.",
+   "cuerpo": [
+    "El Concejo Deliberante de Puerto Madryn declaró de interés cultural y arquitectónico la \"Saga de Arquitectura Lúdica\", una iniciativa que combina creatividad, funcionalidad y diseño. Cada volumen que sobresale o se retira busca mejorar la habitabilidad, generar terrazas, ampliar las vistas y potenciar el vínculo con el paisaje patagónico.",
+    "La saga la integran los edificios QUBE, TETRIS y JENGA, ya construidos, y un nuevo capítulo en desarrollo: el proyecto DOMINÓ, cuyo lanzamiento está previsto para 2027. Las obras se complementan con intervenciones artísticas y de videomapping que promueven el cruce entre arquitectura, arte y comunidad.",
+    "El Concejo remarcó además el potencial turístico y educativo de la propuesta, que abre la puerta a circuitos de turismo arquitectónico y amplía la oferta cultural de la ciudad.",
+    "Entre noviembre y diciembre, el estudio encabezado por Oporto dio charlas en facultades y colegios de arquitectura del país, y ya proyecta nuevas disertaciones para el año próximo."
+   ],
+   "foto": "edificio",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/malvinas-argentinas-infraestructura-gas-macizo-85-cloacas-calles.html"
+   "origen": "https://cholilaonline.ar/2026/12/declaran-de-interes-la-saga-de-edificios-ludicos-en-puerto-madryn.html"
+  },
+  {
+   "id": "brigadistas-parques-nacionales-asamblea-permanente",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Brigadistas",
+   "titulo": "Brigadistas de Parques Nacionales, incluido Los Alerces, pasan a asamblea permanente",
+   "bajada": "Reclaman mejora salarial, pase a planta permanente y un retiro acorde a su actividad, en plena temporada de incendios.",
+   "cuerpo": [
+    "Desde este lunes 28 de diciembre, los combatientes de incendios del Parque Nacional Los Alerces y de todos los Parques Nacionales están en \"asamblea permanente y quite de colaboración\". Dicen que buscan visibilizar la falta de respuestas concretas a sus demandas.",
+    "Piden una mejora salarial, el pase a planta permanente y el tratamiento de un retiro acorde a su actividad. Reclaman también un suplemento de emergencia de $1.000.000 que se incorpore al salario y que se trate el proyecto de jubilación presentado en el Senado de la Nación.",
+    "Señalaron que la medida, que afecta el desarrollo de las tareas cotidianas en plena temporada de incendios, responde al hartazgo ante la falta de respuestas de las autoridades.",
+    "Hoy habrá además acciones de visibilización y conferencias de prensa en los Parques Nacionales Nahuel Huapi y Lanín."
+   ],
+   "foto": "incendioforestal",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "humo",
+   "origen": "https://www.diariojornada.com.ar/429550/magazine/brigadistas_en_asamblea_y_quite_de_colaboracion"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429547/magazine/dialisis_el_pami_reajusto_el_arancel_de_las_sesiones_y_habra_atencion_",
-  "https://www.diariojornada.com.ar/429546/politica/habra_una_marcha_hacia_la_embajada_de_estados_unidos_en_apoyo_a_cuba",
-  "https://www.diariojornada.com.ar/429548/economia/pami_cambia_la_forma_para_retirar_medicamentos_desde_el_1_de_enero",
-  "https://www.elchubut.com.ar/regionales/2026-12-27-20-6-0-rige-una-alerta-amarilla-por-fuertes-vientos-para-toda-la-provincia-de-chubut",
-  "https://www.elchubut.com.ar/regionales/2026-12-27-20-23-0-ultimos-dias-para-acceder-al-20-de-descuento-por-pago-anticipado-de-impuestos-en-la-municipalidad-de-rawson",
-  "https://www.eldiarioweb.com/2026/12/el-gobierno-fijo-el-precio-de-referencia-del-gas-natural-para-2027/",
-  "https://www.eldiarioweb.com/2026/12/el-retrato-de-un-nino-ucraniano-sobreviviente-de-la-guerra-gano-el-premio-unicef-a-la-foto-del-ano-2026/",
-  "https://canal12web.com/una-camioneta-dio-al-menos-cuatro-tumbos-en-la-ruta-70-una-mujer-salio-despedida-y-hubo-tres-heridos/",
-  "https://canal12web.com/chubut-lanza-una-linea-de-creditos-para-facilitar-el-acceso-de-las-familias-al-gas-natural-en-la-cordillera/",
-  "https://canal12web.com/corte-de-energia-en-playa-union-cuando-y-que-zonas-estaran-afectadas/"
+  "https://www.diariojornada.com.ar/429553/magazine/rafagas_de_mas_de_100_kmh_provocaron_cortes_de_luz_caida_de_carteles_arboles_y_postes",
+  "https://www.diariojornada.com.ar/429556/policiales/perdio_el_control_de_la_moto_y_se_fracturo_la_clavicula",
+  "https://www.diariojornada.com.ar/429549/policiales/se_conoce_el_veredicto_contra_la_toretto",
+  "https://www.elchubut.com.ar/policiales/2026-12-28-10-29-0-sarmiento-quedo-detenido-el-sospechoso-de-embestir-a-dos-personas-con-su-camioneta",
+  "https://www.elchubut.com.ar/regionales/2026-12-28-10-27-0-viento-descenso-de-temperatura-y-calor-como-estara-el-tiempo-en-chubut-durante-la-ultima-semana-del-ano",
+  "https://canal12web.com/trelew-y-puerto-madryn-lideran-el-ranking-de-temperaturas-del-pais-y-chubut-espera-una-jornada-ventosa/",
+  "https://canal12web.com/vuelco-en-la-ruta-3-el-conductor-logro-salir-del-vehiculo-con-ayuda-de-otros-conductores/",
+  "https://canal12web.com/dos-incendios-de-pastizales-complicaron-la-manana-en-comodoro-por-los-fuertes-vientos/",
+  "https://cholilaonline.ar/2026/12/la-ucr-de-trelew-cerro-2026-con-merino-y-medina-balance-de-gestion-y-mirada-en-2027.html",
+  "https://cholilaonline.ar/2026/12/corte-luz-comodoro-rivadavia-sin-parte-san-cayetano-abasolo-kilometro-3.html",
+  "https://cholilaonline.ar/2026/12/106-km-h-polvo-comodoro-alivio-martes-viento-zona-sur.html"
  ]
 }
