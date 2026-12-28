@@ -77,6 +77,57 @@
  ],
  "notas": [
   {
+   "id": "indec-informes-consumo-octubre",
+   "fecha": "2026-12-28T00:06:28-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "El Indec difunde hoy a las 16 las ventas de supermercados, mayoristas y shoppings de octubre",
+   "bajada": "Los tres segmentos habían registrado bajas mensuales en septiembre; los datos permitirán ver si hubo recuperación.",
+   "cuerpo": [
+    "El Indec difundirá este lunes, a las 16, los resultados de las ventas en supermercados, autoservicios mayoristas y centros de compras correspondientes a octubre de 2026. Los informes permitirán evaluar si hubo una recuperación luego de la caída mensual de septiembre.",
+    "En ese mes, las ventas reales de los supermercados descendieron 3% interanual y acumularon una baja de 2,9% en los primeros nueve meses del año; frente a agosto, la caída desestacionalizada fue de 0,9%.",
+    "Los autoservicios mayoristas tuvieron en septiembre un alza interanual de 1% a precios constantes, aunque retrocedieron 0,5% mensual. Los centros de compras mejoraron 0,3% interanual, pero cayeron 0,8% mensual y acumularon una baja de 1,1% en el año.",
+    "En septiembre, las tarjetas de crédito representaron el 40,7% del monto de ventas de los supermercados. Los relevamientos no abarcan todo el consumo de los hogares, sino solo los establecimientos incluidos en cada uno."
+   ],
+   "arte": "banco",
+   "tema": "Consumo",
+   "lugar": "lado"
+  },
+  {
+   "id": "milei-viaja-mar-a-lago-escudo-americas",
+   "fecha": "2026-12-28T00:06:27-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Milei viajará a Estados Unidos para la cumbre del Escudo de las Américas con Trump",
+   "bajada": "La reunión en Mar-a-Lago está fijada para el martes a las 20 de la Argentina. Será el segundo viaje del Presidente a ese país en quince días.",
+   "cuerpo": [
+    "Se confirmó que el presidente Javier Milei viajará a Estados Unidos para participar de la cumbre del Escudo de las Américas con Donald Trump, en Mar-a-Lago, Florida. El encuentro será el martes a las 18 hora local (20 en la Argentina). Durante la semana había circulado la versión de que enviaría en su lugar al canciller Pablo Quirno.",
+    "Antes de partir, el Presidente encabezará este lunes en el Salón Blanco de la Casa Rosada la ceremonia de ascenso de los oficiales superiores de las Fuerzas Federales de Seguridad, junto a la ministra Alejandra Monteoliva y las máximas autoridades de las cinco fuerzas.",
+    "Será su viaje número 21 a Estados Unidos en poco más de tres años de gestión y el segundo en quince días: el 15 de diciembre había estado en la cumbre del G20.",
+    "El Escudo de las Américas es una coalición de 14 países de la región impulsada por Washington en marzo de 2026, que busca coordinar estrategias contra el narcoterrorismo, el crimen organizado transnacional y el avance económico y político de China en América Latina. La cumbre registra varias ausencias: no asistirán los presidentes de Ecuador, Perú, Colombia, Paraguay y Costa Rica, algunos de ellos por la emergencia climática provocada por El Niño."
+   ],
+   "arte": "ciudad",
+   "tema": "Milei y Trump",
+   "lugar": "lado"
+  },
+  {
+   "id": "alerta-amarilla-vientos-chubut-esquel",
+   "fecha": "2026-12-28T00:06:26-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Alerta amarilla por vientos en todo Chubut: en Esquel habrá ráfagas de hasta 106 km/h",
+   "bajada": "El aviso rige para la tarde y la noche de este lunes 28 de diciembre. En Esquel no se esperan lluvias y la máxima llegará a 20 °C.",
+   "cuerpo": [
+    "Rige una alerta amarilla por vientos para toda la provincia del Chubut, prevista para la tarde y la noche de este lunes. El aviso contempla vientos del oeste de 40 a 60 km/h, con ráfagas que pueden superar los 80 km/h en sectores puntuales.",
+    "En Esquel, la jornada comenzará con cielo parcialmente nublado y 12 °C, con viento del sudoeste de 23 a 31 km/h. Durante la mañana la temperatura subirá a 14 °C y el viento rotará al oeste, con ráfagas de entre 70 y 78 km/h.",
+    "El momento más crítico será por la tarde: la máxima prevista es de 20 °C, con viento del sudoeste de 51 a 59 km/h y ráfagas de entre 98 y 106 km/h. No se espera lluvia en todo el día.",
+    "Hacia la noche la temperatura bajará a 16 °C y el viento se mantendrá del oeste, de 42 a 50 km/h, con ráfagas de 79 a 87 km/h antes de ir aflojando."
+   ],
+   "arte": "cordillera",
+   "tema": "Alerta por viento",
+   "lugar": "lead"
+  },
+  {
    "id": "sueipa-pirotecnia-ilegal-controles-rutas",
    "fecha": "2026-12-27T23:06:38-03:00",
    "sec": "ultimas",
@@ -134,8 +185,7 @@
     "Explicó que trabajan todo el año con el municipio, la Justicia y la Policía, y que pueden aconsejar y hacer campañas de prevención, pero que \"está en la conciencia de las personas\". También repasó los incendios de pastizales de Navidad y pidió extremar los cuidados durante el verano."
    ],
    "arte": "humo",
-   "tema": "Pirotecnia",
-   "lugar": "lado"
+   "tema": "Pirotecnia"
   },
   {
    "id": "casa-toschke-cruceristas-cultura-galesa",
@@ -150,8 +200,7 @@
     "La iniciativa incluye recorridos por la vivienda histórica, danzas tradicionales, degustaciones y la participación de estudiantes de Turismo de la UNPSJB."
    ],
    "arte": "ciudad",
-   "tema": "Cultura galesa",
-   "lugar": "lado"
+   "tema": "Cultura galesa"
   },
   {
    "id": "sarmiento-camioneta-embistio-pareja",
@@ -166,8 +215,7 @@
     "De acuerdo con la reconstrucción policial, el conductor dio la vuelta a la manzana, subió con la camioneta a la vereda e intentó atropellar a quienes estaban en el lugar. El militar herido fue derivado al Hospital Regional de Comodoro Rivadavia. La Policía busca intensamente al conductor."
    ],
    "arte": "ciudad",
-   "tema": "Policiales Sarmiento",
-   "lugar": "lead"
+   "tema": "Policiales Sarmiento"
   },
   {
    "id": "rawson-turismo-reservas-enero",
@@ -1322,51 +1370,6 @@
    ],
    "arte": "rugby",
    "tema": "Rugby"
-  },
-  {
-   "id": "dolavon-cross-ano-nuevo-2026",
-   "fecha": "2026-12-26T15:06:50-03:00",
-   "sec": "deportes",
-   "ciudad": "Dolavon",
-   "titulo": "Dolavon cierra el año deportivo con el Cross de Año Nuevo, con largada a las 20",
-   "bajada": "La competencia tendrá dos distancias, de 4 y 7 kilómetros, y partirá desde el Paseo de Artesanos.",
-   "cuerpo": [
-    "La Municipalidad de Dolavon, a través del Área de Deportes, organiza el Cross de Año Nuevo, una propuesta de running que marca el cierre del calendario deportivo municipal 2026. La competencia se corre hoy, con largada a las 20 desde el Paseo de Artesanos.",
-    "Habrá dos distancias, de 4 y 7 kilómetros, y el circuito recorrerá distintos sectores de la localidad combinando lomas, bardas y tramos callejeros. La entrega de premios está prevista para las 21:30.",
-    "Quienes participen recibirán medallas finisher, habrá medallones para las distintas categorías y sorteos entre los corredores. Para más información se puede llamar al Área de Deportes (2804 530 786); las inscripciones se hacen mediante un formulario en línea que facilitó la organización."
-   ],
-   "arte": "cancha",
-   "tema": "Running"
-  },
-  {
-   "id": "incubar-futuro-ii-premios-2-millones",
-   "fecha": "2026-12-26T15:06:49-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Incubar Futuro II: el Gobierno y la Fundación Banco del Chubut darán cuatro premios de $2 millones a emprendimientos jóvenes",
-   "bajada": "La convocatoria para jóvenes y jóvenes adultos de toda la provincia estará abierta hasta el 28 de febrero de 2027.",
-   "cuerpo": [
-    "La Secretaría General de Gobierno del Chubut y la Fundación Banco del Chubut presentaron Incubar Futuro II, un programa para impulsar emprendimientos productivos liderados por jóvenes y jóvenes adultos de toda la provincia, en articulación con los contenidos del Festival Alta Data.",
-    "Las iniciativas ganadoras recibirán cuatro premios de $2.000.000 cada uno. Además del aporte económico, el programa incluye mentoreo técnico especializado y un evento de pitch ante un jurado interdisciplinario.",
-    "Los proyectos pueden presentarse de manera individual o grupal, ya sea en etapa de idea con prototipo o como emprendimiento en marcha, dentro de cuatro categorías: Ambiental, Sociocomunitaria, Creativa o Digital."
-   ],
-   "arte": "ciudad",
-   "tema": "Emprendedores"
-  },
-  {
-   "id": "merendero-el-meson-viandas-navidad",
-   "fecha": "2026-12-26T14:06:36-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El merendero «El Mesón» repartió más de 300 viandas en la mesa navideña",
-   "bajada": "El comedor, que asiste a familias de varios barrios, organizó el jueves al mediodía una jornada con comida, juguetes y ropa para los chicos.",
-   "cuerpo": [
-    "El merendero y comedor «El Mesón», que asiste a familias de los barrios Costanera, INTA, Menfa y Juan Moreira, realizó el jueves al mediodía su mesa navideña y repartió más de 300 viandas a familias con pocos recursos, muchas de ellas sin trabajo.",
-    "Hubo una jornada de sentido cristiano en la que se recreó el pesebre, se compartió la comida, los chicos recibieron juguetes y se entregó ropa donada por la comunidad solidaria.",
-    "El espacio, que dirige Daniel Castillo junto a un grupo de vecinas, fue vandalizado con robos en dos oportunidades, pero la solidaridad de la gente permitió retomar las acciones para ayudar a quienes menos tienen."
-   ],
-   "arte": "ciudad",
-   "tema": "Navidad solidaria"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
