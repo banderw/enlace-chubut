@@ -1,47 +1,31 @@
 {
  "notas": [
   {
-   "id": "incendio-pastizales-playa-union-bomberos",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Incendios",
-   "titulo": "Bomberos de Rawson controlaron un incendio de pastizales en Playa Unión",
-   "bajada": "El fuego se desató al mediodía del domingo entre la Curva de Elsa y la avenida Marcelino González y dejó una columna de humo visible desde varios puntos.",
+   "id": "cross-de-ano-nuevo-dolavon-gimenez-cypuzak",
+   "sec": "deportes",
+   "ciudad": "Dolavon",
+   "tema": "Atletismo",
+   "titulo": "Franco Giménez y Ofelia Cypuzak ganaron el Cross de Año Nuevo de Dolavon",
+   "bajada": "Unos 150 atletas corrieron el sábado la última prueba del año, organizada por la Municipalidad de Dolavon, en distancias de 4 y 7 kilómetros.",
    "cuerpo": [
-    "Bomberos Voluntarios de Rawson trabajaron el domingo al mediodía en un incendio de pastizales en Playa Unión, en el sector comprendido entre la Curva de Elsa y la avenida Marcelino González.",
-    "El humo formó una gran columna que se vio desde distintos puntos de la capital provincial y de la costa, y llamó la atención de vecinos y automovilistas.",
-    "El operativo empezó a las 12:40 y terminó a las 14:50, con 12 bomberos y tres móviles (los números 14, 4 y 18), bajo el mando del oficial ayudante Gustavo Muñoz. Lograron contener y extinguir el fuego. Todavía no se conocen las causas."
+    "Franco Giménez, de Dolavon, se impuso en los 7 kilómetros con un tiempo de 24'40\"78. El segundo puesto fue para Martín León, de Esquel, y el tercero para Mauro Sánchez, también de Dolavon. En damas, la ganadora fue Ofelia Cypuzak, de Rawson, que marcó 33'35\"60; la secundaron Chantal Bazan, de Rawson, y Violeta Ranguileo, de Dolavon.",
+    "En los 4 kilómetros dominaron los atletas de Las Plumas: la juvenil Ciria Berwyn ganó en damas con 21'35\"05, por delante de Dania Molina y Sofía Ghigliotto, ambas de Dolavon. En caballeros ganó Facundo Robledo, con 17'18\"04, seguido por Fabricio Saavedra y Pedro Vázquez, de Dolavon.",
+    "A pesar de un par de subidas importantes, las carreras fueron muy rápidas por la corta distancia y por el fuerte ritmo que impusieron los propios corredores. Hubo buena cantidad de público en el circuito, pese a la época del año.",
+    "Al terminar las pruebas se entregaron los premios: una medalla gigante para los ganadores y otra por participar para cada atleta. La directora de Deportes de Dolavon, Ivana Linares, agradeció a los competidores, al público y a los colaboradores, y les deseó un próspero año nuevo."
    ],
-   "foto": "bomberos",
-   "arte": "humo",
+   "foto": "atletismo",
+   "arte": "ruta",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-27-20-8-0-un-incendio-de-pastizales-genero-una-importante-columna-de-humo-en-playa-union"
-  },
-  {
-   "id": "horno-ortopedico-taller-gaiman",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "tema": "Salud pública",
-   "titulo": "El taller ortopédico del Hospital Rural de Gaiman suma un horno para fabricar prótesis",
-   "bajada": "El equipo permite calentar placas de polietileno y polipropileno, un paso clave para elaborar ortesis y prótesis a medida.",
-   "cuerpo": [
-    "La Secretaría de Salud del Chubut incorporó un horno eléctrico de uso ortopédico al Taller Ortopédico Provincial, que funciona en el Hospital Rural de Gaiman. Sirve para calentar placas de polietileno o polipropileno, necesarias en la laminación de ortesis y prótesis.",
-    "El taller está a cargo del licenciado en Ortesis y Prótesis Branko Marinov Vlahovic y produce equipamiento a medida para pacientes de hospitales de toda la provincia. Se inauguró por un convenio entre la Secretaría de Salud y la Agencia Nacional de Discapacidad, y asiste a personas sin obra social.",
-    "Es el único del ámbito público chubutense que presta este servicio. Su equipo recorre Trelew, Rawson, Puerto Madryn, Comodoro Rivadavia, Esquel y Lago Puelo, entre otras localidades, y atiende a pacientes pediátricos y adultos con patologías sobre todo traumatológicas y neurológicas.",
-    "Para consultas o asesoramiento, el teléfono del taller es 2804033983, de lunes a viernes."
-   ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.png",
-   "origen": "https://cholilaonline.ar/2026/12/chubut-sumo-equipamiento-para-fabricar-protesis.html"
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-27-20-2-0-triunfos-de-franco-gimenez-y-ofelia-cypuzak"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/nacionales/2026-12-27-20-9-0-arca-devuelve-una-cuota-a-monotributistas-en-2027",
-  "https://www.elchubut.com.ar/policiales/2026-12-27-20-7-0-pelea-callejera-termino-con-dos-heridos-y-vehiculo-chocado-contra-un-poste-de-luz",
-  "https://www.elchubut.com.ar/deportes/2026-12-27-20-4-0-la-liga-newcom-rawson-cerro-su-temporada-2026-con-sus-campeones-y-posiciones-finales",
-  "https://cholilaonline.ar/2026/12/escandalo-por-inundaciones-15-obras-frenadas-y-340-000m-parados.html",
-  "https://cholilaonline.ar/2026/12/lluvia-de-dolares-en-el-rigi-petroleo-y-gas-lideran-2027.html",
-  "https://cholilaonline.ar/2026/12/por-que-boca-todavia-no-cerro-refuerzos-el-uno-por-uno.html"
+  "https://www.elchubut.com.ar/deportes/2026-12-27-20-3-0-moira-miranda-encara-el-2027-anhelando-la-clasificacion-a-otro-panamericano",
+  "https://www.elchubut.com.ar/deportes/2026-12-27-19-59-0-la-entrega-de-premios-cerro-la-fiesta-atletica",
+  "https://www.elchubut.com.ar/deportes/2026-12-27-19-58-0-messi-paredes-y-flaco-lopez-entre-los-mas-votados-para-el-premio-rey-de-america",
+  "https://cholilaonline.ar/2026/12/moira-miranda-juegos-panamericanos-lima-2027.html",
+  "https://cholilaonline.ar/2026/12/del-escandalo-a-la-gloria-o-el-olvido-que-fue-de-los-13-de-river.html",
+  "https://cholilaonline.ar/2026/12/bomba-en-nunez-giovanni-gonzalez-ya-piensa-en-volver-a-penarol.html",
+  "https://cholilaonline.ar/2026/12/orgullo-argentino-scaloni-y-arruabarrena-van-por-el-trono-de-america.html"
  ]
 }
