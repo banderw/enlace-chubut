@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "plaza-integradora-andalucia-comodoro",
+   "fecha": "2026-12-29T20:07:18-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro inauguró la renovada Plaza Integradora Andalucía en barrio Pueyrredón",
+   "bajada": "La obra, sobre la avenida Kennedy, demandó más de $494 millones de fondos municipales.",
+   "cuerpo": [
+    "El intendente Othar Macharashvili inauguró la Plaza Integradora Andalucía, ubicada sobre la avenida Kennedy, entre Gobernador Gallina y Francisco Behr. El espacio fue pensado como punto de encuentro moderno y accesible para todas las edades.",
+    "El acto comenzó con la bendición del padre Fabián García y siguió con el corte de cinta, con integrantes del gabinete, referentes de la Casa de Andalucía y vecinos. La obra tuvo un presupuesto oficial de $494.082.414,55, financiado con fondos municipales.",
+    "\"Todo lo que está puesto acá es con los fondos de los vecinos, de cada frentista\", dijo el intendente, que además remarcó la decisión de avanzar con el ordenamiento territorial y recuperar espacios como la plaza del barrio Juan XXIII."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Comodoro"
+  },
+  {
+   "id": "zahir-mansilla-refuerzo-deportivo-madryn",
+   "fecha": "2026-12-29T20:07:17-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn sumó al defensor Zahir Mansilla, su tercer refuerzo para la Liga Profesional",
+   "bajada": "El zaguero de 27 años llega desde Central Córdoba de Santiago del Estero y se suma a Candia y Valenzuela.",
+   "cuerpo": [
+    "Deportivo Madryn confirmó la llegada de Zahir Facundo Mansilla, defensor central que jugó en Central Córdoba de Santiago del Estero. Es la tercera incorporación del equipo que conduce Luis García para su debut en Primera División en 2027.",
+    "Mansilla nació el 27 de febrero de 1999 en Rosario, mide 1,90 metros y es zurdo. Se formó en Newell's Old Boys y también pasó por Sport Boys, de Perú, antes de recalar en Santiago del Estero.",
+    "Antes habían sido anunciados el delantero uruguayo Jhonatan Candia y Valenzuela. La dirigencia y el cuerpo técnico siguen buscando alternativas para reforzar distintas posiciones."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "ancamil-nuevo-tecnico-gaiman-fc",
+   "fecha": "2026-12-29T20:07:16-03:00",
+   "sec": "deportes",
+   "ciudad": "Gaiman",
+   "titulo": "Carlos \"Cali\" Ancamil es el nuevo entrenador de Gaiman FC para 2027",
+   "bajada": "El exjugador del club, campeón del Clausura 2019, reemplaza a Isaías Aberasturi y fue presentado por el club.",
+   "cuerpo": [
+    "Gaiman Futbol Club anunció a Carlos \"Cali\" Ancamil como nuevo director técnico del plantel superior de cara a la temporada 2027 de la Liga del Valle. Ancamil integró el plantel campeón del Torneo Clausura 2019 y del Clasificatorio Patagónico 2021.",
+    "Estará acompañado por Adrián Blanco como ayudante de campo, Lautaro Robles en la preparación física y Andrés Cerecero como entrenador de arqueros. Fernando Videla dirigirá la Reserva y Brian Beltrán será su preparador físico.",
+    "Ancamil toma la posta de Isaías Aberasturi, quien condujo al equipo en el Clausura 2026, en el que Gaiman terminó noveno entre 15 clubes con 17 puntos, producto de 4 victorias, 5 empates y 5 derrotas."
+   ],
+   "arte": "cancha",
+   "tema": "Liga del Valle"
+  },
+  {
    "id": "alto-rio-senguer-trail-todo-montana",
    "fecha": "2026-12-29T19:07:39-03:00",
    "sec": "turismo",
@@ -1319,54 +1364,6 @@
    ],
    "arte": "cancha",
    "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "turismo-nacional-mar-y-valle-2027",
-   "fecha": "2026-12-29T00:07:05-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El Turismo Nacional podría volver al autódromo Mar y Valle de Trelew en marzo de 2027",
-   "bajada": "Hay negociaciones avanzadas para que las Clases 2 y 3 corran la segunda fecha del campeonato en Trelew, aunque todavía no hay confirmación oficial.",
-   "cuerpo": [
-    "El Turismo Nacional tendría chances concretas de volver al autódromo Mar y Valle de Trelew en 2027. Según trascendió, las gestiones avanzan a buen ritmo, aunque la Asociación Pilotos Automóviles Turismo (APAT) todavía no emitió un comunicado oficial.",
-    "El plan apunta a que las Clases 2 y 3 corran allí la segunda fecha del campeonato, prevista para el 14 de marzo. Esa competencia figura todavía en el cronograma de la categoría con circuito a confirmar, por lo que el trazado trelewense aparece como una alternativa firme a la espera del visto bueno definitivo.",
-    "Una fecha de esta categoría mueve a la hotelería, la gastronomía, el comercio y los servicios vinculados al deporte motor por la llegada de público, pilotos y equipos. El Mar y Valle recibió al TN en octubre de 2021 y 2022, y en 2024 fue sede del Gran Premio Coronación.",
-    "Las próximas semanas serán decisivas para saber si el acuerdo se concreta."
-   ],
-   "arte": "ruta",
-   "tema": "Automovilismo"
-  },
-  {
-   "id": "trelew-bono-150-mil-municipales",
-   "fecha": "2026-12-29T00:07:04-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Trelew pagará un bono extraordinario de $150.000 a los municipales antes de fin de año",
-   "bajada": "La Municipalidad oficializó un bono no remunerativo de pago único para los trabajadores del escalafón municipal. También subió $20.000 el básico de horas cátedra.",
-   "cuerpo": [
-    "La Municipalidad de Trelew formalizó la liquidación de un bono extraordinario no remunerativo de $150.000, que se abonará por única vez a los trabajadores del escalafón municipal. La medida quedó establecida en la Resolución 4622, que dictó el intendente en uso de las facultades de urgencia que le da la Carta Orgánica, con el objetivo de dar una recomposición económica directa al personal antes de que cierre el ejercicio.",
-    "Alcanza a los agentes de la administración central y a las plantas del Tribunal de Faltas, del Tribunal de Cuentas y del Organismo Municipal Regulador de los Servicios Públicos (Omresp). Quienes trabajan bajo el régimen de horas cátedra cobrarán el bono completo si tienen una carga de 30 horas o más; con menos horas, el monto será proporcional. Quedan excluidos el intendente y los funcionarios de la planta política cuyos haberes dependen del sueldo del jefe comunal.",
-    "Por otra parte, el Ejecutivo publicó en el Boletín Oficial la Resolución 4567, que incorpora una suma fija remunerativa de $20.000 al básico del personal de horas cátedra, tanto titulares como ayudantes. El ajuste busca equiparar a ese sector, que no había recibido el adicional otorgado al resto del escalafón y se liquidará con retroactividad a noviembre.",
-    "Las dos resoluciones fueron firmadas ad referéndum del Concejo Deliberante."
-   ],
-   "arte": "ciudad",
-   "tema": "Salarios municipales"
-  },
-  {
-   "id": "veteranos-trelew-san-ramon-doblete",
-   "fecha": "2026-12-28T23:06:51-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Fútbol veterano de Trelew: San Ramón ganó el doblete en el cierre del Clausura",
-   "bajada": "El club se consagró campeón en Master A y en Leyendas y la Liga entregó los premios de la temporada.",
-   "cuerpo": [
-    "La Liga de Fútbol Veteranos de Trelew cerró la temporada con las finales del torneo Clausura «Raúl \"Tito\" Schlishting» y una entrega masiva de premios. San Ramón fue el gran protagonista: salió campeón en Master A y en Leyendas el mismo día.",
-    "La competencia reunió siete categorías y las canchas de las rutas 7 y 3 suelen recibir hasta 14 partidos simultáneos cada fin de semana. Rayo Valletano llegó a semifinales y finales en distintas divisiones.",
-    "El presidente de la Liga, Juan González, dijo: «Habíamos prometido que los premios se entregaban al finalizar las competencias y aquí están». Adelantó que buscarán hacer las próximas entregas en un lugar con mesas servidas.",
-    "Se premió a los tres primeros de cada categoría, a los goleadores y a las vallas menos vencidas."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol local"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
