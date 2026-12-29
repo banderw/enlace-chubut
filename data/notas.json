@@ -77,6 +77,83 @@
  ],
  "notas": [
   {
+   "id": "comodoro-corte-luz-30-diciembre",
+   "fecha": "2026-12-29T13:07:18-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: corte programado de luz el miércoles 30 de 8 a 12 en cuatro barrios de la zona sur",
+   "bajada": "La SCPL realizará tareas de mantenimiento en Quirno Costa, Isidro Labrador, Roca y parte de José Fuchs.",
+   "cuerpo": [
+    "La Sociedad Cooperativa Popular Limitada informó que este miércoles 30 de diciembre habrá un corte programado de energía eléctrica de 8 a 12 en sectores de la zona sur de Comodoro Rivadavia. Alcanzará a los barrios Quirno Costa, Isidro Labrador, Roca y parte de José Fuchs.",
+    "Las tareas apuntan a realizar mejoras y mantenimiento en las instalaciones que abastecen a esos barrios. El corte está sujeto a que las condiciones climáticas sean favorables y, si el tiempo no acompaña, podría reprogramarse.",
+    "Se recomienda cargar celulares y baterías antes de las 8, tener linternas a mano, desenchufar artefactos sensibles para evitar daños por variaciones de tensión, no abrir la heladera sin necesidad y reconectar los equipos de manera escalonada cuando vuelva el servicio."
+   ],
+   "arte": "noche",
+   "tema": "Servicios"
+  },
+  {
+   "id": "madryn-movil-salud-boulevard-brown",
+   "fecha": "2026-12-29T13:07:17-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: un móvil de salud brindará controles gratuitos sobre el Boulevard Brown",
+   "bajada": "Funcionará de lunes a viernes con control de presión y pulsaciones por la mañana y actividades de prevención por la tarde.",
+   "cuerpo": [
+    "Sobre el Boulevard Brown, en la costa de Puerto Madryn, se instalará una unidad móvil de atención primaria que ofrecerá controles médicos básicos sin costo y actividades de prevención comunitaria. Funcionará, en principio, de lunes a viernes.",
+    "Por la mañana, un equipo de enfermería tomará la presión arterial y controlará las pulsaciones de quienes salen a correr, andar en bicicleta o caminar. El móvil también servirá de enlace ante cualquier emergencia que requiera una derivación al hospital, con el trabajo coordinado de Protección Civil, cuya base queda a una cuadra.",
+    "Por la tarde se convertirá en un espacio de encuentro y concientización junto a organizaciones locales; los lunes, por ejemplo, habrá actividades sobre salud mental. El subsecretario de Atención Primaria de la Salud, Martín Yacachury, explicó que el cronograma se irá anunciando semana a semana. \"La construcción de la salud comunitaria es un trabajo en red, no es solo una política sanitaria\", destacó."
+   ],
+   "arte": "playa",
+   "tema": "Salud"
+  },
+  {
+   "id": "hospital-rawson-once-computadoras",
+   "fecha": "2026-12-29T13:07:16-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Gobierno entregó once computadoras al Hospital Santa Teresita de Rawson",
+   "bajada": "Los equipos serán para el Servicio de Enfermería y servirán para agilizar la carga de datos de pacientes.",
+   "cuerpo": [
+    "La Secretaría de Salud del Chubut entregó once computadoras al Hospital Subzonal Santa Teresita de Rawson, que se destinarán al Servicio de Enfermería para optimizar los procedimientos digitales y la carga de datos.",
+    "La entrega estuvo a cargo de los subsecretarios Romina Galarza y Nicolás Jasin, la directora general de Salud Digital, Geraldine El Khazen, y el jefe de Desarrollo e Investigación en Enfermería, Daniel Diez Gómez, y la recibió la directora del hospital, Nora Fuentes. El personal valoró el aporte, ya que las computadoras se usarán para registrar los datos de los pacientes y las intervenciones diarias.",
+    "Los funcionarios indicaron que este tipo de equipamiento se entrega de manera permanente en los hospitales de la provincia. Además, recorrieron el hospital y constataron refacciones y remodelaciones en marcha, con tareas de mantenimiento y proyectos de ampliación y recambio de veredas y paredones."
+   ],
+   "arte": "escuela",
+   "tema": "Salud"
+  },
+  {
+   "id": "pirotecnia-cero-comodoro-proyecto-ejecutivo",
+   "fecha": "2026-12-29T13:07:15-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: el Ejecutivo enviará al Concejo un proyecto para restablecer la Pirotecnia Cero",
+   "bajada": "El intendente Othar Macharashvili anunció la iniciativa tras los incendios de los últimos días. Se espera que se trate en la primera sesión ordinaria de 2027.",
+   "cuerpo": [
+    "El intendente de Comodoro Rivadavia, Othar Macharashvili, anunció que el Ejecutivo municipal elevará al Concejo Deliberante un proyecto de ordenanza para que la ciudad vuelva a tener una normativa de Pirotecnia Cero. Según se informó, la medida busca resguardar a personas con discapacidad y sensibilidad auditiva y a los animales, y evitar el riesgo de incendios, a la luz de los hechos críticos de los últimos días.",
+    "Será la primera intervención del Ejecutivo para restablecer la prohibición desde que, en 2024, un grupo de concejales modificó la ordenanza vigente. La propuesta se acompañará con el compromiso de reforzar la fiscalización y el control.",
+    "El municipio pidió a todos los concejales responsabilidad y acompañamiento, por encima de las diferencias políticas y empresariales. Se espera que el proyecto se trate en la primera sesión ordinaria del período legislativo 2027."
+   ],
+   "arte": "ciudad",
+   "tema": "Pirotecnia Cero"
+  },
+  {
+   "id": "tullio-cierre-listas-15-enero",
+   "fecha": "2026-12-29T13:07:14-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Tullio ratificó que las listas cierran el 15 de enero y que el cronograma electoral no cambia",
+   "bajada": "El secretario Electoral Permanente desmintió versiones sobre un adelantamiento: la inscripción de candidaturas vence ese día a las 23:59 para todos los cargos.",
+   "cuerpo": [
+    "El secretario Electoral Permanente de Chubut, Alejandro Tullio, aclaró que no habrá cambios en el cronograma electoral y que el plazo para inscribir candidaturas vence el 15 de enero a las 23:59, tanto para los partidos como para las alianzas.",
+    "Explicó que las fechas responden a lo que establece la ley y que ninguna autoridad electoral puede modificarlas. Esa fecha rige para todos los cargos en disputa: las fórmulas de gobernador y vicegobernador, las listas legislativas, las candidaturas municipales, los consejeros de la Magistratura y los jueces de paz donde corresponda. \"Esa fecha es el tope. Se pueden inscribir antes, pero después de eso no. Se cierra el sistema informático\", remarcó.",
+    "Tullio pidió no confundir los procesos internos de selección de candidatos, que tendrán los calendarios propios de cada partido o alianza, con la presentación formal de las listas ante la autoridad electoral. Las propuestas deberán acompañarse con los certificados de antecedentes penales nacionales, la documentación del mecanismo de selección y la plataforma electoral.",
+    "Los comicios provinciales están previstos para el 21 de marzo."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
    "id": "esquel-ciclista-atropellado-peron-almafuerte",
    "fecha": "2026-12-29T12:07:43-03:00",
    "sec": "policiales",
@@ -300,8 +377,7 @@
     "La ventaja también se mantiene con otros posibles candidatos peronistas: frente al intendente de Dolavon, Dante Bowen, Torres obtiene el 51,61% contra el 16,13%; y frente al diputado nacional José Glinski, llega al 52,17% contra el 14,13%."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "madryn-talleres-culturales-verano-2027-inscripcion",
@@ -1290,80 +1366,6 @@
    ],
    "arte": "ciudad",
    "tema": "Rawson"
-  },
-  {
-   "id": "ruta-3-garayalde-vuelco-peugeot",
-   "fecha": "2026-12-28T17:07:24-03:00",
-   "sec": "policiales",
-   "ciudad": "Garayalde",
-   "titulo": "Volcó un auto en la Ruta 3, cerca de Garayalde, y su conductor fue trasladado a Trelew",
-   "bajada": "El hecho ocurrió al mediodía del domingo, en el kilómetro 1685. El hombre no presentaba lesiones de consideración.",
-   "cuerpo": [
-    "Un Peugeot 307 volcó el domingo, alrededor del mediodía, sobre la Ruta Nacional 3, a la altura del kilómetro 1685, cerca de Garayalde. El auto circulaba en sentido sur-norte y terminó volcado sobre la mano sur de la ruta. Las causas todavía se investigan.",
-    "Personal de la Subcomisaría de Garayalde constató el accidente y el conductor fue asistido en el puesto sanitario de la localidad. En una primera evaluación no tenía lesiones de consideración, pero se decidió su traslado al Hospital Zonal de Trelew para una revisión más completa."
-   ],
-   "arte": "ruta",
-   "tema": "Ruta 3"
-  },
-  {
-   "id": "esquel-mujeres-que-lideran",
-   "fecha": "2026-12-28T17:07:23-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: referentes locales compartieron experiencias de liderazgo en cuatro paneles",
-   "bajada": "El encuentro \"Mujeres que Lideran y Abren Caminos\" se realizó en la Asociación Sirio Libanesa.",
-   "cuerpo": [
-    "Mujeres que lideran distintos ámbitos de Esquel se reunieron en la Asociación Sirio Libanesa para visibilizar su trabajo, reconocer sus trayectorias y dialogar sobre los desafíos de ejercer roles de liderazgo y jefatura.",
-    "La jornada, coordinada por Paula Daher Scaglioni, tuvo cuatro paneles: seguridad; cultura, deporte y turismo; salud y bienestar; y mujeres organizadas.",
-    "Las referentes contaron cómo llegaron a sus cargos y qué obstáculos debieron superar, y coincidieron en la necesidad de poner en palabras temas como la sobrecarga mental y las tareas de cuidado."
-   ],
-   "arte": "ciudad",
-   "tema": "Mujeres líderes"
-  },
-  {
-   "id": "mef-36-anos-trelew",
-   "fecha": "2026-12-28T17:07:22-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El Museo Paleontológico Egidio Feruglio cumplió 36 años",
-   "bajada": "La primera sede se inauguró en Trelew el 28 de diciembre de 1990, en un edificio que antes había sido una mueblería.",
-   "cuerpo": [
-    "El Museo Paleontológico Egidio Feruglio (MEF) cumple 36 años desde su fundación. Su primera sede se inauguró en Trelew el 28 de diciembre de 1990, en un edificio que antiguamente funcionaba como mueblería.",
-    "Desde entonces la institución no dejó de crecer y de trabajar para acercar la ciencia a la comunidad.",
-    "En las redes sociales, el museo agradeció a las instituciones que lo acompañaron y, en especial, a quienes lo visitan y siguen su trabajo: \"Hoy, después de 36 años, queremos agradecer\", expresaron."
-   ],
-   "arte": "ciudad",
-   "tema": "Museo MEF"
-  },
-  {
-   "id": "madryn-controles-pirotecnia-ano-nuevo",
-   "fecha": "2026-12-28T17:07:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Madryn reforzará los controles contra la venta ilegal de pirotecnia para Año Nuevo",
-   "bajada": "El municipio admitió que en las últimas fiestas no pudo detectar puntos de venta, porque la comercialización cambió de modalidad.",
-   "cuerpo": [
-    "A pocos días de Año Nuevo, el municipio de Puerto Madryn busca reforzar los controles para detectar la venta ilegal de pirotecnia, en un contexto en el que las formas de comercialización cambiaron y dificultan identificar a los responsables.",
-    "El subsecretario de Prevención y Protección Ciudadana, Luis Báez, reconoció que en los últimos festejos no lograron detectar puntos de venta ni concretar secuestros, pese a las denuncias recibidas.",
-    "Explicó que antes buena parte de la oferta se hacía por publicaciones en redes sociales, lo que permitía ubicar algunos puntos. \"Hoy no hemos podido visualizar ese tipo de venta y nos cuesta mucho determinar dónde están los puntos\", señaló."
-   ],
-   "arte": "noche",
-   "tema": "Pirotecnia e incendios"
-  },
-  {
-   "id": "cec-licencia-argentino-del-interior",
-   "fecha": "2026-12-28T17:07:20-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "CEC de Trelew pidió licencia para jugar el Argentino del Interior",
-   "bajada": "Es el primer equipo de la Liga del Valle en presentar formalmente la documentación para el certamen que arrancará en abril.",
-   "cuerpo": [
-    "El Club Empleados de Comercio de Trelew es el primer equipo de la Liga del Valle en solicitar licencia para participar del Argentino del Interior. El club mercantil ya envió la documentación correspondiente.",
-    "Dos de los cupos ya se definieron por la vía deportiva: Escorpión, de Río Gallegos, y Alianza, de Cutral Có. Sol de Mayo también tiene plaza por haber descendido del Federal A.",
-    "CEC fue campeón del Apertura 2026 y subcampeón del Clausura. J.J. Moreno es otro club liguista interesado en jugar el torneo, una categoría intermedia entre el Federal A y el Regional que comenzará en abril del año próximo."
-   ],
-   "arte": "cancha",
-   "tema": "Argentino del Interior"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
