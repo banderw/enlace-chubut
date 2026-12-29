@@ -77,6 +77,69 @@
  ],
  "notas": [
   {
+   "id": "veteranos-trelew-san-ramon-doblete",
+   "fecha": "2026-12-28T23:06:51-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "Fútbol veterano de Trelew: San Ramón ganó el doblete en el cierre del Clausura",
+   "bajada": "El club se consagró campeón en Master A y en Leyendas y la Liga entregó los premios de la temporada.",
+   "cuerpo": [
+    "La Liga de Fútbol Veteranos de Trelew cerró la temporada con las finales del torneo Clausura «Raúl \"Tito\" Schlishting» y una entrega masiva de premios. San Ramón fue el gran protagonista: salió campeón en Master A y en Leyendas el mismo día.",
+    "La competencia reunió siete categorías y las canchas de las rutas 7 y 3 suelen recibir hasta 14 partidos simultáneos cada fin de semana. Rayo Valletano llegó a semifinales y finales en distintas divisiones.",
+    "El presidente de la Liga, Juan González, dijo: «Habíamos prometido que los premios se entregaban al finalizar las competencias y aquí están». Adelantó que buscarán hacer las próximas entregas en un lugar con mesas servidas.",
+    "Se premió a los tres primeros de cada categoría, a los goleadores y a las vallas menos vencidas."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol local"
+  },
+  {
+   "id": "becas-2027-fundacion-banco-chubut",
+   "fecha": "2026-12-28T23:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Becas 2027: la Fundación Banco del Chubut ofrece 12 tecnicaturas a distancia",
+   "bajada": "La convocatoria es para mayores de 18 años con secundario completo y residencia en la provincia; la preinscripción es online.",
+   "cuerpo": [
+    "La Fundación Banco del Chubut lanzó el programa Becas 2027, con 12 tecnicaturas a distancia de 36 meses de duración para jóvenes y adultos de toda la provincia.",
+    "Pueden postularse personas mayores de 18 años, con estudios secundarios finalizados y residencia en Chubut. Las carreras abarcan tecnología, administración, turismo, producción agropecuaria y cuidado del ambiente.",
+    "La iniciativa se desarrolla junto al Ministerio de Educación y distintas instituciones, entre ellas la Universidad del Chubut y la Universidad Siglo 21. La preinscripción se hace en el sitio oficial de la Fundación, donde también se informan las condiciones y la documentación necesaria.",
+    "El programa busca reducir las barreras económicas y geográficas para acceder a la educación superior, y se vincula con Conectar Futuro, la iniciativa provincial para ampliar el acceso a internet."
+   ],
+   "arte": "escuela",
+   "tema": "Educación"
+  },
+  {
+   "id": "independiente-pretemporada-rival-madryn",
+   "fecha": "2026-12-28T23:06:49-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Independiente, primer rival de Deportivo Madryn en la Liga Profesional, comenzó su pretemporada",
+   "bajada": "El debut del Aurinegro será el 24 de enero ante el Rojo, en el estadio Abel Sastre.",
+   "cuerpo": [
+    "Independiente de Avellaneda, el primer rival de Deportivo Madryn en la Liga Profesional 2027, comenzó su preparación para el Torneo Apertura. El debut frente al Aurinegro está previsto para el 24 de enero en el estadio Abel Sastre.",
+    "El plantel de 34 futbolistas inició los trabajos en Villa Domínico, en el primer encuentro con el entrenador Gustavo Álvarez. El cuerpo técnico programó 42 entrenamientos y cuatro amistosos antes del comienzo de la competencia oficial. Se sumaron cuatro juveniles al plantel profesional.",
+    "Entre las ausencias se destacó la del arquero Rodrigo Rey, cuyo contrato vence el 31 de diciembre y no será renovado. Iván Marcone, en cambio, tiene encaminada su renovación por una temporada más.",
+    "Álvarez, de 54 años, viene de dirigir seis meses en Ecuador y pasó antes por Temperley, Aldosivi, Patronato y San Lorenzo en el fútbol argentino."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "dencor-nuevo-dt-deportivo-roca",
+   "fecha": "2026-12-28T23:06:48-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Walter Dencor es el nuevo director técnico de Deportivo Roca de Rawson",
+   "bajada": "El entrenador llega desde Independiente de Trelew y será presentado oficialmente este miércoles a las 17.",
+   "cuerpo": [
+    "Deportivo Roca de Rawson ya tiene nuevo entrenador: Walter Dencor conducirá al plantel en una nueva etapa del club capitalino.",
+    "Dencor viene de dirigir a Independiente de Trelew, con el que ganó el Torneo Clausura 2023 de la Liga del Valle y el Patagónico 2024. También tuvo un paso exitoso por Germinal de Rawson, donde fue campeón del Apertura 2021.",
+    "La presentación oficial será este miércoles a las 17, cuando comenzará formalmente su ciclo. Roca tuvo tres técnicos este año: Isaías Aberasturi en el primer semestre, y Walter Almirón y Carlos Casanova (interino) en el segundo."
+   ],
+   "arte": "cancha",
+   "tema": "Fútbol local"
+  },
+  {
    "id": "indec-supermercados-octubre-2026",
    "fecha": "2026-12-28T22:06:58-03:00",
    "sec": "nacionales",
@@ -1304,66 +1367,6 @@
    ],
    "arte": "humo",
    "tema": "Incendios"
-  },
-  {
-   "id": "chubut-consultas-hospitales-publicos-20-por-ciento",
-   "fecha": "2026-12-28T04:06:27-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Subieron cerca de 20% las consultas en los hospitales públicos de Chubut",
-   "bajada": "El secretario de Salud, Sergio Wisky, vinculó el aumento con las dificultades para acceder al sistema privado.",
-   "cuerpo": [
-    "El secretario de Salud de Chubut, Sergio Wisky, confirmó que las consultas en los hospitales públicos de la provincia crecieron cerca de un 20% respecto del año pasado. Precisó que en algunos establecimientos el 50% de los pacientes que piden atención tiene obra social.",
-    "El funcionario relacionó el aumento con las dificultades para acceder al sistema privado y remarcó que la red pública garantiza la asistencia a toda la población, tenga o no cobertura. Cuando el paciente tiene obra social, la Provincia factura después las prestaciones a la entidad correspondiente.",
-    "En el balance de gestión, Wisky destacó dos herramientas para absorber la demanda: Telesalud, que permitió cerca de mil consultas con especialistas en localidades del interior en 11 especialidades, y los consultorios de demanda espontánea incorporados en centros de salud de Trelew y Comodoro Rivadavia, para resolver consultas menores y evitar la sobrecarga de las guardias."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud pública"
-  },
-  {
-   "id": "udc-esquel-nuevos-tecnicos-enfermeria",
-   "fecha": "2026-12-28T04:06:26-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Se recibieron en la UDC Esquel dos nuevos Técnicos Universitarios en Enfermería",
-   "bajada": "Marcela Moraga y Matías Gabriel Fernández completaron la carrera en la Extensión Áulica Esquel de la Universidad del Chubut.",
-   "cuerpo": [
-    "La sede Esquel de la Universidad del Chubut celebró que dos estudiantes terminaron sus estudios y obtuvieron el título de Técnicos Universitarios en Enfermería: Marcela Moraga y Matías Gabriel Fernández.",
-    "Marcela, empleada policial, compaginó la cursada con el trabajo y sus responsabilidades familiares. Este año aprobó Inglés II, que rindió en condición de libre, para completar la carrera. Destacó el acompañamiento y la flexibilidad de los docentes y el apoyo de sus compañeros de cursada y de Policía Científica. Ya tenía el título de Técnica en Radiología, obtenido el año pasado, y no descarta seguir hasta la Licenciatura en Enfermería.",
-    "Matías, oriundo de Río Pico, se recibió tras superar cuatro exámenes en una misma semana. El último, Problemática del Consumo, consistió en analizar un caso clínico y aplicar conocimientos técnicos."
-   ],
-   "arte": "escuela",
-   "tema": "Educación"
-  },
-  {
-   "id": "ciefap-esquel-plan-incendios-neuquen",
-   "fecha": "2026-12-28T04:06:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "El Ciefap de Esquel formula el plan de prevención de incendios forestales de Neuquén",
-   "bajada": "El centro con sede en Esquel presentó los resultados del proceso participativo para proteger unas 16.000 hectáreas de la cuenca alta de los lagos Aluminé y Moquehue.",
-   "cuerpo": [
-    "El Centro de Investigación y Extensión Forestal Andino Patagónico (Ciefap), con sede en Esquel, actúa como entidad técnica formuladora del Plan de Prevención de Incendios Forestales de la provincia de Neuquén. Días atrás realizó un encuentro virtual de devolución para exponer los resultados de la formulación participativa y compartir las propuestas consolidadas con quienes participaron.",
-    "El plan abarca aproximadamente 16.000 hectáreas en la cuenca alta de los lagos Aluminé y Moquehue. En la etapa de diagnóstico y consulta participaron 239 personas.",
-    "Para el organismo, haber sido elegido por el Estado neuquino para esta política pública significa un reconocimiento a su trayectoria técnica y refuerza su rol de referencia en materia forestal y ambiental en la Patagonia."
-   ],
-   "arte": "cordillera",
-   "tema": "Incendios"
-  },
-  {
-   "id": "esquel-convocatoria-artistas-verano-2027",
-   "fecha": "2026-12-28T03:06:27-03:00",
-   "sec": "turismo",
-   "ciudad": "Esquel",
-   "titulo": "Esquel convoca a artistas de la comarca para la agenda cultural del verano 2027",
-   "bajada": "La inscripción está abierta hasta el 10 de enero y alcanza a artistas de Esquel, Trevelin y localidades vecinas.",
-   "cuerpo": [
-    "La Subsecretaría de Cultura de la Municipalidad de Esquel mantiene abierta hasta el 10 de enero de 2027 la convocatoria a artistas que quieran sumarse a los eventos culturales de la temporada de verano. La inscripción comenzó el 21 de diciembre.",
-    "Pueden postularse artistas de Esquel, Trevelin y localidades vecinas, con propuestas escénicas y artísticas que acompañen la agenda de espectáculos y encuentros previstos para la temporada.",
-    "Para anotarse hay que completar el Formulario de inscripción - Artistas verano 2027 o escanear el código QR de la cartelería oficial de la iniciativa."
-   ],
-   "arte": "cordillera",
-   "tema": "Verano 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,117 +1,86 @@
 {
  "notas": [
   {
-   "id": "moreno-perez-campeon-torre-blanca",
+   "id": "dencor-nuevo-dt-deportivo-roca",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Fútbol local",
+   "titulo": "Walter Dencor es el nuevo director técnico de Deportivo Roca de Rawson",
+   "bajada": "El entrenador llega desde Independiente de Trelew y será presentado oficialmente este miércoles a las 17.",
+   "cuerpo": [
+    "Deportivo Roca de Rawson ya tiene nuevo entrenador: Walter Dencor conducirá al plantel en una nueva etapa del club capitalino.",
+    "Dencor viene de dirigir a Independiente de Trelew, con el que ganó el Torneo Clausura 2023 de la Liga del Valle y el Patagónico 2024. También tuvo un paso exitoso por Germinal de Rawson, donde fue campeón del Apertura 2021.",
+    "La presentación oficial será este miércoles a las 17, cuando comenzará formalmente su ciclo. Roca tuvo tres técnicos este año: Isaías Aberasturi en el primer semestre, y Walter Almirón y Carlos Casanova (interino) en el segundo."
+   ],
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429579/deportes/walter_dencor_nuevo_dt_de_roca"
+  },
+  {
+   "id": "independiente-pretemporada-rival-madryn",
    "sec": "deportes",
    "ciudad": "Puerto Madryn",
-   "tema": "Ajedrez",
-   "titulo": "El madrynense Sebastián Moreno Pérez se consagró campeón del Círculo de Ajedrez Torre Blanca",
-   "bajada": "El Maestro FIDE derrotó por 2,5 a 0,5 al campeón vigente, el Maestro Internacional Ariel Tokman, y cerró un 2026 destacado.",
+   "tema": "Deportivo Madryn",
+   "titulo": "Independiente, primer rival de Deportivo Madryn en la Liga Profesional, comenzó su pretemporada",
+   "bajada": "El debut del Aurinegro será el 24 de enero ante el Rojo, en el estadio Abel Sastre.",
    "cuerpo": [
-    "El ajedrecista de Puerto Madryn Sebastián Moreno Pérez cerró el año como campeón absoluto del Círculo de Ajedrez Torre Blanca, una de las instituciones más reconocidas del país. El Maestro FIDE, que ya suma dos Normas de Maestro Internacional, se impuso en el match por el título al campeón vigente, Ariel Tokman, por 2,5 a 0,5.",
-    "Para llegar a esa definición ganó el Torneo de Candidatos del club, disputado entre el 3 y el 14 de diciembre con formato de eliminación directa. Participaron un Gran Maestro, dos Maestros Internacionales y jugadores de Primera Categoría. Moreno Pérez entró en cuartos de final y avanzó sin perder hasta quedarse con el derecho a retar a Tokman.",
-    "El match por el campeonato se jugó los días 17 y 21 de diciembre, a cuatro partidas y con un ritmo de 30 minutos más 30 segundos de incremento por jugada. Torre Blanca lo recibió el 2 de enero de 2020 y es la institución donde se formaron figuras como Faustino Oro y Alan Pichot.",
-    "El título fue el broche de una temporada en la que además consiguió su segunda Norma de Maestro Internacional."
+    "Independiente de Avellaneda, el primer rival de Deportivo Madryn en la Liga Profesional 2027, comenzó su preparación para el Torneo Apertura. El debut frente al Aurinegro está previsto para el 24 de enero en el estadio Abel Sastre.",
+    "El plantel de 34 futbolistas inició los trabajos en Villa Domínico, en el primer encuentro con el entrenador Gustavo Álvarez. El cuerpo técnico programó 42 entrenamientos y cuatro amistosos antes del comienzo de la competencia oficial. Se sumaron cuatro juveniles al plantel profesional.",
+    "Entre las ausencias se destacó la del arquero Rodrigo Rey, cuyo contrato vence el 31 de diciembre y no será renovado. Iván Marcone, en cambio, tiene encaminada su renovación por una temporada más.",
+    "Álvarez, de 54 años, viene de dirigir seis meses en Ecuador y pasó antes por Temperley, Aldosivi, Patronato y San Lorenzo en el fútbol argentino."
    ],
-   "foto": "reunion",
-   "arte": "ciudad",
-   "origen": "https://www.diariojornada.com.ar/429612/deportes/de_puerto_madryn_a_lo_mas_alto_del_ajedrez_argentino_moreno_perez_cerro_un_ano_inolvidable"
+   "foto": "futbol",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.png",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429575/deportes/el_primer_rival_de_madryn_puso_primera_y_comenzo_la_pretemporada"
   },
   {
-   "id": "trelew-descuento-inmobiliario-productores-online",
+   "id": "becas-2027-fundacion-banco-chubut",
    "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Educación",
+   "titulo": "Becas 2027: la Fundación Banco del Chubut ofrece 12 tecnicaturas a distancia",
+   "bajada": "La convocatoria es para mayores de 18 años con secundario completo y residencia en la provincia; la preinscripción es online.",
+   "cuerpo": [
+    "La Fundación Banco del Chubut lanzó el programa Becas 2027, con 12 tecnicaturas a distancia de 36 meses de duración para jóvenes y adultos de toda la provincia.",
+    "Pueden postularse personas mayores de 18 años, con estudios secundarios finalizados y residencia en Chubut. Las carreras abarcan tecnología, administración, turismo, producción agropecuaria y cuidado del ambiente.",
+    "La iniciativa se desarrolla junto al Ministerio de Educación y distintas instituciones, entre ellas la Universidad del Chubut y la Universidad Siglo 21. La preinscripción se hace en el sitio oficial de la Fundación, donde también se informan las condiciones y la documentación necesaria.",
+    "El programa busca reducir las barreras económicas y geográficas para acceder a la educación superior, y se vincula con Conectar Futuro, la iniciativa provincial para ampliar el acceso a internet."
+   ],
+   "foto": "universidad",
+   "arte": "escuela",
+   "origen": "https://canal12web.com/becas-2027-en-chubut-cuales-son-las-12-carreras-disponibles-y-como-anotarse-para-estudiar-a-distancia/"
+  },
+  {
+   "id": "veteranos-trelew-san-ramon-doblete",
+   "sec": "deportes",
    "ciudad": "Trelew",
-   "tema": "Trelew productores",
-   "titulo": "Trelew habilitó el trámite online para el 50% de descuento en el Inmobiliario de predios productivos",
-   "bajada": "El beneficio ya existía, pero este año la inscripción se digitalizó para que los productores no tengan que ir a las oficinas municipales.",
+   "tema": "Fútbol local",
+   "titulo": "Fútbol veterano de Trelew: San Ramón ganó el doblete en el cierre del Clausura",
+   "bajada": "El club se consagró campeón en Master A y en Leyendas y la Liga entregó los premios de la temporada.",
    "cuerpo": [
-    "La Municipalidad de Trelew habilitó la inscripción digital para acceder a un 50% de descuento en el Impuesto Inmobiliario de predios productivos. Alcanza a actividades ganaderas, forrajeras, hortícolas, frutícolas y avícolas.",
-    "Lara Mac Donell, coordinadora de Producción, explicó que el descuento ya existía, pero que este año se decidió modernizar el procedimiento para llegar a más productores, de manera más rápida y eficiente.",
-    "Para obtenerlo hay que desarrollar una actividad productiva y tener al día el impuesto del inmueble. Se recomienda tener a mano la última factura del Inmobiliario al completar la declaración jurada online, porque sirve para las verificaciones catastrales y el control de deudas.",
-    "Quienes tengan dificultades con el formulario pueden pedir asesoramiento personalizado en el área municipal."
+    "La Liga de Fútbol Veteranos de Trelew cerró la temporada con las finales del torneo Clausura «Raúl \"Tito\" Schlishting» y una entrega masiva de premios. San Ramón fue el gran protagonista: salió campeón en Master A y en Leyendas el mismo día.",
+    "La competencia reunió siete categorías y las canchas de las rutas 7 y 3 suelen recibir hasta 14 partidos simultáneos cada fin de semana. Rayo Valletano llegó a semifinales y finales en distintas divisiones.",
+    "El presidente de la Liga, Juan González, dijo: «Habíamos prometido que los premios se entregaban al finalizar las competencias y aquí están». Adelantó que buscarán hacer las próximas entregas en un lugar con mesas servidas.",
+    "Se premió a los tres primeros de cada categoría, a los goleadores y a las vallas menos vencidas."
    ],
-   "foto": "chacra",
-   "arte": "valle",
-   "origen": "https://canal12web.com/como-tramitar-online-el-50-de-descuento-inmobiliario-para-productores-de-trelew/"
-  },
-  {
-   "id": "peninsula-valdes-entradas-online-verano",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "tema": "Península Valdés",
-   "titulo": "Península Valdés: recomiendan comprar la entrada por internet para entrar más rápido en verano",
-   "bajada": "El ticket es nominal, se usa hasta siete días después de la fecha elegida y la compra anticipada facilita el beneficio del doble día.",
-   "cuerpo": [
-    "La administración del Área Natural Protegida Península Valdés recomienda comprar las entradas por internet antes de viajar, para agilizar el ingreso en los días y horarios de mayor concurrencia del verano.",
-    "La compra se hace en el sitio oficial. Con los datos completados, el visitante recibe un código QR o un número de compra que debe presentar en el puesto de control. El ticket es nominal y la fecha elegida no limita su uso: se puede usar dentro de los siete días posteriores, algo útil si el clima o un imprevisto cambian los planes.",
-    "La compra anticipada también facilita el «doble día», que permite volver una segunda vez sin pagar otra entrada, siempre que se use el mismo ticket dentro del plazo.",
-    "María Eugenia Vall, gerente general del área protegida, explicó que en verano llegan sobre todo visitantes de Chubut y localidades cercanas, con más movimiento los fines de semana. Recomendó planificar el horario de llegada y pasar por el Centro de Visitantes para recibir orientación sobre los recorridos."
-   ],
-   "foto": "ballena",
-   "arte": "playa",
-   "origen": "https://canal12web.com/peninsula-valdes-recomiendan-comprar-las-entradas-por-internet-para-agilizar-el-ingreso-en-verano/"
-  },
-  {
-   "id": "prefectura-pesquero-ruso-golfo-san-jorge",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Pesca",
-   "titulo": "Prefectura detectó un pesquero ruso con maniobras de arrastre en la zona económica exclusiva, a la altura del Golfo San Jorge",
-   "bajada": "El arrastrero Novaya Zemlya, de 70 metros, estuvo unos 15 minutos dentro de aguas argentinas la mañana del 28 de diciembre.",
-   "cuerpo": [
-    "La Prefectura Naval Argentina identificó al arrastrero de bandera rusa Novaya Zemlya, de 70 metros de eslora, cuando ingresó a la Zona Económica Exclusiva Argentina a la altura del Golfo San Jorge, durante la mañana del 28 de diciembre.",
-    "El Sistema Guardacostas detectó una incursión de unos 15 minutos, con un recorrido de más de 1,14 millas náuticas a 4,7 nudos de promedio. Según el análisis de la trayectoria, los parámetros son compatibles con maniobras de pesca por arrastre.",
-    "El buque no reportó emergencias ni pidió resguardo meteorológico, y no había alertas adversas en el sector. La Policía Auxiliar Pesquera labró el informe por presunta infracción a la Ley 24.922 del Régimen Federal de Pesca."
-   ],
-   "foto": "pesca",
-   "arte": "mar",
-   "origen": "https://cholilaonline.ar/2026/12/sistema-guardacostas-pesquero-ruso-maniobras-mar-argentino.html"
-  },
-  {
-   "id": "pami-validacion-electronica-farmacias-2027",
-   "sec": "nacionales",
-   "ciudad": "Nación",
-   "tema": "PAMI",
-   "titulo": "PAMI: desde enero se valida con DNI el retiro de medicamentos en farmacias",
-   "bajada": "El sistema electrónico reemplazará de forma gradual a los troqueles; convivirá con el circuito en papel hasta el 30 de junio de 2027.",
-   "cuerpo": [
-    "Desde el 1 de enero de 2027, el retiro de medicamentos de afiliados a PAMI entra en una nueva etapa con un sistema de validación electrónica que busca reemplazar de forma progresiva los troqueles físicos y los comprobantes impresos. Lo dispone la Resolución 638/2026 del Ministerio de Salud de la Nación.",
-    "La norma prevé una transición: el circuito tradicional y la validación electrónica funcionarán en paralelo hasta el 30 de junio de 2027, y las farmacias podrán seguir usando comprobantes físicos mientras adecuan sus sistemas.",
-    "En cada entrega, el farmacéutico deberá registrar el DNI de quien retira, aunque no sea el titular, de modo que un familiar o tercero autorizado puede buscar los remedios aportando su documento.",
-    "No será obligatorio tener celular ni la aplicación Mi PAMI, y las farmacias no pueden negar la atención por no mostrar una credencial digital. Los descuentos vigentes no cambian."
-   ],
-   "foto": "mayores",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/pami-2027-validacion-digital-farmacias-dni-obligatorio-junio.html"
-  },
-  {
-   "id": "indec-supermercados-octubre-2026",
-   "sec": "nacionales",
-   "ciudad": "Nación",
-   "tema": "Consumo",
-   "titulo": "Las ventas en supermercados cayeron 2,2% interanual en octubre, según el INDEC",
-   "bajada": "En la comparación con septiembre subieron 0,6%, y se cortaron cuatro meses seguidos de bajas mensuales.",
-   "cuerpo": [
-    "Las ventas en supermercados cayeron 2,2% interanual en octubre de 2026, pero subieron 0,6% frente a septiembre y cortaron cuatro meses consecutivos de caídas intermensuales, informó el INDEC.",
-    "En los autoservicios mayoristas las ventas bajaron 4,9% interanual y 0,7% respecto de septiembre. En los shoppings, en cambio, subieron 8,2% interanual y 2,6% contra el mes anterior.",
-    "Las ventas totales de los supermercados sumaron $2.739.943,3 millones, un 26,2% más en términos nominales, frente a un índice de precios implícitos que avanzó 29,0% en el año y 1,5% respecto de septiembre."
-   ],
-   "foto": "comercio",
-   "arte": "banco",
-   "origen": "https://www.eldiarioweb.com/2026/12/caida-interanual-de-las-ventas-en-supermercados/"
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://cholilaonline.ar/2026/12/san-ramon-doblete-futbol-veterano-de-trelew-campeones.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429605/deportes/racing_cerro_su_primera_incorporacion_del_mercado_de_pases",
-  "https://www.diariojornada.com.ar/429598/deportes/un_piloto_de_motogp_provoco_un_accidente_multiple_y_dio_positivo_de_alcoholemia",
-  "https://www.diariojornada.com.ar/429587/deportes/guillermo_barros_schelotto_comenzo_la_pretemporada_con_el_plantel_de_racing",
-  "https://www.eldiarioweb.com/2026/12/la-confianza-en-el-gobierno-cayo-47-en-diciembre/",
-  "https://www.eldiarioweb.com/2026/12/oldelval-obtuvo-el-rigi-para-duplicar-norte/",
-  "https://www.eldiarioweb.com/2026/12/incendio-de-pastizales-en-puerto-madryn/",
-  "https://canal12web.com/puerto-madryn-la-justicia-de-familia-resolvera-una-disputa-de-60-millones-entre-expareja/",
-  "https://canal12web.com/trelew-renovo-mas-de-cuatro-kilometros-de-alumbrado-publico-que-barrios-y-calles-fueron-alcanzados/",
-  "https://cholilaonline.ar/2026/12/causa-rulo-del-dolar-oficial-piden-indagar-a-banqueros-y-famosos.html",
-  "https://cholilaonline.ar/2026/12/amplian-el-pedido-de-juicio-politico-a-milei-por-apoyar-ataque-a-cuba.html"
+  "https://www.diariojornada.com.ar/429576/deportes/lanus_abrira_sus_puertas_al_publico_visitante_durante_toda_la_temporada_2027",
+  "https://www.diariojornada.com.ar/429537/deportes/manchester_united_le_gano_al_nottingham_forest_y_salio_de_zona_de_descenso",
+  "https://www.eldiarioweb.com/2026/12/la-descarga-de-langostino-supera-las-50-mil-toneladas-en-puerto-rawson/",
+  "https://www.eldiarioweb.com/2026/12/jhonatan-candia-se-incorpora-a-deportivo-madryn/",
+  "https://www.eldiarioweb.com/2026/12/se-lanzo-la-51-regata-internacional-del-rio-negro/",
+  "https://canal12web.com/la-fia-confirmo-los-numeros-de-los-pilotos-para-la-f1-2027-antonelli-rechazo-el-1-y-alpine-estrenara-nombre/",
+  "https://canal12web.com/dia-de-los-santos-inocentes-como-una-tragedia-biblica-se-convirtio-en-una-jornada-de-bromas/",
+  "https://canal12web.com/anses-retoma-el-calendario-de-pagos-este-lunes-28-de-diciembre-quienes-cobran/",
+  "https://cholilaonline.ar/2026/12/alerta-bomberos-pirotecnia-en-trelew-ano-nuevo-incendios.html",
+  "https://cholilaonline.ar/2026/12/incendio-en-comodoro-rivadavia-pecom-quinta-de-lopez.html",
+  "https://cholilaonline.ar/2026/12/villarruel-se-desmarco-de-milei.html"
  ]
 }
