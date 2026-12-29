@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "merino-vecinal-don-bosco-gas-oficios",
+   "fecha": "2026-12-29T16:07:01-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: la vecinal del barrio Don Bosco tendrá gas tras casi 20 años",
+   "bajada": "El intendente Gerardo Merino se reunió con la comisión vecinal; la obra empezaría a mediados de enero y llevaría dos meses.",
+   "cuerpo": [
+    "El intendente de Trelew, Gerardo Merino, mantuvo una reunión con la presidenta de la Asociación Vecinal del barrio Don Bosco, Pamela Agüero, junto a los funcionarios Julián Montes y Cristian Galiano. Repasaron las obras previstas para 2027 y las necesidades del barrio.",
+    "La sede vecinal lleva casi dos décadas sin gas. El proyecto ya cuenta con la aprobación de Camuzzi y está en trámite administrativo: la Cooperativa del Progreso renovará la instalación interna y Camuzzi hará la conexión externa. Los trabajos comenzarían a mediados de enero y demandarían unos dos meses.",
+    "También se habló de los cursos de herrería y carpintería artesanal que ofrece la vecinal, con cupos de 12 alumnos por grupo; en herrería, por la demanda, funcionan dos grupos. Merino pidió un listado de materiales e insumos para evaluar la colaboración del Municipio.",
+    "Quienes quieran informarse sobre los cursos pueden acercarse a la sede de lunes a viernes, de 10 a 12."
+   ],
+   "arte": "ciudad",
+   "tema": "Trelew barrios"
+  },
+  {
+   "id": "ypf-luz-compro-parque-eolico-kosten",
+   "fecha": "2026-12-29T16:07:00-03:00",
+   "sec": "politica",
+   "ciudad": "Escalante",
+   "titulo": "YPF Luz compró el Parque Eólico Kosten, en Pampa del Castillo",
+   "bajada": "La empresa adquirió el 100% de GR Kosten, dueña de un parque de 24 MW en el departamento Escalante que opera desde 2021.",
+   "cuerpo": [
+    "YPF Luz, la compañía de generación eléctrica del Grupo YPF, se quedó con todo el paquete accionario de GR Kosten S.A.U. y, con ello, incorporó el Parque Eólico Kosten, ubicado en Pampa del Castillo, departamento de Escalante.",
+    "El parque tiene 24 MW de potencia instalada y siete aerogeneradores Senvion: seis de 3,4 MW y uno de 3,6 MW. Funciona desde 2021, tiene un factor de capacidad estimado del 56,4% y una generación anual proyectada de 118,6 GWh, equivalente al consumo de unas 33.000 viviendas.",
+    "“El Parque Eólico Kosten representa un nuevo paso en nuestra estrategia de crecimiento”, señaló Martín Mandarano, gerente general de YPF Luz, que tiene presencia en ocho provincias. La compra apunta además a posicionar a la empresa como proveedora de energía para los centros de datos que evalúan instalarse en el país.",
+    "En ese sentido, el presidente y CEO de YPF, Horacio Marín, afirmó: “Ya estamos preparados para los data centers y estamos negociando con las más grandes empresas de Estados Unidos”."
+   ],
+   "arte": "molino",
+   "tema": "Energía eólica",
+   "lugar": "lado"
+  },
+  {
    "id": "colectivos-comodoro-ultimos-servicios-fin-de-anio",
    "fecha": "2026-12-29T15:07:06-03:00",
    "sec": "cuenca",
@@ -320,8 +353,7 @@
     "Los comicios provinciales están previstos para el 21 de marzo."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "esquel-ciclista-atropellado-peron-almafuerte",
@@ -1332,38 +1364,6 @@
    ],
    "arte": "ciudad",
    "tema": "Presupuesto 2027"
-  },
-  {
-   "id": "guardavidas-madryn-mundial-salvamento",
-   "fecha": "2026-12-28T20:07:00-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Dos guardavidas de Puerto Madryn regresaron del Mundial de Salvamento en Sudáfrica",
-   "bajada": "Laura Horacio volvió con cuatro medallas en la categoría máster y Eluney Escalante, de 15 años, fue la más joven de la delegación argentina.",
-   "cuerpo": [
-    "Laura Horacio y Eluney Escalante, guardavidas de Puerto Madryn, volvieron al país tras defender a la Selección Argentina en el Mundial de Salvamento disputado en Sudáfrica. Horacio compitió en la categoría máster, para mayores de 30 años, y Escalante fue la integrante más joven del equipo nacional.",
-    "Horacio contó que trajo cuatro medallas, todas en pruebas de equipo y en la arena. El equipo máster reunió a unos 40 deportistas, contra los 16 de su primera participación, y fue tercero en la Copa Máster Argentina de Interclubes. Con la mirada en la próxima cita, aseguró: \"vamos a copar China\".",
-    "El equipo juvenil terminó noveno en la clasificación general, igual que en Australia, pero con unos 200 puntos más. En pileta, las dos postas en las que participó Escalante llegaron a la final B, y en la playa el fuerte viento obligó a suspender una de las dos jornadas.",
-    "La delegación había partido el 18 de noviembre y la competencia máster comenzó el 29. Como trasladar tablas y esquíes en avión es casi imposible, la federación alquiló el equipamiento en Sudáfrica."
-   ],
-   "arte": "playa",
-   "tema": "Salvamento"
-  },
-  {
-   "id": "esquel-taccetta-lista-concejales-2027",
-   "fecha": "2026-12-28T20:06:59-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: Taccetta irá por la reelección y adelantó dos nombres de su lista de concejales",
-   "bajada": "El intendente presentará en la primera semana de enero la nómina para el período 2027-2031; ya están acordados Rubén Alvarez y Rafael Crea.",
-   "cuerpo": [
-    "En Esquel los partidos empiezan a definir candidatos para el 21 de marzo de 2027, fecha en la que la ciudad elegirá intendente y concejales, además de gobernador y diputados provinciales. El municipio adhirió a la convocatoria de la Provincia.",
-    "El intendente Matías Taccetta, que buscará un segundo mandato, anunció que presentará la lista de candidatos a concejales en la primera semana de enero. Dijo que ya dialogó con distintos sectores para que propongan nombres y analizarlos en conjunto, y que no pide ficha de afiliación: \"Lo único que pido es que entiendan la política como la entiendo yo: ser un servidor público apasionado por la gestión\".",
-    "Adelantó que están acordados Rafael Crea y Rubén Alvarez, a quien destacó por su trabajo como presidente del Concejo Deliberante. Ambos integran la bancada de Juntos por el Cambio. No descartó que actuales funcionarios del Gabinete municipal integren la nómina.",
-    "Del lado del peronismo, todo indica que está sellada la alianza entre el Justicialismo y el Frente Vecinal, con Juan Peralta, presidente del Consejo de Localidad, como candidato a intendente."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
