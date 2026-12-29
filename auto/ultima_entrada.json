@@ -1,44 +1,6 @@
-{
- "notas": [
-  {
-   "id": "trelew-alumbrado-publico-4-km",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Servicios Trelew",
-   "titulo": "Trelew suma más de 4 kilómetros de alumbrado público renovado en Tiro Federal, Bonorino y la Ruta 7",
-   "bajada": "La Gerencia de Energía de la Cooperativa Eléctrica de Trelew terminó trabajos de renovación lumínica en varios barrios y sobre la Ruta 7.",
-   "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew ejecutó más de 4 kilómetros de renovación del alumbrado público. En el barrio Tiro Federal, las obras se hicieron sobre la calle Crucero General Belgrano, entre Lezana y avenida Eva Perón, y en las calles Tello, Formosa, Aconcagua y Fitz Roy.",
-    "También se iluminó la calle Capitán Murga, en el tramo entre Oris de Roa y el puente Stephen James. En el barrio Bonorino, los trabajos alcanzaron la calle Nahuelpan, desde Bonorino hasta Alfredo García, y esta última entre Nahuelpan y la Ruta 3.",
-    "Por último, se renovó la iluminación de la Ruta 7, en el tramo que va de la avenida Yrigoyen a Mitre, pasando la Escuela Nueva."
-   ],
-   "foto": null,
-   "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-20-13-0-la-cooperativa-finalizo-nuevas-obras-de-alumbrado-publico"
-  },
-  {
-   "id": "trelew-intento-robo-bicicleta-centro",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Policiales Trelew",
-   "titulo": "Trelew: detuvieron a un joven de 19 años que intentó robar una bicicleta con un cuchillo en el centro",
-   "bajada": "El hecho ocurrió cerca de la medianoche del domingo, a metros del Palacio Municipal. La Policía secuestró un arma blanca.",
-   "cuerpo": [
-    "Un joven de 21 años, empleado de comercio, fue amenazado con un cuchillo cuando intentaron quitarle la bicicleta en pleno centro de Trelew. Ocurrió cerca de la medianoche del domingo, en inmediaciones del pasaje Floridita y 25 de Mayo, a metros de un banco y a una cuadra del Palacio Municipal.",
-    "Según la Policía, el presunto agresor, un muchacho de 19 años con antecedentes, fue detenido a los pocos metros por una recorrida policial. Le secuestraron un arma blanca de medianas dimensiones. La víctima se habría resistido al robo pese a que le exhibieron el cuchillo."
-   ],
-   "foto": "policia",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/policiales/2026-12-28-20-9-0-a-punta-de-cuchillo-quisieron-robarle-la-bici-a-un-joven-en-pleno-centro"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-28-20-13-0-mujeres-referentes-de-esquel-se-reunieron-para-visibilizar-su-labor-compartir-desafios-y-construir-redes-de-acompanamiento",
-  "https://www.elchubut.com.ar/regionales/2026-12-28-20-12-0-cronograma-del-punto-limpio-movil",
-  "https://cholilaonline.ar/2026/12/conicet-chubut-falkor-too-campana-febrero-canones-brown-ameghino.html",
-  "https://cholilaonline.ar/2026/12/ataque-a-cuba.html",
-  "https://cholilaonline.ar/2026/12/cristina-kirchner-condeno-el-ataque-de-ee-uu-a-cuba.html",
-  "https://cholilaonline.ar/2026/12/diaz-canel-descarta-atacar-eeuu-defensa-soberana-crisis-la-habana.html"
- ]
-}
+{"notas":[
+{"id":"esquel-118-certificados-formacion-profesional","sec":"ultimas","ciudad":"Esquel","tema":"Formación profesional","titulo":"Esquel entregó 118 certificados a vecinos que completaron cursos de oficios","bajada":"El Municipio, el Centro de Formación Profesional N° 655 y la Secretaría de Trabajo articularon capacitaciones en más de una docena de especialidades.","cuerpo":["La Municipalidad de Esquel realizó el acto de entrega de 118 certificados a vecinos que terminaron distintos cursos de formación profesional. Fue presidido por el intendente Matías Taccetta, junto a la subsecretaria de Desarrollo Productivo, Paula Botto.","Entre las propuestas hubo cursos de herrería, electricidad domiciliaria y del automotor, corte y confección, carpintería, techista, atención de salón, operador de PC, community manager y mantenimiento de equipos informáticos, entre otros. Buscan ampliar las posibilidades de inserción laboral de los participantes.","Taccetta sostuvo que «la capacitación es fundamental para generar oportunidades» y que la idea es que los vecinos puedan aprender un oficio y contar con herramientas para conseguir empleo o desarrollar un emprendimiento propio.","Desde el Municipio destacaron el trabajo de los instructores y docentes, y el esfuerzo de cada vecino que completó su formación."],"foto":"escuela","arte":"escuela","lugar":"lead","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://www.elchubut.com.ar/esquel/2026-12-28-20-26-0-el-intendente-taccetta-encabezo-entrega-de-certificados-de-capacitaciones-a-118-vecinos"},
+{"id":"dique-ameghino-fiesta-del-turista-2027","sec":"turismo","ciudad":"Dique Florentino Ameghino","tema":"Fiestas de verano","titulo":"El Dique Florentino Ameghino recibirá el 2027 con la Fiesta del Turista","bajada":"Será el 1 y 2 de enero en el anfiteatro de la villa, con música en vivo, baile familiar y gastronomía.","cuerpo":["El anfiteatro del Dique Florentino Ameghino será escenario el 1 y 2 de enero de una nueva edición de la Fiesta del Turista, pensada para vecinos y visitantes que disfrutan de la temporada de verano.","La grilla incluye a Ámbar Castañeda, Base 20, Marcos Cual y su teclado, y Andrés Ocampo y Los Trini, además de un DJ set en vivo. Habrá servicio de buffet y baile familiar.","Las actividades comenzarán a las 22. La entrada general costará 10.000 pesos y los menores de 12 años ingresan gratis."],"foto":null,"arte":"valle","lugar":"lado","foto_archivo":"auto/fotos_candidatas/cand-6.jpg","origen":"https://www.elchubut.com.ar/regionales/2026-12-28-20-18-0-el-dique-florentino-ameghino-recibira-el-2027-con-la-fiesta-del-turista"},
+{"id":"trelew-detenido-dos-pedidos-de-captura","sec":"policiales","ciudad":"Trelew","tema":"Policiales Trelew","titulo":"Trelew: detuvieron a un joven de 20 años que tenía dos pedidos de captura","bajada":"Efectivos de la División Canes lo identificaron durante un patrullaje preventivo en la noche del lunes.","cuerpo":["Un joven de 20 años fue detenido en Trelew luego de que la División Canes constatara que tenía dos pedidos de captura vigentes emitidos por la Justicia. El procedimiento fue la noche del lunes 28 de diciembre, durante un patrullaje preventivo.","Alrededor de las 22:50, en la zona de calle Edison, los policías vieron a un hombre que se alejó al notar el móvil. Lo interceptaron en Colombia y Marconi y, al verificar sus datos, comprobaron que pesaban sobre él dos órdenes de captura de la jueza Ivana María González.","Fue trasladado a una dependencia policial, donde quedará alojado hasta la audiencia de control de detención, en la que se definirá su situación procesal."],"foto":"policia","arte":"noche","origen":"https://canal12web.com/trelew-intento-esquivar-a-la-policia-y-descubrieron-que-tenia-dos-pedidos-de-captura/"}
+],
+"descartadas":["https://www.diariojornada.com.ar/429619/policiales/fue_a_robar_un_jean_para_las_fiestas","https://www.elchubut.com.ar/regionales/2026-12-28-20-36-0-la-oficina-anticorrupcion-avanzara-con-la-construccion-de-su-sede-propia-en-rawson","https://www.elchubut.com.ar/internacionales/2026-12-28-20-10-0-diaz-canel-aseguro-que-cuba-nunca-atacara-a-estados-unidos","https://www.eldiarioweb.com/2026/12/vaca-muerta-batio-cuatro-records-de-actividad-en-2026/","https://canal12web.com/andres-iglesias-es-el-nuevo-director-deportivo-del-deportivo-madryn/","https://canal12web.com/descenso-de-temperaturas-viento-y-cielo-nublado-el-clima-en-chubut-este-martes/","https://canal12web.com/cristiano-ronaldo-fue-distinguido-como-el-mejor-futbolista-de-todos-los-tiempos-y-lanzo-un-pedido-por-la-paz-mundial/","https://cholilaonline.ar/2026/12/china-importara-toneladas-de-carne-en-2027.html","https://cholilaonline.ar/2026/12/vaca-muerta-aprueban-en-el-rigi-oleoducto-clave-por-us382-millones.html","https://cholilaonline.ar/2026/12/que-es-y-como-jugar-munisim-juego-viral-gobernar-ciudades-argentina.html","https://cholilaonline.ar/2026/12/bomba-tecnologica-argentina-y-china-sellan-alianza-en-ia.html"]}

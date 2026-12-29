@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "trelew-detenido-dos-pedidos-de-captura",
+   "fecha": "2026-12-29T08:06:58-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: detuvieron a un joven de 20 años que tenía dos pedidos de captura",
+   "bajada": "Efectivos de la División Canes lo identificaron durante un patrullaje preventivo en la noche del lunes.",
+   "cuerpo": [
+    "Un joven de 20 años fue detenido en Trelew luego de que la División Canes constatara que tenía dos pedidos de captura vigentes emitidos por la Justicia. El procedimiento fue la noche del lunes 28 de diciembre, durante un patrullaje preventivo.",
+    "Alrededor de las 22:50, en la zona de calle Edison, los policías vieron a un hombre que se alejó al notar el móvil. Lo interceptaron en Colombia y Marconi y, al verificar sus datos, comprobaron que pesaban sobre él dos órdenes de captura de la jueza Ivana María González.",
+    "Fue trasladado a una dependencia policial, donde quedará alojado hasta la audiencia de control de detención, en la que se definirá su situación procesal."
+   ],
+   "arte": "noche",
+   "tema": "Policiales Trelew"
+  },
+  {
+   "id": "dique-ameghino-fiesta-del-turista-2027",
+   "fecha": "2026-12-29T08:06:57-03:00",
+   "sec": "turismo",
+   "ciudad": "Dique Florentino Ameghino",
+   "titulo": "El Dique Florentino Ameghino recibirá el 2027 con la Fiesta del Turista",
+   "bajada": "Será el 1 y 2 de enero en el anfiteatro de la villa, con música en vivo, baile familiar y gastronomía.",
+   "cuerpo": [
+    "El anfiteatro del Dique Florentino Ameghino será escenario el 1 y 2 de enero de una nueva edición de la Fiesta del Turista, pensada para vecinos y visitantes que disfrutan de la temporada de verano.",
+    "La grilla incluye a Ámbar Castañeda, Base 20, Marcos Cual y su teclado, y Andrés Ocampo y Los Trini, además de un DJ set en vivo. Habrá servicio de buffet y baile familiar.",
+    "Las actividades comenzarán a las 22. La entrada general costará 10.000 pesos y los menores de 12 años ingresan gratis."
+   ],
+   "arte": "valle",
+   "tema": "Fiestas de verano",
+   "lugar": "lado"
+  },
+  {
+   "id": "esquel-118-certificados-formacion-profesional",
+   "fecha": "2026-12-29T08:06:56-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel entregó 118 certificados a vecinos que completaron cursos de oficios",
+   "bajada": "El Municipio, el Centro de Formación Profesional N° 655 y la Secretaría de Trabajo articularon capacitaciones en más de una docena de especialidades.",
+   "cuerpo": [
+    "La Municipalidad de Esquel realizó el acto de entrega de 118 certificados a vecinos que terminaron distintos cursos de formación profesional. Fue presidido por el intendente Matías Taccetta, junto a la subsecretaria de Desarrollo Productivo, Paula Botto.",
+    "Entre las propuestas hubo cursos de herrería, electricidad domiciliaria y del automotor, corte y confección, carpintería, techista, atención de salón, operador de PC, community manager y mantenimiento de equipos informáticos, entre otros. Buscan ampliar las posibilidades de inserción laboral de los participantes.",
+    "Taccetta sostuvo que «la capacitación es fundamental para generar oportunidades» y que la idea es que los vecinos puedan aprender un oficio y contar con herramientas para conseguir empleo o desarrollar un emprendimiento propio.",
+    "Desde el Municipio destacaron el trabajo de los instructores y docentes, y el esfuerzo de cada vecino que completó su formación."
+   ],
+   "arte": "escuela",
+   "tema": "Formación profesional",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-intento-robo-bicicleta-centro",
    "fecha": "2026-12-29T07:06:42-03:00",
    "sec": "policiales",
@@ -194,8 +242,7 @@
     "La entidad fue fundada el 21 de febrero de 1909."
    ],
    "arte": "meseta",
-   "tema": "Sociedad Rural",
-   "lugar": "lado"
+   "tema": "Sociedad Rural"
   },
   {
    "id": "gas-precio-anual-uniforme-2027-energia",
@@ -331,8 +378,7 @@
     "El organismo tendrá a su cargo el control externo de la gestión presupuestaria, económica, financiera, patrimonial y legal de los gastos municipales, y podrá dictaminar sobre la razonabilidad de los estados contables."
    ],
    "arte": "ciudad",
-   "tema": "Concejo de Rawson",
-   "lugar": "lead"
+   "tema": "Concejo de Rawson"
   },
   {
    "id": "caneo-gen-formula-gobernacion",
@@ -1320,53 +1366,6 @@
    ],
    "arte": "noche",
    "tema": "Policiales Trelew"
-  },
-  {
-   "id": "madryn-plan-verano-salud-unidad-movil",
-   "fecha": "2026-12-28T13:07:19-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn: desde el 5 de enero, una unidad móvil de salud funcionará en Lugones y Boulevard Brown",
-   "bajada": "El plan de verano incluye controles de presión y ritmo cardíaco por la mañana y actividades de salud mental comunitaria por la tarde.",
-   "cuerpo": [
-    "En el marco del plan de verano, la Unidad Móvil de Atención Primaria de la Salud funcionará desde el martes 5 de enero en la intersección de Lugones y Boulevard Brown, con una agenda diaria de prevención y promoción.",
-    "De lunes a viernes por la mañana, personal de enfermería controlará la presión arterial y el ritmo cardíaco de quienes quieran llevar un registro antes y después de hacer actividad física.",
-    "Por la tarde, el \"Parador Muni Salud\" pondrá el acento en la salud mental comunitaria, con actividades de prevención, vacunación, testeos de VIH y charlas, entre otras propuestas.",
-    "El trabajo se hará en conjunto entre distintas áreas de la Municipalidad de Puerto Madryn, el Hospital \"Andrés Isola\" y organizaciones sociales dedicadas a la temática."
-   ],
-   "arte": "playa",
-   "tema": "Verano en Madryn"
-  },
-  {
-   "id": "anses-dolavon-tramites-hasta-30-diciembre",
-   "fecha": "2026-12-28T13:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Dolavon",
-   "titulo": "ANSES atiende en Dolavon hasta el miércoles 30 de diciembre",
-   "bajada": "El organismo realiza trámites y consultas de 8 a 14 en avenida Julio A. Roca 188.",
-   "cuerpo": [
-    "Desde este lunes y hasta el miércoles 30, ANSES recibe consultas y realiza trámites en Dolavon, en avenida Julio A. Roca 188. La atención es de 8 a 14 horas y los interesados deben presentarse con DNI y la documentación requerida.",
-    "Se pueden gestionar la Asignación Universal por Hijo y por Embarazo, las asignaciones familiares y de pago único (nacimiento, matrimonio y adopción), la presentación del certificado escolar y la prestación por desempleo.",
-    "También se atienden cambios de lugar de cobro, la generación de la Clave de la Seguridad Social, la constancia de empadronamiento a una obra social y la actualización de datos personales, entre otros trámites."
-   ],
-   "arte": "ciudad",
-   "tema": "ANSES"
-  },
-  {
-   "id": "vialidad-recomendaciones-viento-rutas-chubut",
-   "fecha": "2026-12-28T13:07:17-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Vialidad Nacional difundió recomendaciones para circular por las rutas de Chubut con viento fuerte",
-   "bajada": "Ante la alerta por ráfagas de hasta 110 km/h, el organismo pidió adaptar la velocidad, sujetar bien el volante y extremar los cuidados al sobrepasar.",
-   "cuerpo": [
-    "Vialidad Nacional difundió una serie de consejos para quienes deban viajar por las rutas de Chubut este lunes 28 de diciembre, cuando rige la alerta por vientos en toda la provincia. Según el Servicio Meteorológico Nacional, en algunos sectores las ráfagas podrían alcanzar los 110 kilómetros por hora.",
-    "Entre las recomendaciones figuran sujetar el volante con fuerza para mantener el vehículo en línea recta, adaptar la velocidad a la intensidad del viento y, si hace falta, usar marchas cortas. También pidió prestar atención a objetos que las ráfagas puedan arrastrar hacia la calzada.",
-    "El organismo aconsejó realizar los sobrepasos con cuidado, ya que el vehículo que se adelanta genera una pantalla de viento que puede provocar ráfagas repentinas al pasarlo.",
-    "Según la Subsecretaría de Protección Ciudadana, las zonas bajo alerta naranja son Río Senguer, Sarmiento, Escalante y el sudoeste de Florentino Ameghino, con vientos del oeste de entre 60 y 80 km/h durante la tarde. El resto de la provincia permanece en alerta amarilla, con ráfagas que podrían superar los 80 km/h."
-   ],
-   "arte": "ruta",
-   "tema": "Alerta por viento"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
