@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "yaniez-futbol-federal-germinal-2027",
+   "fecha": "2026-12-28T21:06:59-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Yaniez defendió la gestión de AFA y repasó el armado de Germinal para 2027",
+   "bajada": "El presidente del club de Rawson, también asambleísta de AFA, aseguró que este es \"el fútbol más federal de la historia\" y destacó los cinco representantes patagónicos en las categorías de AFA.",
+   "cuerpo": [
+    "Alejandro Yaniez, presidente de Germinal y asambleísta de AFA, defendió el proceso de federalización que lleva adelante la actual conducción de la Asociación del Fútbol Argentino. \"No tengo ninguna duda de que es el fútbol más federal de la historia\", afirmó.",
+    "Para el dirigente, federalizar no es solo participar sino también tener exposición: dijo que a los grandes poderes económicos y a la televisión no les interesa transmitir a Germinal, Deportivo Madryn o Rincón, sino a los clubes de mayor público. También respaldó la gestión de Claudio Tapia y Pablo Toviggino y comparó la atención actual del Consejo Federal con la de épocas anteriores.",
+    "Yaniez remarcó que para 2027 la Patagonia tendrá cinco representantes en las categorías de AFA: Deportivo Madryn en Primera División, Cipolletti en la Primera Nacional, y Germinal, Guillermo Brown y Deportivo Rincón en el Federal A."
+   ],
+   "arte": "cancha",
+   "tema": "Germinal"
+  },
+  {
+   "id": "germinal-cancha-hockey-propia-2027",
+   "fecha": "2026-12-28T21:06:58-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Germinal presentó otra vez el proyecto de una cancha de hockey propia para 2027",
+   "bajada": "El club de Rawson pidió al área de Deportes un campo de césped sintético sin techo, con el respaldo de la Asociación de Hockey y de los presidentes de los clubes que la integran.",
+   "cuerpo": [
+    "Germinal cierra el año con proyectos de infraestructura: el futuro césped sintético del predio Jano Campo y la renovación del piso del estadio de básquet. La asignatura pendiente es la cancha propia de hockey, que su presidente, Alejandro Yaniez, quiere resolver.",
+    "Yaniez presentó nuevamente el pedido ante el área de Deportes, esta vez acompañado por la Asociación de Hockey y los presidentes de los clubes que la integran. \"Hoy presentamos el pedido nuevamente, esta vez con un plus, con algo distinto, que no había ocurrido en gestiones anteriores\", explicó.",
+    "El dirigente destacó los resultados de la disciplina aun sin cancha propia: las damas llegaron a la final, los caballeros salieron tricampeones, hay seis jugadores en el programa de talentos de la Confederación Argentina de Hockey y dos Leoncitos seleccionados.",
+    "\"Creo que para el 2027 están dadas las posibilidades de que pueda dejar de ser una promesa para convertirse en una realidad\", afirmó."
+   ],
+   "arte": "cancha",
+   "tema": "Germinal"
+  },
+  {
+   "id": "ruta-3-comodoro-corte-total-12-enero",
+   "fecha": "2026-12-28T21:06:57-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Ruta 3 en Comodoro: corte total desde el 12 de enero por las obras del Sistema Modular",
+   "bajada": "El tránsito quedará interrumpido entre la calle Antártida Argentina y el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán; el transporte pesado deberá desviarse por la Ruta Provincial 37.",
+   "cuerpo": [
+    "El Gobierno del Chubut dispuso un corte total del tránsito sobre la Ruta Nacional 3 en Comodoro Rivadavia a partir del martes 12 de enero de 2027. La interrupción abarcará el tramo que va desde la calle Antártida Argentina hasta el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán.",
+    "Mientras dure el cierre, los camiones pesados que circulen en sentido norte y sur tendrán que desviarse de manera obligatoria por la Ruta Provincial 37. Los trabajos integran las obras del Sistema Modular dentro del Plan Galina y están a cargo de la Secretaría de Infraestructura, Energía y Planificación junto con la Administración de Vialidad Provincial.",
+    "El plan incluye reparación de losas y baches, fresado y repavimentación, eliminación preventiva del ahuellamiento, recambio de barandas de seguridad, limpieza de alcantarillas y hormigonado.",
+    "Además, habrá cortes parciales y temporales en tres frentes: fresado y carpeta asfáltica entre Fray Luis Beltrán y el Km 4, la reparación integral de una alcantarilla en el intercambiador del Km 4, y el fresado con asfalto en caliente entre la calle Antártida Argentina y la estación de servicio Eureka. El parte oficial no informa la fecha de reapertura ni el presupuesto de la obra."
+   ],
+   "arte": "ruta",
+   "tema": "Ruta 3 Comodoro",
+   "lugar": "lead"
+  },
+  {
    "id": "trelew-bomberos-pirotecnia-anio-nuevo",
    "fecha": "2026-12-28T20:07:04-03:00",
    "sec": "ultimas",
@@ -429,8 +477,7 @@
     "El atacante se suma a Fernando Valenzuela, delantero de 29 años que llegó desde Querétaro, de México, y que había sido el primer refuerzo anunciado. Con estas dos altas, el club empieza a definir el equipo que dirigirá Valenzuela en el torneo."
    ],
    "arte": "cancha",
-   "tema": "Deportivo Madryn",
-   "lugar": "lead"
+   "tema": "Deportivo Madryn"
   },
   {
    "id": "merino-patoruzu-rugby-club-obras",
@@ -1313,54 +1360,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "indec-informes-consumo-octubre",
-   "fecha": "2026-12-28T00:06:28-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "El Indec difunde hoy a las 16 las ventas de supermercados, mayoristas y shoppings de octubre",
-   "bajada": "Los tres segmentos habían registrado bajas mensuales en septiembre; los datos permitirán ver si hubo recuperación.",
-   "cuerpo": [
-    "El Indec difundirá este lunes, a las 16, los resultados de las ventas en supermercados, autoservicios mayoristas y centros de compras correspondientes a octubre de 2026. Los informes permitirán evaluar si hubo una recuperación luego de la caída mensual de septiembre.",
-    "En ese mes, las ventas reales de los supermercados descendieron 3% interanual y acumularon una baja de 2,9% en los primeros nueve meses del año; frente a agosto, la caída desestacionalizada fue de 0,9%.",
-    "Los autoservicios mayoristas tuvieron en septiembre un alza interanual de 1% a precios constantes, aunque retrocedieron 0,5% mensual. Los centros de compras mejoraron 0,3% interanual, pero cayeron 0,8% mensual y acumularon una baja de 1,1% en el año.",
-    "En septiembre, las tarjetas de crédito representaron el 40,7% del monto de ventas de los supermercados. Los relevamientos no abarcan todo el consumo de los hogares, sino solo los establecimientos incluidos en cada uno."
-   ],
-   "arte": "banco",
-   "tema": "Consumo"
-  },
-  {
-   "id": "milei-viaja-mar-a-lago-escudo-americas",
-   "fecha": "2026-12-28T00:06:27-03:00",
-   "sec": "nacionales",
-   "ciudad": "Nacional",
-   "titulo": "Milei viajará a Estados Unidos para la cumbre del Escudo de las Américas con Trump",
-   "bajada": "La reunión en Mar-a-Lago está fijada para el martes a las 20 de la Argentina. Será el segundo viaje del Presidente a ese país en quince días.",
-   "cuerpo": [
-    "Se confirmó que el presidente Javier Milei viajará a Estados Unidos para participar de la cumbre del Escudo de las Américas con Donald Trump, en Mar-a-Lago, Florida. El encuentro será el martes a las 18 hora local (20 en la Argentina). Durante la semana había circulado la versión de que enviaría en su lugar al canciller Pablo Quirno.",
-    "Antes de partir, el Presidente encabezará este lunes en el Salón Blanco de la Casa Rosada la ceremonia de ascenso de los oficiales superiores de las Fuerzas Federales de Seguridad, junto a la ministra Alejandra Monteoliva y las máximas autoridades de las cinco fuerzas.",
-    "Será su viaje número 21 a Estados Unidos en poco más de tres años de gestión y el segundo en quince días: el 15 de diciembre había estado en la cumbre del G20.",
-    "El Escudo de las Américas es una coalición de 14 países de la región impulsada por Washington en marzo de 2026, que busca coordinar estrategias contra el narcoterrorismo, el crimen organizado transnacional y el avance económico y político de China en América Latina. La cumbre registra varias ausencias: no asistirán los presidentes de Ecuador, Perú, Colombia, Paraguay y Costa Rica, algunos de ellos por la emergencia climática provocada por El Niño."
-   ],
-   "arte": "ciudad",
-   "tema": "Milei y Trump"
-  },
-  {
-   "id": "alerta-amarilla-vientos-chubut-esquel",
-   "fecha": "2026-12-28T00:06:26-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Alerta amarilla por vientos en todo Chubut: en Esquel habrá ráfagas de hasta 106 km/h",
-   "bajada": "El aviso rige para la tarde y la noche de este lunes 28 de diciembre. En Esquel no se esperan lluvias y la máxima llegará a 20 °C.",
-   "cuerpo": [
-    "Rige una alerta amarilla por vientos para toda la provincia del Chubut, prevista para la tarde y la noche de este lunes. El aviso contempla vientos del oeste de 40 a 60 km/h, con ráfagas que pueden superar los 80 km/h en sectores puntuales.",
-    "En Esquel, la jornada comenzará con cielo parcialmente nublado y 12 °C, con viento del sudoeste de 23 a 31 km/h. Durante la mañana la temperatura subirá a 14 °C y el viento rotará al oeste, con ráfagas de entre 70 y 78 km/h.",
-    "El momento más crítico será por la tarde: la máxima prevista es de 20 °C, con viento del sudoeste de 51 a 59 km/h y ráfagas de entre 98 y 106 km/h. No se espera lluvia en todo el día.",
-    "Hacia la noche la temperatura bajará a 16 °C y el viento se mantendrá del oeste, de 42 a 50 km/h, con ráfagas de 79 a 87 km/h antes de ir aflojando."
-   ],
-   "arte": "cordillera",
-   "tema": "Alerta por viento"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
