@@ -1,64 +1,11 @@
-{
- "notas": [
-  {
-   "id": "rural-camarones-118-aniversario",
-   "sec": "ultimas",
-   "ciudad": "Camarones",
-   "tema": "Sociedad Rural",
-   "lugar": "lado",
-   "titulo": "La Sociedad Rural de Camarones celebrará su 118º aniversario el 20 y 21 de febrero",
-   "bajada": "La comisión directiva fijó los festejos para el fin de semana del 20 y 21 de febrero de 2027, con exposición y remate de vellones, feria artesanal y reconocimientos.",
-   "cuerpo": [
-    "La comisión directiva de la Sociedad Rural de Camarones acordó en su última reunión realizar los festejos por el aniversario de la entidad el sábado 20 y el domingo 21 de febrero de 2027.",
-    "El programa prevé una exposición de vellones de campos de la zona con su remate, venta virtual de hacienda, una muestra de vehículos clásicos y una feria de productos artesanales y gastronómicos. También habrá reconocimientos a empleados rurales jubilados, a mujeres ruralistas y a antiguos dirigentes que sostuvieron la institución a lo largo del tiempo.",
-    "En la misma reunión se analizó la ley 27.837 de Delitos Rurales: la Sociedad Rural aguarda el informe de la Federación sobre su reglamentación y posterior aplicación. Además, se tratará la situación de los campos con costa sobre el mar, donde persisten los conflictos por los avances y retrocesos de los vetos del Ejecutivo provincial, con nuevas declaraciones desafiantes de clubes de pesca y ataques a fauna marina por parte de visitantes y deportistas.",
-    "La entidad fue fundada el 21 de febrero de 1909."
-   ],
-   "foto": "campo",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "meseta",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-20-23-0-la-sociedad-rural-de-camarones-festejara-su-118-aniversario-el-20-y-21-de-febrero"
-  },
-  {
-   "id": "runa-ciudadano-transferencias-online",
-   "sec": "nacionales",
-   "ciudad": "Provincia",
-   "tema": "Trámites online",
-   "titulo": "Desde el 4 de enero se podrán transferir autos y motos usados de forma 100% online",
-   "bajada": "El nuevo sistema RUNA Ciudadano permitirá hacer todo el trámite sin ir al registro automotor y con un 20% de descuento en los aranceles.",
-   "cuerpo": [
-    "A partir del 4 de enero, la transferencia de automóviles y motocicletas usados entre particulares podrá hacerse de manera íntegramente digital, sin necesidad de concurrir a un registro automotor. La medida forma parte de la puesta en marcha de RUNA Ciudadano, el nuevo sistema del Registro Único Nacional del Automotor impulsado por el Ministerio de Justicia de la Nación.",
-    "La plataforma permitirá gestionar desde cualquier punto del país todo el trámite, sin importar dónde vivan los titulares. Quienes elijan esta modalidad tendrán una reducción del 20% en los aranceles respecto de los trámites presenciales.",
-    "El sistema también habilitará la inscripción inicial de autos y motos 0 km bajo la misma modalidad digital. Entre los cambios previstos figura la unificación en un solo pago de los conceptos de cada gestión (firma, cédula, título, placas y envío de legajo), con el objetivo de simplificar el procedimiento y transparentar los costos."
-   ],
-   "foto": "transito",
-   "arte": "ruta",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-20-22-0-transferencias-de-vehiculos-podran-realizarse-integramente-online"
-  },
-  {
-   "id": "ucr-trelew-brindis-fin-de-anio",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "UCR Trelew",
-   "lugar": "lado",
-   "titulo": "El radicalismo de Trelew despidió el año con un brindis y proyectó 2027",
-   "bajada": "El Comité Departamental de la UCR reunió a la militancia junto al intendente Gerardo Merino, quien también preside el partido en la provincia.",
-   "cuerpo": [
-    "El Comité Departamental de la Unión Cívica Radical de Trelew realizó su tradicional brindis de fin de año, con la presencia del intendente y presidente de la UCR del Chubut, Gerardo Merino, y de la presidenta del comité local, Mariana Medina.",
-    "Medina agradeció a la militancia por el esfuerzo y el compromiso sostenido durante 2026. «Esto es un brindis por el año que termina, pero sobre todo por el año que comienza», expresó, y pidió redoblar los esfuerzos ante los desafíos que vienen.",
-    "Merino transmitió sus deseos de salud y prosperidad a las familias presentes y a toda la comunidad de Trelew. «Yo soy optimista por lo que va a venir para Trelew, por todas las cosas que nos proyectamos como gestión, como equipo», manifestó.",
-    "Durante el encuentro también se hizo un balance del trabajo político e institucional, con énfasis en el fortalecimiento del radicalismo a nivel local y provincial, la apertura al diálogo y el trabajo conjunto con el Gobierno del Chubut."
-   ],
-   "foto": "reunion",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-20-21-0-el-radicalismo-de-trelew-despidio-el-ano-con-un-brindis"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-28-20-20-0-impulsan-nuevos-beneficios-de-formacion-para-personal-del-ministerio-publico-fiscal",
-  "https://cholilaonline.ar/2026/12/cientificos-de-chubut-logran-fondos-clave-para-cuidar-el-rio.html",
-  "https://cholilaonline.ar/2026/12/la-cgt-repudio-el-ataque-de-ee-uu-a-cuba-y-cruzo-al-gobierno.html",
-  "https://cholilaonline.ar/2026/12/milei-niall-ferguson-casa-rosada-viaje-trump.html",
-  "https://cholilaonline.ar/2026/12/villarruel-dijo-que-le-duele-la-desesperanza.html"
- ]
-}
+{"notas":[
+{"id":"flamenco-taller-trelew-bulerias","sec":"ultimas","ciudad":"Trelew","tema":"Cultura","titulo":"Tres referentes del flamenco argentino darán un taller de bulerías en Trelew","bajada":"La guitarrista Fernanda de Córdoba, el cantaor José Ausina y la bailaora Soledad Bustamante dictarán un taller de lenguaje flamenco el sábado 16 de enero.","cuerpo":["La propuesta de formación tendrá lugar el sábado 16 de enero, de 17 a 19 horas, en el salón de la Sociedad Española de Trelew.","El taller estará dedicado al lenguaje flamenco por bulerías y reunirá a tres artistas destacados del género en el país: la guitarrista Fernanda de Córdoba, el cantaor José Ausina y la bailaora Soledad Bustamante."],"foto":"musica","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"escenario","origen":"https://www.elchubut.com.ar/regionales/2026-12-28-20-15-0-tres-destacados-referentes-del-flamenco-argentino-brindaran-un-taller-en-trelew"},
+{"id":"muestra-rostros-de-resiliencia-trelew","sec":"ultimas","ciudad":"Trelew","tema":"Cultura","titulo":"Presentan en el Centro Astronómico de Trelew la muestra «Rostros de Resiliencia»","bajada":"La exposición fotográfica reúne un registro de la comunidad mapuche-tehuelche Katrawletuaiñ, de Rawson, y se presenta hoy a las 11.","cuerpo":["Hoy a las 11 se presentará en el Centro Astronómico de Trelew la muestra fotográfica «Rostros de Resiliencia», una recopilación sobre la comunidad mapuche-tehuelche Katrawletuaiñ, Registro Provincial Nº 13, de la ciudad de Rawson.","Según destacaron en la invitación, el objetivo es visibilizar los saberes, las trayectorias y el legado cultural de la comunidad. La curaduría está a cargo de Carolina Zeppo."],"foto":"museo","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-28-20-14-0-presentan-muestra-fotografica-rostros-de-resiliencia"},
+{"id":"rotary-antu-rcp-ejercito-salvacion-trelew","sec":"ultimas","ciudad":"Trelew","tema":"Salud","titulo":"El Rotary Club Antú dictó un taller de RCP a jóvenes del Ejército de Salvación en Trelew","bajada":"Unos 25 chicos y jóvenes de entre 8 y 28 años practicaron reanimación cardiopulmonar y maniobra de Heimlich durante su campamento de fin de año.","cuerpo":["El Rotary Club Antú Trelew continúa con sus capacitaciones en RCP y primeros auxilios. El domingo brindó un taller de reanimación cardiopulmonar y maniobra de Heimlich para integrantes del Ejército de Salvación, en el marco de su campamento de cierre de año en la ciudad.","La actividad estuvo a cargo de la doctora y rotaria Mariela González. Participaron unas 25 personas de entre 8 y 28 años, que hicieron consultas y practicaron lo aprendido. González y Elba Iris Domínguez, también integrante de la entidad, agradecieron la invitación y destacaron la importancia de la prevención, la educación y el servicio a la comunidad.","El campamento, que empezó el sábado bajo el lema «En la luz», incluyó entrega de remeras, actividades recreativas y una jornada de pileta."],"foto":"medico","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-28-20-17-0-rotary-club-antu-trelew-continua-con-las-capacitaciones-en-rcp-y-primeros-auxilios"}
+],
+"descartadas":[
+"https://www.elchubut.com.ar/regionales/2026-12-28-20-15-0-chubut-capacito-a-mas-de-11-000-personas-en-manipulacion-de-alimentos",
+"https://cholilaonline.ar/2026/12/roma-si-paga-traidores-treffinger-bajo-internas-torres.html",
+"https://cholilaonline.ar/2026/12/villarruel-a-horas-de-asumir-el-ejecutivo.html",
+"https://cholilaonline.ar/2026/12/rutas-chubut-apsv-multas-antenas-parabrisas-luces-celular.html",
+"https://cholilaonline.ar/2026/12/sueldos-en-chubut-deposito-el-4-de-enero-para-activos-y-jubilados.html"]}
