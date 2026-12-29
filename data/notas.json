@@ -77,6 +77,66 @@
  ],
  "notas": [
   {
+   "id": "gas-precio-anual-uniforme-2027-energia",
+   "fecha": "2026-12-29T04:06:41-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Energía fijó el precio de referencia del gas natural para 2027",
+   "bajada": "La resolución establece el Precio Anual Uniforme por distribuidora y mantiene una bonificación adicional del 20% por Zona Fría.",
+   "cuerpo": [
+    "La Secretaría de Energía estableció los valores del Precio Anual Uniforme (PAU) del gas natural que regirán para las distribuidoras de todo el país bajo el Plan Gas.Ar y que se trasladarán a los usuarios durante 2027. Es la tarifa base sobre la que se calculan las bonificaciones del régimen de Subsidios Energéticos Focalizados.",
+    "La resolución contempla además una Bonificación Adicional por Zona Fría del 20% sobre el PAU para los beneficiarios del régimen. Los precios, en dólares por millón de BTU, van de 3,339 en Tierra del Fuego a 4,058 en La Pampa Sur; Metrogas tiene 3,701 y Camuzzi Gas del Sur llega a 3,934 en Neuquén.",
+    "Productoras y distribuidoras tendrán cinco días corridos para adecuar sus contratos vigentes ante la Secretaría de Energía y el ente regulador."
+   ],
+   "arte": "petroleo",
+   "tema": "Tarifas de gas"
+  },
+  {
+   "id": "halftime-blues-cierre-2026-rada-tilly",
+   "fecha": "2026-12-29T04:06:40-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Halftime Blues cerró 2026 en Rada Tilly junto a Ricardo Tapia y Luis Robinson",
+   "bajada": "La banda comodorense compartió escenario con dos figuras del blues argentino en una noche acústica frente al mar.",
+   "cuerpo": [
+    "La banda comodorense Halftime Blues cerró su año con un show junto a Ricardo Tapia, voz y guitarra de La Mississippi, y Luis Robinson, armonicista que integró Pappo's Blues y La Mississippi. El encuentro fue el domingo 20 de diciembre en el parador Seida de Rada Tilly, en formato acústico frente al mar.",
+    "La noche empezó con Tapia y Robinson en dúo, con canciones de sus trayectorias y clásicos del género, y luego se sumó la banda, integrada por Nico Bueno en batería, Leandro Badia en guitarra y Pablo Alonso en bajo. El repertorio incluyó temas de Howlin' Wolf, Pappo y La Mississippi, con participación del público.",
+    "En 2026 el grupo tocó en el Festival Internacional de Blues de Trevelin, junto a músicos como JC Smith y Crystal Thomas, y fue anfitrión del festival anual que se hace en Comodoro Rivadavia. La presentación en Rada Tilly fue producida por Alonso con la colaboración del parador."
+   ],
+   "arte": "escenario",
+   "tema": "Música"
+  },
+  {
+   "id": "esquel-bomberos-ascensos-siete-nuevos",
+   "fecha": "2026-12-29T04:06:39-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: siete aspirantes ascendieron a Bomberos Voluntarios en un acto en el Cuartel Central",
+   "bajada": "La Asociación de Bomberos Voluntarios entregó también ascensos a integrantes de distintas jerarquías del Cuerpo Activo.",
+   "cuerpo": [
+    "La Asociación de Bomberos Voluntarios de Esquel realizó el acto formal de ascensos en el Cuartel Central, sobre la avenida Alvear. Siete aspirantes completaron su etapa de formación y pasaron a integrar el cuerpo como Bomberos Voluntarios, con lo que se suman a la tarea operativa en la ciudad y la región.",
+    "En la misma ceremonia se entregaron ascensos a integrantes de distintas jerarquías del Cuerpo Activo, en reconocimiento a su trayectoria y responsabilidad.",
+    "Desde la entidad destacaron el desempeño de los efectivos promovidos y valoraron el esfuerzo que implica una labor voluntaria, muchas veces cumplida junto a las obligaciones laborales y familiares."
+   ],
+   "arte": "humo",
+   "tema": "Esquel"
+  },
+  {
+   "id": "langostino-descarga-50-mil-toneladas-rawson",
+   "fecha": "2026-12-29T04:06:38-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "La descarga de langostino en Rawson ya supera las 50 mil toneladas",
+   "bajada": "La Secretaría de Pesca de Chubut informó que el volumen descargado en el puerto de Rawson está por encima de las dos temporadas anteriores.",
+   "cuerpo": [
+    "La Secretaría de Pesca provincial informó que las descargas de langostino en el puerto de Rawson superaron las 50.000 toneladas en lo que va de la zafra, un nivel de actividad que el organismo considera clave para la economía de la provincia.",
+    "Al comparar con el mismo tramo de temporadas anteriores, el dato resulta favorable: al inicio de la zafra 2024-2025 las descargas rondaban las 43.000 toneladas, y en la 2025-2026 apenas superaban las 25.000.",
+    "Desde el área remarcaron que el movimiento de la pesquería excede la captura y la descarga: involucra a trabajadores, empresas, plantas de procesamiento, servicios portuarios y transporte, entre otros sectores vinculados a la industria."
+   ],
+   "arte": "mar",
+   "tema": "Zafra de langostino"
+  },
+  {
    "id": "chubut-quinta-provincia-mas-rica-pbg",
    "fecha": "2026-12-29T03:06:54-03:00",
    "sec": "politica",
@@ -1311,67 +1371,6 @@
    ],
    "arte": "ruta",
    "tema": "Seguridad vial"
-  },
-  {
-   "id": "corte-luz-programado-playa-union-3-de-abril",
-   "fecha": "2026-12-28T11:06:57-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Corte de luz programado el martes en Playa Unión y el barrio 3 de Abril",
-   "bajada": "La Cooperativa de Servicios Públicos de Rawson hará tareas de mantenimiento entre las 8 y las 10 de la mañana.",
-   "cuerpo": [
-    "La Cooperativa de Servicios Públicos de Rawson informó que este martes habrá un corte programado de energía que afectará a todo Playa Unión y al barrio 3 de Abril.",
-    "La interrupción del suministro está prevista entre las 8 y las 10 y alcanzará tanto a la zona norte como a la zona sur de Playa Unión.",
-    "Según explicó la Cooperativa, el corte se hará para realizar tareas de mantenimiento solicitadas por Servicios Públicos."
-   ],
-   "arte": "noche",
-   "tema": "Servicios"
-  },
-  {
-   "id": "alerta-naranja-viento-sudoeste-chubut",
-   "fecha": "2026-12-28T11:06:56-03:00",
-   "sec": "ultimas",
-   "ciudad": "Sarmiento",
-   "titulo": "Alerta naranja por viento en el sudoeste de Chubut: ráfagas de hasta 110 km/h",
-   "bajada": "El Servicio Meteorológico Nacional elevó el aviso para Río Senguer, Sarmiento, Escalante y el sudoeste de Florentino Ameghino. El resto de la provincia sigue en amarillo.",
-   "cuerpo": [
-    "El Servicio Meteorológico Nacional actualizó el alerta por vientos fuertes para este lunes 28 de diciembre. Río Senguer, Sarmiento, Escalante y el sudoeste de Florentino Ameghino pasaron a nivel naranja, mientras que el resto de Chubut permanece en amarillo.",
-    "En las zonas con alerta naranja se esperan durante la tarde vientos del oeste de entre 60 y 80 km/h, con ráfagas que podrían llegar a 110 km/h e incluso superar ese valor de manera puntual. Más tarde, esas áreas seguirán bajo alerta amarilla hasta la noche.",
-    "En el resto de la provincia el viento del oeste soplará desde el mediodía y hasta la noche, con velocidades de entre 40 y 60 km/h y ráfagas que podrían pasar los 80 km/h.",
-    "La Subsecretaría de Protección Ciudadana pidió mantenerse informado sobre las actualizaciones del pronóstico y tomar precauciones. Ante cualquier emergencia está disponible la línea 0800-666-2447."
-   ],
-   "arte": "meseta",
-   "tema": "Alerta por viento"
-  },
-  {
-   "id": "malvinas-argentinas-comodoro-relevamiento-obras",
-   "fecha": "2026-12-28T10:07:06-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Relevamiento en Malvinas Argentinas: definen una agenda de gas, cloacas y calles",
-   "bajada": "El secretario de Infraestructura recorrió el barrio con un equipo técnico y se acordó una hoja de ruta con las vecinales.",
-   "cuerpo": [
-    "El secretario de Infraestructura de Comodoro, Marcelo Solohaga, recorrió el barrio Malvinas Argentinas junto a un equipo técnico y se definió una hoja de ruta para atender demandas históricas y priorizar intervenciones a corto y mediano plazo. \"Por instrucciones del intendente Othar Macharashvili, buscamos ir a territorio para trabajar juntos con las vecinales y los vecinos\", explicó.",
-    "Entre los proyectos repasados figuran la obra de gas para el Macizo 85 y las redes cloacales en siete sectores del barrio, además de un plan de saneamiento del reservorio barrial y del lateral del edificio vecinal.",
-    "En materia vial se relevaron calles con problemas de transitabilidad para hacer tareas de enripiado y repaso. También se evaluaron obras de mantenimiento en el edificio vecinal y su acceso, donde hay escurrimiento de agua con turbiedad, y el reacondicionamiento del espacio público."
-   ],
-   "arte": "ciudad",
-   "tema": "Obras en barrios"
-  },
-  {
-   "id": "comodoro-117-luminarias-led-cierre-2026",
-   "fecha": "2026-12-28T10:07:05-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro cierra el año con 117 nuevas luminarias LED en distintos barrios",
-   "bajada": "El Municipio y la SCPL instalaron los artefactos de 180 watts en plazas, avenidas y calles durante la segunda quincena de diciembre.",
-   "cuerpo": [
-    "La Municipalidad de Comodoro Rivadavia, junto con la Cooperativa Popular (SCPL), cierra el año con un total de 117 nuevas luminarias LED de 180 watts, resultado de sumar 79 unidades colocadas antes y las últimas 38 previstas después del 20 de diciembre.",
-    "En esta última etapa se instalan 12 luminarias en la plaza Petroleros Privados del barrio Malvinas Argentinas y 26 sobre la calle Código 748, desde Padre Corti hasta la rotonda de Fracción 15. Antes se habían colocado 19 equipos en la avenida Chile, entre Tomás Pedraza y Constituyentes, y 22 en la avenida Ducós, entre Annie Grané y 9 de Julio.",
-    "La secretaria de Servicios Públicos, Cintia Juárez, afirmó que iluminar mejora las condiciones para circular y disfrutar de los espacios públicos, y adelantó que por instrucción del intendente Othar Macharashvili se dará continuidad a la planificación territorial el año próximo. \"Sabemos que todavía queda mucho por hacer\", dijo."
-   ],
-   "arte": "ciudad",
-   "tema": "Alumbrado público"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
