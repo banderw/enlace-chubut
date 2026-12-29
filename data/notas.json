@@ -77,6 +77,82 @@
  ],
  "notas": [
   {
+   "id": "nuevo-puente-esquel-calle-tello",
+   "fecha": "2026-12-29T10:06:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel construirá un nuevo puente sobre la calle Gobernador Tello con un plazo de 150 días",
+   "bajada": "La obra reemplazará la alcantarilla actual y mejorará la conectividad de Los Sauces, Mutrapa y varios barrios.",
+   "cuerpo": [
+    "El proyecto prevé reemplazar la alcantarilla de la calle Tello, que tiene limitaciones para el tránsito pesado, y recuperar la conectividad plena para vehículos particulares, camiones y transporte público urbano. Incluye veredas elevadas, vados accesibles y barandas de seguridad, además de protección del cauce frente a la erosión y adecuaciones del drenaje pluvial.",
+    "El plazo de ejecución es de 150 días corridos desde el inicio de los trabajos. Beneficiará a Los Sauces, Mutrapa y los barrios de 44, 74, 84, 100 y 150 Viviendas, hoy con restricciones para cruzar. También se pavimentará calle Gobernador Tello en ese sector.",
+    "El intendente Taccetta destacó las gestiones ante el Gobierno provincial y agradeció al gobernador Ignacio Torres por el acompañamiento."
+   ],
+   "arte": "ruta",
+   "tema": "Obras"
+  },
+  {
+   "id": "parque-los-alerces-tarifas-ingreso",
+   "fecha": "2026-12-29T10:06:50-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "Parque Nacional Los Alerces: cuánto cuesta la entrada y quiénes ingresan gratis",
+   "bajada": "La tarifa general es de $35.000 y los residentes de Esquel, Trevelin y Cholila no pagan, según el cuadro vigente desde junio de 2026.",
+   "cuerpo": [
+    "Con la temporada de verano en marcha, crecen las consultas sobre el ingreso al Parque Nacional Los Alerces. De acuerdo con el cuadro tarifario de la Administración de Parques Nacionales vigente desde el 1º de junio de 2026, la tarifa general es de $35.000, los residentes nacionales pagan $15.000, los residentes de Chubut $8.000 y los estudiantes $12.000.",
+    "Los residentes locales de Esquel, Trevelin y Cholila ingresan sin cargo. También están exentos jubilados y pensionados con DNI argentino, niños de 0 a 6 años, personas con discapacidad, visitas educativas, guías habilitados, agentes de Parques Nacionales, visitas protocolares y veteranos de Malvinas.",
+    "Otra duda frecuente es si el ticket comprado en una portada sirve para entrar por otra, en particular entre la Portada Norte y la Portada Sur."
+   ],
+   "arte": "cordillera",
+   "tema": "Temporada de verano"
+  },
+  {
+   "id": "choque-moto-ruta-25-trelew",
+   "fecha": "2026-12-29T10:06:49-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un motociclista de 53 años resultó gravemente herido al chocar con un auto en la Ruta 25",
+   "bajada": "El choque ocurrió cerca de las 8 en la intersección con la avenida Los Trabajadores; el hombre fue trasladado al Hospital María Humphreys.",
+   "cuerpo": [
+    "Un motociclista de 53 años sufrió heridas graves, entre ellas fracturas expuestas, tras chocar con un Volkswagen Gol Trend este martes alrededor de las 8 en la avenida Los Trabajadores y la Ruta Nacional 25 de Trelew.",
+    "Según las primeras informaciones, el conductor del auto circulaba por la avenida y aparentemente no vio la moto, una Honda que transitaba por la ruta. El impacto se produjo contra la puerta del conductor del automóvil.",
+    "El herido fue trasladado en ambulancia al Hospital María Humphreys. En el lugar intervinieron la Policía del Chubut, personal de Criminalística y agentes de Guardia Urbana."
+   ],
+   "arte": "noche",
+   "tema": "Policiales Trelew"
+  },
+  {
+   "id": "pj-puerto-madryn-sin-candidato",
+   "fecha": "2026-12-29T10:06:48-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El PJ de Puerto Madryn aclaró que todavía no hay candidato oficial a intendente",
+   "bajada": "El Consejo de Localidad se reunió con militantes y dirigentes y pidió prudencia frente a las versiones sobre postulaciones.",
+   "cuerpo": [
+    "El Consejo de Localidad del Partido Justicialista de Puerto Madryn se reunió este lunes con una importante concurrencia de militantes y dirigentes de base y confirmó que no existe una candidatura oficial a la Intendencia. Su presidenta, Lucila González, sostuvo que las versiones que circulan solo generan desconcierto entre los compañeros.",
+    "Se planteó además que esas versiones tampoco contarían, por ahora, con el aval de Juan Pablo Luque y Dante Bowen, y que el manejo de los tiempos electorales es clave para preservar la unidad partidaria.",
+    "Luis Catalán y Zonza Nigro se perfilan como los dos posibles postulantes. Catalán pidió prudencia y responsabilidad política y advirtió que las avanzadas individuales sin consenso pueden poner en riesgo la construcción colectiva."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "encuesta-socialdata-torres-luque",
+   "fecha": "2026-12-29T10:06:47-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Una encuesta ubica a Torres cerca del 50% y a 24 puntos de Luque rumbo a las elecciones",
+   "bajada": "Un relevamiento de SocialData muestra al gobernador con amplia ventaja en distintos escenarios para los comicios provinciales del 21 de marzo de 2027.",
+   "cuerpo": [
+    "A menos de tres meses de las elecciones provinciales, una medición de la consultora SocialData presenta un escenario favorable para Ignacio Torres. En el caso de que el PJ lleve como candidato a Juan Pablo Luque, el gobernador reúne el 49,48% de la intención de voto y el exintendente de Comodoro Rivadavia alcanza el 25,77%, una diferencia de 23,71 puntos.",
+    "En ese escenario, César Treffinger registra el 8,25% y los indecisos suman el 10,31%.",
+    "La ventaja también se mantiene con otros posibles candidatos peronistas: frente al intendente de Dolavon, Dante Bowen, Torres obtiene el 51,61% contra el 16,13%; y frente al diputado nacional José Glinski, llega al 52,17% contra el 14,13%."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
    "id": "madryn-talleres-culturales-verano-2027-inscripcion",
    "fecha": "2026-12-29T09:06:53-03:00",
    "sec": "ultimas",
@@ -272,8 +348,7 @@
     "Durante el encuentro también se hizo un balance del trabajo político e institucional, con énfasis en el fortalecimiento del radicalismo a nivel local y provincial, la apertura al diálogo y el trabajo conjunto con el Gobierno del Chubut."
    ],
    "arte": "ciudad",
-   "tema": "UCR Trelew",
-   "lugar": "lado"
+   "tema": "UCR Trelew"
   },
   {
    "id": "runa-ciudadano-transferencias-online",
@@ -1292,80 +1367,6 @@
    ],
    "arte": "mar",
    "tema": "Pesca"
-  },
-  {
-   "id": "rawson-langostino-50-mil-toneladas",
-   "fecha": "2026-12-28T15:07:40-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Puerto Rawson superó las 50.000 toneladas de langostino descargadas en la zafra",
-   "bajada": "La cifra, difundida por la Secretaría de Pesca del Chubut, supera lo registrado en las dos temporadas anteriores para el mismo tramo.",
-   "cuerpo": [
-    "El puerto de Rawson ya superó las 50.000 toneladas de langostino descargadas en lo que va de la zafra, según datos oficiales que difundió este lunes la Secretaría de Pesca de la provincia.",
-    "El volumen es mayor que el de los dos ciclos anteriores en este mismo momento: en la temporada 2024-2025 las descargas rondaban las 43.000 toneladas y en la 2025-2026 apenas superaban las 25.000.",
-    "Frente al nivel de actividad, la Secretaría de Pesca avanza además con modificaciones para mejorar la operatoria del puerto y reforzar las condiciones de seguridad. Las iniciativas buscan ordenar las tareas, facilitar las maniobras y mejorar las condiciones de trabajo de quienes lo usan todos los días."
-   ],
-   "arte": "mar",
-   "tema": "Zafra de langostino"
-  },
-  {
-   "id": "rawson-secuestro-perros-costa",
-   "fecha": "2026-12-28T14:07:19-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: secuestraron tres perros por incumplir la prohibición de ingresar a la costa",
-   "bajada": "La ordenanza rige hasta el 31 de enero e incluye a los animales con correa; la zona norte de Costa Blanca es el sector habilitado.",
-   "cuerpo": [
-    "La Municipalidad de Rawson secuestró tres perros durante un operativo de control en la costa, por incumplir la ordenanza que prohíbe el ingreso de mascotas a ciertos sectores de playa durante el verano. Sergio Villagrán, director de Veterinaria y Saneamiento, explicó que los controles están a cargo de inspectores identificados y que también se invitó a varias familias a retirarse de las zonas no habilitadas: “muchos no colaboraron”.",
-    "La prohibición se extiende hasta el 31 de enero y alcanza también a los animales con correa. Quienes quieran ir a la playa con su perro pueden hacerlo en la zona norte de Costa Blanca, habilitada para ese fin. Los dueños de los animales retenidos tienen 24 horas para presentarse a retirarlos."
-   ],
-   "arte": "playa",
-   "tema": "Verano en Rawson"
-  },
-  {
-   "id": "colonia-vacaciones-playa-union-4-enero",
-   "fecha": "2026-12-28T14:07:18-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "La colonia de vacaciones de Playa Unión comienza el 4 de enero: cómo inscribirse",
-   "bajada": "La propuesta es gratuita, se extenderá hasta el 29 de enero y las inscripciones ya están abiertas.",
-   "cuerpo": [
-    "La colonia de vacaciones de Playa Unión comenzará el lunes 4 de enero y se extenderá hasta el viernes 29, con una propuesta gratuita para chicos de distintos barrios. Andrés Maidana, director de Deportes de la Municipalidad de Rawson, dijo que ya hay muchos inscriptos y que esperan superar los cerca de 300 participantes del año pasado.",
-    "El punto de encuentro será el gimnasio Héroes de Malvinas, donde los chicos desayunarán y harán actividades recreativas. Si el clima lo permite habrá salidas a la costa; si no, se trabajará en el gimnasio. La jornada termina alrededor de las 12 o 12.30 y cada chico se lleva una vianda. Un colectivo de EMRATUR trasladará a chicos de distintos barrios, con un sector distinto por semana (la primera pasará por los barrios 490, Área 16 y San Pablo), aunque el traslado no es obligatorio.",
-    "Para participar, los padres o tutores deben completar una planilla de inscripción con un apartado de información médica y presentar copia del DNI y el certificado de aptitud médica. Se entrega en la oficina de la Dirección de Deportes, único lugar de inscripción, y las inscripciones seguirán abiertas durante toda la colonia."
-   ],
-   "arte": "playa",
-   "tema": "Verano en Rawson"
-  },
-  {
-   "id": "bomberos-rawson-guardias-fin-de-semana-verano",
-   "fecha": "2026-12-28T14:07:17-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Bomberos de Rawson reforzarán las guardias los fines de semana de verano desde el 1 de enero",
-   "bajada": "Tras un fin de semana de Navidad con numerosas intervenciones, la institución prevé también una guardia especial para Año Nuevo.",
-   "cuerpo": [
-    "Los Bomberos Voluntarios de Rawson reforzarán sus guardias durante los fines de semana de la temporada de verano, luego de una Navidad con numerosas intervenciones por incendios de pastizales, un rescate de un perro en la margen del río Chubut y un incendio de vivienda que se controló rápido. El operativo comenzará el 1 de enero.",
-    "Ricardo Sepúlveda, segundo jefe de la institución, explicó que la guardia permanecerá en el cuartel de Rawson y estará lista para responder en la ciudad, en Playa Unión y en otros sectores de la jurisdicción. La última intervención fue en la curva del Elsa, en Playa Unión, donde tres unidades y unos 12 bomberos trabajaron cerca de dos horas por la vegetación seca y alta.",
-    "Sepúlveda dijo que no pueden precisar el origen de todos los focos, pero consideró que la pirotecnia pudo tener un papel importante: “Nos sorprendió en gran manera la cantidad de pirotecnia que se ha utilizado”. Recordó que existe una ordenanza que prohíbe su uso y comercialización en la ciudad, y por eso se prevé una guardia especial para las celebraciones de Año Nuevo."
-   ],
-   "arte": "humo",
-   "tema": "Pirotecnia e incendios"
-  },
-  {
-   "id": "rada-tilly-mar-apto-bano",
-   "fecha": "2026-12-28T14:07:16-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Rada Tilly: Salud informó que el mar está apto para bañarse, incluso en el sector del derrame",
-   "bajada": "Las muestras cumplen con la normativa provincial y las guías de la OMS, pero la empresa responsable deberá presentar el plan definitivo de saneamiento.",
-   "cuerpo": [
-    "La Secretaría de Salud de Chubut informó que el mar de Rada Tilly recuperó las condiciones sanitarias para el uso recreativo, incluso en el sector alcanzado por el derrame. Las muestras cumplen con el Decreto Provincial 1540/16 y con las guías sobre calidad del agua recreativa de la OMS (2021).",
-    "El reporte oficial descartó afectaciones mar adentro, al sur de Rada Tilly y al norte del barrio Stella Maris, y ubicó los valores del área impactada dentro de los límites admitidos para el contacto recreativo.",
-    "La habilitación para bañistas no cierra el expediente ambiental: la Secretaría de Ambiente sostendrá el monitoreo periódico del agua y hará nuevas evaluaciones en distintos puntos del litoral, mientras que PECOM, como empresa responsable del incidente, debe mantener las tareas de mitigación y presentar el plan definitivo de remediación y saneamiento."
-   ],
-   "arte": "playa",
-   "tema": "Derrame Rada Tilly"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

@@ -1,85 +1,102 @@
 {
  "notas": [
   {
-   "id": "rawson-sistema-lagunar-ingresos-no-autorizados",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Sistema lagunar",
-   "titulo": "Rawson: vuelven a denunciar ingresos no autorizados al sistema lagunar y robo del cerco perimetral",
-   "bajada": "La Cooperativa de Servicios Públicos recordó que el acceso al predio está prohibido y advirtió por los riesgos para quienes entran y para el servicio sanitario.",
-   "cuerpo": [
-    "La Cooperativa de Servicios Públicos de Rawson informó que se volvieron a registrar ingresos de personas no autorizadas al predio del sistema lagunar, una infraestructura del servicio sanitario cuyo acceso está terminantemente prohibido.",
-    "En esta ocasión, además, fueron sustraídos el cerco perimetral, el control de acceso y la cartelería preventiva. Se trata de un sector operativo que presenta riesgos para la seguridad y la integridad física de quienes entran sin autorización.",
-    "La entidad advirtió que la presencia de personas ajenas puede provocar daños y afectar el funcionamiento normal de las instalaciones. Pidió a la comunidad respetar la prohibición y evitar cualquier actividad dentro del predio, que considera esencial para la prestación del servicio."
-   ],
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "foto": "agua",
-   "arte": "valle",
-   "origen": "https://cholilaonline.ar/2026/12/robaron-cerco-sistema-lagunar-rawson-alerta-riesgos-servicio.html"
-  },
-  {
-   "id": "lla-chubut-no-competira-sello-elecciones-21-marzo",
+   "id": "encuesta-socialdata-torres-luque",
    "sec": "politica",
    "ciudad": "Provincia",
    "tema": "Elecciones 2027",
-   "titulo": "La Libertad Avanza Chubut no competirá con su sello en las elecciones del 21 de marzo y canceló las internas",
-   "bajada": "El senador César Treffinger informó que el espacio no adherirá al frente Despierta Chubut y que quedó suspendida la interna prevista para el 10 de enero.",
+   "titulo": "Una encuesta ubica a Torres cerca del 50% y a 24 puntos de Luque rumbo a las elecciones",
+   "bajada": "Un relevamiento de SocialData muestra al gobernador con amplia ventaja en distintos escenarios para los comicios provinciales del 21 de marzo de 2027.",
    "cuerpo": [
-    "El senador nacional César Treffinger difundió un documento de cara a las elecciones provinciales del 21 de marzo de 2027, en el que anunció que La Libertad Avanza Chubut no se sumará al frente Despierta Chubut ni competirá con el sello partidario. También quedaron canceladas las internas previstas para el 10 de enero.",
-    "Según explicó, las decisiones fueron tomadas por unanimidad en una asamblea virtual de las autoridades provinciales del espacio, luego de que la conducción nacional les pidiera acompañar la candidatura del gobernador Ignacio Torres y desistir de competir en la provincia.",
-    "Treffinger afirmó que, para aceptar esa adhesión, se le ofreció una candidatura a senador nacional y otros cargos, propuesta que rechazó. Aclaró además que lo resuelto es un cumplimiento parcial del pedido nacional y que quedan a salvo las atribuciones del órgano superior del partido.",
-    "De esta manera, el espacio provincial quedó sin una definición electoral propia para los comicios del año próximo."
+    "A menos de tres meses de las elecciones provinciales, una medición de la consultora SocialData presenta un escenario favorable para Ignacio Torres. En el caso de que el PJ lleve como candidato a Juan Pablo Luque, el gobernador reúne el 49,48% de la intención de voto y el exintendente de Comodoro Rivadavia alcanza el 25,77%, una diferencia de 23,71 puntos.",
+    "En ese escenario, César Treffinger registra el 8,25% y los indecisos suman el 10,31%.",
+    "La ventaja también se mantiene con otros posibles candidatos peronistas: frente al intendente de Dolavon, Dante Bowen, Torres obtiene el 51,61% contra el 16,13%; y frente al diputado nacional José Glinski, llega al 52,17% contra el 14,13%."
+   ],
+   "foto": "elecciones",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "arte": "ciudad",
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-9-29-0-encuesta-en-chubut-torres-aventaja-por-casi-24-puntos-a-luque-en-la-intencion-de-voto-para-gobernador"
+  },
+  {
+   "id": "pj-puerto-madryn-sin-candidato",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "tema": "Elecciones 2027",
+   "titulo": "El PJ de Puerto Madryn aclaró que todavía no hay candidato oficial a intendente",
+   "bajada": "El Consejo de Localidad se reunió con militantes y dirigentes y pidió prudencia frente a las versiones sobre postulaciones.",
+   "cuerpo": [
+    "El Consejo de Localidad del Partido Justicialista de Puerto Madryn se reunió este lunes con una importante concurrencia de militantes y dirigentes de base y confirmó que no existe una candidatura oficial a la Intendencia. Su presidenta, Lucila González, sostuvo que las versiones que circulan solo generan desconcierto entre los compañeros.",
+    "Se planteó además que esas versiones tampoco contarían, por ahora, con el aval de Juan Pablo Luque y Dante Bowen, y que el manejo de los tiempos electorales es clave para preservar la unidad partidaria.",
+    "Luis Catalán y Zonza Nigro se perfilan como los dos posibles postulantes. Catalán pidió prudencia y responsabilidad política y advirtió que las avanzadas individuales sin consenso pueden poner en riesgo la construcción colectiva."
    ],
    "foto": "elecciones",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-20-37-0-treffinger-anuncio-que-la-libertad-avanza-chubut-no-competira-con-su-sello-en-las-elecciones-provinciales"
+   "origen": "https://www.elchubut.com.ar/puerto-madryn/2026-12-29-9-47-0-el-pj-de-puerto-madryn-aun-no-tiene-candidato-oficial"
   },
   {
-   "id": "madryn-servicoop-cortes-agua-zona-2",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cortes de agua",
-   "titulo": "Puerto Madryn: Servicoop activó el cronograma de cortes de agua y hoy afecta a la Zona 2",
-   "bajada": "El suministro estará interrumpido desde las 9 hasta la medianoche por los altos niveles de consumo.",
+   "id": "choque-moto-ruta-25-trelew",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Policiales Trelew",
+   "titulo": "Trelew: un motociclista de 53 años resultó gravemente herido al chocar con un auto en la Ruta 25",
+   "bajada": "El choque ocurrió cerca de las 8 en la intersección con la avenida Los Trabajadores; el hombre fue trasladado al Hospital María Humphreys.",
    "cuerpo": [
-    "Servicoop informó que, debido a los altos niveles de consumo registrados, se activó el cronograma de cortes de agua. Para hoy corresponde a la Zona 2, donde el abastecimiento se interrumpirá desde las 9 hasta la medianoche.",
-    "La Zona 2 se divide en los sectores A2, B2, C2 y D2, y alcanza también a los parques industrial liviano, agroindustrial y la Zona 2 de El Doradillo. El sector A2 abarca, entre otras, las calles Vesta, Lavalle, San Martín, Moreno y Alvear, y el sector D2 incluye Villarino, Soldado Desconocido, Buenos Aires, Rivadavia y Alberdi.",
-    "La cooperativa pidió a toda la comunidad hacer un uso extremadamente responsable del recurso para acelerar la recuperación de los niveles de reserva."
+    "Un motociclista de 53 años sufrió heridas graves, entre ellas fracturas expuestas, tras chocar con un Volkswagen Gol Trend este martes alrededor de las 8 en la avenida Los Trabajadores y la Ruta Nacional 25 de Trelew.",
+    "Según las primeras informaciones, el conductor del auto circulaba por la avenida y aparentemente no vio la moto, una Honda que transitaba por la ruta. El impacto se produjo contra la puerta del conductor del automóvil.",
+    "El herido fue trasladado en ambulancia al Hospital María Humphreys. En el lugar intervinieron la Policía del Chubut, personal de Criminalística y agentes de Guardia Urbana."
    ],
-   "foto": "agua",
-   "arte": "mar",
-   "origen": "https://www.diariojornada.com.ar/429624/magazine/plan_verano_arrancan_los_cortes_de_agua"
+   "foto": "policia",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "noche",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-29-9-10-0-un-motociclista-resulto-herido-tras-chocar-con-un-auto-en-la-ruta-25"
   },
   {
-   "id": "madryn-talleres-culturales-verano-2027-inscripcion",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Cultura",
-   "titulo": "Puerto Madryn abre la inscripción a los Talleres Culturales de Verano 2027 el 4 de enero",
-   "bajada": "La convocatoria estará abierta hasta el viernes 8 y la inscripción es presencial en la sede de cada taller.",
+   "id": "parque-los-alerces-tarifas-ingreso",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "tema": "Temporada de verano",
+   "titulo": "Parque Nacional Los Alerces: cuánto cuesta la entrada y quiénes ingresan gratis",
+   "bajada": "La tarifa general es de $35.000 y los residentes de Esquel, Trevelin y Cholila no pagan, según el cuadro vigente desde junio de 2026.",
    "cuerpo": [
-    "La Municipalidad de Puerto Madryn abrirá la inscripción a los Talleres Culturales de Verano 2027 durante la primera semana de enero, desde el lunes 4 hasta el viernes 8. La propuesta es impulsada por la Subsecretaría de Cultura.",
-    "Quienes quieran participar deberán anotarse de manera presencial, en la sede donde se dicte el taller elegido y directamente con el profesor o la profesora a cargo, según los días y horarios de cada actividad.",
-    "La oferta incluye música, danza, teatro, artes visuales, literatura, gastronomía, oficios y actividades de bienestar. Entre las sedes figuran las vecinales de los barrios El Porvenir, Perito Moreno y Piedra Buena, y la Dirección de Juventudes en el barrio Roque González.",
-    "Además, habrá actividades abiertas al público en distintos espacios de la ciudad que no requieren inscripción previa."
+    "Con la temporada de verano en marcha, crecen las consultas sobre el ingreso al Parque Nacional Los Alerces. De acuerdo con el cuadro tarifario de la Administración de Parques Nacionales vigente desde el 1º de junio de 2026, la tarifa general es de $35.000, los residentes nacionales pagan $15.000, los residentes de Chubut $8.000 y los estudiantes $12.000.",
+    "Los residentes locales de Esquel, Trevelin y Cholila ingresan sin cargo. También están exentos jubilados y pensionados con DNI argentino, niños de 0 a 6 años, personas con discapacidad, visitas educativas, guías habilitados, agentes de Parques Nacionales, visitas protocolares y veteranos de Malvinas.",
+    "Otra duda frecuente es si el ticket comprado en una portada sirve para entrar por otra, en particular entre la Portada Norte y la Portada Sur."
    ],
-   "foto": "fiesta",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/puerto-madryn-abre-la-inscripcion-para-los-talleres-culturales-de-verano-2027/"
+   "foto": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "cordillera",
+   "origen": "https://www.diariojornada.com.ar/429626/magazine/condiciones_para_ingresar_al_parque_los_alerces"
+  },
+  {
+   "id": "nuevo-puente-esquel-calle-tello",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Obras",
+   "titulo": "Esquel construirá un nuevo puente sobre la calle Gobernador Tello con un plazo de 150 días",
+   "bajada": "La obra reemplazará la alcantarilla actual y mejorará la conectividad de Los Sauces, Mutrapa y varios barrios.",
+   "cuerpo": [
+    "El proyecto prevé reemplazar la alcantarilla de la calle Tello, que tiene limitaciones para el tránsito pesado, y recuperar la conectividad plena para vehículos particulares, camiones y transporte público urbano. Incluye veredas elevadas, vados accesibles y barandas de seguridad, además de protección del cauce frente a la erosión y adecuaciones del drenaje pluvial.",
+    "El plazo de ejecución es de 150 días corridos desde el inicio de los trabajos. Beneficiará a Los Sauces, Mutrapa y los barrios de 44, 74, 84, 100 y 150 Viviendas, hoy con restricciones para cruzar. También se pavimentará calle Gobernador Tello en ese sector.",
+    "El intendente Taccetta destacó las gestiones ante el Gobierno provincial y agradeció al gobernador Ignacio Torres por el acompañamiento."
+   ],
+   "foto": "obra",
+   "arte": "ruta",
+   "origen": "https://cholilaonline.ar/2026/12/nuevo-puente-en-esquel-calle-gobernador-tello.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429621/policiales/rawson_tragico_incendio_en_chacra_8_deja_un_muerto",
-  "https://www.diariojornada.com.ar/429620/magazine/se_incendio_la_cabina_de_una_grua_de_una_petrolera",
-  "https://www.diariojornada.com.ar/429623/magazine/detectaron_a_un_barco_ruso_pescado_en_aguas_argentinas",
-  "https://www.elchubut.com.ar/trelew/2026-12-29-8-38-0-joven-con-dos-pedidos-de-captura-intento-escapar-al-advertir-la-presencia-policial",
-  "https://www.elchubut.com.ar/policiales/2026-12-29-8-16-0-murio-una-persona-tras-un-voraz-incendio-en-una-chacra-de-rawson",
-  "https://www.elchubut.com.ar/rawson/2026-12-29-8-49-0-nueva-invasion-al-sistema-lagunar-recuerdan-que-esta-prohibido-el-ingreso-al-predio",
-  "https://canal12web.com/tragedia-en-rawson-un-hombre-murio-tras-un-incendio-que-destruyo-por-completo-una-vivienda/",
-  "https://canal12web.com/corte-de-luz-en-playa-union-hasta-que-hora-estara-interrumpido-el-servicio/",
-  "https://canal12web.com/una-motociclista-fue-trasladada-al-hospital-tras-un-fuerte-choque-en-trelew/",
-  "https://cholilaonline.ar/2026/12/dialogar-no-significa-ceder-cgt-capital-humano-fmi-obras-sociales.html",
-  "https://cholilaonline.ar/2026/12/dolar-hoy-29-diciembre-oficial-blue-tipos-de-cambio.html",
-  "https://cholilaonline.ar/2026/12/musica-alta-en-trelew-que-multas-aplican-y-como-denunciar-ya.html"
+  "https://www.diariojornada.com.ar/429621/policiales/rawson_un_tragico_incendio_en_chacra_8_dejo_un_muerto",
+  "https://www.diariojornada.com.ar/429628/policiales/un_motociclista_sufrio_heridas_graves_tras_chocar_en_ruta_25",
+  "https://www.diariojornada.com.ar/429619/policiales/rompio_una_vidriera_y_se_llevo_un_jean",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-29-9-9-0-jorge-martinez-se-comprometio-con-una-extenista-a-la-que-conocio-hace-25-anos",
+  "https://www.eldiarioweb.com/2026/12/las-pymes-argentinas-buscan-experiencia-ejecutiva-sin-sumar-estructuras-permanentes/",
+  "https://canal12web.com/jr-y-la-hora-del-blues-abre-el-2027-con-un-show-en-vivo-en-trelew/",
+  "https://canal12web.com/subsidios-de-luz-y-gas-2027-quienes-podran-acceder-al-descuento-adicional-de-hasta-el-25/",
+  "https://canal12web.com/arsenal-busca-cerrar-el-ano-como-lider-de-la-premier-league-ante-fulham/",
+  "https://canal12web.com/uso-de-pirotecnia-en-las-fiestas-bomberos-y-proteccionistas-expresaron-su-preocupacion/",
+  "https://cholilaonline.ar/2026/12/bingo-municipal-2027-pozo-43-millones-dias-horarios-enero.html",
+  "https://cholilaonline.ar/2026/12/recitales-en-argentina-2027-u2-foo-fighters-karol-g.html",
+  "https://cholilaonline.ar/2026/12/milei-cambia-la-ciudadania-por-inversion-asi-sera-el-nuevo-tramite.html"
  ]
 }
