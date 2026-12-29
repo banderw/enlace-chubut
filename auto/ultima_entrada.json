@@ -1,57 +1,20 @@
-{
- "notas": [
-  {
-   "id": "ypf-luz-compro-parque-eolico-kosten",
-   "sec": "politica",
-   "ciudad": "Escalante",
-   "tema": "Energía eólica",
-   "titulo": "YPF Luz compró el Parque Eólico Kosten, en Pampa del Castillo",
-   "bajada": "La empresa adquirió el 100% de GR Kosten, dueña de un parque de 24 MW en el departamento Escalante que opera desde 2021.",
-   "cuerpo": [
-    "YPF Luz, la compañía de generación eléctrica del Grupo YPF, se quedó con todo el paquete accionario de GR Kosten S.A.U. y, con ello, incorporó el Parque Eólico Kosten, ubicado en Pampa del Castillo, departamento de Escalante.",
-    "El parque tiene 24 MW de potencia instalada y siete aerogeneradores Senvion: seis de 3,4 MW y uno de 3,6 MW. Funciona desde 2021, tiene un factor de capacidad estimado del 56,4% y una generación anual proyectada de 118,6 GWh, equivalente al consumo de unas 33.000 viviendas.",
-    "“El Parque Eólico Kosten representa un nuevo paso en nuestra estrategia de crecimiento”, señaló Martín Mandarano, gerente general de YPF Luz, que tiene presencia en ocho provincias. La compra apunta además a posicionar a la empresa como proveedora de energía para los centros de datos que evalúan instalarse en el país.",
-    "En ese sentido, el presidente y CEO de YPF, Horacio Marín, afirmó: “Ya estamos preparados para los data centers y estamos negociando con las más grandes empresas de Estados Unidos”."
-   ],
-   "foto": "molino",
-   "arte": "molino",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "lugar": "lado",
-   "origen": "https://www.diariojornada.com.ar/429659/economia/ypf_luz_compro_un_parque_eolico_en_chubut"
-  },
-  {
-   "id": "merino-vecinal-don-bosco-gas-oficios",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Trelew barrios",
-   "titulo": "Trelew: la vecinal del barrio Don Bosco tendrá gas tras casi 20 años",
-   "bajada": "El intendente Gerardo Merino se reunió con la comisión vecinal; la obra empezaría a mediados de enero y llevaría dos meses.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, mantuvo una reunión con la presidenta de la Asociación Vecinal del barrio Don Bosco, Pamela Agüero, junto a los funcionarios Julián Montes y Cristian Galiano. Repasaron las obras previstas para 2027 y las necesidades del barrio.",
-    "La sede vecinal lleva casi dos décadas sin gas. El proyecto ya cuenta con la aprobación de Camuzzi y está en trámite administrativo: la Cooperativa del Progreso renovará la instalación interna y Camuzzi hará la conexión externa. Los trabajos comenzarían a mediados de enero y demandarían unos dos meses.",
-    "También se habló de los cursos de herrería y carpintería artesanal que ofrece la vecinal, con cupos de 12 alumnos por grupo; en herrería, por la demanda, funcionan dos grupos. Merino pidió un listado de materiales e insumos para evaluar la colaboración del Municipio.",
-    "Quienes quieran informarse sobre los cursos pueden acercarse a la sede de lunes a viernes, de 10 a 12."
-   ],
-   "foto": "obras",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-29-16-1-0-merino-en-don-bosco-la-vecinal-tendra-gas-luego-de-20-anos-y-fortalecera-la-formacion-en-oficios"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429646/politica/causa_libra_rechazaron_nuevo_planteo_para_reabrir_la_investigacion",
-  "https://www.diariojornada.com.ar/429625/policiales/detuvieron_a_un_joven_con_dos_pedidos_de_captura",
-  "https://www.diariojornada.com.ar/429643/deportes/orsi_y_gomez_iniciaron_su_segundo_ciclo_en_platense",
-  "https://www.elchubut.com.ar/nota/2026-12-29-15-33-0-river-enfrentara-a-penarol-en-un-amistoso-de-pretemporada",
-  "https://www.elchubut.com.ar/nota/2026-12-29-15-28-0-amenazas-a-di-maria-condenaron-a-10-anos-de-prision-a-un-ex-barra-de-newell-s",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-29-11-42-0-comienzan-a-promocionar-la-nueva-pelicula-de-guillermo-francella-y-adrian-suar",
-  "https://canal12web.com/chubut-como-funcionaran-la-recoleccion-de-residuos-colectivos-y-los-servicios-durante-ano-nuevo/",
-  "https://canal12web.com/chubut-registro-cerca-de-8-000-visitas-a-sus-areas-naturales-protegidas-durante-el-fin-de-semana-navideno/",
-  "https://canal12web.com/el-turismo-nacional-esta-muy-cerca-de-regresar-a-trelew-en-marzo/",
-  "https://canal12web.com/ya-son-mas-de-20-000-las-personas-evacuadas-por-las-inundaciones-en-el-noreste-argentino/",
-  "https://cholilaonline.ar/2026/12/milei-cgt-pettovello-mesa-paritarias-empleo-obras-sociales.html",
-  "https://cholilaonline.ar/2026/12/amenazas-a-di-maria-condena-10-anos-ex-barra-newells.html",
-  "https://cholilaonline.ar/2026/12/fernando-alvarez-castellano-jueza-testino-conarpesa-fallos.html",
-  "https://cholilaonline.ar/2026/12/cuatro-dias-sin-bancos-en-argentina.html"
- ]
-}
+{"notas":[
+{"id":"lla-chubut-intervencion-treffinger","sec":"politica","ciudad":"Provincia","tema":"Libertad Avanza","titulo":"La Libertad Avanza intervino el partido en Chubut y desplazó a Treffinger de la conducción","bajada":"La conducción nacional libertaria designó como interventor a Damián Torres, apoderado del partido en Río Negro, tras las diferencias con el diputado por un acuerdo con el gobernador Ignacio Torres.","cuerpo":["La conducción nacional de La Libertad Avanza resolvió intervenir el partido en Chubut y apartar de su conducción al diputado nacional César Treffinger. Como interventor fue designado Damián Torres, apoderado de la fuerza en Río Negro.","Según trascendió, la decisión se tomó por la resistencia de Treffinger a acompañar un entendimiento electoral con el gobernador Ignacio Torres, que buscará la reelección en 2027. El legislador se negó a sumarse al frente Despierta Chubut y pretende volver a competir por la gobernación.","Desde la conducción nacional le habrían propuesto, en cambio, una candidatura a senador nacional. Treffinger hizo pública una carta en la que cuestionó esa conducción y aseguró que le ofrecieron una banca en el Senado a cambio de respaldar al mandatario provincial. También ratificó que seguirá con su proyecto de disputar la gobernación, aunque sin usar la estructura partidaria libertaria.","Treffinger fue uno de los principales referentes del espacio en la provincia: en las elecciones provinciales de 2023 obtuvo alrededor del 13% de los votos como candidato a gobernador."],"foto":"elecciones","arte":"ciudad","origen":"https://canal12web.com/karina-milei-intervino-la-libertad-avanza-en-chubut-y-desplazo-a-cesar-treffinger-de-la-conduccion-partidaria/"},
+{"id":"madryn-camion-derribo-postes-bouchard-estivariz","sec":"ultimas","ciudad":"Puerto Madryn","tema":"Servicios","titulo":"Puerto Madryn: un camión derribó postes y cables de media tensión y huyó","bajada":"Ocurrió al mediodía en Bouchard y Estivariz. Servicoop repara la red y pide imágenes para identificar al vehículo.","cuerpo":["Un camión particular chocó contra columnas y postes de media tensión en la esquina de Bouchard y Estivariz, en Puerto Madryn, y se fue del lugar sin avisar. El impacto dejó más de 200 metros de cables tendidos sobre la calzada.","Servicoop movilizó cuadrillas de su área de Energía. Los trabajos incluyen colocar cuatro columnas nuevas, reparar y volver a montar las redes, y restituir el alumbrado público y las conexiones domiciliarias. La cooperativa estimó que demandarán más de cuatro horas.","Personal de Tránsito Municipal trabaja en el sector para resguardar a los peatones y ordenar la circulación mientras duran las tareas.","Servicoop pidió la colaboración de vecinos y de quienes tengan fotos, videos o registros de cámaras para identificar al camión. El aviso se puede hacer a la guardia de la cooperativa, al 4453400."],"foto":"electricidad","arte":"ciudad","origen":"https://canal12web.com/un-camionero-derribo-postes-y-cables-de-media-tension-en-madryn-y-escapo-lo-estan-buscando/","foto_archivo":"auto/fotos_candidatas/cand-5.jpg"},
+{"id":"mario-valle-pase-turismo-carretera-2027","sec":"deportes","ciudad":"Rawson","tema":"Automovilismo","titulo":"El rawsense Mario Valle suena para dar el salto al Turismo Carretera en 2027","bajada":"El piloto chubutense cerró un gran 2026 en el TC 2000, donde fue tercero en el campeonato, y analiza una posible habilitación para la máxima categoría.","cuerpo":["El piloto de Rawson Mario Valle, conocido como “El Conejito”, aparece como posible candidato a recibir una habilitación para correr en el Turismo Carretera en la temporada 2027. Reconoció su entusiasmo y aseguró que, si se concreta, hará todo lo posible para formar parte.","Entre las opciones figura el equipo de su abuelo, Roberto Valle, con base en Mar del Plata y dos autos disponibles: un Chevrolet Camaro y un Dodge Challenger.","En 2026, al mando de un Honda Civic con el Coiro Competición, ganó dos carreras en Termas de Río Hondo y cerró el año imponiéndose en el Gran Premio Coronación, en Rafaela. Terminó tercero en el campeonato, con 287 puntos.","Su debut en el TC Pista fue en 2019 y suma 74 carreras. Ya había tenido un primer contacto con la máxima categoría como invitado en los 1000 km de Buenos Aires de 2018."],"foto":"corredores","arte":"ruta","origen":"https://www.diariojornada.com.ar/429663/deportes/mario_valle_podria_recibir_el_pase_al_tc_para_la_temporada_2027","foto_archivo":"auto/fotos_candidatas/cand-1.jpg"},
+{"id":"pacha-sup-verano-puerto-madryn","sec":"turismo","ciudad":"Puerto Madryn","tema":"Verano 2027","titulo":"Pacha SUP amplía su temporada de verano en el Náutico de Puerto Madryn","bajada":"La escuela de stand up paddle tendrá actividades todos los días, con clases, salidas al amanecer y al atardecer, y Tai Chi SUP.","cuerpo":["La escuela Pacha SUP, que funciona en el Club Náutico Atlántico Sud de Puerto Madryn, prepara una propuesta de verano para quienes quieren empezar con el stand up paddle y para quienes buscan perfeccionar su técnica. Sus coordinadores, Martín Pardal y Sol Guggini, adelantaron que ampliarán la carga horaria con actividades todos los días.","Habrá clases regulares o sueltas, una o dos veces por semana, o un entrenamiento más intenso. No se necesita experiencia previa y, con un mínimo de cuatro clases, ya se pueden incorporar los conocimientos básicos.","La grilla incluye salidas recreativas al amanecer, atardeceres en el agua y experiencias bajo la luna llena, además del Tai Chi SUP y un formato after office para quienes terminan su jornada laboral.","Los coordinadores insistieron en la prevención: es obligatorio el chaleco salvavidas y hay que conocer la dirección y la intensidad del viento antes de salir al mar."],"foto":"costa","arte":"mar","origen":"https://cholilaonline.ar/2026/12/pacha-sup-trae-un-verano-a-puro-mar-en-puerto-madryn.html","foto_archivo":"auto/fotos_candidatas/cand-2.jpg"},
+{"id":"raiz-emprendedora-ferias-verano-2027","sec":"ultimas","ciudad":"Rawson","tema":"Emprendedores","titulo":"Raíz Emprendedora cerró 2026 en Rawson y abre la convocatoria para las ferias de enero","bajada":"El programa provincial estará en la Fiesta Nacional de la Fruta Fina, en El Hoyo, y en el Lotefest, en Puerto Madryn.","cuerpo":["El programa Raíz Emprendedora, de la Secretaría General de Gobierno, cerró su calendario anual con la feria del Telebingo Navideño de Lotería del Chubut, realizada el 23 de diciembre en el Centro Cultural Rawson. La jornada se organizó junto con la Municipalidad de Rawson y reunió a emprendedoras y familias de 16.30 a 21, con el sorteo de casi $400 millones en premios.","Ahora el programa mira al verano y abrió la convocatoria para las ferias de las fiestas populares. En enero de 2027 estará el 8, 9 y 10 en la Fiesta Nacional de la Fruta Fina, en El Hoyo, y el 29 en el Lotefest, en Puerto Madryn.","El programa también prevé participar en las celebraciones de Río Mayo y Lago Puelo. Los emprendedores interesados pueden inscribirse en un formulario en línea que difundió el Gobierno."],"foto":"fiesta","arte":"ciudad","origen":"https://www.elchubut.com.ar/regionales/2026-12-29-16-58-0-raiz-emprendedora-cerro-el-ano-en-rawson-y-proyecta-sus-ferias-de-verano-en-las-fiestas-populares-del-chubut","foto_archivo":"auto/fotos_candidatas/cand-4.jpg"}
+],
+"descartadas":[
+"https://www.diariojornada.com.ar/429652/deportes/el_ascenso_aurinegro_llego_al_streaming_y_tuvo_su_propia_cancion",
+"https://www.diariojornada.com.ar/429662/politica/merino_anuncio_el_gas_para_la_vecinal_del_barrio_don_bosco",
+"https://www.diariojornada.com.ar/429664/deportes/milton_casco_vuelve_a_gimnasia_de_la_plata_luego_de_15_anos",
+"https://www.elchubut.com.ar/nota/2026-12-29-16-35-0-boca-y-nacional-de-uruguay-jugaran-por-una-nueva-copa-internacional",
+"https://www.elchubut.com.ar/nota/2026-12-29-16-22-0-jonathan-sanchez-tendra-un-nuevo-desafio-en-estados-unidos",
+"https://www.elchubut.com.ar/nota/2026-12-28-18-16-0-san-ramon-se-quedo-con-dos-titulos-de-la-liga-de-futbol-veteranos-de-trelew",
+"https://canal12web.com/clausura-por-pirotecnia-en-comodoro-65-denuncias-en-nochebuena-y-4-locales-inspeccionados-en-el-dia/",
+"https://canal12web.com/el-precio-de-los-juguetes-mas-pedidos-para-reyes-magos-2027-cuanto-cuestan-y-que-subio-menos/",
+"https://cholilaonline.ar/2026/12/un-camion-derribo-postes-y-cables-en-madryn-y-huyo-lo-buscan.html",
+"https://cholilaonline.ar/2026/12/velocidad-de-internet-en-argentina.html",
+"https://cholilaonline.ar/2026/12/cuba-eeuu-consejo-seguridad-ruptura-diplomatica.html"
+]}
