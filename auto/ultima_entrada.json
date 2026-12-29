@@ -1,6 +1,85 @@
-{"notas":[
-{"id":"esquel-118-certificados-formacion-profesional","sec":"ultimas","ciudad":"Esquel","tema":"Formación profesional","titulo":"Esquel entregó 118 certificados a vecinos que completaron cursos de oficios","bajada":"El Municipio, el Centro de Formación Profesional N° 655 y la Secretaría de Trabajo articularon capacitaciones en más de una docena de especialidades.","cuerpo":["La Municipalidad de Esquel realizó el acto de entrega de 118 certificados a vecinos que terminaron distintos cursos de formación profesional. Fue presidido por el intendente Matías Taccetta, junto a la subsecretaria de Desarrollo Productivo, Paula Botto.","Entre las propuestas hubo cursos de herrería, electricidad domiciliaria y del automotor, corte y confección, carpintería, techista, atención de salón, operador de PC, community manager y mantenimiento de equipos informáticos, entre otros. Buscan ampliar las posibilidades de inserción laboral de los participantes.","Taccetta sostuvo que «la capacitación es fundamental para generar oportunidades» y que la idea es que los vecinos puedan aprender un oficio y contar con herramientas para conseguir empleo o desarrollar un emprendimiento propio.","Desde el Municipio destacaron el trabajo de los instructores y docentes, y el esfuerzo de cada vecino que completó su formación."],"foto":"escuela","arte":"escuela","lugar":"lead","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://www.elchubut.com.ar/esquel/2026-12-28-20-26-0-el-intendente-taccetta-encabezo-entrega-de-certificados-de-capacitaciones-a-118-vecinos"},
-{"id":"dique-ameghino-fiesta-del-turista-2027","sec":"turismo","ciudad":"Dique Florentino Ameghino","tema":"Fiestas de verano","titulo":"El Dique Florentino Ameghino recibirá el 2027 con la Fiesta del Turista","bajada":"Será el 1 y 2 de enero en el anfiteatro de la villa, con música en vivo, baile familiar y gastronomía.","cuerpo":["El anfiteatro del Dique Florentino Ameghino será escenario el 1 y 2 de enero de una nueva edición de la Fiesta del Turista, pensada para vecinos y visitantes que disfrutan de la temporada de verano.","La grilla incluye a Ámbar Castañeda, Base 20, Marcos Cual y su teclado, y Andrés Ocampo y Los Trini, además de un DJ set en vivo. Habrá servicio de buffet y baile familiar.","Las actividades comenzarán a las 22. La entrada general costará 10.000 pesos y los menores de 12 años ingresan gratis."],"foto":null,"arte":"valle","lugar":"lado","foto_archivo":"auto/fotos_candidatas/cand-6.jpg","origen":"https://www.elchubut.com.ar/regionales/2026-12-28-20-18-0-el-dique-florentino-ameghino-recibira-el-2027-con-la-fiesta-del-turista"},
-{"id":"trelew-detenido-dos-pedidos-de-captura","sec":"policiales","ciudad":"Trelew","tema":"Policiales Trelew","titulo":"Trelew: detuvieron a un joven de 20 años que tenía dos pedidos de captura","bajada":"Efectivos de la División Canes lo identificaron durante un patrullaje preventivo en la noche del lunes.","cuerpo":["Un joven de 20 años fue detenido en Trelew luego de que la División Canes constatara que tenía dos pedidos de captura vigentes emitidos por la Justicia. El procedimiento fue la noche del lunes 28 de diciembre, durante un patrullaje preventivo.","Alrededor de las 22:50, en la zona de calle Edison, los policías vieron a un hombre que se alejó al notar el móvil. Lo interceptaron en Colombia y Marconi y, al verificar sus datos, comprobaron que pesaban sobre él dos órdenes de captura de la jueza Ivana María González.","Fue trasladado a una dependencia policial, donde quedará alojado hasta la audiencia de control de detención, en la que se definirá su situación procesal."],"foto":"policia","arte":"noche","origen":"https://canal12web.com/trelew-intento-esquivar-a-la-policia-y-descubrieron-que-tenia-dos-pedidos-de-captura/"}
-],
-"descartadas":["https://www.diariojornada.com.ar/429619/policiales/fue_a_robar_un_jean_para_las_fiestas","https://www.elchubut.com.ar/regionales/2026-12-28-20-36-0-la-oficina-anticorrupcion-avanzara-con-la-construccion-de-su-sede-propia-en-rawson","https://www.elchubut.com.ar/internacionales/2026-12-28-20-10-0-diaz-canel-aseguro-que-cuba-nunca-atacara-a-estados-unidos","https://www.eldiarioweb.com/2026/12/vaca-muerta-batio-cuatro-records-de-actividad-en-2026/","https://canal12web.com/andres-iglesias-es-el-nuevo-director-deportivo-del-deportivo-madryn/","https://canal12web.com/descenso-de-temperaturas-viento-y-cielo-nublado-el-clima-en-chubut-este-martes/","https://canal12web.com/cristiano-ronaldo-fue-distinguido-como-el-mejor-futbolista-de-todos-los-tiempos-y-lanzo-un-pedido-por-la-paz-mundial/","https://cholilaonline.ar/2026/12/china-importara-toneladas-de-carne-en-2027.html","https://cholilaonline.ar/2026/12/vaca-muerta-aprueban-en-el-rigi-oleoducto-clave-por-us382-millones.html","https://cholilaonline.ar/2026/12/que-es-y-como-jugar-munisim-juego-viral-gobernar-ciudades-argentina.html","https://cholilaonline.ar/2026/12/bomba-tecnologica-argentina-y-china-sellan-alianza-en-ia.html"]}
+{
+ "notas": [
+  {
+   "id": "rawson-sistema-lagunar-ingresos-no-autorizados",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Sistema lagunar",
+   "titulo": "Rawson: vuelven a denunciar ingresos no autorizados al sistema lagunar y robo del cerco perimetral",
+   "bajada": "La Cooperativa de Servicios Públicos recordó que el acceso al predio está prohibido y advirtió por los riesgos para quienes entran y para el servicio sanitario.",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos de Rawson informó que se volvieron a registrar ingresos de personas no autorizadas al predio del sistema lagunar, una infraestructura del servicio sanitario cuyo acceso está terminantemente prohibido.",
+    "En esta ocasión, además, fueron sustraídos el cerco perimetral, el control de acceso y la cartelería preventiva. Se trata de un sector operativo que presenta riesgos para la seguridad y la integridad física de quienes entran sin autorización.",
+    "La entidad advirtió que la presencia de personas ajenas puede provocar daños y afectar el funcionamiento normal de las instalaciones. Pidió a la comunidad respetar la prohibición y evitar cualquier actividad dentro del predio, que considera esencial para la prestación del servicio."
+   ],
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "foto": "agua",
+   "arte": "valle",
+   "origen": "https://cholilaonline.ar/2026/12/robaron-cerco-sistema-lagunar-rawson-alerta-riesgos-servicio.html"
+  },
+  {
+   "id": "lla-chubut-no-competira-sello-elecciones-21-marzo",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "La Libertad Avanza Chubut no competirá con su sello en las elecciones del 21 de marzo y canceló las internas",
+   "bajada": "El senador César Treffinger informó que el espacio no adherirá al frente Despierta Chubut y que quedó suspendida la interna prevista para el 10 de enero.",
+   "cuerpo": [
+    "El senador nacional César Treffinger difundió un documento de cara a las elecciones provinciales del 21 de marzo de 2027, en el que anunció que La Libertad Avanza Chubut no se sumará al frente Despierta Chubut ni competirá con el sello partidario. También quedaron canceladas las internas previstas para el 10 de enero.",
+    "Según explicó, las decisiones fueron tomadas por unanimidad en una asamblea virtual de las autoridades provinciales del espacio, luego de que la conducción nacional les pidiera acompañar la candidatura del gobernador Ignacio Torres y desistir de competir en la provincia.",
+    "Treffinger afirmó que, para aceptar esa adhesión, se le ofreció una candidatura a senador nacional y otros cargos, propuesta que rechazó. Aclaró además que lo resuelto es un cumplimiento parcial del pedido nacional y que quedan a salvo las atribuciones del órgano superior del partido.",
+    "De esta manera, el espacio provincial quedó sin una definición electoral propia para los comicios del año próximo."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-20-37-0-treffinger-anuncio-que-la-libertad-avanza-chubut-no-competira-con-su-sello-en-las-elecciones-provinciales"
+  },
+  {
+   "id": "madryn-servicoop-cortes-agua-zona-2",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cortes de agua",
+   "titulo": "Puerto Madryn: Servicoop activó el cronograma de cortes de agua y hoy afecta a la Zona 2",
+   "bajada": "El suministro estará interrumpido desde las 9 hasta la medianoche por los altos niveles de consumo.",
+   "cuerpo": [
+    "Servicoop informó que, debido a los altos niveles de consumo registrados, se activó el cronograma de cortes de agua. Para hoy corresponde a la Zona 2, donde el abastecimiento se interrumpirá desde las 9 hasta la medianoche.",
+    "La Zona 2 se divide en los sectores A2, B2, C2 y D2, y alcanza también a los parques industrial liviano, agroindustrial y la Zona 2 de El Doradillo. El sector A2 abarca, entre otras, las calles Vesta, Lavalle, San Martín, Moreno y Alvear, y el sector D2 incluye Villarino, Soldado Desconocido, Buenos Aires, Rivadavia y Alberdi.",
+    "La cooperativa pidió a toda la comunidad hacer un uso extremadamente responsable del recurso para acelerar la recuperación de los niveles de reserva."
+   ],
+   "foto": "agua",
+   "arte": "mar",
+   "origen": "https://www.diariojornada.com.ar/429624/magazine/plan_verano_arrancan_los_cortes_de_agua"
+  },
+  {
+   "id": "madryn-talleres-culturales-verano-2027-inscripcion",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Cultura",
+   "titulo": "Puerto Madryn abre la inscripción a los Talleres Culturales de Verano 2027 el 4 de enero",
+   "bajada": "La convocatoria estará abierta hasta el viernes 8 y la inscripción es presencial en la sede de cada taller.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn abrirá la inscripción a los Talleres Culturales de Verano 2027 durante la primera semana de enero, desde el lunes 4 hasta el viernes 8. La propuesta es impulsada por la Subsecretaría de Cultura.",
+    "Quienes quieran participar deberán anotarse de manera presencial, en la sede donde se dicte el taller elegido y directamente con el profesor o la profesora a cargo, según los días y horarios de cada actividad.",
+    "La oferta incluye música, danza, teatro, artes visuales, literatura, gastronomía, oficios y actividades de bienestar. Entre las sedes figuran las vecinales de los barrios El Porvenir, Perito Moreno y Piedra Buena, y la Dirección de Juventudes en el barrio Roque González.",
+    "Además, habrá actividades abiertas al público en distintos espacios de la ciudad que no requieren inscripción previa."
+   ],
+   "foto": "fiesta",
+   "arte": "escenario",
+   "origen": "https://canal12web.com/puerto-madryn-abre-la-inscripcion-para-los-talleres-culturales-de-verano-2027/"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/429621/policiales/rawson_tragico_incendio_en_chacra_8_deja_un_muerto",
+  "https://www.diariojornada.com.ar/429620/magazine/se_incendio_la_cabina_de_una_grua_de_una_petrolera",
+  "https://www.diariojornada.com.ar/429623/magazine/detectaron_a_un_barco_ruso_pescado_en_aguas_argentinas",
+  "https://www.elchubut.com.ar/trelew/2026-12-29-8-38-0-joven-con-dos-pedidos-de-captura-intento-escapar-al-advertir-la-presencia-policial",
+  "https://www.elchubut.com.ar/policiales/2026-12-29-8-16-0-murio-una-persona-tras-un-voraz-incendio-en-una-chacra-de-rawson",
+  "https://www.elchubut.com.ar/rawson/2026-12-29-8-49-0-nueva-invasion-al-sistema-lagunar-recuerdan-que-esta-prohibido-el-ingreso-al-predio",
+  "https://canal12web.com/tragedia-en-rawson-un-hombre-murio-tras-un-incendio-que-destruyo-por-completo-una-vivienda/",
+  "https://canal12web.com/corte-de-luz-en-playa-union-hasta-que-hora-estara-interrumpido-el-servicio/",
+  "https://canal12web.com/una-motociclista-fue-trasladada-al-hospital-tras-un-fuerte-choque-en-trelew/",
+  "https://cholilaonline.ar/2026/12/dialogar-no-significa-ceder-cgt-capital-humano-fmi-obras-sociales.html",
+  "https://cholilaonline.ar/2026/12/dolar-hoy-29-diciembre-oficial-blue-tipos-de-cambio.html",
+  "https://cholilaonline.ar/2026/12/musica-alta-en-trelew-que-multas-aplican-y-como-denunciar-ya.html"
+ ]
+}
