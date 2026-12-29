@@ -77,6 +77,35 @@
  ],
  "notas": [
   {
+   "id": "trelew-intento-robo-bicicleta-centro",
+   "fecha": "2026-12-29T07:06:42-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: detuvieron a un joven de 19 años que intentó robar una bicicleta con un cuchillo en el centro",
+   "bajada": "El hecho ocurrió cerca de la medianoche del domingo, a metros del Palacio Municipal. La Policía secuestró un arma blanca.",
+   "cuerpo": [
+    "Un joven de 21 años, empleado de comercio, fue amenazado con un cuchillo cuando intentaron quitarle la bicicleta en pleno centro de Trelew. Ocurrió cerca de la medianoche del domingo, en inmediaciones del pasaje Floridita y 25 de Mayo, a metros de un banco y a una cuadra del Palacio Municipal.",
+    "Según la Policía, el presunto agresor, un muchacho de 19 años con antecedentes, fue detenido a los pocos metros por una recorrida policial. Le secuestraron un arma blanca de medianas dimensiones. La víctima se habría resistido al robo pese a que le exhibieron el cuchillo."
+   ],
+   "arte": "ciudad",
+   "tema": "Policiales Trelew"
+  },
+  {
+   "id": "trelew-alumbrado-publico-4-km",
+   "fecha": "2026-12-29T07:06:41-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew suma más de 4 kilómetros de alumbrado público renovado en Tiro Federal, Bonorino y la Ruta 7",
+   "bajada": "La Gerencia de Energía de la Cooperativa Eléctrica de Trelew terminó trabajos de renovación lumínica en varios barrios y sobre la Ruta 7.",
+   "cuerpo": [
+    "La Cooperativa Eléctrica de Trelew ejecutó más de 4 kilómetros de renovación del alumbrado público. En el barrio Tiro Federal, las obras se hicieron sobre la calle Crucero General Belgrano, entre Lezana y avenida Eva Perón, y en las calles Tello, Formosa, Aconcagua y Fitz Roy.",
+    "También se iluminó la calle Capitán Murga, en el tramo entre Oris de Roa y el puente Stephen James. En el barrio Bonorino, los trabajos alcanzaron la calle Nahuelpan, desde Bonorino hasta Alfredo García, y esta última entre Nahuelpan y la Ruta 3.",
+    "Por último, se renovó la iluminación de la Ruta 7, en el tramo que va de la avenida Yrigoyen a Mitre, pasando la Escuela Nueva."
+   ],
+   "arte": "noche",
+   "tema": "Servicios Trelew"
+  },
+  {
    "id": "rotary-antu-rcp-ejercito-salvacion-trelew",
    "fecha": "2026-12-29T06:06:37-03:00",
    "sec": "ultimas",
@@ -1338,36 +1367,6 @@
    ],
    "arte": "ruta",
    "tema": "Alerta por viento"
-  },
-  {
-   "id": "peninsula-valdes-5500-visitantes-compra-online",
-   "fecha": "2026-12-28T13:07:16-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Unas 5.500 personas ingresaron a Península Valdés en el fin de semana de Navidad",
-   "bajada": "La gerente del área protegida estimó el movimiento del fin de semana y recordó que el acceso se paga solo en forma electrónica, con una modalidad de segundo ingreso gratuito.",
-   "cuerpo": [
-    "María Eugenia Vall, gerente general de la Administración del Área Natural Protegida Península Valdés, estimó que unas 5.500 personas visitaron el lugar durante el fin de semana de Navidad, con mayor afluencia el domingo. Para ordenar el ingreso se trabajó con las instituciones que intervienen en el territorio, con apoyo de la Provincia y del cuerpo de Guardafauna.",
-    "Vall explicó que desde septiembre el cobro es exclusivamente electrónico y que ya no se recibe efectivo en el puesto El Desempeño. Quien compra el ticket por la web carga sus datos, recibe un comprobante y lo presenta en el acceso, donde se le facilita el paso para evitar la fila.",
-    "La novedad es la modalidad \"Doble Día\": quienes compren el boleto online podrán ingresar una segunda vez a la Península, sin costo, dentro de una semana. El beneficio no alcanza a quienes paguen en el puesto.",
-    "La funcionaria pidió a quienes aún no compraron el pase que se conecten con el celular minutos antes de llegar a El Desempeño, para agilizar el pago cuando se genere el código QR. A los turistas que llegan sin información se los deriva al puesto del Istmo, donde reciben orientación para su estadía."
-   ],
-   "arte": "mar",
-   "tema": "Península Valdés"
-  },
-  {
-   "id": "madryn-autoridades-de-mesa-municipales-2027",
-   "fecha": "2026-12-28T12:07:42-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn abre la inscripción voluntaria para autoridades de mesa de las municipales del 21 de marzo",
-   "bajada": "El registro estará habilitado hasta el 22 de enero y se completa con un código QR difundido por el Tribunal Electoral Municipal.",
-   "cuerpo": [
-    "El Tribunal Electoral Municipal de Puerto Madryn lanzó la convocatoria para quienes quieran desempeñarse como autoridades de mesa en las elecciones municipales previstas para el 21 de marzo de 2027. El registro voluntario está habilitado desde el 9 de diciembre de 2026 y hasta el 22 de enero de 2027.",
-    "La propuesta está dirigida a vecinas y vecinos interesados en participar del proceso electoral y colaborar con el desarrollo de los comicios. Para anotarse hay que escanear el código QR que difundió el Tribunal Electoral Municipal, que da acceso al registro."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
