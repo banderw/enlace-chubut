@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "caneo-gen-formula-gobernacion",
+   "fecha": "2026-12-29T02:07:16-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Caneo definirá este miércoles quién lo acompañará en la fórmula del GEN para la Gobernación",
+   "bajada": "El precandidato dijo que la mesa directiva y los sectores radicales del espacio analizarán el nombre antes del vencimiento de los plazos partidarios del 30 de diciembre.",
+   "cuerpo": [
+    "Gabriel Caneo, precandidato a gobernador por el GEN, anticipó que este miércoles podría quedar definido quién lo acompañará en la fórmula para las elecciones provinciales del 21 de marzo de 2027. La decisión será analizada por la mesa directiva del partido junto con los sectores del radicalismo que integran el espacio.",
+    "Entre las alternativas para la representación territorial, mencionó a dirigentes de Comodoro Rivadavia, Esquel y Puerto Madryn. También indicó que la intención del GEN es presentar candidatos en la mayor cantidad posible de localidades de Chubut.",
+    "Explicó que en algunos distritos participarán junto a partidos vecinales y en otros competirán con listas propias. En Trelew, sostuvo que la propuesta es presentar una candidatura sin alianzas con otras fuerzas.",
+    "Sobre las listas de diputados provinciales, afirmó que están trabajando en los nombres y que el armado todavía está en proceso. Vinculó la definición de las candidaturas con el vencimiento de los plazos partidarios previstos para el 30 de diciembre."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "punto-limpio-movil-fin-de-ano",
+   "fecha": "2026-12-29T02:07:15-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "El Punto Limpio Móvil recorrerá Gaiman, Playa Unión y Trelew en la semana de Año Nuevo",
+   "bajada": "El servicio del consorcio GIRSU VIRCh-Valdés recibirá residuos reciclables, electrónicos y pilas el 30 y 31 de diciembre y el 2 de enero.",
+   "cuerpo": [
+    "El Punto Limpio Móvil del consorcio GIRSU VIRCh-Valdés recibirá residuos sólidos reciclables, aparatos eléctricos y electrónicos (RAEE) y pilas durante la semana de Año Nuevo.",
+    "El miércoles 30 de diciembre estará en la Plaza Roca de Gaiman, sobre la avenida Eugenio Tello, de 16 a 20. El jueves 31, en Playa Unión, atenderá de 9 a 13 en la avenida Juan Manuel de Rosas al 200, frente a la estación de Fotobiología.",
+    "Luego del feriado del viernes 1 de enero, el servicio retomará su actividad habitual el sábado 2, de 9 a 13, en calle 9 de Julio, casi Ramón y Cajal, en Trelew.",
+    "Los vecinos pueden acercar plásticos, metales, vidrios, papel, cartón, RAEE y pilas, y a cambio reciben compost elaborado en las plantas de separación, útil para parques y jardines."
+   ],
+   "arte": "valle",
+   "tema": "Residuos"
+  },
+  {
    "id": "punto-verde-integral-comodoro-1-enero",
    "fecha": "2026-12-29T01:06:51-03:00",
    "sec": "cuenca",
@@ -1339,36 +1371,6 @@
    ],
    "arte": "noche",
    "tema": "Alumbrado público"
-  },
-  {
-   "id": "comodoro-dos-incendios-zona-norte",
-   "fecha": "2026-12-28T09:06:50-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Dos incendios simultáneos en la zona norte de Comodoro durante el temporal de viento",
-   "bajada": "Bomberos contuvieron dos focos en Kilómetro 8 y Kilómetro 5, en una mañana marcada por las fuertes ráfagas.",
-   "cuerpo": [
-    "Dos incendios se declararon la mañana de este lunes en la zona norte de Comodoro Rivadavia, en una jornada de temporal de viento.",
-    "El primero se produjo en una propiedad sobre la salida de la Ruta Provincial 1, en Kilómetro 8, poco antes del puente hacia Caleta Córdova. Las llamas alcanzaron un sector de tamariscos y superaron los tres metros de altura. Tres dotaciones del Destacamento 2 de Bomberos trabajaron para evitar que el fuego llegara a una propiedad cercana y luego lo contuvieron por completo.",
-    "Casi al mismo tiempo se desató otro foco en Kilómetro 5, cerca del tendido de alta tensión ubicado detrás de la cancha del Club Ferrocarriles del Estado, que fue controlado por bomberos del Destacamento Laprida. En ese sector ya había ocurrido un incendio la semana pasada, vinculado con un presunto intento de robo de cables."
-   ],
-   "arte": "humo",
-   "tema": "Incendios"
-  },
-  {
-   "id": "junta-vecinal-nueva-chubut-enero",
-   "fecha": "2026-12-28T08:06:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "La Junta Vecinal del barrio Nueva Chubut retoma la atención el martes 5 de enero",
-   "bajada": "La comisión continuará en enero con la recopilación de copias de DNI para el proyecto de gas, que se presentaría a principios de febrero.",
-   "cuerpo": [
-    "Integrantes de la Junta Vecinal del barrio Nueva Chubut, de Puerto Madryn, informaron que el martes pasado fue el último día de atención del año en el Centro Integral Municipal y que volverán a atender el martes 5 de enero.",
-    "Durante todo enero seguirán juntando fotocopias de DNI para el proyecto de gas, con el objetivo de presentar la documentación a principios de febrero. Además, a partir de enero se actualizarán los valores de las mensuras de parcelas y cambiará la modalidad de contratación; esas gestiones deberán hacerse directamente con la empresa Terrenum.",
-    "\"Agradecemos a los vecinos y referentes de manzana por el acompañamiento, el compromiso y el trabajo compartido durante el año\", señalaron desde la junta."
-   ],
-   "arte": "ciudad",
-   "tema": "Barrios"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
