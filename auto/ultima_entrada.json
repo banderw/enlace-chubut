@@ -1,101 +1,101 @@
 {
  "notas": [
   {
-   "id": "ruta-40-habilitan-23-km-facundo-los-tamariscos",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Obras viales",
-   "lugar": "lead",
-   "titulo": "Ruta 40: habilitan 23 kilómetros reparados entre Los Tamariscos y Facundo",
-   "bajada": "El Gobierno del Chubut abrió al tránsito el primer tramo de la reparación integral y seguirá con los 19 kilómetros restantes.",
+   "id": "trelew-recoleccion-residuos-anio-nuevo",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Año Nuevo",
+   "titulo": "Trelew: cómo será la recolección de residuos el 31 de diciembre y el 1 de enero",
+   "bajada": "El 31 el turno noche se adelanta y empieza a las 12; el 1 de enero no habrá servicio.",
    "cuerpo": [
-    "El Gobierno del Chubut habilitó el tránsito en los primeros 23 kilómetros de la obra de reparación integral de la Ruta Nacional 40 entre Los Tamariscos y Facundo. En total, el proyecto recuperará 42 kilómetros de calzada con fondos provinciales, dentro del Plan Galina.",
-    "Los trabajos incluyeron retirar el pavimento deteriorado, recuperar la base y colocar una capa de 15 centímetros de material granular anticongelante, banquinas incluidas. Después se aplicaron productos asfálticos y se colocó una carpeta asfáltica de cinco centímetros, además de carteles y demarcación horizontal.",
-    "Con esta habilitación, la provincia continuará con las mismas tareas en los 19 kilómetros que faltan. La obra demanda una inversión de $22.352.621.868 y se enmarca en el acuerdo gestionado por el gobernador Ignacio Torres, que permite cancelar deuda con la Nación mediante obras en rutas nacionales."
+    "La Municipalidad de Trelew, a través del Organismo Municipal Regulador de Servicios Públicos (OMRESP), informó el cronograma de recolección para las fiestas de fin de año.",
+    "El jueves 31 de diciembre el turno mañana funcionará con normalidad y el turno noche comenzará a las 12 horas, hasta terminar el recorrido. El viernes 1 de enero no habrá recolección y el sábado 2 el servicio se retomará con normalidad. Los recorridos de residuos húmedos y secos estarán cubiertos con este cronograma especial.",
+    "Además, el sábado 2 de enero de 9 a 13 el Punto Limpio Móvil del consorcio GIRSU VIRCh-Valdés estará en calle 9 de Julio, casi Ramón y Cajal. Allí se reciben plásticos, metales, vidrios, papel, cartón, residuos electrónicos y pilas, y a cambio los vecinos se llevan compost para parques y jardines."
    ],
-   "foto": "ruta",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/ruta-40-chubut-habilitan-23-km-facundo-los-tamariscos-restan-19.html"
+   "foto": "limpieza",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429640/magazine/cronograma_especial_de_recoleccion_de_residuos_para_ano_nuevo"
   },
   {
-   "id": "intento-asalto-tiroteo-avenida-polonia-comodoro",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales Comodoro",
-   "lugar": "lado",
-   "titulo": "Comodoro: intentaron asaltar una agencia de cobros y hubo disparos en avenida Polonia",
-   "bajada": "El hecho ocurrió a plena luz del día en el barrio Pueyrredón; los autores escaparon y la Policía los busca.",
+   "id": "orcas-puerto-piramides-loberia",
+   "sec": "turismo",
+   "ciudad": "Puerto Pirámides",
+   "tema": "Península Valdés",
+   "titulo": "Una manada de orcas pasó frente a la lobería de Puerto Pirámides ante la mirada de turistas",
+   "bajada": "El avistaje se dio el domingo, aprovechando una marea extraordinaria, mientras un grupo recorría la zona en lancha.",
    "cuerpo": [
-    "Un intento de asalto a una agencia de cobros y envío de dinero ubicada en avenida Polonia al 600, en el barrio Pueyrredón de Comodoro Rivadavia, terminó con disparos de arma de fuego cerca de las 9 de este martes. Según los primeros datos, habrían participado cuatro personas, que huyeron inmediatamente.",
-    "Intervinieron la Comisaría Seccional Tercera y la División Policial de Investigaciones, junto con el ministro de Seguridad, Héctor Iturrioz. Minutos después se desplegó un operativo en el barrio San Cayetano, donde habría sido localizado el vehículo utilizado.",
-    "Hasta el momento no se informaron personas heridas y continúan las tareas de rastrillaje para identificar y ubicar a los sospechosos."
+    "Un grupo de orcas se acercó el domingo a Puerto Pirámides y pasó frente a la lobería, aprovechando la marea extraordinaria.",
+    "Un grupo de turistas que recorría la zona en lancha fue testigo del momento, una escena que se vio de cerca y que muy pocas veces se da en el mundo."
+   ],
+   "foto": "lobomarino",
+   "arte": "mar",
+   "origen": "https://www.diariojornada.com.ar/429637/magazine/impactante_aparicion_de_una_manada_de_orcas"
+  },
+  {
+   "id": "ruta-7-choque-patrullero-rawson",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Policiales",
+   "titulo": "Rawson: choque frontal entre un patrullero y un auto en el ingreso por la Ruta 7",
+   "bajada": "Dos policías habrían sido trasladadas al hospital; el tránsito estuvo momentáneamente interrumpido.",
+   "cuerpo": [
+    "Un patrullero y un Chevrolet Aveo chocaron de frente este lunes en la Ruta 7, a la entrada de Rawson, entre la planta de Canal 7 y el vivero Brisa de Mar.",
+    "Bomberos Voluntarios de Rawson, la Policía y Criminalística trabajaron en el lugar y se dispuso un corte momentáneo del tránsito. Se pidió a los conductores circular con precaución.",
+    "Según la información preliminar, dos empleadas policiales habrían sido llevadas al hospital, mientras que el conductor del otro vehículo no tendría lesiones. Hasta el momento no se informaron las causas del choque ni el estado de salud de los involucrados."
    ],
    "foto": "policia",
-   "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429631/policiales/violento_intento_de_asalto_y_tiroteo_en_un_local_de_pago"
-  },
-  {
-   "id": "trelew-haberes-diciembre-6-enero",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Salarios municipales",
-   "titulo": "Trelew depositará los haberes de diciembre el 6 de enero",
-   "bajada": "Los municipales podrán cobrar desde el jueves 7 de enero en el Banco del Chubut.",
-   "cuerpo": [
-    "La Municipalidad de Trelew depositará el miércoles 6 de enero los haberes de diciembre para todos los empleados municipales. Los salarios estarán disponibles desde el jueves 7, a través de las cuentas del Banco del Chubut.",
-    "Desde el Municipio señalaron que se mantiene el cronograma salarial, lo que da previsibilidad a los trabajadores sobre la fecha de cobro."
-   ],
-   "foto": "banco",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-29-10-24-0-el-municipio-de-trelew-anuncio-el-pago-de-haberes-de-diciembre-para-sus-trabajadores"
-  },
-  {
-   "id": "ano-nuevo-controles-rutas-chubut-100-agentes",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Año Nuevo",
-   "titulo": "Año Nuevo: cerca de 100 agentes controlarán rutas y accesos turísticos de Chubut",
-   "bajada": "El operativo repetirá el esquema de Navidad, con cambios en puntos y horarios, y pondrá el foco en el acceso a Puerto Pirámides.",
-   "cuerpo": [
-    "Cerca de 100 policías y preventores saldrán a las rutas de Chubut durante los festejos de Año Nuevo, con controles en accesos turísticos, localidades de la costa y la cordillera. El objetivo es prevenir siniestros viales y detectar a quienes conducen bajo los efectos del alcohol.",
-    "El subsecretario de Seguridad Vial, Alfredo Vargas, explicó que se aplicará el esquema de Nochebuena y Navidad, pero con modificaciones en la ubicación y los horarios de los puestos, para que los conductores no puedan anticiparlos. Hay puntos previstos en Puerto Pirámides, Puerto Madryn, Playa Unión, Trelew, Comodoro Rivadavia, la Comarca Andina, Esquel y otras localidades con delegaciones.",
-    "En Puerto Pirámides los controles se concentrarán en el ingreso a la localidad, y no en la salida de Puerto Madryn ni en tramos intermedios, como se evaluó al principio. Vargas aclaró que Seguridad Vial no prevé fijar un límite de vehículos para ingresar."
-   ],
-   "foto": "transito",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
    "arte": "ruta",
-   "origen": "https://canal12web.com/ano-nuevo-chubut-desplegara-cerca-de-100-agentes-en-rutas-y-accesos-turisticos-para-reforzar-los-controles/"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-11-26-0-accidente-en-la-ruta-7-hay-un-patrullero-involucrado-y-dos-policias-trasladadas-al-hospital"
   },
   {
-   "id": "camionero-contramano-comodoro-demorado",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales Comodoro",
-   "titulo": "Comodoro: demoraron a un camionero que circulaba en contramano por avenida Rivadavia",
-   "bajada": "El hombre, de 37 años, fue interceptado de madrugada; el camión fue secuestrado.",
+   "id": "frias-respaldo-treffinger-lla",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "Maira Frías respaldó a Treffinger tras su ruptura con la conducción nacional de La Libertad Avanza",
+   "bajada": "La diputada nacional elogió al titular del espacio en Chubut y marcó distancia de la \"vieja política\".",
    "cuerpo": [
-    "Un hombre de 37 años fue demorado de madrugada en Comodoro Rivadavia, luego de que lo vieran circular en contramano y con maniobras peligrosas a bordo de un camión por la avenida Rivadavia. Fue interceptado en Chaco y Saavedra y el vehículo quedó secuestrado.",
-    "El propietario del camión confirmó que el demorado era su empleado y que lo había usado sin autorización. Por disposición de la jueza de Paz, fue llevado al hospital para un examen médico y un dosaje, ya que en el lugar no se pudo hacer el test de alcoholemia por falta de alcoholímetros, y recuperó la libertad antes de cumplir las ocho horas de demora."
+    "La diputada nacional Maira Frías salió a respaldar públicamente a César Treffinger, luego de que este difundiera una carta en la que denunció presiones de la conducción nacional de La Libertad Avanza y apuntó contra Javier y Karina Milei.",
+    "En un mensaje en X, Frías escribió que \"personas como César son un tesoro difícil de hallar en política\" y sostuvo que \"hay principios que no se negocian, valores que no vamos a traicionar y límites que no vamos a cruzar\".",
+    "También afirmó que \"el futuro de Chubut no es de la mano de la vieja política que ya nos demostró que no tiene nada para darnos\" y cerró con un \"te felicito y acompaño\" dirigido a Treffinger.",
+    "Treffinger había contado que le pidieron acompañar al gobernador Ignacio Torres y desistir de una candidatura propia en 2027, a cambio de una candidatura a senador nacional y otros espacios, algo que consideró un límite que no estaba dispuesto a cruzar."
    ],
-   "foto": "transito",
+   "foto": "legislatura",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/maira-frias-salio-en-respaldo-de-cesar-treffinger-tras-la-fuerte-ruptura-con-javier-y-karina-milei/"
+  },
+  {
+   "id": "esquel-ciclista-atropellado-peron-almafuerte",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "tema": "Policiales",
+   "titulo": "Esquel: un ciclista de unos 50 años está grave tras ser atropellado en avenida Perón y Almafuerte",
+   "bajada": "Permanece internado con un hematoma cerebral y evalúan operarlo; ambos conductores dieron positivo en alcoholemia.",
+   "cuerpo": [
+    "Un ciclista de unos 50 años permanece internado en estado grave en el Hospital Zonal de Esquel, luego de ser atropellado el domingo por la noche en la intersección de avenida Perón y calle Almafuerte.",
+    "El hombre fue embestido por un Renault 9 blanco que circulaba por Almafuerte, cuando intentaba cruzar la avenida. Cayó, se golpeó la cabeza contra el pavimento y perdió el conocimiento. Una ambulancia lo llevó de urgencia al hospital, donde evalúan operarlo por el hematoma cerebral.",
+    "La comisaria Carolina Pauli confirmó que sigue internado. Los controles de la Agencia Provincial de Seguridad Vial indicaron que el ciclista tenía 1,83 gramos de alcohol por litro de sangre y que la conductora del auto registró 0,13 g/l.",
+    "Las autoridades continúan con las diligencias para establecer cómo ocurrió el siniestro y determinar responsabilidades."
+   ],
+   "foto": "ambulancia",
    "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/429634/policiales/demoraron_a_un_camionero_borracho_y_en_contramano"
+   "origen": "https://canal12web.com/atropellaron-a-un-ciclista-en-esquel-tenia-183-de-alcohol-en-sangre-y-la-conductora-tambien-dio-positivo/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429633/economia/la_municipalidad_anuncio_el_pago_de_haberes_para_la_proxima_semana",
-  "https://www.diariojornada.com.ar/429632/policiales/perdio_el_control_y_volco_sobre_el_carril_contrario_en_la_ruta_3",
-  "https://www.opisantacruz.com.ar/2026/12/29/investigan-la-muerte-de-un-joven-detenido-en-comodoro-rivadavia/",
-  "https://www.elchubut.com.ar/policiales/2026-12-29-10-42-0-tiroteo-en-comodoro-intentaron-robar-una-reconocida-casa-de-cambio",
-  "https://www.elchubut.com.ar/esquel/2026-12-29-10-1-0-el-municipio-construira-un-nuevo-puente-sobre-el-arroyo-sobre-la-calle-gobernador-tello",
-  "https://www.elchubut.com.ar/policiales/2026-12-29-10-12-0-conmocion-en-la-patagonia-una-conocida-cantante-murio-con-su-hija-y-su-nieto-en-un-incendio",
-  "https://www.eldiarioweb.com/2026/12/abriran-inscripciones-para-talleres-culturales-de-verano-en-puerto-madryn/",
-  "https://canal12web.com/tragedia-en-rawson-bomberos-encontraron-el-cuerpo-del-hombre-mientras-combatian-el-incendio-en-chacra-8/",
-  "https://canal12web.com/la-justicia-no-lo-veia-como-casos-importantes-que-busca-cambiar-la-nueva-ley-de-vandalismo-rural/",
-  "https://canal12web.com/servicoop-activo-un-nuevo-corte-de-agua-y-la-zona-2-estara-sin-servicio-hasta-la-medianoche/",
-  "https://cholilaonline.ar/2026/12/la-municipalidad-de-trelew-depositara-el-6-de-enero-los-haberes-municipales.html",
-  "https://cholilaonline.ar/2026/12/fuerte-mensaje-de-la-iglesia-a-milei-piden-dialogo-y-menos-pelea.html",
-  "https://cholilaonline.ar/2026/12/milei-extiende-la-intervencion-del-enacom-hasta-el-2028.html"
+  "https://www.diariojornada.com.ar/429638/policiales/ingresaron_al_sistema_lagunar_y_robaron_el_cerco_perimetral",
+  "https://www.diariojornada.com.ar/429636/magazine/hace_6_anos_iniciaba_la_vacunacion_contra_el_covid",
+  "https://www.elchubut.com.ar/regionales/2026-12-29-11-17-0-avanza-la-obra-en-la-ruta-nacional-40-provincia-habilito-el-transito-en-los-primeros-23-kilometros-reparados",
+  "https://www.elchubut.com.ar/enlasredes/2026-12-29-11-42-0-comienzan-a-promocionar-la-nueva-pelicula-de-guillermo-francella-y-adrian-suar",
+  "https://www.elchubut.com.ar/rawson/2026-12-28-20-27-0-avanza-la-renovacion-de-la-estacion-cloacal-vucetich",
+  "https://canal12web.com/choque-frontal-entre-un-patrullero-y-otro-vehiculo-sobre-ruta-7/",
+  "https://canal12web.com/prefectura-detecto-a-un-pesquero-ruso-dentro-del-mar-argentino-frente-a-chubut/",
+  "https://cholilaonline.ar/2026/12/trelew-recoleccion-residuos-ano-nuevo-31-turno-noche-12-1-sin-servicio.html",
+  "https://cholilaonline.ar/2026/12/fuego-pecom-comodoro-incendio-pastizales-laprida-destacamentos.html",
+  "https://cholilaonline.ar/2026/12/esquel-nuevo-puente-arroyo-calle-tello-fondos-ipa-150-dias.html",
+  "https://cholilaonline.ar/2026/12/alivio-en-las-cuotas-prorrogan-beneficio-clave-a-colegios-privados.html",
+  "https://noticias.chubut.gob.ar/gacetilla/6097"
  ]
 }
