@@ -1,73 +1,117 @@
 {
  "notas": [
   {
-   "id": "ruta-3-comodoro-corte-total-12-enero",
-   "sec": "cuenca",
+   "id": "moreno-perez-campeon-torre-blanca",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Ajedrez",
+   "titulo": "El madrynense Sebastián Moreno Pérez se consagró campeón del Círculo de Ajedrez Torre Blanca",
+   "bajada": "El Maestro FIDE derrotó por 2,5 a 0,5 al campeón vigente, el Maestro Internacional Ariel Tokman, y cerró un 2026 destacado.",
+   "cuerpo": [
+    "El ajedrecista de Puerto Madryn Sebastián Moreno Pérez cerró el año como campeón absoluto del Círculo de Ajedrez Torre Blanca, una de las instituciones más reconocidas del país. El Maestro FIDE, que ya suma dos Normas de Maestro Internacional, se impuso en el match por el título al campeón vigente, Ariel Tokman, por 2,5 a 0,5.",
+    "Para llegar a esa definición ganó el Torneo de Candidatos del club, disputado entre el 3 y el 14 de diciembre con formato de eliminación directa. Participaron un Gran Maestro, dos Maestros Internacionales y jugadores de Primera Categoría. Moreno Pérez entró en cuartos de final y avanzó sin perder hasta quedarse con el derecho a retar a Tokman.",
+    "El match por el campeonato se jugó los días 17 y 21 de diciembre, a cuatro partidas y con un ritmo de 30 minutos más 30 segundos de incremento por jugada. Torre Blanca lo recibió el 2 de enero de 2020 y es la institución donde se formaron figuras como Faustino Oro y Alan Pichot.",
+    "El título fue el broche de una temporada en la que además consiguió su segunda Norma de Maestro Internacional."
+   ],
+   "foto": "reunion",
+   "arte": "ciudad",
+   "origen": "https://www.diariojornada.com.ar/429612/deportes/de_puerto_madryn_a_lo_mas_alto_del_ajedrez_argentino_moreno_perez_cerro_un_ano_inolvidable"
+  },
+  {
+   "id": "trelew-descuento-inmobiliario-productores-online",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "tema": "Trelew productores",
+   "titulo": "Trelew habilitó el trámite online para el 50% de descuento en el Inmobiliario de predios productivos",
+   "bajada": "El beneficio ya existía, pero este año la inscripción se digitalizó para que los productores no tengan que ir a las oficinas municipales.",
+   "cuerpo": [
+    "La Municipalidad de Trelew habilitó la inscripción digital para acceder a un 50% de descuento en el Impuesto Inmobiliario de predios productivos. Alcanza a actividades ganaderas, forrajeras, hortícolas, frutícolas y avícolas.",
+    "Lara Mac Donell, coordinadora de Producción, explicó que el descuento ya existía, pero que este año se decidió modernizar el procedimiento para llegar a más productores, de manera más rápida y eficiente.",
+    "Para obtenerlo hay que desarrollar una actividad productiva y tener al día el impuesto del inmueble. Se recomienda tener a mano la última factura del Inmobiliario al completar la declaración jurada online, porque sirve para las verificaciones catastrales y el control de deudas.",
+    "Quienes tengan dificultades con el formulario pueden pedir asesoramiento personalizado en el área municipal."
+   ],
+   "foto": "chacra",
+   "arte": "valle",
+   "origen": "https://canal12web.com/como-tramitar-online-el-50-de-descuento-inmobiliario-para-productores-de-trelew/"
+  },
+  {
+   "id": "peninsula-valdes-entradas-online-verano",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Península Valdés",
+   "titulo": "Península Valdés: recomiendan comprar la entrada por internet para entrar más rápido en verano",
+   "bajada": "El ticket es nominal, se usa hasta siete días después de la fecha elegida y la compra anticipada facilita el beneficio del doble día.",
+   "cuerpo": [
+    "La administración del Área Natural Protegida Península Valdés recomienda comprar las entradas por internet antes de viajar, para agilizar el ingreso en los días y horarios de mayor concurrencia del verano.",
+    "La compra se hace en el sitio oficial. Con los datos completados, el visitante recibe un código QR o un número de compra que debe presentar en el puesto de control. El ticket es nominal y la fecha elegida no limita su uso: se puede usar dentro de los siete días posteriores, algo útil si el clima o un imprevisto cambian los planes.",
+    "La compra anticipada también facilita el «doble día», que permite volver una segunda vez sin pagar otra entrada, siempre que se use el mismo ticket dentro del plazo.",
+    "María Eugenia Vall, gerente general del área protegida, explicó que en verano llegan sobre todo visitantes de Chubut y localidades cercanas, con más movimiento los fines de semana. Recomendó planificar el horario de llegada y pasar por el Centro de Visitantes para recibir orientación sobre los recorridos."
+   ],
+   "foto": "ballena",
+   "arte": "playa",
+   "origen": "https://canal12web.com/peninsula-valdes-recomiendan-comprar-las-entradas-por-internet-para-agilizar-el-ingreso-en-verano/"
+  },
+  {
+   "id": "prefectura-pesquero-ruso-golfo-san-jorge",
+   "sec": "ultimas",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Ruta 3 Comodoro",
-   "lugar": "lead",
-   "titulo": "Ruta 3 en Comodoro: corte total desde el 12 de enero por las obras del Sistema Modular",
-   "bajada": "El tránsito quedará interrumpido entre la calle Antártida Argentina y el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán; el transporte pesado deberá desviarse por la Ruta Provincial 37.",
+   "tema": "Pesca",
+   "titulo": "Prefectura detectó un pesquero ruso con maniobras de arrastre en la zona económica exclusiva, a la altura del Golfo San Jorge",
+   "bajada": "El arrastrero Novaya Zemlya, de 70 metros, estuvo unos 15 minutos dentro de aguas argentinas la mañana del 28 de diciembre.",
    "cuerpo": [
-    "El Gobierno del Chubut dispuso un corte total del tránsito sobre la Ruta Nacional 3 en Comodoro Rivadavia a partir del martes 12 de enero de 2027. La interrupción abarcará el tramo que va desde la calle Antártida Argentina hasta el inicio de Juan Martín de Pueyrredón y Fray Luis Beltrán.",
-    "Mientras dure el cierre, los camiones pesados que circulen en sentido norte y sur tendrán que desviarse de manera obligatoria por la Ruta Provincial 37. Los trabajos integran las obras del Sistema Modular dentro del Plan Galina y están a cargo de la Secretaría de Infraestructura, Energía y Planificación junto con la Administración de Vialidad Provincial.",
-    "El plan incluye reparación de losas y baches, fresado y repavimentación, eliminación preventiva del ahuellamiento, recambio de barandas de seguridad, limpieza de alcantarillas y hormigonado.",
-    "Además, habrá cortes parciales y temporales en tres frentes: fresado y carpeta asfáltica entre Fray Luis Beltrán y el Km 4, la reparación integral de una alcantarilla en el intercambiador del Km 4, y el fresado con asfalto en caliente entre la calle Antártida Argentina y la estación de servicio Eureka. El parte oficial no informa la fecha de reapertura ni el presupuesto de la obra."
+    "La Prefectura Naval Argentina identificó al arrastrero de bandera rusa Novaya Zemlya, de 70 metros de eslora, cuando ingresó a la Zona Económica Exclusiva Argentina a la altura del Golfo San Jorge, durante la mañana del 28 de diciembre.",
+    "El Sistema Guardacostas detectó una incursión de unos 15 minutos, con un recorrido de más de 1,14 millas náuticas a 4,7 nudos de promedio. Según el análisis de la trayectoria, los parámetros son compatibles con maniobras de pesca por arrastre.",
+    "El buque no reportó emergencias ni pidió resguardo meteorológico, y no había alertas adversas en el sector. La Policía Auxiliar Pesquera labró el informe por presunta infracción a la Ley 24.922 del Régimen Federal de Pesca."
    ],
-   "foto": "ruta",
-   "arte": "ruta",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/28/asi-seran-los-cortes-y-desvios-sobre-la-ruta-3-en-comodoro-rivadavia/"
+   "foto": "pesca",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/sistema-guardacostas-pesquero-ruso-maniobras-mar-argentino.html"
   },
   {
-   "id": "germinal-cancha-hockey-propia-2027",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Germinal",
-   "titulo": "Germinal presentó otra vez el proyecto de una cancha de hockey propia para 2027",
-   "bajada": "El club de Rawson pidió al área de Deportes un campo de césped sintético sin techo, con el respaldo de la Asociación de Hockey y de los presidentes de los clubes que la integran.",
+   "id": "pami-validacion-electronica-farmacias-2027",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "PAMI",
+   "titulo": "PAMI: desde enero se valida con DNI el retiro de medicamentos en farmacias",
+   "bajada": "El sistema electrónico reemplazará de forma gradual a los troqueles; convivirá con el circuito en papel hasta el 30 de junio de 2027.",
    "cuerpo": [
-    "Germinal cierra el año con proyectos de infraestructura: el futuro césped sintético del predio Jano Campo y la renovación del piso del estadio de básquet. La asignatura pendiente es la cancha propia de hockey, que su presidente, Alejandro Yaniez, quiere resolver.",
-    "Yaniez presentó nuevamente el pedido ante el área de Deportes, esta vez acompañado por la Asociación de Hockey y los presidentes de los clubes que la integran. \"Hoy presentamos el pedido nuevamente, esta vez con un plus, con algo distinto, que no había ocurrido en gestiones anteriores\", explicó.",
-    "El dirigente destacó los resultados de la disciplina aun sin cancha propia: las damas llegaron a la final, los caballeros salieron tricampeones, hay seis jugadores en el programa de talentos de la Confederación Argentina de Hockey y dos Leoncitos seleccionados.",
-    "\"Creo que para el 2027 están dadas las posibilidades de que pueda dejar de ser una promesa para convertirse en una realidad\", afirmó."
+    "Desde el 1 de enero de 2027, el retiro de medicamentos de afiliados a PAMI entra en una nueva etapa con un sistema de validación electrónica que busca reemplazar de forma progresiva los troqueles físicos y los comprobantes impresos. Lo dispone la Resolución 638/2026 del Ministerio de Salud de la Nación.",
+    "La norma prevé una transición: el circuito tradicional y la validación electrónica funcionarán en paralelo hasta el 30 de junio de 2027, y las farmacias podrán seguir usando comprobantes físicos mientras adecuan sus sistemas.",
+    "En cada entrega, el farmacéutico deberá registrar el DNI de quien retira, aunque no sea el titular, de modo que un familiar o tercero autorizado puede buscar los remedios aportando su documento.",
+    "No será obligatorio tener celular ni la aplicación Mi PAMI, y las farmacias no pueden negar la atención por no mostrar una credencial digital. Los descuentos vigentes no cambian."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429610/deportes/germinal_apunta_a_tener_cancha_de_hockey_propia_en_2027"
+   "foto": "mayores",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/pami-2027-validacion-digital-farmacias-dni-obligatorio-junio.html"
   },
   {
-   "id": "yaniez-futbol-federal-germinal-2027",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Germinal",
-   "titulo": "Yaniez defendió la gestión de AFA y repasó el armado de Germinal para 2027",
-   "bajada": "El presidente del club de Rawson, también asambleísta de AFA, aseguró que este es \"el fútbol más federal de la historia\" y destacó los cinco representantes patagónicos en las categorías de AFA.",
+   "id": "indec-supermercados-octubre-2026",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "Consumo",
+   "titulo": "Las ventas en supermercados cayeron 2,2% interanual en octubre, según el INDEC",
+   "bajada": "En la comparación con septiembre subieron 0,6%, y se cortaron cuatro meses seguidos de bajas mensuales.",
    "cuerpo": [
-    "Alejandro Yaniez, presidente de Germinal y asambleísta de AFA, defendió el proceso de federalización que lleva adelante la actual conducción de la Asociación del Fútbol Argentino. \"No tengo ninguna duda de que es el fútbol más federal de la historia\", afirmó.",
-    "Para el dirigente, federalizar no es solo participar sino también tener exposición: dijo que a los grandes poderes económicos y a la televisión no les interesa transmitir a Germinal, Deportivo Madryn o Rincón, sino a los clubes de mayor público. También respaldó la gestión de Claudio Tapia y Pablo Toviggino y comparó la atención actual del Consejo Federal con la de épocas anteriores.",
-    "Yaniez remarcó que para 2027 la Patagonia tendrá cinco representantes en las categorías de AFA: Deportivo Madryn en Primera División, Cipolletti en la Primera Nacional, y Germinal, Guillermo Brown y Deportivo Rincón en el Federal A."
+    "Las ventas en supermercados cayeron 2,2% interanual en octubre de 2026, pero subieron 0,6% frente a septiembre y cortaron cuatro meses consecutivos de caídas intermensuales, informó el INDEC.",
+    "En los autoservicios mayoristas las ventas bajaron 4,9% interanual y 0,7% respecto de septiembre. En los shoppings, en cambio, subieron 8,2% interanual y 2,6% contra el mes anterior.",
+    "Las ventas totales de los supermercados sumaron $2.739.943,3 millones, un 26,2% más en términos nominales, frente a un índice de precios implícitos que avanzó 29,0% en el año y 1,5% respecto de septiembre."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.diariojornada.com.ar/429602/deportes/este_es_el_futbol_argentino_mas_federal_de_la_historia"
+   "foto": "comercio",
+   "arte": "banco",
+   "origen": "https://www.eldiarioweb.com/2026/12/caida-interanual-de-las-ventas-en-supermercados/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429552/policiales/robo_en_domicilio_de_trelew",
-  "https://www.diariojornada.com.ar/429606/deportes/cristiano_ronaldo_fue_elegido_el_mejor_de_la_historia",
-  "https://www.opisantacruz.com.ar/2026/12/28/incendio-en-margen-sur-dejo-tres-victimas-fatales-en-rio-grande/",
-  "https://www.elchubut.com.ar/comodoro-rivadavia/2026-12-28-20-32-0-un-incendio-de-pastizales-en-un-yacimiento-de-pecom-avanza-hacia-la-quinta-de-lopez",
-  "https://www.eldiarioweb.com/2026/12/treffinger-rompe-con-lla/",
-  "https://canal12web.com/planeta-temazcal-vuelve-a-gaiman-con-tres-dias-de-musica-talleres-y-conexion-con-la-naturaleza/",
-  "https://canal12web.com/los-juegos-comunales-cerraron-2026-con-una-amplia-participacion-y-mayor-presencia-en-el-interior-de-chubut/",
-  "https://canal12web.com/como-protegerse-de-aranas-alacranes-y-serpientes-durante-el-verano/",
-  "https://canal12web.com/madryn-totalmente-borracho-choco-un-auto-escapo-por-30-cuadras-y-termino-embistiendo-un-patrullero/",
-  "https://cholilaonline.ar/2026/12/reyes-magos-en-rawson-plaza-central-horarios-actividades.html",
-  "https://cholilaonline.ar/2026/12/mercuria-350000-barriles-brasil-dock-sud-caida-escalante.html",
-  "https://cholilaonline.ar/2026/12/boca-negocia-por-mateo-del-blanco.html",
-  "https://cholilaonline.ar/2026/12/hackeo-a-los-correos-de-defensa.html"
+  "https://www.diariojornada.com.ar/429605/deportes/racing_cerro_su_primera_incorporacion_del_mercado_de_pases",
+  "https://www.diariojornada.com.ar/429598/deportes/un_piloto_de_motogp_provoco_un_accidente_multiple_y_dio_positivo_de_alcoholemia",
+  "https://www.diariojornada.com.ar/429587/deportes/guillermo_barros_schelotto_comenzo_la_pretemporada_con_el_plantel_de_racing",
+  "https://www.eldiarioweb.com/2026/12/la-confianza-en-el-gobierno-cayo-47-en-diciembre/",
+  "https://www.eldiarioweb.com/2026/12/oldelval-obtuvo-el-rigi-para-duplicar-norte/",
+  "https://www.eldiarioweb.com/2026/12/incendio-de-pastizales-en-puerto-madryn/",
+  "https://canal12web.com/puerto-madryn-la-justicia-de-familia-resolvera-una-disputa-de-60-millones-entre-expareja/",
+  "https://canal12web.com/trelew-renovo-mas-de-cuatro-kilometros-de-alumbrado-publico-que-barrios-y-calles-fueron-alcanzados/",
+  "https://cholilaonline.ar/2026/12/causa-rulo-del-dolar-oficial-piden-indagar-a-banqueros-y-famosos.html",
+  "https://cholilaonline.ar/2026/12/amplian-el-pedido-de-juicio-politico-a-milei-por-apoyar-ataque-a-cuba.html"
  ]
 }

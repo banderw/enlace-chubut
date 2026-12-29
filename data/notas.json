@@ -77,6 +77,100 @@
  ],
  "notas": [
   {
+   "id": "indec-supermercados-octubre-2026",
+   "fecha": "2026-12-28T22:06:58-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "titulo": "Las ventas en supermercados cayeron 2,2% interanual en octubre, según el INDEC",
+   "bajada": "En la comparación con septiembre subieron 0,6%, y se cortaron cuatro meses seguidos de bajas mensuales.",
+   "cuerpo": [
+    "Las ventas en supermercados cayeron 2,2% interanual en octubre de 2026, pero subieron 0,6% frente a septiembre y cortaron cuatro meses consecutivos de caídas intermensuales, informó el INDEC.",
+    "En los autoservicios mayoristas las ventas bajaron 4,9% interanual y 0,7% respecto de septiembre. En los shoppings, en cambio, subieron 8,2% interanual y 2,6% contra el mes anterior.",
+    "Las ventas totales de los supermercados sumaron $2.739.943,3 millones, un 26,2% más en términos nominales, frente a un índice de precios implícitos que avanzó 29,0% en el año y 1,5% respecto de septiembre."
+   ],
+   "arte": "banco",
+   "tema": "Consumo"
+  },
+  {
+   "id": "pami-validacion-electronica-farmacias-2027",
+   "fecha": "2026-12-28T22:06:57-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "titulo": "PAMI: desde enero se valida con DNI el retiro de medicamentos en farmacias",
+   "bajada": "El sistema electrónico reemplazará de forma gradual a los troqueles; convivirá con el circuito en papel hasta el 30 de junio de 2027.",
+   "cuerpo": [
+    "Desde el 1 de enero de 2027, el retiro de medicamentos de afiliados a PAMI entra en una nueva etapa con un sistema de validación electrónica que busca reemplazar de forma progresiva los troqueles físicos y los comprobantes impresos. Lo dispone la Resolución 638/2026 del Ministerio de Salud de la Nación.",
+    "La norma prevé una transición: el circuito tradicional y la validación electrónica funcionarán en paralelo hasta el 30 de junio de 2027, y las farmacias podrán seguir usando comprobantes físicos mientras adecuan sus sistemas.",
+    "En cada entrega, el farmacéutico deberá registrar el DNI de quien retira, aunque no sea el titular, de modo que un familiar o tercero autorizado puede buscar los remedios aportando su documento.",
+    "No será obligatorio tener celular ni la aplicación Mi PAMI, y las farmacias no pueden negar la atención por no mostrar una credencial digital. Los descuentos vigentes no cambian."
+   ],
+   "arte": "ciudad",
+   "tema": "PAMI"
+  },
+  {
+   "id": "prefectura-pesquero-ruso-golfo-san-jorge",
+   "fecha": "2026-12-28T22:06:56-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Prefectura detectó un pesquero ruso con maniobras de arrastre en la zona económica exclusiva, a la altura del Golfo San Jorge",
+   "bajada": "El arrastrero Novaya Zemlya, de 70 metros, estuvo unos 15 minutos dentro de aguas argentinas la mañana del 28 de diciembre.",
+   "cuerpo": [
+    "La Prefectura Naval Argentina identificó al arrastrero de bandera rusa Novaya Zemlya, de 70 metros de eslora, cuando ingresó a la Zona Económica Exclusiva Argentina a la altura del Golfo San Jorge, durante la mañana del 28 de diciembre.",
+    "El Sistema Guardacostas detectó una incursión de unos 15 minutos, con un recorrido de más de 1,14 millas náuticas a 4,7 nudos de promedio. Según el análisis de la trayectoria, los parámetros son compatibles con maniobras de pesca por arrastre.",
+    "El buque no reportó emergencias ni pidió resguardo meteorológico, y no había alertas adversas en el sector. La Policía Auxiliar Pesquera labró el informe por presunta infracción a la Ley 24.922 del Régimen Federal de Pesca."
+   ],
+   "arte": "mar",
+   "tema": "Pesca"
+  },
+  {
+   "id": "peninsula-valdes-entradas-online-verano",
+   "fecha": "2026-12-28T22:06:55-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Península Valdés: recomiendan comprar la entrada por internet para entrar más rápido en verano",
+   "bajada": "El ticket es nominal, se usa hasta siete días después de la fecha elegida y la compra anticipada facilita el beneficio del doble día.",
+   "cuerpo": [
+    "La administración del Área Natural Protegida Península Valdés recomienda comprar las entradas por internet antes de viajar, para agilizar el ingreso en los días y horarios de mayor concurrencia del verano.",
+    "La compra se hace en el sitio oficial. Con los datos completados, el visitante recibe un código QR o un número de compra que debe presentar en el puesto de control. El ticket es nominal y la fecha elegida no limita su uso: se puede usar dentro de los siete días posteriores, algo útil si el clima o un imprevisto cambian los planes.",
+    "La compra anticipada también facilita el «doble día», que permite volver una segunda vez sin pagar otra entrada, siempre que se use el mismo ticket dentro del plazo.",
+    "María Eugenia Vall, gerente general del área protegida, explicó que en verano llegan sobre todo visitantes de Chubut y localidades cercanas, con más movimiento los fines de semana. Recomendó planificar el horario de llegada y pasar por el Centro de Visitantes para recibir orientación sobre los recorridos."
+   ],
+   "arte": "playa",
+   "tema": "Península Valdés"
+  },
+  {
+   "id": "trelew-descuento-inmobiliario-productores-online",
+   "fecha": "2026-12-28T22:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Trelew habilitó el trámite online para el 50% de descuento en el Inmobiliario de predios productivos",
+   "bajada": "El beneficio ya existía, pero este año la inscripción se digitalizó para que los productores no tengan que ir a las oficinas municipales.",
+   "cuerpo": [
+    "La Municipalidad de Trelew habilitó la inscripción digital para acceder a un 50% de descuento en el Impuesto Inmobiliario de predios productivos. Alcanza a actividades ganaderas, forrajeras, hortícolas, frutícolas y avícolas.",
+    "Lara Mac Donell, coordinadora de Producción, explicó que el descuento ya existía, pero que este año se decidió modernizar el procedimiento para llegar a más productores, de manera más rápida y eficiente.",
+    "Para obtenerlo hay que desarrollar una actividad productiva y tener al día el impuesto del inmueble. Se recomienda tener a mano la última factura del Inmobiliario al completar la declaración jurada online, porque sirve para las verificaciones catastrales y el control de deudas.",
+    "Quienes tengan dificultades con el formulario pueden pedir asesoramiento personalizado en el área municipal."
+   ],
+   "arte": "valle",
+   "tema": "Trelew productores"
+  },
+  {
+   "id": "moreno-perez-campeon-torre-blanca",
+   "fecha": "2026-12-28T22:06:53-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El madrynense Sebastián Moreno Pérez se consagró campeón del Círculo de Ajedrez Torre Blanca",
+   "bajada": "El Maestro FIDE derrotó por 2,5 a 0,5 al campeón vigente, el Maestro Internacional Ariel Tokman, y cerró un 2026 destacado.",
+   "cuerpo": [
+    "El ajedrecista de Puerto Madryn Sebastián Moreno Pérez cerró el año como campeón absoluto del Círculo de Ajedrez Torre Blanca, una de las instituciones más reconocidas del país. El Maestro FIDE, que ya suma dos Normas de Maestro Internacional, se impuso en el match por el título al campeón vigente, Ariel Tokman, por 2,5 a 0,5.",
+    "Para llegar a esa definición ganó el Torneo de Candidatos del club, disputado entre el 3 y el 14 de diciembre con formato de eliminación directa. Participaron un Gran Maestro, dos Maestros Internacionales y jugadores de Primera Categoría. Moreno Pérez entró en cuartos de final y avanzó sin perder hasta quedarse con el derecho a retar a Tokman.",
+    "El match por el campeonato se jugó los días 17 y 21 de diciembre, a cuatro partidas y con un ritmo de 30 minutos más 30 segundos de incremento por jugada. Torre Blanca lo recibió el 2 de enero de 2020 y es la institución donde se formaron figuras como Faustino Oro y Alan Pichot.",
+    "El título fue el broche de una temporada en la que además consiguió su segunda Norma de Maestro Internacional."
+   ],
+   "arte": "ciudad",
+   "tema": "Ajedrez"
+  },
+  {
    "id": "yaniez-futbol-federal-germinal-2027",
    "fecha": "2026-12-28T21:06:59-03:00",
    "sec": "deportes",
@@ -1270,96 +1364,6 @@
    ],
    "arte": "cordillera",
    "tema": "Verano 2027"
-  },
-  {
-   "id": "refugio-callejeros-sorteo-reyes",
-   "fecha": "2026-12-28T03:06:26-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El refugio Los Callejeros de Trelew lanza un sorteo de Reyes para sostener el cuidado de más de 60 perros",
-   "bajada": "Con tres premios y números a 7.000 pesos, buscan reunir fondos para continuar con el rescate y la protección de animales.",
-   "cuerpo": [
-    "El Refugio Los Callejeros de Trelew lanzó un sorteo de Reyes para recaudar fondos y seguir sosteniendo el cuidado de los más de 60 perros rescatados que alberga. El espacio, fundado por Sandra Jaques y Marcelo Luzio, funciona en el barrio Los Teros, en la Chacra 86, sobre la calle Cacique Nahuelpán, junto a la Escuela Nº 3.",
-    "Los premios son una bicicleta Venzo, un conejo de peluche gigante y una torta Oreo. Cada número cuesta 7.000 pesos y se puede pedir por la página de Facebook del refugio o al 280-467-9993. También se pueden abonar por transferencia al alias sandra.jaques13.",
-    "El sorteo se hará cuando se vendan todos los números, a través de la Quiniela Nacional Nocturna de Lotería Nacional."
-   ],
-   "arte": "valle",
-   "tema": "Solidaridad"
-  },
-  {
-   "id": "bomberos-trelew-brindis-50-anios",
-   "fecha": "2026-12-28T03:06:25-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Bomberos Voluntarios de Trelew despidieron 2026 con un brindis y un balance histórico",
-   "bajada": "El cuartel destacó los 50 años de servicio, la renovación del parque automotor y la mayor capacitación del personal durante el año.",
-   "cuerpo": [
-    "El cuartel de Bomberos Voluntarios de Trelew realizó su tradicional brindis de fin de año, en el que repasó las actividades y los principales avances de 2026, un período que la institución calificó como histórico.",
-    "Entre los hitos del año, remarcaron la celebración de los 50 años de servicio, la consolidación de la renovación del parque automotor, la incorporación de equipamiento y el fortalecimiento de la capacitación del personal. También hicieron referencia a los desafíos operativos que enfrentaron y valoraron el profesionalismo y la vocación de servicio del cuerpo activo.",
-    "Desde el cuartel señalaron que los objetivos se lograron gracias al trabajo conjunto de la Comisión Directiva y la Jefatura del Cuerpo Activo, con el acompañamiento de la comunidad. El mensaje incluyó un reconocimiento especial a bomberos y bomberas, y a sus familias, a quienes definieron como un sostén fundamental de la tarea voluntaria."
-   ],
-   "arte": "humo",
-   "tema": "Bomberos"
-  },
-  {
-   "id": "salud-prevencion-animales-ponzonosos",
-   "fecha": "2026-12-28T02:06:37-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Salud recomienda cómo prevenir picaduras y mordeduras de arañas, alacranes y serpientes",
-   "bajada": "Con la llegada del calor aumentan las consultas por accidentes con animales ponzoñosos, y el Gobierno provincial difundió consejos para evitarlos.",
-   "cuerpo": [
-    "La Secretaría de Salud del Chubut brindó recomendaciones para prevenir y actuar ante picaduras o mordeduras de arañas, alacranes y serpientes. Los consejos llegan con la temporada de calor, cuando estadísticamente crecen las consultas por estos accidentes en actividades al aire libre. Además, el fenómeno de El Niño, que elevó las temperaturas y las lluvias, puede favorecer la aparición de estos animales.",
-    "La jefa del Departamento Provincial de Zoonosis, Alejandra Sandoval, explicó que suelen ocultarse en piedras, árboles, cuevas, huecos en la pared o el piso. Por eso recomendó no caminar ni correr descalzo en zona de campo ni fuera de los senderos, y no meter manos ni pies en huecos de árboles, piedras o nidos. También aconsejó sacudir la ropa, el calzado y la ropa de cama, usar botas de caña alta en el campo, cerrar bien las carpas y mantener ordenado el hogar y libre de malezas el entorno de la casa o el campamento.",
-    "Sandoval indicó que la severidad del accidente depende de la especie, de la edad de la persona y de la cantidad de veneno inoculada, por lo que es útil identificar al animal, con una foto o una descripción, para orientar al equipo de salud. Ante cualquier accidente, recomendó acudir cuanto antes al hospital más cercano."
-   ],
-   "arte": "valle",
-   "tema": "Salud"
-  },
-  {
-   "id": "la-trochita-salidas-enero-2027",
-   "fecha": "2026-12-28T02:06:36-03:00",
-   "sec": "turismo",
-   "ciudad": "Esquel",
-   "titulo": "La Trochita abre 2027 con unas 20 salidas en enero desde Esquel y El Maitén",
-   "bajada": "El Viejo Expreso Patagónico ya definió el calendario del primer mes del año en sus dos estaciones operativas.",
-   "cuerpo": [
-    "La Trochita tiene definido su calendario de enero de 2027. Desde Esquel habrá viajes a Nahuelpan los martes, jueves y sábados, desde el martes 5 hasta el sábado 30. Desde El Maitén, el tren saldrá rumbo a Ingeniero Thomae los miércoles y sábados, entre el miércoles 6 y el sábado 30.",
-    "En total serán unas 20 salidas en el mes. Se espera la visita de cientos de turistas de la región, del país y del exterior, ya que en las últimas semanas el interés por ambos servicios viene en aumento, un reflejo de la expectativa que genera uno de los ferrocarriles más emblemáticos de la Argentina."
-   ],
-   "arte": "tren",
-   "tema": "La Trochita"
-  },
-  {
-   "id": "trevelin-fiesta-ternero-cordillerano-17",
-   "fecha": "2026-12-28T02:06:35-03:00",
-   "sec": "turismo",
-   "ciudad": "Trevelin",
-   "titulo": "Trevelin prepara la 17ª Fiesta Provincial del Ternero Cordillerano, del 29 al 31 de enero",
-   "bajada": "La Agrupación Gaucha Trevelin confirmó tres jornadas de destrezas criollas, música y premios para la nueva edición de la tradicional fiesta campera.",
-   "cuerpo": [
-    "La Agrupación Gaucha Trevelin confirmó que la 17ª Fiesta Provincial del Ternero Cordillerano se hará del 29 al 31 de enero de 2027. El encuentro reunirá a jinetes y tropillas de la región con destrezas criollas, espectáculos musicales y una grilla de premios.",
-    "El viernes 29 será el turno del Paseo Gaucho por las calles de la localidad y del concurso de emprendados, donde se evalúan el lucimiento y la autenticidad de los aperos y pilchas criollas. El sábado 30 el predio abrirá a las 9 con jineteadas y demostraciones camperas, y a las 20.30 comenzará el festival folclórico con Yoel Hernández, seguido por el baile campero de Juventud Campera de Lago Rosario y Vanina Gómez y su conjunto, de Bariloche.",
-    "El domingo 31 habrá pruebas de riendas, pialadas, montas especiales y el clásico almuerzo criollo de vaquillonas al asador. A las 20 se entregarán los premios, se realizará un Gran Bingo Familiar con cinco millones de pesos en premios y cerrará el grupo Amistad Campera, de Paso de Indios. La edición se destaca además por su bolsa de premios y por la Copa Challenger para la tropilla ganadora."
-   ],
-   "arte": "valle",
-   "tema": "Fiestas populares"
-  },
-  {
-   "id": "frente-amplio-trelewense-cierre-anio-huracan",
-   "fecha": "2026-12-28T01:06:30-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "El Frente Amplio Trelewense cerró el año con un encuentro multitudinario en el Club Huracán",
-   "bajada": "Con bingo y actividades recreativas, el espacio multisectorial reunió a una multitud de vecinos y planteó que busca un acuerdo amplio con el peronismo local de cara a las elecciones.",
-   "cuerpo": [
-    "El Frente Amplio Trelewense despidió el año con una jornada en las instalaciones del Club Huracán de Trelew, que incluyó actividades recreativas y bingo, y que fue compartida por sus principales referentes: Jorge Lincheo, Lorena Elisaincin y Cristian Ayala.",
-    "Los dirigentes manifestaron la voluntad de participar en el próximo calendario electoral y subrayaron la importancia de sostener el diálogo con otros dirigentes y espacios del peronismo local, con el objetivo de alcanzar un acuerdo que integre a los distintos sectores de la comunidad.",
-    "«Los proyectos políticos no pueden pensarse desde lo individual. Tenemos que hacer todos el esfuerzo para alcanzar un gran acuerdo que nos permita construir una propuesta amplia, representativa y competitiva», señaló Ayala.",
-    "El frente, anunciado en octubre, reúne a integrantes del Frente Renovador, el Partido Justicialista y Chubut Somos Todos, además de independientes y jubilados. Según se indicó en su lanzamiento, no es un partido político ni una estructura orientada a sumar afiliaciones, sino un ámbito más amplio de participación."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
