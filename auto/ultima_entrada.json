@@ -1,50 +1,97 @@
 {
  "notas": [
   {
-   "id": "punto-limpio-movil-fin-de-ano",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Residuos",
-   "titulo": "El Punto Limpio Móvil recorrerá Gaiman, Playa Unión y Trelew en la semana de Año Nuevo",
-   "bajada": "El servicio del consorcio GIRSU VIRCh-Valdés recibirá residuos reciclables, electrónicos y pilas el 30 y 31 de diciembre y el 2 de enero.",
+   "id": "rawson-organo-contralor-municipal",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Concejo de Rawson",
+   "lugar": "lead",
+   "titulo": "Rawson constituyó por primera vez el Órgano de Contralor Municipal, previsto desde 2005",
+   "bajada": "El Concejo Deliberante aprobó por unanimidad a sus tres integrantes, que juraron en la última sesión del año.",
    "cuerpo": [
-    "El Punto Limpio Móvil del consorcio GIRSU VIRCh-Valdés recibirá residuos sólidos reciclables, aparatos eléctricos y electrónicos (RAEE) y pilas durante la semana de Año Nuevo.",
-    "El miércoles 30 de diciembre estará en la Plaza Roca de Gaiman, sobre la avenida Eugenio Tello, de 16 a 20. El jueves 31, en Playa Unión, atenderá de 9 a 13 en la avenida Juan Manuel de Rosas al 200, frente a la estación de Fotobiología.",
-    "Luego del feriado del viernes 1 de enero, el servicio retomará su actividad habitual el sábado 2, de 9 a 13, en calle 9 de Julio, casi Ramón y Cajal, en Trelew.",
-    "Los vecinos pueden acercar plásticos, metales, vidrios, papel, cartón, RAEE y pilas, y a cambio reciben compost elaborado en las plantas de separación, útil para parques y jardines."
+    "El Concejo Deliberante de Rawson aprobó por unanimidad la designación de los miembros del Órgano de Contralor Municipal, que prestaron juramento y pusieron en funcionamiento por primera vez un organismo contemplado en la Carta Orgánica desde 2005.",
+    "Asumieron las contadoras María Belén Díaz Carrizo y Grisel Noemí Silva y el contador Alejo Tomás Williams. Sus mandatos iniciales, de dos, cuatro y seis años, se definieron por sorteo, como prevé el mecanismo de la primera integración.",
+    "El intendente Damián Biss, presente en el acto, destacó que \"nunca se había tomado la decisión política ni se había reunido el consenso necesario\" para constituirlo y valoró que la aprobación fuera unánime, con participación de la oposición.",
+    "El organismo tendrá a su cargo el control externo de la gestión presupuestaria, económica, financiera, patrimonial y legal de los gastos municipales, y podrá dictaminar sobre la razonabilidad de los estados contables."
    ],
-   "foto": "limpieza",
-   "arte": "valle",
-   "origen": "https://www.diariojornada.com.ar/429554/magazine/girsu_virch_valdes_informa_el_cronograma_del_punto_limpio_movil_para_este_fin_de_ano"
+   "foto": "legislatura",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-28-20-30-0-se-constituyo-por-primera-vez-el-organo-de-contralor-municipal"
   },
   {
-   "id": "caneo-gen-formula-gobernacion",
+   "id": "rawson-furci-juez-faltas",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Concejo de Rawson",
+   "titulo": "Ricardo Furci será el nuevo juez municipal de Faltas de Rawson",
+   "bajada": "Reemplazará a Gonzalo Saucedo, cuya renuncia aceptó el Concejo Deliberante, y asumirá el 1 de febrero.",
+   "cuerpo": [
+    "El abogado Ricardo Furci fue designado juez municipal de Faltas de Rawson en reemplazo de Gonzalo Saucedo, cuya renuncia fue aceptada por el Concejo Deliberante. Hoy es secretario de Gobierno de la Municipalidad.",
+    "Furci asumirá formalmente el cargo el 1 de febrero, cuando preste juramento de ley.",
+    "La decisión se tomó en la vigésima y última sesión ordinaria del año, presidida por el concejal Dulio Monti y a la que asistió el intendente Damián Biss."
+   ],
+   "foto": "legislatura",
+   "arte": "ciudad",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-28-20-29-0-ricardo-furci-reemplazara-a-gonzalo-saucedo-en-el-tribunal-de-faltas"
+  },
+  {
+   "id": "rawson-el-elsa-iluminacion",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Servicios Rawson",
+   "titulo": "Mejoran el alumbrado público en El Elsa con recambio de luminarias",
+   "bajada": "La Cooperativa de Rawson realizó tareas de mantenimiento en el sector para mejorar la seguridad y la visibilidad.",
+   "cuerpo": [
+    "La Cooperativa de Rawson llevó adelante trabajos de mantenimiento y mejora del alumbrado público en el sector de El Elsa.",
+    "Las tareas incluyeron el recambio de luminarias y se suman a mejoras ya hechas en las instalaciones existentes, con el objetivo de dar mejores condiciones de seguridad y visibilidad a quienes transitan por la zona."
+   ],
+   "foto": "electricidad",
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-28-20-28-0-mejoran-la-iluminacion-de-el-elsa"
+  },
+  {
+   "id": "trevelin-disparo-aire-comprimido",
+   "sec": "policiales",
+   "ciudad": "Trevelin",
+   "tema": "Policiales",
+   "titulo": "Trevelin: un hombre herido en el pie por un disparo de arma de aire comprimido tras una discusión",
+   "bajada": "El presunto agresor fue demorado; la víctima fue atendida en el hospital local.",
+   "cuerpo": [
+    "Cerca de las 00:15, el Centro de Monitoreo alertó a la Comisaría de Distrito Trevelin sobre una persona presuntamente herida por arma de fuego en Aldea Escolar. La Policía encontró al lesionado en su domicilio: contó que, en medio de una discusión, su acompañante le disparó con un arma neumática en el pie derecho.",
+    "Aunque no quiso asistencia médica ni denunciar, fue trasladado al hospital de Trevelin para las curaciones.",
+    "Cuando los efectivos volvieron a la casa del sospechoso, que estaba alterado y había consumido alcohol, este volvió a causar disturbios, por lo que fue demorado por presuntas infracciones al Código de Convivencia Ciudadana.",
+    "El fiscal Ismael Cerda ordenó recibir el arma, entregada voluntariamente por un familiar, y mantener demorado al hombre hasta que recupere la lucidez. Intervino Policía Científica."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://cholilaonline.ar/2026/12/le-disparo-en-el-pie-con-un-aire-comprimido-tras-discutir-y-fue-demorado.html"
+  },
+  {
+   "id": "chubut-quinta-provincia-mas-rica-pbg",
    "sec": "politica",
    "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "Caneo definirá este miércoles quién lo acompañará en la fórmula del GEN para la Gobernación",
-   "bajada": "El precandidato dijo que la mesa directiva y los sectores radicales del espacio analizarán el nombre antes del vencimiento de los plazos partidarios del 30 de diciembre.",
+   "tema": "Economía provincial",
+   "titulo": "Chubut es la quinta provincia con mayor PIB por habitante del país, según un informe de 2025",
+   "bajada": "Cuatro de los cinco primeros puestos son patagónicos; Neuquén superó por primera vez a CABA.",
    "cuerpo": [
-    "Gabriel Caneo, precandidato a gobernador por el GEN, anticipó que este miércoles podría quedar definido quién lo acompañará en la fórmula para las elecciones provinciales del 21 de marzo de 2027. La decisión será analizada por la mesa directiva del partido junto con los sectores del radicalismo que integran el espacio.",
-    "Entre las alternativas para la representación territorial, mencionó a dirigentes de Comodoro Rivadavia, Esquel y Puerto Madryn. También indicó que la intención del GEN es presentar candidatos en la mayor cantidad posible de localidades de Chubut.",
-    "Explicó que en algunos distritos participarán junto a partidos vecinales y en otros competirán con listas propias. En Trelew, sostuvo que la propuesta es presentar una candidatura sin alianzas con otras fuerzas.",
-    "Sobre las listas de diputados provinciales, afirmó que están trabajando en los nombres y que el armado todavía está en proceso. Vinculó la definición de las candidaturas con el vencimiento de los plazos partidarios previstos para el 30 de diciembre."
+    "Un informe sobre el PIB per cápita de 2025 ubica a Chubut en el quinto lugar entre las provincias, con 140 puntos sobre una base nacional de 100. Solo ocho jurisdicciones superaron el promedio del país.",
+    "Neuquén lidera por la expansión de Vaca Muerta, seguida por CABA, Tierra del Fuego (217 puntos) y Santa Cruz (178). En 2022, CABA encabezaba la tabla.",
+    "El estudio aclara que el PIB per cápita divide el producto por la población, por lo que provincias menos pobladas con hidrocarburos y energía escalan posiciones. Buenos Aires quedó 11.ª, con 83 puntos."
    ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-28-20-35-0-caneo-definira-manana-quien-lo-acompanara-en-la-formula-del-gen-para-la-gobernacion"
+   "foto": "petroleo",
+   "arte": "petroleo",
+   "origen": "https://cholilaonline.ar/2026/12/ranking-de-provincias-mas-ricas.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429603/magazine/sistema_online_para_los_tramites_de_licencias_de_conducir",
-  "https://www.diariojornada.com.ar/429560/genero/jueza_de_familia_se_declaro_competente_para_resolver_sobre_division_de_bienes",
-  "https://www.diariojornada.com.ar/429592/genero/aborto_legal_denuncian_demoras_y_falta_de_medicamentos",
-  "https://www.elchubut.com.ar/regionales/2026-12-28-20-36-0-ambiente-de-provincia-expreso-que-pecom-debera-sostener-tareas-de-mitigacion-mientras-se-evalua-plan-de-remediacion",
-  "https://www.elchubut.com.ar/rawson/2026-12-28-20-34-0-el-intendente-biss-anuncio-que-sera-abuelo-por-primera-vez",
-  "https://www.elchubut.com.ar/regionales/2026-12-28-20-31-0-el-museo-egidio-feruglio-de-trelew-cumplio-36-anos-de-historia-y-divulgacion-cientifica",
-  "https://cholilaonline.ar/2026/12/rrafagas-78-kmh-comodoro-rada-tilly-repunte-24-grados.html",
-  "https://cholilaonline.ar/2026/12/paren-la-guerra-cristiano-ronaldo-the-greatest-retiro-1000-goles.html",
-  "https://cholilaonline.ar/2026/12/alerta-por-hantavirus-virus-andes-neuquen-santa-fe.html",
-  "https://cholilaonline.ar/2026/12/paso-mandatos-sin-tope-pacto-kicillof-40-intendentes.html"
+  "https://www.diariojornada.com.ar/429590/genero/murio_el_acusado_de_matar_a_tiros_a_su_expareja_en_tucuman",
+  "https://www.diariojornada.com.ar/429615/internacional/diazcanel_aseguro_que_cuba_nunca_atacara_a_estados_unidos",
+  "https://www.diariojornada.com.ar/429591/internacional/ola_de_calor_amenaza_a_100_millones_de_personas_en_brasil",
+  "https://www.diariojornada.com.ar/429555/internacional/para_guelar_el_ataque_a_cuba_es_un_estertor_del_fin_del_trumpismo",
+  "https://www.elchubut.com.ar/rawson/2026-12-28-20-29-0-la-cooperadora-del-hospital-santa-teresita-presento-a-biss-sus-proyectos-para-el-2027",
+  "https://cholilaonline.ar/2026/12/correos-militares-bloquean-7-cuentas-posible-ciberataque.html",
+  "https://cholilaonline.ar/2026/12/dolar-y-riesgo-pais-hoy-salto-el-paralelo-y-alerta-cerca-de-los-800.html"
  ]
 }

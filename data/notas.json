@@ -77,6 +77,83 @@
  ],
  "notas": [
   {
+   "id": "chubut-quinta-provincia-mas-rica-pbg",
+   "fecha": "2026-12-29T03:06:54-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Chubut es la quinta provincia con mayor PIB por habitante del país, según un informe de 2025",
+   "bajada": "Cuatro de los cinco primeros puestos son patagónicos; Neuquén superó por primera vez a CABA.",
+   "cuerpo": [
+    "Un informe sobre el PIB per cápita de 2025 ubica a Chubut en el quinto lugar entre las provincias, con 140 puntos sobre una base nacional de 100. Solo ocho jurisdicciones superaron el promedio del país.",
+    "Neuquén lidera por la expansión de Vaca Muerta, seguida por CABA, Tierra del Fuego (217 puntos) y Santa Cruz (178). En 2022, CABA encabezaba la tabla.",
+    "El estudio aclara que el PIB per cápita divide el producto por la población, por lo que provincias menos pobladas con hidrocarburos y energía escalan posiciones. Buenos Aires quedó 11.ª, con 83 puntos."
+   ],
+   "arte": "petroleo",
+   "tema": "Economía provincial"
+  },
+  {
+   "id": "trevelin-disparo-aire-comprimido",
+   "fecha": "2026-12-29T03:06:53-03:00",
+   "sec": "policiales",
+   "ciudad": "Trevelin",
+   "titulo": "Trevelin: un hombre herido en el pie por un disparo de arma de aire comprimido tras una discusión",
+   "bajada": "El presunto agresor fue demorado; la víctima fue atendida en el hospital local.",
+   "cuerpo": [
+    "Cerca de las 00:15, el Centro de Monitoreo alertó a la Comisaría de Distrito Trevelin sobre una persona presuntamente herida por arma de fuego en Aldea Escolar. La Policía encontró al lesionado en su domicilio: contó que, en medio de una discusión, su acompañante le disparó con un arma neumática en el pie derecho.",
+    "Aunque no quiso asistencia médica ni denunciar, fue trasladado al hospital de Trevelin para las curaciones.",
+    "Cuando los efectivos volvieron a la casa del sospechoso, que estaba alterado y había consumido alcohol, este volvió a causar disturbios, por lo que fue demorado por presuntas infracciones al Código de Convivencia Ciudadana.",
+    "El fiscal Ismael Cerda ordenó recibir el arma, entregada voluntariamente por un familiar, y mantener demorado al hombre hasta que recupere la lucidez. Intervino Policía Científica."
+   ],
+   "arte": "noche",
+   "tema": "Policiales"
+  },
+  {
+   "id": "rawson-el-elsa-iluminacion",
+   "fecha": "2026-12-29T03:06:52-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Mejoran el alumbrado público en El Elsa con recambio de luminarias",
+   "bajada": "La Cooperativa de Rawson realizó tareas de mantenimiento en el sector para mejorar la seguridad y la visibilidad.",
+   "cuerpo": [
+    "La Cooperativa de Rawson llevó adelante trabajos de mantenimiento y mejora del alumbrado público en el sector de El Elsa.",
+    "Las tareas incluyeron el recambio de luminarias y se suman a mejoras ya hechas en las instalaciones existentes, con el objetivo de dar mejores condiciones de seguridad y visibilidad a quienes transitan por la zona."
+   ],
+   "arte": "noche",
+   "tema": "Servicios Rawson"
+  },
+  {
+   "id": "rawson-furci-juez-faltas",
+   "fecha": "2026-12-29T03:06:51-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Ricardo Furci será el nuevo juez municipal de Faltas de Rawson",
+   "bajada": "Reemplazará a Gonzalo Saucedo, cuya renuncia aceptó el Concejo Deliberante, y asumirá el 1 de febrero.",
+   "cuerpo": [
+    "El abogado Ricardo Furci fue designado juez municipal de Faltas de Rawson en reemplazo de Gonzalo Saucedo, cuya renuncia fue aceptada por el Concejo Deliberante. Hoy es secretario de Gobierno de la Municipalidad.",
+    "Furci asumirá formalmente el cargo el 1 de febrero, cuando preste juramento de ley.",
+    "La decisión se tomó en la vigésima y última sesión ordinaria del año, presidida por el concejal Dulio Monti y a la que asistió el intendente Damián Biss."
+   ],
+   "arte": "ciudad",
+   "tema": "Concejo de Rawson"
+  },
+  {
+   "id": "rawson-organo-contralor-municipal",
+   "fecha": "2026-12-29T03:06:50-03:00",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "titulo": "Rawson constituyó por primera vez el Órgano de Contralor Municipal, previsto desde 2005",
+   "bajada": "El Concejo Deliberante aprobó por unanimidad a sus tres integrantes, que juraron en la última sesión del año.",
+   "cuerpo": [
+    "El Concejo Deliberante de Rawson aprobó por unanimidad la designación de los miembros del Órgano de Contralor Municipal, que prestaron juramento y pusieron en funcionamiento por primera vez un organismo contemplado en la Carta Orgánica desde 2005.",
+    "Asumieron las contadoras María Belén Díaz Carrizo y Grisel Noemí Silva y el contador Alejo Tomás Williams. Sus mandatos iniciales, de dos, cuatro y seis años, se definieron por sorteo, como prevé el mecanismo de la primera integración.",
+    "El intendente Damián Biss, presente en el acto, destacó que \"nunca se había tomado la decisión política ni se había reunido el consenso necesario\" para constituirlo y valoró que la aprobación fuera unánime, con participación de la oposición.",
+    "El organismo tendrá a su cargo el control externo de la gestión presupuestaria, económica, financiera, patrimonial y legal de los gastos municipales, y podrá dictaminar sobre la razonabilidad de los estados contables."
+   ],
+   "arte": "ciudad",
+   "tema": "Concejo de Rawson",
+   "lugar": "lead"
+  },
+  {
    "id": "caneo-gen-formula-gobernacion",
    "fecha": "2026-12-29T02:07:16-03:00",
    "sec": "politica",
@@ -232,8 +309,7 @@
     "Las dos resoluciones fueron firmadas ad referéndum del Concejo Deliberante."
    ],
    "arte": "ciudad",
-   "tema": "Salarios municipales",
-   "lugar": "lead"
+   "tema": "Salarios municipales"
   },
   {
    "id": "veteranos-trelew-san-ramon-doblete",
@@ -1295,81 +1371,6 @@
     "La secretaria de Servicios Públicos, Cintia Juárez, afirmó que iluminar mejora las condiciones para circular y disfrutar de los espacios públicos, y adelantó que por instrucción del intendente Othar Macharashvili se dará continuidad a la planificación territorial el año próximo. \"Sabemos que todavía queda mucho por hacer\", dijo."
    ],
    "arte": "ciudad",
-   "tema": "Alumbrado público"
-  },
-  {
-   "id": "lo-de-alfredo-edicion-23-convocatoria",
-   "fecha": "2026-12-28T10:07:04-03:00",
-   "sec": "ultimas",
-   "ciudad": "Playa Unión",
-   "titulo": "Lo de Alfredo abre la convocatoria para su edición 23 en Playa Unión",
-   "bajada": "Los encuentros de música en vivo serán los sábados 17, 24 y 31 de enero y buscan bandas, dúos y solistas.",
-   "cuerpo": [
-    "La propuesta musical Lo de Alfredo prepara su edición número 23 en Playa Unión y abrió la convocatoria para bandas, dúos y solistas que quieran participar de sus encuentros del verano 2027. Las presentaciones están previstas para los sábados 17, 24 y 31 de enero, desde las 18, siempre que el clima lo permita.",
-    "Los interesados deben completar un formulario, elegir una de las tres fechas e indicar si se presentan como solistas, dúos o grupos. Cada propuesta podrá tocar un máximo de dos canciones y tendrá 10 minutos de escenario, incluidos el afinado y el armado de los equipos.",
-    "Desde la organización aclararon que el formulario es una preinscripción y no garantiza un lugar en la programación, ya que los cupos son limitados. Se busca dar espacio a la mayor cantidad posible de artistas y géneros, como el rock o el folklore, y los elegidos serán contactados directamente."
-   ],
-   "arte": "escenario",
-   "tema": "Verano 2027"
-  },
-  {
-   "id": "punto-limpio-movil-ano-nuevo",
-   "fecha": "2026-12-28T10:07:03-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El Punto Limpio Móvil estará en Gaiman, Playa Unión y Trelew durante la semana de Año Nuevo",
-   "bajada": "Recibirá residuos reciclables, electrónicos y pilas en tres localidades del Valle y la costa.",
-   "cuerpo": [
-    "El Punto Limpio Móvil del consorcio GIRSU VIRCh-Valdés recibirá residuos reciclables, residuos de aparatos eléctricos y electrónicos (RAEE) y pilas en Gaiman, Playa Unión y Trelew durante la semana de Año Nuevo.",
-    "El miércoles 30 de diciembre estará en la Plaza Roca de Gaiman, sobre la avenida Eugenio Tello, de 16 a 20 horas. El jueves 31 se ubicará en Playa Unión, en la avenida Juan Manuel de Rosas al 200 (frente a la estación de Fotobiología), de 9 a 13.",
-    "Después del feriado del viernes 1 de enero, el servicio retomará su actividad habitual el sábado 2, de 9 a 13 horas, en calle 9 de Julio casi Ramón y Cajal, en Trelew. Allí los vecinos podrán llevar plásticos, metales, vidrio, papel, cartón, RAEE y pilas, y recibirán a cambio compost elaborado en las plantas de separación, para parques y jardines."
-   ],
-   "arte": "ciudad",
-   "tema": "Reciclaje"
-  },
-  {
-   "id": "maderna-elecciones-trelew-21-marzo",
-   "fecha": "2026-12-28T10:07:02-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Maderna cuestionó a la gestión de Trelew y no descarta ser candidato el 21 de marzo",
-   "bajada": "El exintendente aseguró que mantiene reuniones con vecinos y sectores independientes de cara a las elecciones.",
-   "cuerpo": [
-    "Adrián Maderna, exintendente de Trelew, criticó con dureza a la actual gestión municipal: afirmó que \"hoy en Trelew se respira desánimo, desidia y falta de obras\". También cuestionó a quienes, según dijo, se desgastan peleándose por cargos políticos.",
-    "Maderna contó que mantiene reuniones con vecinos y sectores independientes pensando en el próximo turno electoral y no descartó presentarse en los comicios del 21 de marzo. \"Si me presento, es para ganar. Los que me conocen saben que nunca jugué a medias\", sostuvo.",
-    "El exjefe comunal también hizo un balance de su paso por el municipio: \"Sé que cometimos errores y que quedaron cosas por hacer. También sé lo que hicimos por Trelew\", afirmó."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "viento-comodoro-danos-cortes-luz",
-   "fecha": "2026-12-28T10:07:01-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Viento en Comodoro: cayeron árboles, carteles y postes y hubo cortes de luz en varios barrios",
-   "bajada": "Las ráfagas, que superaron los 100 km/h desde la madrugada, obligaron a intervenir a Defensa Civil. Se espera que el viento continúe hasta la noche.",
-   "cuerpo": [
-    "Las fuertes ráfagas que azotan Comodoro Rivadavia desde la madrugada de este lunes provocaron la caída de árboles, carteles y postes del tendido eléctrico y telefónico. Defensa Civil debió intervenir en distintos puntos de la ciudad, y en el barrio Cerro Solo se registró la voladura de un techo.",
-    "Además, varios barrios quedaron sin energía eléctrica desde las primeras horas de la mañana: San Cayetano, Abel Amaya, Máximo Abasolo, la extensión del Abasolo, Las Orquídeas y Cordón Forestal, junto con algunos sectores de Kilómetro 3. Hasta el momento no hubo información oficial sobre el origen de la falla ni sobre el horario estimado de reposición.",
-    "El fenómeno se da en el marco de la alerta amarilla por vientos que rige para gran parte de Chubut. Según el Servicio Meteorológico Nacional, las ráfagas podrían llegar a los 106 km/h con intensidad sostenida hasta la noche, por lo que persiste la preocupación por posibles nuevos inconvenientes."
-   ],
-   "arte": "humo",
-   "tema": "Alerta por viento"
-  },
-  {
-   "id": "trelew-cooperativa-alumbrado-publico-obras",
-   "fecha": "2026-12-28T09:06:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "La Cooperativa Eléctrica de Trelew renovó más de 4 kilómetros de alumbrado público",
-   "bajada": "Las obras de los últimos dos meses incluyeron el barrio Tiro Federal, la calle Capitán Murga y el barrio Bonorino.",
-   "cuerpo": [
-    "La Cooperativa Eléctrica de Trelew informó que en los últimos dos meses ejecutó más de 4 kilómetros de renovación del alumbrado público, en coordinación con la Gerencia de Energía y atendiendo pedidos de distintos sectores.",
-    "En el barrio Tiro Federal, la obra se planificó a partir del pedido del presidente vecinal, Bernardino Albeal. En menos de dos semanas se iluminaron las arterias principales, con zonas comerciales, corredores escolares y paradas de colectivos: la calle Crucero General Belgrano, entre Lezana y la avenida Eva Perón, y las calles Tello, Formosa, Aconcagua y Fitz Roy.",
-    "También se iluminó la calle Capitán Murga, entre Oris de Roa y el Puente Stephen James, donde está la ciclovía, un espacio muy usado por los vecinos, y se realizaron trabajos en el barrio Bonorino."
-   ],
-   "arte": "noche",
    "tema": "Alumbrado público"
   },
   {
