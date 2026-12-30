@@ -1,82 +1,84 @@
 {
  "notas": [
   {
-   "id": "germinal-teran-no-sigue",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Germinal",
-   "titulo": "Ignacio Terán, capitán de Germinal, anunció que no continuará en el club",
-   "bajada": "El defensor se despidió del \"Verde\" con un mensaje en redes sociales. También dejará el equipo Thomas Oliveri.",
-   "cuerpo": [
-    "El defensor Ignacio Terán, capitán de Germinal en los últimos dos ciclos, anunció que no seguirá en el club el año próximo. Lo hizo a través de un posteo emotivo en su cuenta de Facebook.",
-    "Terán llegó al club en 2019, logró el ascenso al Federal A en 2023 y fue protagonista de las últimas campañas. Además, fue campeón de la Liga del Valle.",
-    "Thomas Oliveri, una de las figuras de la campaña pasada en el torneo federal, también se despidió del equipo."
-   ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/429688/deportes/germinal_teran_no_sigue"
-  },
-  {
-   "id": "clima-chubut-31-diciembre",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Año Nuevo",
-   "titulo": "Clima en Chubut para Año Nuevo: hasta 27 °C en el Valle y viento del noroeste",
-   "bajada": "El Servicio Meteorológico Nacional anticipó un 31 de diciembre parcialmente nublado, con temperaturas agradables y ráfagas de hasta 50 km/h.",
-   "cuerpo": [
-    "Según el pronóstico del Servicio Meteorológico Nacional, el jueves 31 de diciembre tendrá cielo parcialmente nublado y viento en buena parte del territorio provincial.",
-    "En el Valle inferior del río Chubut (Trelew, Gaiman y Dolavon) las máximas llegarán a 27 °C. En Puerto Madryn y Comodoro Rivadavia se esperan entre 24 y 25 °C, y en la cordillera, alrededor de 23 °C.",
-    "En Rawson la mínima será de 13 °C y la máxima de 25 °C. El viento soplará del noroeste, de entre 23 y 31 km/h, con ráfagas que podrían alcanzar los 50 km/h."
-   ],
-   "foto": "playa",
-   "arte": "playa",
-   "origen": "https://canal12web.com/como-estara-el-clima-en-chubut-el-31-de-diciembre-que-temperaturas-se-esperan-para-ano-nuevo/"
-  },
-  {
-   "id": "rawson-sistema-lagunar-invasion",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Sistema lagunar",
-   "titulo": "Rawson: denuncian una nueva invasión al sistema lagunar y la sustracción del cerco perimetral",
-   "bajada": "La Cooperativa de Servicios Públicos advirtió que volvieron a ingresar personas sin autorización a un predio operativo del servicio sanitario.",
-   "cuerpo": [
-    "La Cooperativa de Servicios Públicos de Rawson denunció una nueva invasión al predio del sistema lagunar, una infraestructura del servicio sanitario cuyo ingreso está terminantemente prohibido.",
-    "Pese a las advertencias y la señalización, volvieron a entrar personas ajenas. Además, la entidad informó que se sustrajeron el cerco perimetral, el control de acceso y la cartelería preventiva.",
-    "Desde la Cooperativa explicaron que se trata de un sector operativo con riesgos para la integridad física de quienes ingresan, y pidieron respetar las restricciones y evitar cualquier actividad dentro del predio."
-   ],
-   "foto": null,
-   "arte": "ciudad",
+   "id": "pj-esquel-frente-vecinal-acuerdo-21-puntos",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Elecciones 2027",
    "lugar": "lead",
-   "origen": "https://canal12web.com/nueva-invasion-al-sistema-lagunar-de-rawson-sustrajeron-elementos-de-seguridad/"
+   "titulo": "El PJ de Esquel y el Frente Vecinal sellaron una alianza con un programa de 21 puntos",
+   "bajada": "El acuerdo se firmó con la presencia de Juan Pablo Luque, candidato a gobernador por el Frente Unidos por Chubut, y no implica fusión de espacios ni reparto de cargos.",
+   "cuerpo": [
+    "El Partido Justicialista de Esquel y el Frente Vecinal formalizaron una alianza política con la firma de un acuerdo, en un encuentro al que asistió Juan Pablo Luque, candidato a gobernador por el Frente Unidos por Chubut. Ambos espacios agradecieron su presencia y expresaron su respaldo al proyecto provincial que representa.",
+    "Según informaron, el entendimiento no supone una fusión ni un reparto de cargos, sino una construcción política basada en coincidencias que se expresa en un programa de 21 puntos para la ciudad. Señalaron que ya venían impulsando iniciativas conjuntas en el Concejo Deliberante.",
+    "Entre los principios del acuerdo mencionaron la defensa de un municipio honesto y transparente, el rechazo a las políticas de ajuste y la prioridad del ambiente como eje de las políticas públicas. Los dos espacios buscan ampliar la participación y sumar voluntades en una propuesta para todos los vecinos."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/acuerdo-esquel-pj-frente-vecinal-programa-21-puntos-juan-pablo-luque.html"
   },
   {
-   "id": "esquel-corte-luz-30-diciembre",
+   "id": "visitas-guiadas-aluar-parque-eolico-madryn",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "tema": "Verano 2027",
+   "lugar": "lado",
+   "titulo": "Puerto Madryn ofrecerá visitas guiadas gratuitas a la planta de Aluar y al Parque Eólico",
+   "bajada": "Las salidas comienzan el 4 y el 8 de enero, requieren inscripción previa y están pensadas para turistas y residentes.",
+   "cuerpo": [
+    "La Municipalidad de Puerto Madryn, a través de la Secretaría de Turismo y junto con Aluar, realizará durante enero y febrero visitas guiadas y gratuitas a la planta de aluminio y al Parque Eólico Aluar, dentro de la oferta del verano 2027. Cada salida contará con un guía a bordo del transporte.",
+    "Las visitas a la planta serán los lunes y miércoles a las 9:30, desde el 4 de enero. El circuito al Parque Eólico será los viernes a la misma hora, desde el 8 de enero. El cupo es de 23 personas por salida y el recorrido por el parque dura dos horas y media.",
+    "La inscripción es presencial en la Secretaría de Turismo (avenida Roca 223), de 8:30 a 21, durante la semana de cada salida y hasta completar el cupo. El punto de encuentro es la Fuente de la Ciudad, en avenida Roca y 28 de Julio.",
+    "El parque, inaugurado en 2017 en la estancia El Llano, a 20 kilómetros de la ciudad, ocupa 10 mil hectáreas y abastece parte de la demanda energética de la planta con fuentes renovables."
+   ],
+   "foto": "eolico",
+   "arte": "molino",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.diariojornada.com.ar/429670/magazine/comienzan_las_visitas_guiadas_a_la_planta_de_aluar_y_al_parque_eolico"
+  },
+  {
+   "id": "esquel-licencia-conducir-online",
    "sec": "ultimas",
    "ciudad": "Esquel",
-   "tema": "Servicios",
-   "titulo": "Esquel: corte de luz este miércoles de 8:30 a 10 por poda preventiva",
-   "bajada": "La Cooperativa 16 de Octubre informó los dos sectores que quedarán sin energía durante la mañana.",
+   "tema": "Esquel",
+   "lugar": "lado",
+   "titulo": "Esquel digitalizó el trámite de la licencia de conducir: ya se gestiona online",
+   "bajada": "La plataforma permite cargar documentación, pedir turnos y pagar desde el celular o la computadora, las 24 horas.",
    "cuerpo": [
-    "La Cooperativa 16 de Octubre realizará este miércoles 30 de diciembre un corte programado de energía en Esquel, entre las 8:30 y las 10, para avanzar con tareas de poda preventiva.",
-    "Alcanza a dos sectores: desde la calle Pellegrini hasta Guido Spano, entre avenida Alvear y Roggero; y desde Guido Spano hasta Cámpora, entre avenida Alvear y avenida Ameghino.",
-    "La entidad recordó que los trabajos buscan prevenir inconvenientes mayores en las líneas eléctricas y pidió a los vecinos tomar los recaudos necesarios."
+    "La Municipalidad de Esquel presentó un sistema digital para obtener y renovar la licencia de conducir. Permite cargar la documentación, solicitar turnos y pagar online, con el fin de reducir tiempos de espera y eliminar el papel.",
+    "El intendente Matías Taccetta recordó que al comienzo de su gestión el trámite podía demorar entre una semana y 10 días. \"Tratamos de mejorarlo de tal manera que la gente deje de perder tiempo\", sostuvo. El director de Modernización, Gustavo Tenutto, dijo que la iniciativa forma parte del objetivo de transformar a Esquel en una ciudad inteligente.",
+    "Quienes pidan la licencia por primera vez solo deberán concurrir a rendir los exámenes teórico y práctico, integrados al sistema. La atención presencial en la Terminal de Ómnibus se amplió y ahora funciona de 7 a 19. El sistema está disponible en el portal licencias.esquel.ar."
    ],
-   "foto": "electricidad",
+   "foto": "transito",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
+   "origen": "https://canal12web.com/esquel-digitalizo-el-tramite-de-la-licencia-de-conducir-ya-se-puede-gestionar-de-manera-online/"
+  },
+  {
+   "id": "sarmiento-prision-preventiva-atropello-tres-personas",
+   "sec": "policiales",
+   "ciudad": "Sarmiento",
+   "tema": "Sarmiento",
+   "titulo": "Sarmiento: prisión preventiva por seis meses para un joven acusado de embestir a tres personas con su camioneta",
+   "bajada": "Está imputado de tres tentativas de homicidio y daño simple por un hecho ocurrido el domingo 27 tras una pelea a la salida de una fiesta.",
+   "cuerpo": [
+    "Un joven de 27 años quedó en prisión preventiva por seis meses en Sarmiento, acusado de atropellar con su camioneta a tres personas tras una pelea. El juez Ariel Quiroga hizo lugar al pedido de la Fiscalía, que le atribuyó provisoriamente tres hechos de tentativa de homicidio y daño simple.",
+    "Según la reconstrucción presentada en la audiencia, el hecho fue el domingo 27 de diciembre, cerca de las 8:40, en inmediaciones de las calles Sarmiento y Patagonia. Tras pelear con otras dos personas, el acusado subió a una Toyota Hilux, chocó el auto de uno de ellos y lo arrastró unos 40 metros.",
+    "La Fiscalía sostiene que luego dio la vuelta a la manzana, aceleró hacia el grupo, subió a la vereda e impactó contra la pared de una vivienda. Dos jóvenes cayeron y resultaron lesionados; uno sufrió fractura de tibia y peroné y fue trasladado a Comodoro Rivadavia. El conductor escapó del lugar."
+   ],
+   "foto": "justicia",
    "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/corte-de-luz-en-esquel-miercoles-30-diciembre-zonas.html"
+   "origen": "https://canal12web.com/sarmiento-quedo-preso-seis-meses-el-acusado-de-atropellar-a-tres-personas-tras-una-pelea/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429668/deportes/tiago_pena_se_prepara_para_dar_el_salto_al_rugby_profesional",
-  "https://www.diariojornada.com.ar/429665/deportes/boca_y_nacional_jugaran_por_una_nueva_copa_internacional",
-  "https://www.diariojornada.com.ar/429667/magazine/activan_el_plan_verano_con_corte_de_agua_programados",
-  "https://www.eldiarioweb.com/2026/12/la-produccion-de-acero-crudo-cayo-26-interanual-en-noviembre/",
-  "https://www.eldiarioweb.com/2026/12/la-justicia-ordeno-la-inhibicion-general-de-los-bienes-de-adorni-y-su-esposa/",
-  "https://canal12web.com/el-teatrazo-anuncio-su-ultima-edicion-y-puerto-madryn-se-prepara-para-despedir-21-anos-de-teatro/",
-  "https://canal12web.com/la-onu-convoco-al-consejo-de-seguridad-por-el-ataque-de-estados-unidos-contra-cuba/",
-  "https://cholilaonline.ar/2026/12/cooperativa-electrica-de-trelew-desorden-heredado-intervenciones.html",
-  "https://cholilaonline.ar/2026/12/arroyo-la-mata-unpsjb-monitoreo-ambiental-erm-pecom-saneamiento.html",
-  "https://cholilaonline.ar/2026/12/comodoro-rivadavia-colectivos-del-jueves-31-de-diciembre.html"
+  "https://www.diariojornada.com.ar/429686/magazine/programan_show_de_drones_y_fuegos_artificiales_para_recibir_el_2027",
+  "https://www.diariojornada.com.ar/429690/magazine/raiz_emprendedora_cerro_el_ano_en_rawson_y_proyecta_ferias_de_verano",
+  "https://www.diariojornada.com.ar/429676/magazine/la_casa_vasca_avanza_con_su_sede_en_playa_union",
+  "https://canal12web.com/preocupacion-por-la-salud-de-guillermo-coppola-fue-internado-de-urgencia/",
+  "https://canal12web.com/la-costa-de-madryn-tendra-una-unidad-movil-de-salud-con-controles-gratuitos-y-actividades-de-prevencion/",
+  "https://cholilaonline.ar/2026/12/tiempo-en-esquel-pronostico-ano-nuevo-2027.html",
+  "https://cholilaonline.ar/2026/12/controles-viales-en-chubut-ano-nuevo-esquel-rutas.html",
+  "https://cholilaonline.ar/2026/12/deportivo-madryn-platense-segundo-rival-apertura-2027.html"
  ]
 }
