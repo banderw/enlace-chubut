@@ -1,118 +1,86 @@
 {
  "notas": [
   {
-   "id": "arech-regimen-permanente-facilidades-pago",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Impuestos provinciales",
+   "id": "prefectura-pesquero-ruso-golfo-san-jorge",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Pesca ilegal",
    "lugar": "lead",
-   "titulo": "La ARECH lanza desde enero un régimen permanente de facilidades de pago que incluye multas ambientales",
-   "bajada": "Desde el 1 de enero de 2027, los contribuyentes podrán regularizar deudas impositivas y sanciones ecológicas en hasta 24 cuotas mediante una plataforma web de autogestión.",
+   "titulo": "Prefectura detectó un pesquero ruso que habría pescado ilegalmente en el golfo San Jorge",
+   "bajada": "El buque Novaya Zemlya, de 70 metros de eslora, ingresó el lunes a la Zona Económica Exclusiva argentina y habría hecho pesca de arrastre.",
    "cuerpo": [
-    "La Agencia de Recaudación de la Provincia del Chubut (ARECH) oficializó, con la Resolución 1437/26, un nuevo régimen permanente de facilidades de pago que regirá en toda la provincia desde el 1 de enero de 2027. La norma lleva la firma del subdirector ejecutivo a cargo, Guillermo Williams, y busca simplificar el cumplimiento voluntario de las obligaciones fiscales a través de una plataforma digital de autogestión.",
-    "La principal novedad es que las sanciones pecuniarias de la Secretaría de Ambiente y Control del Desarrollo Sustentable y de la Dirección de Fauna y Flora Silvestre también podrán incluirse en planes de pago: se podrán cancelar en hasta 18 cuotas con un anticipo del 5%.",
-    "Para Ingresos Brutos, la financiación se divide según la base imponible declarada el año anterior: quienes llegan hasta 190.000 módulos fiscales podrán pagar en hasta 24 cuotas con 5% de anticipo; los tramos intermedios, de hasta 1.300.000 módulos, tendrán 18 meses con 10% inicial; y los grandes contribuyentes, o quienes tengan omisiones en sus declaraciones juradas, hasta 12 cuotas con 15% de anticipo.",
-    "El Inmobiliario y las tasas retributivas de servicios podrán saldarse en hasta 6 cuotas con 5% de anticipo, mientras que el Impuesto de Sellos tendrá hasta 12 cuotas con 10% inicial."
+    "La Prefectura Naval Argentina detectó el ingreso de un buque pesquero de bandera rusa a la Zona Económica Exclusiva Argentina, a la altura del golfo San Jorge. Según informó la fuerza en un comunicado, el barco, llamado Novaya Zemlya y de 70 metros de eslora, habría realizado tareas de pesca ilegal con la modalidad de arrastre.",
+    "La embarcación entró durante la mañana del lunes en el área de jurisdicción pesquera argentina y permaneció unos 15 minutos, tiempo en el que recorrió más de 1,14 millas náuticas, unos 2,1 kilómetros, a una velocidad promedio de 4,7 nudos. Por sus desplazamientos antes, durante y después de la incursión, las autoridades concluyeron que su comportamiento era compatible con actividad pesquera.",
+    "Prefectura precisó además que el buque no había reportado ninguna emergencia ni pedido refugio por mal tiempo, y que no regían alertas meteorológicas en la región. La detección se hizo con el Sistema Guardacostas, una plataforma que reúne información de distintas fuentes y permite monitorear los movimientos de las embarcaciones.",
+    "El procedimiento fue autorizado por la Subsecretaría de Recursos Acuáticos y Pesca, lo que supone que el Estado ya no necesita capturar al buque extranjero con las redes o líneas en el agua para iniciar un proceso sancionatorio por pesca ilegal."
    ],
-   "foto": "banco",
-   "arte": "banco",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-31-0-la-arech-lanza-un-nuevo-regimen-permanente-de-facilidades-de-pago-e-incluye-multas-ambientales"
+   "foto": "pesca",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-29-0-la-prefectura-detecto-un-pesquero-ruso-que-habria-operado-ilegalmente-en-aguas-de-chubut"
   },
   {
-   "id": "hospital-rawson-once-computadoras-enfermeria",
+   "id": "incendio-yacimiento-laprida-comodoro",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendios",
+   "lugar": "lado",
+   "titulo": "Un incendio en un yacimiento avanzó hacia viviendas del barrio Laprida de Comodoro",
+   "bajada": "El fuego de pastizales se desató el lunes por la tarde en la zona oeste de la ciudad; trabajaron bomberos de tres destacamentos.",
+   "cuerpo": [
+    "Un incendio de pastizales registrado el lunes por la tarde en un yacimiento de PECOM, en el barrio Laprida de Comodoro Rivadavia, generó preocupación por el avance de las llamas hacia un sector de viviendas y quintas. El viento favoreció la propagación y obligó a desplegar un operativo con dotaciones de Bomberos Voluntarios de los destacamentos 2, 3 y 4.",
+    "En el marco del siniestro también se incendió una grúa en una base operativa de la empresa, ubicada cerca del parque eólico Manantiales Behr. Por las características del terreno y la velocidad de propagación se pidió maquinaria para reforzar los trabajos, y PECOM aportó un camión autobomba. Como medida preventiva, se retiraron materiales que estaban cerca de algunas viviendas.",
+    "Vecinos contaron que el fuego empezó a unos 800 metros y que en pocos minutos avanzó hacia el sector por efecto del viento. «Las llamas caminan muy rápido con el viento», describieron. La columna de humo se vio desde otros puntos de la ciudad, incluso desde el barrio Industrial."
+   ],
+   "foto": "incendioforestal",
+   "arte": "humo",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-27-0-un-incendio-en-yacimiento-de-pecom-avanzo-hacia-un-sector-de-viviendas-en-laprida"
+  },
+  {
+   "id": "teatrazo-ultima-edicion-madryn",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Teatrazo",
+   "lugar": "lado",
+   "titulo": "El Teatrazo de Puerto Madryn tendrá su 21° y última edición, del 7 al 20 de enero",
+   "bajada": "Los organizadores decidieron despedir el festival nacional de teatro «en estado de fiesta» tras 21 años.",
+   "cuerpo": [
+    "Maribel Bordenave anunció el lanzamiento de la 21° edición del Festival Nacional de Teatro Teatrazo, que se hará del 7 al 20 de enero en El Galpón de la Escalera, y confirmó que será la última de su historia. «Después de 21 años hemos decidido que queremos despedirnos en estado de fiesta, que no pierda partes, que sea celebración», explicó.",
+    "Según dijo, la decisión busca preservar la esencia del proyecto frente a un contexto económico complejo: «Cuando se ajusta, se ajusta, se ajusta, las cosas empiezan a deformar». Aclaró que no responde a reclamos ni a responsabilidades de un sector en particular, sino a una mirada atenta de la realidad.",
+    "La primera edición fue el 18 de enero de 2007. Bordenave recordó que entonces era impensable ofrecer teatro un jueves en Madryn y que el festival pasó de ciclos de fin de semana a 14 días corridos. Destacó el acompañamiento de Aluar, el Ente Mixto y la Municipalidad de Puerto Madryn.",
+    "La despedida tendrá 8 obras y 14 funciones, todas a las 22 en El Galpón de la Escalera, con elencos de Madryn, Paraná, Córdoba, San Martín de los Andes y Mendoza, entre ellos Los Irreverentes, Las Soñadoras, Hermanas Montani y Pría."
+   ],
+   "foto": "teatro",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.png",
+   "origen": "https://www.diariojornada.com.ar/429681/espectaculos/el_festival_nacional_de_artes_escenicas_teatrazo_tendra_su_ultima_funcion"
+  },
+  {
+   "id": "raiz-emprendedora-ferias-verano",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Salud pública",
-   "lugar": "lado",
-   "titulo": "Entregaron once computadoras al Hospital Santa Teresita de Rawson para el servicio de Enfermería",
-   "bajada": "Los equipos se usarán para la carga digital de datos de pacientes y de las intervenciones diarias del personal.",
+   "tema": "Emprendedores",
+   "titulo": "Raíz Emprendedora cerró el año en Rawson y ya prepara sus ferias de verano",
+   "bajada": "El programa provincial participó de la feria del Telebingo Navideño y confirmó su agenda de enero en cuatro localidades.",
    "cuerpo": [
-    "La Secretaría de Salud del Chubut entregó once computadoras al Hospital Subzonal Santa Teresita de Rawson, como parte del plan de equipamiento del sistema sanitario público. Los equipos irán al Servicio de Enfermería, con el objetivo de mejorar los procedimientos digitales y la carga de información.",
-    "La entrega estuvo a cargo de los subsecretarios de Hospitales, Romina Galarza, y de Administración y Finanzas, Nicolás Jasin; la directora general de Salud Digital, Geraldine El Khazen; y el jefe del Departamento de Desarrollo e Investigación en Enfermería, Daniel Diez Gómez. Recibieron los equipos la directora del hospital, Nora Fuentes, y representantes de Enfermería.",
-    "Los funcionarios señalaron que este tipo de equipamiento se entrega de forma permanente en los hospitales de la provincia para renovar los recursos informáticos y agilizar el acceso a la información. Durante la visita recorrieron el centro de salud y comprobaron refacciones y remodelaciones en marcha, con mantenimiento en distintos sectores y planes de ampliación y recambio de veredas y paredones."
+    "El programa Raíz Emprendedora, de la Secretaría General de Gobierno, cerró su calendario anual con la feria del Telebingo Navideño de Lotería del Chubut, realizada el miércoles 23 de diciembre en el Centro Cultural Rawson, frente a la Legislatura. La jornada fue organizada junto con la Municipalidad de Rawson, reunió a emprendedoras y familias de 16:30 a 21 y tuvo el sorteo de casi $400 millones en premios y un cierre musical con Candu Domínguez.",
+    "Con la mirada puesta en el verano, el programa abrió la convocatoria para las ferias de las fiestas populares. La agenda confirmada para enero de 2027 incluye la Fiesta Nacional de la Fruta Fina, del 8 al 10 en El Hoyo; la Fiesta de la Esquila en Río Mayo, el 16 y 17; el Festival Cervecero del Bosque en Lago Puelo, del 22 al 24; y la Lotefest de Puerto Madryn, el 29."
    ],
-   "foto": "hospital",
+   "foto": "comercio",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-30-0-provincia-entrego-equipamiento-tecnologico-al-hospital-de-rawson"
-  },
-  {
-   "id": "esquel-nuevo-puente-calle-tello",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Obras en Esquel",
-   "lugar": "lado",
-   "titulo": "Esquel construirá un nuevo puente sobre el arroyo Esquel en la calle Gobernador Tello",
-   "bajada": "La obra, con financiamiento del Instituto Provincial del Agua, tendrá un plazo de 150 días y mejorará la conectividad de varios barrios.",
-   "cuerpo": [
-    "La Municipalidad de Esquel construirá un nuevo alcantarillado y puente vehicular y peatonal sobre el arroyo Esquel, en la calle Gobernador Tello. La obra se financiará con fondos del Instituto Provincial del Agua (IPA), tras las gestiones del intendente Matías Taccetta ante el Gobierno provincial.",
-    "El proyecto reemplazará la alcantarilla actual, que tiene limitaciones para el tránsito pesado, y permitirá recuperar la circulación de vehículos particulares, camiones y transporte público. Incluye veredas elevadas, vados accesibles y barandas de seguridad, además de trabajos de protección del cauce contra la erosión y adecuaciones del drenaje pluvial. El plazo previsto es de 150 días corridos desde el inicio.",
-    "La intervención beneficiará a Los Sauces, Mutrapa y los barrios de 44, 74, 84, 100 y 150 Viviendas, que hoy tienen restricciones en este cruce. También se pavimentará la calle Gobernador Tello en ese tramo de Los Sauces.",
-    "Taccetta dijo que se trata de una respuesta a «una necesidad histórica de los vecinos» y agradeció al gobernador Ignacio Torres y al IPA por acompañar el proyecto."
-   ],
-   "foto": "obra",
-   "arte": "valle",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-31-0-municipio-de-esquel-construira-nuevo-puente-para-unir-a-diversos-barrios-de-la-ciudad"
-  },
-  {
-   "id": "ayala-arcioni-listas-peronismo-15-enero",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Elecciones 2027",
-   "titulo": "Ayala no descarta que Arcioni integre alguna lista y dice que las candidaturas se definen antes del 15 de enero",
-   "bajada": "El dirigente del Frente Renovador afirmó que las listas de la alianza peronista siguen abiertas.",
-   "cuerpo": [
-    "El dirigente del Frente Renovador en Chubut y del Frente Amplio Trelewense, Cristian Ayala, dijo que no descarta que el exgobernador Mariano Arcioni integre alguna de las listas de cara a las próximas elecciones. Explicó que las definiciones se conocerán antes del 15 de enero, fecha de cierre de candidaturas dentro de la alianza.",
-    "Ayala destacó que Arcioni mantuvo una postura de respeto hacia el gobierno provincial que asumió después de su gestión, y consideró central el papel de Sergio Massa en las discusiones del peronismo a nivel nacional. Señaló que las listas se definen a través de las autoridades de los partidos que integran la alianza y que el adelantamiento del calendario electoral cambió los tiempos de negociación.",
-    "Sobre los cuestionamientos de dirigentes del PJ, que dicen que hubo decisiones tomadas sin consultar a las bases, sostuvo que las diferencias deben resolverse dentro de cada espacio: «El individualismo, el personalismo, atenta contra la democracia», expresó.",
-    "Respecto de la candidatura de Federico Massoni a la intendencia de Trelew, dijo que no comparte algunas de sus propuestas, aunque aclaró que su posición dependerá del proyecto que presente y de la posibilidad de acuerdos con otros sectores."
-   ],
-   "foto": "elecciones",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-32-0-cristian-ayala-no-descarta-que-arcioni-integre-alguna-lista-en-las-proximas-elecciones"
-  },
-  {
-   "id": "comodoro-tiroteo-avenida-polonia-financiera",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Seguridad",
-   "titulo": "Comodoro: disparos en avenida Polonia por un intento de robo a una financiera",
-   "bajada": "Los autores escaparon tras el ataque, ocurrido cerca de las 9; no hubo confirmación oficial inmediata sobre heridos.",
-   "cuerpo": [
-    "Un episodio con disparos de arma de fuego generó preocupación este martes por la mañana en la zona sur de Comodoro Rivadavia. Según los primeros datos, presuntos delincuentes intentaron robar una empresa financiera dedicada al envío y recepción de dinero, sobre avenida Polonia al 600, en el barrio Pueyrredón.",
-    "El tiroteo se registró cerca de las 9, a plena luz del día, en una arteria de fuerte circulación vehicular y peatonal, lo que causó inquietud entre comerciantes y vecinos. Tras los disparos, los agresores abandonaron el lugar de inmediato.",
-    "Hasta el momento no trascendieron detalles sobre posibles heridos, las circunstancias que originaron el tiroteo ni la identidad de los involucrados, y se espera información oficial."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/disparos-avenida-polonia-comodoro-intento-robo-financiera.html"
-  },
-  {
-   "id": "caputo-financiamiento-organismos-1080-millones",
-   "sec": "nacionales",
-   "ciudad": "País",
-   "tema": "Economía nacional",
-   "titulo": "El Gobierno formalizó créditos por más de US$ 1.080 millones con organismos multilaterales",
-   "bajada": "Los fondos, del BID, la CAF, FONPLATA y el Fondo OPEP, se destinarán a infraestructura, energía, recursos hídricos y desarrollo productivo.",
-   "cuerpo": [
-    "El ministro de Economía, Luis Caputo, formalizó operaciones de crédito público con el BID, la CAF, FONPLATA y el Fondo OPEP por US$ 1.087.845.000, además de líneas de crédito condicionales por más de US$ 2.140 millones. Los fondos se orientan a infraestructura estratégica, transición energética, recursos hídricos y desarrollo productivo.",
-    "Todas las operaciones tuvieron dictamen favorable del Banco Central, que consideró que el impacto en la balanza de pagos es acotado, y el aval de la Oficina Nacional de Crédito Público, que señaló que su costo financiero es sustancialmente inferior a las tasas que el país podría conseguir en el mercado privado.",
-    "Con FONPLATA se firmó un crédito por US$ 250 millones para el programa de apoyo al Régimen de Incentivo para Grandes Inversiones (RIGI). Caputo había dicho que busca complementar recursos multilaterales y anticiparse al pago de deuda de enero de 2027. El BID acordó además una línea condicional y un redireccionamiento de US$ 200 millones para transmisión eléctrica estratégica, y asistirá a Mendoza con US$ 150 millones para seguridad hídrica.",
-    "La CAF aportará US$ 75 millones a Mendoza para modernizar la infraestructura escolar y más de US$ 387 millones para infraestructura vial y desarrollo territorial en Neuquén."
-   ],
-   "foto": "gobierno",
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.diariojornada.com.ar/429654/economia/caputo_formalizo_financiamiento_por_mas_de_us_1080_millones"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-26-0-raiz-emprendedora-cerro-el-ano-en-rawson-y-proyecta-sus-ferias-de-verano-en-las-fiestas-populares-del-chubut"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429635/internacional/reunion_de_emergencia_del_consejo_de_seguridad_de_la_onu_por_cuba",
-  "https://www.diariojornada.com.ar/429644/internacional/putin_le_expreso_a_diazcanel_la_solidaridad_de_rusia_con_cuba",
-  "https://www.diariojornada.com.ar/429622/economia/neuquen_es_la_provincia_mas_rica_del_pais_que_puesto_ocupa_chubut",
-  "https://cholilaonline.ar/2026/12/el-oro-cayo.html",
-  "https://cholilaonline.ar/2026/12/banco-central-reservas-baja-oro-pausa-compradora-2027.html",
-  "https://cholilaonline.ar/2026/12/dolar-hoy-oficial-blue-mep-ccl-29-diciembre.html"
+  "https://www.diariojornada.com.ar/429661/economia/otra_vez_el_riesgo_pais_de_argentina_supera_los_800_puntos",
+  "https://www.diariojornada.com.ar/429642/economia/el_consumo_en_supermercados_cayo_durante_octubre",
+  "https://www.diariojornada.com.ar/429683/espectaculos/max_carra_se_suma_axel_para_una_espectacular_apertura_de_temporada",
+  "https://www.elchubut.com.ar/regionales/2026-12-29-20-29-0-municipales-de-trelew-cobran-el-jueves-7",
+  "https://cholilaonline.ar/2026/12/subsidios-de-luz-y-gas-2.html",
+  "https://cholilaonline.ar/2026/12/cgt-pettovello-apertura-importaciones-paritarias.html",
+  "https://cholilaonline.ar/2026/12/cubanos-residentes-en-argentina.html",
+  "https://cholilaonline.ar/2026/12/bruno-pogliano-libro-la-politica-del-consenso-el-bolson.html"
  ]
 }
