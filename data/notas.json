@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "esquel-corte-luz-30-diciembre",
+   "fecha": "2026-12-29T22:06:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: corte de luz este miércoles de 8:30 a 10 por poda preventiva",
+   "bajada": "La Cooperativa 16 de Octubre informó los dos sectores que quedarán sin energía durante la mañana.",
+   "cuerpo": [
+    "La Cooperativa 16 de Octubre realizará este miércoles 30 de diciembre un corte programado de energía en Esquel, entre las 8:30 y las 10, para avanzar con tareas de poda preventiva.",
+    "Alcanza a dos sectores: desde la calle Pellegrini hasta Guido Spano, entre avenida Alvear y Roggero; y desde Guido Spano hasta Cámpora, entre avenida Alvear y avenida Ameghino.",
+    "La entidad recordó que los trabajos buscan prevenir inconvenientes mayores en las líneas eléctricas y pidió a los vecinos tomar los recaudos necesarios."
+   ],
+   "arte": "noche",
+   "tema": "Servicios"
+  },
+  {
+   "id": "rawson-sistema-lagunar-invasion",
+   "fecha": "2026-12-29T22:06:44-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: denuncian una nueva invasión al sistema lagunar y la sustracción del cerco perimetral",
+   "bajada": "La Cooperativa de Servicios Públicos advirtió que volvieron a ingresar personas sin autorización a un predio operativo del servicio sanitario.",
+   "cuerpo": [
+    "La Cooperativa de Servicios Públicos de Rawson denunció una nueva invasión al predio del sistema lagunar, una infraestructura del servicio sanitario cuyo ingreso está terminantemente prohibido.",
+    "Pese a las advertencias y la señalización, volvieron a entrar personas ajenas. Además, la entidad informó que se sustrajeron el cerco perimetral, el control de acceso y la cartelería preventiva.",
+    "Desde la Cooperativa explicaron que se trata de un sector operativo con riesgos para la integridad física de quienes ingresan, y pidieron respetar las restricciones y evitar cualquier actividad dentro del predio."
+   ],
+   "arte": "ciudad",
+   "tema": "Sistema lagunar",
+   "sinFoto": true,
+   "lugar": "lead"
+  },
+  {
+   "id": "clima-chubut-31-diciembre",
+   "fecha": "2026-12-29T22:06:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Clima en Chubut para Año Nuevo: hasta 27 °C en el Valle y viento del noroeste",
+   "bajada": "El Servicio Meteorológico Nacional anticipó un 31 de diciembre parcialmente nublado, con temperaturas agradables y ráfagas de hasta 50 km/h.",
+   "cuerpo": [
+    "Según el pronóstico del Servicio Meteorológico Nacional, el jueves 31 de diciembre tendrá cielo parcialmente nublado y viento en buena parte del territorio provincial.",
+    "En el Valle inferior del río Chubut (Trelew, Gaiman y Dolavon) las máximas llegarán a 27 °C. En Puerto Madryn y Comodoro Rivadavia se esperan entre 24 y 25 °C, y en la cordillera, alrededor de 23 °C.",
+    "En Rawson la mínima será de 13 °C y la máxima de 25 °C. El viento soplará del noroeste, de entre 23 y 31 km/h, con ráfagas que podrían alcanzar los 50 km/h."
+   ],
+   "arte": "playa",
+   "tema": "Año Nuevo"
+  },
+  {
+   "id": "germinal-teran-no-sigue",
+   "fecha": "2026-12-29T22:06:42-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Ignacio Terán, capitán de Germinal, anunció que no continuará en el club",
+   "bajada": "El defensor se despidió del \"Verde\" con un mensaje en redes sociales. También dejará el equipo Thomas Oliveri.",
+   "cuerpo": [
+    "El defensor Ignacio Terán, capitán de Germinal en los últimos dos ciclos, anunció que no seguirá en el club el año próximo. Lo hizo a través de un posteo emotivo en su cuenta de Facebook.",
+    "Terán llegó al club en 2019, logró el ascenso al Federal A en 2023 y fue protagonista de las últimas campañas. Además, fue campeón de la Liga del Valle.",
+    "Thomas Oliveri, una de las figuras de la campaña pasada en el torneo federal, también se despidió del equipo."
+   ],
+   "arte": "cancha",
+   "tema": "Germinal"
+  },
+  {
    "id": "chubut-55-plantas-pesqueras-2026",
    "fecha": "2026-12-29T21:07:40-03:00",
    "sec": "politica",
@@ -291,8 +353,7 @@
     "En la Cancha La Mata se extrajeron líquidos de las piletas y del arroyo y se removieron sólidos que fueron trasladados al predio industrial, mientras que en la derivación de agua limpia se continuó con el control del nivel del arroyo y se programó el reabastecimiento de combustible de la bomba."
    ],
    "arte": "petroleo",
-   "tema": "Arroyo La Mata",
-   "lugar": "lead"
+   "tema": "Arroyo La Mata"
   },
   {
    "id": "madryn-barrio-roca-sin-agua-bombas",
@@ -1298,70 +1359,6 @@
    ],
    "arte": "ciudad",
    "tema": "Concejo de Rawson"
-  },
-  {
-   "id": "rawson-organo-contralor-municipal",
-   "fecha": "2026-12-29T03:06:50-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Rawson constituyó por primera vez el Órgano de Contralor Municipal, previsto desde 2005",
-   "bajada": "El Concejo Deliberante aprobó por unanimidad a sus tres integrantes, que juraron en la última sesión del año.",
-   "cuerpo": [
-    "El Concejo Deliberante de Rawson aprobó por unanimidad la designación de los miembros del Órgano de Contralor Municipal, que prestaron juramento y pusieron en funcionamiento por primera vez un organismo contemplado en la Carta Orgánica desde 2005.",
-    "Asumieron las contadoras María Belén Díaz Carrizo y Grisel Noemí Silva y el contador Alejo Tomás Williams. Sus mandatos iniciales, de dos, cuatro y seis años, se definieron por sorteo, como prevé el mecanismo de la primera integración.",
-    "El intendente Damián Biss, presente en el acto, destacó que \"nunca se había tomado la decisión política ni se había reunido el consenso necesario\" para constituirlo y valoró que la aprobación fuera unánime, con participación de la oposición.",
-    "El organismo tendrá a su cargo el control externo de la gestión presupuestaria, económica, financiera, patrimonial y legal de los gastos municipales, y podrá dictaminar sobre la razonabilidad de los estados contables."
-   ],
-   "arte": "ciudad",
-   "tema": "Concejo de Rawson"
-  },
-  {
-   "id": "caneo-gen-formula-gobernacion",
-   "fecha": "2026-12-29T02:07:16-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Caneo definirá este miércoles quién lo acompañará en la fórmula del GEN para la Gobernación",
-   "bajada": "El precandidato dijo que la mesa directiva y los sectores radicales del espacio analizarán el nombre antes del vencimiento de los plazos partidarios del 30 de diciembre.",
-   "cuerpo": [
-    "Gabriel Caneo, precandidato a gobernador por el GEN, anticipó que este miércoles podría quedar definido quién lo acompañará en la fórmula para las elecciones provinciales del 21 de marzo de 2027. La decisión será analizada por la mesa directiva del partido junto con los sectores del radicalismo que integran el espacio.",
-    "Entre las alternativas para la representación territorial, mencionó a dirigentes de Comodoro Rivadavia, Esquel y Puerto Madryn. También indicó que la intención del GEN es presentar candidatos en la mayor cantidad posible de localidades de Chubut.",
-    "Explicó que en algunos distritos participarán junto a partidos vecinales y en otros competirán con listas propias. En Trelew, sostuvo que la propuesta es presentar una candidatura sin alianzas con otras fuerzas.",
-    "Sobre las listas de diputados provinciales, afirmó que están trabajando en los nombres y que el armado todavía está en proceso. Vinculó la definición de las candidaturas con el vencimiento de los plazos partidarios previstos para el 30 de diciembre."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "punto-limpio-movil-fin-de-ano",
-   "fecha": "2026-12-29T02:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "El Punto Limpio Móvil recorrerá Gaiman, Playa Unión y Trelew en la semana de Año Nuevo",
-   "bajada": "El servicio del consorcio GIRSU VIRCh-Valdés recibirá residuos reciclables, electrónicos y pilas el 30 y 31 de diciembre y el 2 de enero.",
-   "cuerpo": [
-    "El Punto Limpio Móvil del consorcio GIRSU VIRCh-Valdés recibirá residuos sólidos reciclables, aparatos eléctricos y electrónicos (RAEE) y pilas durante la semana de Año Nuevo.",
-    "El miércoles 30 de diciembre estará en la Plaza Roca de Gaiman, sobre la avenida Eugenio Tello, de 16 a 20. El jueves 31, en Playa Unión, atenderá de 9 a 13 en la avenida Juan Manuel de Rosas al 200, frente a la estación de Fotobiología.",
-    "Luego del feriado del viernes 1 de enero, el servicio retomará su actividad habitual el sábado 2, de 9 a 13, en calle 9 de Julio, casi Ramón y Cajal, en Trelew.",
-    "Los vecinos pueden acercar plásticos, metales, vidrios, papel, cartón, RAEE y pilas, y a cambio reciben compost elaborado en las plantas de separación, útil para parques y jardines."
-   ],
-   "arte": "valle",
-   "tema": "Residuos"
-  },
-  {
-   "id": "punto-verde-integral-comodoro-1-enero",
-   "fecha": "2026-12-29T01:06:51-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro abre el 1 de enero su primer Punto Verde Integral para frenar los microbasurales",
-   "bajada": "El predio, en la Planta de Tratamiento de Residuos de zona sur, tiene nueve bateas para materiales voluminosos y reciclables.",
-   "cuerpo": [
-    "El viernes 1 de enero comenzará a funcionar el primer Punto Verde Integral de Comodoro Rivadavia, una iniciativa del intendente Othar Macharashvili para dar una salida concreta a los vecinos con residuos que no deben ir a los contenedores domiciliarios y así erradicar los microbasurales.",
-    "Forma parte del nuevo contrato de concesión del servicio de higiene urbana y es el primero de los cinco puntos previstos en el pliego, que se instalarán de forma progresiva en la zona sur y la zona norte.",
-    "El predio, ubicado en la Planta de Tratamiento de Residuos Sólidos Urbanos, cuenta con nueve bateas para electrodomésticos, madera, colchones, neumáticos, escombros, restos de poda, metales, plásticos, cartón, papel y vidrio. Personal de la concesionaria recibirá y orientará a los vecinos.",
-    "Funcionará de lunes a viernes de 8 a 18 y los sábados, domingos y feriados de 8 a 13. La secretaria de Servicios Públicos, Cintia Juárez, pidió el compromiso de cada vecino para cuidar el espacio común."
-   ],
-   "arte": "ciudad",
-   "tema": "Residuos"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
