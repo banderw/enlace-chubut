@@ -77,6 +77,57 @@
  ],
  "notas": [
   {
+   "id": "radar-pecom-rada-tilly-sedimentos",
+   "fecha": "2026-12-30T18:06:52-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Incendio de PECOM: la ONG RADAR pide ampliar los análisis en Rada Tilly y estudiar los sedimentos marinos",
+   "bajada": "A casi un mes del siniestro, la organización planteó dudas sobre qué químicos llegaron al mar y si los estudios cubren todas las sustancias.",
+   "cuerpo": [
+    "A casi un mes del incendio en la planta de PECOM y del escurrimiento hacia el arroyo La Mata y el mar, la ONG RADAR para el Desarrollo Sostenible planteó interrogantes sobre el alcance de los estudios que respaldaron la habilitación recreativa de la playa de Rada Tilly.",
+    "La organización valoró que bajaron los valores de hidrocarburos, pero advirtió que los parámetros analizados podrían no contemplar todas las sustancias involucradas. Pidió saber qué químicos había almacenados, si hay contaminantes en los sedimentos marinos y qué criterios técnicos aplicaron los organismos oficiales.",
+    "\"El debate no debe limitarse a si los últimos muestreos cumplen con los niveles guía de la normativa, sino a determinar si los estudios realizados alcanzan para caracterizar el riesgo real\", señaló RADAR en un documento difundido este miércoles.",
+    "La entidad recordó que PECOM comercializa bactericidas, inhibidores de corrosión, solventes, dispersantes y floculantes, y aclaró que identificarlos no implica asumir que todos llegaron al mar, sino reducir la incertidumbre para diseñar un monitoreo preciso."
+   ],
+   "arte": "playa",
+   "tema": "Incendio PECOM"
+  },
+  {
+   "id": "ceps-capacitaciones-2026-15000-participantes",
+   "fecha": "2026-12-30T18:06:51-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Las capacitaciones del CEPS cerraron 2026 con más de 15.000 participantes en 47 localidades",
+   "bajada": "La Dirección de Formación y el Centro de Estudios Políticos y Sociales registraron 16.516 inscripciones, un 65% más que en 2025.",
+   "cuerpo": [
+    "La Dirección de Formación y Capacitación y el Centro de Estudios Políticos y Sociales (CEPS), que dependen de la Secretaría General de Gobierno, cerraron 2026 con un fuerte crecimiento. Hubo 16.516 inscripciones, un 65% más que en 2025, y 15.378 participantes, un 16,5% más.",
+    "Además se entregaron 11.877 certificaciones, un 30,7% más que el año anterior, y las propuestas llegaron a 47 localidades. Sumando 2025 y 2026, se superaron las 26.000 inscripciones y las 20.000 certificaciones.",
+    "La descentralización fue uno de los ejes: se llevaron cursos a grandes ciudades y también a pequeñas localidades y comunas rurales, con modalidades presenciales, virtuales, híbridas y autoadministradas.",
+    "El trabajo se hizo junto a los tres Poderes del Estado provincial, municipios, universidades, empresas y organizaciones, y abarcó temas como tecnología, inteligencia artificial, salud, liderazgo, género y gestión pública."
+   ],
+   "arte": "escuela",
+   "gacetilla": true,
+   "tema": "Capacitación"
+  },
+  {
+   "id": "turismo-nacional-vuelve-trelew-14-marzo",
+   "fecha": "2026-12-30T18:06:50-03:00",
+   "sec": "deportes",
+   "ciudad": "Trelew",
+   "titulo": "El Turismo Nacional vuelve a Trelew el 14 de marzo y buscan traer también al Turismo Carretera",
+   "bajada": "El gobernador Ignacio Torres anunció la fecha junto al intendente Gerardo Merino y al piloto Mario Valle, que correrá en el TC desde 2027.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres anunció que el Turismo Nacional regresará a Trelew el domingo 14 de marzo de 2027. También confirmó que se harán las gestiones necesarias para que la ciudad vuelva a recibir al Turismo Carretera, algo que no ocurre desde hace diez años.",
+    "El anuncio se hizo junto al intendente Gerardo Merino, el presidente de Chubut Deportes, Milton Reyes, y el piloto chubutense Mario Valle, que dará un salto a la máxima categoría del automovilismo argentino. \"Tenemos dos muy buenas noticias para Trelew\", dijo Torres.",
+    "Según el Gobernador, la Provincia y el Municipio trabajarán en las reformas que necesita el circuito trelewense para poder sumar al TC. Además, una semana antes de la presentación del Turismo Nacional, Valle hará una demostración abierta para que las familias conozcan el auto con el que competirá.",
+    "Torres destacó el movimiento turístico, comercial y económico que generan estas carreras y sostuvo que Chubut es \"la provincia que más automovilismo tiene en relación con su cantidad de habitantes\"."
+   ],
+   "arte": "ruta",
+   "gacetilla": true,
+   "tema": "Automovilismo",
+   "lugar": "lead"
+  },
+  {
    "id": "ovina-chubut-balance-2026-lana",
    "fecha": "2026-12-30T17:07:30-03:00",
    "sec": "ultimas",
@@ -186,8 +237,7 @@
     "Siguen vigentes las exigencias: es obligatoria la denuncia inmediata de cualquier sospecha o caso, y para trasladar hacienda desde esos departamentos hay que acreditar los baños de inmersión y tramitar el DT-e. Los ovinos de pedigrí para exposiciones y remates pueden quedar eximidos si cumplen los requisitos."
    ],
    "arte": "meseta",
-   "tema": "Sarna ovina",
-   "lugar": "lead"
+   "tema": "Sarna ovina"
   },
   {
    "id": "comodoro-unpsjb-carreras-tecnologicas-2027",
@@ -1323,51 +1373,6 @@
    ],
    "arte": "playa",
    "tema": "Año Nuevo"
-  },
-  {
-   "id": "germinal-teran-no-sigue",
-   "fecha": "2026-12-29T22:06:42-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Ignacio Terán, capitán de Germinal, anunció que no continuará en el club",
-   "bajada": "El defensor se despidió del \"Verde\" con un mensaje en redes sociales. También dejará el equipo Thomas Oliveri.",
-   "cuerpo": [
-    "El defensor Ignacio Terán, capitán de Germinal en los últimos dos ciclos, anunció que no seguirá en el club el año próximo. Lo hizo a través de un posteo emotivo en su cuenta de Facebook.",
-    "Terán llegó al club en 2019, logró el ascenso al Federal A en 2023 y fue protagonista de las últimas campañas. Además, fue campeón de la Liga del Valle.",
-    "Thomas Oliveri, una de las figuras de la campaña pasada en el torneo federal, también se despidió del equipo."
-   ],
-   "arte": "cancha",
-   "tema": "Germinal"
-  },
-  {
-   "id": "chubut-55-plantas-pesqueras-2026",
-   "fecha": "2026-12-29T21:07:40-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Chubut pasó de 48 a 55 plantas pesqueras entre 2020 y 2026",
-   "bajada": "Un relevamiento del Observatorio del Sistema Pesquero Argentino muestra que la mayoría se concentra en Puerto Madryn y Rawson.",
-   "cuerpo": [
-    "Chubut pasó de tener 48 plantas pesqueras en 2020 a 55 en 2026, según la actualización del relevamiento del Observatorio del Sistema Pesquero Argentino. El aumento es de siete establecimientos, un 14,6%.",
-    "La mayoría se encuentra en Puerto Madryn y Rawson/Puerto Rawson, que también figuran entre los principales destinos de las descargas pesqueras de la provincia.",
-    "El estudio señala que Mar del Plata ocupó históricamente un lugar central, pero que en las últimas tres décadas la actividad creció en otros puntos del litoral, entre ellos Chubut."
-   ],
-   "arte": "mar",
-   "tema": "Pesca"
-  },
-  {
-   "id": "carolina-coria-doble-pro-card-trelew",
-   "fecha": "2026-12-29T21:07:39-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "La trelewense Carolina Coria consiguió la doble Pro Card de NPC Argentina",
-   "bajada": "Ganó las categorías Open y Masters del Pro Qualifier 2026 en Rosario y un día después fue subcampeona en la Sur Pro Cup.",
-   "cuerpo": [
-    "La trelewense Carolina Coria obtuvo la doble Pro Card de NPC Argentina tras consagrarse campeona en las categorías Open y Masters del Pro Qualifier 2026, disputado el 12 de diciembre en el Hotel City Center de Rosario.",
-    "Apenas 24 horas después volvió a competir, esta vez frente a atletas profesionales en la Sur Pro Cup, en el mismo escenario, y logró el segundo puesto entre 14 competidoras.",
-    "La doble tarjeta le abre la posibilidad de participar en competencias profesionales y de proyección internacional."
-   ],
-   "arte": "cancha",
-   "tema": "Fisicoculturismo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
