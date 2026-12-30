@@ -1,86 +1,31 @@
 {
  "notas": [
   {
-   "id": "prefectura-pesquero-ruso-golfo-san-jorge",
+   "id": "casa-del-chubut-balance-2026-buenos-aires",
    "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Pesca ilegal",
-   "lugar": "lead",
-   "titulo": "Prefectura detectó un pesquero ruso que habría pescado ilegalmente en el golfo San Jorge",
-   "bajada": "El buque Novaya Zemlya, de 70 metros de eslora, ingresó el lunes a la Zona Económica Exclusiva argentina y habría hecho pesca de arrastre.",
+   "ciudad": "Provincia",
+   "tema": "Casa del Chubut",
+   "titulo": "La Casa del Chubut en Buenos Aires cerró 2026 con ferias, actividades culturales y apoyo a estudiantes",
+   "bajada": "La sede porteña de la provincia hizo un balance positivo del año, con presencia en eventos turísticos, productivos y culturales de alcance nacional.",
    "cuerpo": [
-    "La Prefectura Naval Argentina detectó el ingreso de un buque pesquero de bandera rusa a la Zona Económica Exclusiva Argentina, a la altura del golfo San Jorge. Según informó la fuerza en un comunicado, el barco, llamado Novaya Zemlya y de 70 metros de eslora, habría realizado tareas de pesca ilegal con la modalidad de arrastre.",
-    "La embarcación entró durante la mañana del lunes en el área de jurisdicción pesquera argentina y permaneció unos 15 minutos, tiempo en el que recorrió más de 1,14 millas náuticas, unos 2,1 kilómetros, a una velocidad promedio de 4,7 nudos. Por sus desplazamientos antes, durante y después de la incursión, las autoridades concluyeron que su comportamiento era compatible con actividad pesquera.",
-    "Prefectura precisó además que el buque no había reportado ninguna emergencia ni pedido refugio por mal tiempo, y que no regían alertas meteorológicas en la región. La detección se hizo con el Sistema Guardacostas, una plataforma que reúne información de distintas fuentes y permite monitorear los movimientos de las embarcaciones.",
-    "El procedimiento fue autorizado por la Subsecretaría de Recursos Acuáticos y Pesca, lo que supone que el Estado ya no necesita capturar al buque extranjero con las redes o líneas en el agua para iniciar un proceso sancionatorio por pesca ilegal."
+    "La Casa del Chubut en Buenos Aires, ubicada en Sarmiento 1172, concluyó el año con un balance positivo tras meses de actividad institucional, cultural y de acompañamiento a chubutenses que viven o viajan a la Capital Federal por estudios, trámites o motivos de salud. Además, fue una de las sedes del examen de ingreso a las Residencias del Equipo de Salud.",
+    "Durante 2026 la provincia estuvo representada en Bioferia, en el Hipódromo de Palermo; en la Expo Vinos & Negocios, con un stand de bodegas y productores de destilados; en la feria Caminos y Sabores, con una veintena de productores y artesanos; y en la Feria Internacional de Turismo y Hotelga, en La Rural. En diciembre participó del encuentro Best Tourism Villages de ONU Turismo, donde se destacó el potencial de Puerto Pirámides, Gaiman, Trevelin y Gualjaina.",
+    "En el plano deportivo, la sede fue anfitriona del Ente Patagónico del Deporte y recibió al Comité Olímpico Argentino. También acompañó la presentación de la exposición empresarial EVENPA 2027 y, en noviembre, recibió a cientos de jóvenes de la provincia que viajaron para encontrarse con el Papa León XIV.",
+    "A lo largo del año el espacio fue escenario de jornadas literarias y musicales con autores y cantores patagónicos, actividades de promoción de la lectura con escuelas y, en octubre, de la Feria del Libro Patagónica, con gran afluencia de público."
    ],
-   "foto": "pesca",
-   "arte": "mar",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-29-0-la-prefectura-detecto-un-pesquero-ruso-que-habria-operado-ilegalmente-en-aguas-de-chubut"
-  },
-  {
-   "id": "incendio-yacimiento-laprida-comodoro",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendios",
-   "lugar": "lado",
-   "titulo": "Un incendio en un yacimiento avanzó hacia viviendas del barrio Laprida de Comodoro",
-   "bajada": "El fuego de pastizales se desató el lunes por la tarde en la zona oeste de la ciudad; trabajaron bomberos de tres destacamentos.",
-   "cuerpo": [
-    "Un incendio de pastizales registrado el lunes por la tarde en un yacimiento de PECOM, en el barrio Laprida de Comodoro Rivadavia, generó preocupación por el avance de las llamas hacia un sector de viviendas y quintas. El viento favoreció la propagación y obligó a desplegar un operativo con dotaciones de Bomberos Voluntarios de los destacamentos 2, 3 y 4.",
-    "En el marco del siniestro también se incendió una grúa en una base operativa de la empresa, ubicada cerca del parque eólico Manantiales Behr. Por las características del terreno y la velocidad de propagación se pidió maquinaria para reforzar los trabajos, y PECOM aportó un camión autobomba. Como medida preventiva, se retiraron materiales que estaban cerca de algunas viviendas.",
-    "Vecinos contaron que el fuego empezó a unos 800 metros y que en pocos minutos avanzó hacia el sector por efecto del viento. «Las llamas caminan muy rápido con el viento», describieron. La columna de humo se vio desde otros puntos de la ciudad, incluso desde el barrio Industrial."
-   ],
-   "foto": "incendioforestal",
-   "arte": "humo",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-27-0-un-incendio-en-yacimiento-de-pecom-avanzo-hacia-un-sector-de-viviendas-en-laprida"
-  },
-  {
-   "id": "teatrazo-ultima-edicion-madryn",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Teatrazo",
-   "lugar": "lado",
-   "titulo": "El Teatrazo de Puerto Madryn tendrá su 21° y última edición, del 7 al 20 de enero",
-   "bajada": "Los organizadores decidieron despedir el festival nacional de teatro «en estado de fiesta» tras 21 años.",
-   "cuerpo": [
-    "Maribel Bordenave anunció el lanzamiento de la 21° edición del Festival Nacional de Teatro Teatrazo, que se hará del 7 al 20 de enero en El Galpón de la Escalera, y confirmó que será la última de su historia. «Después de 21 años hemos decidido que queremos despedirnos en estado de fiesta, que no pierda partes, que sea celebración», explicó.",
-    "Según dijo, la decisión busca preservar la esencia del proyecto frente a un contexto económico complejo: «Cuando se ajusta, se ajusta, se ajusta, las cosas empiezan a deformar». Aclaró que no responde a reclamos ni a responsabilidades de un sector en particular, sino a una mirada atenta de la realidad.",
-    "La primera edición fue el 18 de enero de 2007. Bordenave recordó que entonces era impensable ofrecer teatro un jueves en Madryn y que el festival pasó de ciclos de fin de semana a 14 días corridos. Destacó el acompañamiento de Aluar, el Ente Mixto y la Municipalidad de Puerto Madryn.",
-    "La despedida tendrá 8 obras y 14 funciones, todas a las 22 en El Galpón de la Escalera, con elencos de Madryn, Paraná, Córdoba, San Martín de los Andes y Mendoza, entre ellos Los Irreverentes, Las Soñadoras, Hermanas Montani y Pría."
-   ],
-   "foto": "teatro",
-   "arte": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.png",
-   "origen": "https://www.diariojornada.com.ar/429681/espectaculos/el_festival_nacional_de_artes_escenicas_teatrazo_tendra_su_ultima_funcion"
-  },
-  {
-   "id": "raiz-emprendedora-ferias-verano",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Emprendedores",
-   "titulo": "Raíz Emprendedora cerró el año en Rawson y ya prepara sus ferias de verano",
-   "bajada": "El programa provincial participó de la feria del Telebingo Navideño y confirmó su agenda de enero en cuatro localidades.",
-   "cuerpo": [
-    "El programa Raíz Emprendedora, de la Secretaría General de Gobierno, cerró su calendario anual con la feria del Telebingo Navideño de Lotería del Chubut, realizada el miércoles 23 de diciembre en el Centro Cultural Rawson, frente a la Legislatura. La jornada fue organizada junto con la Municipalidad de Rawson, reunió a emprendedoras y familias de 16:30 a 21 y tuvo el sorteo de casi $400 millones en premios y un cierre musical con Candu Domínguez.",
-    "Con la mirada puesta en el verano, el programa abrió la convocatoria para las ferias de las fiestas populares. La agenda confirmada para enero de 2027 incluye la Fiesta Nacional de la Fruta Fina, del 8 al 10 en El Hoyo; la Fiesta de la Esquila en Río Mayo, el 16 y 17; el Festival Cervecero del Bosque en Lago Puelo, del 22 al 24; y la Lotefest de Puerto Madryn, el 29."
-   ],
-   "foto": "comercio",
+   "foto": "gobierno",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-26-0-raiz-emprendedora-cerro-el-ano-en-rawson-y-proyecta-sus-ferias-de-verano-en-las-fiestas-populares-del-chubut"
+   "origen": "https://cholilaonline.ar/2026/12/casa-del-chubut-balance-2026-ferias-cultura-jovenes.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429661/economia/otra_vez_el_riesgo_pais_de_argentina_supera_los_800_puntos",
-  "https://www.diariojornada.com.ar/429642/economia/el_consumo_en_supermercados_cayo_durante_octubre",
-  "https://www.diariojornada.com.ar/429683/espectaculos/max_carra_se_suma_axel_para_una_espectacular_apertura_de_temporada",
-  "https://www.elchubut.com.ar/regionales/2026-12-29-20-29-0-municipales-de-trelew-cobran-el-jueves-7",
-  "https://cholilaonline.ar/2026/12/subsidios-de-luz-y-gas-2.html",
-  "https://cholilaonline.ar/2026/12/cgt-pettovello-apertura-importaciones-paritarias.html",
-  "https://cholilaonline.ar/2026/12/cubanos-residentes-en-argentina.html",
-  "https://cholilaonline.ar/2026/12/bruno-pogliano-libro-la-politica-del-consenso-el-bolson.html"
+  "https://www.diariojornada.com.ar/429629/sapiens/financiamiento_internacional_para_fortalecer_la_seguridad_hidrica_del_rio_chubut",
+  "https://www.elchubut.com.ar/regionales/2026-12-29-20-24-0-joven-trelewense-se-recibio-de-medica-con-honores-y-continua-su-formacion-profesional",
+  "https://www.elchubut.com.ar/rawson/2026-12-29-20-22-0-elecciones-2027-convocan-a-extranjeros-a-empadronarse",
+  "https://www.elchubut.com.ar/rawson/2026-12-29-20-22-0-el-intendente-biss-encabezo-la-entrega-de-titulos-de-propiedad-a-21-familias-que-esperaban-hace-40-anos",
+  "https://www.elchubut.com.ar/rawson/2026-12-29-20-21-0-cooperativa-de-rawson-denuncio-vandalismo-en-el-sistema-lagunar",
+  "https://cholilaonline.ar/2026/12/los-planes-electorales-de-milei-para-2027.html",
+  "https://cholilaonline.ar/2026/12/raiz-emprendedora-agenda-ferias-fiestas-populares-chubut.html",
+  "https://cholilaonline.ar/2026/12/duro-cruce-del-foro-de-discapacidad-contra-milei-por-sus-dichos.html"
  ]
 }

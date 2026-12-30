@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "casa-del-chubut-balance-2026-buenos-aires",
+   "fecha": "2026-12-30T04:06:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "La Casa del Chubut en Buenos Aires cerró 2026 con ferias, actividades culturales y apoyo a estudiantes",
+   "bajada": "La sede porteña de la provincia hizo un balance positivo del año, con presencia en eventos turísticos, productivos y culturales de alcance nacional.",
+   "cuerpo": [
+    "La Casa del Chubut en Buenos Aires, ubicada en Sarmiento 1172, concluyó el año con un balance positivo tras meses de actividad institucional, cultural y de acompañamiento a chubutenses que viven o viajan a la Capital Federal por estudios, trámites o motivos de salud. Además, fue una de las sedes del examen de ingreso a las Residencias del Equipo de Salud.",
+    "Durante 2026 la provincia estuvo representada en Bioferia, en el Hipódromo de Palermo; en la Expo Vinos & Negocios, con un stand de bodegas y productores de destilados; en la feria Caminos y Sabores, con una veintena de productores y artesanos; y en la Feria Internacional de Turismo y Hotelga, en La Rural. En diciembre participó del encuentro Best Tourism Villages de ONU Turismo, donde se destacó el potencial de Puerto Pirámides, Gaiman, Trevelin y Gualjaina.",
+    "En el plano deportivo, la sede fue anfitriona del Ente Patagónico del Deporte y recibió al Comité Olímpico Argentino. También acompañó la presentación de la exposición empresarial EVENPA 2027 y, en noviembre, recibió a cientos de jóvenes de la provincia que viajaron para encontrarse con el Papa León XIV.",
+    "A lo largo del año el espacio fue escenario de jornadas literarias y musicales con autores y cantores patagónicos, actividades de promoción de la lectura con escuelas y, en octubre, de la Feria del Libro Patagónica, con gran afluencia de público."
+   ],
+   "arte": "ciudad",
+   "tema": "Casa del Chubut"
+  },
+  {
    "id": "raiz-emprendedora-ferias-verano",
    "fecha": "2026-12-30T03:06:42-03:00",
    "sec": "ultimas",
@@ -1347,22 +1363,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "madryn-talleres-culturales-verano-2027-inscripcion",
-   "fecha": "2026-12-29T09:06:53-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn abre la inscripción a los Talleres Culturales de Verano 2027 el 4 de enero",
-   "bajada": "La convocatoria estará abierta hasta el viernes 8 y la inscripción es presencial en la sede de cada taller.",
-   "cuerpo": [
-    "La Municipalidad de Puerto Madryn abrirá la inscripción a los Talleres Culturales de Verano 2027 durante la primera semana de enero, desde el lunes 4 hasta el viernes 8. La propuesta es impulsada por la Subsecretaría de Cultura.",
-    "Quienes quieran participar deberán anotarse de manera presencial, en la sede donde se dicte el taller elegido y directamente con el profesor o la profesora a cargo, según los días y horarios de cada actividad.",
-    "La oferta incluye música, danza, teatro, artes visuales, literatura, gastronomía, oficios y actividades de bienestar. Entre las sedes figuran las vecinales de los barrios El Porvenir, Perito Moreno y Piedra Buena, y la Dirección de Juventudes en el barrio Roque González.",
-    "Además, habrá actividades abiertas al público en distintos espacios de la ciudad que no requieren inscripción previa."
-   ],
-   "arte": "escenario",
-   "tema": "Cultura"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
