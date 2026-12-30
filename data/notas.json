@@ -77,6 +77,69 @@
  ],
  "notas": [
   {
+   "id": "sarna-ovina-senasa-alerta-2027",
+   "fecha": "2026-12-30T16:07:07-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Sarna ovina: el Senasa extendió hasta fines de 2027 la alerta sanitaria en Chubut",
+   "bajada": "La medida incorpora al departamento Tehuelches y alcanza ahora a ocho departamentos de la provincia.",
+   "cuerpo": [
+    "El Senasa prorrogó hasta el 31 de diciembre de 2027 la alerta sanitaria por sarna ovina en Chubut y sumó al departamento Tehuelches. La Disposición 28/2026, publicada en el Boletín Oficial, busca frenar la propagación de la enfermedad y proteger las áreas libres de la Patagonia.",
+    "La vigilancia abarca ahora Gastre, Telsen, Cushamen, Languiñeo, Paso de Indios, Mártires, Gaiman y Tehuelches. Más del 75% de los focos detectados se concentra en Cushamen. El organismo remarcó que el baño por inmersión es la única alternativa terapéutica con eficacia comprobada.",
+    "Siguen vigentes las exigencias: es obligatoria la denuncia inmediata de cualquier sospecha o caso, y para trasladar hacienda desde esos departamentos hay que acreditar los baños de inmersión y tramitar el DT-e. Los ovinos de pedigrí para exposiciones y remates pueden quedar eximidos si cumplen los requisitos."
+   ],
+   "arte": "meseta",
+   "tema": "Sarna ovina",
+   "lugar": "lead"
+  },
+  {
+   "id": "comodoro-unpsjb-carreras-tecnologicas-2027",
+   "fecha": "2026-12-30T16:07:06-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro y la UNPSJB proyectan nuevas carreras tecnológicas y una agenda conjunta para 2027",
+   "bajada": "El intendente Othar Macharashvili y el rector Gustavo Fleitas definieron las prioridades de trabajo del próximo año.",
+   "cuerpo": [
+    "El intendente de Comodoro Rivadavia, Othar Macharashvili, y el rector de la Universidad Nacional de la Patagonia San Juan Bosco, Gustavo Fleitas, se reunieron para evaluar lo hecho en 2026 y planear el trabajo conjunto de 2027. Entre los ejes figuran nuevas carreras vinculadas con la tecnología, el fortalecimiento de la educación superior y la formación de profesionales según las demandas del mercado laboral.",
+    "Ambas autoridades coincidieron en ampliar la cooperación más allá del ámbito educativo, con iniciativas de investigación y generación de conocimiento para responder a las necesidades de la comunidad.",
+    "Fleitas explicó que era un encuentro pendiente para hacer un balance del año y analizar el papel de la Universidad en la ciudad, y celebró el buen diálogo con el Municipio. También señaló que la institución buscará acompañar la transformación productiva de Comodoro con proyectos de investigación y propuestas académicas."
+   ],
+   "arte": "escuela",
+   "tema": "UNPSJB",
+   "lugar": "lado"
+  },
+  {
+   "id": "rawson-controles-pirotecnia-comercio",
+   "fecha": "2026-12-30T16:07:05-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson intensificó los controles por pirotecnia y propone reemplazarla por shows de drones",
+   "bajada": "Solo un comercio tenía mercadería no autorizada, menos que el año pasado; la preocupación está en la venta clandestina en domicilios.",
+   "cuerpo": [
+    "La Dirección General de Comercio de Rawson reforzó los controles contra la venta ilegal de pirotecnia antes de los festejos de fin de año. Su titular, Alejo Williams, informó que hasta ahora solo en un local se encontraron chasquibunes, un saldo menor al del año pasado, cuando se sancionó a dos comercios.",
+    "Según explicó, el municipio puede ingresar de inmediato a los comercios habilitados, pero en las viviendas particulares necesita una orden de allanamiento. En esos casos actúa junto con la Policía, que interviene primero y luego convoca al área comercial.",
+    "Williams advirtió que gran parte de la mercadería proviene del contrabando y alimenta una cadena de ventas informales. Ante el impacto de los estruendos en personas y animales, propuso orientar los festejos hacia alternativas como los espectáculos de luces con drones."
+   ],
+   "arte": "noche",
+   "tema": "Pirotecnia",
+   "lugar": "lado"
+  },
+  {
+   "id": "huracan-comodoro-licencia-argentino-del-interior",
+   "fecha": "2026-12-30T16:07:04-03:00",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Huracán de Comodoro pidió licencia para jugar el Argentino del Interior",
+   "bajada": "Es el segundo club chubutense en anotarse para el torneo, después del CEC de Trelew, y podrían sumarse otros.",
+   "cuerpo": [
+    "Huracán de Comodoro Rivadavia presentó el pedido de licencia para participar del Argentino del Interior. De esta manera, se convirtió en el segundo equipo de Chubut en hacerlo, luego del CEC de Trelew.",
+    "Otros clubes de la provincia podrían seguir el mismo camino: J.J. Moreno de Puerto Madryn, y CAI y Jorge Newbery de Comodoro Rivadavia aparecen entre los posibles interesados.",
+    "Para la región Patagonia hay ocho cupos disponibles y tres ya tienen dueño: Sol de Mayo, Alianza de Cutral Có y Escorpión de Río Gallegos."
+   ],
+   "arte": "cancha",
+   "tema": "Argentino del Interior"
+  },
+  {
    "id": "comodoro-vecinal-san-martin-obras-2027",
    "fecha": "2026-12-30T15:07:13-03:00",
    "sec": "cuenca",
@@ -316,8 +379,7 @@
     "Los puestos nocturnos se distribuirán de forma alternada en distintos sectores y no se precisarán lugares ni horarios, para generar efecto sorpresa. Los agentes recién egresados del centro de instrucción de Madryn ya comenzaron a trabajar. También hay refuerzo de seguridad en Puerto Pirámides."
    ],
    "arte": "playa",
-   "tema": "Año Nuevo",
-   "lugar": "lado"
+   "tema": "Año Nuevo"
   },
   {
    "id": "seros-autotest-vph-balance",
@@ -333,8 +395,7 @@
     "Por ciudad, Trelew encabezó con 1.404 autotest (36,46%), seguida por Rawson con 765, Comodoro Rivadavia con 592, Puerto Madryn con 560 y Esquel con 529. Entre mayo y diciembre de 2026 se sumaron 1.218 estudios, un crecimiento del 46,3% del acumulado."
    ],
    "arte": "escuela",
-   "tema": "Salud",
-   "lugar": "lado"
+   "tema": "Salud"
   },
   {
    "id": "playa-parana-reordenamiento-casillas",
@@ -349,8 +410,7 @@
     "El esquema tuvo una primera prueba esta semana, cuando se registró una marea extraordinaria: el agua no llegó hasta las casillas, que quedaron fuera de su alcance. Además, el sector cuenta con nuevos baños públicos ya habilitados para vecinos y turistas."
    ],
    "arte": "playa",
-   "tema": "Playa Paraná",
-   "lugar": "lead"
+   "tema": "Playa Paraná"
   },
   {
    "id": "pirotecnia-mascotas-perdidas-chubut-navidad",
@@ -1301,69 +1361,6 @@
    ],
    "arte": "cancha",
    "tema": "Liga del Valle"
-  },
-  {
-   "id": "alto-rio-senguer-trail-todo-montana",
-   "fecha": "2026-12-29T19:07:39-03:00",
-   "sec": "turismo",
-   "ciudad": "Alto Río Senguer",
-   "titulo": "Alto Río Senguer prepara su primer trail \"Todo Montaña\" para el 7 de febrero",
-   "bajada": "La carrera tendrá recorridos de 21 y 12 kilómetros entre los lagos La Plata y Fontana; las inscripciones están abiertas hasta el 15 de enero.",
-   "cuerpo": [
-    "Alto Río Senguer vivirá el domingo 7 de febrero la primera edición del Trail Running \"Todo Montaña\", en dos distancias: 21 y 12 kilómetros. La competencia coincide con el fin de semana largo de carnaval y tendrá como escenario el eje Lago La Plata, Lago Fontana y Río Unión.",
-    "La organiza la Agrupación Los Lagos con el respaldo de la Municipalidad, tras gestiones con Turismo, Cultura y el intendente Miguel Mongilardi. El circuito de 21K es un medio maratón de montaña y el de 12K está pensado para quienes buscan su primera experiencia en senderos. El kit incluye remera y medalla finisher.",
-    "Las inscripciones cuestan 150 mil pesos para 21K y 100 mil para 12K, y permanecen habilitadas hasta el 15 de enero de 2027. Los interesados pueden consultar al 2945-467795.",
-    "\"Queremos que la gente venga a disfrutar de lo que tenemos en los lagos\", dijo Damián Mesa, referente de la agrupación. Los organizadores estiman que entre el 80% y el 90% de los corredores llegará desde fuera de la localidad, con impacto en comercios, gastronomía y alojamientos."
-   ],
-   "arte": "cordillera",
-   "tema": "Trail running"
-  },
-  {
-   "id": "prefectura-rawson-nuevo-jefe-galarza",
-   "fecha": "2026-12-29T19:07:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Juan Fabricio Galarza asumió como jefe de la Prefectura de Puerto Rawson",
-   "bajada": "Reemplaza al prefecto principal Mauro Sebastián Sainz, que estuvo dos años al frente de la dependencia.",
-   "cuerpo": [
-    "Se realizó en Puerto Rawson la ceremonia de cambio de jefatura de la Prefectura Naval Argentina, con la asunción del prefecto Juan Fabricio Galarza en reemplazo del prefecto principal Mauro Sebastián Sainz. El acto fue presidido por el prefecto de Zona Mar Argentino Norte, Claudio Omar Miceli.",
-    "Participaron el intendente Damián Biss, funcionarios municipales, el concejal Juan Flores Revillot, autoridades provinciales, representantes de las Fuerzas Armadas y de seguridad, veteranos de Malvinas, integrantes de instituciones portuarias y personal retirado y pensionado de Prefectura.",
-    "En su despedida, Sainz hizo un balance de sus dos años de gestión y destacó el trabajo compartido: \"Haber cumplido la misión asignada por la superioridad no ha sido mérito propio, sino el resultado del esfuerzo colectivo\", dijo. También agradeció a las instituciones, fuerzas, sindicatos marítimos, veteranos de Malvinas y personal retirado que lo acompañaron.",
-    "Al dirigirse a Galarza le deseó éxitos y sostuvo que \"la autoridad alcanza su sentido más alto cuando se ejerce como servicio\"."
-   ],
-   "arte": "faro",
-   "tema": "Prefectura"
-  },
-  {
-   "id": "rawson-padron-extranjeros-inscripcion-2027",
-   "fecha": "2026-12-29T19:07:37-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Rawson abre el 4 de enero la inscripción al padrón de extranjeros para las elecciones municipales",
-   "bajada": "El plazo vence el 29 de enero; la elección de autoridades municipales está prevista para el 21 de marzo de 2027.",
-   "cuerpo": [
-    "El Tribunal Electoral Municipal de Rawson informó que desde el 4 de enero de 2027 recibirá las inscripciones de los vecinos extranjeros que quieran incorporarse al padrón para votar en la elección de autoridades municipales del 21 de marzo.",
-    "El trámite se hace en las oficinas del Tribunal, en la sede del Concejo Deliberante, en Luis Costa 173, casi esquina Sarmiento, de lunes a viernes de 8 a 16. El plazo para inscribirse vence el 29 de enero.",
-    "Hay que concurrir con el DNI original vigente y, de ser posible, con la constancia de residencia de Migraciones. Quienes ya se empadronaron en elecciones anteriores también pueden pasar a verificar que sus datos estén correctamente cargados."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "deportivo-madryn-platense-segundo-rival-apertura-2027",
-   "fecha": "2026-12-29T19:07:36-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Platense, el segundo rival de Deportivo Madryn en el Apertura 2027",
-   "bajada": "El equipo de Luis García visitará al Calamar en Buenos Aires en su primera presentación como visitante en la Liga Profesional.",
-   "cuerpo": [
-    "El conjunto de Vicente López será el segundo adversario de Deportivo Madryn en el Torneo Apertura 2027. El equipo dirigido por Luis García viajará a Buenos Aires para afrontar su primer partido como visitante en la Liga Profesional.",
-    "Platense llega de un 2026 de resultados dispares en el torneo local, pero con una final de Copa Argentina, que perdió 3-0 ante Boca, y una destacada actuación en la Libertadores, donde superó a Coquimbo Unido en octavos y cayó en cuartos ante Fluminense.",
-    "Para la nueva temporada el club recuperó a Favio Orsi y Sergio Gómez, la dupla que lo llevó a conquistar el primer título de su historia. Antes, Walter Zunino había dejado el cargo en el segundo semestre y Martín Palermo condujo al equipo en las copas hasta el final de su vínculo.",
-    "Además del torneo local y la Copa Argentina, el Calamar jugará la Copa Libertadores 2027."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

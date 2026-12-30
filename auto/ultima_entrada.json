@@ -1,117 +1,83 @@
 {
  "notas": [
   {
-   "id": "tercer-detenido-intento-robo-joyeria-madryn",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Seguridad",
-   "titulo": "Detuvieron en Trelew al tercer sospechoso por el intento de robo a una joyería de Madryn",
-   "bajada": "Un hombre con pedido de captura fue localizado este miércoles por la División Búsqueda de Personas. El hecho ocurrió en agosto, en pleno centro de Puerto Madryn.",
+   "id": "huracan-comodoro-licencia-argentino-del-interior",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Argentino del Interior",
+   "titulo": "Huracán de Comodoro pidió licencia para jugar el Argentino del Interior",
+   "bajada": "Es el segundo club chubutense en anotarse para el torneo, después del CEC de Trelew, y podrían sumarse otros.",
    "cuerpo": [
-    "Efectivos de la División Búsqueda de Personas de Trelew reconocieron este miércoles, cerca de las 11, a un hombre que tenía pedido de captura y detención por un robo agravado en grado de tentativa. Los uniformados ya contaban con el aviso de la División Investigaciones de Puerto Madryn sobre la medida judicial.",
-    "Tras identificarlo y demorarlo, se hicieron las comunicaciones con las autoridades judiciales. El sospechoso quedó alojado en la Comisaría Seccional Tercera de Trelew, a la espera de la audiencia de control de detención.",
-    "El caso se remonta a agosto, cuando un grupo de delincuentes intentó entrar a la joyería Lord, en el centro de Puerto Madryn, mediante un boquete practicado desde un comercio lindero. Por ese episodio ya habían sido detenidos otros dos hombres, y con este arresto la investigación suma un tercer sospechoso."
+    "Huracán de Comodoro Rivadavia presentó el pedido de licencia para participar del Argentino del Interior. De esta manera, se convirtió en el segundo equipo de Chubut en hacerlo, luego del CEC de Trelew.",
+    "Otros clubes de la provincia podrían seguir el mismo camino: J.J. Moreno de Puerto Madryn, y CAI y Jorge Newbery de Comodoro Rivadavia aparecen entre los posibles interesados.",
+    "Para la región Patagonia hay ocho cupos disponibles y tres ya tienen dueño: Sol de Mayo, Alianza de Cutral Có y Escorpión de Río Gallegos."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429742/deportes/huracan_de_comodoro_pidio_licencia_para_jugar_el_argentino_del_interior"
+  },
+  {
+   "id": "rawson-controles-pirotecnia-comercio",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Pirotecnia",
+   "titulo": "Rawson intensificó los controles por pirotecnia y propone reemplazarla por shows de drones",
+   "bajada": "Solo un comercio tenía mercadería no autorizada, menos que el año pasado; la preocupación está en la venta clandestina en domicilios.",
+   "cuerpo": [
+    "La Dirección General de Comercio de Rawson reforzó los controles contra la venta ilegal de pirotecnia antes de los festejos de fin de año. Su titular, Alejo Williams, informó que hasta ahora solo en un local se encontraron chasquibunes, un saldo menor al del año pasado, cuando se sancionó a dos comercios.",
+    "Según explicó, el municipio puede ingresar de inmediato a los comercios habilitados, pero en las viviendas particulares necesita una orden de allanamiento. En esos casos actúa junto con la Policía, que interviene primero y luego convoca al área comercial.",
+    "Williams advirtió que gran parte de la mercadería proviene del contrabando y alimenta una cadena de ventas informales. Ante el impacto de los estruendos en personas y animales, propuso orientar los festejos hacia alternativas como los espectáculos de luces con drones."
    ],
    "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/429730/policiales/detuvieron_al_tercer_sospechoso_por_el_intento_de_robo_a_una_joyeria"
+   "origen": "https://canal12web.com/rawson-intensifica-los-controles-por-la-venta-de-pirotecnia-ilegal/"
   },
   {
-   "id": "justicia-rechazo-cautelar-treffinger",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Elecciones 2027",
-   "titulo": "La Justicia electoral rechazó la cautelar de Treffinger contra la intervención de La Libertad Avanza",
-   "bajada": "El juzgado federal también desestimó la revocatoria y la apelación subsidiaria, y dio cinco días hábiles al partido para responder la demanda.",
-   "cuerpo": [
-    "La Justicia Federal con competencia electoral rechazó la medida cautelar que presentó el diputado nacional por Chubut César Treffinger contra la intervención de La Libertad Avanza en la provincia. La resolución también dejó sin efecto el pedido de revocatoria de un auto del 28 de diciembre y la apelación planteada en forma subsidiaria.",
-    "Treffinger había recurrido a la Justicia después de que las autoridades nacionales del partido, que encabeza Karina Milei, lo desplazaran de la conducción provincial y designaran un interventor para Chubut. La presentación ingresó el 29 de diciembre y tramita en el Juzgado Criminal y Correccional Federal N.º 1, Secretaría Electoral.",
-    "El tribunal dispuso darle a la causa el trámite previsto en el artículo 65 de la Ley 23.298 y correr traslado de la demanda a La Libertad Avanza Orden Nacional, que tendrá cinco días hábiles para contestar."
-   ],
-   "foto": "justicia",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-30-14-11-0-la-justicia-rechazo-la-medida-cautelar-de-treffinger"
-  },
-  {
-   "id": "fiesta-provincial-calafate-tecka-2027",
-   "sec": "turismo",
-   "ciudad": "Tecka",
-   "tema": "Fiestas de verano",
-   "titulo": "Tecka confirmó la 37.ª Fiesta Provincial del Calafate para el 12, 13 y 14 de febrero",
-   "bajada": "La comisión organizadora anunció las fechas y adelantó que las destrezas y jineteadas se harán en el nuevo campo de doma municipal.",
-   "cuerpo": [
-    "El pueblo de Tecka se prepara para una nueva edición de su fiesta popular: la 37.ª Fiesta Provincial del Calafate se realizará los días 12, 13 y 14 de febrero.",
-    "La comisión organizadora informó que en los próximos días se darán a conocer las actividades, entre ellas las destrezas y jineteadas en el flamante campo de doma municipal \"Jinete Alberto Jara, Betito\".",
-    "\"Vayan preparando las ganas de disfrutar, compartir y pasar momentos inolvidables\", invitó la comisión, que prometió compartir muy pronto el cronograma completo."
-   ],
-   "foto": "folclore",
-   "arte": "meseta",
-   "origen": "https://www.elchubut.com.ar/meseta-y-comarca/2026-12-30-13-59-0-la-fiesta-del-calafate-se-realizara-del-12-al-14-de-febrero"
-  },
-  {
-   "id": "suh-cinco-claves-bromatologia",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Salud",
-   "titulo": "Síndrome urémico hemolítico: Bromatología repasó cinco medidas para evitar enfermedades por alimentos",
-   "bajada": "Con el calor, el jefe del área provincial, Diego Sabán, remarcó los cuidados para proteger sobre todo a los menores de cinco años.",
-   "cuerpo": [
-    "Con la llegada de las altas temperaturas, el jefe del Departamento Provincial de Bromatología, Diego Sabán, recordó las cinco medidas esenciales para reducir el riesgo de enfermedades transmitidas por alimentos, entre ellas el síndrome urémico hemolítico (SUH), que afecta especialmente a los niños menores de cinco años.",
-    "Sabán explicó que la prevención depende también de la higiene del entorno, el uso de agua segura y los hábitos cotidianos. El lavado de manos es una de las claves y no alcanza con hacerlo antes de cocinar: también hay que lavarse después de volver de la calle, cambiar pañales, sacar la basura o tocar mascotas. \"Es un hábito tan simple que nos da mucha seguridad a la hora de los alimentos\", dijo.",
-    "Otra medida es evitar la contaminación cruzada: mantener separados los alimentos crudos de los ya preparados e higienizar tablas, utensilios y superficies. Además, recomendó cocinar bien las carnes, sobre todo la carne picada, que debe perder por completo el color rosado, ya que al picarla las bacterias se distribuyen en toda la pieza."
-   ],
-   "foto": "medico",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/sindrome-uremico-hemolitico-cinco-claves-para-evitar-enfermedades-transmitidas-por-alimentos/"
-  },
-  {
-   "id": "servicoop-balance-2026-cammesa-al-dia",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Servicoop",
-   "titulo": "Servicoop cerró 2026 con balance positivo y al día con Cammesa",
-   "bajada": "Su presidente, Jorge Ferrari, destacó 20 meses consecutivos de pago corriente y obras como 2.500 luminarias LED y 6.000 metros de redes nuevas.",
-   "cuerpo": [
-    "En una reunión del Consejo de Administración que repasó la gestión de 2026, el presidente de Servicoop, Jorge Ferrari, afirmó que el resultado fue positivo en obras, programas y orden de las cuentas. Indicó que la cooperativa paga el corriente de Cammesa de manera ininterrumpida desde hace 20 meses y que está al día con los proveedores locales.",
-    "En infraestructura, se instalaron más de 2.500 luminarias LED en distintos barrios y se tendieron 6.000 metros de nuevas redes de energía. También se compraron transformadores y bombas para agua y saneamiento, y se renovó la flota con una retroexcavadora, camiones, pick-up y utilitarios.",
-    "La entidad formó comisiones técnicas, con integrantes del Consejo y asesores legales, para garantizar el cumplimiento de los reglamentos con trato igualitario; como resultado se normalizaron conexiones clandestinas y se regularizaron casos de fraude. Ferrari anticipó que 2027 traerá desafíos que exigirán avanzar unidos."
-   ],
-   "foto": "electricidad",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/servicoop-cerro-2026-con-balance-positivo-y-al-dia-con-cammesa.html"
-  },
-  {
-   "id": "comodoro-vecinal-san-martin-obras-2027",
+   "id": "comodoro-unpsjb-carreras-tecnologicas-2027",
    "sec": "cuenca",
    "ciudad": "Comodoro Rivadavia",
-   "tema": "Obras en Comodoro",
-   "titulo": "Comodoro: terminaron el repaso vial en San Martín y proyectan el primer espacio verde del barrio",
-   "bajada": "El secretario de Infraestructura, Marcelo Solohaga, se reunió con la nueva comisión vecinal para definir una agenda de obras para 2027.",
+   "tema": "UNPSJB",
+   "titulo": "Comodoro y la UNPSJB proyectan nuevas carreras tecnológicas y una agenda conjunta para 2027",
+   "bajada": "El intendente Othar Macharashvili y el rector Gustavo Fleitas definieron las prioridades de trabajo del próximo año.",
    "cuerpo": [
-    "El secretario de Infraestructura, Obras y Servicios Públicos de Comodoro, Marcelo Solohaga, se reunió con la nueva comisión directiva de la vecinal del barrio San Martín para relevar necesidades y fijar acciones para 2027. Los equipos municipales ya terminaron el repaso con maquinaria vial en las zonas altas, un reclamo por la transitabilidad.",
-    "\"Sabemos lo importante que es mejorar la circulación para quienes viven en esos sectores\", dijo Solohaga. Además, junto a Obras Públicas se comenzará a diseñar el primer espacio verde del barrio, pensado para el encuentro y la recreación de las familias.",
-    "En los primeros días de enero comenzarán el mantenimiento y la puesta en valor de la sede vecinal, y se acordó sostener una agenda de trabajo permanente entre el Municipio y la comisión."
+    "El intendente de Comodoro Rivadavia, Othar Macharashvili, y el rector de la Universidad Nacional de la Patagonia San Juan Bosco, Gustavo Fleitas, se reunieron para evaluar lo hecho en 2026 y planear el trabajo conjunto de 2027. Entre los ejes figuran nuevas carreras vinculadas con la tecnología, el fortalecimiento de la educación superior y la formación de profesionales según las demandas del mercado laboral.",
+    "Ambas autoridades coincidieron en ampliar la cooperación más allá del ámbito educativo, con iniciativas de investigación y generación de conocimiento para responder a las necesidades de la comunidad.",
+    "Fleitas explicó que era un encuentro pendiente para hacer un balance del año y analizar el papel de la Universidad en la ciudad, y celebró el buen diálogo con el Municipio. También señaló que la institución buscará acompañar la transformación productiva de Comodoro con proyectos de investigación y propuestas académicas."
    ],
-   "foto": "barrio",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/barrio-san-martin-comodoro-termino-repaso-vial-espacio-verde.html"
+   "foto": "universidad",
+   "arte": "escuela",
+   "origen": "https://canal12web.com/comodoro-y-la-unpsjb-impulsaran-nuevas-carreras-tecnologicas-y-una-agenda-conjunta-para-2027/"
+  },
+  {
+   "id": "sarna-ovina-senasa-alerta-2027",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Sarna ovina",
+   "titulo": "Sarna ovina: el Senasa extendió hasta fines de 2027 la alerta sanitaria en Chubut",
+   "bajada": "La medida incorpora al departamento Tehuelches y alcanza ahora a ocho departamentos de la provincia.",
+   "cuerpo": [
+    "El Senasa prorrogó hasta el 31 de diciembre de 2027 la alerta sanitaria por sarna ovina en Chubut y sumó al departamento Tehuelches. La Disposición 28/2026, publicada en el Boletín Oficial, busca frenar la propagación de la enfermedad y proteger las áreas libres de la Patagonia.",
+    "La vigilancia abarca ahora Gastre, Telsen, Cushamen, Languiñeo, Paso de Indios, Mártires, Gaiman y Tehuelches. Más del 75% de los focos detectados se concentra en Cushamen. El organismo remarcó que el baño por inmersión es la única alternativa terapéutica con eficacia comprobada.",
+    "Siguen vigentes las exigencias: es obligatoria la denuncia inmediata de cualquier sospecha o caso, y para trasladar hacienda desde esos departamentos hay que acreditar los baños de inmersión y tramitar el DT-e. Los ovinos de pedigrí para exposiciones y remates pueden quedar eximidos si cumplen los requisitos."
+   ],
+   "foto": "ovejas",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "arte": "campo",
+   "origen": "https://cholilaonline.ar/2026/12/sarna-ovina-chubut-ocho-departamentos-alerta-2027-cushamen-75-casos.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429723/magazine/recomendaciones_para_evitar_mascotas_perdidas_por_pirotecnia",
-  "https://www.diariojornada.com.ar/429734/politica/sin_oferta_oficial_la_paritaria_estatal_paso_a_cuarto_intermedio",
-  "https://www.diariojornada.com.ar/429732/politica/homenaje_por_los_100_anos_del_nacimiento_de_raul_alfonsin",
-  "https://www.adnsur.com.ar/sociedad/vecinos-de-stella-maris-evitaron-que-el-incendio-de-pastizales-llegara-a-sus-viviendas-en-comodoro_a6b3543538a1e9ce9eb923e73",
-  "https://www.opisantacruz.com.ar/2026/12/30/una-consultora-internacional-y-la-unpsjb-auditan-el-derrame-de-pecom/",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-13-0-0-jones-y-zamarreno-destacaron-el-acompanamiento-de-torres-y-la-necesidad-de-fortalecer-el-desarrollo-productivo-del-valle",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-30-9-55-0-cuando-vuelve-los-8-escalones-con-guido-kaczka",
-  "https://canal12web.com/un-sismo-de-magnitud-56-sacudio-salta-y-fue-percibido-en-otras-provincias/",
-  "https://canal12web.com/rawson-imputaron-a-un-hombre-por-intentar-llevarse-sandwiches-y-cerveza-de-un-comercio/",
-  "https://cholilaonline.ar/2026/12/gobierno-busca-inversiones-electricas-para-reducir-los-cortes-de-luz.html",
-  "https://cholilaonline.ar/2026/12/la-industria-volvio-a-caer-en-noviembre-y-acumula-un-2-menos-en-2026.html",
-  "https://canal12web.com/detuvieron-en-trelew-a-un-hombre-con-pedido-de-captura-de-madryn-por-robo-agravado/"
+  "https://www.diariojornada.com.ar/429741/politica/el_gobierno_evito_polemizar_con_leon_xiv_por_cuba",
+  "https://www.diariojornada.com.ar/429729/politica/el_macrismo_avalo_el_ataque_a_la_habana",
+  "https://www.diariojornada.com.ar/429733/policiales/la_pirotecnia_ilegal_se_ofrecia_por_telegram_y_whatsapp",
+  "https://www.elchubut.com.ar/nacionales/2026-12-30-15-41-0-la-sube-ampliara-su-saldo-negativo-de-emergencia-en-enero",
+  "https://www.elchubut.com.ar/nota/2026-12-30-15-15-0-andres-laesprella-fue-convocado-al-seleccionado-argentino",
+  "https://www.elchubut.com.ar/nacionales/2026-12-30-15-13-0-un-fuerte-sismo-sacudio-a-salta",
+  "https://www.elchubut.com.ar/regionales/2026-12-30-15-10-0-municipio-de-gaiman-informa-sobre-la-recoleccion-de-residuos-este-fin-de-ano",
+  "https://canal12web.com/el-bienestar-de-los-argentinos-cerro-2026-con-desigualdades-las-mujeres-y-los-jovenes-los-mas-afectados/",
+  "https://canal12web.com/chubut-distribuyo-equipos-tecnologicos-en-escuelas-y-proyecta-seis-aulas-maker-para-2027/",
+  "https://cholilaonline.ar/2026/12/detienen-en-trelew-a-un-hombre-buscado-por-robo-agravado-en-tentativa.html",
+  "https://cholilaonline.ar/2026/12/trelew-da-30-de-descuento-para-pagar-impuestos-2027-hasta-el-31.html",
+  "https://cholilaonline.ar/2026/12/chubut-entrego-2-796-equipos-tecnologicos-a-258-escuelas-y-suma-aulas.html"
  ]
 }
