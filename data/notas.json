@@ -77,6 +77,54 @@
  ],
  "notas": [
   {
+   "id": "capacitacion-deportes-esquel-consumos",
+   "fecha": "2026-12-30T06:07:01-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Capacitaron al personal de Deportes de Esquel en el abordaje de consumos problemáticos",
+   "bajada": "La formación estuvo a cargo de profesionales del CIT Esquel y se dio en el Gimnasio Municipal.",
+   "cuerpo": [
+    "El Consejo Municipal de Prevención y Asistencia de las Adicciones, junto con la Secretaría de Desarrollo Humano y el CIT Esquel, realizó una capacitación para los profesionales de la Subsecretaría de Deportes del municipio.",
+    "La actividad se desarrolló en la Sala de Conferencias del Gimnasio Municipal y abordó los consumos problemáticos desde una mirada integral, con atención especial a las infancias y adolescencias. Se trabajaron herramientas de prevención, detección temprana y abordajes desde la reducción de daños y la perspectiva de derechos.",
+    "Según se informó, estos espacios buscan fortalecer el rol de los profesionales del deporte como referentes en el acompañamiento de niñas, niños y adolescentes."
+   ],
+   "arte": "cancha",
+   "tema": "Consumos problemáticos",
+   "lugar": "lado"
+  },
+  {
+   "id": "audiovisuales-prevencion-incendios-esquel",
+   "fecha": "2026-12-30T06:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: producen audiovisuales sobre los incendios forestales para reforzar la prevención",
+   "bajada": "La sede local de la UNPSJB, el ISET 815 y la Secretaría de Bosques recuperaron testimonios de la última temporada.",
+   "cuerpo": [
+    "En el marco del programa «Bosques Nativos, Patrimonio de la Humanidad», la sede Esquel de la Universidad Nacional de la Patagonia San Juan Bosco impulsó un trabajo conjunto con instituciones educativas y provinciales para abordar el impacto de los incendios forestales en la región.",
+    "La iniciativa articuló al coordinador y estudiantes de la carrera de Multimedios del ISET 815 con el Área de Prevención de la Secretaría de Bosques del Chubut. El resultado fueron distintas producciones audiovisuales que recuperan experiencias y testimonios sobre las consecuencias del fuego en la última temporada, con énfasis en las huellas que dejó en el entorno natural y en las comunidades.",
+    "Con la premisa de que «el fuego permanece y la prevención también es una tarea colectiva», el objetivo es fortalecer la prevención durante todo el año."
+   ],
+   "arte": "cordillera",
+   "tema": "Incendios forestales",
+   "lugar": "lado"
+  },
+  {
+   "id": "cooperativa-electrica-trelew-balance-2026",
+   "fecha": "2026-12-30T06:06:59-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "La Cooperativa Eléctrica de Trelew hizo balance de 2026 y habló de reordenamiento y transparencia",
+   "bajada": "El Consejo de Administración dijo que, al asumir, encontró documentación faltante y desórdenes administrativos, y que sigue revisando gestiones anteriores.",
+   "cuerpo": [
+    "El Consejo de Administración de la Cooperativa Eléctrica de Trelew presentó un balance del año, que describió como un período de reordenamiento institucional, de apertura de espacios de diálogo con los vecinos y de avance hacia una administración «más transparente y eficiente».",
+    "Según explicaron, al asumir se encontraron con «una situación institucional y administrativa alarmante», con documentación faltante o extraviada. Afirmaron que en cuatro meses se recuperó información, se ordenaron procedimientos y se pusieron a disposición de los socios datos económicos y financieros. También señalaron que se siguen analizando balances y decisiones de gestiones anteriores para determinar posibles irregularidades y responsabilidades.",
+    "Durante el año hubo encuentros con comisiones vecinales y delegados, se hicieron trabajos de iluminación en distintas arterias de la ciudad y se publicaron los resúmenes financieros en el sitio oficial de la entidad, electricatrelew.coop.ar, para que los asociados puedan consultarlos."
+   ],
+   "arte": "ciudad",
+   "tema": "Cooperativa Eléctrica",
+   "lugar": "lead"
+  },
+  {
    "id": "areas-protegidas-chubut-8000-visitas-navidad",
    "fecha": "2026-12-30T05:06:52-03:00",
    "sec": "turismo",
@@ -164,8 +212,7 @@
     "La despedida tendrá 8 obras y 14 funciones, todas a las 22 en El Galpón de la Escalera, con elencos de Madryn, Paraná, Córdoba, San Martín de los Andes y Mendoza, entre ellos Los Irreverentes, Las Soñadoras, Hermanas Montani y Pría."
    ],
    "arte": "escenario",
-   "tema": "Teatrazo",
-   "lugar": "lado"
+   "tema": "Teatrazo"
   },
   {
    "id": "incendio-yacimiento-laprida-comodoro",
@@ -180,8 +227,7 @@
     "Vecinos contaron que el fuego empezó a unos 800 metros y que en pocos minutos avanzó hacia el sector por efecto del viento. «Las llamas caminan muy rápido con el viento», describieron. La columna de humo se vio desde otros puntos de la ciudad, incluso desde el barrio Industrial."
    ],
    "arte": "humo",
-   "tema": "Incendios",
-   "lugar": "lado"
+   "tema": "Incendios"
   },
   {
    "id": "prefectura-pesquero-ruso-golfo-san-jorge",
@@ -197,8 +243,7 @@
     "El procedimiento fue autorizado por la Subsecretaría de Recursos Acuáticos y Pesca, lo que supone que el Estado ya no necesita capturar al buque extranjero con las redes o líneas en el agua para iniciar un proceso sancionatorio por pesca ilegal."
    ],
    "arte": "mar",
-   "tema": "Pesca ilegal",
-   "lugar": "lead"
+   "tema": "Pesca ilegal"
   },
   {
    "id": "caputo-financiamiento-organismos-1080-millones",
@@ -1317,51 +1362,6 @@
    ],
    "arte": "noche",
    "tema": "Policiales Comodoro"
-  },
-  {
-   "id": "ruta-40-habilitan-23-km-facundo-los-tamariscos",
-   "fecha": "2026-12-29T11:07:10-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Ruta 40: habilitan 23 kilómetros reparados entre Los Tamariscos y Facundo",
-   "bajada": "El Gobierno del Chubut abrió al tránsito el primer tramo de la reparación integral y seguirá con los 19 kilómetros restantes.",
-   "cuerpo": [
-    "El Gobierno del Chubut habilitó el tránsito en los primeros 23 kilómetros de la obra de reparación integral de la Ruta Nacional 40 entre Los Tamariscos y Facundo. En total, el proyecto recuperará 42 kilómetros de calzada con fondos provinciales, dentro del Plan Galina.",
-    "Los trabajos incluyeron retirar el pavimento deteriorado, recuperar la base y colocar una capa de 15 centímetros de material granular anticongelante, banquinas incluidas. Después se aplicaron productos asfálticos y se colocó una carpeta asfáltica de cinco centímetros, además de carteles y demarcación horizontal.",
-    "Con esta habilitación, la provincia continuará con las mismas tareas en los 19 kilómetros que faltan. La obra demanda una inversión de $22.352.621.868 y se enmarca en el acuerdo gestionado por el gobernador Ignacio Torres, que permite cancelar deuda con la Nación mediante obras en rutas nacionales."
-   ],
-   "arte": "ruta",
-   "tema": "Obras viales"
-  },
-  {
-   "id": "nuevo-puente-esquel-calle-tello",
-   "fecha": "2026-12-29T10:06:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel construirá un nuevo puente sobre la calle Gobernador Tello con un plazo de 150 días",
-   "bajada": "La obra reemplazará la alcantarilla actual y mejorará la conectividad de Los Sauces, Mutrapa y varios barrios.",
-   "cuerpo": [
-    "El proyecto prevé reemplazar la alcantarilla de la calle Tello, que tiene limitaciones para el tránsito pesado, y recuperar la conectividad plena para vehículos particulares, camiones y transporte público urbano. Incluye veredas elevadas, vados accesibles y barandas de seguridad, además de protección del cauce frente a la erosión y adecuaciones del drenaje pluvial.",
-    "El plazo de ejecución es de 150 días corridos desde el inicio de los trabajos. Beneficiará a Los Sauces, Mutrapa y los barrios de 44, 74, 84, 100 y 150 Viviendas, hoy con restricciones para cruzar. También se pavimentará calle Gobernador Tello en ese sector.",
-    "El intendente Taccetta destacó las gestiones ante el Gobierno provincial y agradeció al gobernador Ignacio Torres por el acompañamiento."
-   ],
-   "arte": "ruta",
-   "tema": "Obras"
-  },
-  {
-   "id": "parque-los-alerces-tarifas-ingreso",
-   "fecha": "2026-12-29T10:06:50-03:00",
-   "sec": "turismo",
-   "ciudad": "Esquel",
-   "titulo": "Parque Nacional Los Alerces: cuánto cuesta la entrada y quiénes ingresan gratis",
-   "bajada": "La tarifa general es de $35.000 y los residentes de Esquel, Trevelin y Cholila no pagan, según el cuadro vigente desde junio de 2026.",
-   "cuerpo": [
-    "Con la temporada de verano en marcha, crecen las consultas sobre el ingreso al Parque Nacional Los Alerces. De acuerdo con el cuadro tarifario de la Administración de Parques Nacionales vigente desde el 1º de junio de 2026, la tarifa general es de $35.000, los residentes nacionales pagan $15.000, los residentes de Chubut $8.000 y los estudiantes $12.000.",
-    "Los residentes locales de Esquel, Trevelin y Cholila ingresan sin cargo. También están exentos jubilados y pensionados con DNI argentino, niños de 0 a 6 años, personas con discapacidad, visitas educativas, guías habilitados, agentes de Parques Nacionales, visitas protocolares y veteranos de Malvinas.",
-    "Otra duda frecuente es si el ticket comprado en una portada sirve para entrar por otra, en particular entre la Portada Norte y la Portada Sur."
-   ],
-   "arte": "cordillera",
-   "tema": "Temporada de verano"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
