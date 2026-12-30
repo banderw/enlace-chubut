@@ -1,98 +1,67 @@
 {
  "notas": [
   {
-   "id": "playa-parana-nucleos-humedos",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Temporada de playas",
-   "titulo": "Playa Paraná suma un núcleo húmedo y baños químicos en Punta Cuevas para el verano",
-   "bajada": "El reordenamiento de la zona resistió una marea extraordinaria y el municipio sumó nuevos servicios sanitarios para quienes visitan la costa madrynense.",
-   "cuerpo": [
-    "Puerto Madryn instaló un nuevo núcleo húmedo en Playa Paraná, un servicio que los visitantes reclamaban desde hacía tiempo. Funciona todos los días de 8 a 21 y, en ese horario, personal de Maestranza municipal se ocupa del mantenimiento y la limpieza.",
-    "El reordenamiento de la playa pasó una prueba cuando una marea extraordinaria, meses atrás, había arrastrado casillas al Golfo Nuevo. Esta vez el agua no llegó a la zona donde están ubicadas las unidades, lo que permitió resguardar las instalaciones de vecinos y turistas.",
-    "Los núcleos húmedos de la zona de los food trucks, cerca del monumento a San Francisco de Paola, fueron reubicados durante el verano. Para cubrir la demanda en Punta Cuevas se colocarán baños químicos, medida que seguirá hasta marzo, cuando los núcleos vuelvan a la zona de los carros de comida."
-   ],
-   "foto": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "playa",
-   "origen": "https://www.diariojornada.com.ar/429669/magazine/instalaron_nucleos_humedos_en_playa_parana"
-  },
-  {
-   "id": "lexx-dj-cossio-muero-por-ti",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Música",
-   "titulo": "Dos músicos de Comodoro, detrás de “Muero por ti”, la canción que superó las 400.000 reproducciones",
-   "bajada": "Lexx y DJ Cossio contaron cómo un tema nacido casi de casualidad se viralizó en redes y llegó a otros países de Latinoamérica.",
-   "cuerpo": [
-    "Lexx (Edgar Alexis Ojeda) y el DJ y productor David Cossio, ambos de Comodoro Rivadavia, lograron que su tema “Muero por ti” se viralizara en redes sociales y superara las 400.000 reproducciones.",
-    "La idea fue de Cossio, que había preparado en su casa una versión ampliada de una canción que le gustaba, pensada en principio para otro artista. Cuando se la mostró a Lexx, este se tiró la letra y el tema salió casi de inmediato. “No nos esperábamos tantas repercusiones”, dijo Cossio.",
-    "En sus primeras 24 horas la canción alcanzó las 100.000 reproducciones, y esa señal los llevó a grabar el videoclip. Para el rodaje convocaron a integrantes de Ruta Solitaria y a otros clubes de autos. El tema circuló con fuerza en TikTok e Instagram y llegó a distintos países, y los músicos preparan nuevos proyectos para 2027."
-   ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://www.adnsur.com.ar/cultura---espectaculos/agenda-cultural/-no-esperabamos-tanta-repercusion---dos-musicos-de-comodoro-detras-de--muero-por-ti---la-cancion-que-se-volvio-viral_a6b33e87e11af7abd7049f312"
-  },
-  {
-   "id": "incendio-pastizales-aldea-casas-blancas",
-   "sec": "policiales",
-   "ciudad": "Rawson",
-   "tema": "Incendios",
-   "titulo": "Un incendio de pastizales en Rawson afectó a cuatro propiedades del barrio Aldea Casas Blancas",
-   "bajada": "El fuego alcanzó vegetación y un galpón de madera sobre la Ruta Provincial 7; trabajaron dos dotaciones de Bomberos Voluntarios.",
-   "cuerpo": [
-    "Un incendio de pastizales afectó a cuatro propiedades del barrio Aldea Casas Blancas, en Rawson, sobre la Ruta Provincial 7. El fuego alcanzó sectores de vegetación y una construcción de madera usada como galpón.",
-    "Los Bomberos Voluntarios fueron convocados a las 10 de la mañana de este martes y enviaron dos dotaciones con nueve efectivos. El operativo fue coordinado por el segundo jefe del Cuerpo Activo, oficial principal Ricardo Sepúlveda."
-   ],
-   "foto": "incendioforestal",
-   "arte": "humo",
-   "origen": "https://canal12web.com/incendio-de-pastizales-en-rawson-afecto-a-cuatro-propiedades/"
-  },
-  {
-   "id": "trelew-bono-150-mil-municipales",
+   "id": "langostino-50-mil-toneladas-descargas-chubut",
    "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Salarios municipales",
-   "titulo": "Trelew pagará un bono de $150.000 a los municipales y sumará $20.000 al básico de horas cátedra",
-   "bajada": "Las medidas se oficializaron con resoluciones del intendente Gerardo Merino publicadas en el Boletín Oficial.",
+   "ciudad": "Rawson",
+   "tema": "Pesca",
+   "titulo": "Langostino: la flota amarilla superó las 50.000 toneladas descargadas en lo que va de la temporada",
+   "bajada": "El presidente de la Cámara de la Flota Amarilla de Chubut, Gustavo González, calificó los niveles de captura como excepcionales y estimó en 500 millones de dólares el aporte del langostino de aguas provinciales.",
    "cuerpo": [
-    "La Municipalidad de Trelew oficializó un bono extraordinario de $150.000, no remunerativo y por única vez, para los trabajadores del escalafón municipal. Alcanza a la administración central y al personal del Tribunal de Faltas, el Tribunal de Cuentas y el OMRESP.",
-    "Quienes trabajan bajo el régimen de horas cátedra y tienen 30 horas o más cobrarán el bono completo; con una carga menor, recibirán un monto proporcional. El beneficio no incluye al intendente ni a los funcionarios de la planta política cuyos haberes dependen del sueldo del jefe comunal.",
-    "Además, la Resolución 4567 incorpora una suma fija remunerativa de $20.000 al básico del personal de horas cátedra, tanto titulares como ayudantes. Este grupo no había quedado incluido en el adicional dispuesto antes para el resto del escalafón, y el aumento será retroactivo a noviembre."
+    "Gustavo González, presidente de la Cámara de la Flota Amarilla de Chubut (Cafach), hizo un balance de la temporada: las descargas de langostino ya superaron las 50.000 toneladas a fines de diciembre. «No tenemos registros de algún año donde hayamos tenido en tan corto plazo semejantes niveles de captura», sostuvo.",
+    "Según explicó, el aumento responde sobre todo a las condiciones biológicas del recurso y no a los conflictos sindicales de temporadas anteriores. Como ejemplo, indicó que el año pasado los barcos necesitaban más de 24 horas y dos mareas para llenar las bodegas, mientras que ahora lo logran en unas 12 horas. Aclaró que todavía no hay un informe técnico del Inidep que determine las causas de esa mayor concentración.",
+    "Sobre el impacto económico, González dijo que el langostino aporta casi mil millones de dólares al país y que la mitad se pesca en aguas provinciales de Rawson, lo que equivale a unos 500 millones de dólares. Señaló además que Rawson ocupa el primer lugar del país durante la temporada de langostino fresco, que Puerto Madryn tiene una importante operatoria de calamar y langostino de aguas nacionales y que también suma la actividad de Comodoro Rivadavia."
    ],
-   "foto": "gobierno",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/trelew-otorgara-un-bono-de-150-mil-a-los-empleados-municipales-y-anuncio-un-aumento-para-el-personal-de-horas-catedra/"
+   "foto": "puerto",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-7.webp",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-35-0-chubut-concentra-las-principales-descargas-pesqueras-del-pais-y-el-langostino-genera-unos-500-millones-de-dolares"
   },
   {
-   "id": "madryn-detenido-vidriera-jean",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "tema": "Seguridad",
-   "titulo": "Puerto Madryn: detuvieron a un joven de 23 años que rompió una vidriera y robó un jean",
-   "bajada": "Las cámaras del Centro de Monitoreo permitieron seguir su recorrido hasta la costa, donde fue localizado.",
+   "id": "plan-participativo-rio-chubut-tnc-conicet",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Río Chubut",
+   "titulo": "Un consorcio científico planifica de forma participativa el uso del agua del Río Chubut",
+   "bajada": "El proyecto «Agua, ciencia y territorio» suma el respaldo de The Nature Conservancy y apunta a fortalecer la seguridad hídrica de la cuenca con datos y participación social.",
    "cuerpo": [
-    "Un joven de 23 años fue detenido en Puerto Madryn tras romper el cristal de un comercio de calle 25 de Mayo al 358 y llevarse un pantalón de jean. El hecho ocurrió la tarde del lunes 28 de diciembre.",
-    "Un testigo contó que el hombre escapó hacia el sur por 25 de Mayo. El Centro de Monitoreo revisó las cámaras y vio que dobló por 9 de Julio hacia el este, dato que orientó la búsqueda.",
-    "Personal de la Sección Operaciones lo encontró cerca de los baños públicos de la costa, con un corte en la mano izquierda y el jean en su poder. Quedó a disposición de la Justicia."
+    "Un consorcio de instituciones científicas y académicas de Chubut sumó el apoyo de The Nature Conservancy (TNC) para ejecutar el proyecto «Agua, ciencia y territorio: Planificación participativa del Río Chubut», elaborado por el Grupo Técnico de la Cuenca del Río Chubut. La idea es cruzar datos hidroclimáticos, ambientales y sociales para fortalecer la seguridad hídrica con criterios basados en evidencia.",
+    "El plan incluye una base hidroclimática con información validada, un diagnóstico social mediante entrevistas y talleres, un modelo hidrológico para evaluar escenarios futuros, un programa de monitoreo continuo del río y de los canales de riego, y el acompañamiento para consolidar el Fondo de Agua de la Cuenca del Río Chubut.",
+    "El grupo reúne a especialistas del IPEEC-CONICET, el IPCSH-CONICET, el INTA, la UNPSJB, la Universidad del Chubut y la UTN Facultad Regional Chubut. El proyecto comenzó en septiembre de 2026, se extenderá hasta agosto de 2027 y concentrará el grueso de sus actividades desde febrero. TNC acompaña la investigación científica local desde 2012."
    ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/rompio-la-vidriera-de-un-comercio-en-madryn-robo-un-jean-y-fue-detenido-en-la-costa/"
+   "foto": "rio",
+   "arte": "valle",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/agua-chubut-plan-participativo-monitoreo-canales-riego-fondo-hidrico.html"
+  },
+  {
+   "id": "universidades-apelaran-fallo-financiamiento",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "tema": "Financiamiento universitario",
+   "titulo": "Las universidades nacionales apelarán el fallo que declaró abstracto el reclamo por el financiamiento",
+   "bajada": "El CIN considera que todavía no están dadas las condiciones para cerrar la causa, porque los fondos comprometidos aún no se transfirieron.",
+   "cuerpo": [
+    "Las universidades nacionales apelarán el fallo de la Cámara en lo Contencioso Administrativo Federal que declaró abstracto el reclamo por la Ley de Financiamiento Universitario. Desde el Consejo Interuniversitario Nacional (CIN) cuestionaron la decisión: «Es bastante insólito el fallo, porque todavía no se promulgó la ley del Presupuesto y no se transfirieron aún las cuotas». Tienen diez días hábiles para presentar el recurso.",
+    "Los jueces Sergio Gustavo Fernández y José Luis López Castiñeira entendieron que la sanción del Presupuesto 2027 resolvía las cuestiones que originaron el expediente. Las universidades sostienen que la aprobación legislativa no alcanza para acreditar el cumplimiento efectivo de la norma.",
+    "En el CIN aclararon que no buscan reabrir el conflicto político: el acuerdo del debate presupuestario contempla la recomposición salarial y los gastos de funcionamiento, con unos $9,3 billones entre partidas universitarias y la Jurisdicción 91. La prioridad ahora es que los fondos lleguen a las instituciones."
+   ],
+   "foto": null,
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/financiamiento-universitario-apelaran-fallo-milei-fondos-presupuesto.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429660/magazine/construiran_un_nuevo_puente_sobre_el_arroyo_esquel",
-  "https://www.diariojornada.com.ar/429657/magazine/provincia_entrego_equipamiento_tecnologico_al_hospital_de_rawson",
-  "https://www.diariojornada.com.ar/429655/magazine/alerta_en_jujuy_confirmaron_34_muertes_por_la_ola_de_calor",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-29-23-3-0-el-15-de-enero-prime-video-sumara-a-su-grilla-la-pelicula-de-wanda-nara",
-  "https://www.elchubut.com.ar/regionales/2026-12-29-20-37-0-torres-le-sacaria-casi-24-puntos-de-ventaja-a-luque-en-la-pelea-por-la-gobernacion",
-  "https://www.elchubut.com.ar/regionales/2026-12-29-20-37-0-provincia-habilito-el-transito-en-el-sector-de-la-ruta-40-que-reparo-con-recursos-propios",
-  "https://www.elchubut.com.ar/regionales/2026-12-29-20-36-0-damian-torres-es-el-interventor-de-lla-en-chubut",
-  "https://canal12web.com/un-intento-de-robo-en-una-casa-de-cambio-de-chubut-termino-en-un-violento-tiroteo/",
-  "https://cholilaonline.ar/2026/12/miercoles-30-fresco-nublado-comodoro-rada-tilly-maxima-21.html",
-  "https://cholilaonline.ar/2026/12/casacion-claudia-insaurralde-lazaro-baez-arresto-domiciliario.html",
-  "https://cholilaonline.ar/2026/12/tension-chubut-karina-milei-intervino-lla-treffinger-nacho-torres.html",
-  "https://cholilaonline.ar/2026/12/milei-mar-a-lago-ataque-trump-cuba-la-habana.html"
+  "https://www.diariojornada.com.ar/429693/deportes/conmocion_por_la_desaparicion_del_arquero_de_santos_tras_un_choque_de_lanchas",
+  "https://www.diariojornada.com.ar/429691/deportes/un_grande_de_brasil_compite_con_boca_por_tiago_palacios",
+  "https://www.diariojornada.com.ar/429692/deportes/manchester_city_empato_y_dejo_ir_la_chance_de_quedar_a_un_punto_del_arsenal",
+  "https://www.diariojornada.com.ar/429651/magazine/un_barrio_se_quedo_sin_agua_por_un_problema_en_las_bombas",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-30-0-20-0-masterchef-celebrity-comenzo-el-repechaje",
+  "https://www.elchubut.com.ar/regionales/2026-12-29-20-34-0-ypf-luz-adquirio-un-parque-eolico-de-chubut-y-apunta-a-abastecer-los-data-centers",
+  "https://www.elchubut.com.ar/regionales/2026-12-29-20-34-0-merino-en-don-bosco-la-vecinal-tendra-gas-luego-de-20-anos-y-fortalecera-la-formacion-en-oficios",
+  "https://canal12web.com/foo-fighters-u2-karol-g-y-luis-miguel-encabezan-los-shows-confirmados-en-argentina-para-2027/",
+  "https://cholilaonline.ar/2026/12/paritarias-utcydra-capital-humano-basico-carga-descarga-1755083.html",
+  "https://cholilaonline.ar/2026/12/incendio-en-rio-grande-murio-cantante-la-china-franco.html"
  ]
 }
