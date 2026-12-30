@@ -1,117 +1,76 @@
 {
  "notas": [
   {
-   "id": "narcotrafico-100-kilos-cocaina-2026",
-   "sec": "policiales",
-   "ciudad": "Provincia",
-   "tema": "Seguridad",
-   "titulo": "La Policía del Chubut secuestró más de 100 kilos de cocaína en 2026, un récord provincial",
-   "bajada": "El Gobierno provincial informó que el secuestro de cocaína creció casi 1.000% respecto de años anteriores, con más de 160 allanamientos y 76 detenidos.",
-   "cuerpo": [
-    "La Policía del Chubut cerró 2026 con cifras récord en la lucha contra el narcotráfico: durante el año secuestró más de 100 kilos de cocaína en operativos realizados en distintos puntos de la provincia. Según el balance oficial, en años anteriores se incautaban entre 8 y 10 kilos anuales.",
-    "Además, los procedimientos permitieron retirar de circulación 70 kilos de marihuana, 2.200 pastillas de drogas sintéticas y unos 120 troqueles de LSD. Se concretaron más de 160 allanamientos, con 76 personas detenidas y otras 680 imputadas en investigaciones judiciales.",
-    "También se secuestraron 58 vehículos, siete motos, 20 armas de fuego, más de 100 millones de pesos y 180.000 dólares en efectivo. El gobernador Ignacio Torres lo calificó como \"una incautación histórica\" y sostuvo que se trata de droga que no va a llegar a los jóvenes de la provincia y que se desfinanció a las bandas en más de 10.000 millones de pesos.",
-    "El comisario inspector Sergio Salamín, jefe del Área de Drogas Peligrosas, atribuyó los resultados al trabajo articulado entre las divisiones de la Policía, el Ministerio de Seguridad y Justicia, la Fiscalía Federal y los juzgados federales."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/429706/policiales/chubut_secuestro_mas_de_100_kilos_de_cocaina_durante_2026"
-  },
-  {
-   "id": "trelew-patrullaje-mixto-guardia-urbana",
+   "id": "lobito-marino-rawson-perros-sueltos",
    "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Seguridad",
-   "titulo": "Trelew puso en marcha el patrullaje mixto de la Guardia Urbana y la Policía en cinco sectores",
-   "bajada": "La primera etapa del esquema preventivo arrancó con seis vehículos y recorridos en horarios rotativos.",
+   "ciudad": "Rawson",
+   "tema": "Fauna",
+   "titulo": "Rawson: un lobito marino salió del río Chubut y fue atacado por perros sueltos",
+   "bajada": "El ejemplar, de entre 20 y 25 kilos, quedó con una lesión en un ojo y pudo volver al agua con ayuda de personal de Fauna.",
    "cuerpo": [
-    "La Municipalidad de Trelew comenzó un patrullaje mixto, un esquema preventivo conjunto entre la Guardia Urbana municipal y la Policía del Chubut, con el objetivo de reforzar la seguridad en los barrios y dar respuesta rápida ante emergencias.",
-    "La primera etapa funciona con seis vehículos en cinco sectores y recorridos diarios por calles, espacios públicos y zonas comerciales, con contacto directo con vecinos y comerciantes. Cubre las jurisdicciones de las comisarías Primera, Segunda, Tercera y Cuarta y de la Subcomisaría Guayra, e incluye barrios del centro, del oeste y del sur, además de la zona de chacras.",
-    "Los horarios son rotativos y el circuito se planificó junto con la Unidad Regional de Trelew. El dispositivo se ampliará a otros sectores según las necesidades de los vecinos, y la Guardia Urbana articulará el trabajo municipal sin reemplazar las funciones de la Policía ni de los servicios de emergencia."
+    "Un lobito marino joven apareció en la madrugada de este miércoles en una zona urbana de Rawson, tras salir del río Chubut, y fue atacado por perros que andaban sueltos. Según se informó, pesaba entre 20 y 25 kilos y terminó con una herida importante en la cara, en uno de los ojos.",
+    "La Comisaría de Rawson recibió el aviso alrededor de las 5:30 e intervino para resguardar al animal. Después se sumaron la Fiscalía, Prefectura y la Dirección de Fauna. El lobito estuvo cerca de dos horas fuera del agua.",
+    "La fiscal especializada en delitos ambientales y maltrato animal, Florencia Gómez, explicó que se intentó que una veterinaria lo revisara, pero el animal estaba muy nervioso y no fue posible. Personal de Fauna, siguiendo el protocolo, lo acompañó hasta la orilla y logró que regresara al río, aunque no se pudo evaluar a fondo la lesión.",
+    "«El problema puntual siempre es el mismo problema: los perros sueltos. El perro suelto va y ataca a la fauna», advirtió la funcionaria, quien pidió responsabilidad a quienes tienen mascotas."
    ],
-   "foto": "policia",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/trelew/2026-12-30-10-50-0-comenzo-el-operativo-de-patrullaje-mixto-de-la-guardia-urbana-en-cinco-sectores-de-trelew"
+   "foto": "lobomarino",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://canal12web.com/un-lobito-marino-aparecio-en-un-barrio-de-rawson-y-fue-atacado-por-perros/"
   },
   {
-   "id": "comodoro-incendio-chatarreria-barrio-industrial",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendios",
-   "titulo": "Comodoro: un incendio en una chatarrería generó una gran columna de humo visible desde Rada Tilly",
-   "bajada": "El fuego comenzó pasadas las 9 en un predio del barrio Industrial y avanzó sobre pastizales; trabajaron Bomberos Voluntarios.",
-   "cuerpo": [
-    "Un importante incendio en una chatarrería de la zona sur de Comodoro Rivadavia movilizó este miércoles a Bomberos Voluntarios. El predio está ubicado camino al viejo basural, en el barrio Industrial.",
-    "Según las primeras informaciones, el fuego comenzó pasadas las 9 y se extendió a pastizales cercanos. Produjo una columna de humo negro que se vio desde varios puntos de la ciudad e incluso desde Rada Tilly.",
-    "Los bomberos trabajaron para circunscribir el foco y evitar que las llamas llegaran al sector del antiguo basural de Stella Maris. Hasta el momento no se informaron las causas ni los daños materiales."
-   ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "origen": "https://canal12web.com/incendio-en-una-chatarreria-de-comodoro-una-enorme-columna-de-humo-se-vio-desde-rada-tilly/"
-  },
-  {
-   "id": "esquel-principio-incendio-comisaria-segunda",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "tema": "Incendios",
-   "titulo": "Esquel: un principio de incendio en la Comisaría Segunda obligó a evacuar a los detenidos",
-   "bajada": "El episodio ocurrió el martes por la tarde en la sala de contraventores; el personal policial sofocó el fuego con un matafuego.",
-   "cuerpo": [
-    "Un principio de incendio se registró el martes alrededor de las 18:15 en un sector de detención de la Comisaría Segunda de Esquel. Los policías de servicio interno advirtieron humo que salía de la sala de contraventores, en el pabellón N.º 1.",
-    "Al ingresar encontraron fuego y mucha humareda. Retiraron al hombre que estaba alojado en esa sala y combatieron las llamas con un matafuego, lo que evitó que se extendieran a otros sectores de la dependencia.",
-    "Como medida preventiva por el humo acumulado, el hombre fue trasladado a un salón de usos múltiples y los demás detenidos del pabellón fueron evacuados al patio externo de la comisaría."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://canal12web.com/un-principio-de-incendio-en-una-comisaria-de-esquel-obligo-a-evacuar-a-los-detenidos/"
-  },
-  {
-   "id": "rutas-nacionales-chubut-ruta-25-viales",
+   "id": "merino-cena-excombatientes-malvinas-trelew",
    "sec": "politica",
-   "ciudad": "Provincia",
-   "tema": "Rutas nacionales",
-   "titulo": "Viales advierten por el deterioro de las rutas nacionales en Chubut: \"seguimos desfinanciados\"",
-   "bajada": "El Sindicato de Trabajadores Viales señaló que faltan materiales, insumos y personal, y que las obras de la Ruta 25 siguen paralizadas.",
+   "ciudad": "Trelew",
+   "tema": "Malvinas",
+   "titulo": "Merino cenó con excombatientes de Malvinas y ratificó su apoyo para 2027",
+   "bajada": "El intendente de Trelew compartió una cena de fin de año con integrantes del Centro de Ex Soldados Combatientes en Malvinas y anticipó que seguirán siendo prioridad.",
    "cuerpo": [
-    "La secretaria general del Sindicato de Trabajadores Viales de Chubut (Distrito 13), Cintia Manquillan, advirtió que la situación de Vialidad Nacional no mejoró: \"El año termina de la misma manera\", dijo. Según explicó, la falta de financiamiento, materiales e insumos limita el mantenimiento de las rutas nacionales de la provincia.",
-    "El estado de la Ruta Nacional 25 es uno de los más críticos. Los trabajadores del campamento de Los Altares recuperan restos de emulsión y arena para preparar material frío y hacer reparaciones provisorias, pero Manquillan aclaró que \"es un parche que va a durar unos 15 días\" y no una solución.",
-    "La dirigente recordó que sobre esa ruta había dos obras en ejecución hasta 2023 que quedaron paralizadas y que, según dijo, no hay expectativas de que se reactiven. También mencionó la reducción de personal y las dificultades salariales de quienes deben viajar al interior de la provincia para trabajar."
+    "El intendente de Trelew, Gerardo Merino, participó este martes de una cena de despedida de año con integrantes del Centro de Ex Soldados Combatientes en Malvinas (CESCEM), en la sede de la institución, en pasaje Chubut 255. También estuvo el coordinador general de Relaciones Institucionales, Leandro Ferrario.",
+    "Entre los presentes se repasó el trabajo del año y se conversó sobre las expectativas para el próximo período. La reunión terminó con un brindis. Merino agradeció el vínculo construido en los últimos tres años con el Centro.",
+    "«Esto no lo hago por ser intendente, sino que lo hago por un sentimiento propio, por lo vivido, por el país y por ustedes», expresó el jefe comunal. Y agregó, en referencia a que en 2027 se cumplirán 45 años de la guerra: «Es una fecha importante, y ustedes en mi gestión son prioridad».",
+    "Por su parte, los integrantes del CESCEM valoraron el acompañamiento del municipio, en particular el recibido para la sede de la institución y para el predio que pertenece al Centro."
    ],
-   "foto": "ruta",
-   "arte": "ruta",
-   "origen": "https://canal12web.com/advierten-por-el-grave-deterioro-de-las-rutas-nacionales-en-chubut-seguimos-desfinanciados/"
+   "foto": "reunion",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/merino-compartio-una-cena-con-excombatientes-de-malvinas/"
   },
   {
-   "id": "comodoro-servicios-31-diciembre-1-enero",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Fiestas de fin de año",
-   "titulo": "Comodoro: cómo funcionarán comercios y servicios el 31 de diciembre y el 1.º de enero",
-   "bajada": "El comercio cierra a las 16 el jueves, la recolección de residuos a las 21 y el viernes habrá asueto con servicios reducidos.",
+   "id": "pirotecnia-mascotas-perdidas-chubut-navidad",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Pirotecnia",
+   "titulo": "Pirotecnia en Navidad: hubo denuncias por mascotas perdidas y reacciones por miedo",
+   "bajada": "La fiscal especializada en maltrato animal confirmó que recibieron varias denuncias y pidió más conciencia de cara a Año Nuevo.",
    "cuerpo": [
-    "En Comodoro Rivadavia y Rada Tilly, el comercio bajará las persianas a las 16 del jueves 31 de diciembre, según ratificaron el Centro de Empleados de Comercio y la Cámara local. El viernes 1.º de enero no abrirán comercios ni supermercados, salvo algunos almacenes o kioscos atendidos por sus dueños.",
-    "Las oficinas públicas municipales, provinciales y nacionales no tendrán atención por el asueto, aunque los sectores críticos mantendrán guardias. La SCPL tendrá cerradas sus oficinas comerciales, con guardias mínimas; el Centro de Atención al Asociado atiende en el (0297) 406-2020.",
-    "En higiene urbana, la recolección y el barrido terminarán el 31 a las 21 y el 1.º no habrá servicio, por lo que se pidió no sacar bolsas a la calle.",
-    "En el transporte, el 31 las líneas 6 AH y 6 H tienen su última salida de cabecera a las 18:56, la 8 AH a las 19:39 y la 8 H a las 19:32. Expreso Rada Tilly opera con frecuencia de sábado el 31 y de domingo el 1.º."
+    "Pese a las prohibiciones vigentes, los estruendos de pirotecnia volvieron a escucharse durante los festejos de Navidad en Chubut y generaron preocupación por el efecto en los animales. La fiscal especializada en delitos ambientales y maltrato animal, Florencia Gómez, confirmó que se recibieron varias denuncias.",
+    "Según explicó, hubo animales que escaparon de sus casas y se extraviaron por los ruidos, y otros que reaccionaron de manera agresiva por el miedo, lo que derivó en inconvenientes con vecinos. Mencionó el caso de un animal que, desorientado, terminó en el río y cuya situación llegó a conocimiento de Bomberos.",
+    "La funcionaria reconoció que, aunque los municipios prohíben la venta y el uso, la pirotecnia todavía se consigue. «La gente consigue y la gente no toma conciencia del daño que genera», sostuvo, y recordó que la sensibilidad auditiva afecta a todas las especies, no solo a perros y gatos.",
+    "«Está todo bien, disfrutar de las fiestas, pero hay distintas alternativas para no generar estruendos», expresó."
    ],
-   "foto": "comercio",
-   "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/comercios-cierran-16-basura-21-mapa-servicios-31-1-comodoro.html"
+   "foto": "perro",
+   "arte": "noche",
+   "origen": "https://canal12web.com/pirotecnia-y-animales-en-chubut-denuncian-mascotas-perdidas-y-ataques-por-temor-a-los-estruendos/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429704/policiales/hallaron_el_cuerpo_del_arquero_diogenes_vinicius",
-  "https://www.diariojornada.com.ar/429707/magazine/una_mama_zorrino_salio_a_pasear_con_su_cria",
-  "https://www.diariojornada.com.ar/429705/magazine/el_celebrity_equinox_vuelve_a_visitar_el_muelle_piedra_buena",
-  "https://www.adnsur.com.ar/sociedad/la-neumonologa-sandra-barria-tuvo-su-ultimo-brindis-en-el-hospital-antes-de-jubilarse_a6b3503528a1e9ce9eb869abb",
-  "https://www.elchubut.com.ar/policiales/2026-12-30-10-27-0-la-policia-del-chubut-secuestro-mas-de-100-kilos-de-cocaina-durante-2026-y-marco-un-record-en-la-lucha-contra-el-narcotrafico",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-10-10-0-treffinger-llevo-a-la-libertad-avanza-a-la-justicia-por-la-intervencion-del-partido-en-chubut",
-  "https://www.elchubut.com.ar/trelew/2026-12-30-10-40-0-merino-compartio-una-cena-de-fin-de-ano-con-excombatientes-de-malvinas-de-trelew",
-  "https://canal12web.com/madryn-refuerza-el-trabajo-conjunto-entre-el-puerto-y-el-municipio-para-recibir-a-miles-de-cruceristas/",
-  "https://cholilaonline.ar/2026/12/seis-moviles-cinco-sectores-patrullaje-mixto-trelew-guayra-chacras-comisarias.html",
-  "https://cholilaonline.ar/2026/12/no-lo-hice-por-ser-intendente-merino-cescem-45-anos-malvinas.html",
-  "https://cholilaonline.ar/2026/12/crucero-en-puerto-madryn-celebrity-equinox.html",
-  "https://noticias.chubut.gob.ar/gacetilla/6102"
+  "https://www.diariojornada.com.ar/429713/policiales/numerosos_allanamientos_por_pirotecnia_ilegal_en_madryn",
+  "https://www.diariojornada.com.ar/429711/genero/en_2026_subio_un_164__la_cifra_de_femicidios",
+  "https://www.diariojornada.com.ar/429710/policiales/se_incendio_una_chatarreria_camino_al_viejo_basural",
+  "https://www.diariojornada.com.ar/429653/deportes/comanzaron_las_obras_de_remodelacion_en_el_estadio_abel_sastre",
+  "https://www.adnsur.com.ar/nam/arrollado-frio-de-atun-para-los-dias-de-calor--sin-horno-y-con-pionono_a6b1282fffb2f2a8cca408483",
+  "https://www.opisantacruz.com.ar/2026/12/30/una-joven-recibio-un-disparo-en-puerto-deseado-y-la-policia-detuvo-a-un-hombre/",
+  "https://www.opisantacruz.com.ar/2026/12/30/volco-en-comodoro-rivadavia-y-descubrieron-que-violaba-arresto-domiciliario/",
+  "https://www.opisantacruz.com.ar/2026/12/30/la-anses-prorrogo-hasta-marzo-de-2027-la-entrega-de-la-libreta-auh/",
+  "https://www.elchubut.com.ar/policiales/2026-12-30-11-1-0-evacuaron-detenidos-por-un-principio-de-incendio-en-una-comisaria-de-esquel",
+  "https://www.elchubut.com.ar/policiales/2026-12-30-12-1-0-puerto-madryn-secuestraron-pirotecnia-tras-nueve-allanamientos-por-venta-clandestina",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-30-11-46-0-llega-a-netflix-la-pelicula-que-habla-sobre-el-alcoholismo-y-la-rehabilitacion",
+  "https://www.elchubut.com.ar/rawson/2026-12-30-11-39-0-la-cooperativa-renovo-luminarias-led-en-el-barrio-luis-vernet",
+  "https://www.eldiarioweb.com/2026/12/comienzan-las-visitas-guiadas-a-la-planta-de-aluar-y-al-parque-eolico/",
+  "https://canal12web.com/rawson-recibira-el-2027-con-un-show-de-250-drones-y-fuegos-artificiales-luminico/",
+  "https://cholilaonline.ar/2026/12/lobito-marino-en-rawson-ataque-perros-rescate.html",
+  "https://cholilaonline.ar/2026/12/operativo-de-cruceros-en-puerto-madryn-apmm-municipio.html",
+  "https://cholilaonline.ar/2026/12/el-municipio-comodoro-acompano-la-asuncion-de-autoridades-vecinales-de-general-mosconi.html",
+  "https://cholilaonline.ar/2026/12/humo-negro-rada-tilly-incendio-chatarreria-comodoro-pastizales-stella-maris.html"
  ]
 }
