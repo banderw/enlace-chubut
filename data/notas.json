@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "esquel-plan-marketing-turistico-2027-2031",
+   "fecha": "2026-12-30T07:06:25-03:00",
+   "sec": "turismo",
+   "ciudad": "Esquel",
+   "titulo": "Esquel presentó su Plan de Marketing y Promoción Turística 2027-2031",
+   "bajada": "El intendente Matías Taccetta y la Subsecretaría de Turismo detallaron una estrategia a cinco años para posicionar el destino y romper la estacionalidad.",
+   "cuerpo": [
+    "El intendente de Esquel, Matías Taccetta, presentó el Plan de Marketing y Promoción Turística que la ciudad desarrollará entre 2027 y 2031. El objetivo es posicionar el destino sumando nuevos productos a los ya instalados a nivel nacional: La Hoya, La Trochita y el Parque Nacional Los Alerces.",
+    "El trabajo fue elaborado por la Subsecretaría de Turismo municipal, a cargo de Leandro Choi, junto con el sector privado. Se procesaron datos del movimiento turístico anual, servicios, alojamientos, gastronomía, productos y circuitos.",
+    "Choi explicó que se trata de «una estrategia de marketing y promoción planteado a cinco años, que busca profesionalizar la comunicación, romper la estacionalidad y medir el impacto comercial real que tiene el turismo en Esquel». Funcionará como complemento del Plan Estratégico de Turismo Sustentable, validado por los sectores del Ente Mixto.",
+    "La presentación se hizo con representantes de las distintas cámaras y medios de comunicación. Según Choi, el plan permitirá definir qué comunicar, a qué público y por qué canales, evitando las improvisaciones y las respuestas basadas solo en urgencias."
+   ],
+   "arte": "cordillera",
+   "tema": "Turismo Esquel"
+  },
+  {
+   "id": "hospital-rawson-reconocio-guardia-nochebuena",
+   "fecha": "2026-12-30T07:06:24-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "El Hospital Santa Teresita de Rawson agasajó al personal que trabajó en Nochebuena",
+   "bajada": "El hospital entregó un presente a los profesionales que cumplieron guardia la noche del 24 de diciembre.",
+   "cuerpo": [
+    "El Hospital Santa Teresita de Rawson reconoció a los trabajadores que estuvieron de guardia en Nochebuena y dejaron de lado el encuentro con sus familias para garantizar la atención de los pacientes.",
+    "La iniciativa consistió en la entrega de un presente a quienes trabajaron esa noche, en agradecimiento por su compromiso y su labor en una fecha especial.",
+    "El gesto fue compartido por el propio hospital en sus redes sociales, con un mensaje de reconocimiento al personal de salud que sostuvo el servicio durante las celebraciones de fin de año."
+   ],
+   "arte": "ciudad",
+   "tema": "Salud Rawson"
+  },
+  {
    "id": "capacitacion-deportes-esquel-consumos",
    "fecha": "2026-12-30T06:07:01-03:00",
    "sec": "ultimas",
@@ -1333,35 +1364,6 @@
    ],
    "arte": "ruta",
    "tema": "Año Nuevo"
-  },
-  {
-   "id": "trelew-haberes-diciembre-6-enero",
-   "fecha": "2026-12-29T11:07:12-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Trelew depositará los haberes de diciembre el 6 de enero",
-   "bajada": "Los municipales podrán cobrar desde el jueves 7 de enero en el Banco del Chubut.",
-   "cuerpo": [
-    "La Municipalidad de Trelew depositará el miércoles 6 de enero los haberes de diciembre para todos los empleados municipales. Los salarios estarán disponibles desde el jueves 7, a través de las cuentas del Banco del Chubut.",
-    "Desde el Municipio señalaron que se mantiene el cronograma salarial, lo que da previsibilidad a los trabajadores sobre la fecha de cobro."
-   ],
-   "arte": "ciudad",
-   "tema": "Salarios municipales"
-  },
-  {
-   "id": "intento-asalto-tiroteo-avenida-polonia-comodoro",
-   "fecha": "2026-12-29T11:07:11-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: intentaron asaltar una agencia de cobros y hubo disparos en avenida Polonia",
-   "bajada": "El hecho ocurrió a plena luz del día en el barrio Pueyrredón; los autores escaparon y la Policía los busca.",
-   "cuerpo": [
-    "Un intento de asalto a una agencia de cobros y envío de dinero ubicada en avenida Polonia al 600, en el barrio Pueyrredón de Comodoro Rivadavia, terminó con disparos de arma de fuego cerca de las 9 de este martes. Según los primeros datos, habrían participado cuatro personas, que huyeron inmediatamente.",
-    "Intervinieron la Comisaría Seccional Tercera y la División Policial de Investigaciones, junto con el ministro de Seguridad, Héctor Iturrioz. Minutos después se desplegó un operativo en el barrio San Cayetano, donde habría sido localizado el vehículo utilizado.",
-    "Hasta el momento no se informaron personas heridas y continúan las tareas de rastrillaje para identificar y ubicar a los sospechosos."
-   ],
-   "arte": "noche",
-   "tema": "Policiales Comodoro"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
