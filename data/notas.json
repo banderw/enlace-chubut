@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "wily-the-rock-agenda-verano-2027",
+   "fecha": "2026-12-30T20:06:46-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Wily The Rock arranca 2027 con shows en Trelew, Puerto Pirámides, Playa Unión y Las Grutas",
+   "bajada": "El músico tendrá un verano cargado de presentaciones con tributos a The Beatles y Creedence, rockabilly y temas propios.",
+   "cuerpo": [
+    "Wily The Rock hizo un balance muy positivo de 2026, un año que calificó de espléndido por la cantidad de actuaciones, y anticipó su agenda para el verano en distintos escenarios de Chubut y la región.",
+    "Empezará el jueves 1.º de enero en el Casino Club de Trelew junto a su hijo Thomy, con canciones de The Beatles, clásicos y temas propios. El viernes 2 viajará a Las Grutas con el tributo a The Beatles y el sábado 3 tocará a las 21 en La Covacha, de Puerto Pirámides.",
+    "El miércoles 7 llegará al Pub 1990 de Playa Unión con el tributo a Creedence, y el viernes 9 participará de la Fiesta de la Fruta Fina, en El Hoyo, junto a Revival. El jueves 22 de enero se presentará en Jyglo, de Trelew.",
+    "Además, Don Gato, su proyecto de rockabilly, volverá el domingo 15 de febrero al Casino Club de Trelew tras una pausa por cuestiones de salud, y el jueves 26 actuará en Dolavon Beach."
+   ],
+   "arte": "escenario",
+   "tema": "Música en vivo"
+  },
+  {
+   "id": "trevelin-nuevo-juez-de-faltas-furque",
+   "fecha": "2026-12-30T20:06:45-03:00",
+   "sec": "politica",
+   "ciudad": "Trevelin",
+   "titulo": "Asumió el nuevo juez de Faltas de Trevelin, Leonardo Furque",
+   "bajada": "El acto se realizó en el Concejo Deliberante y también juró el primer juez suplente, el abogado Alejandro Castillo.",
+   "cuerpo": [
+    "En el recinto del Concejo Deliberante de Trevelin se realizó este miércoles por la mañana la ceremonia de asunción de Leonardo Furque como juez de Faltas de la localidad.",
+    "En el mismo acto asumió como primer juez suplente el abogado Alejandro Castillo. Ambas designaciones se formalizaron conforme a la normativa vigente."
+   ],
+   "arte": "ciudad",
+   "tema": "Trevelin"
+  },
+  {
    "id": "luque-brigadistas-los-alerces-reclamo",
    "fecha": "2026-12-30T19:07:02-03:00",
    "sec": "politica",
@@ -1343,37 +1373,6 @@
    ],
    "arte": "noche",
    "tema": "Sarmiento"
-  },
-  {
-   "id": "esquel-licencia-conducir-online",
-   "fecha": "2026-12-29T23:07:17-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel digitalizó el trámite de la licencia de conducir: ya se gestiona online",
-   "bajada": "La plataforma permite cargar documentación, pedir turnos y pagar desde el celular o la computadora, las 24 horas.",
-   "cuerpo": [
-    "La Municipalidad de Esquel presentó un sistema digital para obtener y renovar la licencia de conducir. Permite cargar la documentación, solicitar turnos y pagar online, con el fin de reducir tiempos de espera y eliminar el papel.",
-    "El intendente Matías Taccetta recordó que al comienzo de su gestión el trámite podía demorar entre una semana y 10 días. \"Tratamos de mejorarlo de tal manera que la gente deje de perder tiempo\", sostuvo. El director de Modernización, Gustavo Tenutto, dijo que la iniciativa forma parte del objetivo de transformar a Esquel en una ciudad inteligente.",
-    "Quienes pidan la licencia por primera vez solo deberán concurrir a rendir los exámenes teórico y práctico, integrados al sistema. La atención presencial en la Terminal de Ómnibus se amplió y ahora funciona de 7 a 19. El sistema está disponible en el portal licencias.esquel.ar."
-   ],
-   "arte": "ciudad",
-   "tema": "Esquel"
-  },
-  {
-   "id": "visitas-guiadas-aluar-parque-eolico-madryn",
-   "fecha": "2026-12-29T23:07:16-03:00",
-   "sec": "turismo",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Puerto Madryn ofrecerá visitas guiadas gratuitas a la planta de Aluar y al Parque Eólico",
-   "bajada": "Las salidas comienzan el 4 y el 8 de enero, requieren inscripción previa y están pensadas para turistas y residentes.",
-   "cuerpo": [
-    "La Municipalidad de Puerto Madryn, a través de la Secretaría de Turismo y junto con Aluar, realizará durante enero y febrero visitas guiadas y gratuitas a la planta de aluminio y al Parque Eólico Aluar, dentro de la oferta del verano 2027. Cada salida contará con un guía a bordo del transporte.",
-    "Las visitas a la planta serán los lunes y miércoles a las 9:30, desde el 4 de enero. El circuito al Parque Eólico será los viernes a la misma hora, desde el 8 de enero. El cupo es de 23 personas por salida y el recorrido por el parque dura dos horas y media.",
-    "La inscripción es presencial en la Secretaría de Turismo (avenida Roca 223), de 8:30 a 21, durante la semana de cada salida y hasta completar el cupo. El punto de encuentro es la Fuente de la Ciudad, en avenida Roca y 28 de Julio.",
-    "El parque, inaugurado en 2017 en la estancia El Llano, a 20 kilómetros de la ciudad, ocupa 10 mil hectáreas y abastece parte de la demanda energética de la planta con fuentes renovables."
-   ],
-   "arte": "molino",
-   "tema": "Verano 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
