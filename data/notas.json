@@ -77,6 +77,71 @@
  ],
  "notas": [
   {
+   "id": "asalto-maxikiosco-trelew-empleado",
+   "fecha": "2026-12-30T10:07:16-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: un empleado de un maxikiosco evitó que le robaran la recaudación pese a ser amenazado con un arma",
+   "bajada": "Un hombre encapuchado entró armado al local, exigió la caja y escapó sin llevarse el dinero.",
+   "cuerpo": [
+    "Un delincuente ingresó armado a un maxikiosco de Trelew, amenazó al empleado y le exigió la recaudación, pero no logró llevarse el dinero.",
+    "Emanuel López, el trabajador, contó que el hombre estaba encapuchado y que primero preguntó por un jugo y por el precio de los alfajores. Después se guardó productos en los bolsillos y le dijo: \"Dame la caja\". Recién más tarde sacó una pistola y lo apuntó, incluso a la cabeza.",
+    "López explicó que intentó ganar tiempo con la esperanza de que alguien diera aviso a la Policía. Cuando el asaltante quiso llevarse su celular, que estaba cargando, lo corrió. En la persecución, el hombre tiró un estante de alfajores sobre la pierna del empleado y aprovechó para escapar."
+   ],
+   "arte": "noche",
+   "tema": "Seguridad"
+  },
+  {
+   "id": "allanamientos-pirotecnia-puerto-madryn",
+   "fecha": "2026-12-30T10:07:15-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: allanamientos en nueve domicilios por tenencia y venta de pirotecnia",
+   "bajada": "La DPI actúa en viviendas y almacenes de barrio en el marco de la ordenanza que declara a la ciudad libre de pirotecnia.",
+   "cuerpo": [
+    "Desde primera hora de este miércoles, efectivos de la DPI realizan allanamientos en viviendas particulares y almacenes de barrio de Puerto Madryn por la presunta tenencia y comercialización de pirotecnia.",
+    "Las medidas se pidieron en función de la Ordenanza Municipal 9075/15, que establece el régimen \"Madryn Libre de Pirotecnia\". El pedido comprende nueve direcciones, entre ellas inmuebles de las calles Gallastegui, Urtazun, El Maitén, Leloir, Villarino, Malaspina, Ruperto Giménez y la avenida Gales.",
+    "La investigación está a cargo de la fiscal Cecilia Pistará y las medidas judiciales las tramita el fiscal jefe Alex Williams. El objetivo es detectar material pirotécnico, establecer su procedencia y secuestrar lo que esté alcanzado por la normativa.",
+    "La ordenanza busca prevenir las consecuencias de estos elementos en personas con hipersensibilidad auditiva, en animales y en el ambiente."
+   ],
+   "arte": "noche",
+   "tema": "Pirotecnia",
+   "lugar": "lead"
+  },
+  {
+   "id": "carnaval-dolavon-2027-licitacion-puestos",
+   "fecha": "2026-12-30T10:07:14-03:00",
+   "sec": "ultimas",
+   "ciudad": "Dolavon",
+   "titulo": "Dolavon abre la licitación de puestos gastronómicos y cerveceros para el Carnaval 2027",
+   "bajada": "Habrá tres puestos de comida y tres de cerveza; las ofertas se reciben hasta el viernes 15 de enero.",
+   "cuerpo": [
+    "La Municipalidad de Dolavon abrió la convocatoria para participar de la licitación de puestos gastronómicos y cerveceros del Carnaval Dolavense 2027. Se ofrecen tres espacios gastronómicos y tres cerveceros.",
+    "Los puestos funcionarán el sábado 30 de enero, el sábado 6 de febrero y el domingo 7 de febrero, de 17 a 2.",
+    "El pliego de bases y condiciones puede pedirse por correo a fiestasdolavenses@dolavon.gob.ar, por teléfono al (280) 501-0236 o en forma presencial en la Mesa de Entrada municipal, de lunes a viernes de 8 a 14.",
+    "Las ofertas deben presentarse hasta el viernes 15 de enero a las 12, por correo electrónico o en la Mesa de Entrada, respetando la rotulación indicada."
+   ],
+   "arte": "escenario",
+   "tema": "Carnaval Dolavon",
+   "lugar": "lado"
+  },
+  {
+   "id": "crucero-celebrity-equinox-madryn",
+   "fecha": "2026-12-30T10:07:13-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El crucero Celebrity Equinox llegó a Puerto Madryn con 2.800 pasajeros",
+   "bajada": "El buque de bandera de Malta amarró a las 8 en el muelle Luis Piedra Buena y se queda hasta las 17:30.",
+   "cuerpo": [
+    "Puerto Madryn recibió este miércoles una nueva visita de importancia para la temporada de cruceros: el Celebrity Equinox arribó alrededor de las 8 al muelle Comandante Luis Piedra Buena.",
+    "Según informó la Administración Portuaria de Puerto Madryn, el buque, de bandera de Malta, trajo 2.800 pasajeros y 1.200 tripulantes, y permanecerá en la ciudad hasta las 17:30.",
+    "Con 317 metros de eslora, el Celebrity Equinox es una de las embarcaciones más grandes que visitan el puerto madrynense durante la temporada."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros",
+   "lugar": "lado"
+  },
+  {
    "id": "treffinger-demanda-la-libertad-avanza-justicia-electoral",
    "fecha": "2026-12-30T09:07:05-03:00",
    "sec": "politica",
@@ -216,8 +281,7 @@
     "Según se informó, estos espacios buscan fortalecer el rol de los profesionales del deporte como referentes en el acompañamiento de niñas, niños y adolescentes."
    ],
    "arte": "cancha",
-   "tema": "Consumos problemáticos",
-   "lugar": "lado"
+   "tema": "Consumos problemáticos"
   },
   {
    "id": "audiovisuales-prevencion-incendios-esquel",
@@ -232,8 +296,7 @@
     "Con la premisa de que «el fuego permanece y la prevención también es una tarea colectiva», el objetivo es fortalecer la prevención durante todo el año."
    ],
    "arte": "cordillera",
-   "tema": "Incendios forestales",
-   "lugar": "lado"
+   "tema": "Incendios forestales"
   },
   {
    "id": "cooperativa-electrica-trelew-balance-2026",
@@ -248,8 +311,7 @@
     "Durante el año hubo encuentros con comisiones vecinales y delegados, se hicieron trabajos de iluminación en distintas arterias de la ciudad y se publicaron los resúmenes financieros en el sitio oficial de la entidad, electricatrelew.coop.ar, para que los asociados puedan consultarlos."
    ],
    "arte": "ciudad",
-   "tema": "Cooperativa Eléctrica",
-   "lugar": "lead"
+   "tema": "Cooperativa Eléctrica"
   },
   {
    "id": "areas-protegidas-chubut-8000-visitas-navidad",
@@ -1309,68 +1371,6 @@
    ],
    "arte": "playa",
    "tema": "Salud"
-  },
-  {
-   "id": "hospital-rawson-once-computadoras",
-   "fecha": "2026-12-29T13:07:16-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "El Gobierno entregó once computadoras al Hospital Santa Teresita de Rawson",
-   "bajada": "Los equipos serán para el Servicio de Enfermería y servirán para agilizar la carga de datos de pacientes.",
-   "cuerpo": [
-    "La Secretaría de Salud del Chubut entregó once computadoras al Hospital Subzonal Santa Teresita de Rawson, que se destinarán al Servicio de Enfermería para optimizar los procedimientos digitales y la carga de datos.",
-    "La entrega estuvo a cargo de los subsecretarios Romina Galarza y Nicolás Jasin, la directora general de Salud Digital, Geraldine El Khazen, y el jefe de Desarrollo e Investigación en Enfermería, Daniel Diez Gómez, y la recibió la directora del hospital, Nora Fuentes. El personal valoró el aporte, ya que las computadoras se usarán para registrar los datos de los pacientes y las intervenciones diarias.",
-    "Los funcionarios indicaron que este tipo de equipamiento se entrega de manera permanente en los hospitales de la provincia. Además, recorrieron el hospital y constataron refacciones y remodelaciones en marcha, con tareas de mantenimiento y proyectos de ampliación y recambio de veredas y paredones."
-   ],
-   "arte": "escuela",
-   "tema": "Salud"
-  },
-  {
-   "id": "pirotecnia-cero-comodoro-proyecto-ejecutivo",
-   "fecha": "2026-12-29T13:07:15-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: el Ejecutivo enviará al Concejo un proyecto para restablecer la Pirotecnia Cero",
-   "bajada": "El intendente Othar Macharashvili anunció la iniciativa tras los incendios de los últimos días. Se espera que se trate en la primera sesión ordinaria de 2027.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, anunció que el Ejecutivo municipal elevará al Concejo Deliberante un proyecto de ordenanza para que la ciudad vuelva a tener una normativa de Pirotecnia Cero. Según se informó, la medida busca resguardar a personas con discapacidad y sensibilidad auditiva y a los animales, y evitar el riesgo de incendios, a la luz de los hechos críticos de los últimos días.",
-    "Será la primera intervención del Ejecutivo para restablecer la prohibición desde que, en 2024, un grupo de concejales modificó la ordenanza vigente. La propuesta se acompañará con el compromiso de reforzar la fiscalización y el control.",
-    "El municipio pidió a todos los concejales responsabilidad y acompañamiento, por encima de las diferencias políticas y empresariales. Se espera que el proyecto se trate en la primera sesión ordinaria del período legislativo 2027."
-   ],
-   "arte": "ciudad",
-   "tema": "Pirotecnia Cero"
-  },
-  {
-   "id": "tullio-cierre-listas-15-enero",
-   "fecha": "2026-12-29T13:07:14-03:00",
-   "sec": "politica",
-   "ciudad": "Provincia",
-   "titulo": "Tullio ratificó que las listas cierran el 15 de enero y que el cronograma electoral no cambia",
-   "bajada": "El secretario Electoral Permanente desmintió versiones sobre un adelantamiento: la inscripción de candidaturas vence ese día a las 23:59 para todos los cargos.",
-   "cuerpo": [
-    "El secretario Electoral Permanente de Chubut, Alejandro Tullio, aclaró que no habrá cambios en el cronograma electoral y que el plazo para inscribir candidaturas vence el 15 de enero a las 23:59, tanto para los partidos como para las alianzas.",
-    "Explicó que las fechas responden a lo que establece la ley y que ninguna autoridad electoral puede modificarlas. Esa fecha rige para todos los cargos en disputa: las fórmulas de gobernador y vicegobernador, las listas legislativas, las candidaturas municipales, los consejeros de la Magistratura y los jueces de paz donde corresponda. \"Esa fecha es el tope. Se pueden inscribir antes, pero después de eso no. Se cierra el sistema informático\", remarcó.",
-    "Tullio pidió no confundir los procesos internos de selección de candidatos, que tendrán los calendarios propios de cada partido o alianza, con la presentación formal de las listas ante la autoridad electoral. Las propuestas deberán acompañarse con los certificados de antecedentes penales nacionales, la documentación del mecanismo de selección y la plataforma electoral.",
-    "Los comicios provinciales están previstos para el 21 de marzo."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "esquel-ciclista-atropellado-peron-almafuerte",
-   "fecha": "2026-12-29T12:07:43-03:00",
-   "sec": "policiales",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: un ciclista de unos 50 años está grave tras ser atropellado en avenida Perón y Almafuerte",
-   "bajada": "Permanece internado con un hematoma cerebral y evalúan operarlo; ambos conductores dieron positivo en alcoholemia.",
-   "cuerpo": [
-    "Un ciclista de unos 50 años permanece internado en estado grave en el Hospital Zonal de Esquel, luego de ser atropellado el domingo por la noche en la intersección de avenida Perón y calle Almafuerte.",
-    "El hombre fue embestido por un Renault 9 blanco que circulaba por Almafuerte, cuando intentaba cruzar la avenida. Cayó, se golpeó la cabeza contra el pavimento y perdió el conocimiento. Una ambulancia lo llevó de urgencia al hospital, donde evalúan operarlo por el hematoma cerebral.",
-    "La comisaria Carolina Pauli confirmó que sigue internado. Los controles de la Agencia Provincial de Seguridad Vial indicaron que el ciclista tenía 1,83 gramos de alcohol por litro de sangre y que la conductora del auto registró 0,13 g/l.",
-    "Las autoridades continúan con las diligencias para establecer cómo ocurrió el siniestro y determinar responsabilidades."
-   ],
-   "arte": "noche",
-   "tema": "Policiales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
