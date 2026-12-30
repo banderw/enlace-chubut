@@ -1,31 +1,61 @@
 {
  "notas": [
   {
-   "id": "casa-del-chubut-balance-2026-buenos-aires",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Casa del Chubut",
-   "titulo": "La Casa del Chubut en Buenos Aires cerró 2026 con ferias, actividades culturales y apoyo a estudiantes",
-   "bajada": "La sede porteña de la provincia hizo un balance positivo del año, con presencia en eventos turísticos, productivos y culturales de alcance nacional.",
+   "id": "camara-comercio-rawson-renovo-autoridades",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Comercio Rawson",
+   "titulo": "La Cámara de Comercio de Rawson renovó autoridades y Aldo Locardi seguirá como presidente",
+   "bajada": "La entidad aprobó además modificaciones a su estatuto durante la asamblea ordinaria y extraordinaria del lunes.",
    "cuerpo": [
-    "La Casa del Chubut en Buenos Aires, ubicada en Sarmiento 1172, concluyó el año con un balance positivo tras meses de actividad institucional, cultural y de acompañamiento a chubutenses que viven o viajan a la Capital Federal por estudios, trámites o motivos de salud. Además, fue una de las sedes del examen de ingreso a las Residencias del Equipo de Salud.",
-    "Durante 2026 la provincia estuvo representada en Bioferia, en el Hipódromo de Palermo; en la Expo Vinos & Negocios, con un stand de bodegas y productores de destilados; en la feria Caminos y Sabores, con una veintena de productores y artesanos; y en la Feria Internacional de Turismo y Hotelga, en La Rural. En diciembre participó del encuentro Best Tourism Villages de ONU Turismo, donde se destacó el potencial de Puerto Pirámides, Gaiman, Trevelin y Gualjaina.",
-    "En el plano deportivo, la sede fue anfitriona del Ente Patagónico del Deporte y recibió al Comité Olímpico Argentino. También acompañó la presentación de la exposición empresarial EVENPA 2027 y, en noviembre, recibió a cientos de jóvenes de la provincia que viajaron para encontrarse con el Papa León XIV.",
-    "A lo largo del año el espacio fue escenario de jornadas literarias y musicales con autores y cantores patagónicos, actividades de promoción de la lectura con escuelas y, en octubre, de la Feria del Libro Patagónica, con gran afluencia de público."
+    "La Cámara de Industria, Comercio, Producción y Turismo de Rawson renovó sus autoridades en una asamblea ordinaria y extraordinaria realizada el lunes, en la que también se aprobaron cambios en su estatuto institucional. Aldo Enrique Locardi continuará como presidente.",
+    "Lo acompañarán Patricia San Román como vicepresidenta, Conrado Zuazu Evans como secretario, Facundo Torres como prosecretario, Daniel Acevedo como tesorero y Damián Gil como protesorero. Los vocales titulares serán Matías Pitcovsky, Carmelo Gobatto, Agustín Acosta y Andrés Nievas, y los suplentes, Ayelén Choque, Adrián Blanes, Leandro Rodríguez Paulet y Carlos Lorenzo.",
+    "La Comisión Revisora de Cuentas quedó integrada por Marcos Onzari y Florencia Freeman como titulares, y Marcos Bether e Inés Oñate como suplentes. La nueva conducción seguirá trabajando en la representación de los sectores comercial, industrial, productivo y turístico de la ciudad."
    ],
-   "foto": "gobierno",
+   "foto": "municipio",
    "arte": "ciudad",
-   "origen": "https://cholilaonline.ar/2026/12/casa-del-chubut-balance-2026-ferias-cultura-jovenes.html"
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-29-20-21-0-camara-de-comercio-renovo-autoridades-y-locardi-seguira-al-frente-de-la-comision"
+  },
+  {
+   "id": "acceso-norte-trelew-motociclista-triple-choque",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Siniestros viales",
+   "titulo": "Dos choques en el acceso norte de Trelew: un motociclista con fractura expuesta y una colisión triple",
+   "bajada": "Ocurrieron el martes en la zona de las rutas 3 y 25; en el segundo hecho no hubo heridos.",
+   "cuerpo": [
+    "Un motociclista sufrió una fractura expuesta en un tobillo y golpes en otras partes del cuerpo al chocar con un auto el martes, alrededor de las ocho de la mañana, en la intersección de la avenida De Los Trabajadores y la Ruta 25, en el acceso norte de Trelew. Según la Policía, el hombre circulaba en una Honda Twister por la ruta cuando se cruzó con un Volkswagen Gol Trend, conducido por su dueño, de 51 años, que pretendía ingresar a ella.",
+    "Unas dos horas más tarde, cerca de las diez y media, hubo una colisión múltiple a pocos metros, en la rotonda donde confluyen las rutas 3 y 25. Un Volkswagen Suran y dos camionetas Amarok chocaron «por aproximación». Los conductores, de 53, 52 y 41 años, aseguraron a la Policía que estaban bien y no necesitaron atención médica."
+   ],
+   "foto": "transito",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/policiales/2026-12-29-20-20-0-sucesion-de-accidentes-en-el-acceso-norte-con-un-motociclista-fracturado-y-un-triple-choque"
+  },
+  {
+   "id": "areas-protegidas-chubut-8000-visitas-navidad",
+   "sec": "turismo",
+   "ciudad": "Península Valdés",
+   "tema": "Temporada de verano",
+   "titulo": "Casi 8.000 personas visitaron las Áreas Protegidas de Chubut entre Navidad y el domingo 27",
+   "bajada": "Península Valdés concentró cerca de 5.600 visitas; el 61% de los visitantes fueron residentes de la provincia.",
+   "cuerpo": [
+    "Las Áreas Naturales Protegidas provinciales recibieron cerca de 8.000 visitas entre el 24 y el 27 de diciembre, según el relevamiento del Ministerio de Turismo y Áreas Protegidas. El 61% de los visitantes fueron chubutenses, el 20% llegó de otras provincias y el 19% eran turistas extranjeros.",
+    "Península Valdés lideró con unas 5.600 visitas, seguida por Punta Tombo, con 1.000, y Punta Loma y Piedra Parada, con 600 cada una. El domingo 27 fue el día de mayor movimiento: solo en Península Valdés se contaron casi 4.000 visitantes, el 88% de ellos residentes de la provincia.",
+    "El informe destaca el avance de la venta online de entradas, que permite anticipar la compra, reducir demoras en los accesos y mejorar el control en Península Valdés, Punta Tombo y Punta Loma. También pesó el arribo del crucero Oosterdam a Puerto Madryn el jueves 24, con 1.941 pasajeros y 799 tripulantes, que aportó el 60% de los visitantes extranjeros registrados en Península Valdés durante esos días."
+   ],
+   "foto": "pinguinos",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/chubut-8000-visitas-areas-protegidas-peninsula-valdes-oosterdam.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429629/sapiens/financiamiento_internacional_para_fortalecer_la_seguridad_hidrica_del_rio_chubut",
-  "https://www.elchubut.com.ar/regionales/2026-12-29-20-24-0-joven-trelewense-se-recibio-de-medica-con-honores-y-continua-su-formacion-profesional",
-  "https://www.elchubut.com.ar/rawson/2026-12-29-20-22-0-elecciones-2027-convocan-a-extranjeros-a-empadronarse",
-  "https://www.elchubut.com.ar/rawson/2026-12-29-20-22-0-el-intendente-biss-encabezo-la-entrega-de-titulos-de-propiedad-a-21-familias-que-esperaban-hace-40-anos",
-  "https://www.elchubut.com.ar/rawson/2026-12-29-20-21-0-cooperativa-de-rawson-denuncio-vandalismo-en-el-sistema-lagunar",
-  "https://cholilaonline.ar/2026/12/los-planes-electorales-de-milei-para-2027.html",
-  "https://cholilaonline.ar/2026/12/raiz-emprendedora-agenda-ferias-fiestas-populares-chubut.html",
-  "https://cholilaonline.ar/2026/12/duro-cruce-del-foro-de-discapacidad-contra-milei-por-sus-dichos.html"
+  "https://www.elchubut.com.ar/policiales/2026-12-29-20-20-0-delincuentes-intentaron-asaltar-un-pago-facil-en-comodoro-y-abandonaron-el-auto-durante-la-fuga",
+  "https://www.elchubut.com.ar/policiales/2026-12-29-20-19-0-desaparecio-un-handy-en-la-comisaria-segunda",
+  "https://cholilaonline.ar/2026/12/que-busca-ee-uu-en-cuba.html",
+  "https://cholilaonline.ar/2026/12/fuertes-criticas-en-la-onu.html",
+  "https://cholilaonline.ar/2026/12/el-gobierno-negocia-con-bonistas.html"
  ]
 }
