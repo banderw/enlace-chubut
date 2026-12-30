@@ -1,78 +1,90 @@
 {
  "notas": [
   {
-   "id": "turismo-nacional-vuelve-trelew-14-marzo",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "tema": "Automovilismo",
-   "titulo": "El Turismo Nacional vuelve a Trelew el 14 de marzo y buscan traer también al Turismo Carretera",
-   "bajada": "El gobernador Ignacio Torres anunció la fecha junto al intendente Gerardo Merino y al piloto Mario Valle, que correrá en el TC desde 2027.",
+   "id": "rawson-seis-vehiculos-nueva-flota",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Rawson municipio",
+   "titulo": "Rawson sumó seis vehículos para distintas áreas y prevé nuevas compras en 2027",
+   "bajada": "El intendente Damián Biss presentó la nueva flota y adelantó una segunda etapa de adquisiciones de camionetas y maquinaria vial para febrero o marzo.",
    "cuerpo": [
-    "El gobernador Ignacio Torres anunció que el Turismo Nacional regresará a Trelew el domingo 14 de marzo de 2027. También confirmó que se harán las gestiones necesarias para que la ciudad vuelva a recibir al Turismo Carretera, algo que no ocurre desde hace diez años.",
-    "El anuncio se hizo junto al intendente Gerardo Merino, el presidente de Chubut Deportes, Milton Reyes, y el piloto chubutense Mario Valle, que dará un salto a la máxima categoría del automovilismo argentino. \"Tenemos dos muy buenas noticias para Trelew\", dijo Torres.",
-    "Según el Gobernador, la Provincia y el Municipio trabajarán en las reformas que necesita el circuito trelewense para poder sumar al TC. Además, una semana antes de la presentación del Turismo Nacional, Valle hará una demostración abierta para que las familias conozcan el auto con el que competirá.",
-    "Torres destacó el movimiento turístico, comercial y económico que generan estas carreras y sostuvo que Chubut es \"la provincia que más automovilismo tiene en relación con su cantidad de habitantes\"."
+    "La Municipalidad de Rawson incorporó seis vehículos que serán destinados a las secretarías de Hacienda, Cultura, Ambiente y Obras Públicas, entre otras dependencias. El intendente Damián Biss participó este miércoles de la presentación y sostuvo que el orden económico de la gestión permite sumar recursos para el funcionamiento diario de las áreas.",
+    "La compra se suma al equipamiento que se había incorporado para Tránsito en octubre y noviembre. Biss recordó que en 2019 recibieron un parque vial pesado \"casi desguazado\" y afirmó que hoy toda la maquinaria está en uso y se recuperó el 100% del parque.",
+    "Para febrero o marzo está prevista una segunda etapa con unidades similares y dos camionetas pick-up. También proyectan comprar una oruga, una cargadora y un carretón para trasladar la maquinaria sin tener que hacerla circular por ruta hasta Playa Unión o la zona rural, lo que según el intendente ampliaría su vida útil.",
+    "El jefe comunal vinculó las compras con el ordenamiento económico del municipio y las definió como \"los primeros síntomas de recuperación\"."
    ],
-   "foto": "corredores",
-   "arte": "ruta",
-   "gacetilla": true,
-   "foto_url": "https://noticias.chubut.gob.ar/uploads/179866311804a767fe-2057-43f7-8d87-0ba752302604.jpeg",
-   "origen": "https://noticias.chubut.gob.ar/gacetilla/6105",
-   "lugar": "lead"
-  },
-  {
-   "id": "ceps-capacitaciones-2026-15000-participantes",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Capacitación",
-   "titulo": "Las capacitaciones del CEPS cerraron 2026 con más de 15.000 participantes en 47 localidades",
-   "bajada": "La Dirección de Formación y el Centro de Estudios Políticos y Sociales registraron 16.516 inscripciones, un 65% más que en 2025.",
-   "cuerpo": [
-    "La Dirección de Formación y Capacitación y el Centro de Estudios Políticos y Sociales (CEPS), que dependen de la Secretaría General de Gobierno, cerraron 2026 con un fuerte crecimiento. Hubo 16.516 inscripciones, un 65% más que en 2025, y 15.378 participantes, un 16,5% más.",
-    "Además se entregaron 11.877 certificaciones, un 30,7% más que el año anterior, y las propuestas llegaron a 47 localidades. Sumando 2025 y 2026, se superaron las 26.000 inscripciones y las 20.000 certificaciones.",
-    "La descentralización fue uno de los ejes: se llevaron cursos a grandes ciudades y también a pequeñas localidades y comunas rurales, con modalidades presenciales, virtuales, híbridas y autoadministradas.",
-    "El trabajo se hizo junto a los tres Poderes del Estado provincial, municipios, universidades, empresas y organizaciones, y abarcó temas como tecnología, inteligencia artificial, salud, liderazgo, género y gestión pública."
-   ],
-   "foto": "computadora",
-   "arte": "escuela",
-   "gacetilla": true,
-   "foto_url": "https://noticias.chubut.gob.ar/uploads/179866329412929e8f-737e-425e-a28f-cc78de534711.jpeg",
-   "origen": "https://noticias.chubut.gob.ar/gacetilla/6106"
-  },
-  {
-   "id": "radar-pecom-rada-tilly-sedimentos",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "tema": "Incendio PECOM",
-   "titulo": "Incendio de PECOM: la ONG RADAR pide ampliar los análisis en Rada Tilly y estudiar los sedimentos marinos",
-   "bajada": "A casi un mes del siniestro, la organización planteó dudas sobre qué químicos llegaron al mar y si los estudios cubren todas las sustancias.",
-   "cuerpo": [
-    "A casi un mes del incendio en la planta de PECOM y del escurrimiento hacia el arroyo La Mata y el mar, la ONG RADAR para el Desarrollo Sostenible planteó interrogantes sobre el alcance de los estudios que respaldaron la habilitación recreativa de la playa de Rada Tilly.",
-    "La organización valoró que bajaron los valores de hidrocarburos, pero advirtió que los parámetros analizados podrían no contemplar todas las sustancias involucradas. Pidió saber qué químicos había almacenados, si hay contaminantes en los sedimentos marinos y qué criterios técnicos aplicaron los organismos oficiales.",
-    "\"El debate no debe limitarse a si los últimos muestreos cumplen con los niveles guía de la normativa, sino a determinar si los estudios realizados alcanzan para caracterizar el riesgo real\", señaló RADAR en un documento difundido este miércoles.",
-    "La entidad recordó que PECOM comercializa bactericidas, inhibidores de corrosión, solventes, dispersantes y floculantes, y aclaró que identificarlos no implica asumir que todos llegaron al mar, sino reducir la incertidumbre para diseñar un monitoreo preciso."
-   ],
-   "foto": "playa",
-   "arte": "playa",
+   "foto": "obras",
+   "arte": "ciudad",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/incendio-pecom-radar-sedimentos-marinos-controles-rada-tilly-arroyo-la-mata.html"
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-30-18-2-0-rawson-incorporo-seis-nuevos-vehiculos-que-reforzaran-el-trabajo-en-distintas-areas"
+  },
+  {
+   "id": "brown-renovo-alan-silva-2027",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "tema": "Fútbol Federal A",
+   "titulo": "Guillermo Brown renovó a Alan Silva y empieza a armar el plantel 2027",
+   "bajada": "El jugador extendió su contrato hasta diciembre del próximo año y es la primera renovación del club para el Federal A.",
+   "cuerpo": [
+    "Guillermo Brown comenzó a definir el plantel para la temporada 2027 del Torneo Federal A con la continuidad de Alan Silva, quien extendió su contrato hasta diciembre del año próximo. Acumula 45 partidos y siete goles con la camiseta de La Banda.",
+    "Tras la finalización de la participación del equipo en el torneo 2026, a fines de septiembre, Silva había sido cedido a préstamo a J.J. Moreno para jugar el Torneo Regional Federal Amateur.",
+    "Brown regresaría a la competencia a mediados de marzo, por lo que dirigentes y cuerpo técnico tienen varios meses para armar el equipo. Además, el club cambió de proveedor de indumentaria: después de varios años con Coach Argentina, pasará a vestir la marca Hummel."
+   ],
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429735/deportes/brown_confirmo_la_continuidad_de_alan_silva_y_empezo_a_armar_el_plantel_para_2027"
+  },
+  {
+   "id": "ruta-26-carteleria-ciclistas-rawson",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Seguridad vial",
+   "titulo": "Habilitaron cartelería para ciclistas en la Ruta 26, camino al complejo Magagna",
+   "bajada": "La señalética, trabajada junto a la agrupación Pasión por el Ciclismo, busca reforzar la prevención vial en un sector muy transitado.",
+   "cuerpo": [
+    "Quedó habilitada este miércoles la nueva cartelería para ciclistas sobre la Ruta 26, en el camino al complejo Magagna, en Rawson. La iniciativa se impulsó junto a la agrupación Pasión por el Ciclismo y apunta a mejorar la seguridad de quienes usan la bicicleta para trasladarse al trabajo o para recreación.",
+    "Manuel \"Palito\" Tenorio, referente de la agrupación, contó que vienen trabajando \"hace más de 7 años\" con la cartelería y valoró el acompañamiento del municipio: \"Con esto evitamos muchos accidentes\". Hubo demoras administrativas por los plazos que fija la ordenanza, pero finalmente se concretó la colocación.",
+    "Tenorio adelantó que pedirán a las autoridades trabajos de nivelación con maquinaria en las márgenes de la ruta, para emparejar el terreno y facilitar el tránsito de bicicletas."
+   ],
+   "foto": "ruta",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://www.elchubut.com.ar/rawson/2026-12-30-18-10-0-la-nueva-carteleria-en-ruta-n-26-busca-mejorar-la-seguridad-de-los-ciclistas-en-rawson"
+  },
+  {
+   "id": "luque-brigadistas-los-alerces-reclamo",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "tema": "Incendios forestales",
+   "titulo": "Brigadistas de Los Alerces reclamaron mejoras salariales en un encuentro con Luque",
+   "bajada": "Trabajadores del parque nacional plantearon bajos salarios, falta de estabilidad y un presupuesto un 30% menor al de años anteriores.",
+   "cuerpo": [
+    "El diputado nacional y candidato a gobernador Juan Pablo Luque, junto al candidato a intendente de Esquel, Juan Peralta, se reunió con brigadistas del Parque Nacional Los Alerces, que expusieron su situación laboral ante el riesgo de nuevos incendios. Los trabajadores señalaron que cuentan con un 30% menos de presupuesto que otros años.",
+    "Según explicaron, de las conversaciones entre Parques Nacionales y el ministro Diego Santilli surgió la propuesta de un bono de $200.000 como piso durante tres meses, que el sector rechazó. Reclaman un bono de $1.000.000 incorporado al salario, además del pago de guardias, el reconocimiento de horas extras y días compensatorios, y un régimen jubilatorio aún sin resolver.",
+    "También mencionaron que deben usar herramientas propias y tienen limitaciones para capacitarse, lo que provoca una pérdida constante de personal con experiencia.",
+    "Luque recordó los incendios del último verano, que arrasaron más de 60 mil hectáreas en Chubut, y dijo: \"Cuidar a quienes cuidan nuestra cordillera tiene que ser una prioridad\". Sostuvo que la Provincia debe tener un rol central en las gestiones ante la Nación."
+   ],
+   "foto": "bomberos",
+   "arte": "cordillera",
+   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
+   "origen": "https://www.eldiarioweb.com/2026/12/luque-respalda-el-reclamo-de-brigadistas-ante-la-emergencia-ignea/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429745/deportes/vuelve_el_tn_y_avanzan_las_gestiones_para_traer_el_tc",
-  "https://www.diariojornada.com.ar/429746/deportes/siempre_voy_a_estar_agradecido_a_germinal",
-  "https://www.diariojornada.com.ar/429743/politica/positivo_balance_de_gestion_de_servicoop",
-  "https://www.diariojornada.com.ar/429744/deportes/independiente_primer_rival_de_madryn_en_primera_confirmo_amistosos",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-17-14-0-chubut-vuelve-a-posicionarse-en-el-calendario-del-automovilismo-nacional-torres-confirmo-el-regreso-del-tn-a-trelew-y-avanzan-las-gestiones-para-traer-al-tc",
-  "https://www.elchubut.com.ar/nota/2026-12-30-17-51-0-vuelve-el-tn-a-trelew-y-avanzan-las-gestiones-para-traer-al-tc",
-  "https://www.elchubut.com.ar/nota/2026-12-30-17-13-0-copa-davis-argentina-confirmo-su-equipo-para-la-serie-en-neuquen",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-16-34-0-las-inscripciones-a-capacitaciones-del-ceps-tuvieron-mas-de-15-000-participantes-y-alcance-en-47-localidades",
-  "https://canal12web.com/pirotecnia-ilegal-en-madryn-la-fiscalia-investiga-delitos-contra-la-seguridad-publica/",
-  "https://canal12web.com/abriendo-mercados-el-analisis-politico-y-economico-que-dejo-el-cierre-de-2026-y-las-perspectivas-para-el-ano-electoral/",
-  "https://canal12web.com/una-nota-con-una-amenaza-de-bomba-encendio-las-alarmas-en-un-hospital-de-santa-cruz/",
-  "https://canal12web.com/conmocion-en-brasil-hallaron-sin-vida-a-diogenes-vinicius-el-arquero-de-santos-que-era-buscado/",
-  "https://cholilaonline.ar/2026/12/incendio-chatarreria-comodoro-humo-rada-tilly-fuego-stella-maris.html",
-  "https://cholilaonline.ar/2026/12/ano-nuevo-comodoro-29-grados-2027-noche-calma-brindis.html",
-  "https://cholilaonline.ar/2026/12/festival-cervecero-del-bosque-2027-lago-puelo-sorteo-terreno.html"
+  "https://www.diariojornada.com.ar/429754/politica/carlos_leyba_los_politicos_argentinos_ya_no_hablan_de_trenes_energia_ni_fabricas",
+  "https://www.diariojornada.com.ar/429753/deportes/arsenal_se_lo_dio_vuelta_a_fulham_y_saca_distancia_arriba",
+  "https://www.elchubut.com.ar/rawson/2026-12-30-18-55-0-los-adultos-mayores-de-casas-tuteladas-despidieron-el-ano-con-un-brindis",
+  "https://www.elchubut.com.ar/nota/2026-12-30-18-49-0-deportivo-roca-presento-a-walter-dencor-como-nuevo-entrenador",
+  "https://www.eldiarioweb.com/2026/12/el-narcotrafico-acecha-chubut-se-incautaron-mas-de-100-kilos-de-cocaina-en-un-ano/",
+  "https://www.eldiarioweb.com/2026/12/secuestran-pirotecnia-tras-nueve-allanamientos-en-puerto-madryn/",
+  "https://www.eldiarioweb.com/2026/12/vuelve-el-tn-al-autodromo-de-trelew/",
+  "https://canal12web.com/incendios-forestales-en-chubut-rige-un-aviso-nacional-de-peligro-para-el-arranque-de-enero-y-refuerzan-las-medidas-de-prevencion/",
+  "https://canal12web.com/chubut-en-el-calendario-del-automovilismo-nacional-torres-confirmo-el-tn-en-trelew-y-avanzan-las-gestiones-para-traer-al-tc/",
+  "https://canal12web.com/horario-de-comercios-en-chubut-por-ano-nuevo-a-que-hora-cierran-el-31-de-diciembre-y-que-abre-el-1-de-enero/",
+  "https://canal12web.com/pami-confirmo-que-se-podran-seguir-retirando-medicamentos-sin-usar-el-celular/",
+  "https://cholilaonline.ar/2026/12/vuelve-tn-trelew-obras-turismo-carretera-diez-anos.html",
+  "https://cholilaonline.ar/2026/12/bajo-la-inflacion-en-argentina-pero-6-de-cada-10-no-llegan-a-fin-de-mes.html",
+  "https://cholilaonline.ar/2026/12/ciudadania-inversion-caputo-trabas-europa-pasaporte-argentino-ue.html",
+  "https://cholilaonline.ar/2026/12/morosidad-bancaria-en-argentina.html"
  ]
 }
