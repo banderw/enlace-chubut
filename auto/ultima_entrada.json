@@ -1,55 +1,100 @@
 {
  "notas": [
   {
-   "id": "trevelin-nuevo-juez-de-faltas-furque",
-   "sec": "politica",
-   "ciudad": "Trevelin",
-   "tema": "Trevelin",
-   "titulo": "Asumió el nuevo juez de Faltas de Trevelin, Leonardo Furque",
-   "bajada": "El acto se realizó en el Concejo Deliberante y también juró el primer juez suplente, el abogado Alejandro Castillo.",
+   "id": "pirotecnia-cero-comodoro-proyecto-ejecutivo",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Pirotecnia",
+   "lugar": "lead",
+   "titulo": "Macharashvili enviará al Concejo un proyecto para que Comodoro vuelva a tener Pirotecnia Cero",
+   "bajada": "El intendente anunció que el Ejecutivo elevará una ordenanza para restablecer la prohibición, tras los incendios y episodios de los últimos días.",
    "cuerpo": [
-    "En el recinto del Concejo Deliberante de Trevelin se realizó este miércoles por la mañana la ceremonia de asunción de Leonardo Furque como juez de Faltas de la localidad.",
-    "En el mismo acto asumió como primer juez suplente el abogado Alejandro Castillo. Ambas designaciones se formalizaron conforme a la normativa vigente."
+    "El intendente de Comodoro Rivadavia, Othar Macharashvili, anunció que el Ejecutivo municipal enviará al Concejo Deliberante un proyecto de ordenanza para que la ciudad vuelva a contar con una normativa de Pirotecnia Cero.",
+    "La iniciativa busca preservar la seguridad y el bienestar de la comunidad, en especial de las personas con discapacidad y sensibilidad auditiva y de los animales. También apunta a reducir el riesgo de incendios que genera la pirotecnia, a raíz de los hechos críticos ocurridos en la ciudad en los últimos días.",
+    "Será la primera intervención del Ejecutivo desde que, en 2024, un grupo de concejales modificó la ordenanza vigente. El proyecto vendrá acompañado de un compromiso de reforzar la fiscalización y el control. El senador Carlos Linares también había pedido recuperar la antigua normativa."
    ],
-   "foto": "trevelin",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "foto": "bomberos",
    "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-30-18-5-0-asumieron-las-nuevas-autoridades-del-juzgado-de-faltas-de-trevelin"
+   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-33-0-macharashvili-enviara-al-concejo-el-proyecto-para-restablecer-la-pirotecnia-cero-en-comodoro"
   },
   {
-   "id": "wily-the-rock-agenda-verano-2027",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "tema": "Música en vivo",
-   "titulo": "Wily The Rock arranca 2027 con shows en Trelew, Puerto Pirámides, Playa Unión y Las Grutas",
-   "bajada": "El músico tendrá un verano cargado de presentaciones con tributos a The Beatles y Creedence, rockabilly y temas propios.",
+   "id": "huracan-cai-licencia-argentino-interior",
+   "sec": "deportes",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Argentino del Interior",
+   "lugar": "lado",
+   "titulo": "Huracán y la CAI de Comodoro también pidieron licencia para jugar el Argentino del Interior",
+   "bajada": "Los dos clubes de Comodoro hicieron la solicitud formal, tras el pedido de CEC de Trelew; otros equipos chubutenses podrían sumarse.",
    "cuerpo": [
-    "Wily The Rock hizo un balance muy positivo de 2026, un año que calificó de espléndido por la cantidad de actuaciones, y anticipó su agenda para el verano en distintos escenarios de Chubut y la región.",
-    "Empezará el jueves 1.º de enero en el Casino Club de Trelew junto a su hijo Thomy, con canciones de The Beatles, clásicos y temas propios. El viernes 2 viajará a Las Grutas con el tributo a The Beatles y el sábado 3 tocará a las 21 en La Covacha, de Puerto Pirámides.",
-    "El miércoles 7 llegará al Pub 1990 de Playa Unión con el tributo a Creedence, y el viernes 9 participará de la Fiesta de la Fruta Fina, en El Hoyo, junto a Revival. El jueves 22 de enero se presentará en Jyglo, de Trelew.",
-    "Además, Don Gato, su proyecto de rockabilly, volverá el domingo 15 de febrero al Casino Club de Trelew tras una pausa por cuestiones de salud, y el jueves 26 actuará en Dolavon Beach."
+    "Huracán de Comodoro Rivadavia presentó el pedido de licencia para jugar el Argentino del Interior y es el segundo club de Chubut en hacerlo, después de CEC de Trelew. La CAI también hizo la solicitud formal.",
+    "Otros clubes de la provincia podrían seguir el mismo camino: J.J. Moreno de Puerto Madryn y Jorge Newbery de Comodoro Rivadavia.",
+    "Para la Patagonia hay ocho cupos y tres ya tienen dueño: Sol de Mayo, Alianza de Cutral Có y Escorpión de Río Gallegos."
    ],
-   "foto": "musica",
-   "arte": "escenario",
-   "origen": "https://canal12web.com/wily-the-rock-arranca-el-2027-con-una-intensa-agenda-de-shows-en-chubut-y-las-grutas/"
+   "foto": "futbol",
+   "arte": "cancha",
+   "origen": "https://www.diariojornada.com.ar/429742/deportes/huracan_de_comodoro_y_la_cai_pidieron_licencia_para_jugar_el_argentino_del_interior"
+  },
+  {
+   "id": "hospital-regional-egreso-residentes-2026",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Hospital Regional",
+   "lugar": "lado",
+   "titulo": "El Hospital Regional de Comodoro egresó a cuatro nuevos especialistas",
+   "bajada": "Completaron sus residencias en Ortopedia y Traumatología, Clínica Médica y Pediatría en un acto de cierre del ciclo de formación.",
+   "cuerpo": [
+    "El Hospital Regional de Comodoro Rivadavia celebró el egreso de una nueva camada de profesionales que completaron sus residencias médicas, en un acto que reconoció el esfuerzo de los equipos de salud y el acompañamiento de los médicos de planta.",
+    "Se graduaron Gabriela Alegrini, en Ortopedia y Traumatología; Bianca Rocío Ghirimoldi y Marcos Darío Maidana, en Clínica Médica; y Lorena Soledad Peña, en Pediatría.",
+    "Alegrini, oriunda de Santa Fe, repasó sus cuatro años en el servicio de Ortopedia y Traumatología y definió la residencia como un camino largo, de aprendizaje, aciertos y superación constante, sostenido por el respaldo de los médicos de planta y de sus compañeros."
+   ],
+   "foto": "hospital",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.diariojornada.com.ar/429760/magazine/el_hospital_regional_egreso_a_nuevos_especialistas"
+  },
+  {
+   "id": "audioguias-comodoro-barrios-historicos",
+   "sec": "turismo",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Turismo Comodoro",
+   "titulo": "Comodoro lanzó audioguías gratuitas para recorrer seis barrios históricos",
+   "bajada": "Están disponibles en Spotify y YouTube y van desde el Km 0 hasta Diadema Argentina.",
+   "cuerpo": [
+    "Comodoro Turismo, de la Municipalidad de Comodoro Rivadavia, presentó el primer segmento completo de las audioguías oficiales de la ciudad, un recorrido sonoro por seis barrios históricos pensado para vecinos y visitantes.",
+    "El circuito comienza en el Km 0, en la ex estación ferroviaria, hoy Museo Ferroportuario, y sigue hacia el norte por los barrios Km 3, Km 5, Km 8, Km 20 (Astra) y Km 27 (Diadema Argentina). Todos fueron declarados por ordenanza Barrios con Encanto, por su patrimonio histórico.",
+    "Cada persona puede hacer el paseo a su ritmo: en vehículo, en bicicleta o caminando."
+   ],
+   "foto": "tren",
+   "arte": "tren",
+   "origen": "https://cholilaonline.ar/2026/12/km-0-diadema-argentina-comodoro-audioguias-gratuitas-spotify-youtube.html"
+  },
+  {
+   "id": "casas-tuteladas-rawson-brindis",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Adultos mayores",
+   "titulo": "Brindis de fin de año en el Complejo de Casas Tuteladas de Rawson",
+   "bajada": "El lugar alberga a 18 adultos mayores y asiste a otros 20 vecinos con viandas y actividades.",
+   "cuerpo": [
+    "Este miércoles 30 de diciembre, al mediodía, se realizó el tradicional brindis de fin de año en el Complejo de Casas Tuteladas de Rawson, donde los adultos mayores compartieron un encuentro con sus pares y sus visitas.",
+    "Acompañaron la secretaria de Desarrollo Social, Familia y Salud municipal, Mirna Vallejos, y los concejales Karina Barneche y Juan Flores Revillot.",
+    "Actualmente viven allí 18 adultos mayores, otros 20 reciben visitas y viandas a diario y hay personas que concurren durante el día a talleres y actividades. La coordinadora, María Angelina Calderón, destacó la emoción de los residentes y el agradecimiento del equipo por el año."
+   ],
+   "foto": "mayores",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2026/12/rawson-brindis-fin-ano-casas-tuteladas-18-residentes-familias.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429755/politica/funcionario_de_trump__llamo_a_america_latina_el_patio_trasero_de_estados_unidos_y_quirno_lo_defendio",
-  "https://www.diariojornada.com.ar/429749/politica/la_municipalidad_amplio_su_flota_vehicular",
-  "https://www.diariojornada.com.ar/429758/deportes/boca_negocia_la_salida_de_norberto_briasco_valentino_simoni_y_julian_ceballos_hacia_barracas_central",
-  "https://www.diariojornada.com.ar/429757/deportes/galarza_fonda_volvera_a_river_y_su_futuro_apunta_a_cerro_porteno",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-18-21-0-luque-y-peralta-se-reunieron-en-la-cordillera-con-brigadistas-y-acompano-el-reclamo-por-mejores-condiciones-laborales-ante-la-emergencia-ignea",
-  "https://www.elchubut.com.ar/nota/2026-12-30-19-37-0-racing-avanza-con-importantes-obras-en-su-gimnasio",
-  "https://www.elchubut.com.ar/nota/2026-12-30-16-9-0-marchesin-rechazo-a-estudiantes-y-jugara-en-independiente",
-  "https://www.eldiarioweb.com/2026/12/la-industria-volvio-a-retroceder-en-noviembre/",
-  "https://www.eldiarioweb.com/2026/12/caputo-descarto-la-suspension-de-visados-para-el-pasaporte-argentino/",
-  "https://canal12web.com/la-justicia-rechazo-el-pedido-de-treffinger-y-lla-sigue-intervenida-en-chubut/",
-  "https://canal12web.com/boca-y-nacional-de-uruguay-se-enfrentaran-en-2027-por-un-nuevo-titulo-oficial/",
-  "https://canal12web.com/river-inter-miami-cuanto-salen-las-entradas-para-ver-a-messi-en-el-monumental-y-como-comprarlas/",
-  "https://cholilaonline.ar/2026/12/interna-lla-chubut-bustos-salida-treffinger-fallo-servini-patron-estancia.html",
-  "https://cholilaonline.ar/2026/12/bcra-2027-meta-compra-dolares-bandas-cambiarias-crecimiento.html",
-  "https://cholilaonline.ar/2026/12/chubut-secuestro-mas-de-100-kilos-de-cocaina-durante-2026-y-marco-un-record-en-la-lucha-contra-el-narcotrafico.html",
-  "https://cholilaonline.ar/2026/12/saldo-negativo-de-la-sube-aumenta-en-enero.html"
+  "https://www.diariojornada.com.ar/429719/deportes/messi_llamo_al_goleador_del_futbol_argentino_para_llevaro_al_eldense",
+  "https://www.diariojornada.com.ar/429752/magazine/provincia_refuerza_equipamiento_tecnologico_para_la_innovacion_y_transformacion_digital",
+  "https://www.opisantacruz.com.ar/2026/12/30/grandes-usuarios-electricos-pagaran-un-cargo-extra-en-tierra-del-fuego/",
+  "https://www.elchubut.com.ar/policiales/2026-12-30-16-5-0-hallaron-el-cuerpo-de-facundo-herrera-el-joven-que-era-buscado-de-manera-intensa-tras-caer-al-rio-lujan",
+  "https://www.elchubut.com.ar/regionales/2026-12-30-11-15-0-beliz-encabezo-un-brindis-con-vecinos-del-barrio-inta",
+  "https://www.elchubut.com.ar/regionales/2026-12-29-20-25-0-el-comite-radical-de-esquel-realizo-el-brindis-de-fin-de-ano",
+  "https://cholilaonline.ar/2026/12/formacion-continua-chubut-inscripciones-ceps-2026-47-localidades.html",
+  "https://cholilaonline.ar/2026/12/amenaza-de-bomba-en-caleta-olivia-hospital-zonal.html"
  ]
 }
