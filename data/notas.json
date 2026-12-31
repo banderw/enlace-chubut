@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "lla-chubut-intervencion-bustos-mellao",
+   "fecha": "2026-12-31T01:06:57-03:00",
+   "sec": "politica",
+   "ciudad": "Esquel",
+   "titulo": "Libertarios de Chubut opinan sobre la intervención de La Libertad Avanza y la conducción de Treffinger",
+   "bajada": "El periodista esquelense Ricardo Bustos respaldó la medida y Ariana Mellao, del Partido Libertario, espera que abra un espacio de diálogo.",
+   "cuerpo": [
+    "Ricardo Bustos, periodista de Esquel que fue referente de La Libertad Avanza en la zona cordillerana, respaldó la intervención del partido en Chubut y cuestionó las decisiones de la conducción de César Treffinger. La calificó como una \"crónica anunciada\" y sostuvo que esas decisiones no estaban alineadas con la estrategia de la mesa política nacional.",
+    "Según explicó, las autoridades partidarias resolvieron frenar una eventual candidatura del diputado nacional porque las encuestas no lo mostraban competitivo. Bustos agregó que Treffinger no recorrió la provincia ni generó consensos para consolidar candidatos a intendentes y concejales de cara a 2027, y que la conducción nacional prefirió dejar abierto el camino al gobernador Ignacio Torres.",
+    "Por su parte, Ariana Mellao, excandidata a diputada nacional por el Partido Libertario, expresó su expectativa de que la intervención, a cargo de Damián Torres, permita convocar a los distintos sectores libertarios en un mismo espacio. Criticó el funcionamiento verticalista de la gestión anterior y la falta de comunicación interna."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "zonza-nigro-candidato-intendente-madryn",
+   "fecha": "2026-12-31T01:06:56-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Carlos Zonza Nigro se lanzó como candidato a intendente de Puerto Madryn",
+   "bajada": "Lo anunció en un video difundido en sus redes sociales, tras varias semanas de especulaciones. Dijo que hay equipos técnicos y un plan para la ciudad.",
+   "cuerpo": [
+    "Carlos Zonza Nigro confirmó que será candidato a intendente de Puerto Madryn. El anuncio llegó a través de un video en sus redes sociales, después de varias semanas en las que su nombre circulaba en el ambiente político local.",
+    "En el mensaje contó el trabajo que viene realizando junto a vecinos y referentes de distintos sectores, y anticipó que se conformaron equipos técnicos y que hay un plan para la ciudad que presentará a la comunidad.",
+    "\"Después de 16 años, llegó el momento de dar vuelta la página\", expresó, e invitó a los madrynenses a acompañarlo en el desafío de hacer de Puerto Madryn la ciudad que \"elegimos para vivir\"."
+   ],
+   "arte": "mar",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "anmat-retiro-alcohol-en-gel-sanicol",
    "fecha": "2026-12-31T00:06:30-03:00",
    "sec": "nacionales",
@@ -242,8 +274,7 @@
     "Para la Patagonia hay ocho cupos y tres ya tienen dueño: Sol de Mayo, Alianza de Cutral Có y Escorpión de Río Gallegos."
    ],
    "arte": "cancha",
-   "tema": "Argentino del Interior",
-   "lugar": "lado"
+   "tema": "Argentino del Interior"
   },
   {
    "id": "pirotecnia-cero-comodoro-proyecto-ejecutivo",
@@ -258,8 +289,7 @@
     "Será la primera intervención del Ejecutivo desde que, en 2024, un grupo de concejales modificó la ordenanza vigente. El proyecto vendrá acompañado de un compromiso de reforzar la fiscalización y el control. El senador Carlos Linares también había pedido recuperar la antigua normativa."
    ],
    "arte": "ciudad",
-   "tema": "Pirotecnia",
-   "lugar": "lead"
+   "tema": "Pirotecnia"
   },
   {
    "id": "wily-the-rock-agenda-verano-2027",
@@ -1343,37 +1373,6 @@
    ],
    "arte": "banco",
    "tema": "Economía nacional"
-  },
-  {
-   "id": "comodoro-tiroteo-avenida-polonia-financiera",
-   "fecha": "2026-12-30T02:07:07-03:00",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: disparos en avenida Polonia por un intento de robo a una financiera",
-   "bajada": "Los autores escaparon tras el ataque, ocurrido cerca de las 9; no hubo confirmación oficial inmediata sobre heridos.",
-   "cuerpo": [
-    "Un episodio con disparos de arma de fuego generó preocupación este martes por la mañana en la zona sur de Comodoro Rivadavia. Según los primeros datos, presuntos delincuentes intentaron robar una empresa financiera dedicada al envío y recepción de dinero, sobre avenida Polonia al 600, en el barrio Pueyrredón.",
-    "El tiroteo se registró cerca de las 9, a plena luz del día, en una arteria de fuerte circulación vehicular y peatonal, lo que causó inquietud entre comerciantes y vecinos. Tras los disparos, los agresores abandonaron el lugar de inmediato.",
-    "Hasta el momento no trascendieron detalles sobre posibles heridos, las circunstancias que originaron el tiroteo ni la identidad de los involucrados, y se espera información oficial."
-   ],
-   "arte": "noche",
-   "tema": "Seguridad"
-  },
-  {
-   "id": "ayala-arcioni-listas-peronismo-15-enero",
-   "fecha": "2026-12-30T02:07:06-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Ayala no descarta que Arcioni integre alguna lista y dice que las candidaturas se definen antes del 15 de enero",
-   "bajada": "El dirigente del Frente Renovador afirmó que las listas de la alianza peronista siguen abiertas.",
-   "cuerpo": [
-    "El dirigente del Frente Renovador en Chubut y del Frente Amplio Trelewense, Cristian Ayala, dijo que no descarta que el exgobernador Mariano Arcioni integre alguna de las listas de cara a las próximas elecciones. Explicó que las definiciones se conocerán antes del 15 de enero, fecha de cierre de candidaturas dentro de la alianza.",
-    "Ayala destacó que Arcioni mantuvo una postura de respeto hacia el gobierno provincial que asumió después de su gestión, y consideró central el papel de Sergio Massa en las discusiones del peronismo a nivel nacional. Señaló que las listas se definen a través de las autoridades de los partidos que integran la alianza y que el adelantamiento del calendario electoral cambió los tiempos de negociación.",
-    "Sobre los cuestionamientos de dirigentes del PJ, que dicen que hubo decisiones tomadas sin consultar a las bases, sostuvo que las diferencias deben resolverse dentro de cada espacio: «El individualismo, el personalismo, atenta contra la democracia», expresó.",
-    "Respecto de la candidatura de Federico Massoni a la intendencia de Trelew, dijo que no comparte algunas de sus propuestas, aunque aclaró que su posición dependerá del proyecto que presente y de la posibilidad de acuerdos con otros sectores."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
