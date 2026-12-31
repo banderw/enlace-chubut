@@ -77,6 +77,55 @@
  ],
  "notas": [
   {
+   "id": "esquel-reubican-puntos-limpios",
+   "fecha": "2026-12-31T06:07:04-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel retirará el Punto Limpio de avenida Alvear y reubicará otras estaciones de reciclado",
+   "bajada": "El Municipio evalúa dos lugares para trasladar la estación, que acumulaba residuos fuera de los contenedores. Hoy la ciudad cuenta con cuatro Puntos Limpios.",
+   "cuerpo": [
+    "La gerente de GIRSU de Esquel, Mariana López Rey, informó que se reubicarán algunas estaciones de reciclado para mejorar su funcionamiento. Una de ellas es la que está junto al playón de un supermercado de la avenida Alvear, donde se observó un mal uso del espacio, con residuos acumulados y tirados fuera de los contenedores, lo que complica su traslado.",
+    "La decisión de retirar esa estación ya está tomada y se evalúan dos posibles lugares para trasladarla. Para la tarea será necesario contratar una grúa, porque el Municipio no cuenta con el equipamiento necesario.",
+    "López Rey recordó que Esquel tiene cuatro estaciones de reciclado, pensadas como complemento de la recolección diferenciada y con fines educativos y de concientización ambiental: allí los vecinos pueden llevar cartón, papel, nylon, plásticos y botellas de vidrio, en forma separada. Junto al intendente Taccetta se analiza si cumplen sus objetivos y cómo las usan los vecinos, y pidió hacer un buen uso de ellas, sin mezclar residuos ni dejar muebles o electrodomésticos."
+   ],
+   "arte": "ciudad",
+   "tema": "Reciclado",
+   "lugar": "lado"
+  },
+  {
+   "id": "economicas-unpsjb-1300-preinscriptos-2027",
+   "fecha": "2026-12-31T06:07:03-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Económicas supera los 1.300 preinscriptos para 2027 y es la facultad más elegida de la UNPSJB",
+   "bajada": "La cifra es un récord para diciembre y 30% más que en la misma fecha del año pasado. Trelew lidera, y Esquel duplicó la demanda.",
+   "cuerpo": [
+    "La Facultad de Ciencias Económicas de la Universidad Nacional de la Patagonia San Juan Bosco superó los 1.300 preinscriptos para el ciclo lectivo 2027 y es la unidad académica con mayor convocatoria de la Universidad. Según informó la institución, el número es un récord para diciembre y supera en un 30% al del año anterior a la misma fecha.",
+    "Trelew concentra la mayor cantidad, con 515 preinscriptos, seguida por Comodoro Rivadavia con 458. En Esquel hay 165, el doble que el año pasado, un crecimiento que la Facultad atribuye a las nuevas carreras que abrirá allí en 2027. En Trelew y Esquel, Económicas es además la facultad con más inscriptos.",
+    "La nueva delegación de Puerto Madryn, que funcionará desde el año próximo en el edificio de aulas de Boulevard Brown 3051, ya suma 175 preinscriptos y la Facultad proyecta llegar a cerca de 300 al cierre de la inscripción, en febrero. Allí se dictarán la Licenciatura en Economía y las tecnicaturas universitarias en Finanzas Digitales, en Administración Bancaria y en Finanzas Empresariales."
+   ],
+   "arte": "escuela",
+   "tema": "UNPSJB",
+   "lugar": "lado"
+  },
+  {
+   "id": "esquel-obras-pavimento-veredas-arroyo",
+   "fecha": "2026-12-31T06:07:02-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Esquel proyecta nuevas cuadras de pavimento, veredas y un paseo junto al arroyo",
+   "bajada": "El Municipio prevé pavimentar calles, construir veredas con ciclovía y avanzar con una nueva etapa de limpieza y dragado del arroyo. La empresa de la planta de asfalto empezaría a trabajar a mediados de enero.",
+   "cuerpo": [
+    "La Municipalidad de Esquel proyecta un paquete de obras que incluye la pavimentación con cinta asfáltica de cuatro cuadras, desde Tamburini hasta Escribano De Bernardi, además de trabajos sobre Gobernador Tello, entre la avenida Holdich y Hermanos Paredes, y dos cuadras de esta última calle. Lo detalló el secretario de Espacios Públicos, Juan Carlos Fonseca.",
+    "El proyecto contempla veredas de cinco metros a cada lado, iluminación, defensas y barandas, junto con un espacio para ciclovía y circulación peatonal. También se prevé parquizar el sector cercano al arroyo. Fonseca agregó que existe la intención de sumar cuadras de pavimento en avenida Avellaneda y calle Magallanes, para completar un circuito que mejore el recorrido del transporte urbano y la conexión con la Ruta Nacional 259.",
+    "En cuanto al asfalto, la empresa a cargo de la planta prevé comenzar a mediados de enero, principalmente sobre la avenida Ameghino. Durante esos trabajos, calle Magallanes funcionaría como alternativa para la circulación ante posibles cortes.",
+    "Otra intervención prevista es una nueva etapa de limpieza, saneamiento y dragado del arroyo, desde la avenida Holdich hasta la calle 25 de Mayo, orientada a retirar sedimentos y mejorar su capacidad de escurrimiento."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Esquel",
+   "lugar": "lead"
+  },
+  {
    "id": "brigadistas-parques-nacionales-asamblea-permanente",
    "fecha": "2026-12-31T05:06:33-03:00",
    "sec": "ultimas",
@@ -165,8 +214,7 @@
     "En el plano ambiental reclamaron precisiones sobre los estudios en el agua de mar, con sus métodos, profundidades y puntos de muestreo, y los resultados de los análisis de suelo, sedimentos y de flora y fauna marina."
    ],
    "arte": "humo",
-   "tema": "Incendio PECOM",
-   "lugar": "lado"
+   "tema": "Incendio PECOM"
   },
   {
    "id": "anses-haberes-enero-2027",
@@ -230,8 +278,7 @@
     "Por su parte, Ariana Mellao, excandidata a diputada nacional por el Partido Libertario, expresó su expectativa de que la intervención, a cargo de Damián Torres, permita convocar a los distintos sectores libertarios en un mismo espacio. Criticó el funcionamiento verticalista de la gestión anterior y la falta de comunicación interna."
    ],
    "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "zonza-nigro-candidato-intendente-madryn",
@@ -246,8 +293,7 @@
     "\"Después de 16 años, llegó el momento de dar vuelta la página\", expresó, e invitó a los madrynenses a acompañarlo en el desafío de hacer de Puerto Madryn la ciudad que \"elegimos para vivir\"."
    ],
    "arte": "mar",
-   "tema": "Elecciones 2027",
-   "lugar": "lead"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "anmat-retiro-alcohol-en-gel-sanicol",
@@ -1331,51 +1377,6 @@
    ],
    "arte": "ciudad",
    "tema": "Salud Rawson"
-  },
-  {
-   "id": "capacitacion-deportes-esquel-consumos",
-   "fecha": "2026-12-30T06:07:01-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Capacitaron al personal de Deportes de Esquel en el abordaje de consumos problemáticos",
-   "bajada": "La formación estuvo a cargo de profesionales del CIT Esquel y se dio en el Gimnasio Municipal.",
-   "cuerpo": [
-    "El Consejo Municipal de Prevención y Asistencia de las Adicciones, junto con la Secretaría de Desarrollo Humano y el CIT Esquel, realizó una capacitación para los profesionales de la Subsecretaría de Deportes del municipio.",
-    "La actividad se desarrolló en la Sala de Conferencias del Gimnasio Municipal y abordó los consumos problemáticos desde una mirada integral, con atención especial a las infancias y adolescencias. Se trabajaron herramientas de prevención, detección temprana y abordajes desde la reducción de daños y la perspectiva de derechos.",
-    "Según se informó, estos espacios buscan fortalecer el rol de los profesionales del deporte como referentes en el acompañamiento de niñas, niños y adolescentes."
-   ],
-   "arte": "cancha",
-   "tema": "Consumos problemáticos"
-  },
-  {
-   "id": "audiovisuales-prevencion-incendios-esquel",
-   "fecha": "2026-12-30T06:07:00-03:00",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "titulo": "Esquel: producen audiovisuales sobre los incendios forestales para reforzar la prevención",
-   "bajada": "La sede local de la UNPSJB, el ISET 815 y la Secretaría de Bosques recuperaron testimonios de la última temporada.",
-   "cuerpo": [
-    "En el marco del programa «Bosques Nativos, Patrimonio de la Humanidad», la sede Esquel de la Universidad Nacional de la Patagonia San Juan Bosco impulsó un trabajo conjunto con instituciones educativas y provinciales para abordar el impacto de los incendios forestales en la región.",
-    "La iniciativa articuló al coordinador y estudiantes de la carrera de Multimedios del ISET 815 con el Área de Prevención de la Secretaría de Bosques del Chubut. El resultado fueron distintas producciones audiovisuales que recuperan experiencias y testimonios sobre las consecuencias del fuego en la última temporada, con énfasis en las huellas que dejó en el entorno natural y en las comunidades.",
-    "Con la premisa de que «el fuego permanece y la prevención también es una tarea colectiva», el objetivo es fortalecer la prevención durante todo el año."
-   ],
-   "arte": "cordillera",
-   "tema": "Incendios forestales"
-  },
-  {
-   "id": "cooperativa-electrica-trelew-balance-2026",
-   "fecha": "2026-12-30T06:06:59-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "La Cooperativa Eléctrica de Trelew hizo balance de 2026 y habló de reordenamiento y transparencia",
-   "bajada": "El Consejo de Administración dijo que, al asumir, encontró documentación faltante y desórdenes administrativos, y que sigue revisando gestiones anteriores.",
-   "cuerpo": [
-    "El Consejo de Administración de la Cooperativa Eléctrica de Trelew presentó un balance del año, que describió como un período de reordenamiento institucional, de apertura de espacios de diálogo con los vecinos y de avance hacia una administración «más transparente y eficiente».",
-    "Según explicaron, al asumir se encontraron con «una situación institucional y administrativa alarmante», con documentación faltante o extraviada. Afirmaron que en cuatro meses se recuperó información, se ordenaron procedimientos y se pusieron a disposición de los socios datos económicos y financieros. También señalaron que se siguen analizando balances y decisiones de gestiones anteriores para determinar posibles irregularidades y responsabilidades.",
-    "Durante el año hubo encuentros con comisiones vecinales y delegados, se hicieron trabajos de iluminación en distintas arterias de la ciudad y se publicaron los resúmenes financieros en el sitio oficial de la entidad, electricatrelew.coop.ar, para que los asociados puedan consultarlos."
-   ],
-   "arte": "ciudad",
-   "tema": "Cooperativa Eléctrica"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
