@@ -1,89 +1,118 @@
 {
  "notas": [
   {
-   "id": "bonnin-defendio-madryn-peinipil",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "tema": "Deportivo Madryn",
-   "titulo": "Bonnín defendió a Deportivo Madryn y respaldó a Peinipil tras las críticas por el ascenso",
-   "bajada": "El arquero aurinegro dijo que al club \"todo el tiempo le han buscado cosas\" y pidió frenar los ataques contra su compañero, expulsado en la final ante Colón.",
+   "id": "ypf-luz-parque-eolico-kosten",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Energía eólica",
+   "lugar": "lead",
+   "titulo": "YPF Luz sumó el Parque Eólico Kosten, en Pampa del Castillo",
+   "bajada": "La energética compró el 100% de GR Kosten S.A.U. y opera el complejo del departamento Escalante desde el 30 de octubre de 2026.",
    "cuerpo": [
-    "Yair Bonnín todavía disfruta del ascenso que llevó a Deportivo Madryn por primera vez a la Liga Profesional, pero reconoció que la conquista estuvo rodeada de cuestionamientos externos que el plantel no pasó por alto.",
-    "\"Trato de estar al margen de lo que se dice, no me gusta mucho la polémica. Hace tres años que estoy en el club y todo el tiempo nos han buscado cosas\", expresó el arquero. Recordó además que en la final de la temporada anterior les cobraron un penal dudoso a cinco minutos del cierre y consideró que, con ese antecedente, la idea de un \"equipo del poder\" no se sostiene. También opinó que el club fue usado como parte de una disputa ajena a lo deportivo.",
-    "Bonnín defendió además a Mauro Peinipil, quien recibió fuertes críticas y ataques en redes sociales después de ser expulsado en la final del Reducido ante Colón. \"Conozco a Mauro, sé la clase de persona que es y conozco sus valores. Es terrible leer las barbaridades que uno lee\", sostuvo.",
-    "El arquero recordó que detrás de cada futbolista hay una familia que sufre las consecuencias de la exposición pública y lamentó los comentarios de quienes opinan \"sin tener idea\"."
+    "YPF Luz incorporó a su cartera el Parque Eólico Kosten, ubicado en Pampa del Castillo, departamento Escalante, tras adquirir todo el paquete accionario de GR Kosten S.A.U. La empresa asumió la titularidad y la operación del complejo el 30 de octubre de 2026, según informó en un comunicado.",
+    "El parque funciona desde 2021 y registra una generación anual de 118,6 GWh. Toda su energía está comprometida bajo contratos, es decir que ya tiene su producción vendida.",
+    "Con esta compra, la compañía suma un nuevo activo de energías renovables en la provincia."
    ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "origen": "https://www.diariojornada.com.ar/429780/deportes/yair_bonnin_defendio_a_madryn_y_respaldo_a_peinipil_todo_el_tiempo_nos_han_buscado_cosas"
+   "foto": "eolico",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
+   "arte": "molino",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/31/ypf-luz-sumo-un-parque-eolico-en-chubut/"
   },
   {
-   "id": "bingo-madryn-primer-fin-de-semana-2027",
+   "id": "rawson-gas-areas-12-y-13-enero",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Obras en Rawson",
+   "lugar": "lado",
+   "titulo": "Rawson inaugurará en enero la red de gas de las Áreas 12 y 13",
+   "bajada": "La Municipalidad prevé habilitar la obra en los primeros diez días de 2027, cuando Camuzzi abra la válvula para el suministro.",
+   "cuerpo": [
+    "La Municipalidad de Rawson se prepara para inaugurar, en los primeros diez días de enero de 2027, la red de gas de las Áreas 12 y 13, una vez completados los instrumentos ejecutivos y administrativos necesarios para habilitar el servicio.",
+    "El secretario de Planeamiento, Pablo Villalobos, explicó que con la habilitación Camuzzi abrirá la válvula para el suministro y que desde ese momento cada vecino podrá avanzar con los trámites para ejecutar la red intradomiciliaria y conectarse.",
+    "Villalobos destacó que destrabar esta obra fue uno de los objetivos primordiales de la gestión, ya que durante muchos años esos barrios no contaron con el servicio."
+   ],
+   "foto": "obra",
+   "arte": "ciudad",
+   "origen": "https://canal12web.com/etapa-final-de-obra-de-gas-en-las-areas-12-y-13-de-rawson/"
+  },
+  {
+   "id": "ivan-fernandez-reeleccion-lago-puelo",
+   "sec": "politica",
+   "ciudad": "Lago Puelo",
+   "tema": "Elecciones 2027",
+   "lugar": "lado",
+   "titulo": "Iván Fernández confirmó que buscará la reelección en Lago Puelo",
+   "bajada": "El intendente irá por un nuevo mandato en las elecciones del 21 de marzo de 2027, otra vez con Pablo Lapitzondo como compañero de fórmula.",
+   "cuerpo": [
+    "El intendente de Lago Puelo, Iván Fernández, confirmó en entrevistas radiales de cierre de año que competirá por un nuevo mandato en las elecciones del 21 de marzo de 2027. Mantendrá la fórmula con el actual viceintendente, Pablo Lapitzondo, y renovará el equipo de candidatos a concejales.",
+    "\"La ciudadanía con la que dialogo a diario reconoce y agradece el cambio positivo y notorio que hay en Lago Puelo desde que asumimos. Es por eso que vamos por una reelección\", expresó el mandatario, quien agregó que aún queda mucho por hacer."
+   ],
+   "foto": "elecciones",
+   "arte": "valle",
+   "origen": "https://www.diariojornada.com.ar/429783/politica/ivan_fernandez_confirmo_que_ira_por_la_reeleccion"
+  },
+  {
+   "id": "salud-chubut-animales-ponzonosos",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Salud",
+   "titulo": "Salud difundió recomendaciones ante picaduras de arañas, alacranes y serpientes",
+   "bajada": "Con el calor y las lluvias asociadas a El Niño aumenta la presencia de especies ponzoñosas; piden ir al hospital sin hacer torniquetes ni succionar el veneno.",
+   "cuerpo": [
+    "La Secretaría de Salud del Gobierno del Chubut difundió medidas para prevenir y actuar frente a picaduras o mordeduras de animales ponzoñosos como arañas, alacranes y serpientes. La advertencia llega con la temporada de calor, cuando crecen las actividades al aire libre y las consultas.",
+    "El organismo indicó que el fenómeno de El Niño y las lluvias favorecen la aparición de estas especies en la provincia.",
+    "Ante un accidente, recomiendan acudir al hospital público sin realizar torniquetes ni intentar succionar el veneno."
+   ],
+   "foto": "hospital",
+   "arte": "meseta",
+   "origen": "https://www.opisantacruz.com.ar/2026/12/31/salud-de-chubut-difundio-medidas-ante-picaduras-de-animales-ponzonosos/"
+  },
+  {
+   "id": "comedor-tzedeca-madryn-donaciones",
    "sec": "ultimas",
    "ciudad": "Puerto Madryn",
    "tema": "Puerto Madryn",
-   "titulo": "El Bingo Municipal de Madryn abrirá 2027 con un pozo acumulado de casi $44 millones",
-   "bajada": "Funcionará el sábado 2 y el domingo 3 de enero en Belgrano 585, con premios especiales y entrada solo para mayores de 18 años.",
+   "titulo": "El comedor Tzedecá de Madryn asiste a más de 120 personas y pide donaciones",
+   "bajada": "Un grupo de mujeres entrega viandas cada sábado en el barrio Nueva Chubut, pero la falta de alimentos amenaza con frenar la tarea.",
    "cuerpo": [
-    "El Bingo Municipal de Puerto Madryn comenzará 2027 con un pozo acumulado de $43.878.880. Abrirá el sábado 2 de enero de 22 a 4 y el domingo 3 de 21 a 1, en Belgrano 585. El ingreso es exclusivo para mayores de 18 años y cada cartón cuesta $500.",
-    "La primera jugada de cada noche se hará con un cartón de regalo que pondrá en juego $10.000 para la línea y $15.000 para el bingo. La súper línea pagará $40.000 el sábado y $20.000 el domingo, y el domingo habrá bingazos de entre $25.000 y $50.000. El sábado sumará un quinto premio de $60.000.",
-    "El pozo acumulado se entregará si el bingo se completa hasta la bolilla 40 inclusive. La línea rápida, hasta la bolilla 8, dará el 2% del acumulado, y cantar bingo entre las bolillas 41 y 42 otorgará el 5%. El Súper Bingo, en tres rondas por noche, entregará otro 2%."
+    "Más de 120 personas reciben cada sábado una vianda en el comedor Tzedecá, en Río Pico y Sucre, barrio Nueva Chubut de Puerto Madryn. Lo sostiene un grupo de mujeres con recursos propios y la ayuda de algunos vecinos.",
+    "Asisten familias de Nueva Chubut, Alta Tensión y Pujol II, y también personas en situación de calle que encuentran allí un plato de comida los fines de semana.",
+    "Hoy, la falta de alimentos las llevó a pedir donaciones para poder seguir funcionando."
    ],
-   "foto": "fiesta",
+   "foto": "barrio",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://canal12web.com/el-bingo-de-madryn-abrira-el-2027-con-un-pozo-acumulado-de-casi-44-millones/"
+   "origen": "https://canal12web.com/el-comedor-tzedeca-asiste-a-mas-de-120-personas-en-madryn-y-necesita-donaciones-para-seguir-funcionando/"
   },
   {
-   "id": "salud-mental-encierro-fiestas-ipp",
+   "id": "playa-union-escalera-guardavidas",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Salud mental",
-   "titulo": "Salud mental en las fiestas: cómo acompañan a las personas privadas de la libertad",
-   "bajada": "Una profesional del equipo de Salud Mental en Contextos de Encierro explicó que fin de año es un período de especial sensibilidad emocional y adelantó talleres para el verano.",
+   "tema": "Playa Unión",
+   "titulo": "Guardavidas de Playa Unión armaron una bajada con escalones para acceder a la costa",
+   "bajada": "La obra del Sector 4 busca que las personas mayores puedan llegar a la playa de forma más cómoda y segura.",
    "cuerpo": [
-    "Durante las fiestas, las personas privadas de la libertad atraviesan un período de especial sensibilidad emocional, explicó la licenciada Gabriela Paredes, integrante del equipo de Salud Mental en Contextos de Encierro. \"En esos contextos también afloran las emociones, los balances, y el contacto con la familia es muy escaso\", señaló.",
-    "Según Paredes, uno de los factores que más pesa es la falta de noticias sobre los seres queridos y la incertidumbre de no saber cómo está un hijo, un familiar o un abuelo. Por eso insistió en sostener el vínculo, ya sea con visitas presenciales o con llamados telefónicos.",
-    "Con el receso de verano, cuando se interrumpen los cursos de formación y las clases de primaria y secundaria, la residencia de salud mental prepara talleres para mujeres alojadas en el Instituto Penitenciario Provincial, además de espacios de recreación y cinedebates. Según explicó, las propuestas responden a un pedido de los propios internos para no quedar sin actividades durante el verano."
+    "Los guardavidas del Sector 4 de Playa Unión construyeron una bajada con escalones para facilitar el acceso a la costa, especialmente a las personas mayores.",
+    "\"Se trata de una iniciativa que busca mejorar la accesibilidad y que todos puedan disfrutar de nuestra playa\", manifestaron desde sus redes sociales.",
+    "Obras Públicas de la Municipalidad de Rawson colaboró con el material de relleno y lo distribuyó con maquinaria."
    ],
-   "foto": "carcel",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "origen": "https://canal12web.com/salud-mental-en-las-fiestas-como-acompanan-a-las-personas-privadas-de-la-libertad-en-chubut/"
-  },
-  {
-   "id": "beliz-brindis-barrio-inta-trelew",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "tema": "Elecciones 2027",
-   "titulo": "Béliz encabezó un brindis de fin de año en el barrio Inta de Trelew y pidió un frente con los gremios",
-   "bajada": "El dirigente mercantil planteó construir un espacio con presencia territorial y foco en el empleo formal y el salario.",
-   "cuerpo": [
-    "Alfredo Béliz encabezó un encuentro y brindis de fin de año con vecinos del barrio Inta de Trelew, donde compartió un balance del año y renovó el compromiso de trabajo político y territorial de cara a los próximos desafíos.",
-    "Planteó la necesidad de profundizar una construcción política \"con fuerte presencia territorial\", con eje en el empleo formal, la recuperación del poder adquisitivo y la defensa del salario patagónico. \"Se vienen meses de mucho compromiso y trabajo político\", dijo.",
-    "El dirigente afirmó que quiere acompañar el frente que encabeza el gobernador Ignacio Torres y sumar gremios para armar un frente amplio con una agenda clara de empleo y mejores salarios. \"El movimiento obrero tiene mucho para aportar\", concluyó."
-   ],
-   "foto": "reunion",
-   "arte": "ciudad",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-30-21-2-0-beliz-encabezo-un-brindis-de-fin-de-ano-junto-a-vecinos-del-barrio-inta"
+   "foto": "playa",
+   "arte": "playa",
+   "origen": "https://www.diariojornada.com.ar/429785/magazine/guardavidas_realizaron_una_escalera_para_acceder_a_la_costa"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429775/internacional/grandes_ciudades_del_mundo_ya_recibieron_el_ano_nuevo",
-  "https://www.diariojornada.com.ar/429782/sapiens/china_lanzo_un_robot_humanoide_para_la_interaccion_social",
-  "https://www.diariojornada.com.ar/429777/policiales/quemaban_basura_en_su_patio_se_les_fue_de_control_y_desataron_un_incendio",
-  "https://www.elchubut.com.ar/nacionales/2026-12-31-10-9-0-ano-nuevo-2027-siete-rituales-y-cabalas-para-atraer-el-amor-los-viajes-y-la-prosperidad",
-  "https://www.elchubut.com.ar/estilo-y-vida-/2026-12-31-9-37-0-que-color-usar-para-recibir-el-ano-nuevo-2027-segun-tu-signo-del-zodiaco",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-31-9-15-0-rodrigo-lussich-se-prepara-para-estar-al-mando-de-intrusos-2027",
-  "https://www.eldiarioweb.com/2026/12/santa-cruz-fiscalizo-626-expedientes-ambientales-mineros-en-2026/",
-  "https://www.eldiarioweb.com/2026/12/se-registraron-296-femicidios-y-transfemicidios-en-2026/",
-  "https://www.eldiarioweb.com/2026/12/la-camara-del-trabajo-puso-un-freno-a-la-intervencion-judicial-de-la-uatre/",
-  "https://canal12web.com/ano-nuevo-2027-cuales-son-los-primeros-y-ultimos-paises-en-recibirlo/",
-  "https://canal12web.com/incendios-en-comodoro-piden-investigar-si-se-utilizo-pirotecnia/",
-  "https://cholilaonline.ar/2026/12/el-coro-municipal-de-adultos-mayores-cantum-piuke-cerro-el-ano-con-un-encuentro-entre-sus-integrantes.html",
-  "https://cholilaonline.ar/2026/12/venta-autos-0-km-cayo-10-2-en-2026-repunte-diciembre-marcas-modelos.html",
-  "https://cholilaonline.ar/2026/12/el-gobierno-faculto-por-dnu-a-puertos-a-disponer-de-bienes-estatales.html",
-  "https://cholilaonline.ar/2026/12/la-camara-del-trabajo-freno-la-intervencion-judicial-de-la-uatre.html"
+  "https://www.diariojornada.com.ar/429784/policiales/se_le_desprendio_una_rueda_en_plena_ruta_3",
+  "https://www.diariojornada.com.ar/429786/politica/villarruel_cuando_me_candidatee_presentare_mis_propuestas",
+  "https://www.elchubut.com.ar/regionales/2026-12-31-11-45-0-pecom-tuvo-que-informar-a-la-comision-nacional-de-valores-que-chubut-presento-un-amparo-en-su-contra",
+  "https://www.elchubut.com.ar/trelew/2026-12-31-8-39-0-trelew-las-camaras-los-captaron-vendiendo-de-drogas-y-la-policia-los-detuvo-minutos-despues",
+  "https://www.elchubut.com.ar/puerto-madryn/2026-12-31-10-57-0-una-pareja-quedo-a-la-deriva-en-el-golfo-nuevo-y-prefectura-desplego-un-operativo-de-rescate",
+  "https://www.elchubut.com.ar/espectaculos/2026-12-31-11-49-0-llega-a-netflix-la-segunda-temporada-de-una-comedia-ideal-para-empezar-el-ano",
+  "https://www.eldiarioweb.com/2026/12/quemaduras-por-pirotecnia-medidas-de-prevencion-y-primeros-auxilios/",
+  "https://canal12web.com/pirotecnia-y-mascotas-una-veterinaria-pidio-extremar-los-cuidados-para-evitar-accidentes-y-perdidas/",
+  "https://canal12web.com/como-se-movieron-las-apuestas-en-trelew-durante-el-2026/",
+  "https://cholilaonline.ar/2026/12/milei-pasara-ano-nuevo-en-olivos-y-alista-la-campana-de-2027.html",
+  "https://cholilaonline.ar/2026/12/anses-activa-la-verificacion-automatica-de-salud-y-educacion-en-la-auh.html",
+  "https://cholilaonline.ar/2026/12/alerta-amarilla-chubut-altas-temperaturas-31-diciembre-zonas.html",
+  "https://cholilaonline.ar/2026/12/la-liquidacion-del-agro-subio-183-en-diciembre-y-supero-us30-000-millones.html"
  ]
 }

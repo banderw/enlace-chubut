@@ -77,6 +77,98 @@
  ],
  "notas": [
   {
+   "id": "playa-union-escalera-guardavidas",
+   "fecha": "2026-12-31T12:07:12-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Guardavidas de Playa Unión armaron una bajada con escalones para acceder a la costa",
+   "bajada": "La obra del Sector 4 busca que las personas mayores puedan llegar a la playa de forma más cómoda y segura.",
+   "cuerpo": [
+    "Los guardavidas del Sector 4 de Playa Unión construyeron una bajada con escalones para facilitar el acceso a la costa, especialmente a las personas mayores.",
+    "\"Se trata de una iniciativa que busca mejorar la accesibilidad y que todos puedan disfrutar de nuestra playa\", manifestaron desde sus redes sociales.",
+    "Obras Públicas de la Municipalidad de Rawson colaboró con el material de relleno y lo distribuyó con maquinaria."
+   ],
+   "arte": "playa",
+   "tema": "Playa Unión"
+  },
+  {
+   "id": "comedor-tzedeca-madryn-donaciones",
+   "fecha": "2026-12-31T12:07:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El comedor Tzedecá de Madryn asiste a más de 120 personas y pide donaciones",
+   "bajada": "Un grupo de mujeres entrega viandas cada sábado en el barrio Nueva Chubut, pero la falta de alimentos amenaza con frenar la tarea.",
+   "cuerpo": [
+    "Más de 120 personas reciben cada sábado una vianda en el comedor Tzedecá, en Río Pico y Sucre, barrio Nueva Chubut de Puerto Madryn. Lo sostiene un grupo de mujeres con recursos propios y la ayuda de algunos vecinos.",
+    "Asisten familias de Nueva Chubut, Alta Tensión y Pujol II, y también personas en situación de calle que encuentran allí un plato de comida los fines de semana.",
+    "Hoy, la falta de alimentos las llevó a pedir donaciones para poder seguir funcionando."
+   ],
+   "arte": "ciudad",
+   "tema": "Puerto Madryn"
+  },
+  {
+   "id": "salud-chubut-animales-ponzonosos",
+   "fecha": "2026-12-31T12:07:10-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Salud difundió recomendaciones ante picaduras de arañas, alacranes y serpientes",
+   "bajada": "Con el calor y las lluvias asociadas a El Niño aumenta la presencia de especies ponzoñosas; piden ir al hospital sin hacer torniquetes ni succionar el veneno.",
+   "cuerpo": [
+    "La Secretaría de Salud del Gobierno del Chubut difundió medidas para prevenir y actuar frente a picaduras o mordeduras de animales ponzoñosos como arañas, alacranes y serpientes. La advertencia llega con la temporada de calor, cuando crecen las actividades al aire libre y las consultas.",
+    "El organismo indicó que el fenómeno de El Niño y las lluvias favorecen la aparición de estas especies en la provincia.",
+    "Ante un accidente, recomiendan acudir al hospital público sin realizar torniquetes ni intentar succionar el veneno."
+   ],
+   "arte": "meseta",
+   "tema": "Salud"
+  },
+  {
+   "id": "ivan-fernandez-reeleccion-lago-puelo",
+   "fecha": "2026-12-31T12:07:09-03:00",
+   "sec": "politica",
+   "ciudad": "Lago Puelo",
+   "titulo": "Iván Fernández confirmó que buscará la reelección en Lago Puelo",
+   "bajada": "El intendente irá por un nuevo mandato en las elecciones del 21 de marzo de 2027, otra vez con Pablo Lapitzondo como compañero de fórmula.",
+   "cuerpo": [
+    "El intendente de Lago Puelo, Iván Fernández, confirmó en entrevistas radiales de cierre de año que competirá por un nuevo mandato en las elecciones del 21 de marzo de 2027. Mantendrá la fórmula con el actual viceintendente, Pablo Lapitzondo, y renovará el equipo de candidatos a concejales.",
+    "\"La ciudadanía con la que dialogo a diario reconoce y agradece el cambio positivo y notorio que hay en Lago Puelo desde que asumimos. Es por eso que vamos por una reelección\", expresó el mandatario, quien agregó que aún queda mucho por hacer."
+   ],
+   "arte": "valle",
+   "tema": "Elecciones 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "rawson-gas-areas-12-y-13-enero",
+   "fecha": "2026-12-31T12:07:08-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson inaugurará en enero la red de gas de las Áreas 12 y 13",
+   "bajada": "La Municipalidad prevé habilitar la obra en los primeros diez días de 2027, cuando Camuzzi abra la válvula para el suministro.",
+   "cuerpo": [
+    "La Municipalidad de Rawson se prepara para inaugurar, en los primeros diez días de enero de 2027, la red de gas de las Áreas 12 y 13, una vez completados los instrumentos ejecutivos y administrativos necesarios para habilitar el servicio.",
+    "El secretario de Planeamiento, Pablo Villalobos, explicó que con la habilitación Camuzzi abrirá la válvula para el suministro y que desde ese momento cada vecino podrá avanzar con los trámites para ejecutar la red intradomiciliaria y conectarse.",
+    "Villalobos destacó que destrabar esta obra fue uno de los objetivos primordiales de la gestión, ya que durante muchos años esos barrios no contaron con el servicio."
+   ],
+   "arte": "ciudad",
+   "tema": "Obras en Rawson",
+   "lugar": "lado"
+  },
+  {
+   "id": "ypf-luz-parque-eolico-kosten",
+   "fecha": "2026-12-31T12:07:07-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "YPF Luz sumó el Parque Eólico Kosten, en Pampa del Castillo",
+   "bajada": "La energética compró el 100% de GR Kosten S.A.U. y opera el complejo del departamento Escalante desde el 30 de octubre de 2026.",
+   "cuerpo": [
+    "YPF Luz incorporó a su cartera el Parque Eólico Kosten, ubicado en Pampa del Castillo, departamento Escalante, tras adquirir todo el paquete accionario de GR Kosten S.A.U. La empresa asumió la titularidad y la operación del complejo el 30 de octubre de 2026, según informó en un comunicado.",
+    "El parque funciona desde 2021 y registra una generación anual de 118,6 GWh. Toda su energía está comprometida bajo contratos, es decir que ya tiene su producción vendida.",
+    "Con esta compra, la compañía suma un nuevo activo de energías renovables en la provincia."
+   ],
+   "arte": "molino",
+   "tema": "Energía eólica",
+   "lugar": "lead"
+  },
+  {
    "id": "beliz-brindis-barrio-inta-trelew",
    "fecha": "2026-12-31T11:07:40-03:00",
    "sec": "politica",
@@ -240,8 +332,7 @@
     "También recordaron que en Trelew la venta de pirotecnia está prohibida y pidieron respetar la normativa municipal. «Que el único ruido de estas fiestas sea el de los abrazos, las risas y la alegría de encontrarnos», expresaron."
    ],
    "arte": "humo",
-   "tema": "Pirotecnia",
-   "lugar": "lado"
+   "tema": "Pirotecnia"
   },
   {
    "id": "viking-jupiter-madryn-cierre-2026",
@@ -256,8 +347,7 @@
     "La embarcación tiene diseño de inspiración escandinava, suites con vista, dos piscinas y un spa con sauna y gruta de nieve."
    ],
    "arte": "mar",
-   "tema": "Cruceros",
-   "lugar": "lado"
+   "tema": "Cruceros"
   },
   {
    "id": "operativo-vial-anio-nuevo-100-agentes",
@@ -273,8 +363,7 @@
     "Como antecedente, Seguridad Vial informó que durante la última semana se fiscalizaron 8.681 vehículos y se realizaron 4.589 pruebas de alcoholemia."
    ],
    "arte": "ruta",
-   "tema": "Año Nuevo",
-   "lugar": "lead"
+   "tema": "Año Nuevo"
   },
   {
    "id": "laesprella-seleccion-beach-sprint",
@@ -1273,101 +1362,6 @@
    ],
    "arte": "playa",
    "tema": "Año Nuevo"
-  },
-  {
-   "id": "seros-autotest-vph-balance",
-   "fecha": "2026-12-30T13:07:28-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Seros realizó 3.851 autotest de VPH y más de 400 resultaron positivos",
-   "bajada": "El programa de prevención del cáncer de cuello uterino funciona desde mediados de 2025 y está dirigido a afiliadas de entre 30 y 65 años.",
-   "cuerpo": [
-    "Un total de 3.851 afiliadas a Seros se hicieron el autotest de detección del Virus del Papiloma Humano desde que se implementó el programa, a mediados de 2025, hasta diciembre de 2026. Más de 400 dieron positivo y fueron incorporadas a un esquema de seguimiento personalizado para completar estudios y recibir atención médica.",
-    "Los datos surgen del balance del Instituto de Seguridad Social y Seguros del Chubut. El programa se dirige a mujeres de 30 a 65 años y, sobre una población objetivo de más de 35.000, alcanzó una cobertura superior al 10%. Cerca del 15% de los estudios dieron positivo para tipos de VPH de alto riesgo.",
-    "Desde la obra social aclararon que un resultado positivo no significa que la paciente tenga cáncer: es una señal que requiere seguimiento y, según el caso, estudios adicionales.",
-    "Por ciudad, Trelew encabezó con 1.404 autotest (36,46%), seguida por Rawson con 765, Comodoro Rivadavia con 592, Puerto Madryn con 560 y Esquel con 529. Entre mayo y diciembre de 2026 se sumaron 1.218 estudios, un crecimiento del 46,3% del acumulado."
-   ],
-   "arte": "escuela",
-   "tema": "Salud"
-  },
-  {
-   "id": "playa-parana-reordenamiento-casillas",
-   "fecha": "2026-12-30T13:07:27-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Reordenaron Playa Paraná: reubicaron más de 100 casillas y fijaron zonas de seguridad",
-   "bajada": "Los cambios buscan reducir riesgos ante el avance del mar. Una marea extraordinaria de esta semana puso a prueba el nuevo esquema y el agua no alcanzó las casillas.",
-   "cuerpo": [
-    "Playa Paraná, en Puerto Madryn, tiene un nuevo ordenamiento para la temporada de verano. Más de 100 casillas rodantes fueron reubicadas y se delimitaron sectores para estacionamiento, circulación de vehículos y pernocte, con distancias de seguridad frente a posibles avances del mar.",
-    "La reorganización llegó después de los daños de la temporada pasada, cuando una crecida arrastró varias casillas instaladas en el sector. Con ese antecedente se modificó la distribución del espacio y se pusieron límites para que las unidades no queden cerca de la línea de costa.",
-    "El esquema tuvo una primera prueba esta semana, cuando se registró una marea extraordinaria: el agua no llegó hasta las casillas, que quedaron fuera de su alcance. Además, el sector cuenta con nuevos baños públicos ya habilitados para vecinos y turistas."
-   ],
-   "arte": "playa",
-   "tema": "Playa Paraná"
-  },
-  {
-   "id": "pirotecnia-mascotas-perdidas-chubut-navidad",
-   "fecha": "2026-12-30T12:07:21-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Pirotecnia en Navidad: hubo denuncias por mascotas perdidas y reacciones por miedo",
-   "bajada": "La fiscal especializada en maltrato animal confirmó que recibieron varias denuncias y pidió más conciencia de cara a Año Nuevo.",
-   "cuerpo": [
-    "Pese a las prohibiciones vigentes, los estruendos de pirotecnia volvieron a escucharse durante los festejos de Navidad en Chubut y generaron preocupación por el efecto en los animales. La fiscal especializada en delitos ambientales y maltrato animal, Florencia Gómez, confirmó que se recibieron varias denuncias.",
-    "Según explicó, hubo animales que escaparon de sus casas y se extraviaron por los ruidos, y otros que reaccionaron de manera agresiva por el miedo, lo que derivó en inconvenientes con vecinos. Mencionó el caso de un animal que, desorientado, terminó en el río y cuya situación llegó a conocimiento de Bomberos.",
-    "La funcionaria reconoció que, aunque los municipios prohíben la venta y el uso, la pirotecnia todavía se consigue. «La gente consigue y la gente no toma conciencia del daño que genera», sostuvo, y recordó que la sensibilidad auditiva afecta a todas las especies, no solo a perros y gatos.",
-    "«Está todo bien, disfrutar de las fiestas, pero hay distintas alternativas para no generar estruendos», expresó."
-   ],
-   "arte": "noche",
-   "tema": "Pirotecnia"
-  },
-  {
-   "id": "merino-cena-excombatientes-malvinas-trelew",
-   "fecha": "2026-12-30T12:07:20-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Merino cenó con excombatientes de Malvinas y ratificó su apoyo para 2027",
-   "bajada": "El intendente de Trelew compartió una cena de fin de año con integrantes del Centro de Ex Soldados Combatientes en Malvinas y anticipó que seguirán siendo prioridad.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, participó este martes de una cena de despedida de año con integrantes del Centro de Ex Soldados Combatientes en Malvinas (CESCEM), en la sede de la institución, en pasaje Chubut 255. También estuvo el coordinador general de Relaciones Institucionales, Leandro Ferrario.",
-    "Entre los presentes se repasó el trabajo del año y se conversó sobre las expectativas para el próximo período. La reunión terminó con un brindis. Merino agradeció el vínculo construido en los últimos tres años con el Centro.",
-    "«Esto no lo hago por ser intendente, sino que lo hago por un sentimiento propio, por lo vivido, por el país y por ustedes», expresó el jefe comunal. Y agregó, en referencia a que en 2027 se cumplirán 45 años de la guerra: «Es una fecha importante, y ustedes en mi gestión son prioridad».",
-    "Por su parte, los integrantes del CESCEM valoraron el acompañamiento del municipio, en particular el recibido para la sede de la institución y para el predio que pertenece al Centro."
-   ],
-   "arte": "ciudad",
-   "tema": "Malvinas"
-  },
-  {
-   "id": "lobito-marino-rawson-perros-sueltos",
-   "fecha": "2026-12-30T12:07:19-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson: un lobito marino salió del río Chubut y fue atacado por perros sueltos",
-   "bajada": "El ejemplar, de entre 20 y 25 kilos, quedó con una lesión en un ojo y pudo volver al agua con ayuda de personal de Fauna.",
-   "cuerpo": [
-    "Un lobito marino joven apareció en la madrugada de este miércoles en una zona urbana de Rawson, tras salir del río Chubut, y fue atacado por perros que andaban sueltos. Según se informó, pesaba entre 20 y 25 kilos y terminó con una herida importante en la cara, en uno de los ojos.",
-    "La Comisaría de Rawson recibió el aviso alrededor de las 5:30 e intervino para resguardar al animal. Después se sumaron la Fiscalía, Prefectura y la Dirección de Fauna. El lobito estuvo cerca de dos horas fuera del agua.",
-    "La fiscal especializada en delitos ambientales y maltrato animal, Florencia Gómez, explicó que se intentó que una veterinaria lo revisara, pero el animal estaba muy nervioso y no fue posible. Personal de Fauna, siguiendo el protocolo, lo acompañó hasta la orilla y logró que regresara al río, aunque no se pudo evaluar a fondo la lesión.",
-    "«El problema puntual siempre es el mismo problema: los perros sueltos. El perro suelto va y ataca a la fauna», advirtió la funcionaria, quien pidió responsabilidad a quienes tienen mascotas."
-   ],
-   "arte": "mar",
-   "tema": "Fauna"
-  },
-  {
-   "id": "comodoro-servicios-31-diciembre-1-enero",
-   "fecha": "2026-12-30T11:07:16-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro: cómo funcionarán comercios y servicios el 31 de diciembre y el 1.º de enero",
-   "bajada": "El comercio cierra a las 16 el jueves, la recolección de residuos a las 21 y el viernes habrá asueto con servicios reducidos.",
-   "cuerpo": [
-    "En Comodoro Rivadavia y Rada Tilly, el comercio bajará las persianas a las 16 del jueves 31 de diciembre, según ratificaron el Centro de Empleados de Comercio y la Cámara local. El viernes 1.º de enero no abrirán comercios ni supermercados, salvo algunos almacenes o kioscos atendidos por sus dueños.",
-    "Las oficinas públicas municipales, provinciales y nacionales no tendrán atención por el asueto, aunque los sectores críticos mantendrán guardias. La SCPL tendrá cerradas sus oficinas comerciales, con guardias mínimas; el Centro de Atención al Asociado atiende en el (0297) 406-2020.",
-    "En higiene urbana, la recolección y el barrido terminarán el 31 a las 21 y el 1.º no habrá servicio, por lo que se pidió no sacar bolsas a la calle.",
-    "En el transporte, el 31 las líneas 6 AH y 6 H tienen su última salida de cabecera a las 18:56, la 8 AH a las 19:39 y la 8 H a las 19:32. Expreso Rada Tilly opera con frecuencia de sábado el 31 y de domingo el 1.º."
-   ],
-   "arte": "ciudad",
-   "tema": "Fiestas de fin de año"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
