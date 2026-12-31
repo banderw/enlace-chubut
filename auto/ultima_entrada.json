@@ -1,100 +1,50 @@
 {
  "notas": [
   {
-   "id": "pirotecnia-cero-comodoro-proyecto-ejecutivo",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Pirotecnia",
-   "lugar": "lead",
-   "titulo": "Macharashvili enviará al Concejo un proyecto para que Comodoro vuelva a tener Pirotecnia Cero",
-   "bajada": "El intendente anunció que el Ejecutivo elevará una ordenanza para restablecer la prohibición, tras los incendios y episodios de los últimos días.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, anunció que el Ejecutivo municipal enviará al Concejo Deliberante un proyecto de ordenanza para que la ciudad vuelva a contar con una normativa de Pirotecnia Cero.",
-    "La iniciativa busca preservar la seguridad y el bienestar de la comunidad, en especial de las personas con discapacidad y sensibilidad auditiva y de los animales. También apunta a reducir el riesgo de incendios que genera la pirotecnia, a raíz de los hechos críticos ocurridos en la ciudad en los últimos días.",
-    "Será la primera intervención del Ejecutivo desde que, en 2024, un grupo de concejales modificó la ordenanza vigente. El proyecto vendrá acompañado de un compromiso de reforzar la fiscalización y el control. El senador Carlos Linares también había pedido recuperar la antigua normativa."
-   ],
-   "foto": "bomberos",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-7.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-33-0-macharashvili-enviara-al-concejo-el-proyecto-para-restablecer-la-pirotecnia-cero-en-comodoro"
-  },
-  {
-   "id": "huracan-cai-licencia-argentino-interior",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Argentino del Interior",
-   "lugar": "lado",
-   "titulo": "Huracán y la CAI de Comodoro también pidieron licencia para jugar el Argentino del Interior",
-   "bajada": "Los dos clubes de Comodoro hicieron la solicitud formal, tras el pedido de CEC de Trelew; otros equipos chubutenses podrían sumarse.",
-   "cuerpo": [
-    "Huracán de Comodoro Rivadavia presentó el pedido de licencia para jugar el Argentino del Interior y es el segundo club de Chubut en hacerlo, después de CEC de Trelew. La CAI también hizo la solicitud formal.",
-    "Otros clubes de la provincia podrían seguir el mismo camino: J.J. Moreno de Puerto Madryn y Jorge Newbery de Comodoro Rivadavia.",
-    "Para la Patagonia hay ocho cupos y tres ya tienen dueño: Sol de Mayo, Alianza de Cutral Có y Escorpión de Río Gallegos."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.diariojornada.com.ar/429742/deportes/huracan_de_comodoro_y_la_cai_pidieron_licencia_para_jugar_el_argentino_del_interior"
-  },
-  {
-   "id": "hospital-regional-egreso-residentes-2026",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Hospital Regional",
-   "lugar": "lado",
-   "titulo": "El Hospital Regional de Comodoro egresó a cuatro nuevos especialistas",
-   "bajada": "Completaron sus residencias en Ortopedia y Traumatología, Clínica Médica y Pediatría en un acto de cierre del ciclo de formación.",
-   "cuerpo": [
-    "El Hospital Regional de Comodoro Rivadavia celebró el egreso de una nueva camada de profesionales que completaron sus residencias médicas, en un acto que reconoció el esfuerzo de los equipos de salud y el acompañamiento de los médicos de planta.",
-    "Se graduaron Gabriela Alegrini, en Ortopedia y Traumatología; Bianca Rocío Ghirimoldi y Marcos Darío Maidana, en Clínica Médica; y Lorena Soledad Peña, en Pediatría.",
-    "Alegrini, oriunda de Santa Fe, repasó sus cuatro años en el servicio de Ortopedia y Traumatología y definió la residencia como un camino largo, de aprendizaje, aciertos y superación constante, sostenido por el respaldo de los médicos de planta y de sus compañeros."
-   ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.diariojornada.com.ar/429760/magazine/el_hospital_regional_egreso_a_nuevos_especialistas"
-  },
-  {
-   "id": "audioguias-comodoro-barrios-historicos",
-   "sec": "turismo",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Turismo Comodoro",
-   "titulo": "Comodoro lanzó audioguías gratuitas para recorrer seis barrios históricos",
-   "bajada": "Están disponibles en Spotify y YouTube y van desde el Km 0 hasta Diadema Argentina.",
-   "cuerpo": [
-    "Comodoro Turismo, de la Municipalidad de Comodoro Rivadavia, presentó el primer segmento completo de las audioguías oficiales de la ciudad, un recorrido sonoro por seis barrios históricos pensado para vecinos y visitantes.",
-    "El circuito comienza en el Km 0, en la ex estación ferroviaria, hoy Museo Ferroportuario, y sigue hacia el norte por los barrios Km 3, Km 5, Km 8, Km 20 (Astra) y Km 27 (Diadema Argentina). Todos fueron declarados por ordenanza Barrios con Encanto, por su patrimonio histórico.",
-    "Cada persona puede hacer el paseo a su ritmo: en vehículo, en bicicleta o caminando."
-   ],
-   "foto": "tren",
-   "arte": "tren",
-   "origen": "https://cholilaonline.ar/2026/12/km-0-diadema-argentina-comodoro-audioguias-gratuitas-spotify-youtube.html"
-  },
-  {
-   "id": "casas-tuteladas-rawson-brindis",
+   "id": "coro-cantum-piuke-cierre-2026",
    "sec": "ultimas",
    "ciudad": "Rawson",
    "tema": "Adultos mayores",
-   "titulo": "Brindis de fin de año en el Complejo de Casas Tuteladas de Rawson",
-   "bajada": "El lugar alberga a 18 adultos mayores y asiste a otros 20 vecinos con viandas y actividades.",
+   "titulo": "El Coro Municipal Cantum Piuke de Rawson cerró 2026 y retomará los ensayos en febrero",
+   "bajada": "La agrupación de adultos mayores despidió el año con una cena y ya planifica su repertorio para 2027.",
    "cuerpo": [
-    "Este miércoles 30 de diciembre, al mediodía, se realizó el tradicional brindis de fin de año en el Complejo de Casas Tuteladas de Rawson, donde los adultos mayores compartieron un encuentro con sus pares y sus visitas.",
-    "Acompañaron la secretaria de Desarrollo Social, Familia y Salud municipal, Mirna Vallejos, y los concejales Karina Barneche y Juan Flores Revillot.",
-    "Actualmente viven allí 18 adultos mayores, otros 20 reciben visitas y viandas a diario y hay personas que concurren durante el día a talleres y actividades. La coordinadora, María Angelina Calderón, destacó la emoción de los residentes y el agradecimiento del equipo por el año."
+    "El Coro Municipal de Adultos Mayores Cantum Piuke de Rawson realizó una cena de fin de año con 25 de sus integrantes, en un encuentro que sirvió para hacer balance de 2026 y empezar a proyectar el próximo ciclo. El coro está formado por más de 30 personas.",
+    "La directora, Claudia Irigoyen, definió el año como \"muy, muy productivo\": el grupo se presentó en distintos lugares y viajó a la provincia de Santa Fe para compartir su propuesta con otras agrupaciones. \"Rawson siempre está bien representado\", afirmó.",
+    "Tras un mes de descanso, los ensayos volverán en febrero de 2027, con la posibilidad de prepararse para participar en las Olimpíadas de Puerto Madryn y otros encuentros. \"Yo no descanso, yo ya estoy planificando qué es lo que vamos a cantar el año que viene\", dijo Irigoyen.",
+    "El coro prevé seguir trabajando en el Centro Comunitario de las 490 Viviendas, espacio cuyo uso agradeció la directora."
    ],
-   "foto": "mayores",
+   "foto": "musica",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "escenario",
+   "origen": "https://www.diariojornada.com.ar/429751/magazine/encuentro_de_fin_de_ano_del_coro_municipal_cantum_piuke"
+  },
+  {
+   "id": "casa-vasca-rawsense-sede-playa-union",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Obras en Rawson",
+   "titulo": "La Casa Vasca Rawsense avanza con su sede en Playa Unión y prevé inaugurarla a mediados de 2027",
+   "bajada": "El intendente Damián Biss recorrió la obra, que tendrá un salón para 80 personas, cocina con fogones y sanitarios.",
+   "cuerpo": [
+    "La futura sede de la Casa Vasca Rawsense sigue en construcción en Playa Unión. El intendente de Rawson, Damián Biss, recorrió el martes la obra junto al presidente de la institución, Salvador Bonachea, y otros dirigentes.",
+    "El edificio tendrá un salón principal con capacidad estimada para 80 personas, una cocina con fogones y tres baños, uno de ellos adaptado para personas con movilidad reducida. Según Bonachea, en menos de siete meses de trabajo ya levantaron casi toda la estructura, comenzaron con el techo y falta el cerramiento. La idea es inaugurarla a mediados del año próximo.",
+    "Hoy la entidad funciona de manera provisoria en el Polígono del Tiro Federal \"Conrado Villegas\", que también preside Bonachea. \"El anhelo de toda institución es tener su sede propia\", dijo, y agregó que el lugar estará al servicio de la comunidad y de visitantes del interior de la provincia para intercambios culturales y deportivos.",
+    "Más adelante proyectan sumar un frontón para pelota paleta: \"En la Patagonia no existen, sí hay trinquetes\", indicó, y señaló que ya tienen los planos. La sede está sobre la calle Newbery y la avenida Costamagna."
+   ],
+   "foto": "obras",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2026/12/rawson-brindis-fin-ano-casas-tuteladas-18-residentes-familias.html"
+   "origen": "https://www.elchubut.com.ar/regionales/2026-12-29-20-18-0-la-casa-vasca-rawsense-avanza-con-la-construccion-de-su-sede-en-playa-union"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429719/deportes/messi_llamo_al_goleador_del_futbol_argentino_para_llevaro_al_eldense",
-  "https://www.diariojornada.com.ar/429752/magazine/provincia_refuerza_equipamiento_tecnologico_para_la_innovacion_y_transformacion_digital",
-  "https://www.opisantacruz.com.ar/2026/12/30/grandes-usuarios-electricos-pagaran-un-cargo-extra-en-tierra-del-fuego/",
-  "https://www.elchubut.com.ar/policiales/2026-12-30-16-5-0-hallaron-el-cuerpo-de-facundo-herrera-el-joven-que-era-buscado-de-manera-intensa-tras-caer-al-rio-lujan",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-11-15-0-beliz-encabezo-un-brindis-con-vecinos-del-barrio-inta",
-  "https://www.elchubut.com.ar/regionales/2026-12-29-20-25-0-el-comite-radical-de-esquel-realizo-el-brindis-de-fin-de-ano",
-  "https://cholilaonline.ar/2026/12/formacion-continua-chubut-inscripciones-ceps-2026-47-localidades.html",
-  "https://cholilaonline.ar/2026/12/amenaza-de-bomba-en-caleta-olivia-hospital-zonal.html"
+  "https://www.diariojornada.com.ar/429744/deportes/el_primer_rival_de_madryn_negocia_con_dos_exjugadores_de_la_seleccion",
+  "https://www.diariojornada.com.ar/429719/deportes/messi_llamo_al_goleador_del_futbol_argentino_para_llevarlo_al_eldense",
+  "https://www.diariojornada.com.ar/429750/magazine/nueva_carteleria_en_ruta_26_para_mayor_seguridad_de_los_ciclistas",
+  "https://www.elchubut.com.ar/regionales/2026-12-29-20-17-0-martina-santorelli-es-bioquimica",
+  "https://cholilaonline.ar/2026/12/municipalidad-de-rawson-seis-nuevos-vehiculos-parque-vial.html",
+  "https://cholilaonline.ar/2026/12/record-exportador-vaca-muerta-buques-crudo-medanito-estados-unidos.html",
+  "https://cholilaonline.ar/2026/12/la-ucr-homenajea-a-raul-alfonsin-a-100-anos-de-su-nacimiento.html",
+  "https://cholilaonline.ar/2026/12/el-pro-respaldo-la-operacion-militar-de-trump-en-cuba-cero-piedad.html"
  ]
 }
