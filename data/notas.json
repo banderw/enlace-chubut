@@ -77,6 +77,55 @@
  ],
  "notas": [
   {
+   "id": "anses-haberes-enero-2027",
+   "fecha": "2026-12-31T02:06:54-03:00",
+   "sec": "nacionales",
+   "ciudad": "Provincia",
+   "titulo": "Anses fijó los haberes de enero de 2027: la jubilación mínima será de $460.694",
+   "bajada": "La máxima llegará a $3.100.037 y la PUAM a $368.555. También se actualizaron las bases imponibles para los aportes.",
+   "cuerpo": [
+    "La Anses dio a conocer los montos de los haberes previsionales que regirán desde enero de 2027. La jubilación mínima quedará en $460.694,41 y la máxima en $3.100.037,10.",
+    "La Pensión Universal para el Adulto Mayor (PUAM) será de $368.555,53 a partir de ese mes.",
+    "La resolución también actualizó las bases imponibles que se usan para calcular los aportes jubilatorios: la mínima quedó en $155.161,76 y la máxima en $5.042.685,15."
+   ],
+   "arte": "banco",
+   "tema": "Jubilaciones",
+   "sinFoto": true
+  },
+  {
+   "id": "pj-trelew-brindis-reclamos-candidatura",
+   "fecha": "2026-12-31T02:06:53-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Tensión en el brindis del PJ de Trelew: la militancia pidió una candidatura peronista",
+   "bajada": "En el encuentro de fin de año hubo reclamos por la ausencia de autoridades locales y por la posible candidatura de Federico Massoni.",
+   "cuerpo": [
+    "El PJ de Trelew hizo el martes por la tarde su brindis de fin de año en la sede partidaria de Belgrano y Ecuador. Por momentos hubo tensión entre militantes, en medio de la discusión por las candidaturas de las próximas elecciones.",
+    "En el salón se exhibió una bandera con la consigna «Queremos una candidatura peronista», en alusión a los cuestionamientos que genera el posible lanzamiento de Federico Massoni como candidato del partido en Trelew.",
+    "La dirigente Alejandra Vázquez explicó que los reclamos apuntaron a la ausencia de autoridades locales y a la falta de explicaciones sobre esa posible candidatura. Contó que la convocatoria la hizo el Consejo de Localidad, pero ninguno de sus integrantes estuvo presente.",
+    "«La militancia reclamó porque la única persona que estaba en representación del partido era Mariana Barrera, que es vicepresidenta del partido a nivel provincial», señaló Vázquez."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "sinFoto": true
+  },
+  {
+   "id": "licitacion-siete-areas-petroleras-golfo-san-jorge",
+   "fecha": "2026-12-31T02:06:52-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Petrominera lanzó una licitación internacional para explorar siete áreas petroleras del Golfo San Jorge",
+   "bajada": "La empresa estatal convocó a un concurso nacional e internacional para otorgar permisos de exploración en siete bloques de la cuenca. Las ofertas se recibirán desde el 11 de junio de 2027.",
+   "cuerpo": [
+    "Petrominera Chubut oficializó el llamado a concurso público nacional e internacional para otorgar permisos de exploración de hidrocarburos en la Cuenca del Golfo San Jorge. Los bloques son Cañadón Pilar-Pico Salamanca, Pampa María Santísima Este, Río Mayo Oeste, Cañadón de las Vertientes, Lago Colhué Huapi, Los Alazanes y Manantiales Behr Norte.",
+    "La convocatoria busca incentivar la inversión privada y evaluar el potencial hidrocarburífero de esas áreas de la provincia.",
+    "Las empresas interesadas deberán adquirir el Pliego de Bases y Condiciones, que cuesta 10.000 dólares y se abona mediante depósito en el Banco del Chubut. El pliego también puede consultarse sin cargo en la sede de la empresa estatal y en su sitio web institucional.",
+    "Según el cronograma, las ofertas técnicas y económicas se recibirán entre el 11 de junio y el 13 de julio de 2027 a las 10. Ese mismo día, a las 11, se abrirá el Sobre «A» en la sede de la empresa en Comodoro Rivadavia."
+   ],
+   "arte": "petroleo",
+   "tema": "Petróleo"
+  },
+  {
    "id": "lla-chubut-intervencion-bustos-mellao",
    "fecha": "2026-12-31T01:06:57-03:00",
    "sec": "politica",
@@ -1326,53 +1375,6 @@
    ],
    "arte": "escenario",
    "tema": "Teatrazo"
-  },
-  {
-   "id": "incendio-yacimiento-laprida-comodoro",
-   "fecha": "2026-12-30T03:06:40-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Un incendio en un yacimiento avanzó hacia viviendas del barrio Laprida de Comodoro",
-   "bajada": "El fuego de pastizales se desató el lunes por la tarde en la zona oeste de la ciudad; trabajaron bomberos de tres destacamentos.",
-   "cuerpo": [
-    "Un incendio de pastizales registrado el lunes por la tarde en un yacimiento de PECOM, en el barrio Laprida de Comodoro Rivadavia, generó preocupación por el avance de las llamas hacia un sector de viviendas y quintas. El viento favoreció la propagación y obligó a desplegar un operativo con dotaciones de Bomberos Voluntarios de los destacamentos 2, 3 y 4.",
-    "En el marco del siniestro también se incendió una grúa en una base operativa de la empresa, ubicada cerca del parque eólico Manantiales Behr. Por las características del terreno y la velocidad de propagación se pidió maquinaria para reforzar los trabajos, y PECOM aportó un camión autobomba. Como medida preventiva, se retiraron materiales que estaban cerca de algunas viviendas.",
-    "Vecinos contaron que el fuego empezó a unos 800 metros y que en pocos minutos avanzó hacia el sector por efecto del viento. «Las llamas caminan muy rápido con el viento», describieron. La columna de humo se vio desde otros puntos de la ciudad, incluso desde el barrio Industrial."
-   ],
-   "arte": "humo",
-   "tema": "Incendios"
-  },
-  {
-   "id": "prefectura-pesquero-ruso-golfo-san-jorge",
-   "fecha": "2026-12-30T03:06:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Prefectura detectó un pesquero ruso que habría pescado ilegalmente en el golfo San Jorge",
-   "bajada": "El buque Novaya Zemlya, de 70 metros de eslora, ingresó el lunes a la Zona Económica Exclusiva argentina y habría hecho pesca de arrastre.",
-   "cuerpo": [
-    "La Prefectura Naval Argentina detectó el ingreso de un buque pesquero de bandera rusa a la Zona Económica Exclusiva Argentina, a la altura del golfo San Jorge. Según informó la fuerza en un comunicado, el barco, llamado Novaya Zemlya y de 70 metros de eslora, habría realizado tareas de pesca ilegal con la modalidad de arrastre.",
-    "La embarcación entró durante la mañana del lunes en el área de jurisdicción pesquera argentina y permaneció unos 15 minutos, tiempo en el que recorrió más de 1,14 millas náuticas, unos 2,1 kilómetros, a una velocidad promedio de 4,7 nudos. Por sus desplazamientos antes, durante y después de la incursión, las autoridades concluyeron que su comportamiento era compatible con actividad pesquera.",
-    "Prefectura precisó además que el buque no había reportado ninguna emergencia ni pedido refugio por mal tiempo, y que no regían alertas meteorológicas en la región. La detección se hizo con el Sistema Guardacostas, una plataforma que reúne información de distintas fuentes y permite monitorear los movimientos de las embarcaciones.",
-    "El procedimiento fue autorizado por la Subsecretaría de Recursos Acuáticos y Pesca, lo que supone que el Estado ya no necesita capturar al buque extranjero con las redes o líneas en el agua para iniciar un proceso sancionatorio por pesca ilegal."
-   ],
-   "arte": "mar",
-   "tema": "Pesca ilegal"
-  },
-  {
-   "id": "caputo-financiamiento-organismos-1080-millones",
-   "fecha": "2026-12-30T02:07:08-03:00",
-   "sec": "nacionales",
-   "ciudad": "País",
-   "titulo": "El Gobierno formalizó créditos por más de US$ 1.080 millones con organismos multilaterales",
-   "bajada": "Los fondos, del BID, la CAF, FONPLATA y el Fondo OPEP, se destinarán a infraestructura, energía, recursos hídricos y desarrollo productivo.",
-   "cuerpo": [
-    "El ministro de Economía, Luis Caputo, formalizó operaciones de crédito público con el BID, la CAF, FONPLATA y el Fondo OPEP por US$ 1.087.845.000, además de líneas de crédito condicionales por más de US$ 2.140 millones. Los fondos se orientan a infraestructura estratégica, transición energética, recursos hídricos y desarrollo productivo.",
-    "Todas las operaciones tuvieron dictamen favorable del Banco Central, que consideró que el impacto en la balanza de pagos es acotado, y el aval de la Oficina Nacional de Crédito Público, que señaló que su costo financiero es sustancialmente inferior a las tasas que el país podría conseguir en el mercado privado.",
-    "Con FONPLATA se firmó un crédito por US$ 250 millones para el programa de apoyo al Régimen de Incentivo para Grandes Inversiones (RIGI). Caputo había dicho que busca complementar recursos multilaterales y anticiparse al pago de deuda de enero de 2027. El BID acordó además una línea condicional y un redireccionamiento de US$ 200 millones para transmisión eléctrica estratégica, y asistirá a Mendoza con US$ 150 millones para seguridad hídrica.",
-    "La CAF aportará US$ 75 millones a Mendoza para modernizar la infraestructura escolar y más de US$ 387 millones para infraestructura vial y desarrollo territorial en Neuquén."
-   ],
-   "arte": "banco",
-   "tema": "Economía nacional"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
