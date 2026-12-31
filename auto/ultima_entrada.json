@@ -1,59 +1,7 @@
-{
- "notas": [
-  {
-   "id": "trelew-camara-nocturna-delivery-drogas",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Videovigilancia",
-   "titulo": "Trelew: una cámara con visión nocturna detectó una venta de drogas desde un auto",
-   "bajada": "Operadores del Módulo Espejo advirtieron movimientos sospechosos cerca de las 2:30 y alertaron a la Policía, que interceptó el vehículo y secuestró la droga.",
-   "cuerpo": [
-    "Un video difundido en las últimas horas muestra cómo el sistema de videovigilancia de Trelew, con cámaras de visión nocturna, permitió detectar una venta de drogas «tipo delivery» en las calles Edwin Roberts y Lezana Norte.",
-    "Cerca de las 2:30, los operadores del Módulo Espejo notaron movimientos sospechosos entre dos personas y un vehículo. Siguieron el rodado a través de las cámaras y dieron aviso al personal policial.",
-    "Los efectivos interceptaron el auto, secuestraron la droga y detuvieron a los involucrados momentos después. El caso mostró, según se destacó, la utilidad de la tecnología nocturna combinada con el trabajo coordinado entre operadores y policías para dar una respuesta en tiempo real."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/429767/policiales/asi_detectaron_un_delivery_de_drogas_usando_vision_nocturna"
-  },
-  {
-   "id": "deportivo-roca-presento-walter-dencor",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Liga del Valle",
-   "titulo": "Deportivo Roca de Rawson presentó a Walter Dencor como entrenador para 2027",
-   "bajada": "El técnico, tres veces campeón de la Liga del Valle, dirigirá al plantel superior en la próxima temporada. Llega tras su ciclo en Independiente de Trelew.",
-   "cuerpo": [
-    "El Club Social y Deportivo Roca de Rawson presentó oficialmente a Walter Dencor como nuevo entrenador de su plantel superior de cara a la temporada 2027 de la Liga de Fútbol Valle del Chubut. La conferencia de prensa estuvo encabezada por el presidente de la institución, Diego Soler, junto a otros dirigentes y al flamante técnico.",
-    "El cuerpo técnico se completa con Patricio Brezzo en la preparación física, Carlos Casanova como ayudante de campo y entrenador de la Reserva, Diego Nazareno Soler como asistente de ese equipo y Valeria Campos como psicóloga deportiva.",
-    "Dencor viene de un largo paso por Independiente de Trelew, con el que ganó el Clausura 2023, y antes dirigió a Germinal, con el que fue campeón de los torneos Apertura 2019 y 2021. En la última temporada, Deportivo Roca jugó el Apertura y el Clausura de la Liga del Valle y el Clasificatorio Provincial, donde fue finalista, y debutó en el Torneo Regional Federal Amateur."
-   ],
-   "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-30-20-26-0-deportivo-roca-presento-a-walter-dencor-como-nuevo-entrenador"
-  },
-  {
-   "id": "laesprella-seleccion-beach-sprint",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "tema": "Remo",
-   "titulo": "Un remero de Bigornia de Rawson fue convocado al seleccionado argentino de beach sprint",
-   "bajada": "Andrés Laesprella integrará las evaluaciones en Mar del Plata, en enero y febrero, para buscar un lugar en los Juegos Suramericanos de Playa.",
-   "cuerpo": [
-    "Andrés Laesprella, del Bigornia Club de Rawson, fue convocado por la Asociación Argentina de Remeros Aficionados al proceso de conformación del equipo senior de beach sprint. Reunirá a los semifinalistas de las tres categorías senior, que tendrán concentraciones y evaluaciones en Mar del Plata durante enero y febrero.",
-    "El objetivo es definir los cuatro representantes para los Juegos Suramericanos de Playa, que se disputarán en marzo en Iquique, Chile. La convocatoria llegó tras su actuación en el Campeonato Nacional de Coast Beach Sprint, jugado el 19 y 20 de diciembre en el Club Náutico Mar del Plata, donde fue cuarto entre 16 participantes en la final senior A de 250 metros.",
-    "Laesprella nació en Colombia pero vive desde muy chico en Rawson y hace 21 años que rema en Bigornia. Como siempre representó a Colombia y hace más de un año que no integra esa selección, se le abrió la posibilidad de vestir la celeste y blanca. Además, ganó en varias ocasiones la Regata Internacional de la Vendimia, en Mendoza, incluida la edición 2026."
-   ],
-   "foto": "remo",
-   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
-   "arte": "mar",
-   "origen": "https://www.elchubut.com.ar/deportes/2026-12-30-20-24-0-andres-laesprella-fue-convocado-al-seleccionado-argentino"
-  }
- ],
- "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2026-12-30-20-27-0-el-caudal-del-rio-chubut-baja-lentamente",
-  "https://www.elchubut.com.ar/deportes/2026-12-30-20-25-0-aberasturi-sera-tecnico-de-independiente",
-  "https://www.eldiarioweb.com/2026/12/encuesta-revela-los-tres-grupos-en-los-que-mas-apoyo-perdio-milei/"
- ]
-}
+{"notas":[
+{"id":"operativo-vial-anio-nuevo-100-agentes","sec":"ultimas","ciudad":"Provincia","tema":"Año Nuevo","lugar":"lead","titulo":"Año Nuevo: cerca de 100 agentes controlarán rutas y accesos turísticos de Chubut","bajada":"El operativo de Seguridad Vial y Policía cubrirá la costa, la meseta y la cordillera, con controles de alcoholemia y rotación de puestos.","cuerpo":["El dispositivo por Año Nuevo movilizará a cerca de 100 agentes, entre efectivos policiales y preventores de la Subsecretaría de Seguridad Vial, con cobertura en la costa, la meseta y la cordillera. Lo confirmó el subsecretario Alfredo Vargas, quien adelantó que se repetirá el esquema de Navidad, pero con rotación de puestos para evitar desvíos.","Los controles abarcarán rutas nacionales y provinciales, ingresos urbanos y corredores turísticos. En la costa y el valle se concentrarán en Comodoro Rivadavia, Trelew, Puerto Madryn, Rawson y Puerto Pirámides; en la cordillera y la Comarca Andina llegarán a El Hoyo, Lago Puelo, Epuyén, Cholila, El Maitén, Esquel, Paso de Indios, Gobernador Costa, Tecka, Río Pico y Camarones, entre otras localidades.","Uno de los puntos de mayor refuerzo será el acceso a Puerto Pirámides, por la fuerte afluencia de gente hacia las playas de Península Valdés. Allí trabajarán en conjunto Seguridad Vial, la Policía del Chubut, Áreas Protegidas y la comuna.","Como antecedente, Seguridad Vial informó que durante la última semana se fiscalizaron 8.681 vehículos y se realizaron 4.589 pruebas de alcoholemia."],"foto":"transito","arte":"ruta","origen":"https://cholilaonline.ar/2026/12/ano-nuevo-2027-chubut-100-agentes-controles-rotativos-costa-cordillera.html"},
+{"id":"viking-jupiter-madryn-cierre-2026","sec":"turismo","ciudad":"Puerto Madryn","tema":"Cruceros","lugar":"lado","titulo":"El crucero Viking Jupiter cierra el año en Puerto Madryn con 900 pasajeros","bajada":"El buque llegó desde Malvinas y zarpará a las 20 rumbo a Uruguay; es la novena vez que visita la ciudad.","cuerpo":["Cerca de las 7 de este jueves, el buque de pasajeros Viking Jupiter amarró en el lado norte del Muelle Comandante Luis Piedra Buena, en Puerto Madryn, tras su paso por las Islas Malvinas. Llegó con unos 900 pasajeros y 465 tripulantes, un movimiento de alrededor de 1.365 personas que podrán realizar distintas excursiones.","El barco, de 227 metros de eslora y bandera de Noruega, permanecerá en puerto hasta aproximadamente las 20, cuando partirá hacia Uruguay. Visitó la ciudad por primera vez el 9 de diciembre de 2019 y esta es su novena vez.","La embarcación tiene diseño de inspiración escandinava, suites con vista, dos piscinas y un spa con sauna y gruta de nieve."],"foto":"puerto","foto_archivo":"auto/fotos_candidatas/cand-1.jpg","arte":"mar","origen":"https://www.diariojornada.com.ar/429770/magazine/el_crucero_viking_jupiter_cierra_el_ano_2026"},
+{"id":"bomberos-trelew-piden-no-usar-pirotecnia","sec":"ultimas","ciudad":"Trelew","tema":"Pirotecnia","lugar":"lado","titulo":"Bomberos de Trelew pidieron no usar pirotecnia en las fiestas","bajada":"Difundieron un video con un mensaje de concientización y recordaron que en la ciudad está prohibida su venta.","cuerpo":["La Jefatura del Cuerpo Activo de Bomberos Voluntarios de Trelew difundió un mensaje de responsabilidad por el uso de pirotecnia en este fin de año. En un video, recordaron que lo que para algunos son unos segundos de diversión, para otros puede significar horas de angustia y consecuencias irreparables.","Señalaron que la pirotecnia afecta especialmente a personas con autismo, adultos mayores, bebés y animales, y que puede provocar lesiones graves e incendios de viviendas, pastizales y vegetación, sobre todo por las altas temperaturas y los fuertes vientos de la región.","También recordaron que en Trelew la venta de pirotecnia está prohibida y pidieron respetar la normativa municipal. «Que el único ruido de estas fiestas sea el de los abrazos, las risas y la alegría de encontrarnos», expresaron."],"foto":"bomberos","arte":"humo","origen":"https://www.diariojornada.com.ar/429769/magazine/bomberos_de_trelew_pidio_no_usar_pirotecnia"},
+{"id":"hermanas-proboste-lucha-olimpica-2027","sec":"deportes","ciudad":"Trelew","tema":"Lucha olímpica","titulo":"Las luchadoras Yamila y Natalia Proboste hicieron balance de 2026 y miran el 2027","bajada":"Visitaron Chubut Deportes, donde fueron recibidas por su presidente, Milton Reyes, y repasaron una temporada con resultados provinciales, nacionales e internacionales.","cuerpo":["Las luchadoras chubutenses Yamila y Natalia Proboste, junto a su entrenador Omar Gutiérrez, visitaron Chubut Deportes, donde las recibió el presidente del organismo, Milton Reyes. Hicieron un balance de la temporada 2026 y charlaron sobre los objetivos para el año próximo.","Ambas tuvieron un año destacado, con buenos resultados en competencias provinciales, nacionales e internacionales, y representaron a Chubut en distintos escenarios. Natalia participó de un Panamericano U17 en Panamá y de un Sudamericano, donde compartió la experiencia internacional con su hermana.","Las hermanas destacaron los aprendizajes de cada competencia y la importancia del acompañamiento institucional para seguir creciendo en la lucha olímpica."],"foto":"corredores","arte":"cancha","origen":"https://www.elchubut.com.ar/deportes/2026-12-30-20-20-0-las-hermanas-proboste-proyectan-nuevos-desafios-para-2027"}
+],
+"descartadas":["https://www.diariojornada.com.ar/429768/policiales/la_toretto_fue_condenada_a_10_anos_y_ya_hizo_una_pool_party","https://www.elchubut.com.ar/policiales/2026-12-31-8-39-0-trelew-las-camaras-los-captaron-vendiendo-de-drogas-y-la-policia-los-detuvo-minutos-despues","https://www.elchubut.com.ar/deportes/2026-12-30-20-19-0-un-grande-de-brasil-compite-con-boca-por-tiago-palacios","https://www.elchubut.com.ar/deportes/2026-12-30-20-19-0-independiente-pone-primera-y-confirmo-sus-primeros-amistosos","https://www.eldiarioweb.com/2026/12/fosil-de-77-millones-de-anos-revela-informacion-de-antiguos-bosques-de-la-antartida/","https://canal12web.com/portal-energetico-1-1-la-numerologia-anuncia-un-comienzo-especial-bajo-la-vibracion-del-numero-maestro-11/"]}
