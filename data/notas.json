@@ -77,6 +77,52 @@
  ],
  "notas": [
   {
+   "id": "materia-del-desarraigo-centro-cultural-rawson",
+   "fecha": "2026-12-31T03:07:00-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "«Materia del desarraigo», la muestra colectiva que llega al Centro Cultural Provincial en enero",
+   "bajada": "La exposición itinerante reúne obras de doce artistas de distintas localidades de Chubut y se verá en Rawson del 8 de enero al 8 de febrero.",
+   "cuerpo": [
+    "El Centro Cultural Provincial de Rawson recibirá, del 8 de enero al 8 de febrero, la exposición colectiva e itinerante «Materia del desarraigo», con producciones de doce artistas de distintas localidades de Chubut y curaduría de Valentina Chichinale. Antes de llegar a la provincia, se presentó en la Casa del Chubut en Buenos Aires.",
+    "Las obras exploran lo que permanece en las personas cuando se alejan de un lugar: los paisajes, los recuerdos y las experiencias, a través de diversas expresiones artísticas. En su paso por Rawson, la muestra sumará un recorrido sonoro especialmente curado que propone transitar los paisajes y las sensibilidades de Chubut, desde la cordillera hasta el mar."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
+   "id": "merino-cena-excombatientes-malvinas-trelew-2",
+   "fecha": "2026-12-31T03:06:59-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Merino despidió el año con los excombatientes de Malvinas de Trelew",
+   "bajada": "El intendente compartió una cena en la sede del Centro de Ex Soldados Combatientes y ratificó su compromiso con los veteranos de cara al 45.º aniversario de la guerra.",
+   "cuerpo": [
+    "El intendente de Trelew, Gerardo Merino, junto al coordinador general de Relaciones Institucionales, Leandro Ferrario, compartió el martes una cena de fin de año con integrantes del Centro de Ex Soldados Combatientes en Malvinas, en su sede de pasaje Chubut 255. Hicieron un balance del año, hablaron de las expectativas para 2027 y brindaron.",
+    "Merino agradeció el vínculo construido durante los tres años de gestión y aseguró que su compromiso con la causa trasciende su función: «Esto no lo hago por ser intendente, sino que lo hago por un sentimiento propio, por lo vivido, por el país y por ustedes». Sobre el aniversario del año próximo, afirmó: «El año que viene se vienen los 45 años, es una fecha importante, y ustedes en mi gestión son prioridad».",
+    "Del lado de los veteranos, el excombatiente José Luis Roldán agradeció en nombre de sus compañeros la predisposición del intendente y de su equipo, y valoró el respaldo recibido tanto para la sede como para el predio que posee el centro."
+   ],
+   "arte": "ciudad",
+   "tema": "Malvinas"
+  },
+  {
+   "id": "pecom-entidades-piden-informacion-impacto",
+   "fecha": "2026-12-31T03:06:58-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Entidades de Comodoro y Rada Tilly piden información oficial sobre el impacto del incendio en PECOM",
+   "bajada": "A casi un mes del siniestro en la planta de productos químicos, instituciones del comercio, la producción, el turismo y la ingeniería reclamaron datos verificables sobre sus consecuencias ambientales, sanitarias y económicas.",
+   "cuerpo": [
+    "Tras una reunión de trabajo realizada el martes, distintas organizaciones de Comodoro Rivadavia y Rada Tilly formalizaron un pedido de precisiones sobre el alcance del incendio en la planta de PECOM. Coincidieron en que hace falta información oficial, estudios técnicos y resultados verificables.",
+    "El planteo reúne a las cámaras de Comercio y de Empresas del Golfo San Jorge, a la Sociedad Rural, a entidades hoteleras, gastronómicas y de agencias de viajes, a colegios profesionales de arquitectos e ingenieros, a la asociación Transición Energética Sostenible y a un grupo de investigación de la facultad de Ciencias Económicas.",
+    "Uno de los ejes es la identificación de las sustancias involucradas: piden conocer qué productos se vieron afectados, sus fichas de seguridad, las cantidades estimadas y la trazabilidad de las muestras, además del destino de los barros y líquidos generados durante la extinción.",
+    "En el plano ambiental reclamaron precisiones sobre los estudios en el agua de mar, con sus métodos, profundidades y puntos de muestreo, y los resultados de los análisis de suelo, sedimentos y de flora y fauna marina."
+   ],
+   "arte": "humo",
+   "tema": "Incendio PECOM",
+   "lugar": "lado"
+  },
+  {
    "id": "anses-haberes-enero-2027",
    "fecha": "2026-12-31T02:06:54-03:00",
    "sec": "nacionales",
@@ -307,8 +353,7 @@
     "Alegrini, oriunda de Santa Fe, repasó sus cuatro años en el servicio de Ortopedia y Traumatología y definió la residencia como un camino largo, de aprendizaje, aciertos y superación constante, sostenido por el respaldo de los médicos de planta y de sus compañeros."
    ],
    "arte": "ciudad",
-   "tema": "Hospital Regional",
-   "lugar": "lado"
+   "tema": "Hospital Regional"
   },
   {
    "id": "huracan-cai-licencia-argentino-interior",
@@ -1329,52 +1374,6 @@
    ],
    "arte": "ciudad",
    "tema": "Comercio Rawson"
-  },
-  {
-   "id": "casa-del-chubut-balance-2026-buenos-aires",
-   "fecha": "2026-12-30T04:06:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "La Casa del Chubut en Buenos Aires cerró 2026 con ferias, actividades culturales y apoyo a estudiantes",
-   "bajada": "La sede porteña de la provincia hizo un balance positivo del año, con presencia en eventos turísticos, productivos y culturales de alcance nacional.",
-   "cuerpo": [
-    "La Casa del Chubut en Buenos Aires, ubicada en Sarmiento 1172, concluyó el año con un balance positivo tras meses de actividad institucional, cultural y de acompañamiento a chubutenses que viven o viajan a la Capital Federal por estudios, trámites o motivos de salud. Además, fue una de las sedes del examen de ingreso a las Residencias del Equipo de Salud.",
-    "Durante 2026 la provincia estuvo representada en Bioferia, en el Hipódromo de Palermo; en la Expo Vinos & Negocios, con un stand de bodegas y productores de destilados; en la feria Caminos y Sabores, con una veintena de productores y artesanos; y en la Feria Internacional de Turismo y Hotelga, en La Rural. En diciembre participó del encuentro Best Tourism Villages de ONU Turismo, donde se destacó el potencial de Puerto Pirámides, Gaiman, Trevelin y Gualjaina.",
-    "En el plano deportivo, la sede fue anfitriona del Ente Patagónico del Deporte y recibió al Comité Olímpico Argentino. También acompañó la presentación de la exposición empresarial EVENPA 2027 y, en noviembre, recibió a cientos de jóvenes de la provincia que viajaron para encontrarse con el Papa León XIV.",
-    "A lo largo del año el espacio fue escenario de jornadas literarias y musicales con autores y cantores patagónicos, actividades de promoción de la lectura con escuelas y, en octubre, de la Feria del Libro Patagónica, con gran afluencia de público."
-   ],
-   "arte": "ciudad",
-   "tema": "Casa del Chubut"
-  },
-  {
-   "id": "raiz-emprendedora-ferias-verano",
-   "fecha": "2026-12-30T03:06:42-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Raíz Emprendedora cerró el año en Rawson y ya prepara sus ferias de verano",
-   "bajada": "El programa provincial participó de la feria del Telebingo Navideño y confirmó su agenda de enero en cuatro localidades.",
-   "cuerpo": [
-    "El programa Raíz Emprendedora, de la Secretaría General de Gobierno, cerró su calendario anual con la feria del Telebingo Navideño de Lotería del Chubut, realizada el miércoles 23 de diciembre en el Centro Cultural Rawson, frente a la Legislatura. La jornada fue organizada junto con la Municipalidad de Rawson, reunió a emprendedoras y familias de 16:30 a 21 y tuvo el sorteo de casi $400 millones en premios y un cierre musical con Candu Domínguez.",
-    "Con la mirada puesta en el verano, el programa abrió la convocatoria para las ferias de las fiestas populares. La agenda confirmada para enero de 2027 incluye la Fiesta Nacional de la Fruta Fina, del 8 al 10 en El Hoyo; la Fiesta de la Esquila en Río Mayo, el 16 y 17; el Festival Cervecero del Bosque en Lago Puelo, del 22 al 24; y la Lotefest de Puerto Madryn, el 29."
-   ],
-   "arte": "ciudad",
-   "tema": "Emprendedores"
-  },
-  {
-   "id": "teatrazo-ultima-edicion-madryn",
-   "fecha": "2026-12-30T03:06:41-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Teatrazo de Puerto Madryn tendrá su 21° y última edición, del 7 al 20 de enero",
-   "bajada": "Los organizadores decidieron despedir el festival nacional de teatro «en estado de fiesta» tras 21 años.",
-   "cuerpo": [
-    "Maribel Bordenave anunció el lanzamiento de la 21° edición del Festival Nacional de Teatro Teatrazo, que se hará del 7 al 20 de enero en El Galpón de la Escalera, y confirmó que será la última de su historia. «Después de 21 años hemos decidido que queremos despedirnos en estado de fiesta, que no pierda partes, que sea celebración», explicó.",
-    "Según dijo, la decisión busca preservar la esencia del proyecto frente a un contexto económico complejo: «Cuando se ajusta, se ajusta, se ajusta, las cosas empiezan a deformar». Aclaró que no responde a reclamos ni a responsabilidades de un sector en particular, sino a una mirada atenta de la realidad.",
-    "La primera edición fue el 18 de enero de 2007. Bordenave recordó que entonces era impensable ofrecer teatro un jueves en Madryn y que el festival pasó de ciclos de fin de semana a 14 días corridos. Destacó el acompañamiento de Aluar, el Ente Mixto y la Municipalidad de Puerto Madryn.",
-    "La despedida tendrá 8 obras y 14 funciones, todas a las 22 en El Galpón de la Escalera, con elencos de Madryn, Paraná, Córdoba, San Martín de los Andes y Mendoza, entre ellos Los Irreverentes, Las Soñadoras, Hermanas Montani y Pría."
-   ],
-   "arte": "escenario",
-   "tema": "Teatrazo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
