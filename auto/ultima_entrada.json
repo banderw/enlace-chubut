@@ -1,96 +1,30 @@
 {
  "notas": [
   {
-   "id": "esquel-parque-industrial-dos-convenios",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "tema": "Parque Industrial Esquel",
-   "titulo": "Esquel firmó dos convenios para radicar empresas en el Parque Industrial",
-   "bajada": "Los acuerdos suman más de 8.300 metros cuadrados para actividades productivas y de servicios, con inversión privada y nuevos empleos.",
+   "id": "fiestas-populares-verano-2027-chubut",
+   "sec": "turismo",
+   "ciudad": "Provincia",
+   "tema": "Fiestas populares",
+   "titulo": "Las fiestas populares del verano 2027 en Chubut: el calendario completo de enero y febrero",
+   "bajada": "La Cordillera, el Valle y la costa tendrán una agenda de celebraciones tradicionales entre el 8 de enero y el 21 de febrero de 2027.",
    "cuerpo": [
-    "El municipio de Esquel cerró el año con la firma de dos convenios para instalar empresas en el Parque Industrial. En conjunto suman más de 8.300 metros cuadrados destinados a actividades productivas y de servicios.",
-    "Uno corresponde al Centro Regional de Soluciones Ambientales Integrales, presentado por Vanina Fiori. El otro, a un lavadero automático de vehículos con estación de chequeo de unidades, que impulsa Hertz Argentina. Ambos proyectos prevén incorporar tecnología, desarrollar nuevos servicios y generar empleo directo e indirecto.",
-    "El intendente Matías Taccetta sostuvo que desde el inicio de su gestión se propuso que el Parque Industrial \"dejara de ser una promesa\" y se convirtiera en una realidad. Recordó que durante más de una década se habló del proyecto, pero faltaban decisiones, planificación y obras.",
-    "Según explicó, en estos tres años se mejoró la infraestructura, se avanzó con obras, se actualizó el marco normativo y se generaron condiciones para que las empresas puedan invertir."
+    "El calendario arrancará el 8 de enero con dos citas: la 39ª Fiesta Nacional de la Fruta Fina, en El Hoyo, que se extenderá hasta el 10, y la Fiesta del Atlántico Sur, en Playa Unión, prevista para el 8 y 9. En El Hoyo actuarán Ángela Leiva, Destino San Javier, Los Charros Originales y Los del Fuego, y el sorteo principal será una casa de 28 metros cuadrados donada por una empresa de viviendas modulares.",
+    "Después llegarán la Fiesta de la Esquila en Río Mayo, del 14 al 17 de enero, y la Fiesta de la Cereza en Gaiman, el sábado 16 y el domingo 17. Los Carnavales de Dolavon tendrán una primera jornada el 30 de enero y seguirán el fin de semana del 6 y 7 de febrero.",
+    "Febrero sumará varias celebraciones: la Fiesta Nacional del Asado en Cholila (del 5 al 7), la Fiesta del Río en Rawson (6 y 7), la 31ª Fiesta Nacional del Tren a Vapor en El Maitén (del 12 al 14) y la Fiesta Nacional del Cordero en Puerto Madryn (del 19 al 21), con jineteadas, fogones y espectáculos."
    ],
-   "foto": "edificio",
+   "foto": "escenario",
    "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "ciudad",
-   "lugar": "lado",
-   "origen": "https://cholilaonline.ar/2026/12/esquel-el-municipio-cierra-el-2026-con-la-firma-de-convenios-para-la-radicacion-de-dos-empresas-en-el-parque-industrial.html"
-  },
-  {
-   "id": "trelew-camaras-monitoreo-delivery-droga",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "tema": "Seguridad Trelew",
-   "titulo": "Trelew: las cámaras de monitoreo siguieron a un auto que vendía droga y guiaron a la Policía",
-   "bajada": "Operadores del nuevo Módulo Espejo de Monitoreo detectaron las maniobras y alertaron a los efectivos, que interceptaron el vehículo y secuestraron estupefacientes.",
-   "cuerpo": [
-    "Un operativo policial en Trelew terminó con el secuestro de droga después de que operadores del nuevo Módulo Espejo de Monitoreo detectaran movimientos sospechosos a través de la videovigilancia urbana.",
-    "Vieron un auto estacionado en una calle con poco tránsito y baja iluminación, donde personas se acercaban, hacían una \"transacción\" y se retiraban rápido. Los operadores siguieron el vehículo con las cámaras y avisaron de inmediato a la Policía, con la que se mantuvieron en contacto en tiempo real para indicar el recorrido exacto.",
-    "Tras una persecución de varias cuadras, los uniformados interceptaron el auto y secuestraron la droga.",
-    "El procedimiento puso a prueba la infraestructura incorporada hace poco en la ciudad: 335 cámaras de alta resolución en 229 puntos estratégicos, con inteligencia artificial, reconocimiento facial y lectura automática de patentes."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/trelew-camaras-ia-auto-delivery-droga-operativo-policial.html"
-  },
-  {
-   "id": "comodoro-detenidos-robo-km-8-agile",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales Comodoro",
-   "titulo": "Comodoro: detuvieron a tres personas que escapaban en un Agile con objetos robados",
-   "bajada": "Una mujer de 26 años y dos jóvenes de 28 y 22 fueron aprehendidos tras un robo en Km 8. Investigan si participaron en otros tres hechos.",
-   "cuerpo": [
-    "Tres personas, una mujer de 26 años y dos jóvenes de 28 y 22, fueron detenidas en Comodoro Rivadavia tras un operativo que permitió recuperar numerosos elementos denunciados como robados.",
-    "El procedimiento comenzó el miércoles 30 de diciembre, cerca de las 14:40, cuando un hombre de 30 años avisó que dos personas habían entrado a su casa, en la calle Carlos Darwin al 100, en la zona de Km 8. Un testigo aportó datos de un Chevrolet Agile gris, conducido por una mujer.",
-    "Con la alerta difundida en la red policial, personal de la Comisaría de Próspero Palazzo, con apoyo de la Comisaría de la Mujer, interceptó el auto sobre la avenida Juan José Paso al 2000. Al bajar los ocupantes, cayeron al suelo objetos que coincidían con los denunciados, por lo que se los aprehendió en el acto.",
-    "Entre lo secuestrado hay una PlayStation 5 con dos controles, zapatillas y barretas. Los investigadores analizan registros fílmicos para determinar si los sospechosos participaron en otros tres robos en la ciudad."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://cholilaonline.ar/2026/12/comodoro-chevrolet-agile-playstation-5-robada-otros-tres-robos.html"
-  },
-  {
-   "id": "cheuquepal-ciudad-de-bolivar-primera-nacional",
-   "sec": "deportes",
-   "ciudad": "Provincia",
-   "tema": "Fútbol chubutense",
-   "titulo": "Diego Cheuquepal, lateral chubutense de 20 años, se suma a Ciudad de Bolívar para la Primera Nacional",
-   "bajada": "El club bonaerense lo anunció como uno de sus siete refuerzos para 2027, año en que debutará en la segunda categoría del fútbol argentino.",
-   "cuerpo": [
-    "El fútbol chubutense tendrá un nuevo representante en la Primera Nacional: Diego Cheuquepal fue confirmado como refuerzo de Ciudad de Bolívar para la temporada 2027. El club, dirigido por Cristian Piarrou, afrontará por primera vez esa categoría.",
-    "Cheuquepal tiene 20 años y juega de lateral izquierdo. Es una de las siete incorporaciones anunciadas hasta ahora por el equipo bonaerense.",
-    "Los otros refuerzos son Lisandro Cabrera, delantero de 28 años con pasado en Newell's y Atlético Tucumán; los mediocampistas Juan Cejas y Tomás Federico, ambos de 28, y Elías Mones Cazón, de 24; y los arqueros Cristian Geist, de 27, y Tomás Chetelein, de 20.",
-    "Además de las llegadas, el club aseguró la continuidad de dos futbolistas importantes de su estructura."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://canal12web.com/diego-cheuquepal-el-chubutense-que-se-suma-a-ciudad-de-bolivar-para-jugar-en-la-primera-nacional/"
-  },
-  {
-   "id": "lti-juegos-accesibles-huellas-del-chubut-apresto",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Inclusión",
-   "titulo": "Provincia desarrolló dos juegos accesibles gratuitos para niños y adolescentes con discapacidad",
-   "bajada": "\"Huellas del Chubut\" y \"Apresto\" fueron creados por el Laboratorio de Tecnologías Inclusivas de la Secretaría de Ciencia y Tecnología.",
-   "cuerpo": [
-    "El Gobierno del Chubut, a través del Laboratorio de Tecnologías Inclusivas (LTI) de la Secretaría de Ciencia y Tecnología, desarrolló \"Huellas del Chubut\" y \"Apresto\", dos propuestas lúdicas y educativas gratuitas para favorecer la participación, la autonomía y el aprendizaje de niños y adolescentes con discapacidad.",
-    "Parten de la idea de que las barreras no están en las personas sino en el entorno y, en este caso, en el diseño de los juegos. Por eso contemplan distintos métodos de acceso: control por mirada, pulsadores, mouse y pantalla táctil, con opciones de configuración para ajustarlos a las necesidades de cada estudiante.",
-    "Apresto reúne 16 juegos pensados como entrenamiento y aprendizaje en el uso de productos de apoyo que facilitan el acceso a la computadora."
-   ],
-   "foto": "computadora",
-   "arte": "escuela",
-   "origen": "https://www.diariojornada.com.ar/429813/magazine/provincia_desarrollo_juegos_accesibles_para_promover_la_inclusion"
+   "arte": "escenario",
+   "origen": "https://www.diariojornada.com.ar/429811/espectaculos/fiestas_populares_para_recibir_el_verano_2027_en_chubut"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429788/economia/18_millones_de_personas_compraron_mas_de_us_4100_millones_en_noviembre",
-  "https://www.diariojornada.com.ar/429790/economia/aerolineas_gano_24786_millones_en_el_tercer_trimestre",
-  "https://www.diariojornada.com.ar/429776/economia/oficial_edenor_compro_el_70_de_metrogas",
-  "https://cholilaonline.ar/2026/12/dolares-bajo-el-colchon-en-2026-que-paso-con-quienes-no-invirtieron.html"
+  "https://www.diariojornada.com.ar/429791/sapiens/la_situacion_hidrica_ya_afecta_a_mas_de_23000_personas",
+  "https://www.diariojornada.com.ar/429797/sapiens/sumergible_tripulado_chino_completo_pruebas_en_el_mar_a_7000_metros",
+  "https://canal12web.com/la-premier-league-abrira-el-2027-con-dos-grandes-partidos-arsenal-ipswich-y-manchester-city-tottenham/",
+  "https://cholilaonline.ar/2026/12/cesar-treffinger-cambios-lla-chubut-cuestiono-karina-milei.html",
+  "https://cholilaonline.ar/2026/12/emmanuel-macron-espiritu-resistencia-elecciones-abril-francia-marine-le-pen.html",
+  "https://cholilaonline.ar/2026/12/monumental-leonardo-ponzio-despidio-2026-hinchas-river-esta-casa-es-de-ustedes.html",
+  "https://cholilaonline.ar/2026/12/victoria-villarruel-cuidar-lo-nuestro-distancia-javier-milei.html"
  ]
 }

@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "fiestas-populares-verano-2027-chubut",
+   "fecha": "2026-12-31T20:06:14-03:00",
+   "sec": "turismo",
+   "ciudad": "Provincia",
+   "titulo": "Las fiestas populares del verano 2027 en Chubut: el calendario completo de enero y febrero",
+   "bajada": "La Cordillera, el Valle y la costa tendrán una agenda de celebraciones tradicionales entre el 8 de enero y el 21 de febrero de 2027.",
+   "cuerpo": [
+    "El calendario arrancará el 8 de enero con dos citas: la 39ª Fiesta Nacional de la Fruta Fina, en El Hoyo, que se extenderá hasta el 10, y la Fiesta del Atlántico Sur, en Playa Unión, prevista para el 8 y 9. En El Hoyo actuarán Ángela Leiva, Destino San Javier, Los Charros Originales y Los del Fuego, y el sorteo principal será una casa de 28 metros cuadrados donada por una empresa de viviendas modulares.",
+    "Después llegarán la Fiesta de la Esquila en Río Mayo, del 14 al 17 de enero, y la Fiesta de la Cereza en Gaiman, el sábado 16 y el domingo 17. Los Carnavales de Dolavon tendrán una primera jornada el 30 de enero y seguirán el fin de semana del 6 y 7 de febrero.",
+    "Febrero sumará varias celebraciones: la Fiesta Nacional del Asado en Cholila (del 5 al 7), la Fiesta del Río en Rawson (6 y 7), la 31ª Fiesta Nacional del Tren a Vapor en El Maitén (del 12 al 14) y la Fiesta Nacional del Cordero en Puerto Madryn (del 19 al 21), con jineteadas, fogones y espectáculos."
+   ],
+   "arte": "escenario",
+   "tema": "Fiestas populares"
+  },
+  {
    "id": "lti-juegos-accesibles-huellas-del-chubut-apresto",
    "fecha": "2026-12-31T19:06:55-03:00",
    "sec": "ultimas",
@@ -1347,22 +1362,6 @@
    "arte": "ruta",
    "gacetilla": true,
    "tema": "Automovilismo"
-  },
-  {
-   "id": "ovina-chubut-balance-2026-lana",
-   "fecha": "2026-12-30T17:07:30-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "La producción ovina cerró 2026 con pastizales recuperados y mejores precios de la lana",
-   "bajada": "Javier Trucco, de la Sociedad Rural del Valle de Chubut, describió un año de dos etapas: sequía hasta marzo y lluvias bien repartidas desde abril.",
-   "cuerpo": [
-    "La producción ovina de Chubut terminó 2026 con mejores perspectivas, tras un comienzo complicado por la falta de lluvias. Así lo explicó Javier Trucco, vicepresidente de la Sociedad Rural del Valle de Chubut.",
-    "Entre octubre de 2025 y marzo de 2026 hubo una sequía extrema que afectó a la hacienda. Desde abril, las precipitaciones fueron mejor distribuidas: \"el fenómeno del Niño en nuestra zona resultó positivo\", sostuvo. Los pastizales se recuperaron y la hacienda está en muy buen estado.",
-    "En el mercado de la lana, algunos lotes llegaron a cotizar entre 9 y 10 dólares, frente a los 4 o 5 dólares del período anterior, aunque aclaró que no es un valor generalizado.",
-    "Trucco advirtió que la recuperación de precios no alcanza por sí sola para el crecimiento del sector y que los depredadores siguen siendo uno de los principales obstáculos para la producción."
-   ],
-   "arte": "meseta",
-   "tema": "Producción ovina"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
