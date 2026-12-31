@@ -77,6 +77,20 @@
  ],
  "notas": [
   {
+   "id": "bicisenda-capitan-murga-trelew-bancos",
+   "fecha": "2026-12-31T07:06:12-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Colocan bancos y puntos de hidratación en la bicisenda de la calle Capitán Murga, en Trelew",
+   "bajada": "Se avanza con la marcación, la pintura y la instalación de bancos de descanso en un sector muy transitado por quienes salen a caminar o a andar en bicicleta.",
+   "cuerpo": [
+    "En la calle Capitán Murga de Trelew se trabaja en la bicisenda: hay tareas de marcación y pintura, y se colocaron bancos de descanso con puntos de hidratación para quienes la recorren.",
+    "La arteria, que ahora es la avenida Capitán Murga, tiene mucha circulación de vehículos porque une el casco urbano con el sector de chacras. A eso se suman las personas que caminan o se desplazan por la bicisenda para mejorar su estado físico, en un espacio muy elegido por las familias de la ciudad."
+   ],
+   "arte": "ruta",
+   "tema": "Obras en Trelew"
+  },
+  {
    "id": "esquel-reubican-puntos-limpios",
    "fecha": "2026-12-31T06:07:04-03:00",
    "sec": "ultimas",
@@ -1362,21 +1376,6 @@
    ],
    "arte": "cordillera",
    "tema": "Turismo Esquel"
-  },
-  {
-   "id": "hospital-rawson-reconocio-guardia-nochebuena",
-   "fecha": "2026-12-30T07:06:24-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "El Hospital Santa Teresita de Rawson agasajó al personal que trabajó en Nochebuena",
-   "bajada": "El hospital entregó un presente a los profesionales que cumplieron guardia la noche del 24 de diciembre.",
-   "cuerpo": [
-    "El Hospital Santa Teresita de Rawson reconoció a los trabajadores que estuvieron de guardia en Nochebuena y dejaron de lado el encuentro con sus familias para garantizar la atención de los pacientes.",
-    "La iniciativa consistió en la entrega de un presente a quienes trabajaron esa noche, en agradecimiento por su compromiso y su labor en una fecha especial.",
-    "El gesto fue compartido por el propio hospital en sus redes sociales, con un mensaje de reconocimiento al personal de salud que sostuvo el servicio durante las celebraciones de fin de año."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud Rawson"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
