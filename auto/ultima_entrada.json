@@ -1,25 +1,59 @@
 {
  "notas": [
   {
-   "id": "bicisenda-capitan-murga-trelew-bancos",
-   "sec": "ultimas",
+   "id": "trelew-camara-nocturna-delivery-drogas",
+   "sec": "policiales",
    "ciudad": "Trelew",
-   "tema": "Obras en Trelew",
-   "titulo": "Colocan bancos y puntos de hidratación en la bicisenda de la calle Capitán Murga, en Trelew",
-   "bajada": "Se avanza con la marcación, la pintura y la instalación de bancos de descanso en un sector muy transitado por quienes salen a caminar o a andar en bicicleta.",
+   "tema": "Videovigilancia",
+   "titulo": "Trelew: una cámara con visión nocturna detectó una venta de drogas desde un auto",
+   "bajada": "Operadores del Módulo Espejo advirtieron movimientos sospechosos cerca de las 2:30 y alertaron a la Policía, que interceptó el vehículo y secuestró la droga.",
    "cuerpo": [
-    "En la calle Capitán Murga de Trelew se trabaja en la bicisenda: hay tareas de marcación y pintura, y se colocaron bancos de descanso con puntos de hidratación para quienes la recorren.",
-    "La arteria, que ahora es la avenida Capitán Murga, tiene mucha circulación de vehículos porque une el casco urbano con el sector de chacras. A eso se suman las personas que caminan o se desplazan por la bicisenda para mejorar su estado físico, en un espacio muy elegido por las familias de la ciudad."
+    "Un video difundido en las últimas horas muestra cómo el sistema de videovigilancia de Trelew, con cámaras de visión nocturna, permitió detectar una venta de drogas «tipo delivery» en las calles Edwin Roberts y Lezana Norte.",
+    "Cerca de las 2:30, los operadores del Módulo Espejo notaron movimientos sospechosos entre dos personas y un vehículo. Siguieron el rodado a través de las cámaras y dieron aviso al personal policial.",
+    "Los efectivos interceptaron el auto, secuestraron la droga y detuvieron a los involucrados momentos después. El caso mostró, según se destacó, la utilidad de la tecnología nocturna combinada con el trabajo coordinado entre operadores y policías para dar una respuesta en tiempo real."
    ],
-   "foto": "ciclismo",
-   "arte": "ruta",
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.diariojornada.com.ar/429767/policiales/asi_detectaron_un_delivery_de_drogas_usando_vision_nocturna"
+  },
+  {
+   "id": "deportivo-roca-presento-walter-dencor",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Liga del Valle",
+   "titulo": "Deportivo Roca de Rawson presentó a Walter Dencor como entrenador para 2027",
+   "bajada": "El técnico, tres veces campeón de la Liga del Valle, dirigirá al plantel superior en la próxima temporada. Llega tras su ciclo en Independiente de Trelew.",
+   "cuerpo": [
+    "El Club Social y Deportivo Roca de Rawson presentó oficialmente a Walter Dencor como nuevo entrenador de su plantel superior de cara a la temporada 2027 de la Liga de Fútbol Valle del Chubut. La conferencia de prensa estuvo encabezada por el presidente de la institución, Diego Soler, junto a otros dirigentes y al flamante técnico.",
+    "El cuerpo técnico se completa con Patricio Brezzo en la preparación física, Carlos Casanova como ayudante de campo y entrenador de la Reserva, Diego Nazareno Soler como asistente de ese equipo y Valeria Campos como psicóloga deportiva.",
+    "Dencor viene de un largo paso por Independiente de Trelew, con el que ganó el Clausura 2023, y antes dirigió a Germinal, con el que fue campeón de los torneos Apertura 2019 y 2021. En la última temporada, Deportivo Roca jugó el Apertura y el Clausura de la Liga del Valle y el Clasificatorio Provincial, donde fue finalista, y debutó en el Torneo Regional Federal Amateur."
+   ],
+   "foto": "futbol",
    "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
-   "origen": "https://www.elchubut.com.ar/regionales/2026-12-30-20-34-0-embellecieron-y-colocaron-bancos-y-puntos-de-hidratacion-en-la-bicisenda-de-la-murga"
+   "arte": "cancha",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-30-20-26-0-deportivo-roca-presento-a-walter-dencor-como-nuevo-entrenador"
+  },
+  {
+   "id": "laesprella-seleccion-beach-sprint",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Remo",
+   "titulo": "Un remero de Bigornia de Rawson fue convocado al seleccionado argentino de beach sprint",
+   "bajada": "Andrés Laesprella integrará las evaluaciones en Mar del Plata, en enero y febrero, para buscar un lugar en los Juegos Suramericanos de Playa.",
+   "cuerpo": [
+    "Andrés Laesprella, del Bigornia Club de Rawson, fue convocado por la Asociación Argentina de Remeros Aficionados al proceso de conformación del equipo senior de beach sprint. Reunirá a los semifinalistas de las tres categorías senior, que tendrán concentraciones y evaluaciones en Mar del Plata durante enero y febrero.",
+    "El objetivo es definir los cuatro representantes para los Juegos Suramericanos de Playa, que se disputarán en marzo en Iquique, Chile. La convocatoria llegó tras su actuación en el Campeonato Nacional de Coast Beach Sprint, jugado el 19 y 20 de diciembre en el Club Náutico Mar del Plata, donde fue cuarto entre 16 participantes en la final senior A de 250 metros.",
+    "Laesprella nació en Colombia pero vive desde muy chico en Rawson y hace 21 años que rema en Bigornia. Como siempre representó a Colombia y hace más de un año que no integra esa selección, se le abrió la posibilidad de vestir la celeste y blanca. Además, ganó en varias ocasiones la Regata Internacional de la Vendimia, en Mendoza, incluida la edición 2026."
+   ],
+   "foto": "remo",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "mar",
+   "origen": "https://www.elchubut.com.ar/deportes/2026-12-30-20-24-0-andres-laesprella-fue-convocado-al-seleccionado-argentino"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/rawson/2026-12-30-20-33-0-biss-presento-seis-nuevos-vehiculos-0-kilometro-que-reforzaran-el-trabajo-en-distintas-secretarias",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-20-29-0-la-redaccion-de-el-chubut-brindo-por-un-buen-2027",
-  "https://www.elchubut.com.ar/regionales/2026-12-30-20-28-0-cierre-de-ano-en-las-casas-tuteladas"
+  "https://www.elchubut.com.ar/regionales/2026-12-30-20-27-0-el-caudal-del-rio-chubut-baja-lentamente",
+  "https://www.elchubut.com.ar/deportes/2026-12-30-20-25-0-aberasturi-sera-tecnico-de-independiente",
+  "https://www.eldiarioweb.com/2026/12/encuesta-revela-los-tres-grupos-en-los-que-mas-apoyo-perdio-milei/"
  ]
 }
