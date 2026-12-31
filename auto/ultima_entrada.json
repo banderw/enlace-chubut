@@ -1,118 +1,99 @@
 {
  "notas": [
   {
-   "id": "ypf-luz-parque-eolico-kosten",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Energía eólica",
-   "lugar": "lead",
-   "titulo": "YPF Luz sumó el Parque Eólico Kosten, en Pampa del Castillo",
-   "bajada": "La energética compró el 100% de GR Kosten S.A.U. y opera el complejo del departamento Escalante desde el 30 de octubre de 2026.",
-   "cuerpo": [
-    "YPF Luz incorporó a su cartera el Parque Eólico Kosten, ubicado en Pampa del Castillo, departamento Escalante, tras adquirir todo el paquete accionario de GR Kosten S.A.U. La empresa asumió la titularidad y la operación del complejo el 30 de octubre de 2026, según informó en un comunicado.",
-    "El parque funciona desde 2021 y registra una generación anual de 118,6 GWh. Toda su energía está comprometida bajo contratos, es decir que ya tiene su producción vendida.",
-    "Con esta compra, la compañía suma un nuevo activo de energías renovables en la provincia."
-   ],
-   "foto": "eolico",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.webp",
-   "arte": "molino",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/31/ypf-luz-sumo-un-parque-eolico-en-chubut/"
-  },
-  {
-   "id": "rawson-gas-areas-12-y-13-enero",
+   "id": "rawson-recibe-2027-250-drones-el-elsa",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Obras en Rawson",
-   "lugar": "lado",
-   "titulo": "Rawson inaugurará en enero la red de gas de las Áreas 12 y 13",
-   "bajada": "La Municipalidad prevé habilitar la obra en los primeros diez días de 2027, cuando Camuzzi abra la válvula para el suministro.",
+   "tema": "Año Nuevo",
+   "titulo": "Rawson recibirá el 2027 con 250 drones, fuegos lumínicos y baile popular en El Elsa",
+   "bajada": "El espectáculo comenzará a la 1:30 del 1 de enero en Playa Unión, con sectores delimitados para el público, estacionamiento y baños.",
    "cuerpo": [
-    "La Municipalidad de Rawson se prepara para inaugurar, en los primeros diez días de enero de 2027, la red de gas de las Áreas 12 y 13, una vez completados los instrumentos ejecutivos y administrativos necesarios para habilitar el servicio.",
-    "El secretario de Planeamiento, Pablo Villalobos, explicó que con la habilitación Camuzzi abrirá la válvula para el suministro y que desde ese momento cada vecino podrá avanzar con los trámites para ejecutar la red intradomiciliaria y conectarse.",
-    "Villalobos destacó que destrabar esta obra fue uno de los objetivos primordiales de la gestión, ya que durante muchos años esos barrios no contaron con el servicio."
+    "La Municipalidad de Rawson prepara para la madrugada del 1 de enero un show de unos 250 drones que formarán 19 figuras inspiradas en la flora y la fauna de la región, acompañadas por música, durante unos 10 minutos. Habrá además fuegos artificiales lumínicos, musicales e insonoros sobre el puente de acceso a Playa Magagna, de entre 9 y 10 minutos.",
+    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, explicó que el área de operación de los drones estará cercada con vallas y restringida. Los espectadores deberán ubicarse a 250 metros del perímetro de seguridad y respetar las indicaciones del personal.",
+    "El predio tendrá baños químicos a unos 50 metros del sector del público y un estacionamiento en el campo ubicado en la parte posterior. Habrá cortes de tránsito en la zona. Al terminar los shows se realizará un baile popular en el sector Sunset."
    ],
-   "foto": "obra",
-   "arte": "ciudad",
-   "origen": "https://canal12web.com/etapa-final-de-obra-de-gas-en-las-areas-12-y-13-de-rawson/"
+   "foto": "fiesta",
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
+   "arte": "noche",
+   "origen": "https://www.diariojornada.com.ar/429792/magazine/show_de_drones_fuegos_artificiales_y_baile_popular_en_el_elsa"
   },
   {
-   "id": "ivan-fernandez-reeleccion-lago-puelo",
-   "sec": "politica",
-   "ciudad": "Lago Puelo",
-   "tema": "Elecciones 2027",
-   "lugar": "lado",
-   "titulo": "Iván Fernández confirmó que buscará la reelección en Lago Puelo",
-   "bajada": "El intendente irá por un nuevo mandato en las elecciones del 21 de marzo de 2027, otra vez con Pablo Lapitzondo como compañero de fórmula.",
+   "id": "resonador-hospital-regional-comodoro-hasta-medianoche",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Salud pública",
+   "titulo": "El resonador del Hospital Regional de Comodoro atenderá hasta la medianoche, también los fines de semana",
+   "bajada": "La ampliación horaria busca dar respuesta a la creciente demanda del sistema público de salud.",
    "cuerpo": [
-    "El intendente de Lago Puelo, Iván Fernández, confirmó en entrevistas radiales de cierre de año que competirá por un nuevo mandato en las elecciones del 21 de marzo de 2027. Mantendrá la fórmula con el actual viceintendente, Pablo Lapitzondo, y renovará el equipo de candidatos a concejales.",
-    "\"La ciudadanía con la que dialogo a diario reconoce y agradece el cambio positivo y notorio que hay en Lago Puelo desde que asumimos. Es por eso que vamos por una reelección\", expresó el mandatario, quien agregó que aún queda mucho por hacer."
-   ],
-   "foto": "elecciones",
-   "arte": "valle",
-   "origen": "https://www.diariojornada.com.ar/429783/politica/ivan_fernandez_confirmo_que_ira_por_la_reeleccion"
-  },
-  {
-   "id": "salud-chubut-animales-ponzonosos",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Salud",
-   "titulo": "Salud difundió recomendaciones ante picaduras de arañas, alacranes y serpientes",
-   "bajada": "Con el calor y las lluvias asociadas a El Niño aumenta la presencia de especies ponzoñosas; piden ir al hospital sin hacer torniquetes ni succionar el veneno.",
-   "cuerpo": [
-    "La Secretaría de Salud del Gobierno del Chubut difundió medidas para prevenir y actuar frente a picaduras o mordeduras de animales ponzoñosos como arañas, alacranes y serpientes. La advertencia llega con la temporada de calor, cuando crecen las actividades al aire libre y las consultas.",
-    "El organismo indicó que el fenómeno de El Niño y las lluvias favorecen la aparición de estas especies en la provincia.",
-    "Ante un accidente, recomiendan acudir al hospital público sin realizar torniquetes ni intentar succionar el veneno."
+    "El Hospital Regional de Comodoro Rivadavia amplió el horario de su resonador magnético, que ahora funcionará hasta la medianoche, incluidos los sábados y domingos. Lo confirmó el director de Clínicas Indirectas, Miguel Ángel Tula.",
+    "Tula explicó que el equipo, que entró en funciones en septiembre de 2025, es clave para quienes no tienen obra social. La extensión busca facilitar el acceso de pacientes que por razones laborales, familiares, sociales o de distancia no pueden asistir en los horarios habituales.",
+    "Señaló además que la demanda en Diagnóstico por Imágenes se multiplicó de forma exponencial a raíz de la crisis petrolera."
    ],
    "foto": "hospital",
-   "arte": "meseta",
-   "origen": "https://www.opisantacruz.com.ar/2026/12/31/salud-de-chubut-difundio-medidas-ante-picaduras-de-animales-ponzonosos/"
-  },
-  {
-   "id": "comedor-tzedeca-madryn-donaciones",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Puerto Madryn",
-   "titulo": "El comedor Tzedecá de Madryn asiste a más de 120 personas y pide donaciones",
-   "bajada": "Un grupo de mujeres entrega viandas cada sábado en el barrio Nueva Chubut, pero la falta de alimentos amenaza con frenar la tarea.",
-   "cuerpo": [
-    "Más de 120 personas reciben cada sábado una vianda en el comedor Tzedecá, en Río Pico y Sucre, barrio Nueva Chubut de Puerto Madryn. Lo sostiene un grupo de mujeres con recursos propios y la ayuda de algunos vecinos.",
-    "Asisten familias de Nueva Chubut, Alta Tensión y Pujol II, y también personas en situación de calle que encuentran allí un plato de comida los fines de semana.",
-    "Hoy, la falta de alimentos las llevó a pedir donaciones para poder seguir funcionando."
-   ],
-   "foto": "barrio",
    "arte": "ciudad",
-   "origen": "https://canal12web.com/el-comedor-tzedeca-asiste-a-mas-de-120-personas-en-madryn-y-necesita-donaciones-para-seguir-funcionando/"
+   "origen": "https://www.diariojornada.com.ar/429787/magazine/el_resonador_ampliara_su_atencion_hasta_la_medianoche"
   },
   {
-   "id": "playa-union-escalera-guardavidas",
+   "id": "cerezas-gaiman-food-trucks-buenos-aires",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Playa Unión",
-   "titulo": "Guardavidas de Playa Unión armaron una bajada con escalones para acceder a la costa",
-   "bajada": "La obra del Sector 4 busca que las personas mayores puedan llegar a la playa de forma más cómoda y segura.",
+   "ciudad": "Gaiman",
+   "tema": "Cerezas",
+   "titulo": "Las cerezas de Gaiman llegan por primera vez a Buenos Aires con food trucks",
+   "bajada": "La Cooperativa Puente Colgante expande la venta de su fruta al público argentino, con puntos en Nordelta y Pinamar.",
    "cuerpo": [
-    "Los guardavidas del Sector 4 de Playa Unión construyeron una bajada con escalones para facilitar el acceso a la costa, especialmente a las personas mayores.",
-    "\"Se trata de una iniciativa que busca mejorar la accesibilidad y que todos puedan disfrutar de nuestra playa\", manifestaron desde sus redes sociales.",
-    "Obras Públicas de la Municipalidad de Rawson colaboró con el material de relleno y lo distribuyó con maquinaria."
+    "La Cooperativa Puente Colgante, con sede en Gaiman, atraviesa una temporada de fuerte expansión comercial para sus cerezas premium. Aunque la mayor parte de las cajas se destina a la exportación, la entidad apuesta a acercar su producción al público local con una red de food trucks.",
+    "Sol Vinent, referente de la cooperativa, contó que este verano llegaron por primera vez a la provincia de Buenos Aires, con presencia en Nordelta y Pinamar. «Inauguramos en Nordelta, que es la primera vez que llegamos a Buenos Aires, y Pinamar, así que estamos muy contentos», dijo.",
+    "Los puntos de venta habituales siguen funcionando en la Patagonia: Coral, por cuarto año consecutivo, El Tenas, Trelew, Playa Unión, Rada Tilly y San Antonio."
    ],
-   "foto": "playa",
-   "arte": "playa",
-   "origen": "https://www.diariojornada.com.ar/429785/magazine/guardavidas_realizaron_una_escalera_para_acceder_a_la_costa"
+   "foto": "chacra",
+   "arte": "valle",
+   "origen": "https://canal12web.com/cerezas-de-gaiman-en-food-trucks-desembarcan-por-primera-vez-en-buenos-aires/"
+  },
+  {
+   "id": "oficina-anticorrupcion-sede-propia-rawson-obras",
+   "sec": "politica",
+   "ciudad": "Rawson",
+   "tema": "Oficina Anticorrupción",
+   "titulo": "La Oficina Anticorrupción comienza las obras de su sede propia en Rawson",
+   "bajada": "Un convenio con la Municipalidad habilita el cercado y el movimiento de suelos en el predio donde se levantará el edificio.",
+   "cuerpo": [
+    "La Oficina Anticorrupción firmó un convenio con la Municipalidad de Rawson que permite iniciar los primeros trabajos en el terreno donde se construirá su edificio propio, empezando por el cercado y el movimiento de suelos.",
+    "El acuerdo establece que el municipio aportará personal capacitado, maquinaria e infraestructura, y facilitará la compra de materiales a través de su hormigonera a precios más accesibles.",
+    "El fiscal anticorrupción, Diego Carmona, explicó que el primer desafío fue conseguir la tierra, ya que el organismo no tenía un espacio propio. Las conversaciones con el intendente comenzaron hace aproximadamente un año y derivaron en la asignación de un macizo municipal, delimitado después por una segunda ordenanza del Concejo Deliberante."
+   ],
+   "foto": "edificio",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/oficina-anticorrupcion-inicia-obras-de-su-sede-propia-en-rawson.html"
+  },
+  {
+   "id": "pecom-caleta-olivia-analisis-agua-dentro-de-norma",
+   "sec": "cuenca",
+   "ciudad": "Caleta Olivia",
+   "tema": "Incendio PECOM",
+   "titulo": "PECOM informó que el agua de Caleta Olivia no tiene hidrocarburos y cumple los valores de referencia",
+   "bajada": "La empresa difundió estudios de playas y sectores mar adentro tomados el 11 de diciembre.",
+   "cuerpo": [
+    "PECOM difundió estudios ambientales sobre el agua de mar en Caleta Olivia que no detectaron hidrocarburos ni compuestos orgánicos vinculados al episodio registrado en Comodoro Rivadavia. Según la empresa, todos los puntos relevados cumplieron con los parámetros de referencia vigentes.",
+    "El muestreo abarcó playas y sectores mar adentro y se realizó el 11 de diciembre, dentro del plan de monitoreo que acompaña las tareas de respuesta y remediación ambiental. Los análisis estuvieron a cargo del laboratorio Induser y evaluaron la aptitud recreativa del agua.",
+    "Los resultados se compararon con el Decreto Reglamentario 831/93, Anexo II, Tabla 7, que fija niveles guía de calidad de agua para recreación."
+   ],
+   "foto": "costa",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2026/12/sin-hidrocarburos-caleta-olivia-pecom-analisis-playas-mar-adentro-norma.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429784/policiales/se_le_desprendio_una_rueda_en_plena_ruta_3",
-  "https://www.diariojornada.com.ar/429786/politica/villarruel_cuando_me_candidatee_presentare_mis_propuestas",
-  "https://www.elchubut.com.ar/regionales/2026-12-31-11-45-0-pecom-tuvo-que-informar-a-la-comision-nacional-de-valores-que-chubut-presento-un-amparo-en-su-contra",
-  "https://www.elchubut.com.ar/trelew/2026-12-31-8-39-0-trelew-las-camaras-los-captaron-vendiendo-de-drogas-y-la-policia-los-detuvo-minutos-despues",
-  "https://www.elchubut.com.ar/puerto-madryn/2026-12-31-10-57-0-una-pareja-quedo-a-la-deriva-en-el-golfo-nuevo-y-prefectura-desplego-un-operativo-de-rescate",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-31-11-49-0-llega-a-netflix-la-segunda-temporada-de-una-comedia-ideal-para-empezar-el-ano",
-  "https://www.eldiarioweb.com/2026/12/quemaduras-por-pirotecnia-medidas-de-prevencion-y-primeros-auxilios/",
-  "https://canal12web.com/pirotecnia-y-mascotas-una-veterinaria-pidio-extremar-los-cuidados-para-evitar-accidentes-y-perdidas/",
-  "https://canal12web.com/como-se-movieron-las-apuestas-en-trelew-durante-el-2026/",
-  "https://cholilaonline.ar/2026/12/milei-pasara-ano-nuevo-en-olivos-y-alista-la-campana-de-2027.html",
-  "https://cholilaonline.ar/2026/12/anses-activa-la-verificacion-automatica-de-salud-y-educacion-en-la-auh.html",
-  "https://cholilaonline.ar/2026/12/alerta-amarilla-chubut-altas-temperaturas-31-diciembre-zonas.html",
-  "https://cholilaonline.ar/2026/12/la-liquidacion-del-agro-subio-183-en-diciembre-y-supero-us30-000-millones.html"
+  "https://www.diariojornada.com.ar/429789/politica/reves_de_la_justicia_para_treffinger",
+  "https://www.diariojornada.com.ar/429781/magazine/preocupante_crecida_en_las_aguas_del_rio_de_la_plata",
+  "https://www.elchubut.com.ar/rawson/2026-12-31-12-35-0-ano-nuevo-en-rawson-como-estaran-distribuidos-los-sectores-para-el-show-de-drones-en-el-elsa",
+  "https://www.elchubut.com.ar/trelew/2026-12-31-12-19-0-bomberos-de-trelew-pidieron-pirotecnia-cero-para-ano-nuevo-festejemos-con-responsabilidad",
+  "https://www.elchubut.com.ar/regionales/2026-12-31-12-55-0-el-crucero-viking-jupiter-llego-hoy-a-puerto-madryn-con-1-349-personas-a-bordo",
+  "https://www.elchubut.com.ar/regionales/2026-12-31-11-37-0-ano-nuevo-en-chubut-como-estara-el-clima-este-jueves-31-de-diciembre-y-que-se-espera-para-la-noche",
+  "https://canal12web.com/rawson-recibira-el-2027-con-un-show-de-250-drones-y-un-operativo-especial-de-seguridad-en-el-elsa/",
+  "https://canal12web.com/la-facultad-de-ciencias-economicas-alcanzo-un-record-de-preinscriptos-y-registra-un-aumento-del-30/",
+  "https://canal12web.com/en-2026-hubo-296-femicidios-y-transfemicidios-en-argentina-un-aumento-del-35-respecto-a-2025/",
+  "https://cholilaonline.ar/2026/12/300-camiones-varados-posadas-arca-horarios-prioridades-cronograma-encarnacion.html",
+  "https://cholilaonline.ar/2026/12/salud-mental-en-las-fiestas-asi-acompanan-el-encierro-en-chubut.html"
  ]
 }
