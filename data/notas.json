@@ -77,6 +77,36 @@
  ],
  "notas": [
   {
+   "id": "festival-gato-y-mancha-alto-rio-senguer-2027",
+   "fecha": "2026-12-31T04:06:48-03:00",
+   "sec": "turismo",
+   "ciudad": "Alto Río Senguer",
+   "titulo": "Alto Río Senguer prepara la quinta edición del Festival Nacional Gato y Mancha",
+   "bajada": "La fiesta será del 8 al 10 de enero, con jineteada, folklore, elección de representantes culturales y más de 20 millones de pesos en premios.",
+   "cuerpo": [
+    "Alto Río Senguer será sede de la quinta edición del Festival Nacional Gato y Mancha, del 8 al 10 de enero. La apertura será el viernes 8 a las 20 en el Centro Cultural y Deportivo «Dante González», con la presentación de Javier Maraboli en el escenario mayor, además de Los Girasoles de Comodoro Rivadavia, Alientos de Mi Tierra y el grupo de danzas municipal Ayekan. Esa noche se elegirá a la paisanita y el paisanito.",
+    "El sábado 9 las actividades pasarán al predio de jineteada «Víctor Pistusia Morales», con paseo gaucho, acto inaugural, tirada de riendas y desafíos de crinas limpias y gurupa surera. En el escenario mayor actuarán Paloma Piliquiman, Banda Sur, La Banda del Carro Rojo, La 2001 y Marito Guajardo, y se elegirá a la embajadora cultural.",
+    "El domingo 10 habrá más jineteada, con un desafío con el cuero tendido y otro en bastos con encimera, y la entrega de premios. Cerrará el Gran Bingo del Festival, que tendrá como premio principal un terreno de 284,20 metros cuadrados en el loteo «Los Ñires». La organización anunció más de 20 millones de pesos en premios."
+   ],
+   "arte": "escenario",
+   "tema": "Fiestas populares"
+  },
+  {
+   "id": "bomberos-sarmiento-cierre-capacitaciones",
+   "fecha": "2026-12-31T04:06:47-03:00",
+   "sec": "cuenca",
+   "ciudad": "Sarmiento",
+   "titulo": "Los Bomberos Voluntarios de Sarmiento cerraron el año con un ejercicio práctico final",
+   "bajada": "Integrantes del Cuerpo Activo y aspirantes hicieron simulacros de incendio y rescate vehicular para cerrar la capacitación de 2026.",
+   "cuerpo": [
+    "El Área de Capacitación de los Bomberos Voluntarios de Sarmiento realizó un ejercicio práctico final para cerrar las actividades de formación del año. Participaron integrantes del Cuerpo Activo y aspirantes de la institución.",
+    "Durante la jornada se hicieron distintas prácticas y simulacros, entre ellos intervenciones ante incendios y rescate vehicular, para poner en juego conocimientos, técnicas y habilidades fundamentales para el servicio.",
+    "A lo largo del año se dictaron 50 clases presenciales obligatorias, todos los martes de 21 a 23, dentro de un plan de capacitación interno que guía la formación permanente del personal."
+   ],
+   "arte": "humo",
+   "tema": "Bomberos"
+  },
+  {
    "id": "materia-del-desarraigo-centro-cultural-rawson",
    "fecha": "2026-12-31T03:07:00-03:00",
    "sec": "ultimas",
@@ -1345,35 +1375,6 @@
    ],
    "arte": "mar",
    "tema": "Temporada de verano"
-  },
-  {
-   "id": "acceso-norte-trelew-motociclista-triple-choque",
-   "fecha": "2026-12-30T05:06:51-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Dos choques en el acceso norte de Trelew: un motociclista con fractura expuesta y una colisión triple",
-   "bajada": "Ocurrieron el martes en la zona de las rutas 3 y 25; en el segundo hecho no hubo heridos.",
-   "cuerpo": [
-    "Un motociclista sufrió una fractura expuesta en un tobillo y golpes en otras partes del cuerpo al chocar con un auto el martes, alrededor de las ocho de la mañana, en la intersección de la avenida De Los Trabajadores y la Ruta 25, en el acceso norte de Trelew. Según la Policía, el hombre circulaba en una Honda Twister por la ruta cuando se cruzó con un Volkswagen Gol Trend, conducido por su dueño, de 51 años, que pretendía ingresar a ella.",
-    "Unas dos horas más tarde, cerca de las diez y media, hubo una colisión múltiple a pocos metros, en la rotonda donde confluyen las rutas 3 y 25. Un Volkswagen Suran y dos camionetas Amarok chocaron «por aproximación». Los conductores, de 53, 52 y 41 años, aseguraron a la Policía que estaban bien y no necesitaron atención médica."
-   ],
-   "arte": "ruta",
-   "tema": "Siniestros viales"
-  },
-  {
-   "id": "camara-comercio-rawson-renovo-autoridades",
-   "fecha": "2026-12-30T05:06:50-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "La Cámara de Comercio de Rawson renovó autoridades y Aldo Locardi seguirá como presidente",
-   "bajada": "La entidad aprobó además modificaciones a su estatuto durante la asamblea ordinaria y extraordinaria del lunes.",
-   "cuerpo": [
-    "La Cámara de Industria, Comercio, Producción y Turismo de Rawson renovó sus autoridades en una asamblea ordinaria y extraordinaria realizada el lunes, en la que también se aprobaron cambios en su estatuto institucional. Aldo Enrique Locardi continuará como presidente.",
-    "Lo acompañarán Patricia San Román como vicepresidenta, Conrado Zuazu Evans como secretario, Facundo Torres como prosecretario, Daniel Acevedo como tesorero y Damián Gil como protesorero. Los vocales titulares serán Matías Pitcovsky, Carmelo Gobatto, Agustín Acosta y Andrés Nievas, y los suplentes, Ayelén Choque, Adrián Blanes, Leandro Rodríguez Paulet y Carlos Lorenzo.",
-    "La Comisión Revisora de Cuentas quedó integrada por Marcos Onzari y Florencia Freeman como titulares, y Marcos Bether e Inés Oñate como suplentes. La nueva conducción seguirá trabajando en la representación de los sectores comercial, industrial, productivo y turístico de la ciudad."
-   ],
-   "arte": "ciudad",
-   "tema": "Comercio Rawson"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
