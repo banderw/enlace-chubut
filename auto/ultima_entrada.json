@@ -1,38 +1,68 @@
 {
  "notas": [
   {
-   "id": "rawson-show-drones-ano-nuevo-el-elsa",
+   "id": "alerta-amarilla-tormentas-chubut-2-enero",
    "sec": "ultimas",
-   "ciudad": "Rawson",
-   "tema": "Año Nuevo 2027",
-   "titulo": "Rawson recibió el 2027 con un show de 250 drones, fuegos lumínicos y baile popular en El Elsa",
-   "bajada": "La Municipalidad organizó una propuesta novedosa para la zona, que reunió a una multitud en la costa de Playa Unión.",
+   "ciudad": "Provincia",
+   "tema": "Alerta por tormentas",
+   "lugar": "lead",
+   "titulo": "Alerta amarilla por tormentas para el sábado 2 de enero en varios sectores de Chubut",
+   "bajada": "El Servicio Meteorológico Nacional advirtió por lluvias intensas en períodos cortos, granizo, actividad eléctrica y ráfagas para la tarde del sábado.",
    "cuerpo": [
-    "Rawson despidió el año con un espectáculo nuevo para la zona, organizado por la Municipalidad en el sector de El Elsa, en Playa Unión. La noche incluyó un show de drones, fuegos artificiales y un baile popular para cerrar la celebración.",
-    "Unos 250 drones formaron 19 figuras inspiradas en la flora y la fauna regional, con música de fondo, durante aproximadamente diez minutos.",
-    "Los fuegos artificiales fueron lumínicos, musicales e insonoros y se lanzaron desde el puente de acceso a Playa Magagna. Duraron entre 9 y 10 minutos y una multitud se acercó a disfrutarlos."
+    "La Subsecretaría de Protección Ciudadana informó un alerta amarilla por tormentas que regirá en distintos puntos de la provincia durante la tarde del sábado 2 de enero de 2027, según el informe del Servicio Meteorológico Nacional.",
+    "Se esperan tormentas aisladas de intensidad variable, algunas localmente fuertes, con lluvias abundantes en lapsos breves, caída de granizo, intensa actividad eléctrica y ráfagas de viento. Los acumulados estimados van de 10 a 25 milímetros, aunque en algunos sectores podrían superarse.",
+    "La advertencia alcanza a Gastre, Paso de Indios, Telsen, Mártires, Gaiman, la Meseta y la Costa de Florentino Ameghino, Biedma y Rawson.",
+    "Ante cualquier emergencia, Protección Ciudadana recordó que está disponible la línea 0800-666-2447 para solicitar asistencia."
    ],
-   "foto": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.png",
-   "arte": "playa",
-   "origen": "https://www.diariojornada.com.ar/429820/magazine/asi_fue_el_show_de_drones_en_playa_union"
+   "foto": null,
+   "arte": "noche",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429823/magazine/alerta_amarilla_por_tormentas_en_chubut"
+  },
+  {
+   "id": "madryn-primera-guardia-2027-hospital-isola",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Año Nuevo 2027",
+   "lugar": "lado",
+   "titulo": "Año Nuevo en Puerto Madryn: dos heridos con arma blanca y jóvenes intoxicados en la guardia del Ísola",
+   "bajada": "El hospital informó que no hubo quemados por pirotecnia durante los festejos ni nacimientos hasta el momento del parte.",
+   "cuerpo": [
+    "El Hospital Andrés Ísola de Puerto Madryn informó que la primera guardia de 2027 dejó dos pacientes con heridas de arma blanca, una en el abdomen y otra en el hombro. Según el parte oficial, ambos quedaron en observación y sin complicaciones.",
+    "La Unidad de Urgencias y Emergencias también atendió a varios jóvenes con cuadros de intoxicación alcohólica, entre ellos un paciente con una herida en el miembro inferior izquierdo asociada a ese cuadro.",
+    "Uno de los datos destacados del balance sanitario fue que no se registraron personas quemadas por pirotecnia durante los festejos. Además, hasta el momento de la difusión del parte, no se habían producido nacimientos en la primera jornada del año."
+   ],
+   "foto": "hospital",
+   "arte": "ciudad",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://canal12web.com/ano-nuevo-en-puerto-madryn-dos-heridos-de-arma-blanca-y-jovenes-intoxicados/"
+  },
+  {
+   "id": "madryn-reabre-casa-de-las-juventudes",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "tema": "Juventudes Madryn",
+   "lugar": "lado",
+   "titulo": "Reabre la Casa de las Juventudes de Puerto Madryn con internet y computadoras gratis",
+   "bajada": "El espacio vuelve a abrir el 2 de enero con talleres de rap, DJ y arte, y con el Club de la Tarea para estudiantes durante todo el mes.",
+   "cuerpo": [
+    "La Casa de las Juventudes de Puerto Madryn reabre el 2 de enero y ofrecerá acceso gratuito a internet y computadoras, además de una propuesta de actividades para la temporada de verano.",
+    "El titular del área, Sandoval, adelantó que continuarán los populares talleres de rap, DJ y arte, elegidos sobre todo por adolescentes y jóvenes, aunque también abiertos a infancias y adultos. Destacó la importancia de sostener \"espacios seguros de participación activa, libres de humo y libres de alcohol\".",
+    "Durante todo enero funcionará además el Club de la Tarea, pensado para acompañar a estudiantes secundarios y universitarios que preparan materias y que a la vez sirve como lugar de encuentro y contención.",
+    "Sandoval atribuyó los resultados de 2026 al trabajo articulado con distintas secretarías, empresas, asociaciones civiles y referentes barriales, lo que permitió llevar las propuestas a distintos puntos de la ciudad."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
+   "origen": "https://cholilaonline.ar/2027/01/internet-y-pc-gratis-reabre-la-casa-de-las-juventudes-en-madryn.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429822/policiales/mar_del_plata_fallecio_tras_caer_por_el_acantilado",
-  "https://www.diariojornada.com.ar/429821/politica/milei_salio_en_vivo_tras_ano_nuevo_vaticino_menos_inflacion_en_2027",
-  "https://www.adnsur.com.ar/nam/muslos-de-pollo-con-arandanos--naranja-y-canela--agridulce-y-al-horno_a6b376c71d0c71e3ee591d89e",
-  "https://www.adnsur.com.ar/nam/como-hacer-una-torta-de-naranja-y-almendras-humeda-y-sin-harina_a6b376c77d0c71e3ee591d94e",
-  "https://www.opisantacruz.com.ar/2027/01/01/ignacio-torres-exigio-restablecer-la-pirotecnia-cero/",
-  "https://www.opisantacruz.com.ar/2027/01/01/fuerte-caida-del-movimiento-fronterizo-en-tierra-del-fuego-durante-diciembre/",
-  "https://www.elchubut.com.ar/espectaculos/2026-12-31-15-35-0-vinculan-a-pampita-con-un-brasileno",
-  "https://www.eldiarioweb.com/2027/01/milei-afirma-que-la-economia-crecera-en-2027/",
-  "https://www.eldiarioweb.com/2027/01/delfina-es-la-primera-bebe-de-2027-en-argentina/",
-  "https://canal12web.com/milei-hablo-en-el-inicio-de-2027-y-anticipo-menos-inflacion-y-crecimiento/",
-  "https://canal12web.com/identificaron-al-hombre-de-41-anos-que-murio-en-un-accidente-en-ruta-25/",
-  "https://cholilaonline.ar/2027/01/empresas-argentinas-en-2027-mas-sociedades-pero-menos-empleadores.html",
-  "https://cholilaonline.ar/2027/01/todavia-quedan-suenos-cumplir-mensaje-leandro-paredes-boca-debut-2027.html",
-  "https://cholilaonline.ar/2027/01/inflacion-2026-cerro-en-302-y-advierten-presiones-para-2027.html",
-  "https://cholilaonline.ar/2027/01/campana-solo-huellas-prohibido-registrarse-parques-nacionales-patagonia-verano-2027.html"
+  "https://www.opisantacruz.com.ar/2027/01/01/rio-grande-prorrogo-el-plan-de-regularizacion-tributaria-hasta-marzo/",
+  "https://www.elchubut.com.ar/espectaculos/2027-1-1-12-21-0-jimena-baron-llena-de-felicidad-al-empezar-el-2027-en-familia-despues-del-transplante",
+  "https://canal12web.com/que-tarjetas-de-credito-son-de-prisma-y-que-bancos-tomaron-medidas-tras-el-ciberataque/",
+  "https://cholilaonline.ar/2027/01/incendio-en-rawson-pirotecnia-barrio-490-sur.html",
+  "https://cholilaonline.ar/2027/01/tragedia-ruta-nacional-3-victima-vuelco-comodoro.html",
+  "https://cholilaonline.ar/2027/01/hospital-regional-comodoro-resonador-medianoche-fines-semana-pedir-turno.html"
  ]
 }
