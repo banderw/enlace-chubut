@@ -77,6 +77,35 @@
  ],
  "notas": [
   {
+   "id": "reyes-magos-bomberos-laprida-6-enero",
+   "fecha": "2026-12-31T22:06:59-03:00",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Los Reyes Magos visitarán el cuartel de Bomberos del barrio Laprida el 6 de enero",
+   "bajada": "El Destacamento N.º 4 de Bomberos Voluntarios de Comodoro organiza una jornada festiva y de prevención de incendios de pastizales.",
+   "cuerpo": [
+    "El miércoles 6 de enero, desde las 18, el Destacamento N.º 4 de Bomberos Voluntarios de Comodoro Rivadavia, ubicado en Jamaica 460, recibirá a los Reyes Magos. La propuesta invita a los vecinos a compartir una tarde junto a los Reyes y a los integrantes del cuerpo.",
+    "Además del festejo, durante la jornada se entregarán folletos con los números de emergencia y recomendaciones para prevenir incendios de pastizales."
+   ],
+   "arte": "humo",
+   "tema": "Bomberos"
+  },
+  {
+   "id": "solbus-colectivos-1-enero-comodoro",
+   "fecha": "2026-12-31T22:06:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: el 1° de enero los colectivos de SolBus circulan con frecuencia de domingo",
+   "bajada": "La Municipalidad informó que el viernes 1° de enero el servicio funcionará con programación dominical y con cambios en los horarios de inicio de la mañana.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Servicios Públicos y Control de Concesiones y la Subsecretaría de Transporte, informó que este viernes 1° de enero de 2027 el transporte público de SolBus funcionará con programación de día domingo.",
+    "El municipio difundió el detalle de los primeros servicios de cada línea, con salidas de ida y vuelta. Por ejemplo, la Línea 1 (Máximo Abásolo / Centro) sale desde Máximo Abásolo a las 7:49 y desde el Centro a las 8:16, mientras que la Línea 7 (Estadio Centenario / Laprida) parte a las 7:40 desde Estadio Centenario y a las 8:34 desde Laprida.",
+    "La Línea 15 (Terminal / Los Tres Pinos) sale desde la Terminal a las 7:40, y la Línea 14 (Terminal / 30 de Octubre) lo hace a las 8:48. El resto de los horarios de cada línea se puede consultar en la información oficial de la Municipalidad."
+   ],
+   "arte": "ciudad",
+   "tema": "Transporte urbano"
+  },
+  {
    "id": "clima-1-enero-2027-chubut",
    "fecha": "2026-12-31T21:06:43-03:00",
    "sec": "ultimas",
@@ -1327,38 +1356,6 @@
    ],
    "arte": "cancha",
    "tema": "Fútbol Federal A"
-  },
-  {
-   "id": "rawson-seis-vehiculos-nueva-flota",
-   "fecha": "2026-12-30T19:06:59-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "Rawson sumó seis vehículos para distintas áreas y prevé nuevas compras en 2027",
-   "bajada": "El intendente Damián Biss presentó la nueva flota y adelantó una segunda etapa de adquisiciones de camionetas y maquinaria vial para febrero o marzo.",
-   "cuerpo": [
-    "La Municipalidad de Rawson incorporó seis vehículos que serán destinados a las secretarías de Hacienda, Cultura, Ambiente y Obras Públicas, entre otras dependencias. El intendente Damián Biss participó este miércoles de la presentación y sostuvo que el orden económico de la gestión permite sumar recursos para el funcionamiento diario de las áreas.",
-    "La compra se suma al equipamiento que se había incorporado para Tránsito en octubre y noviembre. Biss recordó que en 2019 recibieron un parque vial pesado \"casi desguazado\" y afirmó que hoy toda la maquinaria está en uso y se recuperó el 100% del parque.",
-    "Para febrero o marzo está prevista una segunda etapa con unidades similares y dos camionetas pick-up. También proyectan comprar una oruga, una cargadora y un carretón para trasladar la maquinaria sin tener que hacerla circular por ruta hasta Playa Unión o la zona rural, lo que según el intendente ampliaría su vida útil.",
-    "El jefe comunal vinculó las compras con el ordenamiento económico del municipio y las definió como \"los primeros síntomas de recuperación\"."
-   ],
-   "arte": "ciudad",
-   "tema": "Rawson municipio"
-  },
-  {
-   "id": "radar-pecom-rada-tilly-sedimentos",
-   "fecha": "2026-12-30T18:06:52-03:00",
-   "sec": "cuenca",
-   "ciudad": "Rada Tilly",
-   "titulo": "Incendio de PECOM: la ONG RADAR pide ampliar los análisis en Rada Tilly y estudiar los sedimentos marinos",
-   "bajada": "A casi un mes del siniestro, la organización planteó dudas sobre qué químicos llegaron al mar y si los estudios cubren todas las sustancias.",
-   "cuerpo": [
-    "A casi un mes del incendio en la planta de PECOM y del escurrimiento hacia el arroyo La Mata y el mar, la ONG RADAR para el Desarrollo Sostenible planteó interrogantes sobre el alcance de los estudios que respaldaron la habilitación recreativa de la playa de Rada Tilly.",
-    "La organización valoró que bajaron los valores de hidrocarburos, pero advirtió que los parámetros analizados podrían no contemplar todas las sustancias involucradas. Pidió saber qué químicos había almacenados, si hay contaminantes en los sedimentos marinos y qué criterios técnicos aplicaron los organismos oficiales.",
-    "\"El debate no debe limitarse a si los últimos muestreos cumplen con los niveles guía de la normativa, sino a determinar si los estudios realizados alcanzan para caracterizar el riesgo real\", señaló RADAR en un documento difundido este miércoles.",
-    "La entidad recordó que PECOM comercializa bactericidas, inhibidores de corrosión, solventes, dispersantes y floculantes, y aclaró que identificarlos no implica asumir que todos llegaron al mar, sino reducir la incertidumbre para diseñar un monitoreo preciso."
-   ],
-   "arte": "playa",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

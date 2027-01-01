@@ -1,13 +1,39 @@
-{"notas": [
-{"id":"deporte-chubut-2026-balance-records","sec":"deportes","ciudad":"Provincia","tema":"Balance deportivo 2026","lugar":"lead",
-"titulo":"Un 2026 histórico para el deporte de Chubut: récord de 43 medallas en los Evita y subcampeonato en los EPADE",
-"bajada":"La delegación chubutense logró su mejor marca en los Juegos Nacionales Evita y se destacó en torneos nacionales e internacionales durante el año.",
-"cuerpo":["En los Juegos Nacionales Juveniles Evita, Chubut alcanzó un récord histórico de 43 preseas: 18 de oro, 11 de plata y 14 de bronce. El deporte convencional aportó 19 podios y el adaptado, otros 24.","Entre las figuras del año, el boxeador trelewense Salvador Wittenkamp fue campeón nacional en la categoría hasta 69 kilos. También sobresalieron Maia Monín y Valentino Bonelli en atletismo, Astrid Secchi Troncoso en canotaje, Guadalupe Miguelezzi Mussano, campeona argentina de gimnasia de trampolín, y Amparo Iralde Thierry, que junto a Lola Núñez ganó el título nacional de menores en pádel. Candela Velázquez se consagró campeona panamericana de canotaje.","En los Juegos EPADE, Chubut fue subcampeona general con 89 puntos y ganó los títulos de atletismo femenino y masculino y de handball femenino y masculino. Además, fue subcampeona en fútbol femenino, mountain bike masculino y vóley femenino.","El presidente de Chubut Deportes, Milton Reyes, sostuvo que \"los resultados son consecuencia de una planificación deportiva sostenida durante todo el año\"."],
-"foto":"chicos","arte":"cancha","origen":"https://cholilaonline.ar/2026/12/un-2026-historico-para-el-deporte-de-chubut-record-mundial-de-tobias-mario-43-medallas-en-los-evita-y-160-obras-del-plan-galina.html"},
-{"id":"clima-1-enero-2027-chubut","sec":"ultimas","ciudad":"Comodoro Rivadavia","tema":"Clima","lugar":"lado",
-"titulo":"Clima para el 1° de enero: día caluroso en Comodoro, con máxima de 27° y sin viento",
-"bajada":"El Servicio Meteorológico Nacional anticipa un viernes sin lluvias en la Cuenca, con más calor en Trelew y ráfagas en la costa.",
-"cuerpo":["Para el viernes 1° de enero, el SMN prevé en Comodoro Rivadavia y Rada Tilly un día parcialmente nublado que irá despejando, con mínima de 13° y máxima de 27°, sin viento ni lluvias.","En Esquel habrá una máxima de 26° y sin ráfagas. En Trelew se espera una máxima de 30°, con ráfagas del noreste de entre 42 y 59 km/h. En Puerto Madryn, la máxima será de 27°, con viento del noreste que llegará a entre 60 y 69 km/h por la noche.","Para el sábado 2 de enero, en Comodoro se anticipa probabilidad de chaparrones durante la madrugada y la mañana, con 16° y ráfagas del este de entre 51 y 59 km/h, y una mejora hacia la tarde con máxima de 25°."],
-"foto":"costa","arte":"ciudad","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://cholilaonline.ar/2026/12/27-grados-sin-viento-comodoro-rada-tilly-clima-1-enero-2027-chubut.html"}
-],
-"descartadas":["https://cholilaonline.ar/2026/12/vaca-muerta-2026-exportaciones-53-record-fracturas-empleo-rutas.html","https://cholilaonline.ar/2026/12/nacho-torres-exigio-comodoro-rivadavia-pirotecnia-cero-chubut.html"]}
+{
+ "notas": [
+  {
+   "id": "solbus-colectivos-1-enero-comodoro",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Transporte urbano",
+   "titulo": "Comodoro: el 1° de enero los colectivos de SolBus circulan con frecuencia de domingo",
+   "bajada": "La Municipalidad informó que el viernes 1° de enero el servicio funcionará con programación dominical y con cambios en los horarios de inicio de la mañana.",
+   "cuerpo": [
+    "La Municipalidad de Comodoro Rivadavia, a través de la Secretaría de Servicios Públicos y Control de Concesiones y la Subsecretaría de Transporte, informó que este viernes 1° de enero de 2027 el transporte público de SolBus funcionará con programación de día domingo.",
+    "El municipio difundió el detalle de los primeros servicios de cada línea, con salidas de ida y vuelta. Por ejemplo, la Línea 1 (Máximo Abásolo / Centro) sale desde Máximo Abásolo a las 7:49 y desde el Centro a las 8:16, mientras que la Línea 7 (Estadio Centenario / Laprida) parte a las 7:40 desde Estadio Centenario y a las 8:34 desde Laprida.",
+    "La Línea 15 (Terminal / Los Tres Pinos) sale desde la Terminal a las 7:40, y la Línea 14 (Terminal / 30 de Octubre) lo hace a las 8:48. El resto de los horarios de cada línea se puede consultar en la información oficial de la Municipalidad."
+   ],
+   "foto": "colectivo",
+   "arte": "ciudad",
+   "origen": "https://cholilaonline.ar/2026/12/colectivos-comodoro-rivadavia-1-enero-horarios-solbus-linea.html"
+  },
+  {
+   "id": "reyes-magos-bomberos-laprida-6-enero",
+   "sec": "cuenca",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Bomberos",
+   "titulo": "Los Reyes Magos visitarán el cuartel de Bomberos del barrio Laprida el 6 de enero",
+   "bajada": "El Destacamento N.º 4 de Bomberos Voluntarios de Comodoro organiza una jornada festiva y de prevención de incendios de pastizales.",
+   "cuerpo": [
+    "El miércoles 6 de enero, desde las 18, el Destacamento N.º 4 de Bomberos Voluntarios de Comodoro Rivadavia, ubicado en Jamaica 460, recibirá a los Reyes Magos. La propuesta invita a los vecinos a compartir una tarde junto a los Reyes y a los integrantes del cuerpo.",
+    "Además del festejo, durante la jornada se entregarán folletos con los números de emergencia y recomendaciones para prevenir incendios de pastizales."
+   ],
+   "foto": "bomberos",
+   "arte": "humo",
+   "origen": "https://cholilaonline.ar/2026/12/reyes-magos-cuartel-bomberos-laprida-dia-hora-prevencion-incendios.html"
+  }
+ ],
+ "descartadas": [
+  "https://cholilaonline.ar/2026/12/gustavo-fita-comodoro-rivadavia-2027-pidio-unidad-sigamos-construyendo-juntos.html",
+  "https://cholilaonline.ar/2026/12/ano-nuevo-balance-desafio-electoral-javier-milei-2027-cruzar-rubicon.html"
+ ]
+}
