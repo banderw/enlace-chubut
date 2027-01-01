@@ -1,68 +1,32 @@
 {
  "notas": [
   {
-   "id": "alerta-amarilla-tormentas-chubut-2-enero",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "tema": "Alerta por tormentas",
-   "lugar": "lead",
-   "titulo": "Alerta amarilla por tormentas para el sábado 2 de enero en varios sectores de Chubut",
-   "bajada": "El Servicio Meteorológico Nacional advirtió por lluvias intensas en períodos cortos, granizo, actividad eléctrica y ráfagas para la tarde del sábado.",
-   "cuerpo": [
-    "La Subsecretaría de Protección Ciudadana informó un alerta amarilla por tormentas que regirá en distintos puntos de la provincia durante la tarde del sábado 2 de enero de 2027, según el informe del Servicio Meteorológico Nacional.",
-    "Se esperan tormentas aisladas de intensidad variable, algunas localmente fuertes, con lluvias abundantes en lapsos breves, caída de granizo, intensa actividad eléctrica y ráfagas de viento. Los acumulados estimados van de 10 a 25 milímetros, aunque en algunos sectores podrían superarse.",
-    "La advertencia alcanza a Gastre, Paso de Indios, Telsen, Mártires, Gaiman, la Meseta y la Costa de Florentino Ameghino, Biedma y Rawson.",
-    "Ante cualquier emergencia, Protección Ciudadana recordó que está disponible la línea 0800-666-2447 para solicitar asistencia."
-   ],
-   "foto": null,
-   "arte": "noche",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "origen": "https://www.diariojornada.com.ar/429823/magazine/alerta_amarilla_por_tormentas_en_chubut"
-  },
-  {
-   "id": "madryn-primera-guardia-2027-hospital-isola",
-   "sec": "ultimas",
+   "id": "majestic-princess-llego-madryn-adelanto",
+   "sec": "turismo",
    "ciudad": "Puerto Madryn",
-   "tema": "Año Nuevo 2027",
-   "lugar": "lado",
-   "titulo": "Año Nuevo en Puerto Madryn: dos heridos con arma blanca y jóvenes intoxicados en la guardia del Ísola",
-   "bajada": "El hospital informó que no hubo quemados por pirotecnia durante los festejos ni nacimientos hasta el momento del parte.",
+   "tema": "Cruceros",
+   "titulo": "El Majestic Princess adelantó su llegada a Madryn y pasará la noche en el puerto",
+   "bajada": "El crucero amarró antes del mediodía con 5.117 personas a bordo, por el mal tiempo en Malvinas, y zarpará el sábado 2 de enero a las 15.",
    "cuerpo": [
-    "El Hospital Andrés Ísola de Puerto Madryn informó que la primera guardia de 2027 dejó dos pacientes con heridas de arma blanca, una en el abdomen y otra en el hombro. Según el parte oficial, ambos quedaron en observación y sin complicaciones.",
-    "La Unidad de Urgencias y Emergencias también atendió a varios jóvenes con cuadros de intoxicación alcohólica, entre ellos un paciente con una herida en el miembro inferior izquierdo asociada a ese cuadro.",
-    "Uno de los datos destacados del balance sanitario fue que no se registraron personas quemadas por pirotecnia durante los festejos. Además, hasta el momento de la difusión del parte, no se habían producido nacimientos en la primera jornada del año."
+    "El crucero Majestic Princess llegó a Puerto Madryn con 5.117 personas a bordo: 3.810 pasajeros y 1.307 tripulantes. Amarró minutos antes del mediodía en el Muelle Comandante Luis Piedra Buena, en su segunda recalada de la temporada de cruceros 2026/2027.",
+    "Su arribo estaba previsto para el 2 de enero, pero las condiciones meteorológicas adversas en las Islas Malvinas obligaron a modificar el itinerario. El buque, de 330 metros de eslora, permanecerá durante la noche y tiene prevista su partida para las 15 del sábado 2 de enero.",
+    "La estadía extendida permitirá que residentes y turistas observen la embarcación desde distintos sectores del frente costero y, según se destacó, representa una oportunidad adicional para el turismo y el comercio de la ciudad.",
+    "El Majestic Princess había iniciado el 22 de diciembre un viaje de 14 noches desde San Antonio, Chile. Después de su paso por Madryn seguirá hacia Montevideo y terminará la travesía el 5 de enero en Buenos Aires."
    ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://canal12web.com/ano-nuevo-en-puerto-madryn-dos-heridos-de-arma-blanca-y-jovenes-intoxicados/"
-  },
-  {
-   "id": "madryn-reabre-casa-de-las-juventudes",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Juventudes Madryn",
-   "lugar": "lado",
-   "titulo": "Reabre la Casa de las Juventudes de Puerto Madryn con internet y computadoras gratis",
-   "bajada": "El espacio vuelve a abrir el 2 de enero con talleres de rap, DJ y arte, y con el Club de la Tarea para estudiantes durante todo el mes.",
-   "cuerpo": [
-    "La Casa de las Juventudes de Puerto Madryn reabre el 2 de enero y ofrecerá acceso gratuito a internet y computadoras, además de una propuesta de actividades para la temporada de verano.",
-    "El titular del área, Sandoval, adelantó que continuarán los populares talleres de rap, DJ y arte, elegidos sobre todo por adolescentes y jóvenes, aunque también abiertos a infancias y adultos. Destacó la importancia de sostener \"espacios seguros de participación activa, libres de humo y libres de alcohol\".",
-    "Durante todo enero funcionará además el Club de la Tarea, pensado para acompañar a estudiantes secundarios y universitarios que preparan materias y que a la vez sirve como lugar de encuentro y contención.",
-    "Sandoval atribuyó los resultados de 2026 al trabajo articulado con distintas secretarías, empresas, asociaciones civiles y referentes barriales, lo que permitió llevar las propuestas a distintos puntos de la ciudad."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
-   "origen": "https://cholilaonline.ar/2027/01/internet-y-pc-gratis-reabre-la-casa-de-las-juventudes-en-madryn.html"
+   "foto": "puerto",
+   "arte": "mar",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.webp",
+   "origen": "https://canal12web.com/el-majestic-princess-llego-a-puerto-madryn-con-mas-de-5-100-personas/"
   }
  ],
  "descartadas": [
-  "https://www.opisantacruz.com.ar/2027/01/01/rio-grande-prorrogo-el-plan-de-regularizacion-tributaria-hasta-marzo/",
-  "https://www.elchubut.com.ar/espectaculos/2027-1-1-12-21-0-jimena-baron-llena-de-felicidad-al-empezar-el-2027-en-familia-despues-del-transplante",
-  "https://canal12web.com/que-tarjetas-de-credito-son-de-prisma-y-que-bancos-tomaron-medidas-tras-el-ciberataque/",
-  "https://cholilaonline.ar/2027/01/incendio-en-rawson-pirotecnia-barrio-490-sur.html",
-  "https://cholilaonline.ar/2027/01/tragedia-ruta-nacional-3-victima-vuelco-comodoro.html",
-  "https://cholilaonline.ar/2027/01/hospital-regional-comodoro-resonador-medianoche-fines-semana-pedir-turno.html"
+  "https://www.diariojornada.com.ar/429827/deportes/los_jugadores_que_no_seran_tenidos_en_cuenta_",
+  "https://www.diariojornada.com.ar/429825/deportes/marcone_renovo_su_contrato_con_independiente_hasta_diciembre",
+  "https://www.diariojornada.com.ar/429824/deportes/boca_enfrentara_a_messi_en_la_copa_argentina",
+  "https://www.elchubut.com.ar/espectaculos/2027-1-1-13-22-0-mirtha-legrand-empezo-el-ano-junto-a-adrian-suar-en-mar-del-plata",
+  "https://cholilaonline.ar/2027/01/show-de-drones-en-rawson-el-elsa-2027.html",
+  "https://cholilaonline.ar/2027/01/ano-nuevo-en-puerto-madryn-dos-heridos-de-arma-blanca-en-el-isola.html",
+  "https://cholilaonline.ar/2027/01/cuba-admite-que-fabricaba-drones-en-planta-atacada-por-ee-uu.html",
+  "https://cholilaonline.ar/2027/01/feriados-carnaval-2027-fin-semana-xxl-cuatro-dias-argentina-cobran-trabajen.html"
  ]
 }

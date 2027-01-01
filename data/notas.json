@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "majestic-princess-llego-madryn-adelanto",
+   "fecha": "2027-01-01T14:06:57-03:00",
+   "sec": "turismo",
+   "ciudad": "Puerto Madryn",
+   "titulo": "El Majestic Princess adelantó su llegada a Madryn y pasará la noche en el puerto",
+   "bajada": "El crucero amarró antes del mediodía con 5.117 personas a bordo, por el mal tiempo en Malvinas, y zarpará el sábado 2 de enero a las 15.",
+   "cuerpo": [
+    "El crucero Majestic Princess llegó a Puerto Madryn con 5.117 personas a bordo: 3.810 pasajeros y 1.307 tripulantes. Amarró minutos antes del mediodía en el Muelle Comandante Luis Piedra Buena, en su segunda recalada de la temporada de cruceros 2026/2027.",
+    "Su arribo estaba previsto para el 2 de enero, pero las condiciones meteorológicas adversas en las Islas Malvinas obligaron a modificar el itinerario. El buque, de 330 metros de eslora, permanecerá durante la noche y tiene prevista su partida para las 15 del sábado 2 de enero.",
+    "La estadía extendida permitirá que residentes y turistas observen la embarcación desde distintos sectores del frente costero y, según se destacó, representa una oportunidad adicional para el turismo y el comercio de la ciudad.",
+    "El Majestic Princess había iniciado el 22 de diciembre un viaje de 14 noches desde San Antonio, Chile. Después de su paso por Madryn seguirá hacia Montevideo y terminará la travesía el 5 de enero en Buenos Aires."
+   ],
+   "arte": "mar",
+   "tema": "Cruceros"
+  },
+  {
    "id": "madryn-reabre-casa-de-las-juventudes",
    "fecha": "2027-01-01T13:07:04-03:00",
    "sec": "ultimas",
@@ -1343,21 +1359,6 @@
    ],
    "arte": "humo",
    "tema": "Incendios"
-  },
-  {
-   "id": "pecom-cnv-amparo-chubut-cautelar-ambiental",
-   "fecha": "2026-12-30T23:06:58-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "PECOM informó a la CNV que fue notificada del amparo de Chubut y de una cautelar ambiental",
-   "bajada": "La empresa comunicó al mercado que se dictó una medida cautelar para la contención y reparación ambiental tras el incendio en su planta del Parque Industrial de Comodoro.",
-   "cuerpo": [
-    "PECOM le informó a la Comisión Nacional de Valores que fue notificada de un amparo presentado por la provincia del Chubut. En el expediente 230/2026 se dictó una medida cautelar orientada a que se adopten acciones de contención y reparación ambiental por los efectos del siniestro en su planta de Comodoro Rivadavia.",
-    "La compañía sostuvo que, desde el momento del incendio, viene ejecutando por iniciativa propia tareas de contención, mitigación y reparación ambiental, en coordinación con las autoridades. Según dijo, esas medidas \"coinciden en lo sustancial\" con las acciones que requiere la cautelar.",
-    "La nota del 30 de diciembre es la segunda presentación de PECOM ante el organismo regulador desde el hecho. La primera fue el 3 de diciembre, cuando informó que el fuego se había iniciado cerca de la medianoche en el predio del Parque Industrial y que las personas presentes habían sido evacuadas, sin heridos y con daños materiales."
-   ],
-   "arte": "humo",
-   "tema": "Incendio PECOM"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
