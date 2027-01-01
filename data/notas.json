@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "rawson-show-drones-ano-nuevo-el-elsa",
+   "fecha": "2027-01-01T12:06:38-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson recibió el 2027 con un show de 250 drones, fuegos lumínicos y baile popular en El Elsa",
+   "bajada": "La Municipalidad organizó una propuesta novedosa para la zona, que reunió a una multitud en la costa de Playa Unión.",
+   "cuerpo": [
+    "Rawson despidió el año con un espectáculo nuevo para la zona, organizado por la Municipalidad en el sector de El Elsa, en Playa Unión. La noche incluyó un show de drones, fuegos artificiales y un baile popular para cerrar la celebración.",
+    "Unos 250 drones formaron 19 figuras inspiradas en la flora y la fauna regional, con música de fondo, durante aproximadamente diez minutos.",
+    "Los fuegos artificiales fueron lumínicos, musicales e insonoros y se lanzaron desde el puente de acceso a Playa Magagna. Duraron entre 9 y 10 minutos y una multitud se acercó a disfrutarlos."
+   ],
+   "arte": "playa",
+   "tema": "Año Nuevo 2027"
+  },
+  {
    "id": "pirotecnia-ano-nuevo-chubut-2027",
    "fecha": "2027-01-01T11:06:55-03:00",
    "sec": "ultimas",
@@ -1343,21 +1358,6 @@
    ],
    "arte": "ciudad",
    "tema": "Adultos mayores"
-  },
-  {
-   "id": "audioguias-comodoro-barrios-historicos",
-   "fecha": "2026-12-30T21:07:16-03:00",
-   "sec": "turismo",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Comodoro lanzó audioguías gratuitas para recorrer seis barrios históricos",
-   "bajada": "Están disponibles en Spotify y YouTube y van desde el Km 0 hasta Diadema Argentina.",
-   "cuerpo": [
-    "Comodoro Turismo, de la Municipalidad de Comodoro Rivadavia, presentó el primer segmento completo de las audioguías oficiales de la ciudad, un recorrido sonoro por seis barrios históricos pensado para vecinos y visitantes.",
-    "El circuito comienza en el Km 0, en la ex estación ferroviaria, hoy Museo Ferroportuario, y sigue hacia el norte por los barrios Km 3, Km 5, Km 8, Km 20 (Astra) y Km 27 (Diadema Argentina). Todos fueron declarados por ordenanza Barrios con Encanto, por su patrimonio histórico.",
-    "Cada persona puede hacer el paseo a su ritmo: en vehículo, en bicicleta o caminando."
-   ],
-   "arte": "tren",
-   "tema": "Turismo Comodoro"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
