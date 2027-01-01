@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "joaquin-arbe-gano-san-silvestre-buenos-aires",
+   "fecha": "2027-01-01T03:06:33-03:00",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "titulo": "El chubutense Joaquín Arbe ganó la San Silvestre de Buenos Aires",
+   "bajada": "El atleta fue el gran protagonista de la 16.ª edición de la carrera, que reunió a 8.500 participantes el jueves 31 de diciembre.",
+   "cuerpo": [
+    "Joaquín Arbe, atleta de Chubut, se consagró ganador de la Carrera de San Silvestre, que tuvo su decimosexta edición en la Ciudad de Buenos Aires y reunió a unos 8.500 corredores en la mañana del jueves 31 de diciembre.",
+    "Con este triunfo, el chubutense sumó otro resultado destacado a su trayectoria y cerró el año deportivo con una victoria en una de las pruebas tradicionales del running argentino, que despide el año con una multitudinaria fiesta en las calles porteñas."
+   ],
+   "arte": "cancha",
+   "tema": "Atletismo",
+   "lugar": "lado"
+  },
+  {
+   "id": "treffinger-candidato-gobernador-sello-pich",
+   "fecha": "2027-01-01T03:06:32-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Treffinger será candidato a gobernador de Chubut con el sello del PICH",
+   "bajada": "El diputado nacional confirmó que competirá el 21 de marzo tras su ruptura con La Libertad Avanza, que intervino el partido en la provincia.",
+   "cuerpo": [
+    "El diputado nacional César Treffinger confirmó que será candidato a gobernador en las elecciones del 21 de marzo y que usará como sello electoral al Partido Independiente del Chubut (PICH). El anuncio lo hizo en un video difundido en sus redes por Año Nuevo, donde también habló de conversaciones con Maira Frías y con la legisladora provincial Andrea Toro, presidenta del PICH.",
+    "La decisión llega después de su ruptura con la conducción nacional de La Libertad Avanza, que intervino el distrito Chubut por 12 meses, designó como interventor al abogado Damián Torres y lo desplazó de la conducción partidaria. Treffinger llevó el conflicto a la Justicia Electoral y cuestionó la validez de la intervención.",
+    "El diputado sostuvo que las diferencias se profundizaron por el armado electoral y por un posible acercamiento con el gobernador Ignacio Torres. Según denunció, le ofrecieron una candidatura a senador nacional para que desistiera de competir por la Gobernación.",
+    "«Ese va a ser el sello alternativo que probablemente puedan encontrar como opción para la Gobernación de la provincia», expresó. Anticipó además que el armado incluirá candidatos a intendentes, concejales y legisladores provinciales, y una fórmula para gobernador y vicegobernador."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "reyes-magos-bomberos-laprida-6-enero",
    "fecha": "2026-12-31T22:06:59-03:00",
    "sec": "cuenca",
@@ -135,8 +167,7 @@
     "El presidente de Chubut Deportes, Milton Reyes, sostuvo que \"los resultados son consecuencia de una planificación deportiva sostenida durante todo el año\"."
    ],
    "arte": "cancha",
-   "tema": "Balance deportivo 2026",
-   "lugar": "lead"
+   "tema": "Balance deportivo 2026"
   },
   {
    "id": "fiestas-populares-verano-2027-chubut",
@@ -230,8 +261,7 @@
     "Según explicó, en estos tres años se mejoró la infraestructura, se avanzó con obras, se actualizó el marco normativo y se generaron condiciones para que las empresas puedan invertir."
    ],
    "arte": "ciudad",
-   "tema": "Parque Industrial Esquel",
-   "lugar": "lado"
+   "tema": "Parque Industrial Esquel"
   },
   {
    "id": "chubut-deportes-mar-y-valle-infraestructura",
@@ -1326,36 +1356,6 @@
    ],
    "arte": "cordillera",
    "tema": "Incendios forestales"
-  },
-  {
-   "id": "ruta-26-carteleria-ciclistas-rawson",
-   "fecha": "2026-12-30T19:07:01-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Habilitaron cartelería para ciclistas en la Ruta 26, camino al complejo Magagna",
-   "bajada": "La señalética, trabajada junto a la agrupación Pasión por el Ciclismo, busca reforzar la prevención vial en un sector muy transitado.",
-   "cuerpo": [
-    "Quedó habilitada este miércoles la nueva cartelería para ciclistas sobre la Ruta 26, en el camino al complejo Magagna, en Rawson. La iniciativa se impulsó junto a la agrupación Pasión por el Ciclismo y apunta a mejorar la seguridad de quienes usan la bicicleta para trasladarse al trabajo o para recreación.",
-    "Manuel \"Palito\" Tenorio, referente de la agrupación, contó que vienen trabajando \"hace más de 7 años\" con la cartelería y valoró el acompañamiento del municipio: \"Con esto evitamos muchos accidentes\". Hubo demoras administrativas por los plazos que fija la ordenanza, pero finalmente se concretó la colocación.",
-    "Tenorio adelantó que pedirán a las autoridades trabajos de nivelación con maquinaria en las márgenes de la ruta, para emparejar el terreno y facilitar el tránsito de bicicletas."
-   ],
-   "arte": "ruta",
-   "tema": "Seguridad vial"
-  },
-  {
-   "id": "brown-renovo-alan-silva-2027",
-   "fecha": "2026-12-30T19:07:00-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Guillermo Brown renovó a Alan Silva y empieza a armar el plantel 2027",
-   "bajada": "El jugador extendió su contrato hasta diciembre del próximo año y es la primera renovación del club para el Federal A.",
-   "cuerpo": [
-    "Guillermo Brown comenzó a definir el plantel para la temporada 2027 del Torneo Federal A con la continuidad de Alan Silva, quien extendió su contrato hasta diciembre del año próximo. Acumula 45 partidos y siete goles con la camiseta de La Banda.",
-    "Tras la finalización de la participación del equipo en el torneo 2026, a fines de septiembre, Silva había sido cedido a préstamo a J.J. Moreno para jugar el Torneo Regional Federal Amateur.",
-    "Brown regresaría a la competencia a mediados de marzo, por lo que dirigentes y cuerpo técnico tienen varios meses para armar el equipo. Además, el club cambió de proveedor de indumentaria: después de varios años con Coach Argentina, pasará a vestir la marca Hummel."
-   ],
-   "arte": "cancha",
-   "tema": "Fútbol Federal A"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
