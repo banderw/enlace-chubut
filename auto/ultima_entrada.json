@@ -1,97 +1,84 @@
 {
  "notas": [
   {
-   "id": "copa-challenger-futsal-gualjaina",
-   "sec": "deportes",
-   "ciudad": "Gualjaina",
-   "tema": "Fútbol chubutense",
-   "titulo": "Gualjaina tendrá la Copa Challenger de futsal con 2.400.000 pesos en premios",
-   "bajada": "El torneo se jugará el 6 y 7 de febrero de 2027. Hay lugar para 12 equipos y la inscripción cuesta 200.000 pesos por plantel.",
-   "cuerpo": [
-    "La Copa Challenger de futsal se disputará el sábado 6 y el domingo 7 de febrero de 2027 en Gualjaina. El certamen reparte 2.400.000 pesos en premios en efectivo para los mejores equipos.",
-    "La organización está a cargo de Andrés, Anthur y Matías Lara, junto a sus equipos Sin Palabras y Malvinas. Cuenta con el respaldo de la Dirección de Deporte y la Municipalidad de Gualjaina, y de Chubut Deportes.",
-    "El cupo máximo es de 12 equipos y ya hay anotados. La inscripción cuesta 200.000 pesos por equipo. El fin de semana coincide con el feriado largo de Carnaval, por lo que se espera movimiento de delegaciones y visitantes en la localidad.",
-    "Para consultas e inscripciones se pueden comunicar con Cocho (2945 414517), Arthur (2945 335075) o Maty (2945 606572)."
-   ],
-   "foto": "futbol",
-   "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2027-1-1-18-17-0-copa-challenger-de-gualjaina-2-400-000-de-pesos-en-juego-y-cupos-limitados"
-  },
-  {
-   "id": "camarones-escuela-tecnica-721-proyector",
-   "sec": "ultimas",
-   "ciudad": "Camarones",
-   "tema": "Educación",
-   "titulo": "Camarones: la Escuela Técnica N.º 721 recibió un proyector y una pantalla",
-   "bajada": "El equipamiento llegó por gestiones de la intendente Claudia Loyola ante Lotería del Chubut.",
-   "cuerpo": [
-    "La intendente de Camarones, Claudia Loyola, entregó un proyector y una pantalla a la Escuela Secundaria Técnica N.º 721. El equipo lo recibió el director, Gastón Anud.",
-    "El material se consiguió a partir de gestiones de la jefa comunal ante Lotería del Chubut. Permitirá sumar herramientas tecnológicas para las clases, las presentaciones y otras propuestas pedagógicas.",
-    "Desde el Municipio indicaron que seguirán trabajando junto a las instituciones educativas y los organismos provinciales para acompañar a las escuelas de la localidad."
-   ],
-   "foto": "escuela",
-   "arte": "escuela",
-   "origen": "https://www.elchubut.com.ar/regionales/2027-1-1-18-10-0-camarones-la-escuela-tecnica-n-721-recibio-un-proyector-y-una-pantalla"
-  },
-  {
-   "id": "playa-union-bandera-roja-prohibido-banarse",
+   "id": "materia-del-desarraigo-centro-cultural-rawson",
    "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Verano 2027",
-   "titulo": "Bandera roja en Playa Unión: está prohibido entrar al mar en todos los sectores",
-   "bajada": "Por la fuerte rompiente y la corriente hacia el norte, el servicio de guardavidas prohibió el baño en el balneario de Rawson.",
+   "tema": "Cultura",
+   "titulo": "Doce artistas chubutenses exhibirán «Materia del desarraigo» en el Centro Cultural Provincial",
+   "bajada": "La muestra colectiva, curada por Valentina Chichinale, abrirá el 8 de enero en Rawson y podrá visitarse hasta el 8 de febrero.",
    "cuerpo": [
-    "Playa Unión tiene bandera roja en todos sus sectores por las condiciones del mar. La medida prohíbe ingresar al agua y alcanza a vecinos y visitantes.",
-    "Los guardavidas explicaron que la combinación de una rompiente fuerte y elevada con una marcada deriva hacia el norte representa un riesgo alto para quienes intenten bañarse.",
-    "Pidieron respetar la señalización, seguir las indicaciones del personal y mantener a los niños lejos del agua mientras siga vigente la restricción, hasta que las condiciones permitan levantarla."
+    "La exposición colectiva «Materia del desarraigo» reúne las obras de doce artistas de distintas localidades de la provincia, con curaduría de Valentina Chichinale. Tras su primera presentación en la Casa del Chubut, en Buenos Aires, continúa su recorrido por el territorio provincial.",
+    "Llegará al Centro Cultural Provincial de Rawson el 8 de enero y permanecerá abierta hasta el 8 de febrero.",
+    "La muestra aborda el desarraigo desde distintos lenguajes y miradas: las obras ponen en diálogo paisajes, recuerdos y experiencias que quedan en las personas cuando se alejan de su lugar de origen, y exploran cómo esos territorios siguen formando parte de la identidad y la memoria.",
+    "En esta presentación se sumará además un recorrido sonoro especialmente curado, que permitirá acercarse a distintas geografías y sensibilidades de Chubut, desde la cordillera hasta el mar."
+   ],
+   "foto": "museo",
+   "arte": "escenario",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "origen": "https://www.diariojornada.com.ar/429843/espectaculos/doce_artistas_chubutenses_exhibiran_sus_obras_al_centro_cultural_provincial"
+  },
+  {
+   "id": "dos-policias-heridos-moto-trelew",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "tema": "Siniestros viales",
+   "titulo": "Trelew: dos policías motociclistas terminaron en el hospital tras chocar a fin de año",
+   "bajada": "Los choques ocurrieron en distintos puntos de la ciudad cuando terminaba 2026; ambos efectivos sufrieron traumatismos.",
+   "cuerpo": [
+    "Dos policías que circulaban en moto protagonizaron siniestros viales en Trelew durante los últimos días de 2026 y fueron trasladados al hospital con traumatismos de distinta magnitud.",
+    "El primero ocurrió la noche del 30 de diciembre en el acceso norte, a la altura de la avenida Eva Perón y Caritas. Una Gilera de 200 centímetros cúbicos de la Policía del Chubut y un Renault Clío circulaban en la misma dirección, de sur a norte, cuando colisionaron.",
+    "La moto era conducida por un empleado policial que estaba en servicio, haciendo patrullaje. Con el impacto cayó con fuerza al suelo y sufrió presuntos traumatismos en una pierna; fue llevado al hospital público."
+   ],
+   "foto": "accidente",
+   "arte": "ruta",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "origen": "https://www.elchubut.com.ar/policiales/2027-1-1-19-38-0-dos-policias-motociclistas-heridos-en-choques-al-final-del-ano-viejo"
+  },
+  {
+   "id": "aguas-abiertas-playa-union-2027",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "tema": "Aguas abiertas",
+   "titulo": "Aguas Abiertas 2027 en Playa Unión: la primera fecha será el 9 de enero",
+   "bajada": "El campeonato, organizado por Gabriel Radziviliuk y Valentina Vitale, tendrá tres fechas y la tradicional Travesía Magagna-Playa Unión.",
+   "cuerpo": [
+    "El Campeonato de Aguas Abiertas 2027 de Playa Unión está en cuenta regresiva. Fue presentado oficialmente el 23 de diciembre en el Auditorio de Chubut Deportes y tendrá tres fechas competitivas.",
+    "Según explicó la organización, la jornada inaugural será el sábado 9 de enero, con 1.500 metros para la categoría principal y 500 metros para menores. La segunda fecha se disputará el 23 de enero, sobre 1.800 metros.",
+    "Entre la segunda y la tercera jornada se programó además la tradicional Travesía Magagna-Playa Unión."
    ],
    "foto": "playa",
    "arte": "playa",
    "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
-   "origen": "https://cholilaonline.ar/2027/01/prohiben-entrar-mar-playa-union-bandera-roja-corriente-norte-alerta-chicos.html"
+   "origen": "https://www.elchubut.com.ar/nota/2027-1-1-16-33-0-cuenta-regresiva-para-el-inicio-del-campeonato-de-aguas-abiertas"
   },
   {
-   "id": "incendio-techo-quirno-costa-comodoro",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendios Comodoro",
-   "titulo": "Comodoro: se incendió el techo de una casa en Quirno Costa en la madrugada de Año Nuevo",
-   "bajada": "Bomberos Voluntarios apagaron el fuego y no hubo heridos.",
+   "id": "rada-tilly-estacionamiento-medido-2027",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "tema": "Rada Tilly",
+   "titulo": "Rada Tilly: rige el estacionamiento medido en la playa hasta el 15 de marzo",
+   "bajada": "Funciona todos los días de 13 a 20, con tarifa de $2.600 la hora y $10.400 el día completo.",
    "cuerpo": [
-    "Un incendio afectó el techo de una vivienda de la calle Dr. Federicci al 250, en el barrio Quirno Costa, alrededor de las 5:37 de este 1 de enero. Intervinieron la Policía y Bomberos Voluntarios.",
-    "La propietaria, una mujer de 37 años, dijo que presumía que el fuego pudo originarse por un cortocircuito, aunque eso no fue confirmado oficialmente.",
-    "Una dotación de Bomberos a cargo del cabo primero Rosas realizó las tareas de enfriamiento y extinción. Según el parte policial, no hubo personas lesionadas."
+    "Desde el viernes 1 de enero rige en la zona de playa de Rada Tilly el estacionamiento medido, todos los días de 13 a 20 y hasta el 15 de marzo. La hora cuesta $2.600 y el día completo, $10.400; los residentes tienen un 50 % de descuento.",
+    "El área alcanzada comprende las avenidas Armada República Argentina y Comandante Luis Piedrabuena, además de las calles transversales que las conectan.",
+    "Los frentistas que viven dentro del sector no pagan, siempre que hagan la gestión en el Portal Ciudadano y mantengan regularizada la patente del vehículo.",
+    "El pago puede hacerse en la web del Municipio, desde la aplicación, en el tráiler de la bajada 10 o con el personal que recorre la zona. Para consultas, la línea es el (0297) 501 0467."
    ],
-   "foto": "bomberos",
-   "arte": "humo",
-   "origen": "https://cholilaonline.ar/2027/01/incendio-techo-casa-comodoro-ano-nuevo-sin-heridos.html"
-  },
-  {
-   "id": "eclipse-anular-6-febrero-2027-chubut",
-   "sec": "ultimas",
-   "ciudad": "Esquel",
-   "tema": "Eclipse 2027",
-   "titulo": "Eclipse anular del 6 de febrero: Esquel, Trevelin y Gualjaina, en el mejor punto para verlo",
-   "bajada": "La franja del \"anillo de fuego\" cruza Chubut de oeste a este. En Esquel la fase anular durará unos 7 minutos y 30 segundos.",
-   "cuerpo": [
-    "El sábado 6 de febrero de 2027 habrá un eclipse solar anular que cruzará el sur de Chile y la Argentina. La franja de anularidad ingresa por la cordillera chubutense y atraviesa la provincia de oeste a este. Incluye a Esquel, Trevelin, Gualjaina, El Maitén, Tecka, Telsen y Gobernador Costa.",
-    "En Esquel el eclipse empezará a las 10:23, el máximo será a las 11:56 y la fase anular irá de 11:52 a 12:00, con 7 minutos y 30 segundos de duración. Trevelin y Gualjaina también están sobre la línea central. En El Maitén el anillo se verá unos 5,6 minutos, en Gobernador Costa 3 minutos y 25 segundos, y en Telsen 6 minutos y 36 segundos.",
-    "En Comodoro Rivadavia, Trelew, Rawson y Puerto Madryn el eclipse será parcial, sin anillo: el Sol quedará cubierto cerca de un 79% en Comodoro y un 85% en Trelew y Madryn.",
-    "Según los cálculos difundidos por la Universidad Nacional de La Plata, Esquel y Trevelin están entre los mejores lugares del mundo para verlo. Se recomienda proteger la vista con filtros adecuados."
-   ],
-   "foto": "eclipse",
-   "arte": "cordillera",
-   "origen": "https://cholilaonline.ar/2027/01/eclipse-anillo-de-fuego-2027-chubut-esquel-trevelin-gualjaina-7-minutos.html"
+   "foto": "playa",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "origen": "https://cholilaonline.ar/2027/01/rada-tilly-cobro-playa-15-marzo-10400-dia-quienes-no-pagan.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429841/deportes/independiente_cumplio_122_anos_su_fundacion_y_su_historia",
-  "https://www.diariojornada.com.ar/429837/deportes/murio_arthur_sales_goleador_del_mamelodi_sundowns_a_los_24_anos",
-  "https://www.diariojornada.com.ar/429842/deportes/el_duro_entrenamiento_de_colapinto_para_terminar_el_2026",
-  "https://www.diariojornada.com.ar/429839/deportes/manchester_united_evaluaria_pagar_la_clausula_de_us_20_millones_por_leonel_flores",
-  "https://www.elchubut.com.ar/nota/2027-1-1-17-21-0-murio-arthur-sales-subcampeon-intercontinental-con-mamelodi-sundowns",
-  "https://www.elchubut.com.ar/nota/2027-1-1-17-2-0-cuatro-jugadores-de-boca-integran-el-equipo-ideal-de-america-2026",
-  "https://canal12web.com/torres-destaco-los-avances-de-chubut-en-2026-y-aseguro-que-la-provincia-le-debe-cero-pesos-a-nacion/",
-  "https://cholilaonline.ar/2027/01/arbitros-fifa-2027-afa-jueces-principales-mundial-femenino-adios-belatti.html"
+  "https://www.diariojornada.com.ar/429827/deportes/los_jugadores_que_no_seran_tenidos_en_cuenta",
+  "https://www.diariojornada.com.ar/429844/deportes/asi_recibieron_el_2027_los_jugadores_de_la_seleccion_argentina",
+  "https://www.adnsur.com.ar/turismo/feriados-de-carnaval-2027-en-argentina--cuando-caen-y-cuantos-dias-tendra-el-fin-de-semana-largo_a6b37c2afd0c71e3ee59cb1f7",
+  "https://www.elchubut.com.ar/regionales/2027-1-1-16-47-0-chubut-invita-a-disfrutar-un-verano-con-experiencias-en-toda-la-provincia",
+  "https://www.elchubut.com.ar/nota/2027-1-1-16-7-0-franco-colapinto-despidio-el-ano-con-un-exigente-desafio-en-bici",
+  "https://cholilaonline.ar/2027/01/camarones-gaston-anud-proyector-pantalla-escuela-tecnica-721.html",
+  "https://cholilaonline.ar/2027/01/madrugada-ano-nuevo-comodoro-bomberos-foco-calle-los-alerces-prospero-palazzo.html",
+  "https://cholilaonline.ar/2027/01/el-peso-argentino-rinde-hasta-29-mas-en-el-exterior-en-este-verano.html"
  ]
 }

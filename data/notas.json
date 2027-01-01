@@ -77,6 +77,68 @@
  ],
  "notas": [
   {
+   "id": "rada-tilly-estacionamiento-medido-2027",
+   "fecha": "2027-01-01T20:06:55-03:00",
+   "sec": "cuenca",
+   "ciudad": "Rada Tilly",
+   "titulo": "Rada Tilly: rige el estacionamiento medido en la playa hasta el 15 de marzo",
+   "bajada": "Funciona todos los días de 13 a 20, con tarifa de $2.600 la hora y $10.400 el día completo.",
+   "cuerpo": [
+    "Desde el viernes 1 de enero rige en la zona de playa de Rada Tilly el estacionamiento medido, todos los días de 13 a 20 y hasta el 15 de marzo. La hora cuesta $2.600 y el día completo, $10.400; los residentes tienen un 50 % de descuento.",
+    "El área alcanzada comprende las avenidas Armada República Argentina y Comandante Luis Piedrabuena, además de las calles transversales que las conectan.",
+    "Los frentistas que viven dentro del sector no pagan, siempre que hagan la gestión en el Portal Ciudadano y mantengan regularizada la patente del vehículo.",
+    "El pago puede hacerse en la web del Municipio, desde la aplicación, en el tráiler de la bajada 10 o con el personal que recorre la zona. Para consultas, la línea es el (0297) 501 0467."
+   ],
+   "arte": "playa",
+   "tema": "Rada Tilly"
+  },
+  {
+   "id": "aguas-abiertas-playa-union-2027",
+   "fecha": "2027-01-01T20:06:54-03:00",
+   "sec": "deportes",
+   "ciudad": "Rawson",
+   "titulo": "Aguas Abiertas 2027 en Playa Unión: la primera fecha será el 9 de enero",
+   "bajada": "El campeonato, organizado por Gabriel Radziviliuk y Valentina Vitale, tendrá tres fechas y la tradicional Travesía Magagna-Playa Unión.",
+   "cuerpo": [
+    "El Campeonato de Aguas Abiertas 2027 de Playa Unión está en cuenta regresiva. Fue presentado oficialmente el 23 de diciembre en el Auditorio de Chubut Deportes y tendrá tres fechas competitivas.",
+    "Según explicó la organización, la jornada inaugural será el sábado 9 de enero, con 1.500 metros para la categoría principal y 500 metros para menores. La segunda fecha se disputará el 23 de enero, sobre 1.800 metros.",
+    "Entre la segunda y la tercera jornada se programó además la tradicional Travesía Magagna-Playa Unión."
+   ],
+   "arte": "playa",
+   "tema": "Aguas abiertas"
+  },
+  {
+   "id": "dos-policias-heridos-moto-trelew",
+   "fecha": "2027-01-01T20:06:53-03:00",
+   "sec": "policiales",
+   "ciudad": "Trelew",
+   "titulo": "Trelew: dos policías motociclistas terminaron en el hospital tras chocar a fin de año",
+   "bajada": "Los choques ocurrieron en distintos puntos de la ciudad cuando terminaba 2026; ambos efectivos sufrieron traumatismos.",
+   "cuerpo": [
+    "Dos policías que circulaban en moto protagonizaron siniestros viales en Trelew durante los últimos días de 2026 y fueron trasladados al hospital con traumatismos de distinta magnitud.",
+    "El primero ocurrió la noche del 30 de diciembre en el acceso norte, a la altura de la avenida Eva Perón y Caritas. Una Gilera de 200 centímetros cúbicos de la Policía del Chubut y un Renault Clío circulaban en la misma dirección, de sur a norte, cuando colisionaron.",
+    "La moto era conducida por un empleado policial que estaba en servicio, haciendo patrullaje. Con el impacto cayó con fuerza al suelo y sufrió presuntos traumatismos en una pierna; fue llevado al hospital público."
+   ],
+   "arte": "ruta",
+   "tema": "Siniestros viales"
+  },
+  {
+   "id": "materia-del-desarraigo-centro-cultural-rawson",
+   "fecha": "2027-01-01T20:06:52-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Doce artistas chubutenses exhibirán «Materia del desarraigo» en el Centro Cultural Provincial",
+   "bajada": "La muestra colectiva, curada por Valentina Chichinale, abrirá el 8 de enero en Rawson y podrá visitarse hasta el 8 de febrero.",
+   "cuerpo": [
+    "La exposición colectiva «Materia del desarraigo» reúne las obras de doce artistas de distintas localidades de la provincia, con curaduría de Valentina Chichinale. Tras su primera presentación en la Casa del Chubut, en Buenos Aires, continúa su recorrido por el territorio provincial.",
+    "Llegará al Centro Cultural Provincial de Rawson el 8 de enero y permanecerá abierta hasta el 8 de febrero.",
+    "La muestra aborda el desarraigo desde distintos lenguajes y miradas: las obras ponen en diálogo paisajes, recuerdos y experiencias que quedan en las personas cuando se alejan de su lugar de origen, y exploran cómo esos territorios siguen formando parte de la identidad y la memoria.",
+    "En esta presentación se sumará además un recorrido sonoro especialmente curado, que permitirá acercarse a distintas geografías y sensibilidades de Chubut, desde la cordillera hasta el mar."
+   ],
+   "arte": "escenario",
+   "tema": "Cultura"
+  },
+  {
    "id": "eclipse-anular-6-febrero-2027-chubut",
    "fecha": "2027-01-01T19:07:02-03:00",
    "sec": "ultimas",
@@ -1302,65 +1364,6 @@
    ],
    "arte": "ruta",
    "tema": "Año Nuevo"
-  },
-  {
-   "id": "laesprella-seleccion-beach-sprint",
-   "fecha": "2026-12-31T08:06:22-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Un remero de Bigornia de Rawson fue convocado al seleccionado argentino de beach sprint",
-   "bajada": "Andrés Laesprella integrará las evaluaciones en Mar del Plata, en enero y febrero, para buscar un lugar en los Juegos Suramericanos de Playa.",
-   "cuerpo": [
-    "Andrés Laesprella, del Bigornia Club de Rawson, fue convocado por la Asociación Argentina de Remeros Aficionados al proceso de conformación del equipo senior de beach sprint. Reunirá a los semifinalistas de las tres categorías senior, que tendrán concentraciones y evaluaciones en Mar del Plata durante enero y febrero.",
-    "El objetivo es definir los cuatro representantes para los Juegos Suramericanos de Playa, que se disputarán en marzo en Iquique, Chile. La convocatoria llegó tras su actuación en el Campeonato Nacional de Coast Beach Sprint, jugado el 19 y 20 de diciembre en el Club Náutico Mar del Plata, donde fue cuarto entre 16 participantes en la final senior A de 250 metros.",
-    "Laesprella nació en Colombia pero vive desde muy chico en Rawson y hace 21 años que rema en Bigornia. Como siempre representó a Colombia y hace más de un año que no integra esa selección, se le abrió la posibilidad de vestir la celeste y blanca. Además, ganó en varias ocasiones la Regata Internacional de la Vendimia, en Mendoza, incluida la edición 2026."
-   ],
-   "arte": "mar",
-   "tema": "Remo"
-  },
-  {
-   "id": "deportivo-roca-presento-walter-dencor",
-   "fecha": "2026-12-31T08:06:21-03:00",
-   "sec": "deportes",
-   "ciudad": "Rawson",
-   "titulo": "Deportivo Roca de Rawson presentó a Walter Dencor como entrenador para 2027",
-   "bajada": "El técnico, tres veces campeón de la Liga del Valle, dirigirá al plantel superior en la próxima temporada. Llega tras su ciclo en Independiente de Trelew.",
-   "cuerpo": [
-    "El Club Social y Deportivo Roca de Rawson presentó oficialmente a Walter Dencor como nuevo entrenador de su plantel superior de cara a la temporada 2027 de la Liga de Fútbol Valle del Chubut. La conferencia de prensa estuvo encabezada por el presidente de la institución, Diego Soler, junto a otros dirigentes y al flamante técnico.",
-    "El cuerpo técnico se completa con Patricio Brezzo en la preparación física, Carlos Casanova como ayudante de campo y entrenador de la Reserva, Diego Nazareno Soler como asistente de ese equipo y Valeria Campos como psicóloga deportiva.",
-    "Dencor viene de un largo paso por Independiente de Trelew, con el que ganó el Clausura 2023, y antes dirigió a Germinal, con el que fue campeón de los torneos Apertura 2019 y 2021. En la última temporada, Deportivo Roca jugó el Apertura y el Clausura de la Liga del Valle y el Clasificatorio Provincial, donde fue finalista, y debutó en el Torneo Regional Federal Amateur."
-   ],
-   "arte": "cancha",
-   "tema": "Liga del Valle"
-  },
-  {
-   "id": "trelew-camara-nocturna-delivery-drogas",
-   "fecha": "2026-12-31T08:06:20-03:00",
-   "sec": "policiales",
-   "ciudad": "Trelew",
-   "titulo": "Trelew: una cámara con visión nocturna detectó una venta de drogas desde un auto",
-   "bajada": "Operadores del Módulo Espejo advirtieron movimientos sospechosos cerca de las 2:30 y alertaron a la Policía, que interceptó el vehículo y secuestró la droga.",
-   "cuerpo": [
-    "Un video difundido en las últimas horas muestra cómo el sistema de videovigilancia de Trelew, con cámaras de visión nocturna, permitió detectar una venta de drogas «tipo delivery» en las calles Edwin Roberts y Lezana Norte.",
-    "Cerca de las 2:30, los operadores del Módulo Espejo notaron movimientos sospechosos entre dos personas y un vehículo. Siguieron el rodado a través de las cámaras y dieron aviso al personal policial.",
-    "Los efectivos interceptaron el auto, secuestraron la droga y detuvieron a los involucrados momentos después. El caso mostró, según se destacó, la utilidad de la tecnología nocturna combinada con el trabajo coordinado entre operadores y policías para dar una respuesta en tiempo real."
-   ],
-   "arte": "noche",
-   "tema": "Videovigilancia"
-  },
-  {
-   "id": "bicisenda-capitan-murga-trelew-bancos",
-   "fecha": "2026-12-31T07:06:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Colocan bancos y puntos de hidratación en la bicisenda de la calle Capitán Murga, en Trelew",
-   "bajada": "Se avanza con la marcación, la pintura y la instalación de bancos de descanso en un sector muy transitado por quienes salen a caminar o a andar en bicicleta.",
-   "cuerpo": [
-    "En la calle Capitán Murga de Trelew se trabaja en la bicisenda: hay tareas de marcación y pintura, y se colocaron bancos de descanso con puntos de hidratación para quienes la recorren.",
-    "La arteria, que ahora es la avenida Capitán Murga, tiene mucha circulación de vehículos porque une el casco urbano con el sector de chacras. A eso se suman las personas que caminan o se desplazan por la bicisenda para mejorar su estado físico, en un espacio muy elegido por las familias de la ciudad."
-   ],
-   "arte": "ruta",
-   "tema": "Obras en Trelew"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
