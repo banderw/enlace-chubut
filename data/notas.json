@@ -77,6 +77,84 @@
  ],
  "notas": [
   {
+   "id": "rawson-noche-caribena-anfiteatro-playa-union",
+   "fecha": "2027-01-01T17:06:58-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Playa Unión: Noche Caribeña el sábado y artistas locales el domingo en el anfiteatro",
+   "bajada": "La programación de verano de Rawson sigue este fin de semana con entrada libre y gratuita.",
+   "cuerpo": [
+    "El anfiteatro de Playa Unión tendrá dos jornadas culturales este fin de semana dentro de la programación de verano del municipio de Rawson. El secretario de Educación, Cultura y Recreación, Daniel Tamame, invitó a vecinos, turistas y veraneantes a participar.",
+    "El sábado 2 de enero, desde las 20:30, será la Noche Caribeña, con salsa, bachata, mini clases y baile. Participarán Verónica Oro, Power Bachetero de Moro, Ema Aguirre y Milton Tomaso, y después habrá música a cargo de DJ Daro, DJ Chino TW y Gisse DJ.",
+    "El domingo 3, desde las 20, subirán al escenario el Ballet Déjame Soñar, La Voz de Gaby, 3ra Dimensión y Piel Sureña. Las dos noches son con entrada libre y gratuita."
+   ],
+   "arte": "escenario",
+   "tema": "Verano 2027"
+  },
+  {
+   "id": "madryn-vuelco-ruta-3-neumatico",
+   "fecha": "2027-01-01T17:06:57-03:00",
+   "sec": "policiales",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Puerto Madryn: un hombre volcó en la Ruta 3 tras reventar un neumático y no tuvo lesiones",
+   "bajada": "El accidente ocurrió a 18 kilómetros de la ciudad, cuando viajaba desde Trelew. Fue revisado en el hospital.",
+   "cuerpo": [
+    "Un hombre de 55 años volcó en la Ruta Nacional 3, a unos 18 kilómetros al sur de Puerto Madryn, después de que reventara un neumático delantero de su Renault Sandero Stepway. Ocurrió alrededor de las 9:20 de este viernes, cuando circulaba desde Trelew.",
+    "El Centro de Monitoreo advirtió el hecho y avisó a la Policía. En el lugar, personal de la Comisaría Cuarta encontró el auto apoyado sobre un lateral y al conductor fuera del vehículo. Al principio dijo estar bien, pero luego sintió dolores en la espalda.",
+    "Como una ambulancia del hospital no pudo acercarse por otras emergencias, fue trasladado en un móvil policial. Según el informe médico, no presentaba lesiones internas ni externas. Tomó intervención el fiscal de turno, Blas Pachi, y no se dispusieron otras medidas porque no hubo más vehículos ni personas involucradas."
+   ],
+   "arte": "ruta",
+   "tema": "Accidentes viales"
+  },
+  {
+   "id": "provech-nicanor-rodriguez-candidato-trelew",
+   "fecha": "2027-01-01T17:06:56-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "El PROVECH presentó a Nicanor Rodríguez como candidato a intendente de Trelew",
+   "bajada": "Se incorpora al espacio vecinalista y firmó la documentación de aceptación de cargos junto al presidente del partido.",
+   "cuerpo": [
+    "La Mesa Política del PROVECH (Proyección Vecinal del Chubut) recibió oficialmente a Nicanor Rodríguez, quien se suma al espacio del vecinalismo y asume el desafío de ser candidato a intendente de Trelew.",
+    "El presidente del partido, Fabián Silva, lo definió como un candidato joven y nuevo en la política, hijo de inmigrantes. Durante el encuentro, Silva, la apoderada Ruth Segundo y Rodríguez firmaron los acuerdos y la documentación de aceptación de cargos.",
+    "Desde el partido indicaron que arman candidaturas a intendente, concejales, diputados provinciales y presidentes comunales en 15 localidades del Chubut."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "torres-balance-2026-plan-galina-doble-trocha",
+   "fecha": "2027-01-01T17:06:55-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Torres repasó los hitos de 2026: Plan Galina, deuda cancelada con Nación y doble trocha",
+   "bajada": "El gobernador destacó el ordenamiento de las cuentas públicas como punto de partida para recuperar la capacidad de inversión de la provincia.",
+   "cuerpo": [
+    "El gobernador Ignacio Torres hizo un balance de los principales logros de 2026, un año marcado, según señaló, por la consolidación del Plan de Obra Pública Gobernador Galina, la cancelación de la deuda con el Gobierno nacional y las políticas de promoción de inversiones. “Cuando las cosas se hacen bien, Chubut tiene todo para salir adelante y liderar el futuro”, afirmó.",
+    "Entre los hitos mencionó el nuevo acueducto y el pluvial con descarga al mar en Comodoro Rivadavia, la Presa Nacimiento del Río Senguer, la repotenciación del Gasoducto Cordillerano Patagónico, la reparación de la Ruta Nacional 40 y el plan de 700 viviendas.",
+    "Sobre la doble trocha entre Trelew y Puerto Madryn, dijo que se trata de una obra emblemática que quedó inconclusa durante años: “Después de dieciocho años esa doble trocha va a ser una realidad y lo hicimos en el marco de un acuerdo de compensación de deuda”.",
+    "Torres agregó que el orden de las cuentas públicas cambió la forma de administrar los recursos: “El contribuyente ve dónde está la plata”."
+   ],
+   "arte": "ciudad",
+   "gacetilla": true,
+   "tema": "Gobierno de Torres"
+  },
+  {
+   "id": "sarna-ovina-alerta-prorrogada-2027",
+   "fecha": "2027-01-01T17:06:54-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Chubut mantiene la alerta sanitaria por sarna ovina hasta el 31 de diciembre de 2027",
+   "bajada": "El SENASA prorrogó por un año la medida transitoria, ante la disminución de los focos detectados. Hay casos en ocho departamentos de la provincia.",
+   "cuerpo": [
+    "La Comisión Provincial de Sanidad Animal (COPROSA), que integran la Federación de Sociedades Rurales, el INTA, el SENASA, el Colegio Médico Veterinario y el Gobierno del Chubut, repasó las acciones de 2026 tras la decisión del SENASA de extender la alerta sanitaria hasta el 31 de diciembre de 2027.",
+    "Según se informó, las medidas permitieron revertir la tendencia creciente de los focos. Hoy hay casos en Gaiman, Paso de Indios, Mártires, Gastre, Tehuelches, Cushamen, Languiñeo y Telsen, y todos fueron tratados o tienen programas de tratamiento, cuya ejecución depende del manejo productivo y del clima.",
+    "En Cushamen y el norte de Languiñeo se definió una estrategia de abordaje integral de los establecimientos, con un aporte económico a la Comuna Rural de Cushamen para las tareas previstas en enero de 2027. Además, se incorporaron diez auxiliares veterinarios y una comisión de servicio, y sigue funcionando el Banco de Antisárnicos para pequeños productores.",
+    "El objetivo es recuperar el estatus de provincia libre de sarna ovina y preservar el de los departamentos no afectados."
+   ],
+   "arte": "meseta",
+   "tema": "Sarna ovina"
+  },
+  {
    "id": "esquel-motorhome-robado-demorado",
    "fecha": "2027-01-01T16:06:55-03:00",
    "sec": "policiales",
@@ -1281,86 +1359,6 @@
    ],
    "arte": "escenario",
    "tema": "Cultura"
-  },
-  {
-   "id": "merino-cena-excombatientes-malvinas-trelew-2",
-   "fecha": "2026-12-31T03:06:59-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Merino despidió el año con los excombatientes de Malvinas de Trelew",
-   "bajada": "El intendente compartió una cena en la sede del Centro de Ex Soldados Combatientes y ratificó su compromiso con los veteranos de cara al 45.º aniversario de la guerra.",
-   "cuerpo": [
-    "El intendente de Trelew, Gerardo Merino, junto al coordinador general de Relaciones Institucionales, Leandro Ferrario, compartió el martes una cena de fin de año con integrantes del Centro de Ex Soldados Combatientes en Malvinas, en su sede de pasaje Chubut 255. Hicieron un balance del año, hablaron de las expectativas para 2027 y brindaron.",
-    "Merino agradeció el vínculo construido durante los tres años de gestión y aseguró que su compromiso con la causa trasciende su función: «Esto no lo hago por ser intendente, sino que lo hago por un sentimiento propio, por lo vivido, por el país y por ustedes». Sobre el aniversario del año próximo, afirmó: «El año que viene se vienen los 45 años, es una fecha importante, y ustedes en mi gestión son prioridad».",
-    "Del lado de los veteranos, el excombatiente José Luis Roldán agradeció en nombre de sus compañeros la predisposición del intendente y de su equipo, y valoró el respaldo recibido tanto para la sede como para el predio que posee el centro."
-   ],
-   "arte": "ciudad",
-   "tema": "Malvinas"
-  },
-  {
-   "id": "pecom-entidades-piden-informacion-impacto",
-   "fecha": "2026-12-31T03:06:58-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Entidades de Comodoro y Rada Tilly piden información oficial sobre el impacto del incendio en PECOM",
-   "bajada": "A casi un mes del siniestro en la planta de productos químicos, instituciones del comercio, la producción, el turismo y la ingeniería reclamaron datos verificables sobre sus consecuencias ambientales, sanitarias y económicas.",
-   "cuerpo": [
-    "Tras una reunión de trabajo realizada el martes, distintas organizaciones de Comodoro Rivadavia y Rada Tilly formalizaron un pedido de precisiones sobre el alcance del incendio en la planta de PECOM. Coincidieron en que hace falta información oficial, estudios técnicos y resultados verificables.",
-    "El planteo reúne a las cámaras de Comercio y de Empresas del Golfo San Jorge, a la Sociedad Rural, a entidades hoteleras, gastronómicas y de agencias de viajes, a colegios profesionales de arquitectos e ingenieros, a la asociación Transición Energética Sostenible y a un grupo de investigación de la facultad de Ciencias Económicas.",
-    "Uno de los ejes es la identificación de las sustancias involucradas: piden conocer qué productos se vieron afectados, sus fichas de seguridad, las cantidades estimadas y la trazabilidad de las muestras, además del destino de los barros y líquidos generados durante la extinción.",
-    "En el plano ambiental reclamaron precisiones sobre los estudios en el agua de mar, con sus métodos, profundidades y puntos de muestreo, y los resultados de los análisis de suelo, sedimentos y de flora y fauna marina."
-   ],
-   "arte": "humo",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "anses-haberes-enero-2027",
-   "fecha": "2026-12-31T02:06:54-03:00",
-   "sec": "nacionales",
-   "ciudad": "Provincia",
-   "titulo": "Anses fijó los haberes de enero de 2027: la jubilación mínima será de $460.694",
-   "bajada": "La máxima llegará a $3.100.037 y la PUAM a $368.555. También se actualizaron las bases imponibles para los aportes.",
-   "cuerpo": [
-    "La Anses dio a conocer los montos de los haberes previsionales que regirán desde enero de 2027. La jubilación mínima quedará en $460.694,41 y la máxima en $3.100.037,10.",
-    "La Pensión Universal para el Adulto Mayor (PUAM) será de $368.555,53 a partir de ese mes.",
-    "La resolución también actualizó las bases imponibles que se usan para calcular los aportes jubilatorios: la mínima quedó en $155.161,76 y la máxima en $5.042.685,15."
-   ],
-   "arte": "banco",
-   "tema": "Jubilaciones",
-   "sinFoto": true
-  },
-  {
-   "id": "pj-trelew-brindis-reclamos-candidatura",
-   "fecha": "2026-12-31T02:06:53-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Tensión en el brindis del PJ de Trelew: la militancia pidió una candidatura peronista",
-   "bajada": "En el encuentro de fin de año hubo reclamos por la ausencia de autoridades locales y por la posible candidatura de Federico Massoni.",
-   "cuerpo": [
-    "El PJ de Trelew hizo el martes por la tarde su brindis de fin de año en la sede partidaria de Belgrano y Ecuador. Por momentos hubo tensión entre militantes, en medio de la discusión por las candidaturas de las próximas elecciones.",
-    "En el salón se exhibió una bandera con la consigna «Queremos una candidatura peronista», en alusión a los cuestionamientos que genera el posible lanzamiento de Federico Massoni como candidato del partido en Trelew.",
-    "La dirigente Alejandra Vázquez explicó que los reclamos apuntaron a la ausencia de autoridades locales y a la falta de explicaciones sobre esa posible candidatura. Contó que la convocatoria la hizo el Consejo de Localidad, pero ninguno de sus integrantes estuvo presente.",
-    "«La militancia reclamó porque la única persona que estaba en representación del partido era Mariana Barrera, que es vicepresidenta del partido a nivel provincial», señaló Vázquez."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027",
-   "sinFoto": true
-  },
-  {
-   "id": "licitacion-siete-areas-petroleras-golfo-san-jorge",
-   "fecha": "2026-12-31T02:06:52-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Petrominera lanzó una licitación internacional para explorar siete áreas petroleras del Golfo San Jorge",
-   "bajada": "La empresa estatal convocó a un concurso nacional e internacional para otorgar permisos de exploración en siete bloques de la cuenca. Las ofertas se recibirán desde el 11 de junio de 2027.",
-   "cuerpo": [
-    "Petrominera Chubut oficializó el llamado a concurso público nacional e internacional para otorgar permisos de exploración de hidrocarburos en la Cuenca del Golfo San Jorge. Los bloques son Cañadón Pilar-Pico Salamanca, Pampa María Santísima Este, Río Mayo Oeste, Cañadón de las Vertientes, Lago Colhué Huapi, Los Alazanes y Manantiales Behr Norte.",
-    "La convocatoria busca incentivar la inversión privada y evaluar el potencial hidrocarburífero de esas áreas de la provincia.",
-    "Las empresas interesadas deberán adquirir el Pliego de Bases y Condiciones, que cuesta 10.000 dólares y se abona mediante depósito en el Banco del Chubut. El pliego también puede consultarse sin cargo en la sede de la empresa estatal y en su sitio web institucional.",
-    "Según el cronograma, las ofertas técnicas y económicas se recibirán entre el 11 de junio y el 13 de julio de 2027 a las 10. Ese mismo día, a las 11, se abrirá el Sobre «A» en la sede de la empresa en Comodoro Rivadavia."
-   ],
-   "arte": "petroleo",
-   "tema": "Petróleo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
