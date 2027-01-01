@@ -77,6 +77,22 @@
  ],
  "notas": [
   {
+   "id": "pirotecnia-ano-nuevo-chubut-2027",
+   "fecha": "2027-01-01T11:06:55-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Pese a las prohibiciones, la pirotecnia volvió a escucharse en Año Nuevo en las ciudades de Chubut",
+   "bajada": "En Rawson, Trelew, Puerto Madryn y Comodoro se usaron fuegos artificiales durante los festejos, a pesar de las campañas y los controles previos.",
+   "cuerpo": [
+    "Los fuegos artificiales se multiplicaron en la noche del 31 de diciembre y los primeros minutos de 2027 en Rawson, Trelew, Puerto Madryn y Comodoro Rivadavia, aunque las autoridades habían advertido sobre sus riesgos.",
+    "En las semanas previas, Bomberos Voluntarios y varios municipios difundieron mensajes para desalentar su uso por el peligro de incendios, el efecto sobre personas con sensibilidad auditiva y el impacto en los animales. También hubo controles y allanamientos vinculados con la venta de estos productos.",
+    "Uno de los episodios ocurrió en Rawson: a las 00:09 los bomberos acudieron a una vivienda del barrio 490 Sur, donde un elemento de pirotecnia cayó sobre maderas y otros materiales en el patio. Los daños fueron menores y una mujer fue llevada al hospital para una evaluación.",
+    "La situación volvió a poner en discusión el cumplimiento de las ordenanzas que restringen o prohíben la pirotecnia y la efectividad de los controles en las fechas festivas."
+   ],
+   "arte": "humo",
+   "tema": "Pirotecnia"
+  },
+  {
    "id": "inflacion-2026-cerro-302-estimacion",
    "fecha": "2027-01-01T10:06:41-03:00",
    "sec": "nacionales",
@@ -1342,21 +1358,6 @@
    ],
    "arte": "tren",
    "tema": "Turismo Comodoro"
-  },
-  {
-   "id": "hospital-regional-egreso-residentes-2026",
-   "fecha": "2026-12-30T21:07:15-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "El Hospital Regional de Comodoro egresó a cuatro nuevos especialistas",
-   "bajada": "Completaron sus residencias en Ortopedia y Traumatología, Clínica Médica y Pediatría en un acto de cierre del ciclo de formación.",
-   "cuerpo": [
-    "El Hospital Regional de Comodoro Rivadavia celebró el egreso de una nueva camada de profesionales que completaron sus residencias médicas, en un acto que reconoció el esfuerzo de los equipos de salud y el acompañamiento de los médicos de planta.",
-    "Se graduaron Gabriela Alegrini, en Ortopedia y Traumatología; Bianca Rocío Ghirimoldi y Marcos Darío Maidana, en Clínica Médica; y Lorena Soledad Peña, en Pediatría.",
-    "Alegrini, oriunda de Santa Fe, repasó sus cuatro años en el servicio de Ortopedia y Traumatología y definió la residencia como un camino largo, de aprendizaje, aciertos y superación constante, sostenido por el respaldo de los médicos de planta y de sus compañeros."
-   ],
-   "arte": "ciudad",
-   "tema": "Hospital Regional"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

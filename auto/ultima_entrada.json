@@ -1,59 +1,39 @@
 {
  "notas": [
   {
-   "id": "comodoro-detenido-pedido-captura-abasolo",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Policiales",
-   "titulo": "Comodoro: detuvieron a un hombre con pedido de captura en el barrio Máximo Abásolo",
-   "bajada": "El procedimiento fue en la madrugada del 1° de enero. El hombre, de 30 años, tenía una orden de captura y rebeldía vigente.",
-   "cuerpo": [
-    "Un hombre de 30 años fue detenido en la madrugada del 1° de enero en el barrio Máximo Abásolo de Comodoro Rivadavia, después de que la Policía comprobara que tenía un pedido de captura y rebeldía.",
-    "Según se informó, alrededor de las 3:40 efectivos de la Comisaría Seccional Séptima realizaban controles de identificación cerca de las calles Juan Carlos Altavista y Luckewics. Identificaron a un hombre que caminaba por la zona y, al consultar sus datos en el sistema, vieron que tenía un requerimiento judicial vigente.",
-    "La orden había sido dispuesta el 28 de diciembre de 2026 por el juez penal Carlos Tedesco. El detenido fue trasladado a la dependencia policial y quedó a disposición de la Justicia, a la espera de la audiencia de control de detención."
-   ],
-   "foto": "policia",
-   "arte": "noche",
-   "origen": "https://www.diariojornada.com.ar/429815/policiales/arranco_mal_el_ano_lo_detuvieron_con_pedido_de_captura"
-  },
-  {
-   "id": "rawson-incendio-vivienda-pirotecnia-490-sur",
-   "sec": "policiales",
+   "id": "pirotecnia-ano-nuevo-chubut-2027",
+   "sec": "ultimas",
    "ciudad": "Rawson",
-   "tema": "Año Nuevo",
-   "titulo": "Rawson: un fuego artificial habría provocado un incendio en una casa del barrio 490 Sur",
-   "bajada": "El fuego comenzó a las 00:09 en el patio de una vivienda. Una mujer fue asistida y trasladada al hospital local.",
+   "tema": "Pirotecnia",
+   "titulo": "Pese a las prohibiciones, la pirotecnia volvió a escucharse en Año Nuevo en las ciudades de Chubut",
+   "bajada": "En Rawson, Trelew, Puerto Madryn y Comodoro se usaron fuegos artificiales durante los festejos, a pesar de las campañas y los controles previos.",
    "cuerpo": [
-    "Un incendio en una vivienda de Rawson, en los primeros minutos de 2027, dejó a una mujer asistida y trasladada al hospital local. El fuego se inició en el patio de una casa de la calle Río Negro, en el barrio 490 Sur.",
-    "Los Bomberos Voluntarios recibieron el alerta a las 00:09 y enviaron dos dotaciones, con los móviles 7 y 4, bajo la coordinación del subcomandante Mariano Izquierdo, jefe del Cuerpo Activo. Según las primeras hipótesis, un fuego artificial cayó sobre maderas y otros materiales combustibles.",
-    "El incendio causó daños materiales menores. La mujer que estaba en la casa fue contenida por la cabo Martina Álvarez hasta que llegó la ambulancia y luego la llevaron a una evaluación médica. En el lugar trabajaron ocho bomberos, y otros once quedaron de guardia en el cuartel para cubrir emergencias durante los festejos."
+    "Los fuegos artificiales se multiplicaron en la noche del 31 de diciembre y los primeros minutos de 2027 en Rawson, Trelew, Puerto Madryn y Comodoro Rivadavia, aunque las autoridades habían advertido sobre sus riesgos.",
+    "En las semanas previas, Bomberos Voluntarios y varios municipios difundieron mensajes para desalentar su uso por el peligro de incendios, el efecto sobre personas con sensibilidad auditiva y el impacto en los animales. También hubo controles y allanamientos vinculados con la venta de estos productos.",
+    "Uno de los episodios ocurrió en Rawson: a las 00:09 los bomberos acudieron a una vivienda del barrio 490 Sur, donde un elemento de pirotecnia cayó sobre maderas y otros materiales en el patio. Los daños fueron menores y una mujer fue llevada al hospital para una evaluación.",
+    "La situación volvió a poner en discusión el cumplimiento de las ordenanzas que restringen o prohíben la pirotecnia y la efectividad de los controles en las fechas festivas."
    ],
    "foto": "bomberos",
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
    "arte": "humo",
-   "origen": "https://canal12web.com/un-fuego-artificial-habria-provocado-un-incendio-en-una-casa-de-rawson/"
-  },
-  {
-   "id": "inflacion-2026-cerro-302-estimacion",
-   "sec": "nacionales",
-   "ciudad": "Nación",
-   "tema": "Inflación",
-   "titulo": "Una consultora estima que la inflación de 2026 cerró en 30,2%",
-   "bajada": "El informe de la Fundación Libertad y Progreso calcula un 1,5% para diciembre, igual que en noviembre, y advierte por el precio de la carne.",
-   "cuerpo": [
-    "La inflación de 2026 habría cerrado en 30,2%, según un informe de la Fundación Libertad y Progreso. El centro de estudios estima un 1,5% para diciembre, el mismo registro que en noviembre y el más bajo desde que volvió a publicarse el IPC.",
-    "El cálculo se basa en un relevamiento propio de precios y en datos del INDEC. Según el documento, el cierre de año quedó por debajo de la estacionalidad habitual de las fiestas y las vacaciones, en parte por la estabilidad del precio de la carne, que pesa 8,9% en el índice.",
-    "Sin embargo, el economista jefe de la fundación, Diego Piccardo, advirtió \"señales amarillas\": el novillo vivo promedió en diciembre un 2,5% menos que en noviembre, pero en los últimos cinco días hábiles (del 21 al 29) quedó 5,1% arriba del promedio mensual. Si se sostiene, podría presionar sobre el IPC del primer trimestre."
-   ],
-   "foto": "comercio",
-   "arte": "banco",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.png",
-   "origen": "https://www.diariojornada.com.ar/429816/politica/la_era_milei_cerro_su_tercer_ano_de_gestion_con_una_inflacion_del_302"
+   "origen": "https://canal12web.com/pese-a-las-prohibiciones-la-pirotecnia-volvio-a-ser-protagonista-en-ano-nuevo-en-chubut/"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429817/magazine/delfina_la_primera_bebe_de_2027_en_la_argentina",
-  "https://canal12web.com/rawson-recibio-el-2027-con-un-show-de-250-drones-en-el-elsa/",
-  "https://canal12web.com/como-estara-el-clima-en-chubut-este-1-de-enero-calor-y-sol-en-el-inicio-de-2027/",
-  "https://canal12web.com/ciberataque-a-prisma-bloquearon-tarjetas-de-credito-y-debito-y-alertan-a-clientes-de-los-bancos/"
+  "https://www.diariojornada.com.ar/429818/policiales/2027_tragico_un_hombre_murio_tras_chocar_contra_una_columna",
+  "https://www.diariojornada.com.ar/429819/policiales/arranco_el_ano_y_los_bomberos_controlaron_un_incendio_de_vivienda",
+  "https://www.adnsur.com.ar/nam/los-canelones-de-pescado-y-marisco-que-salvan-la-comida-del-domingo_a6b376c6cd0c71e3ee591d866",
+  "https://www.adnsur.com.ar/nam/pate-de-higado--el-untable-que-se-hace-en-una-sarten_a6b376c88d0c71e3ee591db94",
+  "https://www.adnsur.com.ar/nam/el-bellini-que-se-hace-con-duraznos-de-estacion-y-espumante-bien-frio_a6b376c8dd0c71e3ee591dc0e",
+  "https://www.adnsur.com.ar/nam/brochetas-de-pollo-en-la-freidora-de-aire-para-la-cena-de-estos-dias-de-calor_a6b376c99d0c71e3ee591de6d",
+  "https://www.eldiarioweb.com/2027/01/un-hombre-murio-tras-chocar-con-una-columna-de-luz/",
+  "https://www.eldiarioweb.com/2027/01/treffinger-competira-con-el-sello-del-pich/",
+  "https://canal12web.com/accidente-fatal-en-ruta-25-entre-trelew-y-gaiman-un-hombre-murio-tras-chocar-contra-una-palma-de-luz/",
+  "https://canal12web.com/de-corrientes-a-comodoro-quien-era-la-victima-del-vuelco-fatal-en-la-ruta-3/",
+  "https://canal12web.com/leandro-paredes-fue-elegido-rey-de-america-2026-y-termino-con-una-sequia-de-mas-de-dos-decadas-para-boca/",
+  "https://cholilaonline.ar/2027/01/accidente-fatal-ruta-25-hombre-murio-ano-nuevo-trelew-gaiman.html",
+  "https://cholilaonline.ar/2027/01/delfina-primera-bebe-2027-argentina-santiago-estero.html",
+  "https://cholilaonline.ar/2027/01/gobierno-evalua-milei-visita-provincias-inundadas-regreso-eeuu.html",
+  "https://cholilaonline.ar/2027/01/cotizacion-dolar-1-enero-oficial-blue-mayorista-financieros.html"
  ]
 }
