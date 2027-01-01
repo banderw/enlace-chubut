@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "esquel-motorhome-robado-demorado",
+   "fecha": "2027-01-01T16:06:55-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: demoraron a un adolescente de 17 años que conducía un motorhome robado",
+   "bajada": "Fue detectado en un control de la Agencia Provincial de Seguridad Vial y reconoció que el vehículo no era suyo. Quedó imputado por hurto de automotor.",
+   "cuerpo": [
+    "Un adolescente de 17 años fue demorado en Esquel mientras conducía un motorhome Renault Master que había sido sustraído. El hecho ocurrió durante un control de la Agencia Provincial de Seguridad Vial (APSV) en la intersección de Avellaneda y Holdich.",
+    "Ante el pedido de documentación, el joven admitió que había tomado el vehículo sin ser de su propiedad. La Policía del Chubut buscó al dueño, que vive sobre la avenida Holdich, y este confirmó el robo.",
+    "El propietario contó que había dejado el motorhome estacionado frente a un supermercado, con las puertas abiertas, sin seguro y con la llave colocada en el tambor de arranque.",
+    "La fiscal de turno, doctora Caveri, dispuso que el adolescente sea imputado por hurto de automotor. Por su edad, recuperó la libertad y fue entregado a sus padres, y el vehículo fue devuelto a su dueño."
+   ],
+   "arte": "ciudad",
+   "tema": "Policiales Esquel"
+  },
+  {
+   "id": "rawson-fichaje-digital-municipal",
+   "fecha": "2027-01-01T16:06:54-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Rawson estrena un sistema de fichaje digital desarrollado por su propio personal",
+   "bajada": "La Municipalidad presentó dispositivos con carga de DNI y captura del rostro para registrar ingresos y egresos; más adelante sumará reconocimiento facial automático.",
+   "cuerpo": [
+    "La Municipalidad de Rawson presentó un nuevo sistema de fichaje digital para sus trabajadores, que permitirá registrar y administrar ingresos y egresos mediante dispositivos instalados en distintos sectores. Del acto participaron el intendente Damián Biss y la coordinadora de Modernización, Anahí Bustos.",
+    "El desarrollo fue realizado íntegramente por personal municipal, desde el diseño de los equipos hasta la programación del software de gestión. Adrián Williams, empleado del área de Modernización, explicó que en una primera etapa el agente ingresa su número de DNI y se captura su rostro.",
+    "Cuando el sistema reúna una base de imágenes suficiente, se sumará el reconocimiento facial automático para agilizar la identificación. Los equipos pueden guardar los registros si se cae internet y sincronizarlos después, y tienen hasta cuatro horas de autonomía ante cortes de energía.",
+    "Por ahora hay tres dispositivos y está prevista la incorporación de nuevas unidades en otros puestos de trabajo. El proyecto se suma a otros desarrollos tecnológicos de la Coordinación de Modernización."
+   ],
+   "arte": "ciudad",
+   "tema": "Rawson"
+  },
+  {
    "id": "cuatriciclo-volco-medanos-puerto-piramides",
    "fecha": "2027-01-01T15:06:42-03:00",
    "sec": "policiales",
@@ -1329,36 +1361,6 @@
    ],
    "arte": "petroleo",
    "tema": "Petróleo"
-  },
-  {
-   "id": "lla-chubut-intervencion-bustos-mellao",
-   "fecha": "2026-12-31T01:06:57-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "Libertarios de Chubut opinan sobre la intervención de La Libertad Avanza y la conducción de Treffinger",
-   "bajada": "El periodista esquelense Ricardo Bustos respaldó la medida y Ariana Mellao, del Partido Libertario, espera que abra un espacio de diálogo.",
-   "cuerpo": [
-    "Ricardo Bustos, periodista de Esquel que fue referente de La Libertad Avanza en la zona cordillerana, respaldó la intervención del partido en Chubut y cuestionó las decisiones de la conducción de César Treffinger. La calificó como una \"crónica anunciada\" y sostuvo que esas decisiones no estaban alineadas con la estrategia de la mesa política nacional.",
-    "Según explicó, las autoridades partidarias resolvieron frenar una eventual candidatura del diputado nacional porque las encuestas no lo mostraban competitivo. Bustos agregó que Treffinger no recorrió la provincia ni generó consensos para consolidar candidatos a intendentes y concejales de cara a 2027, y que la conducción nacional prefirió dejar abierto el camino al gobernador Ignacio Torres.",
-    "Por su parte, Ariana Mellao, excandidata a diputada nacional por el Partido Libertario, expresó su expectativa de que la intervención, a cargo de Damián Torres, permita convocar a los distintos sectores libertarios en un mismo espacio. Criticó el funcionamiento verticalista de la gestión anterior y la falta de comunicación interna."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "zonza-nigro-candidato-intendente-madryn",
-   "fecha": "2026-12-31T01:06:56-03:00",
-   "sec": "politica",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Carlos Zonza Nigro se lanzó como candidato a intendente de Puerto Madryn",
-   "bajada": "Lo anunció en un video difundido en sus redes sociales, tras varias semanas de especulaciones. Dijo que hay equipos técnicos y un plan para la ciudad.",
-   "cuerpo": [
-    "Carlos Zonza Nigro confirmó que será candidato a intendente de Puerto Madryn. El anuncio llegó a través de un video en sus redes sociales, después de varias semanas en las que su nombre circulaba en el ambiente político local.",
-    "En el mensaje contó el trabajo que viene realizando junto a vecinos y referentes de distintos sectores, y anticipó que se conformaron equipos técnicos y que hay un plan para la ciudad que presentará a la comunidad.",
-    "\"Después de 16 años, llegó el momento de dar vuelta la página\", expresó, e invitó a los madrynenses a acompañarlo en el desafío de hacer de Puerto Madryn la ciudad que \"elegimos para vivir\"."
-   ],
-   "arte": "mar",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
