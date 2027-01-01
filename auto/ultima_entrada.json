@@ -1,52 +1,97 @@
 {
  "notas": [
   {
-   "id": "verano-2027-chubut-propuesta-turistica",
-   "sec": "turismo",
-   "ciudad": "Provincia",
-   "tema": "Verano 2027",
-   "lugar": "lead",
-   "titulo": "Verano 2027: Chubut promociona playas, áreas protegidas, aventura y gastronomía en costa, meseta y cordillera",
-   "bajada": "El Gobierno provincial difunde una agenda de experiencias para la temporada que va de Península Valdés a Los Alerces, con Puerto Pirámides como tercer pueblo chubutense distinguido por ONU Turismo.",
-   "cuerpo": [
-    "El Ministerio de Turismo y Áreas Protegidas y la Agencia Chubut Turismo promocionan una agenda de experiencias para el verano 2027 que incluye naturaleza, observación de fauna marina, turismo aventura, astroturismo, paleontología, cultura y gastronomía.",
-    "En la costa, la propuesta abarca playas y balnearios, deportes náuticos, buceo y snorkel con lobos marinos, recorridos por las pingüineras de Punta Tombo y Cabo Dos Bahías y el avistaje de toninas en Rawson y de delfines patagónicos. Puerto Pirámides fue distinguido por ONU Turismo entre los mejores pueblos turísticos del mundo, y se suma a Trevelin y Gaiman: Chubut es la provincia argentina con más reconocimientos en ese programa.",
-    "En la cordillera se pueden recorrer los parques nacionales Los Alerces y Lago Puelo, las cascadas de Nant y Fall, y hacer trekking, cabalgatas, rafting y kayak. El programa Vinos y Sabores del Chubut suma bodegas, viñedos y el tradicional té galés.",
-    "La meseta ofrece las áreas naturales protegidas Piedra Parada, Los Altares y el Bosque Petrificado de Sarmiento, además de astroturismo, circuitos paleontológicos y visitas a espacios culturales y patrimoniales."
-   ],
-   "foto": "playa",
-   "foto_archivo": "auto/fotos_candidatas/cand-5.jpg",
-   "arte": "mar",
-   "origen": "https://www.diariojornada.com.ar/429835/magazine/chubut_invita_a_disfrutar_un_verano_con_experiencias_en_toda_la_provincia"
-  },
-  {
-   "id": "defensores-carrenleufu-cancha-sintetico",
+   "id": "copa-challenger-futsal-gualjaina",
    "sec": "deportes",
-   "ciudad": "Carrenleufú",
-   "tema": "Plan Galina",
-   "lugar": "lado",
-   "titulo": "Defensores de Carrenleufú ultima su cancha de fútbol 5 de césped sintético",
-   "bajada": "La obra, del Plan Galina, ya tiene la carpeta colocada; faltan arcos, luces y cerco para inaugurarla antes del aniversario del pueblo, el 26 de enero.",
+   "ciudad": "Gualjaina",
+   "tema": "Fútbol chubutense",
+   "titulo": "Gualjaina tendrá la Copa Challenger de futsal con 2.400.000 pesos en premios",
+   "bajada": "El torneo se jugará el 6 y 7 de febrero de 2027. Hay lugar para 12 equipos y la inscripción cuesta 200.000 pesos por plantel.",
    "cuerpo": [
-    "El Club Defensores de Carrenleufú transita las últimas semanas de obra de su cancha de fútbol 5 de césped sintético, impulsada por el Plan Galina del Gobierno del Chubut con ejecución y acompañamiento de Chubut Deportes.",
-    "La carpeta sintética ya está colocada. En los próximos días llegarán los arcos y se encarará la instalación de las luces y el cerramiento perimetral. El objetivo es habilitarla antes del 26 de enero, aniversario de Carrenleufú, para que el corte de cinta sea parte de los festejos locales.",
-    "El presidente del club, Jorge Cáceres, dijo que están \"muy contentos porque es algo que era impensado\" y aseguró que se sienten \"recontra acompañados\" por el Plan Galina. Agregó que \"toda la sociedad se va a ver beneficiada por esta obra\"."
+    "La Copa Challenger de futsal se disputará el sábado 6 y el domingo 7 de febrero de 2027 en Gualjaina. El certamen reparte 2.400.000 pesos en premios en efectivo para los mejores equipos.",
+    "La organización está a cargo de Andrés, Anthur y Matías Lara, junto a sus equipos Sin Palabras y Malvinas. Cuenta con el respaldo de la Dirección de Deporte y la Municipalidad de Gualjaina, y de Chubut Deportes.",
+    "El cupo máximo es de 12 equipos y ya hay anotados. La inscripción cuesta 200.000 pesos por equipo. El fin de semana coincide con el feriado largo de Carnaval, por lo que se espera movimiento de delegaciones y visitantes en la localidad.",
+    "Para consultas e inscripciones se pueden comunicar con Cocho (2945 414517), Arthur (2945 335075) o Maty (2945 606572)."
    ],
    "foto": "futbol",
-   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
    "arte": "cancha",
-   "origen": "https://www.elchubut.com.ar/nota/2027-1-1-18-5-0-defensores-de-carrenleufu-tendra-su-cancha-de-cesped-sintetico"
+   "origen": "https://www.elchubut.com.ar/nota/2027-1-1-18-17-0-copa-challenger-de-gualjaina-2-400-000-de-pesos-en-juego-y-cupos-limitados"
+  },
+  {
+   "id": "camarones-escuela-tecnica-721-proyector",
+   "sec": "ultimas",
+   "ciudad": "Camarones",
+   "tema": "Educación",
+   "titulo": "Camarones: la Escuela Técnica N.º 721 recibió un proyector y una pantalla",
+   "bajada": "El equipamiento llegó por gestiones de la intendente Claudia Loyola ante Lotería del Chubut.",
+   "cuerpo": [
+    "La intendente de Camarones, Claudia Loyola, entregó un proyector y una pantalla a la Escuela Secundaria Técnica N.º 721. El equipo lo recibió el director, Gastón Anud.",
+    "El material se consiguió a partir de gestiones de la jefa comunal ante Lotería del Chubut. Permitirá sumar herramientas tecnológicas para las clases, las presentaciones y otras propuestas pedagógicas.",
+    "Desde el Municipio indicaron que seguirán trabajando junto a las instituciones educativas y los organismos provinciales para acompañar a las escuelas de la localidad."
+   ],
+   "foto": "escuela",
+   "arte": "escuela",
+   "origen": "https://www.elchubut.com.ar/regionales/2027-1-1-18-10-0-camarones-la-escuela-tecnica-n-721-recibio-un-proyector-y-una-pantalla"
+  },
+  {
+   "id": "playa-union-bandera-roja-prohibido-banarse",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "tema": "Verano 2027",
+   "titulo": "Bandera roja en Playa Unión: está prohibido entrar al mar en todos los sectores",
+   "bajada": "Por la fuerte rompiente y la corriente hacia el norte, el servicio de guardavidas prohibió el baño en el balneario de Rawson.",
+   "cuerpo": [
+    "Playa Unión tiene bandera roja en todos sus sectores por las condiciones del mar. La medida prohíbe ingresar al agua y alcanza a vecinos y visitantes.",
+    "Los guardavidas explicaron que la combinación de una rompiente fuerte y elevada con una marcada deriva hacia el norte representa un riesgo alto para quienes intenten bañarse.",
+    "Pidieron respetar la señalización, seguir las indicaciones del personal y mantener a los niños lejos del agua mientras siga vigente la restricción, hasta que las condiciones permitan levantarla."
+   ],
+   "foto": "playa",
+   "arte": "playa",
+   "foto_archivo": "auto/fotos_candidatas/cand-3.jpg",
+   "origen": "https://cholilaonline.ar/2027/01/prohiben-entrar-mar-playa-union-bandera-roja-corriente-norte-alerta-chicos.html"
+  },
+  {
+   "id": "incendio-techo-quirno-costa-comodoro",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Incendios Comodoro",
+   "titulo": "Comodoro: se incendió el techo de una casa en Quirno Costa en la madrugada de Año Nuevo",
+   "bajada": "Bomberos Voluntarios apagaron el fuego y no hubo heridos.",
+   "cuerpo": [
+    "Un incendio afectó el techo de una vivienda de la calle Dr. Federicci al 250, en el barrio Quirno Costa, alrededor de las 5:37 de este 1 de enero. Intervinieron la Policía y Bomberos Voluntarios.",
+    "La propietaria, una mujer de 37 años, dijo que presumía que el fuego pudo originarse por un cortocircuito, aunque eso no fue confirmado oficialmente.",
+    "Una dotación de Bomberos a cargo del cabo primero Rosas realizó las tareas de enfriamiento y extinción. Según el parte policial, no hubo personas lesionadas."
+   ],
+   "foto": "bomberos",
+   "arte": "humo",
+   "origen": "https://cholilaonline.ar/2027/01/incendio-techo-casa-comodoro-ano-nuevo-sin-heridos.html"
+  },
+  {
+   "id": "eclipse-anular-6-febrero-2027-chubut",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "tema": "Eclipse 2027",
+   "titulo": "Eclipse anular del 6 de febrero: Esquel, Trevelin y Gualjaina, en el mejor punto para verlo",
+   "bajada": "La franja del \"anillo de fuego\" cruza Chubut de oeste a este. En Esquel la fase anular durará unos 7 minutos y 30 segundos.",
+   "cuerpo": [
+    "El sábado 6 de febrero de 2027 habrá un eclipse solar anular que cruzará el sur de Chile y la Argentina. La franja de anularidad ingresa por la cordillera chubutense y atraviesa la provincia de oeste a este. Incluye a Esquel, Trevelin, Gualjaina, El Maitén, Tecka, Telsen y Gobernador Costa.",
+    "En Esquel el eclipse empezará a las 10:23, el máximo será a las 11:56 y la fase anular irá de 11:52 a 12:00, con 7 minutos y 30 segundos de duración. Trevelin y Gualjaina también están sobre la línea central. En El Maitén el anillo se verá unos 5,6 minutos, en Gobernador Costa 3 minutos y 25 segundos, y en Telsen 6 minutos y 36 segundos.",
+    "En Comodoro Rivadavia, Trelew, Rawson y Puerto Madryn el eclipse será parcial, sin anillo: el Sol quedará cubierto cerca de un 79% en Comodoro y un 85% en Trelew y Madryn.",
+    "Según los cálculos difundidos por la Universidad Nacional de La Plata, Esquel y Trevelin están entre los mejores lugares del mundo para verlo. Se recomienda proteger la vista con filtros adecuados."
+   ],
+   "foto": "eclipse",
+   "arte": "cordillera",
+   "origen": "https://cholilaonline.ar/2027/01/eclipse-anillo-de-fuego-2027-chubut-esquel-trevelin-gualjaina-7-minutos.html"
   }
  ],
  "descartadas": [
-  "https://www.diariojornada.com.ar/429836/deportes/los_enanos_que_hicieron_gigante_a_deportivo_madryn",
-  "https://www.adnsur.com.ar/ambiente-y-salud-/verano-2027-en-la-patagonia--que-esta-prohibido-y-que-necesitas-saber-para-visitar-los-parques-nacionales_a6b37994dd0c71e3ee5973742",
-  "https://www.elchubut.com.ar/policiales/2027-1-1-17-33-0-incendio-de-vivienda-por-presunto-uso-de-pirotecnia-en-rawson",
-  "https://www.elchubut.com.ar/policiales/2027-1-1-16-57-0-nuevamente-incidentes-a-la-salida-de-un-local-nocturno-en-trelew",
-  "https://www.elchubut.com.ar/nota/2027-1-1-17-57-0-la-amazona-francesca-gomez-bragoli-y-un-2026-para-enmarcar",
-  "https://cholilaonline.ar/2027/01/provincias-en-alerta-en-2027-proyectan-deficit-fiscal-y-vencimientos.html",
-  "https://cholilaonline.ar/2027/01/kicillof-va-a-la-asuncion-de-lula-quienes-fueron-invitados-y-quien-no.html",
-  "https://cholilaonline.ar/2027/01/detenido-baden-ii-violencia-genero-esquel-agresion-adolescente-16-anos-audiencia.html",
-  "https://cholilaonline.ar/2027/01/tragedia-en-ruta-25-identificaron-al-hombre-que-murio-al-chocar.html"
+  "https://www.diariojornada.com.ar/429841/deportes/independiente_cumplio_122_anos_su_fundacion_y_su_historia",
+  "https://www.diariojornada.com.ar/429837/deportes/murio_arthur_sales_goleador_del_mamelodi_sundowns_a_los_24_anos",
+  "https://www.diariojornada.com.ar/429842/deportes/el_duro_entrenamiento_de_colapinto_para_terminar_el_2026",
+  "https://www.diariojornada.com.ar/429839/deportes/manchester_united_evaluaria_pagar_la_clausula_de_us_20_millones_por_leonel_flores",
+  "https://www.elchubut.com.ar/nota/2027-1-1-17-21-0-murio-arthur-sales-subcampeon-intercontinental-con-mamelodi-sundowns",
+  "https://www.elchubut.com.ar/nota/2027-1-1-17-2-0-cuatro-jugadores-de-boca-integran-el-equipo-ideal-de-america-2026",
+  "https://canal12web.com/torres-destaco-los-avances-de-chubut-en-2026-y-aseguro-que-la-provincia-le-debe-cero-pesos-a-nacion/",
+  "https://cholilaonline.ar/2027/01/arbitros-fifa-2027-afa-jueces-principales-mundial-femenino-adios-belatti.html"
  ]
 }
