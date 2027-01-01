@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "madryn-independiente-rivadavia-cuarta-fecha",
+   "fecha": "2027-01-01T09:06:43-03:00",
+   "sec": "deportes",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Deportivo Madryn visitará a Independiente Rivadavia de Mendoza en la cuarta fecha del Apertura",
+   "bajada": "El Aurinegro jugará en el estadio Bautista Gargantini en su estreno en la Liga Profesional, frente a un rival que también afrontará la Copa Libertadores.",
+   "cuerpo": [
+    "Deportivo Madryn ya conoce a su rival de la cuarta fecha del Torneo Apertura 2027: viajará a Mendoza para enfrentar a Independiente Rivadavia. El equipo dirigido por Luis García visitará a uno de los clubes que más creció en el fútbol argentino en las últimas temporadas.",
+    "El partido se jugará en el estadio Bautista Gargantini. La Lepra llegará tras un 2026 que lo consolidó entre los protagonistas y con un calendario exigente, con competencia local e internacional.",
+    "En Independiente Rivadavia continuará Alfredo Berti como entrenador. La prioridad del club en el mercado de pases es conservar a la mayor cantidad posible de jugadores del plantel anterior, en un período de negociaciones complejas por el interés que despiertan varios de ellos.",
+    "La pretemporada mendocina comenzará el 4 de enero en Mendoza y seguirá en Buenos Aires, donde está previsto un amistoso ante Real Pilar."
+   ],
+   "arte": "cancha",
+   "tema": "Deportivo Madryn"
+  },
+  {
+   "id": "prisma-bloqueo-tarjetas-ciberataque",
+   "fecha": "2027-01-01T09:06:42-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nacional",
+   "titulo": "Prisma bloqueó miles de tarjetas por un ciberataque y reemplazará los plásticos afectados",
+   "bajada": "La mayor procesadora de pagos del país confirmó un hackeo que obligó a bloquear tarjetas Visa, Mastercard y American Express, sobre todo para compras online.",
+   "cuerpo": [
+    "La empresa Prisma, que gestiona las tarjetas Visa, Mastercard y American Express, informó que tuvo que bloquear miles de plásticos por un hackeo ocurrido en las últimas horas. El ataque afectó sobre todo a las transacciones por internet.",
+    "Según la compañía, los atacantes accedieron a datos de titulares, por lo que esas tarjetas deberán ser reemplazadas. Las medidas de protección se activaron con el respaldo de los bancos emisores, y se habla de cerca de un millón de usuarios alcanzados.",
+    "El bloqueo alcanza al comercio electrónico, pero no impide usar la tarjeta física. Tampoco se interrumpen los pagos contactless ni los realizados a través de MODO.",
+    "Desde Prisma dijeron: \"Lamentamos las molestias que esta situación pudiera ocasionar\" y aseguraron que siguen trabajando con especialistas en riesgos y ciberseguridad para resolver el problema. La empresa ya se comunicó con los bancos para confirmar cuántos usuarios fueron afectados."
+   ],
+   "arte": "banco",
+   "tema": "Ciberataque Prisma"
+  },
+  {
    "id": "joaquin-arbe-gano-san-silvestre-buenos-aires",
    "fecha": "2027-01-01T03:06:33-03:00",
    "sec": "deportes",
@@ -1326,36 +1358,6 @@
    ],
    "arte": "escenario",
    "tema": "Música en vivo"
-  },
-  {
-   "id": "trevelin-nuevo-juez-de-faltas-furque",
-   "fecha": "2026-12-30T20:06:45-03:00",
-   "sec": "politica",
-   "ciudad": "Trevelin",
-   "titulo": "Asumió el nuevo juez de Faltas de Trevelin, Leonardo Furque",
-   "bajada": "El acto se realizó en el Concejo Deliberante y también juró el primer juez suplente, el abogado Alejandro Castillo.",
-   "cuerpo": [
-    "En el recinto del Concejo Deliberante de Trevelin se realizó este miércoles por la mañana la ceremonia de asunción de Leonardo Furque como juez de Faltas de la localidad.",
-    "En el mismo acto asumió como primer juez suplente el abogado Alejandro Castillo. Ambas designaciones se formalizaron conforme a la normativa vigente."
-   ],
-   "arte": "ciudad",
-   "tema": "Trevelin"
-  },
-  {
-   "id": "luque-brigadistas-los-alerces-reclamo",
-   "fecha": "2026-12-30T19:07:02-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "Brigadistas de Los Alerces reclamaron mejoras salariales en un encuentro con Luque",
-   "bajada": "Trabajadores del parque nacional plantearon bajos salarios, falta de estabilidad y un presupuesto un 30% menor al de años anteriores.",
-   "cuerpo": [
-    "El diputado nacional y candidato a gobernador Juan Pablo Luque, junto al candidato a intendente de Esquel, Juan Peralta, se reunió con brigadistas del Parque Nacional Los Alerces, que expusieron su situación laboral ante el riesgo de nuevos incendios. Los trabajadores señalaron que cuentan con un 30% menos de presupuesto que otros años.",
-    "Según explicaron, de las conversaciones entre Parques Nacionales y el ministro Diego Santilli surgió la propuesta de un bono de $200.000 como piso durante tres meses, que el sector rechazó. Reclaman un bono de $1.000.000 incorporado al salario, además del pago de guardias, el reconocimiento de horas extras y días compensatorios, y un régimen jubilatorio aún sin resolver.",
-    "También mencionaron que deben usar herramientas propias y tienen limitaciones para capacitarse, lo que provoca una pérdida constante de personal con experiencia.",
-    "Luque recordó los incendios del último verano, que arrasaron más de 60 mil hectáreas en Chubut, y dijo: \"Cuidar a quienes cuidan nuestra cordillera tiene que ser una prioridad\". Sostuvo que la Provincia debe tener un rol central en las gestiones ante la Nación."
-   ],
-   "arte": "cordillera",
-   "tema": "Incendios forestales"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
