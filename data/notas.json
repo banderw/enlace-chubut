@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "inflacion-2026-cerro-302-estimacion",
+   "fecha": "2027-01-01T10:06:41-03:00",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "titulo": "Una consultora estima que la inflación de 2026 cerró en 30,2%",
+   "bajada": "El informe de la Fundación Libertad y Progreso calcula un 1,5% para diciembre, igual que en noviembre, y advierte por el precio de la carne.",
+   "cuerpo": [
+    "La inflación de 2026 habría cerrado en 30,2%, según un informe de la Fundación Libertad y Progreso. El centro de estudios estima un 1,5% para diciembre, el mismo registro que en noviembre y el más bajo desde que volvió a publicarse el IPC.",
+    "El cálculo se basa en un relevamiento propio de precios y en datos del INDEC. Según el documento, el cierre de año quedó por debajo de la estacionalidad habitual de las fiestas y las vacaciones, en parte por la estabilidad del precio de la carne, que pesa 8,9% en el índice.",
+    "Sin embargo, el economista jefe de la fundación, Diego Piccardo, advirtió \"señales amarillas\": el novillo vivo promedió en diciembre un 2,5% menos que en noviembre, pero en los últimos cinco días hábiles (del 21 al 29) quedó 5,1% arriba del promedio mensual. Si se sostiene, podría presionar sobre el IPC del primer trimestre."
+   ],
+   "arte": "banco",
+   "tema": "Inflación"
+  },
+  {
+   "id": "rawson-incendio-vivienda-pirotecnia-490-sur",
+   "fecha": "2027-01-01T10:06:40-03:00",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "titulo": "Rawson: un fuego artificial habría provocado un incendio en una casa del barrio 490 Sur",
+   "bajada": "El fuego comenzó a las 00:09 en el patio de una vivienda. Una mujer fue asistida y trasladada al hospital local.",
+   "cuerpo": [
+    "Un incendio en una vivienda de Rawson, en los primeros minutos de 2027, dejó a una mujer asistida y trasladada al hospital local. El fuego se inició en el patio de una casa de la calle Río Negro, en el barrio 490 Sur.",
+    "Los Bomberos Voluntarios recibieron el alerta a las 00:09 y enviaron dos dotaciones, con los móviles 7 y 4, bajo la coordinación del subcomandante Mariano Izquierdo, jefe del Cuerpo Activo. Según las primeras hipótesis, un fuego artificial cayó sobre maderas y otros materiales combustibles.",
+    "El incendio causó daños materiales menores. La mujer que estaba en la casa fue contenida por la cabo Martina Álvarez hasta que llegó la ambulancia y luego la llevaron a una evaluación médica. En el lugar trabajaron ocho bomberos, y otros once quedaron de guardia en el cuartel para cubrir emergencias durante los festejos."
+   ],
+   "arte": "humo",
+   "tema": "Año Nuevo"
+  },
+  {
+   "id": "comodoro-detenido-pedido-captura-abasolo",
+   "fecha": "2027-01-01T10:06:39-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Comodoro: detuvieron a un hombre con pedido de captura en el barrio Máximo Abásolo",
+   "bajada": "El procedimiento fue en la madrugada del 1° de enero. El hombre, de 30 años, tenía una orden de captura y rebeldía vigente.",
+   "cuerpo": [
+    "Un hombre de 30 años fue detenido en la madrugada del 1° de enero en el barrio Máximo Abásolo de Comodoro Rivadavia, después de que la Policía comprobara que tenía un pedido de captura y rebeldía.",
+    "Según se informó, alrededor de las 3:40 efectivos de la Comisaría Seccional Séptima realizaban controles de identificación cerca de las calles Juan Carlos Altavista y Luckewics. Identificaron a un hombre que caminaba por la zona y, al consultar sus datos en el sistema, vieron que tenía un requerimiento judicial vigente.",
+    "La orden había sido dispuesta el 28 de diciembre de 2026 por el juez penal Carlos Tedesco. El detenido fue trasladado a la dependencia policial y quedó a disposición de la Justicia, a la espera de la audiencia de control de detención."
+   ],
+   "arte": "noche",
+   "tema": "Policiales"
+  },
+  {
    "id": "madryn-independiente-rivadavia-cuarta-fecha",
    "fecha": "2027-01-01T09:06:43-03:00",
    "sec": "deportes",
@@ -1312,52 +1357,6 @@
    ],
    "arte": "ciudad",
    "tema": "Hospital Regional"
-  },
-  {
-   "id": "huracan-cai-licencia-argentino-interior",
-   "fecha": "2026-12-30T21:07:14-03:00",
-   "sec": "deportes",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Huracán y la CAI de Comodoro también pidieron licencia para jugar el Argentino del Interior",
-   "bajada": "Los dos clubes de Comodoro hicieron la solicitud formal, tras el pedido de CEC de Trelew; otros equipos chubutenses podrían sumarse.",
-   "cuerpo": [
-    "Huracán de Comodoro Rivadavia presentó el pedido de licencia para jugar el Argentino del Interior y es el segundo club de Chubut en hacerlo, después de CEC de Trelew. La CAI también hizo la solicitud formal.",
-    "Otros clubes de la provincia podrían seguir el mismo camino: J.J. Moreno de Puerto Madryn y Jorge Newbery de Comodoro Rivadavia.",
-    "Para la Patagonia hay ocho cupos y tres ya tienen dueño: Sol de Mayo, Alianza de Cutral Có y Escorpión de Río Gallegos."
-   ],
-   "arte": "cancha",
-   "tema": "Argentino del Interior"
-  },
-  {
-   "id": "pirotecnia-cero-comodoro-proyecto-ejecutivo",
-   "fecha": "2026-12-30T21:07:13-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "Macharashvili enviará al Concejo un proyecto para que Comodoro vuelva a tener Pirotecnia Cero",
-   "bajada": "El intendente anunció que el Ejecutivo elevará una ordenanza para restablecer la prohibición, tras los incendios y episodios de los últimos días.",
-   "cuerpo": [
-    "El intendente de Comodoro Rivadavia, Othar Macharashvili, anunció que el Ejecutivo municipal enviará al Concejo Deliberante un proyecto de ordenanza para que la ciudad vuelva a contar con una normativa de Pirotecnia Cero.",
-    "La iniciativa busca preservar la seguridad y el bienestar de la comunidad, en especial de las personas con discapacidad y sensibilidad auditiva y de los animales. También apunta a reducir el riesgo de incendios que genera la pirotecnia, a raíz de los hechos críticos ocurridos en la ciudad en los últimos días.",
-    "Será la primera intervención del Ejecutivo desde que, en 2024, un grupo de concejales modificó la ordenanza vigente. El proyecto vendrá acompañado de un compromiso de reforzar la fiscalización y el control. El senador Carlos Linares también había pedido recuperar la antigua normativa."
-   ],
-   "arte": "ciudad",
-   "tema": "Pirotecnia"
-  },
-  {
-   "id": "wily-the-rock-agenda-verano-2027",
-   "fecha": "2026-12-30T20:06:46-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Wily The Rock arranca 2027 con shows en Trelew, Puerto Pirámides, Playa Unión y Las Grutas",
-   "bajada": "El músico tendrá un verano cargado de presentaciones con tributos a The Beatles y Creedence, rockabilly y temas propios.",
-   "cuerpo": [
-    "Wily The Rock hizo un balance muy positivo de 2026, un año que calificó de espléndido por la cantidad de actuaciones, y anticipó su agenda para el verano en distintos escenarios de Chubut y la región.",
-    "Empezará el jueves 1.º de enero en el Casino Club de Trelew junto a su hijo Thomy, con canciones de The Beatles, clásicos y temas propios. El viernes 2 viajará a Las Grutas con el tributo a The Beatles y el sábado 3 tocará a las 21 en La Covacha, de Puerto Pirámides.",
-    "El miércoles 7 llegará al Pub 1990 de Playa Unión con el tributo a Creedence, y el viernes 9 participará de la Fiesta de la Fruta Fina, en El Hoyo, junto a Revival. El jueves 22 de enero se presentará en Jyglo, de Trelew.",
-    "Además, Don Gato, su proyecto de rockabilly, volverá el domingo 15 de febrero al Casino Club de Trelew tras una pausa por cuestiones de salud, y el jueves 26 actuará en Dolavon Beach."
-   ],
-   "arte": "escenario",
-   "tema": "Música en vivo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

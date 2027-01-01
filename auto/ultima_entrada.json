@@ -1,5 +1,59 @@
-{"notas": [
-{"id":"prisma-bloqueo-tarjetas-ciberataque","sec":"nacionales","ciudad":"Nacional","tema":"Ciberataque Prisma","titulo":"Prisma bloqueó miles de tarjetas por un ciberataque y reemplazará los plásticos afectados","bajada":"La mayor procesadora de pagos del país confirmó un hackeo que obligó a bloquear tarjetas Visa, Mastercard y American Express, sobre todo para compras online.","cuerpo":["La empresa Prisma, que gestiona las tarjetas Visa, Mastercard y American Express, informó que tuvo que bloquear miles de plásticos por un hackeo ocurrido en las últimas horas. El ataque afectó sobre todo a las transacciones por internet.","Según la compañía, los atacantes accedieron a datos de titulares, por lo que esas tarjetas deberán ser reemplazadas. Las medidas de protección se activaron con el respaldo de los bancos emisores, y se habla de cerca de un millón de usuarios alcanzados.","El bloqueo alcanza al comercio electrónico, pero no impide usar la tarjeta física. Tampoco se interrumpen los pagos contactless ni los realizados a través de MODO.","Desde Prisma dijeron: \"Lamentamos las molestias que esta situación pudiera ocasionar\" y aseguraron que siguen trabajando con especialistas en riesgos y ciberseguridad para resolver el problema. La empresa ya se comunicó con los bancos para confirmar cuántos usuarios fueron afectados."],"foto":null,"foto_archivo":"auto/fotos_candidatas/cand-1.png","arte":"banco","origen":"https://www.diariojornada.com.ar/429814/economia/bloquearon_miles_de_tarjetas_por_un_ciberataque"},
-{"id":"madryn-independiente-rivadavia-cuarta-fecha","sec":"deportes","ciudad":"Puerto Madryn","tema":"Deportivo Madryn","titulo":"Deportivo Madryn visitará a Independiente Rivadavia de Mendoza en la cuarta fecha del Apertura","bajada":"El Aurinegro jugará en el estadio Bautista Gargantini en su estreno en la Liga Profesional, frente a un rival que también afrontará la Copa Libertadores.","cuerpo":["Deportivo Madryn ya conoce a su rival de la cuarta fecha del Torneo Apertura 2027: viajará a Mendoza para enfrentar a Independiente Rivadavia. El equipo dirigido por Luis García visitará a uno de los clubes que más creció en el fútbol argentino en las últimas temporadas.","El partido se jugará en el estadio Bautista Gargantini. La Lepra llegará tras un 2026 que lo consolidó entre los protagonistas y con un calendario exigente, con competencia local e internacional.","En Independiente Rivadavia continuará Alfredo Berti como entrenador. La prioridad del club en el mercado de pases es conservar a la mayor cantidad posible de jugadores del plantel anterior, en un período de negociaciones complejas por el interés que despiertan varios de ellos.","La pretemporada mendocina comenzará el 4 de enero en Mendoza y seguirá en Buenos Aires, donde está previsto un amistoso ante Real Pilar."],"foto":"futbol","foto_archivo":"auto/fotos_candidatas/cand-4.jpg","arte":"cancha","origen":"https://canal12web.com/independiente-rivadavia-el-rival-mendocino-que-recibira-a-deportivo-madryn-en-la-cuarta-fecha/"}
-],
-"descartadas":["https://www.adnsur.com.ar/nam/ensalada-crujiente-de-repollo-colorado--manzana-y-zanahoria--lista-en-cinco-minutos_a6b376c83d0c71e3ee591db08","https://www.adnsur.com.ar/nam/dia-de-calor--cheesecake-de-limon-sin-horno--cremoso-y-bien-frio_a6b376c7dd0c71e3ee591da2e"]}
+{
+ "notas": [
+  {
+   "id": "comodoro-detenido-pedido-captura-abasolo",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Policiales",
+   "titulo": "Comodoro: detuvieron a un hombre con pedido de captura en el barrio Máximo Abásolo",
+   "bajada": "El procedimiento fue en la madrugada del 1° de enero. El hombre, de 30 años, tenía una orden de captura y rebeldía vigente.",
+   "cuerpo": [
+    "Un hombre de 30 años fue detenido en la madrugada del 1° de enero en el barrio Máximo Abásolo de Comodoro Rivadavia, después de que la Policía comprobara que tenía un pedido de captura y rebeldía.",
+    "Según se informó, alrededor de las 3:40 efectivos de la Comisaría Seccional Séptima realizaban controles de identificación cerca de las calles Juan Carlos Altavista y Luckewics. Identificaron a un hombre que caminaba por la zona y, al consultar sus datos en el sistema, vieron que tenía un requerimiento judicial vigente.",
+    "La orden había sido dispuesta el 28 de diciembre de 2026 por el juez penal Carlos Tedesco. El detenido fue trasladado a la dependencia policial y quedó a disposición de la Justicia, a la espera de la audiencia de control de detención."
+   ],
+   "foto": "policia",
+   "arte": "noche",
+   "origen": "https://www.diariojornada.com.ar/429815/policiales/arranco_mal_el_ano_lo_detuvieron_con_pedido_de_captura"
+  },
+  {
+   "id": "rawson-incendio-vivienda-pirotecnia-490-sur",
+   "sec": "policiales",
+   "ciudad": "Rawson",
+   "tema": "Año Nuevo",
+   "titulo": "Rawson: un fuego artificial habría provocado un incendio en una casa del barrio 490 Sur",
+   "bajada": "El fuego comenzó a las 00:09 en el patio de una vivienda. Una mujer fue asistida y trasladada al hospital local.",
+   "cuerpo": [
+    "Un incendio en una vivienda de Rawson, en los primeros minutos de 2027, dejó a una mujer asistida y trasladada al hospital local. El fuego se inició en el patio de una casa de la calle Río Negro, en el barrio 490 Sur.",
+    "Los Bomberos Voluntarios recibieron el alerta a las 00:09 y enviaron dos dotaciones, con los móviles 7 y 4, bajo la coordinación del subcomandante Mariano Izquierdo, jefe del Cuerpo Activo. Según las primeras hipótesis, un fuego artificial cayó sobre maderas y otros materiales combustibles.",
+    "El incendio causó daños materiales menores. La mujer que estaba en la casa fue contenida por la cabo Martina Álvarez hasta que llegó la ambulancia y luego la llevaron a una evaluación médica. En el lugar trabajaron ocho bomberos, y otros once quedaron de guardia en el cuartel para cubrir emergencias durante los festejos."
+   ],
+   "foto": "bomberos",
+   "arte": "humo",
+   "origen": "https://canal12web.com/un-fuego-artificial-habria-provocado-un-incendio-en-una-casa-de-rawson/"
+  },
+  {
+   "id": "inflacion-2026-cerro-302-estimacion",
+   "sec": "nacionales",
+   "ciudad": "Nación",
+   "tema": "Inflación",
+   "titulo": "Una consultora estima que la inflación de 2026 cerró en 30,2%",
+   "bajada": "El informe de la Fundación Libertad y Progreso calcula un 1,5% para diciembre, igual que en noviembre, y advierte por el precio de la carne.",
+   "cuerpo": [
+    "La inflación de 2026 habría cerrado en 30,2%, según un informe de la Fundación Libertad y Progreso. El centro de estudios estima un 1,5% para diciembre, el mismo registro que en noviembre y el más bajo desde que volvió a publicarse el IPC.",
+    "El cálculo se basa en un relevamiento propio de precios y en datos del INDEC. Según el documento, el cierre de año quedó por debajo de la estacionalidad habitual de las fiestas y las vacaciones, en parte por la estabilidad del precio de la carne, que pesa 8,9% en el índice.",
+    "Sin embargo, el economista jefe de la fundación, Diego Piccardo, advirtió \"señales amarillas\": el novillo vivo promedió en diciembre un 2,5% menos que en noviembre, pero en los últimos cinco días hábiles (del 21 al 29) quedó 5,1% arriba del promedio mensual. Si se sostiene, podría presionar sobre el IPC del primer trimestre."
+   ],
+   "foto": "comercio",
+   "arte": "banco",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.png",
+   "origen": "https://www.diariojornada.com.ar/429816/politica/la_era_milei_cerro_su_tercer_ano_de_gestion_con_una_inflacion_del_302"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/429817/magazine/delfina_la_primera_bebe_de_2027_en_la_argentina",
+  "https://canal12web.com/rawson-recibio-el-2027-con-un-show-de-250-drones-en-el-elsa/",
+  "https://canal12web.com/como-estara-el-clima-en-chubut-este-1-de-enero-calor-y-sol-en-el-inicio-de-2027/",
+  "https://canal12web.com/ciberataque-a-prisma-bloquearon-tarjetas-de-credito-y-debito-y-alertan-a-clientes-de-los-bancos/"
+ ]
+}
