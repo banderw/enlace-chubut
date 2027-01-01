@@ -1,30 +1,13 @@
-{
- "notas": [
-  {
-   "id": "fiestas-populares-verano-2027-chubut",
-   "sec": "turismo",
-   "ciudad": "Provincia",
-   "tema": "Fiestas populares",
-   "titulo": "Las fiestas populares del verano 2027 en Chubut: el calendario completo de enero y febrero",
-   "bajada": "La Cordillera, el Valle y la costa tendrán una agenda de celebraciones tradicionales entre el 8 de enero y el 21 de febrero de 2027.",
-   "cuerpo": [
-    "El calendario arrancará el 8 de enero con dos citas: la 39ª Fiesta Nacional de la Fruta Fina, en El Hoyo, que se extenderá hasta el 10, y la Fiesta del Atlántico Sur, en Playa Unión, prevista para el 8 y 9. En El Hoyo actuarán Ángela Leiva, Destino San Javier, Los Charros Originales y Los del Fuego, y el sorteo principal será una casa de 28 metros cuadrados donada por una empresa de viviendas modulares.",
-    "Después llegarán la Fiesta de la Esquila en Río Mayo, del 14 al 17 de enero, y la Fiesta de la Cereza en Gaiman, el sábado 16 y el domingo 17. Los Carnavales de Dolavon tendrán una primera jornada el 30 de enero y seguirán el fin de semana del 6 y 7 de febrero.",
-    "Febrero sumará varias celebraciones: la Fiesta Nacional del Asado en Cholila (del 5 al 7), la Fiesta del Río en Rawson (6 y 7), la 31ª Fiesta Nacional del Tren a Vapor en El Maitén (del 12 al 14) y la Fiesta Nacional del Cordero en Puerto Madryn (del 19 al 21), con jineteadas, fogones y espectáculos."
-   ],
-   "foto": "escenario",
-   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
-   "arte": "escenario",
-   "origen": "https://www.diariojornada.com.ar/429811/espectaculos/fiestas_populares_para_recibir_el_verano_2027_en_chubut"
-  }
- ],
- "descartadas": [
-  "https://www.diariojornada.com.ar/429791/sapiens/la_situacion_hidrica_ya_afecta_a_mas_de_23000_personas",
-  "https://www.diariojornada.com.ar/429797/sapiens/sumergible_tripulado_chino_completo_pruebas_en_el_mar_a_7000_metros",
-  "https://canal12web.com/la-premier-league-abrira-el-2027-con-dos-grandes-partidos-arsenal-ipswich-y-manchester-city-tottenham/",
-  "https://cholilaonline.ar/2026/12/cesar-treffinger-cambios-lla-chubut-cuestiono-karina-milei.html",
-  "https://cholilaonline.ar/2026/12/emmanuel-macron-espiritu-resistencia-elecciones-abril-francia-marine-le-pen.html",
-  "https://cholilaonline.ar/2026/12/monumental-leonardo-ponzio-despidio-2026-hinchas-river-esta-casa-es-de-ustedes.html",
-  "https://cholilaonline.ar/2026/12/victoria-villarruel-cuidar-lo-nuestro-distancia-javier-milei.html"
- ]
-}
+{"notas": [
+{"id":"deporte-chubut-2026-balance-records","sec":"deportes","ciudad":"Provincia","tema":"Balance deportivo 2026","lugar":"lead",
+"titulo":"Un 2026 histórico para el deporte de Chubut: récord de 43 medallas en los Evita y subcampeonato en los EPADE",
+"bajada":"La delegación chubutense logró su mejor marca en los Juegos Nacionales Evita y se destacó en torneos nacionales e internacionales durante el año.",
+"cuerpo":["En los Juegos Nacionales Juveniles Evita, Chubut alcanzó un récord histórico de 43 preseas: 18 de oro, 11 de plata y 14 de bronce. El deporte convencional aportó 19 podios y el adaptado, otros 24.","Entre las figuras del año, el boxeador trelewense Salvador Wittenkamp fue campeón nacional en la categoría hasta 69 kilos. También sobresalieron Maia Monín y Valentino Bonelli en atletismo, Astrid Secchi Troncoso en canotaje, Guadalupe Miguelezzi Mussano, campeona argentina de gimnasia de trampolín, y Amparo Iralde Thierry, que junto a Lola Núñez ganó el título nacional de menores en pádel. Candela Velázquez se consagró campeona panamericana de canotaje.","En los Juegos EPADE, Chubut fue subcampeona general con 89 puntos y ganó los títulos de atletismo femenino y masculino y de handball femenino y masculino. Además, fue subcampeona en fútbol femenino, mountain bike masculino y vóley femenino.","El presidente de Chubut Deportes, Milton Reyes, sostuvo que \"los resultados son consecuencia de una planificación deportiva sostenida durante todo el año\"."],
+"foto":"chicos","arte":"cancha","origen":"https://cholilaonline.ar/2026/12/un-2026-historico-para-el-deporte-de-chubut-record-mundial-de-tobias-mario-43-medallas-en-los-evita-y-160-obras-del-plan-galina.html"},
+{"id":"clima-1-enero-2027-chubut","sec":"ultimas","ciudad":"Comodoro Rivadavia","tema":"Clima","lugar":"lado",
+"titulo":"Clima para el 1° de enero: día caluroso en Comodoro, con máxima de 27° y sin viento",
+"bajada":"El Servicio Meteorológico Nacional anticipa un viernes sin lluvias en la Cuenca, con más calor en Trelew y ráfagas en la costa.",
+"cuerpo":["Para el viernes 1° de enero, el SMN prevé en Comodoro Rivadavia y Rada Tilly un día parcialmente nublado que irá despejando, con mínima de 13° y máxima de 27°, sin viento ni lluvias.","En Esquel habrá una máxima de 26° y sin ráfagas. En Trelew se espera una máxima de 30°, con ráfagas del noreste de entre 42 y 59 km/h. En Puerto Madryn, la máxima será de 27°, con viento del noreste que llegará a entre 60 y 69 km/h por la noche.","Para el sábado 2 de enero, en Comodoro se anticipa probabilidad de chaparrones durante la madrugada y la mañana, con 16° y ráfagas del este de entre 51 y 59 km/h, y una mejora hacia la tarde con máxima de 25°."],
+"foto":"costa","arte":"ciudad","foto_archivo":"auto/fotos_candidatas/cand-2.jpg","origen":"https://cholilaonline.ar/2026/12/27-grados-sin-viento-comodoro-rada-tilly-clima-1-enero-2027-chubut.html"}
+],
+"descartadas":["https://cholilaonline.ar/2026/12/vaca-muerta-2026-exportaciones-53-record-fracturas-empleo-rutas.html","https://cholilaonline.ar/2026/12/nacho-torres-exigio-comodoro-rivadavia-pirotecnia-cero-chubut.html"]}

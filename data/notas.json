@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "clima-1-enero-2027-chubut",
+   "fecha": "2026-12-31T21:06:43-03:00",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "Clima para el 1° de enero: día caluroso en Comodoro, con máxima de 27° y sin viento",
+   "bajada": "El Servicio Meteorológico Nacional anticipa un viernes sin lluvias en la Cuenca, con más calor en Trelew y ráfagas en la costa.",
+   "cuerpo": [
+    "Para el viernes 1° de enero, el SMN prevé en Comodoro Rivadavia y Rada Tilly un día parcialmente nublado que irá despejando, con mínima de 13° y máxima de 27°, sin viento ni lluvias.",
+    "En Esquel habrá una máxima de 26° y sin ráfagas. En Trelew se espera una máxima de 30°, con ráfagas del noreste de entre 42 y 59 km/h. En Puerto Madryn, la máxima será de 27°, con viento del noreste que llegará a entre 60 y 69 km/h por la noche.",
+    "Para el sábado 2 de enero, en Comodoro se anticipa probabilidad de chaparrones durante la madrugada y la mañana, con 16° y ráfagas del este de entre 51 y 59 km/h, y una mejora hacia la tarde con máxima de 25°."
+   ],
+   "arte": "ciudad",
+   "tema": "Clima",
+   "lugar": "lado"
+  },
+  {
+   "id": "deporte-chubut-2026-balance-records",
+   "fecha": "2026-12-31T21:06:42-03:00",
+   "sec": "deportes",
+   "ciudad": "Provincia",
+   "titulo": "Un 2026 histórico para el deporte de Chubut: récord de 43 medallas en los Evita y subcampeonato en los EPADE",
+   "bajada": "La delegación chubutense logró su mejor marca en los Juegos Nacionales Evita y se destacó en torneos nacionales e internacionales durante el año.",
+   "cuerpo": [
+    "En los Juegos Nacionales Juveniles Evita, Chubut alcanzó un récord histórico de 43 preseas: 18 de oro, 11 de plata y 14 de bronce. El deporte convencional aportó 19 podios y el adaptado, otros 24.",
+    "Entre las figuras del año, el boxeador trelewense Salvador Wittenkamp fue campeón nacional en la categoría hasta 69 kilos. También sobresalieron Maia Monín y Valentino Bonelli en atletismo, Astrid Secchi Troncoso en canotaje, Guadalupe Miguelezzi Mussano, campeona argentina de gimnasia de trampolín, y Amparo Iralde Thierry, que junto a Lola Núñez ganó el título nacional de menores en pádel. Candela Velázquez se consagró campeona panamericana de canotaje.",
+    "En los Juegos EPADE, Chubut fue subcampeona general con 89 puntos y ganó los títulos de atletismo femenino y masculino y de handball femenino y masculino. Además, fue subcampeona en fútbol femenino, mountain bike masculino y vóley femenino.",
+    "El presidente de Chubut Deportes, Milton Reyes, sostuvo que \"los resultados son consecuencia de una planificación deportiva sostenida durante todo el año\"."
+   ],
+   "arte": "cancha",
+   "tema": "Balance deportivo 2026",
+   "lugar": "lead"
+  },
+  {
    "id": "fiestas-populares-verano-2027-chubut",
    "fecha": "2026-12-31T20:06:14-03:00",
    "sec": "turismo",
@@ -200,8 +233,7 @@
     "Las obras se suman a otras realizadas durante el año, como pintura, acondicionamiento del gimnasio, el albergue y los vestuarios. De los Santos también reconoció el acompañamiento de Chubut Deportes y del Gobierno provincial para proyectos de mayor envergadura."
    ],
    "arte": "cancha",
-   "tema": "Obras en clubes",
-   "lugar": "lead"
+   "tema": "Obras en clubes"
   },
   {
    "id": "comodoro-sospechas-focos-intencionales-saavedra",
@@ -534,8 +566,7 @@
     "\"La ciudadanía con la que dialogo a diario reconoce y agradece el cambio positivo y notorio que hay en Lago Puelo desde que asumimos. Es por eso que vamos por una reelección\", expresó el mandatario, quien agregó que aún queda mucho por hacer."
    ],
    "arte": "valle",
-   "tema": "Elecciones 2027",
-   "lugar": "lado"
+   "tema": "Elecciones 2027"
   },
   {
    "id": "rawson-gas-areas-12-y-13-enero",
@@ -1328,40 +1359,6 @@
    ],
    "arte": "playa",
    "tema": "Incendio PECOM"
-  },
-  {
-   "id": "ceps-capacitaciones-2026-15000-participantes",
-   "fecha": "2026-12-30T18:06:51-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Las capacitaciones del CEPS cerraron 2026 con más de 15.000 participantes en 47 localidades",
-   "bajada": "La Dirección de Formación y el Centro de Estudios Políticos y Sociales registraron 16.516 inscripciones, un 65% más que en 2025.",
-   "cuerpo": [
-    "La Dirección de Formación y Capacitación y el Centro de Estudios Políticos y Sociales (CEPS), que dependen de la Secretaría General de Gobierno, cerraron 2026 con un fuerte crecimiento. Hubo 16.516 inscripciones, un 65% más que en 2025, y 15.378 participantes, un 16,5% más.",
-    "Además se entregaron 11.877 certificaciones, un 30,7% más que el año anterior, y las propuestas llegaron a 47 localidades. Sumando 2025 y 2026, se superaron las 26.000 inscripciones y las 20.000 certificaciones.",
-    "La descentralización fue uno de los ejes: se llevaron cursos a grandes ciudades y también a pequeñas localidades y comunas rurales, con modalidades presenciales, virtuales, híbridas y autoadministradas.",
-    "El trabajo se hizo junto a los tres Poderes del Estado provincial, municipios, universidades, empresas y organizaciones, y abarcó temas como tecnología, inteligencia artificial, salud, liderazgo, género y gestión pública."
-   ],
-   "arte": "escuela",
-   "gacetilla": true,
-   "tema": "Capacitación"
-  },
-  {
-   "id": "turismo-nacional-vuelve-trelew-14-marzo",
-   "fecha": "2026-12-30T18:06:50-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "El Turismo Nacional vuelve a Trelew el 14 de marzo y buscan traer también al Turismo Carretera",
-   "bajada": "El gobernador Ignacio Torres anunció la fecha junto al intendente Gerardo Merino y al piloto Mario Valle, que correrá en el TC desde 2027.",
-   "cuerpo": [
-    "El gobernador Ignacio Torres anunció que el Turismo Nacional regresará a Trelew el domingo 14 de marzo de 2027. También confirmó que se harán las gestiones necesarias para que la ciudad vuelva a recibir al Turismo Carretera, algo que no ocurre desde hace diez años.",
-    "El anuncio se hizo junto al intendente Gerardo Merino, el presidente de Chubut Deportes, Milton Reyes, y el piloto chubutense Mario Valle, que dará un salto a la máxima categoría del automovilismo argentino. \"Tenemos dos muy buenas noticias para Trelew\", dijo Torres.",
-    "Según el Gobernador, la Provincia y el Municipio trabajarán en las reformas que necesita el circuito trelewense para poder sumar al TC. Además, una semana antes de la presentación del Turismo Nacional, Valle hará una demostración abierta para que las familias conozcan el auto con el que competirá.",
-    "Torres destacó el movimiento turístico, comercial y económico que generan estas carreras y sostuvo que Chubut es \"la provincia que más automovilismo tiene en relación con su cantidad de habitantes\"."
-   ],
-   "arte": "ruta",
-   "gacetilla": true,
-   "tema": "Automovilismo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
