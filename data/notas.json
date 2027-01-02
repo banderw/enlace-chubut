@@ -77,6 +77,67 @@
  ],
  "notas": [
   {
+   "id": "aerolineas-perdidas-2026-combustible",
+   "fecha": "2027-01-02T00:06:52-03:00",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "titulo": "Aerolíneas Argentinas perdió $70.794 millones hasta septiembre por el alza del combustible",
+   "bajada": "La empresa no recibió fondos del Tesoro y ganó $24.786 millones en el tercer trimestre, lo que redujo las pérdidas acumuladas.",
+   "cuerpo": [
+    "Aerolíneas Argentinas registró pérdidas por $70.794 millones entre enero y septiembre de 2026, por el aumento del combustible. Según informó, no necesitó fondos del Tesoro y cumplió con todos sus compromisos financieros.",
+    "El combustible de aviación subió 98% entre enero y noviembre por la guerra en Medio Oriente, lo que le generó un costo imprevisto de US$150 millones. En el tercer trimestre, la compañía ganó $24.786 millones y redujo un 26% las pérdidas acumuladas en el primer semestre.",
+    "La empresa estima haber transportado 13,17 millones de pasajeros en 2026, un 3,1% más que en 2025. En enero sumará vuelos directos a Curazao y Cartagena de Indias, e incorporará 20 aviones entre 2027 y 2031 con recursos propios, con lo que renovará el 25% de su flota."
+   ],
+   "arte": "ciudad",
+   "tema": "Aerolíneas Argentinas"
+  },
+  {
+   "id": "cancilleria-alerta-no-viajar-medio-oriente",
+   "fecha": "2027-01-02T00:06:51-03:00",
+   "sec": "nacionales",
+   "ciudad": "Buenos Aires",
+   "titulo": "Cancillería emitió una alerta consular y recomienda evitar todo viaje a Medio Oriente",
+   "bajada": "El Gobierno argentino pidió no viajar a la región por el agravamiento del conflicto entre Estados Unidos, Israel e Irán y difundió canales de asistencia.",
+   "cuerpo": [
+    "La Cancillería Argentina emitió una alerta consular en la que recomienda a los ciudadanos evitar cualquier viaje o desplazamiento hacia Medio Oriente. La medida responde a los ataques cruzados entre Estados Unidos, Israel e Irán, al cierre de espacios aéreos y a las alertas de seguridad en distintos países del Golfo.",
+    "Para quienes ya están en la región, el organismo pidió extremar las precauciones, mantenerse informados y acatar las normas de resguardo dictadas por las autoridades locales.",
+    "El Ministerio de Relaciones Exteriores recordó que ante una emergencia los argentinos pueden recurrir a los canales oficiales y a los teléfonos de guardia de las representaciones diplomáticas en el exterior, además de la casilla de la Dirección de Argentinos en el Exterior (diare@mrecic.gov.ar)."
+   ],
+   "arte": "ciudad",
+   "tema": "Medio Oriente"
+  },
+  {
+   "id": "luna-primera-beba-2027-madryn",
+   "fecha": "2027-01-02T00:06:50-03:00",
+   "sec": "ultimas",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Nació la primera bebé de 2027 en Puerto Madryn, a las 17.34 del 1 de enero",
+   "bajada": "El Hospital Andrés Ísola informó el nacimiento; la beba pesó 3,200 kg, midió 48,5 cm y se encuentra en perfecto estado junto a su mamá.",
+   "cuerpo": [
+    "El Hospital Andrés Ísola de Puerto Madryn informó el nacimiento de la primera bebé de 2027 en la ciudad. Nació a las 17.34 del viernes 1 de enero, pesó 3,200 kg y midió 48,5 cm.",
+    "Tanto la recién nacida como su mamá están en perfecto estado de salud. El parto fue asistido por el equipo de tocoginecología del hospital.",
+    "El equipo trabajó durante toda la jornada del 1 de enero y saludó a la familia con un mensaje de felicitaciones."
+   ],
+   "arte": "ciudad",
+   "tema": "Año Nuevo 2027"
+  },
+  {
+   "id": "pecom-cnv-amparo-incendio-comodoro",
+   "fecha": "2027-01-02T00:06:49-03:00",
+   "sec": "policiales",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "PECOM informó a la CNV que la Justicia dictó una cautelar por el incendio en Comodoro",
+   "bajada": "La petrolera notificó a los organismos del mercado un amparo ambiental de la Provincia que le exige contener y reparar los daños del fuego del 3 de diciembre.",
+   "cuerpo": [
+    "La empresa PECOM comunicó a la Comisión Nacional de Valores, a Bolsas y Mercados Argentinos y a A3 Mercados la existencia de una medida cautelar en su contra. La nota fue emitida el 30 de diciembre de 2026 y corresponde al expediente 230/2026, impulsado por la Provincia del Chubut.",
+    "El amparo le impone obligaciones urgentes de contención, mitigación y reparación de los daños causados por el incendio del 3 de diciembre en su predio del parque industrial de Comodoro Rivadavia.",
+    "En su presentación, la compañía sostuvo que las medidas ordenadas por el tribunal «coinciden en lo sustancial» con tareas que ya venía realizando de manera voluntaria, en coordinación con las autoridades locales.",
+    "Ante los inversores, PECOM aseguró que el incendio y sus consecuencias ambientales «no afectarán de manera significativa» su situación patrimonial, económica o financiera ni la continuidad de sus operaciones."
+   ],
+   "arte": "petroleo",
+   "tema": "Incendio PECOM"
+  },
+  {
    "id": "clima-2-enero-2027-comodoro",
    "fecha": "2027-01-01T23:06:18-03:00",
    "sec": "ultimas",
@@ -1305,66 +1366,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "transporte-urbano-trelew-ano-nuevo",
-   "fecha": "2026-12-31T10:07:07-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Cómo funcionará el transporte urbano de Trelew en Año Nuevo",
-   "bajada": "Los colectivos circularán con frecuencia normal hoy hasta las 20 y el viernes 1 de enero con horario de domingo.",
-   "cuerpo": [
-    "La empresa Transporte El 22 informó cómo será el servicio urbano de pasajeros en Trelew durante las fiestas. Este jueves 31 de diciembre, víspera de Año Nuevo, los colectivos circularán con frecuencia normal, pero el servicio terminará a las 20.",
-    "El viernes 1 de enero, feriado, se aplicará la frecuencia de los domingos y los recorridos comenzarán a las 9. El sábado 2 de enero el transporte volverá a su frecuencia habitual.",
-    "La empresa también comunicó las tarifas actualizadas según la Ordenanza 14.249: el boleto único cuesta $1.830, y los beneficiarios de ANSES tienen una tarifa diferencial."
-   ],
-   "arte": "ciudad",
-   "tema": "Año Nuevo"
-  },
-  {
-   "id": "rescate-pareja-stand-up-paddle-playa-parana",
-   "fecha": "2026-12-31T10:07:06-03:00",
-   "sec": "policiales",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Prefectura rescató a una pareja que quedó a la deriva en stand up paddle frente a Playa Paraná",
-   "bajada": "Un cambio en la dirección del viento arrastró mar adentro a dos jóvenes que practicaban SUP en el Golfo Nuevo. Ambos están bien.",
-   "cuerpo": [
-    "Una pareja de jóvenes que practicaba stand up paddle en Playa Paraná, en Puerto Madryn, quedó a la deriva en el Golfo Nuevo después de que el viento rotara al sector oeste y la alejara de la costa sin posibilidad de volver por sus propios medios.",
-    "Personas que estaban en la playa advirtieron la situación y avisaron a la Prefectura Naval Argentina, que desplegó un operativo por agua y tierra hasta ubicar y asistir a los dos deportistas.",
-    "Una vez en la costa recibieron la asistencia correspondiente. Se encontraban en buen estado y fuera de peligro. El episodio vuelve a mostrar la importancia de extremar las medidas de prevención al practicar deportes náuticos."
-   ],
-   "arte": "mar",
-   "tema": "Rescates en el mar"
-  },
-  {
-   "id": "hermanas-proboste-lucha-olimpica-2027",
-   "fecha": "2026-12-31T09:06:32-03:00",
-   "sec": "deportes",
-   "ciudad": "Trelew",
-   "titulo": "Las luchadoras Yamila y Natalia Proboste hicieron balance de 2026 y miran el 2027",
-   "bajada": "Visitaron Chubut Deportes, donde fueron recibidas por su presidente, Milton Reyes, y repasaron una temporada con resultados provinciales, nacionales e internacionales.",
-   "cuerpo": [
-    "Las luchadoras chubutenses Yamila y Natalia Proboste, junto a su entrenador Omar Gutiérrez, visitaron Chubut Deportes, donde las recibió el presidente del organismo, Milton Reyes. Hicieron un balance de la temporada 2026 y charlaron sobre los objetivos para el año próximo.",
-    "Ambas tuvieron un año destacado, con buenos resultados en competencias provinciales, nacionales e internacionales, y representaron a Chubut en distintos escenarios. Natalia participó de un Panamericano U17 en Panamá y de un Sudamericano, donde compartió la experiencia internacional con su hermana.",
-    "Las hermanas destacaron los aprendizajes de cada competencia y la importancia del acompañamiento institucional para seguir creciendo en la lucha olímpica."
-   ],
-   "arte": "cancha",
-   "tema": "Lucha olímpica"
-  },
-  {
-   "id": "bomberos-trelew-piden-no-usar-pirotecnia",
-   "fecha": "2026-12-31T09:06:31-03:00",
-   "sec": "ultimas",
-   "ciudad": "Trelew",
-   "titulo": "Bomberos de Trelew pidieron no usar pirotecnia en las fiestas",
-   "bajada": "Difundieron un video con un mensaje de concientización y recordaron que en la ciudad está prohibida su venta.",
-   "cuerpo": [
-    "La Jefatura del Cuerpo Activo de Bomberos Voluntarios de Trelew difundió un mensaje de responsabilidad por el uso de pirotecnia en este fin de año. En un video, recordaron que lo que para algunos son unos segundos de diversión, para otros puede significar horas de angustia y consecuencias irreparables.",
-    "Señalaron que la pirotecnia afecta especialmente a personas con autismo, adultos mayores, bebés y animales, y que puede provocar lesiones graves e incendios de viviendas, pastizales y vegetación, sobre todo por las altas temperaturas y los fuertes vientos de la región.",
-    "También recordaron que en Trelew la venta de pirotecnia está prohibida y pidieron respetar la normativa municipal. «Que el único ruido de estas fiestas sea el de los abrazos, las risas y la alegría de encontrarnos», expresaron."
-   ],
-   "arte": "humo",
-   "tema": "Pirotecnia"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
