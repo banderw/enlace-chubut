@@ -77,6 +77,37 @@
  ],
  "notas": [
   {
+   "id": "guardavidas-playa-union-caida-hombre",
+   "fecha": "2027-01-02T03:06:11-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Guardavidas asistieron en Playa Unión a un hombre que se cayó y se lastimó la cabeza",
+   "bajada": "El episodio ocurrió el viernes a la tarde cerca del puesto 25. El hombre recibió curaciones y se pidió una ambulancia preventiva.",
+   "cuerpo": [
+    "Un hombre mayor de edad fue asistido el viernes por la tarde en Playa Unión tras caerse en la vía pública y sufrir golpes y cortes en la cabeza. Hacia las 16.15, guardavidas que estaban fuera de servicio advirtieron la situación y avisaron al personal del puesto 25.",
+    "Al llegar, los guardavidas controlaron al hombre y le hicieron las primeras curaciones. También pidieron de manera preventiva una ambulancia del Hospital. En el operativo participaron además efectivos de la Bicipolicía y de la Patrulla de Playa Unión.",
+    "Desde el cuerpo de guardavidas destacaron el compromiso y el trabajo coordinado de los equipos que intervinieron."
+   ],
+   "arte": "playa",
+   "tema": "Temporada 2027"
+  },
+  {
+   "id": "jineteada-adolescente-reservado-cencerro",
+   "fecha": "2027-01-02T03:06:10-03:00",
+   "sec": "ultimas",
+   "ciudad": "Dolavon",
+   "titulo": "Por primera vez en Chubut, una adolescente de 14 años jineteará un reservado",
+   "bajada": "La joven, oriunda de Dolavon, montará el 7 de febrero en la Fiesta de la Tropilla «El Cencerro», entre Gaiman y Dolavon.",
+   "cuerpo": [
+    "Una adolescente de 14 años de Dolavon, hija de una familia de tropilleros, realizará una monta especial en un reservado de la tropilla de Santo Tomé, de Puerto Madryn. Será la primera vez que una joven protagonice una jineteada de este tipo en la provincia: hay antecedentes en Río Negro, pero no en Chubut.",
+    "La actividad se hará el domingo 7 de febrero, en la edición verano de la Fiesta de la Tropilla «El Cencerro», organizada por la familia Arrative-Zeballos por segundo año consecutivo. El evento será en el campo de jineteada «El Cencerro», en la Ruta 25, entre Gaiman y Dolavon, y reunirá sobre todo a jinetes de la categoría de clinas.",
+    "Su monta se sumará a otras tres previstas, a cargo de Alex Giménez, actual campeón provincial en clinas, Benjamín Ñancutil y Jorge Arrative. Los anfitriones informaron que el programa arranca a las 9, con stands, tabeada, asado popular, folklore, payadores, tropillas invitadas y baile campero."
+   ],
+   "arte": "valle",
+   "tema": "Tradición criolla",
+   "sinFoto": true
+  },
+  {
    "id": "pro-chubut-luque-amenazas-torres",
    "fecha": "2027-01-02T02:07:01-03:00",
    "sec": "politica",
@@ -1337,36 +1368,6 @@
    ],
    "arte": "ciudad",
    "tema": "Obras en Rawson"
-  },
-  {
-   "id": "ypf-luz-parque-eolico-kosten",
-   "fecha": "2026-12-31T12:07:07-03:00",
-   "sec": "politica",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "YPF Luz sumó el Parque Eólico Kosten, en Pampa del Castillo",
-   "bajada": "La energética compró el 100% de GR Kosten S.A.U. y opera el complejo del departamento Escalante desde el 30 de octubre de 2026.",
-   "cuerpo": [
-    "YPF Luz incorporó a su cartera el Parque Eólico Kosten, ubicado en Pampa del Castillo, departamento Escalante, tras adquirir todo el paquete accionario de GR Kosten S.A.U. La empresa asumió la titularidad y la operación del complejo el 30 de octubre de 2026, según informó en un comunicado.",
-    "El parque funciona desde 2021 y registra una generación anual de 118,6 GWh. Toda su energía está comprometida bajo contratos, es decir que ya tiene su producción vendida.",
-    "Con esta compra, la compañía suma un nuevo activo de energías renovables en la provincia."
-   ],
-   "arte": "molino",
-   "tema": "Energía eólica"
-  },
-  {
-   "id": "beliz-brindis-barrio-inta-trelew",
-   "fecha": "2026-12-31T11:07:40-03:00",
-   "sec": "politica",
-   "ciudad": "Trelew",
-   "titulo": "Béliz encabezó un brindis de fin de año en el barrio Inta de Trelew y pidió un frente con los gremios",
-   "bajada": "El dirigente mercantil planteó construir un espacio con presencia territorial y foco en el empleo formal y el salario.",
-   "cuerpo": [
-    "Alfredo Béliz encabezó un encuentro y brindis de fin de año con vecinos del barrio Inta de Trelew, donde compartió un balance del año y renovó el compromiso de trabajo político y territorial de cara a los próximos desafíos.",
-    "Planteó la necesidad de profundizar una construcción política \"con fuerte presencia territorial\", con eje en el empleo formal, la recuperación del poder adquisitivo y la defensa del salario patagónico. \"Se vienen meses de mucho compromiso y trabajo político\", dijo.",
-    "El dirigente afirmó que quiere acompañar el frente que encabeza el gobernador Ignacio Torres y sumar gremios para armar un frente amplio con una agenda clara de empleo y mejores salarios. \"El movimiento obrero tiene mucho para aportar\", concluyó."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
