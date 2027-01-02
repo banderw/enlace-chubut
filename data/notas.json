@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "esquel-proyecto-planta-cloacas-listo",
+   "fecha": "2027-01-02T05:06:48-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Taccetta: Esquel es el único municipio de Chubut con el proyecto listo para una nueva planta de cloacas",
+   "bajada": "El intendente dijo que de los cinco servicios básicos solo falta el saneamiento cloacal y que espera conseguir financiamiento para la obra.",
+   "cuerpo": [
+    "El intendente de Esquel, Matías Taccetta, hizo un balance de las obras de infraestructura y aseguró que su gestión avanzó en cuatro de los cinco servicios que considera esenciales: agua, electricidad, gas y fibra óptica. El pendiente es el saneamiento cloacal.",
+    "Según explicó, el municipio trabajó con la Cooperativa 16 de Octubre en el proyecto técnico de la nueva planta, con el objetivo de acceder a financiamiento externo. «Lo único que nos faltaría es conseguir la obra de cloacas», dijo, y agregó que Esquel es el único municipio de la provincia con un proyecto listo para esa planta.",
+    "Taccetta repasó la captación de agua de La Buitrera, la obra de gas y la llegada de la fibra óptica, y sostuvo que la ciudad creció mucho sin que la infraestructura la acompañara: «Es una inversión que implica mucho dinero, pero decidimos priorizar las obras que mejoran la calidad de vida»."
+   ],
+   "arte": "valle",
+   "tema": "Obras Esquel"
+  },
+  {
+   "id": "reyes-magos-trelew-5-enero-inclusivo",
+   "fecha": "2027-01-02T05:06:47-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Los Reyes Magos recorrerán Trelew el 5 de enero con un tramo inclusivo y sin sirenas",
+   "bajada": "La caravana del Grupo Burbujas saldrá a las 22 desde Codepro y cerrará frente al Correo. Juntan 500 kilos de caramelos con donaciones.",
+   "cuerpo": [
+    "Los Reyes Magos volverán a recorrer las calles de Trelew el 5 de enero, en una nueva edición de la propuesta que organiza el Grupo Burbujas. La salida será a las 22 desde Codepro.",
+    "Cristian Markoski, uno de los organizadores, explicó que están juntando los 500 kilos de caramelos necesarios para el recorrido. Se pueden hacer donaciones por Mercado Pago, al alias REYES.BURBUJAS, o en los comercios adheridos que dispuso la Cámara de Comercio.",
+    "Markoski destacó que la iniciativa se realiza desde hace 34 años y reúne a varias generaciones de familias: «En 34 años han pasado un par de generaciones», dijo.",
+    "El recorrido será el mismo del año pasado, pero cambia el tramo inclusivo: estará en el bulevar de Marconi y Cambrin, adonde los Reyes llegarán cerca de las 23. Es un espacio sin sirenas ni luces, pensado para personas con hipersensibilidad acústica, sensibilidad a estímulos o movilidad reducida.",
+    "La otra novedad es el cierre: los Reyes Magos terminarán en un escenario que se instalará frente al edificio del Correo, en el centro de la ciudad."
+   ],
+   "arte": "ciudad",
+   "tema": "Reyes Magos"
+  },
+  {
    "id": "primer-bebe-2027-trelew-maximo",
    "fecha": "2027-01-02T04:06:14-03:00",
    "sec": "ultimas",
@@ -1340,36 +1372,6 @@
    ],
    "arte": "playa",
    "tema": "Playa Unión"
-  },
-  {
-   "id": "comedor-tzedeca-madryn-donaciones",
-   "fecha": "2026-12-31T12:07:11-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El comedor Tzedecá de Madryn asiste a más de 120 personas y pide donaciones",
-   "bajada": "Un grupo de mujeres entrega viandas cada sábado en el barrio Nueva Chubut, pero la falta de alimentos amenaza con frenar la tarea.",
-   "cuerpo": [
-    "Más de 120 personas reciben cada sábado una vianda en el comedor Tzedecá, en Río Pico y Sucre, barrio Nueva Chubut de Puerto Madryn. Lo sostiene un grupo de mujeres con recursos propios y la ayuda de algunos vecinos.",
-    "Asisten familias de Nueva Chubut, Alta Tensión y Pujol II, y también personas en situación de calle que encuentran allí un plato de comida los fines de semana.",
-    "Hoy, la falta de alimentos las llevó a pedir donaciones para poder seguir funcionando."
-   ],
-   "arte": "ciudad",
-   "tema": "Puerto Madryn"
-  },
-  {
-   "id": "salud-chubut-animales-ponzonosos",
-   "fecha": "2026-12-31T12:07:10-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Salud difundió recomendaciones ante picaduras de arañas, alacranes y serpientes",
-   "bajada": "Con el calor y las lluvias asociadas a El Niño aumenta la presencia de especies ponzoñosas; piden ir al hospital sin hacer torniquetes ni succionar el veneno.",
-   "cuerpo": [
-    "La Secretaría de Salud del Gobierno del Chubut difundió medidas para prevenir y actuar frente a picaduras o mordeduras de animales ponzoñosos como arañas, alacranes y serpientes. La advertencia llega con la temporada de calor, cuando crecen las actividades al aire libre y las consultas.",
-    "El organismo indicó que el fenómeno de El Niño y las lluvias favorecen la aparición de estas especies en la provincia.",
-    "Ante un accidente, recomiendan acudir al hospital público sin realizar torniquetes ni intentar succionar el veneno."
-   ],
-   "arte": "meseta",
-   "tema": "Salud"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
