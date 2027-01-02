@@ -1,5 +1,70 @@
-{"notas": [
-{"id":"zonza-nigro-candidato-intendente-madryn","sec":"politica","ciudad":"Puerto Madryn","tema":"Elecciones 2027","titulo":"Zonza Nigro confirmó que será candidato a intendente de Puerto Madryn","bajada":"Lo anunció en sus redes sociales tras varios meses de definiciones. El Partido Justicialista todavía no oficializó su postulación.","cuerpo":["Carlos Zonza Nigro confirmó a través de sus redes sociales que buscará la Intendencia de Puerto Madryn en las elecciones de 2027. La decisión llegó después de meses de incertidumbre sobre su futuro político.","Según contó, en este tiempo se reunió con distintos sectores de la ciudad y escuchó a los vecinos, además de conformar equipos de trabajo para pensar soluciones. \"Tenemos equipo, tenemos un plan, tenemos decisión para llevarlo adelante\", afirmó.","\"Después de 16 años llegó el momento de dar vuelta la página, porque crecer también es vivir mejor, es tener servicios en el barrio, tener nuevas oportunidades de trabajo, espacios para nuestros niños y tranquilidad para nuestros mayores\", expresó.","El Partido Justicialista aún no oficializó su candidatura."],"foto":"elecciones","foto_archivo":"auto/fotos_candidatas/cand-3.jpg","arte":"ciudad","origen":"https://www.elchubut.com.ar/puerto-madryn/2027-1-1-19-43-0-zonza-nigro-confirmo-su-candidatura-como-intendente"},
-{"id":"peruzotti-candidata-treffinger-madryn","sec":"politica","ciudad":"Puerto Madryn","tema":"Elecciones 2027","titulo":"Vanesa Peruzotti sería la candidata de Treffinger a la Intendencia de Puerto Madryn","bajada":"La abogada, ex presidenta del Comité UCR local, se habría sumado al espacio del diputado nacional, que competirá por la gobernación por fuera de La Libertad Avanza.","cuerpo":["Vanesa Peruzotti, ex presidenta del Comité UCR de Puerto Madryn, sería la opción de César Treffinger para competir por la Intendencia madrynense en las elecciones de marzo del próximo año. Se trata de una definición que empieza a sondearse tras la decisión del diputado nacional de ir por la gobernación de Chubut fuera de La Libertad Avanza.","Treffinger se presentará con el sello del Partido Independiente del Chubut (PICH), que debe aceptarlo en asamblea por tratarse de un candidato extrapartidario. Con esa decisión, el partido del Gobierno nacional se queda sin su figura central en la provincia.","Peruzotti se acercó al espacio de Treffinger hace algún tiempo y participó en actos oficiales de La Libertad Avanza, como el que se hizo el año pasado en Comodoro Rivadavia. La abogada dejó de presidir el Comité local y viene marcando públicamente sus diferencias con el gobierno provincial y su distancia del radicalismo. En 2023 había acompañado a Daniel Laudonio en su fórmula, aunque luego fue reemplazada.","Todavía habrá que esperar las decisiones de los dirigentes libertarios de Puerto Madryn, donde Alejandro Caminoa aparece como referente."],"foto":"elecciones","arte":"ciudad","origen":"https://www.elchubut.com.ar/puerto-madryn/2027-1-1-19-37-0-peruzotti-seria-la-candidata-de-treffinger-en-madryn"}
-],
-"descartadas":["https://www.diariojornada.com.ar/429849/policiales/un_joven_detenido_por_conducir_una_motorhome_robada","https://www.elchubut.com.ar/espectaculos/2027-1-1-15-37-0-telefe-confirmo-quienes-estaran-este-domingo-en-la-pena-de-morfi","https://www.elchubut.com.ar/deportes/2027-1-1-19-44-0-cuatro-jugadores-de-boca-integran-el-equipo-ideal-de-america-2026","https://www.eldiarioweb.com/2027/01/verano-en-chubut-naturaleza-de-costa-a-cordillera/","https://canal12web.com/la-fecha-17-de-la-serie-a-comenzara-este-sabado-con-cinco-encuentros/"]}
+{
+ "notas": [
+  {
+   "id": "petersen-vicegobernador-caneo-gen",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "Petersen será candidato a vicegobernador junto a Caneo en la fórmula del GEN",
+   "bajada": "El referente de Generación para un Encuentro Nacional confirmó la dupla para las elecciones del 21 de marzo, aunque los certificados de reincidencia demoran la presentación de las listas.",
+   "cuerpo": [
+    "Oscar Petersen, referente del partido Generación para un Encuentro Nacional (GEN), confirmó que será candidato a vicegobernador de Chubut y acompañará a Gabriel Caneo en la fórmula provincial del espacio, de cara a las elecciones del 21 de marzo.",
+    "Explicó que la dupla ya está definida, pero que todavía falta completar otros aspectos de las candidaturas para las distintas categorías. Uno de los problemas que enfrenta el espacio, igual que otras fuerzas, son las demoras en los certificados de reincidencia: «Se está haciendo un poco complicado obtenerlos», indicó.",
+    "Según Petersen, esas dificultades administrativas retrasan la definición de las nóminas, pero todavía hay margen, ya que el plazo de presentación de candidaturas se extiende hasta el 15 de enero. Esperan avanzar con las definiciones pendientes en los próximos días, una vez terminado el fin de semana."
+   ],
+   "foto": "elecciones",
+   "arte": "ciudad",
+   "lugar": "lead",
+   "origen": "https://www.elchubut.com.ar/regionales/2027-1-1-20-32-0-petersen-aseguro-que-acompanara-a-caneo-en-la-formula-del-gen-para-la-gobernacion"
+  },
+  {
+   "id": "alerta-amarilla-tormentas-chubut-sabado",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Clima",
+   "titulo": "Sigue la alerta amarilla por tormentas en Chubut: se esperan hasta 25 mm y granizo",
+   "bajada": "El Servicio Meteorológico Nacional advierte por tormentas localmente fuertes durante la tarde del sábado, mientras la cordillera tendrá calor de hasta 32 grados.",
+   "cuerpo": [
+    "Chubut continúa bajo alerta amarilla por tormentas. Según el Servicio Meteorológico Nacional, durante la tarde de este sábado habrá inestabilidad en distintas zonas de la provincia, con tormentas aisladas de variada intensidad y algunas localmente fuertes.",
+    "Los fenómenos podrían venir acompañados de lluvias abundantes en períodos cortos, caída de granizo, frecuente actividad eléctrica y ráfagas intensas. Se estiman acumulados de entre 10 y 25 milímetros, valores que podrían superarse de manera puntual. Las tormentas más fuertes se esperan en Rawson, Trelew, Gaiman y Puerto Madryn.",
+    "En Comodoro Rivadavia habrá una jornada nublada con chaparrones, entre 13 y 22 grados. En Esquel, en cambio, se prevé un día despejado con máxima de 32 grados, y rige un alerta amarillo por altas temperaturas en Cushamen, Futaleufú, Languiñeo, Tehuelches y Río Senguer.",
+    "Se recomienda mantenerse informado por los canales oficiales y tomar precauciones."
+   ],
+   "foto": "lluvia",
+   "arte": "noche",
+   "lugar": "lado",
+   "origen": "https://www.diariojornada.com.ar/429850/magazine/no_afloja_la_alerta_amarilla_por_tormentas_en_chubut"
+  },
+  {
+   "id": "camarones-bomba-acueducto",
+   "sec": "ultimas",
+   "ciudad": "Camarones",
+   "tema": "Camarones",
+   "titulo": "Camarones reemplazó la bomba principal de su nuevo acueducto",
+   "bajada": "El recambio busca mejorar el rendimiento del sistema de abastecimiento de agua de la localidad.",
+   "cuerpo": [
+    "La bomba principal del nuevo acueducto de Camarones fue reemplazada en una intervención pensada para mejorar el rendimiento del sistema de abastecimiento de agua de la localidad.",
+    "Los trabajos se hicieron en forma conjunta entre la Dirección General de Servicios Públicos, personal técnico y operativo de la Sociedad Cooperativa Popular Limitada de Comodoro Rivadavia y trabajadores del Departamento de Agua de la Municipalidad de Camarones.",
+    "El recambio apunta a optimizar el funcionamiento de la infraestructura y a mejorar su capacidad para responder a las necesidades de la población, en el marco del mantenimiento del sistema hídrico local."
+   ],
+   "foto": "agua",
+   "arte": "valle",
+   "foto_archivo": "auto/fotos_candidatas/cand-2.jpg",
+   "lugar": "lado",
+   "origen": "https://www.elchubut.com.ar/regionales/2027-1-1-20-33-0-camarones-reemplazo-la-bomba-principal-del-nuevo-acueducto"
+  }
+ ],
+ "descartadas": [
+  "https://www.diariojornada.com.ar/429852/policiales/dos_heridos_al_volcar_un_cuatriciclo_en_piramides",
+  "https://www.diariojornada.com.ar/429851/magazine/un_accidente_fatal_una_asistencia_y_un_incendio_las_primeras_intervenciones_en_2027",
+  "https://www.elchubut.com.ar/nota/2027-1-2-8-58-0-hotel-vaim-de-jon-fosse-el-desconcierto-de-estar-en-ninguna-parte",
+  "https://www.elchubut.com.ar/rawson/2027-1-1-20-23-0-empleados-municipales-disenaron-y-desarrollaron-un-nuevo-sistema-de-fichaje-digital",
+  "https://canal12web.com/maximo-y-luna-los-primeros-bebes-de-2027-en-trelew-y-madryn/",
+  "https://canal12web.com/como-estara-el-clima-en-chubut-este-sabado-2-de-enero/",
+  "https://canal12web.com/laliga-de-espana-vuelve-a-la-actividad-con-una-nueva-fecha-cargada-de-clasicos-y-partidos-decisivos/",
+  "https://cholilaonline.ar/2027/01/trelew-y-madryn-celebran-asi-nacieron-los-primeros-bebes-de-2027.html",
+  "https://cholilaonline.ar/2027/01/incendio-comodoro-rivadavia-pecom-informo-cnv-amparo-judicial-chubut-balances.html",
+  "https://cholilaonline.ar/2027/01/centros-esquel-golondrinas-chubut-monitoreo-inteligente-incendios-12-focos-verano.html",
+  "https://cholilaonline.ar/2027/01/fuego-en-laliga-vuelve-el-futbol-con-el-derbi-catalan-y-julian.html"
+ ]
+}

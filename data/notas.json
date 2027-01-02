@@ -77,6 +77,55 @@
  ],
  "notas": [
   {
+   "id": "camarones-bomba-acueducto",
+   "fecha": "2027-01-02T09:06:46-03:00",
+   "sec": "ultimas",
+   "ciudad": "Camarones",
+   "titulo": "Camarones reemplazó la bomba principal de su nuevo acueducto",
+   "bajada": "El recambio busca mejorar el rendimiento del sistema de abastecimiento de agua de la localidad.",
+   "cuerpo": [
+    "La bomba principal del nuevo acueducto de Camarones fue reemplazada en una intervención pensada para mejorar el rendimiento del sistema de abastecimiento de agua de la localidad.",
+    "Los trabajos se hicieron en forma conjunta entre la Dirección General de Servicios Públicos, personal técnico y operativo de la Sociedad Cooperativa Popular Limitada de Comodoro Rivadavia y trabajadores del Departamento de Agua de la Municipalidad de Camarones.",
+    "El recambio apunta a optimizar el funcionamiento de la infraestructura y a mejorar su capacidad para responder a las necesidades de la población, en el marco del mantenimiento del sistema hídrico local."
+   ],
+   "arte": "valle",
+   "tema": "Camarones",
+   "lugar": "lado"
+  },
+  {
+   "id": "alerta-amarilla-tormentas-chubut-sabado",
+   "fecha": "2027-01-02T09:06:45-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Sigue la alerta amarilla por tormentas en Chubut: se esperan hasta 25 mm y granizo",
+   "bajada": "El Servicio Meteorológico Nacional advierte por tormentas localmente fuertes durante la tarde del sábado, mientras la cordillera tendrá calor de hasta 32 grados.",
+   "cuerpo": [
+    "Chubut continúa bajo alerta amarilla por tormentas. Según el Servicio Meteorológico Nacional, durante la tarde de este sábado habrá inestabilidad en distintas zonas de la provincia, con tormentas aisladas de variada intensidad y algunas localmente fuertes.",
+    "Los fenómenos podrían venir acompañados de lluvias abundantes en períodos cortos, caída de granizo, frecuente actividad eléctrica y ráfagas intensas. Se estiman acumulados de entre 10 y 25 milímetros, valores que podrían superarse de manera puntual. Las tormentas más fuertes se esperan en Rawson, Trelew, Gaiman y Puerto Madryn.",
+    "En Comodoro Rivadavia habrá una jornada nublada con chaparrones, entre 13 y 22 grados. En Esquel, en cambio, se prevé un día despejado con máxima de 32 grados, y rige un alerta amarillo por altas temperaturas en Cushamen, Futaleufú, Languiñeo, Tehuelches y Río Senguer.",
+    "Se recomienda mantenerse informado por los canales oficiales y tomar precauciones."
+   ],
+   "arte": "noche",
+   "tema": "Clima",
+   "lugar": "lado"
+  },
+  {
+   "id": "petersen-vicegobernador-caneo-gen",
+   "fecha": "2027-01-02T09:06:44-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "Petersen será candidato a vicegobernador junto a Caneo en la fórmula del GEN",
+   "bajada": "El referente de Generación para un Encuentro Nacional confirmó la dupla para las elecciones del 21 de marzo, aunque los certificados de reincidencia demoran la presentación de las listas.",
+   "cuerpo": [
+    "Oscar Petersen, referente del partido Generación para un Encuentro Nacional (GEN), confirmó que será candidato a vicegobernador de Chubut y acompañará a Gabriel Caneo en la fórmula provincial del espacio, de cara a las elecciones del 21 de marzo.",
+    "Explicó que la dupla ya está definida, pero que todavía falta completar otros aspectos de las candidaturas para las distintas categorías. Uno de los problemas que enfrenta el espacio, igual que otras fuerzas, son las demoras en los certificados de reincidencia: «Se está haciendo un poco complicado obtenerlos», indicó.",
+    "Según Petersen, esas dificultades administrativas retrasan la definición de las nóminas, pero todavía hay margen, ya que el plazo de presentación de candidaturas se extiende hasta el 15 de enero. Esperan avanzar con las definiciones pendientes en los próximos días, una vez terminado el fin de semana."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "peruzotti-candidata-treffinger-madryn",
    "fecha": "2027-01-02T08:07:08-03:00",
    "sec": "politica",
@@ -168,8 +217,7 @@
     "Lo atendieron los doctores Sol Danzo, el residente Francisco Alfonso, Carolina Ramos y Neo Gustavo Kraguic, junto con la enfermera Fernanda Grande. El padre acompañó a su esposa durante todo el proceso."
    ],
    "arte": "ciudad",
-   "tema": "Primeros bebés 2027",
-   "lugar": "lado"
+   "tema": "Primeros bebés 2027"
   },
   {
    "id": "show-drones-fuegos-el-elsa-2027",
@@ -185,8 +233,7 @@
     "Biss anticipó que el 9 de enero se presentará Ráfaga y que durante el verano habrá espectáculos nacionales y actividades con artistas locales en el Anfiteatro de Playa Unión. El secretario de Educación, Cultura y Recreación, Daniel Tamame, dijo que «la respuesta de los vecinos de Rawson y de la comarca fue fantástica»."
    ],
    "arte": "noche",
-   "tema": "Verano 2027",
-   "lugar": "lead"
+   "tema": "Verano 2027"
   },
   {
    "id": "guardavidas-playa-union-caida-hombre",
@@ -556,8 +603,7 @@
     "El presidente del club, Jorge Cáceres, dijo que están \"muy contentos porque es algo que era impensado\" y aseguró que se sienten \"recontra acompañados\" por el Plan Galina. Agregó que \"toda la sociedad se va a ver beneficiada por esta obra\"."
    ],
    "arte": "cancha",
-   "tema": "Plan Galina",
-   "lugar": "lado"
+   "tema": "Plan Galina"
   },
   {
    "id": "verano-2027-chubut-propuesta-turistica",
@@ -1329,51 +1375,6 @@
    ],
    "arte": "ciudad",
    "tema": "Gobierno de Torres"
-  },
-  {
-   "id": "pecom-caleta-olivia-analisis-agua-dentro-de-norma",
-   "fecha": "2026-12-31T13:07:19-03:00",
-   "sec": "cuenca",
-   "ciudad": "Caleta Olivia",
-   "titulo": "PECOM informó que el agua de Caleta Olivia no tiene hidrocarburos y cumple los valores de referencia",
-   "bajada": "La empresa difundió estudios de playas y sectores mar adentro tomados el 11 de diciembre.",
-   "cuerpo": [
-    "PECOM difundió estudios ambientales sobre el agua de mar en Caleta Olivia que no detectaron hidrocarburos ni compuestos orgánicos vinculados al episodio registrado en Comodoro Rivadavia. Según la empresa, todos los puntos relevados cumplieron con los parámetros de referencia vigentes.",
-    "El muestreo abarcó playas y sectores mar adentro y se realizó el 11 de diciembre, dentro del plan de monitoreo que acompaña las tareas de respuesta y remediación ambiental. Los análisis estuvieron a cargo del laboratorio Induser y evaluaron la aptitud recreativa del agua.",
-    "Los resultados se compararon con el Decreto Reglamentario 831/93, Anexo II, Tabla 7, que fija niveles guía de calidad de agua para recreación."
-   ],
-   "arte": "mar",
-   "tema": "Incendio PECOM"
-  },
-  {
-   "id": "oficina-anticorrupcion-sede-propia-rawson-obras",
-   "fecha": "2026-12-31T13:07:18-03:00",
-   "sec": "politica",
-   "ciudad": "Rawson",
-   "titulo": "La Oficina Anticorrupción comienza las obras de su sede propia en Rawson",
-   "bajada": "Un convenio con la Municipalidad habilita el cercado y el movimiento de suelos en el predio donde se levantará el edificio.",
-   "cuerpo": [
-    "La Oficina Anticorrupción firmó un convenio con la Municipalidad de Rawson que permite iniciar los primeros trabajos en el terreno donde se construirá su edificio propio, empezando por el cercado y el movimiento de suelos.",
-    "El acuerdo establece que el municipio aportará personal capacitado, maquinaria e infraestructura, y facilitará la compra de materiales a través de su hormigonera a precios más accesibles.",
-    "El fiscal anticorrupción, Diego Carmona, explicó que el primer desafío fue conseguir la tierra, ya que el organismo no tenía un espacio propio. Las conversaciones con el intendente comenzaron hace aproximadamente un año y derivaron en la asignación de un macizo municipal, delimitado después por una segunda ordenanza del Concejo Deliberante."
-   ],
-   "arte": "ciudad",
-   "tema": "Oficina Anticorrupción"
-  },
-  {
-   "id": "cerezas-gaiman-food-trucks-buenos-aires",
-   "fecha": "2026-12-31T13:07:17-03:00",
-   "sec": "ultimas",
-   "ciudad": "Gaiman",
-   "titulo": "Las cerezas de Gaiman llegan por primera vez a Buenos Aires con food trucks",
-   "bajada": "La Cooperativa Puente Colgante expande la venta de su fruta al público argentino, con puntos en Nordelta y Pinamar.",
-   "cuerpo": [
-    "La Cooperativa Puente Colgante, con sede en Gaiman, atraviesa una temporada de fuerte expansión comercial para sus cerezas premium. Aunque la mayor parte de las cajas se destina a la exportación, la entidad apuesta a acercar su producción al público local con una red de food trucks.",
-    "Sol Vinent, referente de la cooperativa, contó que este verano llegaron por primera vez a la provincia de Buenos Aires, con presencia en Nordelta y Pinamar. «Inauguramos en Nordelta, que es la primera vez que llegamos a Buenos Aires, y Pinamar, así que estamos muy contentos», dijo.",
-    "Los puntos de venta habituales siguen funcionando en la Patagonia: Coral, por cuarto año consecutivo, El Tenas, Trelew, Playa Unión, Rada Tilly y San Antonio."
-   ],
-   "arte": "valle",
-   "tema": "Cerezas"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
