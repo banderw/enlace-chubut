@@ -77,6 +77,38 @@
  ],
  "notas": [
   {
+   "id": "peruzotti-candidata-treffinger-madryn",
+   "fecha": "2027-01-02T08:07:08-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Vanesa Peruzotti sería la candidata de Treffinger a la Intendencia de Puerto Madryn",
+   "bajada": "La abogada, ex presidenta del Comité UCR local, se habría sumado al espacio del diputado nacional, que competirá por la gobernación por fuera de La Libertad Avanza.",
+   "cuerpo": [
+    "Vanesa Peruzotti, ex presidenta del Comité UCR de Puerto Madryn, sería la opción de César Treffinger para competir por la Intendencia madrynense en las elecciones de marzo del próximo año. Se trata de una definición que empieza a sondearse tras la decisión del diputado nacional de ir por la gobernación de Chubut fuera de La Libertad Avanza.",
+    "Treffinger se presentará con el sello del Partido Independiente del Chubut (PICH), que debe aceptarlo en asamblea por tratarse de un candidato extrapartidario. Con esa decisión, el partido del Gobierno nacional se queda sin su figura central en la provincia.",
+    "Peruzotti se acercó al espacio de Treffinger hace algún tiempo y participó en actos oficiales de La Libertad Avanza, como el que se hizo el año pasado en Comodoro Rivadavia. La abogada dejó de presidir el Comité local y viene marcando públicamente sus diferencias con el gobierno provincial y su distancia del radicalismo. En 2023 había acompañado a Daniel Laudonio en su fórmula, aunque luego fue reemplazada.",
+    "Todavía habrá que esperar las decisiones de los dirigentes libertarios de Puerto Madryn, donde Alejandro Caminoa aparece como referente."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "zonza-nigro-candidato-intendente-madryn",
+   "fecha": "2027-01-02T08:07:07-03:00",
+   "sec": "politica",
+   "ciudad": "Puerto Madryn",
+   "titulo": "Zonza Nigro confirmó que será candidato a intendente de Puerto Madryn",
+   "bajada": "Lo anunció en sus redes sociales tras varios meses de definiciones. El Partido Justicialista todavía no oficializó su postulación.",
+   "cuerpo": [
+    "Carlos Zonza Nigro confirmó a través de sus redes sociales que buscará la Intendencia de Puerto Madryn en las elecciones de 2027. La decisión llegó después de meses de incertidumbre sobre su futuro político.",
+    "Según contó, en este tiempo se reunió con distintos sectores de la ciudad y escuchó a los vecinos, además de conformar equipos de trabajo para pensar soluciones. \"Tenemos equipo, tenemos un plan, tenemos decisión para llevarlo adelante\", afirmó.",
+    "\"Después de 16 años llegó el momento de dar vuelta la página, porque crecer también es vivir mejor, es tener servicios en el barrio, tener nuevas oportunidades de trabajo, espacios para nuestros niños y tranquilidad para nuestros mayores\", expresó.",
+    "El Partido Justicialista aún no oficializó su candidatura."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
    "id": "esquel-preso-salida-transitoria-alcoholizado",
    "fecha": "2027-01-02T06:06:30-03:00",
    "sec": "policiales",
@@ -1342,36 +1374,6 @@
    ],
    "arte": "valle",
    "tema": "Cerezas"
-  },
-  {
-   "id": "resonador-hospital-regional-comodoro-hasta-medianoche",
-   "fecha": "2026-12-31T13:07:16-03:00",
-   "sec": "cuenca",
-   "ciudad": "Comodoro Rivadavia",
-   "titulo": "El resonador del Hospital Regional de Comodoro atenderá hasta la medianoche, también los fines de semana",
-   "bajada": "La ampliación horaria busca dar respuesta a la creciente demanda del sistema público de salud.",
-   "cuerpo": [
-    "El Hospital Regional de Comodoro Rivadavia amplió el horario de su resonador magnético, que ahora funcionará hasta la medianoche, incluidos los sábados y domingos. Lo confirmó el director de Clínicas Indirectas, Miguel Ángel Tula.",
-    "Tula explicó que el equipo, que entró en funciones en septiembre de 2025, es clave para quienes no tienen obra social. La extensión busca facilitar el acceso de pacientes que por razones laborales, familiares, sociales o de distancia no pueden asistir en los horarios habituales.",
-    "Señaló además que la demanda en Diagnóstico por Imágenes se multiplicó de forma exponencial a raíz de la crisis petrolera."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud pública"
-  },
-  {
-   "id": "rawson-recibe-2027-250-drones-el-elsa",
-   "fecha": "2026-12-31T13:07:15-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson recibirá el 2027 con 250 drones, fuegos lumínicos y baile popular en El Elsa",
-   "bajada": "El espectáculo comenzará a la 1:30 del 1 de enero en Playa Unión, con sectores delimitados para el público, estacionamiento y baños.",
-   "cuerpo": [
-    "La Municipalidad de Rawson prepara para la madrugada del 1 de enero un show de unos 250 drones que formarán 19 figuras inspiradas en la flora y la fauna de la región, acompañadas por música, durante unos 10 minutos. Habrá además fuegos artificiales lumínicos, musicales e insonoros sobre el puente de acceso a Playa Magagna, de entre 9 y 10 minutos.",
-    "El secretario de Educación, Cultura y Recreación, Daniel Tamame, explicó que el área de operación de los drones estará cercada con vallas y restringida. Los espectadores deberán ubicarse a 250 metros del perímetro de seguridad y respetar las indicaciones del personal.",
-    "El predio tendrá baños químicos a unos 50 metros del sector del público y un estacionamiento en el campo ubicado en la parte posterior. Habrá cortes de tránsito en la zona. Al terminar los shows se realizará un baile popular en el sector Sunset."
-   ],
-   "arte": "noche",
-   "tema": "Año Nuevo"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
