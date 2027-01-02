@@ -77,6 +77,21 @@
  ],
  "notas": [
   {
+   "id": "esquel-preso-salida-transitoria-alcoholizado",
+   "fecha": "2027-01-02T06:06:30-03:00",
+   "sec": "policiales",
+   "ciudad": "Esquel",
+   "titulo": "Esquel: un preso con salida transitoria fue detenido en la calle alcoholizado en Fin de Año",
+   "bajada": "El hombre había sido autorizado a pasar el Año Nuevo con su familia, pero la Policía lo encontró ebrio en la vía pública y lo devolvió a la comisaría.",
+   "cuerpo": [
+    "Un interno que gozaba de una salida transitoria para celebrar el fin de año con sus familiares fue detenido en Esquel el 31 de diciembre, alrededor de las 20.30, cuando un móvil policial que realizaba un patrullaje preventivo lo interceptó en inmediaciones de las calles Sáenz Peña y Fleming.",
+    "Los efectivos vieron al hombre con bolsas en ambas manos. Al acercarse notaron que balbuceaba y tenía dificultades para coordinar sus movimientos, signos que atribuyeron al consumo de alcohol. Al identificarlo comprobaron que se trataba de una persona con salida transitoria otorgada por la Justicia.",
+    "Por disposición del juez penal Ricardo Rolón, el hombre regresó al pabellón Nº 2 de la Comisaría Segunda, donde ya se encontraba detenido por un delito cometido anteriormente."
+   ],
+   "arte": "noche",
+   "tema": "Policiales Esquel"
+  },
+  {
    "id": "esquel-proyecto-planta-cloacas-listo",
    "fecha": "2027-01-02T05:06:48-03:00",
    "sec": "ultimas",
@@ -1357,21 +1372,6 @@
    ],
    "arte": "noche",
    "tema": "Año Nuevo"
-  },
-  {
-   "id": "playa-union-escalera-guardavidas",
-   "fecha": "2026-12-31T12:07:12-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Guardavidas de Playa Unión armaron una bajada con escalones para acceder a la costa",
-   "bajada": "La obra del Sector 4 busca que las personas mayores puedan llegar a la playa de forma más cómoda y segura.",
-   "cuerpo": [
-    "Los guardavidas del Sector 4 de Playa Unión construyeron una bajada con escalones para facilitar el acceso a la costa, especialmente a las personas mayores.",
-    "\"Se trata de una iniciativa que busca mejorar la accesibilidad y que todos puedan disfrutar de nuestra playa\", manifestaron desde sus redes sociales.",
-    "Obras Públicas de la Municipalidad de Rawson colaboró con el material de relleno y lo distribuyó con maquinaria."
-   ],
-   "arte": "playa",
-   "tema": "Playa Unión"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
