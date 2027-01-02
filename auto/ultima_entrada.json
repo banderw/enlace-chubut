@@ -1,11 +1,31 @@
 {
- "notas": [],
+ "notas": [
+  {
+   "id": "clima-2-enero-2027-comodoro",
+   "sec": "ultimas",
+   "ciudad": "Comodoro Rivadavia",
+   "tema": "Clima",
+   "titulo": "Sábado con chaparrones en Comodoro y Rada Tilly, con máxima de 22°",
+   "bajada": "El Servicio Meteorológico Nacional prevé lluvias intermitentes en la Cuenca y una mejora gradual hacia la noche.",
+   "cuerpo": [
+    "Para este sábado 2 de enero, el SMN anticipa en Comodoro Rivadavia y Rada Tilly chaparrones por la mañana y por la tarde, con un 40 % de probabilidad de lluvia y temperaturas de entre 15 y 22 grados. El viento será del este, de entre 13 y 22 km/h.",
+    "Hacia la noche se espera una mejora gradual, con menos viento y sin precipitaciones. Ambas ciudades quedan fuera de la alerta amarilla por tormentas que rige para la tarde en Gaiman, Rawson, Puerto Madryn y la meseta central, donde se esperan lluvias de entre 10 y 25 milímetros, granizo y ráfagas.",
+    "El domingo 3 el tiempo se estabilizará, con cielo algo nublado, mínima de 19 grados, máxima de 24 y sin lluvias. La semana arrancará con temperaturas en ascenso: 28 grados el lunes y 32 el martes.",
+    "Ante los chaparrones más intensos, se recomienda no sacar la basura, retirar objetos que impidan el escurrimiento del agua y evitar circular por calles inundadas."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-1.jpg",
+   "arte": "mar",
+   "lugar": "lead",
+   "origen": "https://cholilaonline.ar/2027/01/sabado-chaparrones-comodoro-rada-tilly-hora-mejora-fin-semana.html"
+  }
+ ],
  "descartadas": [
-  "https://www.elchubut.com.ar/rawson/2027-1-1-15-25-0-empleados-municipales-disenaron-y-desarrollaron-un-nuevo-sistema-de-fichaje-digital",
-  "https://www.elchubut.com.ar/espectaculos/2027-1-1-15-1-0-mauro-icardi-compro-anillo-y-ella-dijo-si",
-  "https://cholilaonline.ar/2027/01/shows-gratis-en-el-anfiteatro-de-playa-union-noche-caribena-el-sabado-y-artistas-regionales-el-domingo.html",
-  "https://cholilaonline.ar/2027/01/show-de-250-drones-en-el-elsa-inauguro-2027-rawson.html",
-  "https://cholilaonline.ar/2027/01/lula-impuesto-5-por-ciento-inversiones-inmobiliarias-agro-brasil-2027.html",
-  "https://cholilaonline.ar/2027/01/ofensiva-eeuu-israel-iran-explosiones-teheran-mashhad-advertencia-trump.html"
+  "https://www.eldiarioweb.com/2027/01/torres-cuando-las-cosas-se-hacen-bien-chubut-tiene-todo-para-salir-adelante/",
+  "https://www.eldiarioweb.com/2027/01/el-majestic-princess-adelanto-su-llegada-y-extiende-su-estadia-en-puerto-madryn/",
+  "https://www.eldiarioweb.com/2027/01/escala-la-tension-en-medio-oriente-tras-ataques-de-eeuu-e-israel/",
+  "https://cholilaonline.ar/2027/01/camiseta-river-125-anos-mejor-mundo-2026-juventus-napoli-alemania.html",
+  "https://cholilaonline.ar/2027/01/inflacion-esperada-salto-al-326-y-el-gba-lidero-el-aumento.html",
+  "https://cholilaonline.ar/2027/01/nacho-torres-cuando-las-cosas-se-hacen-bien-chubut-tiene-todo-para-salir-adelante-y-liderar-el-futuro.html"
  ]
 }
