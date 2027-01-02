@@ -77,6 +77,53 @@
  ],
  "notas": [
   {
+   "id": "pro-chubut-luque-amenazas-torres",
+   "fecha": "2027-01-02T02:07:01-03:00",
+   "sec": "politica",
+   "ciudad": "Comodoro Rivadavia",
+   "titulo": "El presidente del PRO Chubut acusó al diputado Luque por presuntas amenazas a Torres y a Leo Rocha",
+   "bajada": "Martín Gómez publicó un mensaje en redes en el que apunta contra Juan Pablo Luque tras el trascendido de un supuesto episodio de amenazas.",
+   "cuerpo": [
+    "El presidente del PRO en Chubut, Martín Gómez, publicó en X un mensaje dirigido al diputado nacional Juan Pablo Luque, a quien acusó de enviar personas armadas para amenazar al gobernador Ignacio Torres y al precandidato a intendente de Comodoro Rivadavia Leo Rocha.",
+    "«Te creés picante porque mandás a unos tipos armados a amenazar al Gobernador y a Leo Rocha», escribió Gómez, quien habló de «torpezas infantiles que pueden terminar mal» y cerró con un «No vuelven más». El posteo incluyó una foto de un acto de Luque donde aparece Adrián «Pepo» Currulef, empresario de Comodoro.",
+    "El mensaje se dio después de que trascendiera un presunto episodio de amenazas contra Torres y Rocha, en el que habría participado Currulef junto a otras personas. Según lo que circula, el grupo se habría movilizado en varios vehículos con intención de atacarlos. Se trata de trascendidos y de acusaciones políticas, no de hechos confirmados."
+   ],
+   "arte": "ciudad",
+   "tema": "Política Comodoro"
+  },
+  {
+   "id": "fiesta-salmon-carrenleufu-8va",
+   "fecha": "2027-01-02T02:07:00-03:00",
+   "sec": "turismo",
+   "ciudad": "Carrenleufú",
+   "titulo": "Carrenleufú comienza la 8ª Fiesta Nacional del Salmón del Pacífico con pesca y jineteadas",
+   "bajada": "Hoy y mañana, la localidad cordillerana tendrá concurso de pesca desde las 6, jineteadas, bingo, espectáculos y baile.",
+   "cuerpo": [
+    "Este sábado arranca en Carrenleufú, a 25 kilómetros de Corcovado y a solo 5 de Palena (Chile), la 8ª Fiesta Nacional del Salmón del Pacífico. La jornada empieza con el concurso de pesca a las 6 de la mañana y con actividades en el campo de jineteada desde las 9. La primera edición fue en 2007.",
+    "Hay más de 20 pescadores inscriptos, de Cholila, Esquel, Lago Puelo, Corcovado, Los Cipreses, Gastre, Plottier, Cushamen y Neuquén. Se premiará del primero al tercer puesto y mañana los pescadores volverán a salir a las 6. Habrá rueda de gurupa, de bastos y jineteadas de novillos.",
+    "Edgar Carrasco, a cargo de Turismo de Carrenleufú, explicó que entre el público se sortearán corderos, viajes en La Trochita y paseos lacustres en el Lago Futalaufquen, entre otras sorpresas. Los stands ya están vendidos.",
+    "La entrada cuesta $10 mil hoy y $15 mil mañana; el baile en el SUM también es de $10 mil. Hoy habrá bingo y, después de las 20, los artistas. Mañana será el turno de riendas, bastos, clinas y el cierre."
+   ],
+   "arte": "cordillera",
+   "tema": "Fiesta del Salmón"
+  },
+  {
+   "id": "cooperativa-trelew-deficit-noviembre",
+   "fecha": "2027-01-02T02:06:59-03:00",
+   "sec": "politica",
+   "ciudad": "Trelew",
+   "titulo": "Cooperativa de Trelew: el déficit llegó a $7.477 millones en noviembre, aunque creció más lento",
+   "bajada": "El informe financiero de noviembre muestra recursos por $9.184 millones frente a obligaciones por $16.661 millones. El rojo subió 10,4% respecto de octubre.",
+   "cuerpo": [
+    "La Cooperativa Eléctrica de Trelew publicó en su portal oficial el informe de gestión financiera de noviembre de 2026, con el flujo de fondos, los gastos del período, el estado de las deudas previas y el saldo entre recursos y compromisos.",
+    "En noviembre los recursos totales sumaron $9.184 millones: $6.973 millones de cobranza bancaria y $1.206 millones en saldos bancarios y reservas. Las obligaciones totales fueron de $16.661 millones, por lo que el déficit quedó en $7.477 millones.",
+    "En la evolución trimestral, el faltante fue de $4.965 millones en septiembre y de $6.771 millones en octubre. El salto de noviembre, del 10,4%, marca una desaceleración en el ritmo de aumento.",
+    "La compra de energía mayorista a Cammesa fue de $3.457 millones, equivalente al 49,6% de lo recaudado por cobranza bancaria. Las salidas efectivas de caja bajaron de $8.015 millones en octubre a $6.577 millones en noviembre, una caída del 17,9%."
+   ],
+   "arte": "ciudad",
+   "tema": "Cooperativa de Trelew"
+  },
+  {
    "id": "voluntarios-camaras-pinguinos-isla-tova",
    "fecha": "2027-01-02T01:07:03-03:00",
    "sec": "ultimas",
@@ -1320,52 +1367,6 @@
    ],
    "arte": "ciudad",
    "tema": "Elecciones 2027"
-  },
-  {
-   "id": "salud-mental-encierro-fiestas-ipp",
-   "fecha": "2026-12-31T11:07:39-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Salud mental en las fiestas: cómo acompañan a las personas privadas de la libertad",
-   "bajada": "Una profesional del equipo de Salud Mental en Contextos de Encierro explicó que fin de año es un período de especial sensibilidad emocional y adelantó talleres para el verano.",
-   "cuerpo": [
-    "Durante las fiestas, las personas privadas de la libertad atraviesan un período de especial sensibilidad emocional, explicó la licenciada Gabriela Paredes, integrante del equipo de Salud Mental en Contextos de Encierro. \"En esos contextos también afloran las emociones, los balances, y el contacto con la familia es muy escaso\", señaló.",
-    "Según Paredes, uno de los factores que más pesa es la falta de noticias sobre los seres queridos y la incertidumbre de no saber cómo está un hijo, un familiar o un abuelo. Por eso insistió en sostener el vínculo, ya sea con visitas presenciales o con llamados telefónicos.",
-    "Con el receso de verano, cuando se interrumpen los cursos de formación y las clases de primaria y secundaria, la residencia de salud mental prepara talleres para mujeres alojadas en el Instituto Penitenciario Provincial, además de espacios de recreación y cinedebates. Según explicó, las propuestas responden a un pedido de los propios internos para no quedar sin actividades durante el verano."
-   ],
-   "arte": "ciudad",
-   "tema": "Salud mental"
-  },
-  {
-   "id": "bingo-madryn-primer-fin-de-semana-2027",
-   "fecha": "2026-12-31T11:07:38-03:00",
-   "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "titulo": "El Bingo Municipal de Madryn abrirá 2027 con un pozo acumulado de casi $44 millones",
-   "bajada": "Funcionará el sábado 2 y el domingo 3 de enero en Belgrano 585, con premios especiales y entrada solo para mayores de 18 años.",
-   "cuerpo": [
-    "El Bingo Municipal de Puerto Madryn comenzará 2027 con un pozo acumulado de $43.878.880. Abrirá el sábado 2 de enero de 22 a 4 y el domingo 3 de 21 a 1, en Belgrano 585. El ingreso es exclusivo para mayores de 18 años y cada cartón cuesta $500.",
-    "La primera jugada de cada noche se hará con un cartón de regalo que pondrá en juego $10.000 para la línea y $15.000 para el bingo. La súper línea pagará $40.000 el sábado y $20.000 el domingo, y el domingo habrá bingazos de entre $25.000 y $50.000. El sábado sumará un quinto premio de $60.000.",
-    "El pozo acumulado se entregará si el bingo se completa hasta la bolilla 40 inclusive. La línea rápida, hasta la bolilla 8, dará el 2% del acumulado, y cantar bingo entre las bolillas 41 y 42 otorgará el 5%. El Súper Bingo, en tres rondas por noche, entregará otro 2%."
-   ],
-   "arte": "ciudad",
-   "tema": "Puerto Madryn"
-  },
-  {
-   "id": "bonnin-defendio-madryn-peinipil",
-   "fecha": "2026-12-31T11:07:37-03:00",
-   "sec": "deportes",
-   "ciudad": "Puerto Madryn",
-   "titulo": "Bonnín defendió a Deportivo Madryn y respaldó a Peinipil tras las críticas por el ascenso",
-   "bajada": "El arquero aurinegro dijo que al club \"todo el tiempo le han buscado cosas\" y pidió frenar los ataques contra su compañero, expulsado en la final ante Colón.",
-   "cuerpo": [
-    "Yair Bonnín todavía disfruta del ascenso que llevó a Deportivo Madryn por primera vez a la Liga Profesional, pero reconoció que la conquista estuvo rodeada de cuestionamientos externos que el plantel no pasó por alto.",
-    "\"Trato de estar al margen de lo que se dice, no me gusta mucho la polémica. Hace tres años que estoy en el club y todo el tiempo nos han buscado cosas\", expresó el arquero. Recordó además que en la final de la temporada anterior les cobraron un penal dudoso a cinco minutos del cierre y consideró que, con ese antecedente, la idea de un \"equipo del poder\" no se sostiene. También opinó que el club fue usado como parte de una disputa ajena a lo deportivo.",
-    "Bonnín defendió además a Mauro Peinipil, quien recibió fuertes críticas y ataques en redes sociales después de ser expulsado en la final del Reducido ante Colón. \"Conozco a Mauro, sé la clase de persona que es y conozco sus valores. Es terrible leer las barbaridades que uno lee\", sostuvo.",
-    "El arquero recordó que detrás de cada futbolista hay una familia que sufre las consecuencias de la exposición pública y lamentó los comentarios de quienes opinan \"sin tener idea\"."
-   ],
-   "arte": "cancha",
-   "tema": "Deportivo Madryn"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
