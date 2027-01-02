@@ -77,6 +77,39 @@
  ],
  "notas": [
   {
+   "id": "primer-bebe-2027-trelew-maximo",
+   "fecha": "2027-01-02T04:06:14-03:00",
+   "sec": "ultimas",
+   "ciudad": "Trelew",
+   "titulo": "Máximo es el primer bebé de 2027 en Trelew: nació a las 16.50 en el Hospital María Humphreys",
+   "bajada": "Pesó 2,842 kilos y nació por parto normal, con su papá presente en la sala.",
+   "cuerpo": [
+    "El primer bebé de 2027 en Trelew se llama Máximo y llegó pasada la media tarde del 1 de enero, a las 16.50, en el Hospital «María Humphreys». Nació con un peso de 2,842 kilos.",
+    "Sus padres son Vanesa Schlenker y Cristian Sea, que expresaron su alegría junto al personal del hospital. El parto fue normal.",
+    "Lo atendieron los doctores Sol Danzo, el residente Francisco Alfonso, Carolina Ramos y Neo Gustavo Kraguic, junto con la enfermera Fernanda Grande. El padre acompañó a su esposa durante todo el proceso."
+   ],
+   "arte": "ciudad",
+   "tema": "Primeros bebés 2027",
+   "lugar": "lado"
+  },
+  {
+   "id": "show-drones-fuegos-el-elsa-2027",
+   "fecha": "2027-01-02T04:06:13-03:00",
+   "sec": "ultimas",
+   "ciudad": "Rawson",
+   "titulo": "Unos 250 drones y fuegos artificiales recibieron el 2027 en El Elsa, Rawson",
+   "bajada": "El espectáculo en la costa de Rawson reunió a vecinos de toda la comarca y terminó con un baile popular gratuito.",
+   "cuerpo": [
+    "Durante la madrugada del 1 de enero, el sector de El Elsa fue escenario de los festejos por la llegada de 2027. La propuesta incluyó fuegos artificiales musicales e insonoros y una presentación aérea con unos 250 drones que formaron distintas figuras y composiciones lumínicas.",
+    "Acudió una importante cantidad de público de Rawson y de otras localidades de la comarca. Al terminar los espectáculos, la celebración siguió con un baile popular de acceso gratuito.",
+    "El intendente de Rawson, Damián Biss, valoró la respuesta de la comunidad y remarcó que fue una experiencia inédita en la zona. También vinculó la propuesta con la programación de verano y con el movimiento turístico y comercial que se busca generar con los eventos culturales.",
+    "Biss anticipó que el 9 de enero se presentará Ráfaga y que durante el verano habrá espectáculos nacionales y actividades con artistas locales en el Anfiteatro de Playa Unión. El secretario de Educación, Cultura y Recreación, Daniel Tamame, dijo que «la respuesta de los vecinos de Rawson y de la comarca fue fantástica»."
+   ],
+   "arte": "noche",
+   "tema": "Verano 2027",
+   "lugar": "lead"
+  },
+  {
    "id": "guardavidas-playa-union-caida-hombre",
    "fecha": "2027-01-02T03:06:11-03:00",
    "sec": "ultimas",
@@ -274,8 +307,7 @@
     "Ante los chaparrones más intensos, se recomienda no sacar la basura, retirar objetos que impidan el escurrimiento del agua y evitar circular por calles inundadas."
    ],
    "arte": "mar",
-   "tema": "Clima",
-   "lugar": "lead"
+   "tema": "Clima"
   },
   {
    "id": "merino-lista-concejales-trelew-agustina-morales",
@@ -664,8 +696,7 @@
     "Sandoval atribuyó los resultados de 2026 al trabajo articulado con distintas secretarías, empresas, asociaciones civiles y referentes barriales, lo que permitió llevar las propuestas a distintos puntos de la ciudad."
    ],
    "arte": "escuela",
-   "tema": "Juventudes Madryn",
-   "lugar": "lado"
+   "tema": "Juventudes Madryn"
   },
   {
    "id": "madryn-primera-guardia-2027-hospital-isola",
@@ -1339,35 +1370,6 @@
    ],
    "arte": "meseta",
    "tema": "Salud"
-  },
-  {
-   "id": "ivan-fernandez-reeleccion-lago-puelo",
-   "fecha": "2026-12-31T12:07:09-03:00",
-   "sec": "politica",
-   "ciudad": "Lago Puelo",
-   "titulo": "Iván Fernández confirmó que buscará la reelección en Lago Puelo",
-   "bajada": "El intendente irá por un nuevo mandato en las elecciones del 21 de marzo de 2027, otra vez con Pablo Lapitzondo como compañero de fórmula.",
-   "cuerpo": [
-    "El intendente de Lago Puelo, Iván Fernández, confirmó en entrevistas radiales de cierre de año que competirá por un nuevo mandato en las elecciones del 21 de marzo de 2027. Mantendrá la fórmula con el actual viceintendente, Pablo Lapitzondo, y renovará el equipo de candidatos a concejales.",
-    "\"La ciudadanía con la que dialogo a diario reconoce y agradece el cambio positivo y notorio que hay en Lago Puelo desde que asumimos. Es por eso que vamos por una reelección\", expresó el mandatario, quien agregó que aún queda mucho por hacer."
-   ],
-   "arte": "valle",
-   "tema": "Elecciones 2027"
-  },
-  {
-   "id": "rawson-gas-areas-12-y-13-enero",
-   "fecha": "2026-12-31T12:07:08-03:00",
-   "sec": "ultimas",
-   "ciudad": "Rawson",
-   "titulo": "Rawson inaugurará en enero la red de gas de las Áreas 12 y 13",
-   "bajada": "La Municipalidad prevé habilitar la obra en los primeros diez días de 2027, cuando Camuzzi abra la válvula para el suministro.",
-   "cuerpo": [
-    "La Municipalidad de Rawson se prepara para inaugurar, en los primeros diez días de enero de 2027, la red de gas de las Áreas 12 y 13, una vez completados los instrumentos ejecutivos y administrativos necesarios para habilitar el servicio.",
-    "El secretario de Planeamiento, Pablo Villalobos, explicó que con la habilitación Camuzzi abrirá la válvula para el suministro y que desde ese momento cada vecino podrá avanzar con los trámites para ejecutar la red intradomiciliaria y conectarse.",
-    "Villalobos destacó que destrabar esta obra fue uno de los objetivos primordiales de la gestión, ya que durante muchos años esos barrios no contaron con el servicio."
-   ],
-   "arte": "ciudad",
-   "tema": "Obras en Rawson"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",
