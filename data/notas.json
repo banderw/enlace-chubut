@@ -77,6 +77,51 @@
  ],
  "notas": [
   {
+   "id": "voluntarios-camaras-pinguinos-isla-tova",
+   "fecha": "2027-01-02T01:07:03-03:00",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "titulo": "Voluntarios de todo el mundo siguen en vivo a los pingüinos de Isla Tova para ayudar a estudiarlos",
+   "bajada": "La «banda de pingüinos» cumple su cuarto año observando las cámaras del Parque Provincial Patagonia Azul y abre una nueva capacitación virtual el domingo 3 de enero a las 11.",
+   "cuerpo": [
+    "Personas de distintos países se organizaron de forma virtual para mirar las transmisiones en tiempo real desde el Parque Provincial Patagonia Azul y colaborar con el estudio del pingüino de Magallanes en Isla Tova. El grupo se autoconvocó, creció rápido y pidió a los científicos un protocolo para registrar observaciones con rigor.",
+    "Hoy los propios voluntarios coordinan los encuentros de formación en ciencia ciudadana, y además relevan datos de otras aves marinas. El investigador Quintana celebró la respuesta de la comunidad: «Es muy lindo encontrar en la comunidad una respuesta tan vigorosa a lo que es el trabajo científico».",
+    "Son ocho sistemas completos que transmiten las 24 horas, con paneles solares, baterías y módems preparados para el clima extremo. Permiten seguir el comportamiento reproductivo, la alimentación de las crías y la llegada de los ejemplares, y se complementan con datos tomados en el mar. La isla fue elegida, entre otros motivos, por el impacto que habían tenido los predadores introducidos sobre el éxito reproductivo de los pichones."
+   ],
+   "arte": "mar",
+   "tema": "Pingüinos"
+  },
+  {
+   "id": "tribunal-electoral-aprobo-cinco-alianzas",
+   "fecha": "2027-01-02T01:07:02-03:00",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "titulo": "El Tribunal Electoral aprobó las adecuaciones de cinco alianzas para las elecciones en Chubut",
+   "bajada": "El organismo resolvió en una sesión remota y dio por completada la revisión de los frentes que buscan competir en el proceso electoral provincial.",
+   "cuerpo": [
+    "El Tribunal Electoral Provincial aprobó las adecuaciones presentadas por las cinco alianzas que pidieron su inscripción. La resolución se adoptó el jueves, en una sesión remota, tras evaluar las respuestas y modificaciones requeridas a cada espacio, y permite avanzar con el reconocimiento de los frentes.",
+    "Las alianzas son Despierta Chubut, integrada entre otros por Primero Chubut, la UCR, Propuesta Republicana y el Partido Acción Chubutense; Unidos por Chubut, que reúne al Chusoto, el Partido Justicialista, el Frente Renovador y otras fuerzas; y el Frente de Izquierda y de Trabajadores-Unidad, con el MST y el Partido Obrero.",
+    "Completan la lista el Frente por la Justicia Social, formado por Familia Chubutense y el Partido de Renovación y Desarrollo, y el Frente por Chubut, integrado por Unidad Socialista, Vecinal Esquel y Por Trelew."
+   ],
+   "arte": "ciudad",
+   "tema": "Elecciones 2027"
+  },
+  {
+   "id": "plan-incendios-forestales-camaras-termicas-drones",
+   "fecha": "2027-01-02T01:07:01-03:00",
+   "sec": "ultimas",
+   "ciudad": "Esquel",
+   "titulo": "Chubut suma cámaras térmicas con inteligencia artificial y drones para detectar incendios forestales",
+   "bajada": "El Gobierno provincial presentó en Esquel el Plan Integral de Prevención y Combate de Incendios Forestales para el verano, con monitoreo inteligente y mayor presencia policial en la cordillera.",
+   "cuerpo": [
+    "La presentación se hizo en una reunión operativa en Esquel encabezada por el ministro de Seguridad, Héctor Iturrioz, junto al jefe de la Policía, Andrés García, el subsecretario de Protección Ciudadana, Eduardo «Lalo» Pérez, y el secretario de Bosques, Abel Nievas. Participaron también jefes de la Unidad Regional Esquel, brigadistas del Servicio Provincial de Manejo del Fuego, delegados de Protección Ciudadana y Bomberos Voluntarios.",
+    "Nievas confirmó que el servicio de manejo del fuego ya está operativo al 100 %. Explicó que, por un convenio con INVAP, se incorpora un sistema de monitoreo inteligente con cámaras térmicas con inteligencia artificial, capaces de detectar columnas de humo y emitir alertas tempranas, además de drones para relevar grandes superficies desde el aire.",
+    "Iturrioz destacó el rol preventivo de las fuerzas de seguridad, que tendrán un gran despliegue territorial para identificar a personas con actitudes sospechosas que pudieran intentar iniciar un fuego. Por su parte, García puso el acento en la preparación del personal, y Pérez valoró la articulación con el Servicio de Manejo del Fuego, los bomberos voluntarios y la Agencia Federal de Emergencias."
+   ],
+   "arte": "humo",
+   "tema": "Incendios forestales"
+  },
+  {
    "id": "aerolineas-perdidas-2026-combustible",
    "fecha": "2027-01-02T00:06:52-03:00",
    "sec": "nacionales",
@@ -1321,51 +1366,6 @@
    ],
    "arte": "cancha",
    "tema": "Deportivo Madryn"
-  },
-  {
-   "id": "rutas-chubut-31-diciembre-estado",
-   "fecha": "2026-12-31T10:07:10-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Cómo están las rutas de Chubut para viajar en Año Nuevo",
-   "bajada": "Los tramos nacionales relevados están habilitados, pero hay repavimentación, baches, desvíos y animales sueltos.",
-   "cuerpo": [
-    "Según el último parte de Vialidad Nacional, las rutas nacionales 3, 25, 40, 259 y 260 están habilitadas en los tramos informados, aunque eso no significa que la circulación sea normal en todo el recorrido.",
-    "En la Ruta 3 hay repavimentación y desvíos en el acceso norte de Trelew, deformaciones y animales sueltos entre Trelew y Garayalde, y baches entre Malaspina y Salamanca. En la Ruta 25 hay un desvío por ripio entre los kilómetros 259 y 261, donde se recomienda no superar los 40 km/h.",
-    "En la Ruta 40, entre el límite con Santa Cruz y Río Mayo, se informan baches, deformaciones y banquinas inestables. Se aconseja consultar el estado de los caminos antes de salir."
-   ],
-   "arte": "ruta",
-   "tema": "Año Nuevo"
-  },
-  {
-   "id": "clima-chubut-31-diciembre-alerta-amarilla",
-   "fecha": "2026-12-31T10:07:09-03:00",
-   "sec": "ultimas",
-   "ciudad": "Provincia",
-   "titulo": "Alerta amarilla por calor en la cordillera y viento en la costa para despedir 2026",
-   "bajada": "No se esperan lluvias en las principales ciudades. Rige un aviso por altas temperaturas en cinco zonas del oeste.",
-   "cuerpo": [
-    "La Subsecretaría de Protección Ciudadana informó que, según el Servicio Meteorológico Nacional, este jueves 31 de diciembre rige una alerta amarilla por altas temperaturas en Cushamen, Futaleufú, Languiñeo, Tehuelches y Río Senguer, con posible efecto leve a moderado en la salud. Para consultas o asistencia está disponible el 0800-666-2447.",
-    "En el resto de la provincia no se esperan precipitaciones. En la costa y el sur el viento será protagonista, con ráfagas de entre 42 y 59 km/h. En Trelew y Puerto Madryn la máxima rondará los 24 o 25 °C, y en Comodoro Rivadavia, los 23 °C.",
-    "Para la noche de Año Nuevo se espera cielo parcialmente nublado y unos 18 °C en las ciudades de la costa."
-   ],
-   "arte": "meseta",
-   "tema": "Clima"
-  },
-  {
-   "id": "luque-esquel-acuerdo-frente-vecinal",
-   "fecha": "2026-12-31T10:07:08-03:00",
-   "sec": "politica",
-   "ciudad": "Esquel",
-   "titulo": "Luque selló en Esquel un acuerdo con el Frente Vecinal para su candidatura a gobernador",
-   "bajada": "El PJ y el Frente Vecinal firmaron un programa de 21 puntos y respaldarán a Juan Manuel Peralta como candidato a intendente.",
-   "cuerpo": [
-    "El candidato a gobernador de Unidos por Chubut, Juan Pablo Luque, estuvo en Esquel y participó de un encuentro con dirigentes del PJ y del Frente Vecinal, donde se formalizó un acuerdo para respaldar su candidatura a la gobernación y la de Juan Manuel Peralta a la intendencia.",
-    "El convenio fue firmado por Peralta, presidente del PJ Esquel, Antonio Pontoriero, titular del Frente Vecinal, y Luque. Se sustenta en un programa de 21 puntos que prioriza la protección ambiental y la generación de trabajo, y no implica una fusión de los espacios ni un reparto de cargos.",
-    "Luque lo calificó como un acuerdo «histórico» y dijo que busca consensos similares en otras localidades. Peralta, por su parte, sostuvo que la unión es fundamental para construir una propuesta amplia para todos los vecinos de la ciudad."
-   ],
-   "arte": "ciudad",
-   "tema": "Elecciones 2027"
   },
   {
    "id": "formacion-profesional-cursos-verano-2027",

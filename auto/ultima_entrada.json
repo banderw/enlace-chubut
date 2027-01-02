@@ -1,80 +1,65 @@
 {
  "notas": [
   {
-   "id": "pecom-cnv-amparo-incendio-comodoro",
-   "sec": "policiales",
-   "ciudad": "Comodoro Rivadavia",
-   "tema": "Incendio PECOM",
-   "titulo": "PECOM informó a la CNV que la Justicia dictó una cautelar por el incendio en Comodoro",
-   "bajada": "La petrolera notificó a los organismos del mercado un amparo ambiental de la Provincia que le exige contener y reparar los daños del fuego del 3 de diciembre.",
-   "cuerpo": [
-    "La empresa PECOM comunicó a la Comisión Nacional de Valores, a Bolsas y Mercados Argentinos y a A3 Mercados la existencia de una medida cautelar en su contra. La nota fue emitida el 30 de diciembre de 2026 y corresponde al expediente 230/2026, impulsado por la Provincia del Chubut.",
-    "El amparo le impone obligaciones urgentes de contención, mitigación y reparación de los daños causados por el incendio del 3 de diciembre en su predio del parque industrial de Comodoro Rivadavia.",
-    "En su presentación, la compañía sostuvo que las medidas ordenadas por el tribunal «coinciden en lo sustancial» con tareas que ya venía realizando de manera voluntaria, en coordinación con las autoridades locales.",
-    "Ante los inversores, PECOM aseguró que el incendio y sus consecuencias ambientales «no afectarán de manera significativa» su situación patrimonial, económica o financiera ni la continuidad de sus operaciones."
-   ],
-   "foto": "petroleo",
-   "arte": "petroleo",
-   "origen": "https://www.elchubut.com.ar/regionales/2027-1-1-20-37-0-pecom-comunico-a-la-comision-nacional-de-valores-que-la-justicia-la-investiga-por-el-incendio-en-comodoro-rivadavia"
-  },
-  {
-   "id": "luna-primera-beba-2027-madryn",
+   "id": "plan-incendios-forestales-camaras-termicas-drones",
    "sec": "ultimas",
-   "ciudad": "Puerto Madryn",
-   "tema": "Año Nuevo 2027",
-   "titulo": "Nació la primera bebé de 2027 en Puerto Madryn, a las 17.34 del 1 de enero",
-   "bajada": "El Hospital Andrés Ísola informó el nacimiento; la beba pesó 3,200 kg, midió 48,5 cm y se encuentra en perfecto estado junto a su mamá.",
+   "ciudad": "Esquel",
+   "tema": "Incendios forestales",
+   "titulo": "Chubut suma cámaras térmicas con inteligencia artificial y drones para detectar incendios forestales",
+   "bajada": "El Gobierno provincial presentó en Esquel el Plan Integral de Prevención y Combate de Incendios Forestales para el verano, con monitoreo inteligente y mayor presencia policial en la cordillera.",
    "cuerpo": [
-    "El Hospital Andrés Ísola de Puerto Madryn informó el nacimiento de la primera bebé de 2027 en la ciudad. Nació a las 17.34 del viernes 1 de enero, pesó 3,200 kg y midió 48,5 cm.",
-    "Tanto la recién nacida como su mamá están en perfecto estado de salud. El parto fue asistido por el equipo de tocoginecología del hospital.",
-    "El equipo trabajó durante toda la jornada del 1 de enero y saludó a la familia con un mensaje de felicitaciones."
+    "La presentación se hizo en una reunión operativa en Esquel encabezada por el ministro de Seguridad, Héctor Iturrioz, junto al jefe de la Policía, Andrés García, el subsecretario de Protección Ciudadana, Eduardo «Lalo» Pérez, y el secretario de Bosques, Abel Nievas. Participaron también jefes de la Unidad Regional Esquel, brigadistas del Servicio Provincial de Manejo del Fuego, delegados de Protección Ciudadana y Bomberos Voluntarios.",
+    "Nievas confirmó que el servicio de manejo del fuego ya está operativo al 100 %. Explicó que, por un convenio con INVAP, se incorpora un sistema de monitoreo inteligente con cámaras térmicas con inteligencia artificial, capaces de detectar columnas de humo y emitir alertas tempranas, además de drones para relevar grandes superficies desde el aire.",
+    "Iturrioz destacó el rol preventivo de las fuerzas de seguridad, que tendrán un gran despliegue territorial para identificar a personas con actitudes sospechosas que pudieran intentar iniciar un fuego. Por su parte, García puso el acento en la preparación del personal, y Pérez valoró la articulación con el Servicio de Manejo del Fuego, los bomberos voluntarios y la Agencia Federal de Emergencias."
    ],
-   "foto": "hospital",
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2027/01/bienvenida-luna-la-primera-bebe-de-2027-en-puerto-madryn/"
-  },
-  {
-   "id": "cancilleria-alerta-no-viajar-medio-oriente",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Medio Oriente",
-   "titulo": "Cancillería emitió una alerta consular y recomienda evitar todo viaje a Medio Oriente",
-   "bajada": "El Gobierno argentino pidió no viajar a la región por el agravamiento del conflicto entre Estados Unidos, Israel e Irán y difundió canales de asistencia.",
-   "cuerpo": [
-    "La Cancillería Argentina emitió una alerta consular en la que recomienda a los ciudadanos evitar cualquier viaje o desplazamiento hacia Medio Oriente. La medida responde a los ataques cruzados entre Estados Unidos, Israel e Irán, al cierre de espacios aéreos y a las alertas de seguridad en distintos países del Golfo.",
-    "Para quienes ya están en la región, el organismo pidió extremar las precauciones, mantenerse informados y acatar las normas de resguardo dictadas por las autoridades locales.",
-    "El Ministerio de Relaciones Exteriores recordó que ante una emergencia los argentinos pueden recurrir a los canales oficiales y a los teléfonos de guardia de las representaciones diplomáticas en el exterior, además de la casilla de la Dirección de Argentinos en el Exterior (diare@mrecic.gov.ar)."
-   ],
-   "foto": "avion",
-   "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2027/01/cancilleria-recomienda-evitar-todo-viaje-a-medio-oriente/"
-  },
-  {
-   "id": "aerolineas-perdidas-2026-combustible",
-   "sec": "nacionales",
-   "ciudad": "Buenos Aires",
-   "tema": "Aerolíneas Argentinas",
-   "titulo": "Aerolíneas Argentinas perdió $70.794 millones hasta septiembre por el alza del combustible",
-   "bajada": "La empresa no recibió fondos del Tesoro y ganó $24.786 millones en el tercer trimestre, lo que redujo las pérdidas acumuladas.",
-   "cuerpo": [
-    "Aerolíneas Argentinas registró pérdidas por $70.794 millones entre enero y septiembre de 2026, por el aumento del combustible. Según informó, no necesitó fondos del Tesoro y cumplió con todos sus compromisos financieros.",
-    "El combustible de aviación subió 98% entre enero y noviembre por la guerra en Medio Oriente, lo que le generó un costo imprevisto de US$150 millones. En el tercer trimestre, la compañía ganó $24.786 millones y redujo un 26% las pérdidas acumuladas en el primer semestre.",
-    "La empresa estima haber transportado 13,17 millones de pasajeros en 2026, un 3,1% más que en 2025. En enero sumará vuelos directos a Curazao y Cartagena de Indias, e incorporará 20 aviones entre 2027 y 2031 con recursos propios, con lo que renovará el 25% de su flota."
-   ],
-   "foto": "avion",
+   "foto": "bomberos",
    "foto_archivo": "auto/fotos_candidatas/cand-4.jpg",
+   "arte": "humo",
+   "origen": "https://www.elchubut.com.ar/regionales/2027-1-1-20-34-0-chubut-incorpora-mas-tecnologia-con-uso-de-inteligencia-artificial-drones-y-camaras-termicas-para-detectar-incendios-forestales"
+  },
+  {
+   "id": "tribunal-electoral-aprobo-cinco-alianzas",
+   "sec": "politica",
+   "ciudad": "Provincia",
+   "tema": "Elecciones 2027",
+   "titulo": "El Tribunal Electoral aprobó las adecuaciones de cinco alianzas para las elecciones en Chubut",
+   "bajada": "El organismo resolvió en una sesión remota y dio por completada la revisión de los frentes que buscan competir en el proceso electoral provincial.",
+   "cuerpo": [
+    "El Tribunal Electoral Provincial aprobó las adecuaciones presentadas por las cinco alianzas que pidieron su inscripción. La resolución se adoptó el jueves, en una sesión remota, tras evaluar las respuestas y modificaciones requeridas a cada espacio, y permite avanzar con el reconocimiento de los frentes.",
+    "Las alianzas son Despierta Chubut, integrada entre otros por Primero Chubut, la UCR, Propuesta Republicana y el Partido Acción Chubutense; Unidos por Chubut, que reúne al Chusoto, el Partido Justicialista, el Frente Renovador y otras fuerzas; y el Frente de Izquierda y de Trabajadores-Unidad, con el MST y el Partido Obrero.",
+    "Completan la lista el Frente por la Justicia Social, formado por Familia Chubutense y el Partido de Renovación y Desarrollo, y el Frente por Chubut, integrado por Unidad Socialista, Vecinal Esquel y Por Trelew."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-6.jpg",
    "arte": "ciudad",
-   "origen": "https://www.eldiarioweb.com/2027/01/aerolineas-argentinas-volvio-a-registrar-perdidas/"
+   "origen": "https://www.elchubut.com.ar/regionales/2027-1-1-20-33-0-el-tribunal-electoral-provincial-aprobo-la-inscripcion-de-cinco-alianzas-electorales"
+  },
+  {
+   "id": "voluntarios-camaras-pinguinos-isla-tova",
+   "sec": "ultimas",
+   "ciudad": "Provincia",
+   "tema": "Pingüinos",
+   "titulo": "Voluntarios de todo el mundo siguen en vivo a los pingüinos de Isla Tova para ayudar a estudiarlos",
+   "bajada": "La «banda de pingüinos» cumple su cuarto año observando las cámaras del Parque Provincial Patagonia Azul y abre una nueva capacitación virtual el domingo 3 de enero a las 11.",
+   "cuerpo": [
+    "Personas de distintos países se organizaron de forma virtual para mirar las transmisiones en tiempo real desde el Parque Provincial Patagonia Azul y colaborar con el estudio del pingüino de Magallanes en Isla Tova. El grupo se autoconvocó, creció rápido y pidió a los científicos un protocolo para registrar observaciones con rigor.",
+    "Hoy los propios voluntarios coordinan los encuentros de formación en ciencia ciudadana, y además relevan datos de otras aves marinas. El investigador Quintana celebró la respuesta de la comunidad: «Es muy lindo encontrar en la comunidad una respuesta tan vigorosa a lo que es el trabajo científico».",
+    "Son ocho sistemas completos que transmiten las 24 horas, con paneles solares, baterías y módems preparados para el clima extremo. Permiten seguir el comportamiento reproductivo, la alimentación de las crías y la llegada de los ejemplares, y se complementan con datos tomados en el mar. La isla fue elegida, entre otros motivos, por el impacto que habían tenido los predadores introducidos sobre el éxito reproductivo de los pichones."
+   ],
+   "foto": null,
+   "foto_archivo": "auto/fotos_candidatas/cand-2.webp",
+   "arte": "mar",
+   "origen": "https://cholilaonline.ar/2027/01/en-chubut-voluntarios-de-todo-el-mundo-ayuda-a-estudiar-a-los-pinguinos.html"
   }
  ],
  "descartadas": [
-  "https://www.elchubut.com.ar/regionales/2027-1-1-20-38-0-torres-cuando-las-cosas-se-hacen-bien-chubut-tiene-todo-para-salir-adelante-y-liderar-el-futuro",
-  "https://www.elchubut.com.ar/regionales/2027-1-1-20-38-0-merino-ya-tiene-definida-gran-parte-de-la-lista-de-concejales-que-sera-encabezada-por-agustina-morales",
-  "https://www.elchubut.com.ar/regionales/2027-1-1-20-36-0-chubut-mantiene-las-medidas-de-alerta-sanitaria-contra-la-sarna-ovina",
-  "https://www.eldiarioweb.com/2027/01/alerta-amarilla-por-tormentas-en-chubut-3/",
-  "https://cholilaonline.ar/2027/01/tragedia-curva-perdomo-identificaron-victima-fatal-ruta-25-despedida-gaiman.html",
-  "https://cholilaonline.ar/2027/01/trump-defendio-ofensiva-iran-destruir-infraestructura-energetica-arma-nuclear.html",
-  "https://cholilaonline.ar/2027/01/alerta-consular-argentina-escalada-medio-oriente-no-viajar-telefonos-emergencia.html",
-  "https://cholilaonline.ar/2027/01/chubut-invita-a-disfrutar-un-verano-con-experiencias-en-toda-la-provincia.html"
+  "https://www.elchubut.com.ar/regionales/2027-1-1-20-35-0-tras-ser-desplazado-de-la-libertad-avanza-treffinger-anuncio-que-sera-candidato-a-gobernador-por-el-pich",
+  "https://www.elchubut.com.ar/regionales/2027-1-1-20-34-0-el-pich-realizo-su-brindis-de-fin-de-ano-con-dirigentes-y-militantes-del-espacio",
+  "https://www.eldiarioweb.com/2027/01/analizando-la-diferencia-entre-principios-y-valores/",
+  "https://www.eldiarioweb.com/2027/01/la-fiscalia-pidio-evaluar-la-indagatoria-de-manuel-adorni-por-presunta-evasion/",
+  "https://www.eldiarioweb.com/2027/01/iran-lanza-su-primera-ola-de-misiles-y-la-guerra-ya-cruza-fronteras/",
+  "https://cholilaonline.ar/2027/01/ano-record-para-el-deporte-chubutense-titulos-medallas-e-historia.html",
+  "https://cholilaonline.ar/2027/01/tormentas-chubut-alerta-amarilla-smn-2-enero-zonas-asistencia.html",
+  "https://cholilaonline.ar/2027/01/alerta-maxima-german-giuliani-lleva-mas-de-10-dias-en-huelga-de-hambre.html"
  ]
 }
